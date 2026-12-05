@@ -4,9 +4,8 @@ Stage 1 — AI Test Generation
 1. Dataset   : pick functions from every project, balanced across
                simple / moderate / complex (by cyclomatic complexity).
 2. Prompt    : one standard prompt, identical for every AI tool.
-3. Collect   : save the test file each tool (ChatGPT, Claude, Gemini, OpenCode)
-               produced — pasted by hand, or generated through an API key / the
-               local OpenCode CLI.
+3. Collect   : save the test file each tool (ChatGPT, Claude, Gemini)
+               produced — pasted by hand, or generated through an API key.
 4. Run       : run every saved test file with pytest and record the result.
 
 Files:
@@ -53,11 +52,6 @@ TOOLS: Dict[str, Dict[str, Any]] = {
                 "default_model": "claude-sonnet-5-5", "where": "claude.ai"},
     "gemini":  {"name": "Gemini", "key_env": "GEMINI_API_KEY", "model_env": "GEMINI_MODEL",
                 "default_model": "gemini-3.1-pro-preview", "where": "gemini.google.com"},
-    # OpenCode is a local coding agent: no API key, it runs through the `opencode` CLI
-    # (model names look like provider/model, e.g. opencode/big-pickle).
-    "opencode": {"name": "OpenCode", "key_env": None, "model_env": "OPENCODE_MODEL",
-                 "default_model": "opencode/big-pickle", "where": "opencode.ai",
-                 "cli": "opencode"},
 }
 
 DEFAULT_PROMPT = '''You are given a Python function from the project "{project_name}".
@@ -424,52 +418,10 @@ def _call_api(tool: str, key: str, model: str, prompt: str):
     raise HTTPException(status_code=400, detail="This tool has no API — paste its answer instead")
 
 
-def _call_opencode(model: str, prompt: str):
-    """Ask the local OpenCode CLI and read its JSON event stream.
-
-    Runs in a throwaway directory so a model that decides to touch files cannot
-    change anything in the thesis repository.
-    """
-    exe = shutil.which(TOOLS["opencode"]["cli"])
-    if not exe:
-        raise HTTPException(status_code=400, detail="OpenCode CLI not found "
-                                                    "(install it and make sure `opencode` is on PATH)")
-    cmd = [exe, "run", "--format", "json", "--model", model, prompt]
-    with tempfile.TemporaryDirectory() as tmp:
-        try:
-            proc = subprocess.run(cmd, cwd=tmp, capture_output=True, text=True, timeout=600)
-        except subprocess.TimeoutExpired:
-            raise HTTPException(status_code=504, detail="OpenCode timed out after 600s")
-    if proc.returncode != 0:
-        detail = (proc.stderr or proc.stdout or "").strip()[-400:]
-        raise HTTPException(status_code=502, detail=f"OpenCode failed: {detail}")
-
-    texts: List[str] = []
-    usage: Dict[str, Any] = {}
-    for line in proc.stdout.splitlines():
-        try:
-            event = json.loads(line)
-        except json.JSONDecodeError:
-            continue
-        part = event.get("part") or {}
-        if event.get("type") == "text" and part.get("type") == "text":
-            texts.append(part.get("text", ""))
-        elif event.get("type") == "step_finish":
-            tokens = part.get("tokens") or {}
-            usage = {"input_tokens": tokens.get("input"), "output_tokens": tokens.get("output"),
-                     "cost": part.get("cost")}
-    answer = "".join(texts).strip()
-    if not answer:
-        raise HTTPException(status_code=502, detail="OpenCode returned no answer")
-    return answer, model, usage
-
-
 def generate_with_api(tool: str, prompt: str, retries: int = 5):
     """Returns (answer text, model name, token usage). Retries when the API is busy."""
     cfg = TOOLS[tool]
     model = os.environ.get(cfg["model_env"], cfg["default_model"])
-    if cfg.get("cli"):
-        return _call_opencode(model, prompt)
     key = os.environ.get(cfg["key_env"] or "", "")
     if not key:
         raise HTTPException(status_code=400, detail=f"{cfg['name']} has no API key set "

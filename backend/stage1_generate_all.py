@@ -1,5 +1,5 @@
 """
-Stage 1 batch run: ask ChatGPT, Claude, Gemini and/or OpenCode to write tests for
+Stage 1 batch run: ask ChatGPT, Claude and/or Gemini to write tests for
 every function in stage1/dataset.json, save them, and run them with pytest.
 
 Safe to stop (Ctrl+C) and start again: functions that already have tests for a
@@ -10,12 +10,9 @@ Usage (from the backend folder, with your keys in backend/.env):
     python3 stage1_generate_all.py --tool claude
     python3 stage1_generate_all.py --tool chatgpt
     python3 stage1_generate_all.py --tool gemini
-    python3 stage1_generate_all.py --tool opencode
     python3 stage1_generate_all.py --tool all --workers 4
     python3 stage1_generate_all.py --tool claude --limit 5        # try 5 first
     python3 stage1_generate_all.py --tool claude --redo-broken    # retry files that could not run
-
-OpenCode needs no key: it uses the local `opencode` CLI and OPENCODE_MODEL.
 """
 
 import argparse
@@ -86,7 +83,7 @@ def main_cli():
             print("Skipping (not available): " + ", ".join(missing))
         if not tools:
             sys.exit("No tools available. Add API keys to backend/.env "
-                     "(see backend/.env.example), or install the `opencode` CLI.")
+                     "(see backend/.env.example).")
     else:
         tools = [args.tool]
     for t in tools:

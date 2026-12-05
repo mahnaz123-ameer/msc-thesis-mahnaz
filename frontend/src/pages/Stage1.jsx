@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useMemo } from 'react'
 import { stage1Overview, stage1Item, stage1Save, stage1Run, stage1Generate, stage1Delete, stage1ExportUrl } from '../api'
 
-const TOOL_ORDER = ['chatgpt', 'claude', 'gemini', 'opencode']
+const TOOL_ORDER = ['chatgpt', 'claude', 'gemini']
 const LEVEL_STYLE = { simple: 'badge-green', moderate: 'badge-yellow', complex: 'badge-red' }
 
 // Colour of a tool's status for one function
@@ -164,7 +164,7 @@ export default function Stage1() {
         <div>
           <h2 className="text-lg font-semibold text-white">Stage 1 · AI Test Generation</h2>
           <p className="text-xs text-slate-400 mt-0.5">
-            The same prompt goes to ChatGPT, Claude, Gemini and OpenCode for every function. Their test files are saved and run here.
+            The same prompt goes to ChatGPT, Claude and Gemini for every function. Their test files are saved and run here.
           </p>
         </div>
         <div className="flex gap-2">
@@ -177,7 +177,7 @@ export default function Stage1() {
       <div className="card">
         <ol className="text-sm text-slate-400 space-y-1.5 list-decimal ml-5">
           <li>Pick a function from the list and click <span className="text-slate-200 font-medium">Copy prompt</span>.</li>
-          <li>Paste it into ChatGPT, Claude, Gemini and OpenCode — a new chat each time.</li>
+          <li>Paste it into ChatGPT, Claude and Gemini — a new chat each time.</li>
           <li>Paste each answer into that tool's tab and click <span className="text-slate-200 font-medium">Save & run tests</span>.</li>
         </ol>
       </div>
