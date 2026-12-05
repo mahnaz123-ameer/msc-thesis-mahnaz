@@ -74,6 +74,7 @@ def main_cli():
                     help="one tool, or 'all' for every tool that is available")
     ap.add_argument("--workers", type=int, default=3, help="requests at the same time (default 3)")
     ap.add_argument("--limit", type=int, default=None, help="only do this many functions (to try it out)")
+    ap.add_argument("--level", choices=stage1.LEVELS, default=None, help="only do functions at this level")
     ap.add_argument("--redo-broken", action="store_true", help="redo tests that could not run")
     args = ap.parse_args()
 
@@ -97,6 +98,8 @@ def main_cli():
                      f"Install it and make sure it is on PATH.")
 
     items = stage1.load_dataset()["functions"]
+    if args.level:
+        items = [it for it in items if it.get("level") == args.level]
     jobs = [(t, it) for it in items for t in tools if needs_work(t, it, args.redo_broken)]
     if args.limit:
         jobs = jobs[:args.limit]
