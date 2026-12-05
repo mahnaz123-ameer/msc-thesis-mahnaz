@@ -28,3 +28,8 @@ export const stage1ExportUrl = () => `${API.defaults.baseURL}/stage1/export.csv`
 
 // Stats
 export const getStats = () => API.get('/stats')
+
+// Stage 2 — AST semantic redundancy
+export const stage2Overview = ()       => API.get('/stage2/overview', { timeout: 60000 })
+export const stage2Groups   = (params) => API.get('/stage2/groups', { params, timeout: 60000 })
+export const stage2Run      = ()       => API.post('/stage2/run', {}, { timeout: 600000 })

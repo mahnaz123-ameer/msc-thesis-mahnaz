@@ -722,3 +722,5 @@ def get_stats():
 # ─── Stage 1: AI test generation ─────────────────────────────
 from stage1 import router as stage1_router  # noqa: E402  (imported last: stage1 uses this module)
 app.include_router(stage1_router)
+from stage2 import router as stage2_router  # noqa: E402
+app.include_router(stage2_router)
