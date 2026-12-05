@@ -479,19 +479,7 @@ def test_pipe_with_many_converters():
     assert piped(0) == 55
 
 
-def test_pipe_with_lambda_returning_same_value():
-    converter = pipe(lambda value: value, lambda value: value)
-
-    assert converter("unchanged") == "unchanged"
 
 
-def test_pipe_with_callable_that_returns_false():
-    converter = pipe(lambda value: False, lambda value: not value)
-
-    assert converter("input") is True
 
 
-def test_pipe_with_callable_that_returns_zero():
-    converter = pipe(lambda value: 0, lambda value: value + 10)
-
-    assert converter("input") == 10

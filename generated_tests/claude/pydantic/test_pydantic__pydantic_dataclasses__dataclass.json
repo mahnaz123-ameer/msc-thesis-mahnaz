@@ -1,0 +1,21 @@
+{
+ "tool": "claude",
+ "tool_name": "Claude",
+ "source": "claude-code",
+ "model": "claude-opus-5-5 (Claude Code)",
+ "saved_at": "2026-12-06 05:02:26",
+ "test_functions": 19,
+ "syntax_ok": true,
+ "usage": null,
+ "raw_answer_chars": 3534,
+ "run": {
+  "ran_at": "2026-12-06 05:02:26",
+  "total": 19,
+  "passed": 17,
+  "failed": 2,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": "............F....F.                                                      [100%]\n=================================== FAILURES ===================================\n_________________________________ test_kw_only _________________________________\n\n    def test_kw_only():\n        @dataclass(kw_only=True)\n        class A:\n            a: int\n    \n        assert A(a=1).a == 1\n        with pytest.raises(TypeError):\n>           A(1)\nE           pydantic_core._pydantic_core.ValidationError: 2 validation errors for A\nE           a\nE             Field required [type=missing, input_value=ArgsKwargs((1,)), input_type=ArgsKwargs]\nE               For further information visit https://errors.pydantic.dev/2.15/v/missing\nE           0\nE             Unexpected positional argument [type=unexpected_positional_argument, input_value=1, input_type=int]\nE               For further information visit https://errors.pydantic.dev/2.15/v/unexpected_positional_argument\n\n/var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpdpam21ay/test_pydantic__pydantic_dataclasses__dataclass.py:136: ValidationError\n__________________________ test_extra_kwargs_rejected __________________________\n\n    def test_extra_kwargs_rejected():\n        @dataclass\n        class A:\n            a: int\n    \n>       with pytest.raises((TypeError, ValidationError)):\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nE       Failed: DID NOT RAISE any of (TypeError, ValidationError)\n\n/var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpdpam21ay/test_pydantic__pydantic_dataclasses__dataclass.py:193: Failed\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpdpam21ay/test_pydantic__pydantic_dataclasses__dataclass.py::test_kw_only\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpdpam21ay/test_pydantic__pydantic_dataclasses__dataclass.py::test_extra_kwargs_rejected\n2 failed, 17 passed in 0.06s\n"
+ }
+}

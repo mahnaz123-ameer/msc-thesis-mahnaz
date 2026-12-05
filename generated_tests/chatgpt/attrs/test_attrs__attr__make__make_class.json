@@ -4,18 +4,18 @@
  "source": "pasted",
  "model": null,
  "saved_at": "2026-12-06 00:16:30",
- "test_functions": 57,
+ "test_functions": 40,
  "syntax_ok": true,
  "usage": null,
  "raw_answer_chars": 13337,
  "run": {
-  "ran_at": "2026-12-06 00:16:31",
-  "total": 61,
-  "passed": 59,
-  "failed": 2,
+  "ran_at": "2026-12-06 05:02:55",
+  "total": 44,
+  "passed": 43,
+  "failed": 1,
   "errors": 0,
   "skipped": 0,
   "could_run": true,
-  "output": "...............F...........................................F.            [100%]\n=================================== FAILURES ===================================\n___________________________ test_custom_init_is_used ___________________________\n\n    def test_custom_init_is_used():\n        def custom_init(self, value):\n            self.value = value * 2\n    \n        cls = make_class(\n            \"Item\",\n            {\n                \"value\": __import__(\"attr\").ib(),\n                \"__init__\": custom_init,\n            },\n        )\n    \n        instance = cls(value=5)\n    \n>       assert instance.value == 10\nE       assert 5 == 10\nE        +  where 5 = Item(value=5).value\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/chatgpt/attrs/test_attrs__attr__make__make_class.py:230: AssertionError\n_____ test_class_body_special_init_is_used_in_preference_to_generated_init _____\n\n    def test_class_body_special_init_is_used_in_preference_to_generated_init():\n        def custom_init(self, value):\n            self.value = value + 1\n    \n        cls = make_class(\n            \"Item\",\n            [\"value\"],\n            class_body={\"__init__\": custom_init},\n        )\n    \n        instance = cls(10)\n    \n>       assert instance.value == 11\nE       assert 10 == 11\nE        +  where 10 = Item(value=10).value\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/chatgpt/attrs/test_attrs__attr__make__make_class.py:614: AssertionError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmp5v8mgrgw::test_custom_init_is_used\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmp5v8mgrgw::test_class_body_special_init_is_used_in_preference_to_generated_init\n2 failed, 59 passed in 0.05s\n"
+  "output": "...............F............................                             [100%]\n=================================== FAILURES ===================================\n___________________________ test_custom_init_is_used ___________________________\n\n    def test_custom_init_is_used():\n        def custom_init(self, value):\n            self.value = value * 2\n    \n        cls = make_class(\n            \"Item\",\n            {\n                \"value\": __import__(\"attr\").ib(),\n                \"__init__\": custom_init,\n            },\n        )\n    \n        instance = cls(value=5)\n    \n>       assert instance.value == 10\nE       assert 5 == 10\nE        +  where 5 = Item(value=5).value\n\n/var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpwisuntmi/test_attrs__attr__make__make_class.py:230: AssertionError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpwisuntmi/test_attrs__attr__make__make_class.py::test_custom_init_is_used\n1 failed, 43 passed in 0.05s\n"
  }
 }

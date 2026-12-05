@@ -1,0 +1,21 @@
+{
+ "tool": "claude",
+ "tool_name": "Claude",
+ "source": "claude-code",
+ "model": "claude-opus-5-5 (Claude Code)",
+ "saved_at": "2026-12-06 05:02:57",
+ "test_functions": 14,
+ "syntax_ok": true,
+ "usage": null,
+ "raw_answer_chars": 3095,
+ "run": {
+  "ran_at": "2026-12-06 05:02:57",
+  "total": 14,
+  "passed": 13,
+  "failed": 1,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": "...........F..                                                           [100%]\n=================================== FAILURES ===================================\n________________________ test_namespace_package_raises _________________________\n\ntmp_path = PosixPath('/private/var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/pytest-of-mahnazameer/pytest-8/test_namespace_package_raises0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x1083ef650>\n\n    def test_namespace_package_raises(tmp_path, monkeypatch):\n        ns = tmp_path / \"my_ns_pkg_q\"\n        ns.mkdir()\n        monkeypatch.syspath_prepend(str(tmp_path))\n        sys.modules.pop(\"my_ns_pkg_q\", None)\n>       with pytest.raises(RuntimeError):\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nE       Failed: DID NOT RAISE RuntimeError\n\n/var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmp1ekk_2of/test_flask__flask_helpers__get_root_path.py:85: Failed\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmp1ekk_2of/test_flask__flask_helpers__get_root_path.py::test_namespace_package_raises\n1 failed, 13 passed in 0.07s\n"
+ }
+}

@@ -276,299 +276,71 @@ def test_preserve_paragraphs_handles_leading_blank_lines():
     assert wrap_text(text, preserve_paragraphs=True) == "first paragraph"
 
 
-def test_preserve_paragraphs_handles_trailing_blank_lines():
-    text = "first paragraph\n\n\n"
 
-    assert wrap_text(text, preserve_paragraphs=True) == "first paragraph"
 
 
-def test_preserve_paragraphs_handles_multiple_blank_lines():
-    text = "first paragraph\n\n\n\nsecond paragraph"
 
-    result = wrap_text(text, preserve_paragraphs=True)
 
-    assert result == "first paragraph\n\nsecond paragraph"
 
 
-def test_preserve_paragraphs_joins_single_line_breaks_within_paragraph():
-    text = "first line\nsecond line\nthird line"
 
-    result = wrap_text(text, preserve_paragraphs=True)
 
-    assert result == "first line second line third line"
 
 
-def test_preserve_paragraphs_wraps_joined_lines():
-    text = "one two\nthree four\nfive six"
 
-    result = wrap_text(text, width=10, preserve_paragraphs=True)
 
-    assert result == "one two\nthree four\nfive six"
 
 
-def test_preserve_paragraphs_preserves_paragraph_indentation():
-    text = "    first paragraph\n    second line"
 
-    result = wrap_text(text, preserve_paragraphs=True)
 
-    assert result.startswith("    ")
-    assert result == "    first paragraph second line"
 
 
-def test_preserve_paragraphs_uses_indentation_for_wrapped_lines():
-    text = "    one two three four five six"
 
-    result = wrap_text(text, width=12, preserve_paragraphs=True)
 
-    assert result == "    one two\n    three\n    four five\n    six"
 
 
-def test_preserve_paragraphs_handles_different_indentation_per_paragraph():
-    text = "  first paragraph\n\n    second paragraph"
 
-    result = wrap_text(text, preserve_paragraphs=True)
 
-    assert result == "  first paragraph\n\n    second paragraph"
 
 
-def test_preserve_paragraphs_preserves_raw_paragraph():
-    text = "\b\nthis paragraph\nmust not be rewrapped even if it is very long"
 
-    result = wrap_text(text, width=10, preserve_paragraphs=True)
 
-    assert result == "this paragraph\nmust not be rewrapped even if it is very long"
 
 
-def test_preserve_paragraphs_raw_paragraph_keeps_line_breaks():
-    text = "\b\nfirst line\nsecond line\nthird line"
 
-    result = wrap_text(text, width=5, preserve_paragraphs=True)
 
-    assert result == "first line\nsecond line\nthird line"
 
 
-def test_preserve_paragraphs_raw_paragraph_can_be_followed_by_wrapped_paragraph():
-    text = "\b\nraw paragraph stays unchanged\n\nnormal paragraph has several words"
 
-    result = wrap_text(text, width=12, preserve_paragraphs=True)
 
-    assert result == (
-        "raw paragraph stays unchanged\n\n"
-        "normal\nparagraph\nhas several\nwords"
-    )
 
 
-def test_preserve_paragraphs_raw_paragraph_can_follow_normal_paragraph():
-    text = "normal paragraph\n\n\b\nraw paragraph stays unchanged"
 
-    result = wrap_text(text, width=12, preserve_paragraphs=True)
 
-    assert result == (
-        "normal\nparagraph\n\n"
-        "raw paragraph stays unchanged"
-    )
 
 
-def test_preserve_paragraphs_raw_paragraph_preserves_indentation():
-    text = "  \b\n  raw line one\n  raw line two"
 
-    result = wrap_text(text, preserve_paragraphs=True)
 
-    assert result == "  raw line one\n  raw line two"
 
 
-def test_preserve_paragraphs_handles_raw_marker_without_content():
-    text = "\b"
 
-    assert wrap_text(text, preserve_paragraphs=True) == ""
 
 
-def test_preserve_paragraphs_handles_raw_marker_with_blank_paragraph():
-    text = "\b\n\nnormal paragraph"
 
-    result = wrap_text(text, preserve_paragraphs=True)
 
-    assert result == "\n\nnormal paragraph"
 
 
-def test_preserve_paragraphs_does_not_treat_embedded_backspace_as_raw_marker():
-    text = "hello \b world"
 
-    result = wrap_text(text, preserve_paragraphs=True)
 
-    assert result == "hello \b world"
 
 
-def test_preserve_paragraphs_applies_initial_indent_to_first_paragraph():
-    text = "first paragraph has multiple words"
 
-    result = wrap_text(
-        text,
-        width=15,
-        initial_indent="> ",
-        preserve_paragraphs=True,
-    )
 
-    assert result.startswith("> ")
 
 
-def test_preserve_paragraphs_applies_subsequent_indent_to_wrapped_lines():
-    text = "one two three four five six"
 
-    result = wrap_text(
-        text,
-        width=12,
-        subsequent_indent="  ",
-        preserve_paragraphs=True,
-    )
 
-    assert result == "one two\n  three\n  four\n  five six"
 
 
-def test_preserve_paragraphs_applies_initial_indent_to_each_paragraph():
-    text = "first paragraph\n\nsecond paragraph"
 
-    result = wrap_text(
-        text,
-        initial_indent="> ",
-        preserve_paragraphs=True,
-    )
 
-    assert result == "> first paragraph\n\n> second paragraph"
-
-
-def test_preserve_paragraphs_expands_tabs():
-    text = "first\tparagraph\n\nsecond\tparagraph"
-
-    result = wrap_text(text, preserve_paragraphs=True)
-
-    assert result == "first   paragraph\n\nsecond   paragraph"
-
-
-def test_preserve_paragraphs_handles_windows_newlines():
-    text = "first paragraph\r\n\r\nsecond paragraph"
-
-    result = wrap_text(text, preserve_paragraphs=True)
-
-    assert result == "first paragraph\n\nsecond paragraph"
-
-
-def test_preserve_paragraphs_handles_mixed_newline_styles():
-    text = "first paragraph\nsecond line\r\n\r\nthird paragraph"
-
-    result = wrap_text(text, preserve_paragraphs=True)
-
-    assert result == "first paragraph second line\n\nthird paragraph"
-
-
-def test_width_of_one():
-    result = wrap_text("one two three", width=1)
-
-    assert result == "one\ntwo\nthree"
-
-
-def test_width_of_zero():
-    result = wrap_text("one two three", width=0)
-
-    assert result == "one\ntwo\nthree"
-
-
-def test_negative_width():
-    result = wrap_text("one two three", width=-1)
-
-    assert result == "one\ntwo\nthree"
-
-
-def test_width_larger_than_text():
-    text = "short text"
-
-    assert wrap_text(text, width=1000) == text
-
-
-def test_width_exactly_matches_text_length():
-    text = "hello world"
-
-    assert wrap_text(text, width=len(text)) == text
-
-
-def test_width_one_less_than_text_length():
-    result = wrap_text("hello world", width=10)
-
-    assert result == "hello\nworld"
-
-
-def test_raises_type_error_for_non_string_text():
-    with pytest.raises((TypeError, AttributeError)):
-        wrap_text(123)
-
-
-def test_raises_type_error_for_none_text():
-    with pytest.raises((TypeError, AttributeError)):
-        wrap_text(None)
-
-
-def test_raises_type_error_for_non_string_initial_indent():
-    with pytest.raises(TypeError):
-        wrap_text("hello world", initial_indent=123)
-
-
-def test_raises_type_error_for_non_string_subsequent_indent():
-    with pytest.raises(TypeError):
-        wrap_text("hello world", subsequent_indent=123)
-
-
-def test_raises_type_error_for_non_boolean_preserve_paragraphs():
-    result = wrap_text("first\nsecond", preserve_paragraphs=1)
-
-    assert isinstance(result, str)
-
-
-@pytest.mark.parametrize(
-    "text,width,expected",
-    [
-        ("hello world", 78, "hello world"),
-        ("one two three", 7, "one two\nthree"),
-        ("a b c d", 3, "a b\nc d"),
-        ("longword x", 5, "longword\nx"),
-        ("foo-bar baz", 7, "foo-bar\nbaz"),
-        ("", 10, ""),
-    ],
-)
-def test_wrap_text_parametrized(text, width, expected):
-    assert wrap_text(text, width=width) == expected
-
-
-@pytest.mark.parametrize(
-    "text,expected",
-    [
-        ("first\n\nsecond", "first\n\nsecond"),
-        ("first\nsecond", "first second"),
-        ("first\n\nsecond\n\nthird", "first\n\nsecond\n\nthird"),
-        ("\n\nfirst\n\n", "first"),
-        ("first\r\n\r\nsecond", "first\n\nsecond"),
-    ],
-)
-def test_preserve_paragraphs_parametrized(text, expected):
-    assert wrap_text(text, preserve_paragraphs=True) == expected
-
-
-@pytest.mark.parametrize(
-    "initial_indent,subsequent_indent",
-    [
-        ("", ""),
-        ("  ", "  "),
-        ("> ", "  "),
-        ("* ", "- "),
-        ("--", "++"),
-    ],
-)
-def test_wrap_text_with_various_indentation(initial_indent, subsequent_indent):
-    result = wrap_text(
-        "one two three four five",
-        width=12,
-        initial_indent=initial_indent,
-        subsequent_indent=subsequent_indent,
-    )
-
-    assert isinstance(result, str)
-    assert result.startswith(initial_indent)

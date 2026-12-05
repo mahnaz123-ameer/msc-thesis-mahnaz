@@ -1,0 +1,21 @@
+{
+ "tool": "claude",
+ "tool_name": "Claude",
+ "source": "claude-code",
+ "model": "claude-opus-5-5 (Claude Code)",
+ "saved_at": "2026-12-06 05:01:19",
+ "test_functions": 15,
+ "syntax_ok": true,
+ "usage": null,
+ "raw_answer_chars": 1870,
+ "run": {
+  "ran_at": "2026-12-06 05:01:19",
+  "total": 18,
+  "passed": 16,
+  "failed": 2,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": "...F...........F..                                                       [100%]\n=================================== FAILURES ===================================\n_______________________ test_bytes_sequences_true[Tuple] _______________________\n\nann = typing.Tuple[bytes, ...]\n\n    @pytest.mark.parametrize(\"ann\", [List[bytes], list[bytes], Set[bytes], Tuple[bytes, ...]])\n    def test_bytes_sequences_true(ann):\n>       assert is_bytes_sequence_annotation(ann) is True\nE       assert False is True\nE        +  where False = is_bytes_sequence_annotation(typing.Tuple[bytes, ...])\n\n/var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpsh6gb3zv/test_fastapi__fastapi__compat_shared__is_bytes_sequence_annotation.py:10: AssertionError\n__________________________ test_annotated_bytes_list ___________________________\n\n    def test_annotated_bytes_list():\n>       assert is_bytes_sequence_annotation(Annotated[List[bytes], \"m\"]) is True\nE       AssertionError: assert False is True\nE        +  where False = is_bytes_sequence_annotation(typing.Annotated[typing.List[bytes], 'm'])\n\n/var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpsh6gb3zv/test_fastapi__fastapi__compat_shared__is_bytes_sequence_annotation.py:60: AssertionError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpsh6gb3zv/test_fastapi__fastapi__compat_shared__is_bytes_sequence_annotation.py::test_bytes_sequences_true[Tuple]\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpsh6gb3zv/test_fastapi__fastapi__compat_shared__is_bytes_sequence_annotation.py::test_annotated_bytes_list\n2 failed, 16 passed in 0.13s\n"
+ }
+}

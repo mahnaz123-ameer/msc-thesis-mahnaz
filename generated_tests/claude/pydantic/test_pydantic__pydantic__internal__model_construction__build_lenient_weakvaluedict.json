@@ -1,0 +1,21 @@
+{
+ "tool": "claude",
+ "tool_name": "Claude",
+ "source": "claude-code",
+ "model": "claude-opus-5-5 (Claude Code)",
+ "saved_at": "2026-12-06 05:02:36",
+ "test_functions": 12,
+ "syntax_ok": true,
+ "usage": null,
+ "raw_answer_chars": 2078,
+ "run": {
+  "ran_at": "2026-12-06 05:02:36",
+  "total": 12,
+  "passed": 9,
+  "failed": 3,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": "..FFF.......                                                             [100%]\n=================================== FAILURES ===================================\n____________________ test_non_weakrefable_values_kept_as_is ____________________\n\n    def test_non_weakrefable_values_kept_as_is():\n        d = {'a': 1, 'b': 'x', 'c': (1, 2), 'd': None}\n        result = build_lenient_weakvaluedict(d)\n>       assert result == d\nE       AssertionError: assert {'a': 1, 'b':... 0x105fe8c30>} == {'a': 1, 'b':...2), 'd': None}\nE         \nE         Omitting 3 identical items, use -vv to show\nE         Differing items:\nE         {'d': <pydantic._internal._model_construction._PydanticWeakRef object at 0x105fe8c30>} != {'d': None}\nE         Use -v to get more diff\n\n/var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpxq89wswp/test_pydantic__pydantic__internal__model_construction__build_lenient_weakvaluedict.py:24: AssertionError\n____________________ test_weakrefable_value_becomes_weakref ____________________\n\n    def test_weakrefable_value_becomes_weakref():\n        o = Obj()\n        result = build_lenient_weakvaluedict({'o': o})\n        proxy = result['o']\n>       assert isinstance(proxy, weakref.ref)\nE       AssertionError: assert False\nE        +  where False = isinstance(<pydantic._internal._model_construction._PydanticWeakRef object at 0x105fe9220>, <class 'weakref.ReferenceType'>)\nE        +    where <class 'weakref.ReferenceType'> = weakref.ref\n\n/var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpxq89wswp/test_pydantic__pydantic__internal__model_construction__build_lenient_weakvaluedict.py:31: AssertionError\n______________________ test_class_values_become_weakrefs _______________________\n\n    def test_class_values_become_weakrefs():\n        class Local:\n            pass\n    \n        result = build_lenient_weakvaluedict({'cls': Local})\n>       assert isinstance(result['cls'], weakref.ref)\nE       AssertionError: assert False\nE        +  where False = isinstance(<pydantic._internal._model_construction._PydanticWeakRef object at 0x105f7a7b0>, <class 'weakref.ReferenceType'>)\nE        +    where <class 'weakref.ReferenceType'> = weakref.ref\n\n/var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpxq89wswp/test_pydantic__pydantic__internal__model_construction__build_lenient_weakvaluedict.py:40: AssertionError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpxq89wswp/test_pydantic__pydantic__internal__model_construction__build_lenient_weakvaluedict.py::test_non_weakrefable_values_kept_as_is\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpxq89wswp/test_pydantic__pydantic__internal__model_construction__build_lenient_weakvaluedict.py::test_weakrefable_value_becomes_weakref\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpxq89wswp/test_pydantic__pydantic__internal__model_construction__build_lenient_weakvaluedict.py::test_class_values_become_weakrefs\n3 failed, 9 passed in 0.05s\n"
+ }
+}

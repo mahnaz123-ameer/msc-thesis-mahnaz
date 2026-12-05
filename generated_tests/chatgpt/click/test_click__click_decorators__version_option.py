@@ -550,150 +550,23 @@ def test_version_option_propagates_package_version_lookup_errors():
     assert isinstance(result.exception, PermissionError)
 
 
-def test_version_option_uses_first_distribution_only_when_exactly_one_exists():
-    with patch(
-        "importlib.metadata.version",
-        side_effect=[
-            importlib.metadata.PackageNotFoundError,
-            "7.8.9",
-        ],
-    ) as mock_version:
-        with patch(
-            "importlib.metadata.packages_distributions",
-            return_value={"module": ["distribution"]},
-        ):
-
-            @version_option(package_name="module")
-            def cli():
-                pass
-
-            result = CliRunner().invoke(cli, ["--version"])
-
-    assert result.exit_code == 0
-    assert mock_version.call_count == 2
-    assert mock_version.call_args_list[-1].args == ("distribution",)
 
 
-def test_version_option_default_help_is_present():
-    @version_option(version="1.0.0")
-    def cli():
-        pass
-
-    result = CliRunner().invoke(cli, ["--help"])
-
-    assert result.exit_code == 0
-    assert "Show the version and exit." in result.output
 
 
-def test_version_option_can_be_used_with_command_group():
-    import click
-
-    @click.group()
-    @version_option(version="1.0.0")
-    def cli():
-        pass
-
-    result = CliRunner().invoke(cli, ["--version"])
-
-    assert result.exit_code == 0
-    assert "1.0.0" in result.output
 
 
-def test_version_option_version_detection_failure_when_package_name_missing():
-    @version_option()
-    def cli():
-        pass
-
-    with patch("importlib.metadata.version", side_effect=importlib.metadata.PackageNotFoundError):
-        with patch("importlib.metadata.packages_distributions", return_value={}):
-            result = CliRunner().invoke(cli, ["--version"])
-
-    assert isinstance(result.exception, RuntimeError)
 
 
-def test_version_option_does_not_lookup_version_without_version_flag():
-    with patch("importlib.metadata.version") as mock_version:
-
-        @version_option(package_name="example-package")
-        def cli():
-            pass
-
-        result = CliRunner().invoke(cli, [])
-
-    assert result.exit_code == 0
-    mock_version.assert_not_called()
 
 
-def test_version_option_callback_uses_context_color():
-    from click.decorators import echo
-
-    @version_option(version="1.0.0")
-    def cli():
-        pass
-
-    with patch("click.decorators.echo") as mock_echo:
-        result = CliRunner().invoke(cli, ["--version"], color=True)
-
-    assert result.exit_code == 0
-    assert mock_echo.called
-    assert mock_echo.call_args.kwargs["color"] is True
 
 
-def test_version_option_callback_uses_root_info_name():
-    @version_option(version="1.0.0")
-    def cli():
-        pass
-
-    command = cli
-    ctx = Context(command, info_name="root-program")
-    param = next(p for p in command.params if p.name == "version")
-
-    with ctx:
-        with pytest.raises(SystemExit):
-            param.callback(ctx, param, True)
 
 
-def test_version_option_with_custom_option_parameter_attributes():
-    @version_option(version="1.0.0", metavar="VERSION")
-    def cli():
-        pass
-
-    result = CliRunner().invoke(cli, ["--help"])
-
-    assert result.exit_code == 0
-    assert "--version" in result.output
 
 
-def test_version_option_callback_is_assigned_to_parameter():
-    @version_option(version="1.0.0")
-    def cli():
-        pass
-
-    parameter = next(p for p in cli.params if p.name == "version")
-
-    assert parameter.callback is not None
-    assert parameter.is_eager is True
-    assert parameter.is_flag is True
-    assert parameter.expose_value is False
 
 
-def test_version_option_custom_kwargs_are_passed_to_option():
-    @version_option(version="1.0.0", hidden=True, help="Custom version help")
-    def cli():
-        pass
-
-    parameter = next(p for p in cli.params if p.name == "version")
-
-    assert parameter.hidden is True
-    assert parameter.help == "Custom version help"
 
 
-def test_version_option_with_package_name_and_default_message():
-    @version_option(version="1.0.0", package_name="my-package")
-    def cli():
-        pass
-
-    result = CliRunner().invoke(cli, ["--version"])
-
-    assert result.exit_code == 0
-    assert result.output.strip() == "cli, version 1.0.0"

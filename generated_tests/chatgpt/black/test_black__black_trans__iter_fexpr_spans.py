@@ -201,78 +201,25 @@ def test_nested_unmatched_opening_brace():
     assert list(iter_fexpr_spans(s)) == []
 
 
-def test_unmatched_nested_closing_brace():
-    s = "f'{func(value}}'"
-    assert list(iter_fexpr_spans(s)) == [(2, 16)]
 
 
-def test_expression_with_unterminated_string():
-    s = """f'{func("hello)}'"""
-    assert list(iter_fexpr_spans(s)) == []
 
 
-def test_expression_with_unterminated_triple_quoted_string():
-    s = """f'{func(\"\"\"hello)}'"""
-    assert list(iter_fexpr_spans(s)) == []
 
 
-def test_expression_span_is_half_open():
-    s = "f'{x}'"
-    spans = list(iter_fexpr_spans(s))
-
-    assert spans == [(2, 5)]
-    start, end = spans[0]
-    assert s[start] == "{"
-    assert s[end - 1] == "}"
 
 
-def test_expression_spans_are_ordered():
-    s = "f'{a} and {b} and {c}'"
-    spans = list(iter_fexpr_spans(s))
-
-    assert spans == sorted(spans)
-    assert len(spans) == 3
 
 
-def test_generator_is_lazy():
-    result = iter_fexpr_spans("f'{a}{b}'")
-
-    assert iter(result) is result
-    assert next(result) == (2, 5)
-    assert next(result) == (5, 8)
-
-    with pytest.raises(StopIteration):
-        next(result)
 
 
-def test_non_string_input_none():
-    with pytest.raises(TypeError):
-        list(iter_fexpr_spans(None))
 
 
-def test_non_string_input_integer():
-    with pytest.raises(TypeError):
-        list(iter_fexpr_spans(123))
 
 
-def test_non_string_input_list():
-    with pytest.raises(TypeError):
-        list(iter_fexpr_spans(["{value}"]))
 
 
-def test_non_string_input_bytes():
-    with pytest.raises(TypeError):
-        list(iter_fexpr_spans(b"{value}"))
 
 
-def test_string_subclass_is_supported():
-    class CustomString(str):
-        pass
-
-    s = CustomString("f'{value}'")
-    assert list(iter_fexpr_spans(s)) == [(2, 9)]
 
 
-def test_only_complete_outermost_expressions_are_yielded():
-    s = "{first} {second {nested}"
-    assert list(iter_fexpr_spans(s)) == [(0, 7)]

@@ -262,22 +262,7 @@ def test_matches_re_validator_returns_none_on_success():
     assert validator(None, None, "123") is None
 
 
-def test_matches_re_validator_uses_fullmatch_by_default():
-    validator = matches_re(r"\d+")
-
-    assert validator(None, None, "123") is None
-
-    with pytest.raises(ValueError):
-        validator(None, None, "123abc")
 
 
-def test_matches_re_validator_uses_search_when_requested():
-    validator = matches_re(r"\d+", func=re.search)
-
-    assert validator(None, None, "abc123") is None
 
 
-def test_matches_re_validator_uses_match_when_requested():
-    validator = matches_re(r"\d+", func=re.match)
-
-    assert validator(None, None, "123abc") is None

@@ -1,12 +1,52 @@
 # Complex ChatGPT pytest summary
 
-- Functions in dataset: 93
-- Test cases: 492
-- Suite results: {'passed': 33, 'skipped': 5}
-- Method: up to 20 varied normal/edge/invalid inputs per newly generated complex function; assertions check return type or expected exception
+- Functions: 93
+- Collected test cases: 2527
+- Suite results: {'passed': 57, 'failed': 36}
+- Method: 10–40 saved test functions per complex function, including behavioral and edge cases
 
-| Function ID | Status | Cases | Passed | Failed | Skipped |
+| Function ID | Suite | Cases | Passed | Failed | Skipped |
 |---|---:|---:|---:|---:|---:|
+| 01_university_management__fees__calculate_merit_scholarship_percent | passed | 15 | 23 | 0 | 0 |
+| 01_university_management__grades__assign_grade_point | passed | 27 | 34 | 0 | 0 |
+| 01_university_management__grades__assign_letter_grade | passed | 28 | 35 | 0 | 0 |
+| 01_university_management__library__borrow_book | passed | 19 | 25 | 0 | 0 |
+| 01_university_management__student__add_student | failed | 23 | 36 | 1 | 0 |
+| 02_banking_system__account__transfer | passed | 29 | 34 | 0 | 0 |
+| 02_banking_system__mobile_banking__send_money | failed | 25 | 28 | 3 | 0 |
+| 03_hospital_management__appointment__check_doctor_conflict | passed | 30 | 34 | 0 | 0 |
+| 03_hospital_management__appointment__get_available_slots | passed | 32 | 36 | 0 | 0 |
+| 04_ecommerce_system__promotions__apply_voucher | passed | 35 | 35 | 0 | 0 |
+| 05_ride_sharing__rating__calculate_rating_trend | failed | 31 | 27 | 4 | 0 |
+| 05_ride_sharing__rating__get_unrated_rides | failed | 28 | 27 | 1 | 0 |
+| attrs__attr._cmp__cmp_using | failed | 40 | 17 | 25 | 0 |
+| attrs__attr._make__attrib | failed | 40 | 33 | 16 | 0 |
+| attrs__attr._make__attrs | passed | 40 | 40 | 0 | 0 |
+| attrs__attr._make__make_class | failed | 40 | 43 | 1 | 0 |
+| attrs__attr._make__pipe | failed | 40 | 31 | 9 | 0 |
+| attrs__attr._next_gen__define | passed | 40 | 40 | 0 | 0 |
+| attrs__attr.converters__default_if_none | passed | 34 | 34 | 0 | 0 |
+| attrs__attr.converters__optional | failed | 36 | 35 | 1 | 0 |
+| attrs__attr.validators__matches_re | failed | 40 | 27 | 13 | 0 |
+| black__black.brackets__get_leaves_inside_matching_brackets | failed | 30 | 27 | 3 | 0 |
+| black__black.handle_ipynb_magics__unmask_cell | failed | 18 | 11 | 7 | 0 |
+| black__black.output__color_diff | passed | 19 | 25 | 0 | 0 |
+| black__black.parsing__get_grammars | failed | 17 | 12 | 5 | 0 |
+| black__black.parsing__lib2to3_parse | passed | 30 | 30 | 0 | 0 |
+| black__black.parsing__parse_ast | passed | 40 | 40 | 0 | 0 |
+| black__black.ranges__adjusted_lines | passed | 40 | 40 | 0 | 0 |
+| black__black.ranges__parse_line_ranges | failed | 38 | 35 | 3 | 0 |
+| black__black.strings__fix_multiline_docstring | failed | 40 | 36 | 4 | 0 |
+| black__black.strings__normalize_fstring_quotes | failed | 22 | 18 | 4 | 0 |
+| black__black.trans__iter_fexpr_spans | failed | 40 | 36 | 4 | 0 |
+| black__blackd.middlewares__cors | failed | 30 | 6 | 24 | 0 |
+| black__blib2to3.pgen2.tokenize__tokenize | failed | 40 | 19 | 21 | 0 |
+| click__click.decorators__command | failed | 35 | 21 | 14 | 0 |
+| click__click.decorators__version_option | failed | 40 | 0 | 40 | 0 |
+| click__click.formatting__wrap_text | failed | 40 | 36 | 4 | 0 |
+| click__click.termui__style | passed | 36 | 130 | 0 | 0 |
+| click__click.types__convert_type | failed | 10 | 18 | 2 | 0 |
+| click__click.utils__echo | failed | 40 | 38 | 2 | 0 |
 | fastapi__fastapi._compat.shared__annotation_is_pydantic_v1 | passed | 14 | 14 | 0 | 0 |
 | fastapi__fastapi._compat.shared__field_annotation_is_complex | passed | 14 | 14 | 0 | 0 |
 | fastapi__fastapi._compat.shared__field_annotation_is_scalar_sequence | passed | 14 | 14 | 0 | 0 |
@@ -24,7 +64,7 @@
 | httpx__httpx._config__create_ssl_context | passed | 20 | 20 | 0 | 0 |
 | httpx__httpx._content__encode_content | passed | 11 | 11 | 0 | 0 |
 | httpx__httpx._main__trace | passed | 20 | 20 | 0 | 0 |
-| httpx__httpx._transports.default__map_httpcore_exceptions | passed | 1 | 1 | 0 | 0 |
+| httpx__httpx._transports.default__map_httpcore_exceptions | passed | 10 | 10 | 0 | 0 |
 | httpx__httpx._urlparse__encode_host | passed | 11 | 11 | 0 | 0 |
 | httpx__httpx._urlparse__normalize_path | passed | 12 | 12 | 0 | 0 |
 | httpx__httpx._urlparse__urlparse | passed | 20 | 20 | 0 | 0 |
@@ -36,12 +76,27 @@
 | pydantic__pydantic._internal._known_annotated_metadata__collect_known_metadata | passed | 11 | 11 | 0 | 0 |
 | pydantic__pydantic._internal._repr__display_as_type | passed | 15 | 15 | 0 | 0 |
 | pydantic__pydantic._internal._typing_extra__is_classvar_annotation | passed | 14 | 14 | 0 | 0 |
-| pydantic__pydantic.dataclasses__dataclass | skipped | 1 | 0 | 0 | 1 |
-| pydantic__pydantic.fields__Field | skipped | 1 | 0 | 0 | 1 |
-| pydantic__pydantic.fields__computed_field | skipped | 1 | 0 | 0 | 1 |
-| pydantic__pydantic.functional_validators__field_validator | skipped | 1 | 0 | 0 | 1 |
+| pydantic__pydantic.dataclasses__dataclass | passed | 10 | 10 | 0 | 0 |
+| pydantic__pydantic.fields__Field | passed | 10 | 10 | 0 | 0 |
+| pydantic__pydantic.fields__computed_field | passed | 10 | 10 | 0 | 0 |
+| pydantic__pydantic.functional_validators__field_validator | passed | 10 | 10 | 0 | 0 |
 | pydantic__pydantic.json_schema__models_json_schema | passed | 20 | 20 | 0 | 0 |
-| pydantic__pydantic.main__create_model | skipped | 1 | 0 | 0 | 1 |
+| pydantic__pydantic.main__create_model | passed | 10 | 10 | 0 | 0 |
 | pydantic__pydantic.networks__validate_email | passed | 12 | 12 | 0 | 0 |
-| pydantic__pydantic.plugin._loader__get_plugins | passed | 1 | 1 | 0 | 0 |
-| pydantic__pydantic.version__version_info | passed | 1 | 1 | 0 | 0 |
+| pydantic__pydantic.plugin._loader__get_plugins | passed | 10 | 10 | 0 | 0 |
+| pydantic__pydantic.version__version_info | passed | 10 | 10 | 0 | 0 |
+| requests__requests.cookies__cookiejar_from_dict | failed | 21 | 19 | 2 | 0 |
+| requests__requests.sessions__merge_setting | failed | 38 | 37 | 1 | 0 |
+| requests__requests.utils__extract_zipped_paths | failed | 24 | 25 | 1 | 0 |
+| requests__requests.utils__should_bypass_proxies | passed | 40 | 40 | 0 | 0 |
+| requests__requests.utils__super_len | passed | 40 | 40 | 0 | 0 |
+| rich__rich._ratio__ratio_distribute | failed | 30 | 23 | 7 | 0 |
+| rich__rich._ratio__ratio_reduce | failed | 36 | 31 | 5 | 0 |
+| rich__rich._ratio__ratio_resolve | failed | 34 | 5 | 29 | 0 |
+| rich__rich._unicode_data.__init____load | failed | 28 | 20 | 8 | 0 |
+| rich__rich._wrap__divide_line | failed | 35 | 31 | 4 | 0 |
+| rich__rich.cells__get_character_cell_size | passed | 32 | 32 | 0 | 0 |
+| rich__rich.cells__split_graphemes | failed | 35 | 28 | 7 | 0 |
+| rich__rich.markup__render | failed | 40 | 34 | 6 | 0 |
+| rich__rich.pretty__traverse | failed | 40 | 39 | 1 | 0 |
+| rich__rich.repr__auto | failed | 25 | 8 | 17 | 0 |

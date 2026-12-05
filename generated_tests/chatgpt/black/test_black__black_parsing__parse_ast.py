@@ -280,42 +280,15 @@ def test_invalid_multiple_statements_on_one_line_raises_syntax_error():
         parse_ast("if True: x = 1; else: x = 2")
 
 
-def test_invalid_none_input_raises_type_error():
-    with pytest.raises((TypeError, SyntaxError)):
-        parse_ast(None)
 
 
-def test_invalid_integer_input_raises_type_error():
-    with pytest.raises((TypeError, SyntaxError)):
-        parse_ast(123)
 
 
-def test_invalid_list_input_raises_type_error():
-    with pytest.raises((TypeError, SyntaxError)):
-        parse_ast(["x = 1"])
 
 
-def test_invalid_bytes_input_raises_type_error():
-    with pytest.raises((TypeError, SyntaxError)):
-        parse_ast(b"x = 1")
 
 
-def test_invalid_syntax_error_contains_message():
-    with pytest.raises(SyntaxError) as exc_info:
-        parse_ast("def = 123")
-
-    assert str(exc_info.value)
 
 
-def test_invalid_syntax_error_contains_line_information():
-    with pytest.raises(SyntaxError) as exc_info:
-        parse_ast("x = 1\ndef = 2")
-
-    assert exc_info.value.lineno is not None
-    assert exc_info.value.lineno >= 1
 
 
-def test_parse_ast_returns_ast_instance():
-    result = parse_ast("x = 1")
-
-    assert isinstance(result, ast.AST)

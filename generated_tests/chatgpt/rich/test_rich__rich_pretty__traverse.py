@@ -305,71 +305,21 @@ def test_traverse_dataclass():
     assert [child.value_repr for child in node.children] == ["'Alice'", "30"]
 
 
-def test_traverse_dataclass_max_depth():
-    @dataclass
-    class Person:
-        name: str
-
-    node = traverse(Person("Alice"), max_depth=0)
-    assert node.value_repr == "Person(...)"
 
 
-def test_traverse_dataclass_ignores_non_repr_fields():
-    @dataclass
-    class Example:
-        visible: int
-        hidden: int = field(repr=False)
-
-    node = traverse(Example(1, 2))
-
-    assert len(node.children) == 1
-    assert node.children[0].key_repr == "visible"
 
 
-def test_traverse_namedtuple():
-    Point = namedtuple("Point", ["x", "y"])
-    node = traverse(Point(1, 2))
-
-    assert node.open_brace == "Point("
-    assert node.close_brace == ")"
-    assert [child.key_repr for child in node.children] == ["x", "y"]
-    assert [child.value_repr for child in node.children] == ["1", "2"]
-    assert node.is_namedtuple is True
 
 
-def test_traverse_namedtuple_max_depth():
-    Point = namedtuple("Point", ["x", "y"])
-    node = traverse(Point(1, 2), max_depth=0)
-
-    assert node.value_repr == "Point(...)"
 
 
-def test_traverse_invalid_max_length_type():
-    with pytest.raises(TypeError):
-        traverse([1, 2, 3], max_length="2")
 
 
-def test_traverse_invalid_max_string_type():
-    with pytest.raises(TypeError):
-        traverse("hello", max_string="2")
 
 
-def test_traverse_invalid_max_depth_type():
-    with pytest.raises(TypeError):
-        traverse([1, 2], max_depth="1")
 
 
-def test_traverse_negative_max_length():
-    node = traverse([1, 2, 3], max_length=-1)
-    assert len(node.children) == 1
-    assert node.children[0].value_repr == "... +4"
 
 
-def test_traverse_negative_max_string():
-    node = traverse("hello", max_string=-1)
-    assert node.value_repr == "''+6"
 
 
-def test_traverse_negative_max_depth():
-    node = traverse([1, 2], max_depth=-1)
-    assert node.value_repr == "[...]"

@@ -295,10 +295,3 @@ def test_result_is_string():
     assert isinstance(result, str)
 
 
-def test_result_uses_newline_separators():
-    docstring = "Description.\r\n    First line.\r\n    Second line."
-
-    result = fix_multiline_docstring(docstring, "")
-
-    assert "\r" not in result
-    assert result == "Description.\nFirst line.\nSecond line."

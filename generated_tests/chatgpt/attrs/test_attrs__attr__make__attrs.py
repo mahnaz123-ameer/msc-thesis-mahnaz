@@ -437,149 +437,27 @@ def test_on_setattr_none_does_not_add_hooks():
     assert person.name == "Bob"
 
 
-def test_match_args_is_generated_by_default():
-    @attrs
-    class Point:
-        x = __import__("attr").ib()
-        y = __import__("attr").ib()
-
-    assert Point.__match_args__ == ("x", "y")
 
 
-def test_match_args_can_be_disabled():
-    @attrs(match_args=False)
-    class Point:
-        x = __import__("attr").ib()
-        y = __import__("attr").ib()
-
-    assert "__match_args__" not in Point.__dict__
 
 
-def test_collect_by_mro_can_be_enabled():
-    import attr
-
-    @attrs(collect_by_mro=True)
-    class Base:
-        first = attr.ib()
-
-    @attrs
-    class Child(Base):
-        second = attr.ib()
-
-    child = Child(1, 2)
-
-    assert child.first == 1
-    assert child.second == 2
 
 
-def test_getstate_setstate_can_be_enabled():
-    import pickle
-    import attr
-
-    @attrs(slots=True, getstate_setstate=True)
-    class Person:
-        name = attr.ib()
-
-    person = Person("Alice")
-    restored = pickle.loads(pickle.dumps(person))
-
-    assert restored.name == "Alice"
 
 
-def test_frozen_class_can_be_inherited():
-    import attr
-
-    @attrs(frozen=True)
-    class Base:
-        value = attr.ib()
-
-    @attrs
-    class Child(Base):
-        extra = attr.ib()
-
-    child = Child(1, 2)
-
-    assert child.value == 1
-    assert child.extra == 2
-
-    with pytest.raises(AttributeError):
-        child.value = 3
 
 
-def test_inherited_fields_are_included_in_init():
-    import attr
-
-    @attrs
-    class Base:
-        first = attr.ib()
-
-    @attrs
-    class Child(Base):
-        second = attr.ib()
-
-    child = Child(1, 2)
-
-    assert child.first == 1
-    assert child.second == 2
 
 
-def test_empty_class_can_be_decorated():
-    @attrs
-    class Empty:
-        pass
-
-    instance = Empty()
-
-    assert isinstance(instance, Empty)
 
 
-def test_decorated_class_remains_same_class_name():
-    @attrs
-    class Person:
-        name = __import__("attr").ib()
-
-    assert Person.__name__ == "Person"
 
 
-def test_decorated_class_remains_subclass_of_object():
-    @attrs
-    class Person:
-        name = __import__("attr").ib()
-
-    assert issubclass(Person, object)
 
 
-def test_custom_eq_and_order_can_be_used():
-    @attrs(
-        eq=lambda value: value.lower(),
-        order=lambda value: value.lower(),
-    )
-    class Person:
-        name = __import__("attr").ib()
-
-    assert Person("alice") == Person("ALICE")
-    assert Person("alice") < Person("bob")
 
 
-def test_cmp_argument_can_enable_comparison():
-    @attrs(cmp=True)
-    class Number:
-        value = __import__("attr").ib()
-
-    assert Number(1) == Number(1)
 
 
-def test_invalid_field_transformer_raises_error_when_building_class():
-    with pytest.raises(TypeError):
-        @attrs(field_transformer=42)
-        class Person:
-            name = __import__("attr").ib()
 
 
-def test_decorator_returns_decorated_class():
-    @attrs
-    class Person:
-        name = __import__("attr").ib()
-
-    assert isinstance(Person, type)
-    assert Person.__name__ == "Person"

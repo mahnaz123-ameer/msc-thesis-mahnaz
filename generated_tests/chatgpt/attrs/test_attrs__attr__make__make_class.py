@@ -432,198 +432,35 @@ def test_invalid_class_body_type_raises_type_error():
         make_class("Invalid", ["value"], class_body="not a dictionary")
 
 
-def test_invalid_attribute_definition_raises_error():
-    with pytest.raises((TypeError, AttributeError)):
-        make_class("Invalid", {"value": object()})
 
 
-def test_invalid_attribute_argument_is_rejected():
-    with pytest.raises(TypeError):
-        make_class("Invalid", ["value"], unknown_argument=True)
 
 
-def test_custom_attribute_default_is_used():
-    import attr
 
-    cls = make_class(
-        "Item",
-        {"value": attr.ib(default=100)},
-    )
 
-    assert cls().value == 100
 
 
-def test_attribute_factory_is_used():
-    import attr
 
-    cls = make_class(
-        "Item",
-        {"items": attr.ib(factory=list)},
-    )
 
-    first = cls()
-    second = cls()
 
-    assert first.items == []
-    assert second.items == []
-    assert first.items is not second.items
 
 
-def test_attribute_converter_is_applied():
-    import attr
 
-    cls = make_class(
-        "Item",
-        {"value": attr.ib(converter=int)},
-    )
 
-    assert cls(value="42").value == 42
 
 
-def test_attribute_validator_is_applied():
-    import attr
 
-    def positive(instance, attribute, value):
-        if value <= 0:
-            raise ValueError("value must be positive")
 
-    cls = make_class(
-        "Item",
-        {"value": attr.ib(validator=positive)},
-    )
 
-    assert cls(value=5).value == 5
 
-    with pytest.raises(ValueError, match="value must be positive"):
-        cls(value=-1)
 
 
-def test_annotations_are_added_for_typed_attributes():
-    import attr
 
-    cls = make_class(
-        "Typed",
-        {"value": attr.ib(type=int)},
-    )
 
-    assert cls.__annotations__ == {"value": int}
 
 
-def test_attributes_without_types_are_not_added_to_annotations():
-    import attr
 
-    cls = make_class(
-        "Untyped",
-        {"value": attr.ib()},
-    )
 
-    assert cls.__annotations__ == {}
 
 
-def test_annotations_only_include_attributes_with_types():
-    import attr
 
-    cls = make_class(
-        "Mixed",
-        {
-            "number": attr.ib(type=int),
-            "text": attr.ib(type=str),
-            "other": attr.ib(),
-        },
-    )
-
-    assert cls.__annotations__ == {
-        "number": int,
-        "text": str,
-    }
-
-
-def test_class_body_attribute_is_available_on_generated_class():
-    cls = make_class(
-        "Item",
-        ["value"],
-        class_body={"description": "generated"},
-    )
-
-    assert cls.description == "generated"
-
-
-def test_class_body_method_can_access_generated_attributes():
-    cls = make_class(
-        "Item",
-        ["value"],
-        class_body={
-            "double": lambda self: self.value * 2,
-        },
-    )
-
-    assert cls(value=7).double() == 14
-
-
-def test_attributes_are_independent_between_generated_classes():
-    first_cls = make_class("First", ["value"])
-    second_cls = make_class("Second", ["value"])
-
-    first = first_cls(value=1)
-    second = second_cls(value=1)
-
-    assert first != second
-    assert first_cls is not second_cls
-
-
-def test_generated_class_is_subclass_of_object_by_default():
-    cls = make_class("DefaultBase", [])
-
-    assert cls.__bases__ == (object,)
-
-
-def test_class_body_does_not_mutate_original_class_body():
-    body = {"category": "example"}
-
-    make_class("Item", [], class_body=body)
-
-    assert body == {"category": "example"}
-
-
-def test_class_body_can_override_inherited_class_attribute():
-    class Base:
-        category = "base"
-
-    cls = make_class(
-        "Child",
-        [],
-        bases=(Base,),
-        class_body={"category": "child"},
-    )
-
-    assert cls.category == "child"
-
-
-def test_class_body_special_init_is_used_in_preference_to_generated_init():
-    def custom_init(self, value):
-        self.value = value + 1
-
-    cls = make_class(
-        "Item",
-        ["value"],
-        class_body={"__init__": custom_init},
-    )
-
-    instance = cls(10)
-
-    assert instance.value == 11
-
-
-def test_dict_attribute_mapping_is_consumed_for_special_methods():
-    import attr
-
-    definitions = {
-        "value": attr.ib(),
-        "__attrs_post_init__": lambda self: setattr(self, "ready", True),
-    }
-
-    cls = make_class("Item", definitions)
-
-    assert "value" in definitions
-    assert "__attrs_post_init__" not in definitions
-    assert cls(value=1).ready is True

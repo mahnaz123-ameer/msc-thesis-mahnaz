@@ -1,11 +1,11 @@
 # Moderate ChatGPT pytest summary
 
-- Functions in dataset: 463
-- Test cases: 4560
-- Suite results: {'passed': 455, 'failed': 0, 'skipped': 8, 'runner_error': 0}
-- Method: 10 input cases per moderate function, including empty/boundary/missing/invalid inputs; assert return value where JSON serializable, otherwise type or expected exception
+- Functions: 463
+- Collected test cases: 4632
+- Suite results: {'passed': 463}
+- Method: 10 behavioral and edge-case test functions per moderate function; overload wrappers exercised through runtime implementation
 
-| Function ID | Status | Cases | Passed | Failed | Skipped |
+| Function ID | Suite | Cases | Passed | Failed | Skipped |
 |---|---:|---:|---:|---:|---:|
 | 01_university_management__attendance__calculate_attendance_percentage | passed | 10 | 10 | 0 | 0 |
 | 01_university_management__attendance__calculate_shortage | passed | 10 | 10 | 0 | 0 |
@@ -376,11 +376,11 @@
 | black__black.strings__count_chars_in_width | passed | 10 | 10 | 0 | 0 |
 | black__black.strings__lines_with_leading_tabs_expanded | passed | 10 | 10 | 0 | 0 |
 | black__black.trans__is_expression_chained | passed | 10 | 10 | 0 | 0 |
-| black__blib2to3.pgen2.literals__test | passed | 12 | 12 | 0 | 0 |
+| black__blib2to3.pgen2.literals__test | passed | 11 | 12 | 0 | 0 |
 | black__blib2to3.pygram__initialize | passed | 10 | 10 | 0 | 0 |
 | black__blib2to3.pytree__type_repr | passed | 10 | 10 | 0 | 0 |
 | click__click._compat__should_strip_ansi | passed | 10 | 10 | 0 | 0 |
-| click__click.decorators__group | skipped | 1 | 0 | 0 | 1 |
+| click__click.decorators__group | passed | 10 | 10 | 0 | 0 |
 | click__click.decorators__help_option | passed | 10 | 10 | 0 | 0 |
 | click__click.formatting__join_options | passed | 10 | 10 | 0 | 0 |
 | click__click.formatting__measure_table | passed | 10 | 10 | 0 | 0 |
@@ -400,7 +400,7 @@
 | fastapi__fastapi.routing__iter_route_contexts | passed | 10 | 10 | 0 | 0 |
 | fastapi__fastapi.routing__serialize_response | passed | 10 | 10 | 0 | 0 |
 | fastapi__fastapi.utils__is_body_allowed_for_status_code | passed | 10 | 10 | 0 | 0 |
-| flask__flask.cli__locate_app | skipped | 1 | 0 | 0 | 1 |
+| flask__flask.cli__locate_app | passed | 10 | 10 | 0 | 0 |
 | flask__flask.cli__prepare_import | passed | 10 | 10 | 0 | 0 |
 | flask__flask.sansio.scaffold__find_package | passed | 10 | 10 | 0 | 0 |
 | httpx__httpx._content__encode_response | passed | 10 | 10 | 0 | 0 |
@@ -432,10 +432,10 @@
 | pydantic__pydantic._internal._validators__pattern_either_validator | passed | 10 | 10 | 0 | 0 |
 | pydantic__pydantic._internal._validators__pattern_str_validator | passed | 10 | 10 | 0 | 0 |
 | pydantic__pydantic.alias_generators__to_camel | passed | 10 | 10 | 0 | 0 |
-| pydantic__pydantic.config__with_config | skipped | 1 | 0 | 0 | 1 |
-| pydantic__pydantic.fields__PrivateAttr | skipped | 1 | 0 | 0 | 1 |
-| pydantic__pydantic.functional_serializers__field_serializer | skipped | 1 | 0 | 0 | 1 |
-| pydantic__pydantic.functional_validators__model_validator | skipped | 1 | 0 | 0 | 1 |
+| pydantic__pydantic.config__with_config | passed | 10 | 10 | 0 | 0 |
+| pydantic__pydantic.fields__PrivateAttr | passed | 10 | 10 | 0 | 0 |
+| pydantic__pydantic.functional_serializers__field_serializer | passed | 10 | 10 | 0 | 0 |
+| pydantic__pydantic.functional_validators__model_validator | passed | 10 | 10 | 0 | 0 |
 | pydantic__pydantic.networks__import_email_validator | passed | 10 | 10 | 0 | 0 |
 | pydantic__pydantic.types__conbytes | passed | 10 | 10 | 0 | 0 |
 | pydantic__pydantic.types__condecimal | passed | 10 | 10 | 0 | 0 |
@@ -446,14 +446,14 @@
 | requests__requests.utils__from_key_val_list | passed | 10 | 10 | 0 | 0 |
 | requests__requests.utils__guess_filename | passed | 10 | 10 | 0 | 0 |
 | requests__requests.utils__is_valid_cidr | passed | 10 | 10 | 0 | 0 |
-| requests__requests.utils__iter_slices | skipped | 1 | 0 | 0 | 1 |
+| requests__requests.utils__iter_slices | passed | 10 | 10 | 0 | 0 |
 | requests__requests.utils__parse_dict_header | passed | 10 | 10 | 0 | 0 |
 | requests__requests.utils__parse_header_links | passed | 10 | 10 | 0 | 0 |
 | requests__requests.utils__parse_list_header | passed | 10 | 10 | 0 | 0 |
 | requests__requests.utils__prepend_scheme_if_needed | passed | 10 | 10 | 0 | 0 |
 | requests__requests.utils__select_proxy | passed | 10 | 10 | 0 | 0 |
 | requests__requests.utils__set_environ | passed | 10 | 10 | 0 | 0 |
-| requests__requests.utils__to_key_val_list | skipped | 1 | 0 | 0 | 1 |
+| requests__requests.utils__to_key_val_list | passed | 10 | 10 | 0 | 0 |
 | requests__requests.utils__unquote_header_value | passed | 10 | 10 | 0 | 0 |
 | rich__rich.__init____inspect | passed | 10 | 10 | 0 | 0 |
 | rich__rich._inspect__is_object_one_of_types | passed | 10 | 10 | 0 | 0 |

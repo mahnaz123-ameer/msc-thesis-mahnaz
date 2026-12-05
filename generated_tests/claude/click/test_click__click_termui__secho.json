@@ -1,0 +1,21 @@
+{
+ "tool": "claude",
+ "tool_name": "Claude",
+ "source": "claude-code",
+ "model": "claude-opus-5-5 (Claude Code)",
+ "saved_at": "2026-12-06 05:01:58",
+ "test_functions": 16,
+ "syntax_ok": true,
+ "usage": null,
+ "raw_answer_chars": 2304,
+ "run": {
+  "ran_at": "2026-12-06 05:01:59",
+  "total": 16,
+  "passed": 15,
+  "failed": 1,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": "..............F.                                                         [100%]\n=================================== FAILURES ===================================\n________________________ test_invalid_color_name_raises ________________________\n\n    def test_invalid_color_name_raises():\n        f = io.StringIO()\n        with pytest.raises(TypeError):\n>           secho(\"x\", file=f, fg=\"not-a-color\")\n\n/var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpopsblu6x/test_click__click_termui__secho.py:96: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n/Users/mahnazameer/msc-thesis-mahnaz/research_projects/click/src/click/termui.py:809: in secho\n    message = style(message, **styles)\n              ^^^^^^^^^^^^^^^^^^^^^^^^\n/Users/mahnazameer/msc-thesis-mahnaz/research_projects/click/src/click/termui.py:741: in style\n    bits.append(f\"\\033[{_interpret_color(fg)}m\")\n                        ^^^^^^^^^^^^^^^^^^^^\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\ncolor = 'not-a-color', offset = 0\n\n    def _interpret_color(color: int | tuple[int, int, int] | str, offset: int = 0) -> str:\n        \"\"\"Interprets a color value and returns the corresponding ANSI code.\"\"\"\n        if isinstance(color, str) and color in _ansi_colors:\n            return str(_ansi_colors[color] + offset)\n    \n        # bool is an int subclass: without the exclusion, True and False would\n        # silently render as the palette indices 1 and 0.\n        elif isinstance(color, int) and not isinstance(color, bool):\n            if 0 <= color <= 255:\n                return f\"{38 + offset};5;{color:d}\"\n    \n        elif (\n            isinstance(color, (tuple, list))\n            and len(color) == 3\n            and all(\n                isinstance(c, int) and not isinstance(c, bool) and 0 <= c <= 255\n                for c in color\n            )\n        ):\n            r, g, b = color\n            return f\"{38 + offset};2;{r:d};{g:d};{b:d}\"\n    \n>       raise ValueError(_(\"Unknown color {colour!r}\").format(colour=color))\nE       ValueError: Unknown color 'not-a-color'\n\n/Users/mahnazameer/msc-thesis-mahnaz/research_projects/click/src/click/termui.py:638: ValueError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpopsblu6x/test_click__click_termui__secho.py::test_invalid_color_name_raises\n1 failed, 15 passed in 0.02s\n"
+ }
+}

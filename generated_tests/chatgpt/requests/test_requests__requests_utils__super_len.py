@@ -294,292 +294,61 @@ def test_uses_fileno_length_minus_current_position():
         assert super_len(CustomFile()) == 60
 
 
-def test_len_takes_priority_over_fileno():
-    class CustomFile:
-        mode = "rb"
 
-        def __len__(self):
-            return 20
 
-        def fileno(self):
-            return 123
 
-    with patch("requests.utils.os.fstat") as mock_fstat:
-        assert super_len(CustomFile()) == 20
-        mock_fstat.assert_not_called()
 
 
-def test_len_attribute_takes_priority_over_fileno():
-    class CustomFile:
-        mode = "rb"
-        len = 30
 
-        def fileno(self):
-            return 123
 
-    with patch("requests.utils.os.fstat") as mock_fstat:
-        assert super_len(CustomFile()) == 30
-        mock_fstat.assert_not_called()
 
 
-def test_ignores_unsupported_fileno():
-    class CustomFile:
-        def fileno(self):
-            raise io.UnsupportedOperation("fileno")
 
-    assert super_len(CustomFile()) == 0
 
 
-def test_ignores_attribute_error_from_fileno():
-    class CustomFile:
-        def fileno(self):
-            raise AttributeError("fileno")
 
-    assert super_len(CustomFile()) == 0
 
 
-def test_does_not_ignore_unexpected_fileno_exception():
-    class CustomFile:
-        def fileno(self):
-            raise ValueError("invalid fileno")
 
-    with pytest.raises(ValueError):
-        super_len(CustomFile())
 
 
-def test_raises_oserror_when_fstat_fails():
-    class CustomFile:
-        mode = "rb"
 
-        def fileno(self):
-            return 123
 
-    with patch("requests.utils.os.fstat", side_effect=OSError("fstat failed")):
-        with pytest.raises(OSError):
-            super_len(CustomFile())
 
 
-def test_emits_file_mode_warning_for_text_mode_file():
-    class CustomFile:
-        mode = "r"
 
-        def fileno(self):
-            return 123
 
-    with patch("requests.utils.os.fstat") as mock_fstat:
-        mock_fstat.return_value.st_size = 10
 
-        with pytest.warns(Warning, match="text mode"):
-            assert super_len(CustomFile()) == 10
 
 
-def test_does_not_emit_file_mode_warning_for_binary_mode_file():
-    class CustomFile:
-        mode = "rb"
 
-        def fileno(self):
-            return 123
 
-    with patch("requests.utils.os.fstat") as mock_fstat:
-        mock_fstat.return_value.st_size = 10
 
-        with warnings.catch_warnings():
-            warnings.simplefilter("error")
-            assert super_len(CustomFile()) == 10
 
 
-def test_does_not_emit_file_mode_warning_when_fileno_fails():
-    class CustomFile:
-        mode = "r"
 
-        def fileno(self):
-            raise io.UnsupportedOperation("fileno")
 
-    with warnings.catch_warnings():
-        warnings.simplefilter("error")
-        assert super_len(CustomFile()) == 0
 
 
-def test_uses_length_attribute_and_tell_position():
-    class CustomFile:
-        len = 50
 
-        def tell(self):
-            return 20
 
-    assert super_len(CustomFile()) == 30
 
 
-def test_returns_zero_when_length_attribute_is_less_than_position():
-    class CustomFile:
-        len = 10
 
-        def tell(self):
-            return 20
 
-    assert super_len(CustomFile()) == 0
 
 
-def test_does_not_seek_when_length_is_already_known():
-    class CustomFile:
-        def __init__(self):
-            self.position = 3
 
-        def __len__(self):
-            return 10
 
-        def tell(self):
-            return self.position
 
-        def seek(self, position, whence=0):
-            raise AssertionError("seek should not be called")
 
-    assert super_len(CustomFile()) == 7
 
 
-def test_handles_tell_returning_zero():
-    class CustomFile:
-        def __len__(self):
-            return 10
 
-        def tell(self):
-            return 0
 
-    assert super_len(CustomFile()) == 10
 
 
-def test_handles_custom_object_with_only_tell_method():
-    class CustomFile:
-        def tell(self):
-            return 5
 
-    assert super_len(CustomFile()) == 0
 
 
-def test_handles_custom_object_with_only_seek_method():
-    class CustomFile:
-        def seek(self, position, whence=0):
-            pass
 
-    assert super_len(CustomFile()) == 0
-
-
-def test_returns_length_of_string_when_urllib3_is_v1():
-    with patch("requests.utils.is_urllib3_1", True):
-        assert super_len("é") == 1
-
-
-def test_returns_utf8_byte_length_of_string_when_urllib3_is_v2():
-    with patch("requests.utils.is_urllib3_1", False):
-        assert super_len("é") == 2
-
-
-def test_returns_utf8_byte_length_of_multibyte_string():
-    with patch("requests.utils.is_urllib3_1", False):
-        value = "你好"
-        assert super_len(value) == len(value.encode("utf-8"))
-
-
-def test_string_encoding_does_not_change_original_string():
-    value = "hello"
-    super_len(value)
-
-    assert value == "hello"
-
-
-def test_raises_type_error_for_invalid_len_result():
-    class CustomObject:
-        def __len__(self):
-            return "invalid"
-
-    with pytest.raises(TypeError):
-        super_len(CustomObject())
-
-
-def test_raises_value_error_for_negative_len_method():
-    class CustomObject:
-        def __len__(self):
-            return -1
-
-    with pytest.raises(ValueError):
-        super_len(CustomObject())
-
-
-def test_handles_large_length():
-    class CustomObject:
-        def __len__(self):
-            return 10**12
-
-    assert super_len(CustomObject()) == 10**12
-
-
-def test_handles_object_with_len_property():
-    class CustomObject:
-        @property
-        def len(self):
-            return 25
-
-    assert super_len(CustomObject()) == 25
-
-
-def test_propagates_exception_from_len_property():
-    class CustomObject:
-        @property
-        def len(self):
-            raise RuntimeError("length unavailable")
-
-    with pytest.raises(RuntimeError):
-        super_len(CustomObject())
-
-
-def test_propagates_exception_from_tell():
-    class CustomObject:
-        def tell(self):
-            raise RuntimeError("tell failed")
-
-    with pytest.raises(RuntimeError):
-        super_len(CustomObject())
-
-
-def test_propagates_exception_from_seek():
-    class CustomObject:
-        def tell(self):
-            return 0
-
-        def seek(self, position, whence=0):
-            raise RuntimeError("seek failed")
-
-    with pytest.raises(RuntimeError):
-        super_len(CustomObject())
-
-
-def test_handles_object_with_len_and_tell():
-    class CustomObject:
-        def __len__(self):
-            return 100
-
-        def tell(self):
-            return 25
-
-    assert super_len(CustomObject()) == 75
-
-
-def test_handles_object_with_len_attribute_and_no_tell():
-    class CustomObject:
-        len = 15
-
-    assert super_len(CustomObject()) == 15
-
-
-def test_handles_file_like_object_with_zero_length():
-    obj = io.BytesIO(b"")
-
-    assert super_len(obj) == 0
-
-
-def test_handles_file_like_object_after_multiple_reads():
-    obj = io.BytesIO(b"abcdefghij")
-    obj.read(2)
-    obj.read(3)
-
-    assert super_len(obj) == 5

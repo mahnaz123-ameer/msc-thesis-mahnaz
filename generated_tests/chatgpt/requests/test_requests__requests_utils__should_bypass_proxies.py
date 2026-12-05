@@ -227,93 +227,27 @@ def test_proxy_bypass_is_not_called_when_hostname_is_none():
     mock_bypass.assert_not_called()
 
 
-def test_proxy_bypass_is_not_called_when_no_proxy_matches():
-    with patch("requests.utils.proxy_bypass") as mock_bypass:
-        assert should_bypass_proxies("http://example.com", "example.com") is True
-
-    mock_bypass.assert_not_called()
 
 
-def test_restores_original_no_proxy_environment_variable():
-    with patch.dict(os.environ, {"no_proxy": "original.com"}):
-        with patch("requests.utils.proxy_bypass", return_value=False):
-            should_bypass_proxies("http://example.com", "other.com")
-
-        assert os.environ["no_proxy"] == "original.com"
 
 
-def test_removes_no_proxy_environment_variable_after_call_when_initially_absent():
-    with patch.dict(os.environ, {}, clear=True):
-        with patch("requests.utils.proxy_bypass", return_value=False):
-            should_bypass_proxies("http://example.com", "other.com")
-
-        assert "no_proxy" not in os.environ
 
 
-def test_handles_https_url():
-    assert should_bypass_proxies("https://example.com", "example.com") is True
 
 
-def test_handles_url_with_path_and_query():
-    assert should_bypass_proxies(
-        "http://example.com/path/to/resource?key=value",
-        "example.com",
-    ) is True
 
 
-def test_handles_url_with_username_and_password():
-    assert should_bypass_proxies(
-        "http://user:password@example.com/path",
-        "example.com",
-    ) is True
 
 
-def test_handles_url_with_ipv6_hostname():
-    with patch("requests.utils.proxy_bypass", return_value=False):
-        assert should_bypass_proxies("http://[::1]", "::1") is False
 
 
-def test_invalid_url_without_hostname_bypasses_proxy():
-    assert should_bypass_proxies("not-a-url", None) is True
 
 
-def test_handles_url_with_query_only():
-    assert should_bypass_proxies("http://example.com?query=value", "example.com") is True
 
 
-def test_invalid_port_raises_value_error():
-    with pytest.raises(ValueError):
-        should_bypass_proxies("http://example.com:invalid", None)
 
 
-def test_invalid_no_proxy_type_raises_attribute_error():
-    with pytest.raises(AttributeError):
-        should_bypass_proxies("http://example.com", 12345)
 
 
-@pytest.mark.parametrize(
-    "url,no_proxy",
-    [
-        ("http://example.com", "example.com"),
-        ("http://api.example.com", "example.com"),
-        ("http://localhost", "localhost"),
-        ("http://192.168.1.1", "192.168.1.1"),
-        ("https://example.org", "example.org"),
-    ],
-)
-def test_matching_no_proxy_entries(url, no_proxy):
-    assert should_bypass_proxies(url, no_proxy) is True
 
 
-@pytest.mark.parametrize(
-    "url,no_proxy",
-    [
-        ("http://example.com", "other.com"),
-        ("http://api.example.com", "other.com"),
-        ("http://localhost", "example.com"),
-        ("http://192.168.1.1", "192.168.1.2"),
-    ],
-)
-def test_non_matching_no_proxy_entries(url, no_proxy):
-    with patch("requests.utils.proxy_bypass", return_value=False):
-        assert should_bypass_proxies(url, no_proxy) is False

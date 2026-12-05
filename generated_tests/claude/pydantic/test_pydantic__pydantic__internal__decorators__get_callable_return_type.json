@@ -1,0 +1,21 @@
+{
+ "tool": "claude",
+ "tool_name": "Claude",
+ "source": "claude-code",
+ "model": "claude-opus-5-5 (Claude Code)",
+ "saved_at": "2026-12-06 05:01:42",
+ "test_functions": 17,
+ "syntax_ok": true,
+ "usage": null,
+ "raw_answer_chars": 3108,
+ "run": {
+  "ran_at": "2026-12-06 05:01:42",
+  "total": 17,
+  "passed": 16,
+  "failed": 1,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": "............F....                                                        [100%]\n=================================== FAILURES ===================================\n______________________ test_staticmethod_and_classmethod _______________________\n\n    def test_staticmethod_and_classmethod():\n        class A:\n            @staticmethod\n            def s() -> int:\n                return 1\n    \n            @classmethod\n            def c(cls) -> str:\n                return ''\n    \n>       assert get_callable_return_type(A.__dict__['s']) is int\nE       assert PydanticUndefined is int\nE        +  where PydanticUndefined = get_callable_return_type(<staticmethod(<function test_staticmethod_and_classmethod.<locals>.A.s at 0x104ffec40>)>)\n\n/var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpb3uwkfgm/test_pydantic__pydantic__internal__decorators__get_callable_return_type.py:109: AssertionError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpb3uwkfgm/test_pydantic__pydantic__internal__decorators__get_callable_return_type.py::test_staticmethod_and_classmethod\n1 failed, 16 passed in 0.03s\n"
+ }
+}

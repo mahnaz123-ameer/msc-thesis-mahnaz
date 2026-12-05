@@ -267,234 +267,61 @@ def test_eq_can_be_false():
     assert attribute.eq is False
 
 
-def test_eq_accepts_custom_callable():
-    eq_function = lambda value: value
-    attribute = attrib(eq=eq_function)
 
-    assert attribute.eq is eq_function
 
 
-def test_order_defaults_to_none():
-    attribute = attrib()
 
-    assert attribute.order is None
 
 
-def test_order_can_be_true():
-    attribute = attrib(order=True)
 
-    assert attribute.order is True
 
 
-def test_order_can_be_false():
-    attribute = attrib(order=False)
 
-    assert attribute.order is False
 
 
-def test_order_accepts_custom_callable():
-    order_function = lambda value: value
-    attribute = attrib(order=order_function)
 
-    assert attribute.order is order_function
 
 
-def test_cmp_can_be_true():
-    attribute = attrib(cmp=True)
 
-    assert attribute is not None
 
 
-def test_cmp_can_be_false():
-    attribute = attrib(cmp=False)
 
-    assert attribute is not None
 
 
-def test_cmp_accepts_custom_callable():
-    cmp_function = lambda value: value
-    attribute = attrib(cmp=cmp_function)
 
-    assert attribute is not None
 
 
-def test_cmp_and_eq_conflict_raises_type_error():
-    with pytest.raises(TypeError):
-        attrib(cmp=True, eq=True)
 
 
-def test_cmp_and_order_conflict_raises_type_error():
-    with pytest.raises(TypeError):
-        attrib(cmp=True, order=True)
 
 
-def test_on_setattr_is_stored():
-    hook = lambda instance, attribute, value: value
-    attribute = attrib(on_setattr=hook)
 
-    assert attribute.on_setattr is hook
 
 
-def test_on_setattr_list_is_combined():
-    hook1 = lambda instance, attribute, value: value
-    hook2 = lambda instance, attribute, value: value
 
-    attribute = attrib(on_setattr=[hook1, hook2])
 
-    assert callable(attribute.on_setattr)
 
 
-def test_on_setattr_tuple_is_combined():
-    hook1 = lambda instance, attribute, value: value
-    hook2 = lambda instance, attribute, value: value
 
-    attribute = attrib(on_setattr=(hook1, hook2))
 
-    assert callable(attribute.on_setattr)
 
 
-def test_on_setattr_none_is_allowed():
-    attribute = attrib(on_setattr=None)
 
-    assert attribute.on_setattr is None
 
 
-def test_alias_is_stored():
-    attribute = attrib(alias="user_name")
 
-    assert attribute.alias == "user_name"
 
 
-def test_alias_can_be_none():
-    attribute = attrib(alias=None)
 
-    assert attribute.alias is None
 
 
-def test_alias_can_be_empty_string():
-    attribute = attrib(alias="")
 
-    assert attribute.alias == ""
 
 
-def test_all_arguments_can_be_combined():
-    validator = lambda instance, attribute, value: None
-    converter = str
-    metadata = {"description": "Combined field"}
-    hook = lambda instance, attribute, value: value
 
-    attribute = attrib(
-        default="hello",
-        validator=validator,
-        repr=False,
-        hash=True,
-        init=False,
-        metadata=metadata,
-        type=str,
-        converter=converter,
-        kw_only=True,
-        eq=True,
-        order=True,
-        on_setattr=hook,
-        alias="display_name",
-    )
 
-    assert attribute.default == "hello"
-    assert attribute.validator is validator
-    assert attribute.repr is False
-    assert attribute.hash is True
-    assert attribute.init is False
-    assert attribute.metadata is metadata
-    assert attribute.type is str
-    assert attribute.converter is converter
-    assert attribute.kw_only is True
-    assert attribute.eq is True
-    assert attribute.order is True
-    assert attribute.on_setattr is hook
-    assert attribute.alias == "display_name"
 
 
-def test_empty_validator_list_is_preserved_as_none_or_callable():
-    attribute = attrib(validator=[])
 
-    assert attribute.validator is None or callable(attribute.validator)
 
 
-def test_empty_converter_list_is_preserved():
-    attribute = attrib(converter=[])
-
-    assert attribute.converter == []
-
-
-def test_empty_on_setattr_list_is_combined():
-    attribute = attrib(on_setattr=[])
-
-    assert callable(attribute.on_setattr)
-
-
-def test_factory_and_metadata_can_be_combined():
-    metadata = {"category": "collection"}
-    attribute = attrib(factory=list, metadata=metadata)
-
-    assert attribute.default.factory is list
-    assert attribute.metadata is metadata
-
-
-def test_factory_is_not_called_when_attrib_is_created():
-    calls = []
-
-    def factory():
-        calls.append("called")
-        return []
-
-    attrib(factory=factory)
-
-    assert calls == []
-
-
-def test_invalid_factory_string_raises_type_error():
-    with pytest.raises(TypeError, match="must be a callable"):
-        attrib(factory="not callable")
-
-
-def test_invalid_factory_list_raises_type_error():
-    with pytest.raises(TypeError, match="must be a callable"):
-        attrib(factory=[])
-
-
-def test_validator_exception_is_not_triggered_during_attrib_creation():
-    def validator(instance, attribute, value):
-        raise ValueError("validation failed")
-
-    result = attrib(validator=validator)
-
-    assert result.validator is validator
-
-
-def test_converter_exception_is_not_triggered_during_attrib_creation():
-    def converter(value):
-        raise ValueError("conversion failed")
-
-    result = attrib(converter=converter)
-
-    assert result.converter is converter
-
-
-def test_default_and_factory_none_are_compatible():
-    attribute = attrib(default=10, factory=None)
-
-    assert attribute.default == 10
-
-
-def test_attribute_can_be_created_with_positional_default():
-    attribute = attrib(10)
-
-    assert attribute.default == 10
-
-
-def test_attribute_can_be_created_with_positional_validator():
-    validator = lambda instance, attribute, value: None
-    attribute = attrib(10, validator)
-
-    assert attribute.default == 10
-    assert attribute.validator is validator

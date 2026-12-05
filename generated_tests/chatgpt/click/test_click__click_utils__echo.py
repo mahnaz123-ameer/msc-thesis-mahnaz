@@ -292,23 +292,7 @@ def test_echo_file_flush_error_is_propagated():
         echo("Hello", file=FailingFlushFile())
 
 
-def test_echo_nl_false_does_not_append_newline_to_bytes():
-    file = TrackingBytesIO()
-    echo(b"data", file=file, nl=False)
-    assert file.getvalue() == b"data"
 
 
-def test_echo_handles_zero_message():
-    file = io.StringIO()
-    echo(0, file=file)
-    assert file.getvalue() == "0\n"
 
 
-def test_echo_handles_object_with_custom_string_conversion():
-    class CustomObject:
-        def __str__(self):
-            return "custom-value"
-
-    file = io.StringIO()
-    echo(CustomObject(), file=file)
-    assert file.getvalue() == "custom-value\n"

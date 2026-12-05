@@ -1,0 +1,21 @@
+{
+ "tool": "claude",
+ "tool_name": "Claude",
+ "source": "claude-code",
+ "model": "claude-opus-5-5 (Claude Code)",
+ "saved_at": "2026-12-06 05:01:19",
+ "test_functions": 13,
+ "syntax_ok": true,
+ "usage": null,
+ "raw_answer_chars": 1926,
+ "run": {
+  "ran_at": "2026-12-06 05:01:20",
+  "total": 16,
+  "passed": 14,
+  "failed": 2,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": "...F..........F.                                                         [100%]\n=================================== FAILURES ===================================\n____________________ test_uploadfile_sequences_true[Tuple] _____________________\n\nann = typing.Tuple[fastapi.datastructures.UploadFile, ...]\n\n    @pytest.mark.parametrize(\"ann\", [List[UploadFile], list[UploadFile], Set[UploadFile], Tuple[UploadFile, ...]])\n    def test_uploadfile_sequences_true(ann):\n>       assert is_uploadfile_sequence_annotation(ann) is True\nE       assert False is True\nE        +  where False = is_uploadfile_sequence_annotation(typing.Tuple[fastapi.datastructures.UploadFile, ...])\n\n/var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpy0uhqmpy/test_fastapi__fastapi__compat_shared__is_uploadfile_sequence_annotation.py:11: AssertionError\n_____________________________ test_annotated_list ______________________________\n\n    def test_annotated_list():\n>       assert is_uploadfile_sequence_annotation(Annotated[List[UploadFile], \"m\"]) is True\nE       AssertionError: assert False is True\nE        +  where False = is_uploadfile_sequence_annotation(typing.Annotated[typing.List[fastapi.datastructures.UploadFile], 'm'])\n\n/var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpy0uhqmpy/test_fastapi__fastapi__compat_shared__is_uploadfile_sequence_annotation.py:60: AssertionError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpy0uhqmpy/test_fastapi__fastapi__compat_shared__is_uploadfile_sequence_annotation.py::test_uploadfile_sequences_true[Tuple]\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpy0uhqmpy/test_fastapi__fastapi__compat_shared__is_uploadfile_sequence_annotation.py::test_annotated_list\n2 failed, 14 passed in 0.11s\n"
+ }
+}

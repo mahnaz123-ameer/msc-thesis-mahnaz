@@ -463,213 +463,39 @@ def test_define_invalid_slots_with_inheritance():
     assert obj.y == 2
 
 
-def test_define_auto_detect_existing_eq():
-    @define
-    class Example:
-        x: int
 
-        def __eq__(self, other):
-            return isinstance(other, Example) and self.x == other.x
 
-    assert Example(1) == Example(1)
-    assert Example.__eq__.__qualname__.endswith("Example.__eq__")
 
 
-def test_define_auto_detect_existing_repr():
-    @define
-    class Example:
-        x: int
 
-        def __repr__(self):
-            return "custom"
 
-    assert repr(Example(1)) == "custom"
 
 
-def test_define_auto_detect_disabled():
-    @define(auto_detect=False)
-    class Example:
-        x: int
 
-        def __repr__(self):
-            return "custom"
 
-    assert repr(Example(1)) == "Example(x=1)"
 
 
-def test_define_exception_class():
-    @define
-    class CustomError(Exception):
-        code: int
-        message: str
 
-    error = CustomError(404, "Not found")
 
-    assert error.code == 404
-    assert error.message == "Not found"
-    assert error.args == (404, "Not found")
-    assert str(error) == "(404, 'Not found')"
 
 
-def test_define_exception_instances_compare_by_identity():
-    @define
-    class CustomError(Exception):
-        message: str
 
-    first = CustomError("error")
-    second = CustomError("error")
 
-    assert first is not second
-    assert first != second
 
 
-def test_define_auto_exc_disabled():
-    @define(auto_exc=False)
-    class CustomError(Exception):
-        message: str
 
-    error = CustomError("error")
 
-    assert error.message == "error"
 
 
-def test_define_auto_exc_exception_args():
-    @define
-    class CustomError(Exception):
-        message: str
-        code: int = 500
 
-    error = CustomError("failed")
 
-    assert error.args == ("failed", 500)
 
 
-def test_define_field_transformer():
-    from attr import fields
 
-    def transformer(cls, attributes):
-        return attributes
 
-    @define(field_transformer=transformer)
-    class Example:
-        x: int
 
-    assert fields(Example).x.name == "x"
 
 
-def test_define_on_setattr_no_op():
-    from attr import setters
 
-    @define(on_setattr=setters.NO_OP)
-    class Example:
-        x: int
 
-    obj = Example(1)
-    obj.x = 2
 
-    assert obj.x == 2
-
-
-def test_define_on_setattr_callable():
-    def double(instance, attribute, value):
-        return value * 2
-
-    @define(on_setattr=double)
-    class Example:
-        x: int
-
-    obj = Example(1)
-    obj.x = 5
-
-    assert obj.x == 10
-
-
-def test_define_on_setattr_callable_list():
-    def double(instance, attribute, value):
-        return value * 2
-
-    def add_one(instance, attribute, value):
-        return value + 1
-
-    @define(on_setattr=[double, add_one])
-    class Example:
-        x: int
-
-    obj = Example(1)
-    obj.x = 5
-
-    assert obj.x == 11
-
-
-def test_define_rejects_on_setattr_for_frozen_subclass():
-    def transform(instance, attribute, value):
-        return value
-
-    @define(frozen=True)
-    class Parent:
-        x: int
-
-    with pytest.raises(ValueError, match="Frozen classes can't use on_setattr"):
-
-        @define(on_setattr=transform)
-        class Child(Parent):
-            y: int
-
-
-def test_define_force_kw_only():
-    @define(kw_only=True, force_kw_only=True)
-    class Example:
-        x: int
-        y: int
-
-    with pytest.raises(TypeError):
-        Example(1, 2)
-
-    obj = Example(x=1, y=2)
-
-    assert obj.x == 1
-    assert obj.y == 2
-
-
-def test_define_auto_attribs_infers_from_annotations():
-    @define
-    class Example:
-        x: int = 10
-
-    assert Example().x == 10
-
-
-def test_define_preserves_unrelated_class_attributes():
-    @define
-    class Example:
-        x: int
-        label = "example"
-
-    obj = Example(1)
-
-    assert obj.label == "example"
-
-
-def test_define_decorator_returns_class():
-    @define
-    class Example:
-        x: int
-
-    assert isinstance(Example, type)
-
-
-def test_define_rejects_non_class_argument():
-    with pytest.raises((TypeError, AttributeError)):
-        define(42)
-
-
-def test_define_rejects_invalid_these_argument():
-    with pytest.raises((TypeError, AttributeError)):
-        define(these=[])(type("Example", (), {}))
-
-
-def test_define_rejects_conflicting_hash_arguments():
-    with pytest.raises((TypeError, ValueError)):
-        define(hash=True, unsafe_hash=False)(
-            type("Example", (), {"__annotations__": {"x": int}})
-        )

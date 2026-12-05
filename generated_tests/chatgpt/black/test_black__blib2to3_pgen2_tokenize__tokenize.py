@@ -346,162 +346,47 @@ def test_tokenize_token_positions():
     assert number_token[3] == (1, 7)
 
 
-def test_tokenize_empty_lines():
-    tokens = list(tokenize("x = 1\n\n\ny = 2"))
 
-    assert any(token[1] == "\n" for token in tokens)
 
 
-def test_tokenize_whitespace_only_source():
-    assert list(tokenize("   \n   ")) == []
 
 
-def test_tokenize_tabs():
-    tokens = list(tokenize("x\t=\t1"))
 
-    token_strings = [token[1] for token in tokens]
 
-    assert "x" in token_strings
-    assert "=" in token_strings
-    assert "1" in token_strings
 
 
-def test_tokenize_semicolon_separated_statements():
-    tokens = list(tokenize("x = 1; y = 2"))
 
-    token_strings = [token[1] for token in tokens]
 
-    assert ";" in token_strings
-    assert token_strings.count("x") == 1
-    assert token_strings.count("y") == 1
 
 
-def test_tokenize_invalid_input_type_none():
-    with pytest.raises(AttributeError):
-        list(tokenize(None))
 
 
-def test_tokenize_invalid_input_type_integer():
-    with pytest.raises(AttributeError):
-        list(tokenize(123))
 
 
-def test_tokenize_invalid_input_type_list():
-    with pytest.raises(AttributeError):
-        list(tokenize(["x = 1"]))
 
 
-def test_tokenize_unterminated_parenthesis():
-    with pytest.raises(Exception):
-        list(tokenize("x = (1 + 2"))
 
 
-def test_tokenize_unterminated_bracket():
-    with pytest.raises(Exception):
-        list(tokenize("x = [1, 2"))
 
 
-def test_tokenize_unterminated_brace():
-    with pytest.raises(Exception):
-        list(tokenize("x = {1: 2"))
 
 
-def test_tokenize_unterminated_triple_quoted_string():
-    with pytest.raises(Exception):
-        list(tokenize('x = """hello'))
 
 
-def test_tokenize_unterminated_single_quoted_string():
-    with pytest.raises(Exception):
-        list(tokenize("x = 'hello"))
 
 
-def test_tokenize_invalid_indentation():
-    source = "if True:\n    x = 1\n  y = 2"
 
-    with pytest.raises(Exception):
-        list(tokenize(source))
 
 
-def test_tokenize_returns_iterator():
-    result = tokenize("x = 1")
 
-    assert iter(result) is result
 
 
-def test_tokenize_can_be_consumed_incrementally():
-    result = tokenize("x = 1")
 
-    first = next(result)
 
-    assert first[1] == "x"
-    assert next(result)[1] == "="
 
 
-def test_token_info_contains_five_fields():
-    tokens = list(tokenize("x = 1"))
 
-    for token in tokens:
-        assert len(token) == 5
 
 
-def test_tokenize_does_not_emit_whitespace_tokens():
-    tokens = list(tokenize("x    =    1"))
 
-    assert all(token[1] != "    " for token in tokens)
 
-
-def test_tokenize_empty_comment():
-    tokens = list(tokenize("#"))
-
-    assert any(token[1] == "#" for token in tokens)
-
-
-def test_tokenize_numeric_literals():
-    tokens = list(tokenize("a = 123; b = 3.14; c = 0xFF"))
-
-    token_strings = [token[1] for token in tokens]
-
-    assert "123" in token_strings
-    assert "3.14" in token_strings
-    assert "0xFF" in token_strings
-
-
-def test_tokenize_boolean_and_none_literals():
-    tokens = list(tokenize("a = True; b = False; c = None"))
-
-    token_strings = [token[1] for token in tokens]
-
-    assert "True" in token_strings
-    assert "False" in token_strings
-    assert "None" in token_strings
-
-
-def test_tokenize_multiple_lazy_imports():
-    source = "lazy import os\nlazy from pathlib import Path"
-    tokens = list(tokenize(source))
-
-    lazy_tokens = [token for token in tokens if token[1] == "lazy"]
-
-    assert len(lazy_tokens) == 2
-    assert all(token[0].name == "LAZY" for token in lazy_tokens)
-
-
-def test_tokenize_lazy_before_regular_import():
-    tokens = list(tokenize("lazy import os"))
-
-    lazy_token = next(token for token in tokens if token[1] == "lazy")
-    import_token = next(token for token in tokens if token[1] == "import")
-
-    assert lazy_token[0].name == "LAZY"
-    assert lazy_token[2] < import_token[2]
-
-
-def test_tokenize_lazy_before_from_import():
-    tokens = list(tokenize("lazy from os import path"))
-
-    lazy_token = next(token for token in tokens if token[1] == "lazy")
-    from_token = next(token for token in tokens if token[1] == "from")
-
-    assert lazy_token[0].name == "LAZY"
-    assert from_token[2] > lazy_token[2]

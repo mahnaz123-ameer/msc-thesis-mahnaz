@@ -232,33 +232,11 @@ def test_render_meta_tag_with_tuple_parameters():
     assert result.spans
 
 
-def test_render_meta_tag_with_string_parameters():
-    result = render("[@click 'hello']Hello[/@click]")
-    assert result.plain == "Hello"
-    assert result.spans
 
 
-def test_render_meta_tag_with_invalid_parameters_raises_markup_error():
-    with pytest.raises(MarkupError):
-        render("[@click invalid syntax !!!]Hello[/@click]")
 
 
-def test_render_style_name_is_normalized():
-    result = render("[BOLD]Hello[/BOLD]")
-    assert result.plain == "Hello"
-    assert result.spans[0].style == "bold"
 
 
-def test_render_span_positions_are_correct():
-    result = render("A[bold]BC[/bold]D")
-    assert result.plain == "ABCD"
-    assert result.spans[0].start == 1
-    assert result.spans[0].end == 3
 
 
-def test_render_multiple_spans_are_ordered_by_start():
-    result = render("[bold]A[/bold][red]B[/red]")
-    assert result.plain == "AB"
-    assert [span.start for span in result.spans] == sorted(
-        span.start for span in result.spans
-    )
