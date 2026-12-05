@@ -1,6 +1,6 @@
 """
-Stage 1 batch run: ask ChatGPT, Claude and/or Gemini (through their APIs) to write tests
-for every function in stage1/dataset.json, save them, and run them with pytest.
+Stage 1 batch run: ask ChatGPT, Claude, Gemini and/or OpenCode to write tests for
+every function in stage1/dataset.json, save them, and run them with pytest.
 
 Safe to stop (Ctrl+C) and start again: functions that already have tests for a
 tool are skipped, so it continues where it left off.
@@ -10,9 +10,12 @@ Usage (from the backend folder, with your keys in backend/.env):
     python3 stage1_generate_all.py --tool claude
     python3 stage1_generate_all.py --tool chatgpt
     python3 stage1_generate_all.py --tool gemini
+    python3 stage1_generate_all.py --tool opencode
     python3 stage1_generate_all.py --tool all --workers 4
     python3 stage1_generate_all.py --tool claude --limit 5        # try 5 first
     python3 stage1_generate_all.py --tool claude --redo-broken    # retry files that could not run
+
+OpenCode needs no key: it uses the local `opencode` CLI and OPENCODE_MODEL.
 """
 
 import argparse
@@ -49,7 +52,8 @@ def process(tool, item):
     start = time.time()
     try:
         answer, model, usage = stage1.generate_with_api(tool, stage1.build_prompt(item))
-        stage1.save_test(tool, item, answer, source="api", model=model, usage=usage)
+        source = "cli" if stage1.TOOLS[tool].get("cli") else "api"
+        stage1.save_test(tool, item, answer, source=source, model=model, usage=usage)
         run = stage1.run_tests(tool, item)
         entry = {"tool": tool, "id": item["id"], "ok": True, "model": model, "usage": usage,
                  "tests": run["total"], "passed": run["passed"], "could_run": run["could_run"],
@@ -66,8 +70,8 @@ def process(tool, item):
 
 def main_cli():
     ap = argparse.ArgumentParser(description="Generate Stage 1 tests through the AI APIs")
-    ap.add_argument("--tool", choices=["chatgpt", "claude", "gemini", "all"], required=True,
-                    help="one tool, or 'all' for every tool that has an API key")
+    ap.add_argument("--tool", choices=[*stage1.TOOLS, "all"], required=True,
+                    help="one tool, or 'all' for every tool that is available")
     ap.add_argument("--workers", type=int, default=3, help="requests at the same time (default 3)")
     ap.add_argument("--limit", type=int, default=None, help="only do this many functions (to try it out)")
     ap.add_argument("--redo-broken", action="store_true", help="redo tests that could not run")
@@ -78,14 +82,19 @@ def main_cli():
         tools = [t for t in stage1.TOOLS if info[t]["auto"]]
         missing = [info[t]["name"] for t in stage1.TOOLS if not info[t]["auto"]]
         if missing:
-            print("Skipping (no API key in backend/.env): " + ", ".join(missing))
+            print("Skipping (not available): " + ", ".join(missing))
         if not tools:
-            sys.exit("No API keys found. Add them to backend/.env (see backend/.env.example).")
+            sys.exit("No tools available. Add API keys to backend/.env "
+                     "(see backend/.env.example), or install the `opencode` CLI.")
     else:
         tools = [args.tool]
     for t in tools:
         if not info[t]["auto"]:
-            sys.exit(f"{info[t]['name']}: no API key. Add {info[t]['key_env']}=... to backend/.env")
+            if info[t]["key_env"]:
+                sys.exit(f"{info[t]['name']}: no API key. "
+                         f"Add {info[t]['key_env']}=... to backend/.env")
+            sys.exit(f"{info[t]['name']}: command not found. "
+                     f"Install it and make sure it is on PATH.")
 
     items = stage1.load_dataset()["functions"]
     jobs = [(t, it) for it in items for t in tools if needs_work(t, it, args.redo_broken)]

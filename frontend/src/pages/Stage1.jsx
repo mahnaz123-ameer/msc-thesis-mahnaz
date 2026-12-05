@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useMemo } from 'react'
 import { stage1Overview, stage1Item, stage1Save, stage1Run, stage1Generate, stage1Delete, stage1ExportUrl } from '../api'
 
-const TOOL_ORDER = ['chatgpt', 'claude', 'gemini']
+const TOOL_ORDER = ['chatgpt', 'claude', 'gemini', 'opencode']
 const LEVEL_STYLE = { simple: 'badge-green', moderate: 'badge-yellow', complex: 'badge-red' }
 
 // Colour of a tool's status for one function
@@ -73,7 +73,8 @@ function ToolPanel({ item, tool, info, saved, onChange }) {
             {info.auto && (
               <button disabled={!!busy} className="btn-secondary"
                 onClick={() => act('gen', () => stage1Generate(item.id, tool))}>
-                {busy === 'gen' ? `Asking ${info.name}…` : `Generate with ${info.name} API`}
+                {busy === 'gen' ? `Asking ${info.name}…`
+                  : info.key_env ? `Generate with ${info.name} API` : `Generate with ${info.name}`}
               </button>
             )}
             {saved && <button className="btn-secondary" onClick={() => setEdit(false)}>Cancel</button>}
@@ -84,7 +85,8 @@ function ToolPanel({ item, tool, info, saved, onChange }) {
           <div className="flex flex-wrap items-center gap-2 text-xs text-slate-400">
             <span>Saved {saved.saved_at}</span>
             <span>·</span>
-            <span>{saved.source === 'api' ? `generated via API (${saved.model})` : 'pasted by hand'}</span>
+            <span>{saved.source === 'api' ? `generated via API (${saved.model})`
+              : saved.source === 'cli' ? `generated via CLI (${saved.model})` : 'pasted by hand'}</span>
             <span>·</span>
             <span>{saved.test_functions ?? '?'} test functions</span>
             <div className="ml-auto flex gap-2">
@@ -162,7 +164,7 @@ export default function Stage1() {
         <div>
           <h2 className="text-lg font-semibold text-white">Stage 1 · AI Test Generation</h2>
           <p className="text-xs text-slate-400 mt-0.5">
-            The same prompt goes to ChatGPT, Claude and Gemini for every function. Their test files are saved and run here.
+            The same prompt goes to ChatGPT, Claude, Gemini and OpenCode for every function. Their test files are saved and run here.
           </p>
         </div>
         <div className="flex gap-2">
@@ -175,13 +177,13 @@ export default function Stage1() {
       <div className="card">
         <ol className="text-sm text-slate-400 space-y-1.5 list-decimal ml-5">
           <li>Pick a function from the list and click <span className="text-slate-200 font-medium">Copy prompt</span>.</li>
-          <li>Paste it into ChatGPT, Claude and Gemini — a new chat each time.</li>
+          <li>Paste it into ChatGPT, Claude, Gemini and OpenCode — a new chat each time.</li>
           <li>Paste each answer into that tool's tab and click <span className="text-slate-200 font-medium">Save & run tests</span>.</li>
         </ol>
       </div>
 
       {/* Progress */}
-      <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
+      <div className="grid grid-cols-2 md:grid-cols-5 gap-3">
         <div className="card">
           <div className="text-xs text-slate-500">Functions in dataset</div>
           <div className="text-2xl font-bold text-white">{fns.length}</div>
