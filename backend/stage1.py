@@ -326,6 +326,11 @@ def run_tests(tool: str, item: Dict[str, Any]) -> Dict[str, Any]:
     with tempfile.TemporaryDirectory() as tmp:
         tmp = Path(tmp)
         (tmp / "pytest.ini").write_text("[pytest]\n")       # ignore the libraries' own pytest settings
+        # Keep pytest's target under its temporary root. Passing the workspace
+        # path directly can make pytest walk parent directories (including
+        # /Users) while determining the test root on macOS.
+        test_copy = tmp / code_path.name
+        shutil.copy2(code_path, test_copy)
         stubs = tmp / "stubs"
         stubs.mkdir()
         for mod_name, attrs in project_meta.get("stub_modules", {}).items():
@@ -337,7 +342,7 @@ def run_tests(tool: str, item: Dict[str, Any]) -> Dict[str, Any]:
         report = tmp / "report.xml"
         try:
             proc = subprocess.run(
-                [core.LIBRARY_PYTHON, "-m", "pytest", str(code_path), "-q", "-p", "no:cacheprovider",
+                [core.LIBRARY_PYTHON, "-m", "pytest", str(test_copy), "-q", "-p", "no:cacheprovider",
                  "-c", str(tmp / "pytest.ini"), "--rootdir", str(tmp), "--timeout", "20",
                  f"--junitxml={report}", "-o", "junit_family=xunit2"],
                 cwd=tmp, env=env, capture_output=True, text=True, timeout=180)
