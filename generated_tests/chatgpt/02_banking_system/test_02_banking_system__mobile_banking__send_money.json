@@ -1,0 +1,21 @@
+{
+ "tool": "chatgpt",
+ "tool_name": "ChatGPT",
+ "source": "pasted",
+ "model": null,
+ "saved_at": "2026-12-05 23:52:37",
+ "test_functions": 25,
+ "syntax_ok": true,
+ "usage": null,
+ "raw_answer_chars": 6355,
+ "run": {
+  "ran_at": "2026-12-05 23:52:38",
+  "total": 31,
+  "passed": 28,
+  "failed": 3,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": "..............FF....F..........                                          [100%]\n=================================== FAILURES ===================================\n______________ test_send_money_insufficient_balance_including_fee ______________\n\n    def test_send_money_insufficient_balance_including_fee():\n        wallets = create_wallets()\n        wallets[101][\"balance\"] = 1005\n    \n        result = send_money(wallets, 101, 102, 1000)\n    \n>       assert result == (\n            False,\n            \"Insufficient balance including fee\",\n        )\nE       AssertionError: assert (True, 'Sent 1000. Fee: 5') == (False, 'Insu...ncluding fee')\nE         \nE         At index 0 diff: True != False\nE         Use -v to get more diff\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/chatgpt/02_banking_system/test_02_banking_system__mobile_banking__send_money.py:129: AssertionError\n__________________ test_send_money_with_exact_total_deduction __________________\n\n    def test_send_money_with_exact_total_deduction():\n        wallets = create_wallets()\n        amount = 1000\n>       fee = calculate_send_money_fee(amount)\n              ^^^^^^^^^^^^^^^^^^^^^^^^\nE       NameError: name 'calculate_send_money_fee' is not defined\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/chatgpt/02_banking_system/test_02_banking_system__mobile_banking__send_money.py:140: NameError\n_____________________ test_send_money_between_same_wallet ______________________\n\n    def test_send_money_between_same_wallet():\n        wallets = create_wallets()\n        initial_balance = wallets[101][\"balance\"]\n    \n        result = send_money(wallets, 101, 101, 1000)\n    \n        assert result[0] is True\n        assert result[1].startswith(\"Sent 1000. Fee: \")\n>       assert wallets[101][\"balance\"] == initial_balance - calculate_send_money_fee(1000)\n                                                            ^^^^^^^^^^^^^^^^^^^^^^^^\nE       NameError: name 'calculate_send_money_fee' is not defined\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/chatgpt/02_banking_system/test_02_banking_system__mobile_banking__send_money.py:199: NameError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmp9c2ieqj0::test_send_money_insufficient_balance_including_fee\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmp9c2ieqj0::test_send_money_with_exact_total_deduction\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmp9c2ieqj0::test_send_money_between_same_wallet\n3 failed, 28 passed in 0.03s\n"
+ }
+}

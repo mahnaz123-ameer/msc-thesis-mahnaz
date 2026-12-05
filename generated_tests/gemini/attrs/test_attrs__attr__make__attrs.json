@@ -1,0 +1,21 @@
+{
+ "tool": "gemini",
+ "tool_name": "Gemini",
+ "source": "pasted",
+ "model": null,
+ "saved_at": "2026-12-06 00:14:29",
+ "test_functions": 8,
+ "syntax_ok": true,
+ "usage": null,
+ "raw_answer_chars": 2272,
+ "run": {
+  "ran_at": "2026-12-06 00:14:29",
+  "total": 8,
+  "passed": 7,
+  "failed": 1,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": "..F.....                                                                 [100%]\n=================================== FAILURES ===================================\n_________________ test_attrs_frozen_and_unsafe_hash_precedence _________________\n\n    def test_attrs_frozen_and_unsafe_hash_precedence():\n        @attrs(frozen=True, unsafe_hash=True)\n        class Token:\n            value = attrib()\n    \n        t1 = Token(\"abc\")\n        t2 = Token(\"abc\")\n    \n        assert t1 == t2\n        assert hash(t1) == hash(t2)\n    \n        with pytest.raises(FrozenAttributeError):\n>           t1.value = \"xyz\"  # type: ignore[misc]\n            ^^^^^^^^\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/attrs/test_attrs__attr__make__attrs.py:56: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\nself = Token(value='abc'), name = 'value', value = 'xyz'\n\n    def _frozen_setattrs(self, name, value):\n        \"\"\"\n        Attached to frozen classes as __setattr__.\n        \"\"\"\n        if isinstance(self, BaseException) and name in (\n            \"__cause__\",\n            \"__context__\",\n            \"__traceback__\",\n            \"__suppress_context__\",\n            \"__notes__\",\n        ):\n            BaseException.__setattr__(self, name, value)\n            return\n    \n>       raise FrozenInstanceError\nE       attr.exceptions.FrozenInstanceError: can't set attribute\n\n/Users/mahnazameer/msc-thesis-mahnaz/research_projects/attrs/src/attr/_make.py:575: FrozenInstanceError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmp6vrs1_66::test_attrs_frozen_and_unsafe_hash_precedence\n1 failed, 7 passed in 0.03s\n"
+ }
+}

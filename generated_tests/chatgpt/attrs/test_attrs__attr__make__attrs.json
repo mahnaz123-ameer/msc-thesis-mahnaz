@@ -1,0 +1,21 @@
+{
+ "tool": "chatgpt",
+ "tool_name": "ChatGPT",
+ "source": "pasted",
+ "model": null,
+ "saved_at": "2026-12-06 00:09:21",
+ "test_functions": 53,
+ "syntax_ok": true,
+ "usage": null,
+ "raw_answer_chars": 12581,
+ "run": {
+  "ran_at": "2026-12-06 00:09:21",
+  "total": 53,
+  "passed": 51,
+  "failed": 2,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": "...........................................F.....F...                    [100%]\n=================================== FAILURES ===================================\n____________________ test_getstate_setstate_can_be_enabled _____________________\n\n    def test_getstate_setstate_can_be_enabled():\n        import pickle\n        import attr\n    \n        @attrs(slots=True, getstate_setstate=True)\n        class Person:\n            name = attr.ib()\n    \n        person = Person(\"Alice\")\n>       restored = pickle.loads(pickle.dumps(person))\n                                ^^^^^^^^^^^^^^^^^^^^\nE       _pickle.PicklingError: Can't pickle local object <class 'test_attrs__attr__make__attrs.test_getstate_setstate_can_be_enabled.<locals>.Person'>\nE       when serializing test_attrs__attr__make__attrs.test_getstate_setstate_can_be_enabled.<locals>.Person class\nE       when serializing test_attrs__attr__make__attrs.test_getstate_setstate_can_be_enabled.<locals>.Person object\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/chatgpt/attrs/test_attrs__attr__make__attrs.py:484: PicklingError\n_____________________ test_custom_eq_and_order_can_be_used _____________________\n\n    def test_custom_eq_and_order_can_be_used():\n        @attrs(\n            eq=lambda value: value.lower(),\n            order=lambda value: value.lower(),\n        )\n        class Person:\n            name = __import__(\"attr\").ib()\n    \n>       assert Person(\"alice\") == Person(\"ALICE\")\nE       AssertionError: assert Person(name='alice') == Person(name='ALICE')\nE         \nE         Differing attributes:\nE         ['name']\nE         \nE         Drill down into differing attribute name:\nE           name: 'alice' != 'ALICE'\nE           - ALICE\nE           + alice\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/chatgpt/attrs/test_attrs__attr__make__attrs.py:560: AssertionError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpio_l_hho::test_getstate_setstate_can_be_enabled\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpio_l_hho::test_custom_eq_and_order_can_be_used\n2 failed, 51 passed in 0.05s\n"
+ }
+}

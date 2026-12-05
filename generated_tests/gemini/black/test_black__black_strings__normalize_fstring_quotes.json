@@ -1,0 +1,21 @@
+{
+ "tool": "gemini",
+ "tool_name": "Gemini",
+ "source": "pasted",
+ "model": null,
+ "saved_at": "2026-12-06 00:43:41",
+ "test_functions": 8,
+ "syntax_ok": true,
+ "usage": null,
+ "raw_answer_chars": 2974,
+ "run": {
+  "ran_at": "2026-12-06 00:43:42",
+  "total": 8,
+  "passed": 6,
+  "failed": 2,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": "....F..F                                                                 [100%]\n=================================== FAILURES ===================================\n___ test_normalize_fstring_quotes_triple_double_ending_with_unescaped_quote ____\n\n    def test_normalize_fstring_quotes_triple_double_ending_with_unescaped_quote():\n        middles = [_middle('end\"')]\n        result_middles, result_quote = normalize_fstring_quotes(\"'''\", middles, False)\n    \n        assert result_middles is middles\n>       assert result_quote == '\"\"\"'\nE       assert \"'''\" == '\"\"\"'\nE         \nE         - \"\"\"\nE         + '''\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/black/test_black__black_strings__normalize_fstring_quotes.py:52: AssertionError\n____ test_normalize_fstring_quotes_invalid_inputs_raise_expected_exceptions ____\n\n    def test_normalize_fstring_quotes_invalid_inputs_raise_expected_exceptions():\n        with pytest.raises(IndexError):\n            normalize_fstring_quotes(\"'''\", [], False)\n    \n        with pytest.raises(AttributeError):\n            normalize_fstring_quotes(\"'\", [object()], False)  # type: ignore[list-item]\n    \n        with pytest.raises(AttributeError):\n>           normalize_fstring_quotes(\"'\", [_middle(\"a\")], True) if False else normalize_fstring_quotes(\n                \"'\", [SimpleNamespace(value=123)], True\n            )  # type: ignore[arg-type]\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/black/test_black__black_strings__normalize_fstring_quotes.py:86: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\nquote = \"'\", middles = [namespace(value=123)], is_raw_fstring = True\n\n    def normalize_fstring_quotes(\n        quote: str,\n        middles: list[Leaf],\n        is_raw_fstring: bool,\n    ) -> tuple[list[Leaf], str]:\n        \"\"\"Prefer double quotes but only if it doesn't cause more escaping.\n    \n        Adds or removes backslashes as appropriate.\n        \"\"\"\n        if quote == '\"\"\"':\n            return middles, quote\n    \n        elif quote == \"'''\":\n            new_quote = '\"\"\"'\n        elif quote == '\"':\n            new_quote = \"'\"\n        else:\n            new_quote = '\"'\n    \n        unescaped_new_quote = _cached_compile(rf\"(([^\\\\]|^)(\\\\\\\\)*){new_quote}\")\n        escaped_new_quote = _cached_compile(rf\"([^\\\\]|^)\\\\((?:\\\\\\\\)*){new_quote}\")\n        escaped_orig_quote = _cached_compile(rf\"([^\\\\]|^)\\\\((?:\\\\\\\\)*){quote}\")\n        if is_raw_fstring:\n            for middle in middles:\n>               if unescaped_new_quote.search(middle.value):\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nE               TypeError: expected string or bytes-like object, got 'int'\n\n/Users/mahnazameer/msc-thesis-mahnaz/research_projects/black/src/black/strings.py:309: TypeError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpatpm89xl::test_normalize_fstring_quotes_triple_double_ending_with_unescaped_quote\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpatpm89xl::test_normalize_fstring_quotes_invalid_inputs_raise_expected_exceptions\n2 failed, 6 passed in 0.04s\n"
+ }
+}

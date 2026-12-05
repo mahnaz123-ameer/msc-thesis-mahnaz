@@ -1,0 +1,21 @@
+{
+ "tool": "claude",
+ "tool_name": "Claude",
+ "source": "claude-code",
+ "model": "claude-opus-5-5 (Claude Code)",
+ "saved_at": "2026-12-06 00:46:55",
+ "test_functions": 15,
+ "syntax_ok": true,
+ "usage": null,
+ "raw_answer_chars": 2195,
+ "run": {
+  "ran_at": "2026-12-06 00:46:55",
+  "total": 15,
+  "passed": 13,
+  "failed": 2,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": "..F..........F.                                                          [100%]\n=================================== FAILURES ===================================\n_______________________ test_error_args_contain_details ________________________\n\n    def test_error_args_contain_details():\n        C = make([1, 2, 3])\n        with pytest.raises(ValueError) as exc:\n            C(4)\n        msg, attribute, options, value = exc.value.args\n        assert \"'x' must be in\" in msg\n        assert attribute.name == \"x\"\n        assert value == 4\n>       assert options == (1, 2, 3)\nE       assert [1, 2, 3] == (1, 2, 3)\nE         \nE         Use -v to get more diff\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/claude/attrs/test_attrs__attr_validators__in_.py:36: AssertionError\n_______________ test_options_not_supporting_in_raises_type_error _______________\n\n    def test_options_not_supporting_in_raises_type_error():\n        C = make(42)\n        with pytest.raises(TypeError):\n>           C(1)\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/claude/attrs/test_attrs__attr_validators__in_.py:107: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n<attrs generated methods test_attrs__attr_validators__in_.make.<locals>.C>:25: in __init__\n    __attr_validator_x(self, __attr_x, self.x)\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\nself = <in_ validator with options 42>, inst = C(x=1)\nattr = Attribute(name='x', default=NOTHING, validator=<in_ validator with options 42>, repr=True, eq=True, eq_key=None, order...True, metadata=mappingproxy({}), type=None, converter=None, kw_only=False, inherited=False, on_setattr=None, alias='x')\nvalue = 1\n\n    def __call__(self, inst, attr, value):\n        try:\n            in_options = value in self.options\n        except TypeError:  # e.g. `1 in \"abc\"`\n            in_options = False\n    \n        if not in_options:\n            msg = f\"'{attr.name}' must be in {self._original_options!r} (got {value!r})\"\n>           raise ValueError(\n                msg,\n                attr,\n                self._original_options,\n                value,\n            )\nE           ValueError: (\"'x' must be in 42 (got 1)\", Attribute(name='x', default=NOTHING, validator=<in_ validator with options 42>, repr=True, eq=True, eq_key=None, order=True, order_key=None, hash=None, init=True, metadata=mappingproxy({}), type=None, converter=None, kw_only=False, inherited=False, on_setattr=None, alias='x'), 42, 1)\n\n/Users/mahnazameer/msc-thesis-mahnaz/research_projects/attrs/src/attr/validators.py:249: ValueError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpbzkv6lk2::test_error_args_contain_details\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpbzkv6lk2::test_options_not_supporting_in_raises_type_error\n2 failed, 13 passed in 0.03s\n"
+ }
+}

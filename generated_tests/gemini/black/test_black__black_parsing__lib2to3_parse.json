@@ -1,0 +1,21 @@
+{
+ "tool": "gemini",
+ "tool_name": "Gemini",
+ "source": "pasted",
+ "model": null,
+ "saved_at": "2026-12-06 00:32:22",
+ "test_functions": 7,
+ "syntax_ok": true,
+ "usage": null,
+ "raw_answer_chars": 2208,
+ "run": {
+  "ran_at": "2026-12-06 00:32:22",
+  "total": 7,
+  "passed": 6,
+  "failed": 1,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": "......F                                                                  [100%]\n=================================== FAILURES ===================================\n___________ test_lib2to3_parse_invalid_source_type_raises_type_error ___________\n\n    def test_lib2to3_parse_invalid_source_type_raises_type_error():\n        with pytest.raises(TypeError):\n>           lib2to3_parse(None)  # type: ignore[arg-type]\n            ^^^^^^^^^^^^^^^^^^^\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/black/test_black__black_parsing__lib2to3_parse.py:72: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\nsrc_txt = None, target_versions = ()\n\n    def lib2to3_parse(\n        src_txt: str, target_versions: Collection[TargetVersion] = ()\n    ) -> Node:\n        \"\"\"Given a string with source, return the lib2to3 Node.\"\"\"\n>       if not src_txt.endswith(\"\\n\"):\n               ^^^^^^^^^^^^^^^^\nE       AttributeError: 'NoneType' object has no attribute 'endswith'\n\n/Users/mahnazameer/msc-thesis-mahnaz/research_projects/black/src/black/parsing.py:81: AttributeError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpker7qwwx::test_lib2to3_parse_invalid_source_type_raises_type_error\n1 failed, 6 passed in 0.05s\n"
+ }
+}

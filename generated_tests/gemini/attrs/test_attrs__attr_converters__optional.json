@@ -1,0 +1,21 @@
+{
+ "tool": "gemini",
+ "tool_name": "Gemini",
+ "source": "pasted",
+ "model": null,
+ "saved_at": "2026-12-06 00:22:57",
+ "test_functions": 5,
+ "syntax_ok": true,
+ "usage": null,
+ "raw_answer_chars": 1844,
+ "run": {
+  "ran_at": "2026-12-06 00:22:57",
+  "total": 5,
+  "passed": 4,
+  "failed": 1,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": "F....                                                                    [100%]\n=================================== FAILURES ===================================\n______________ test_optional_converts_non_none_and_preserves_none ______________\n\n    def test_optional_converts_non_none_and_preserves_none():\n        conv = optional(int)\n    \n        assert conv(None) is None\n        assert conv(\"42\") == 42\n        assert conv(0) == 0\n>       assert conv(\"\") is not None or conv(\"0\") == 0\n               ^^^^^^^^\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/attrs/test_attrs__attr_converters__optional.py:13: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\nval = ''\n\n    def optional_converter(val):\n        if val is None:\n            return None\n>       return converter(val)\n               ^^^^^^^^^^^^^^\nE       ValueError: invalid literal for int() with base 10: ''\n\n/Users/mahnazameer/msc-thesis-mahnaz/research_projects/attrs/src/attr/converters.py:46: ValueError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpbb9lu4lk::test_optional_converts_non_none_and_preserves_none\n1 failed, 4 passed in 0.02s\n"
+ }
+}

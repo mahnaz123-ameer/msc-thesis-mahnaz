@@ -1,0 +1,21 @@
+{
+ "tool": "chatgpt",
+ "tool_name": "ChatGPT",
+ "source": "pasted",
+ "model": null,
+ "saved_at": "2026-12-06 00:00:07",
+ "test_functions": 31,
+ "syntax_ok": true,
+ "usage": null,
+ "raw_answer_chars": 6292,
+ "run": {
+  "ran_at": "2026-12-06 00:00:08",
+  "total": 31,
+  "passed": 27,
+  "failed": 4,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": ".........FFFF..................                                          [100%]\n=================================== FAILURES ===================================\n_______ test_returns_improving_when_recent_average_exceeds_0_3_threshold _______\n\n    def test_returns_improving_when_recent_average_exceeds_0_3_threshold():\n        ratings = make_ratings([3] * 10 + [3.31] * 10)\n    \n>       assert calculate_rating_trend(ratings, \"user1\") == \"improving\"\nE       AssertionError: assert 'stable' == 'improving'\nE         \nE         - improving\nE         + stable\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/chatgpt/05_ride_sharing/test_05_ride_sharing__rating__calculate_rating_trend.py:71: AssertionError\n______ test_returns_declining_when_recent_average_is_below_0_3_threshold _______\n\n    def test_returns_declining_when_recent_average_is_below_0_3_threshold():\n        ratings = make_ratings([3.31] * 10 + [3] * 10)\n    \n>       assert calculate_rating_trend(ratings, \"user1\") == \"declining\"\nE       AssertionError: assert 'stable' == 'declining'\nE         \nE         - declining\nE         + stable\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/chatgpt/05_ride_sharing/test_05_ride_sharing__rating__calculate_rating_trend.py:77: AssertionError\n__________________ test_uses_only_ratings_for_requested_user ___________________\n\n    def test_uses_only_ratings_for_requested_user():\n        ratings = make_ratings([1] * 10)\n        other_user_ratings = make_ratings([5] * 10, user_id=\"user2\")\n        ratings.update(other_user_ratings)\n    \n>       assert calculate_rating_trend(ratings, \"user1\") == \"stable\"\nE       AssertionError: assert 'insufficient_data' == 'stable'\nE         \nE         - stable\nE         + insufficient_data\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/chatgpt/05_ride_sharing/test_05_ride_sharing__rating__calculate_rating_trend.py:85: AssertionError\n__________________ test_ignores_ratings_for_other_user_types ___________________\n\n    def test_ignores_ratings_for_other_user_types():\n        ratings = make_ratings([1] * 10, user_type=\"rider\")\n        driver_ratings = make_ratings([5] * 10, user_type=\"driver\")\n        ratings.update(driver_ratings)\n    \n>       assert calculate_rating_trend(ratings, \"user1\", \"rider\") == \"stable\"\nE       AssertionError: assert 'insufficient_data' == 'stable'\nE         \nE         - stable\nE         + insufficient_data\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/chatgpt/05_ride_sharing/test_05_ride_sharing__rating__calculate_rating_trend.py:93: AssertionError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpxnrbw_sp::test_returns_improving_when_recent_average_exceeds_0_3_threshold\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpxnrbw_sp::test_returns_declining_when_recent_average_is_below_0_3_threshold\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpxnrbw_sp::test_uses_only_ratings_for_requested_user\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpxnrbw_sp::test_ignores_ratings_for_other_user_types\n4 failed, 27 passed in 0.03s\n"
+ }
+}

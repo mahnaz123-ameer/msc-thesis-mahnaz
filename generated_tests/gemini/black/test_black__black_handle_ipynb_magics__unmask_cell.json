@@ -1,0 +1,21 @@
+{
+ "tool": "gemini",
+ "tool_name": "Gemini",
+ "source": "pasted",
+ "model": null,
+ "saved_at": "2026-12-06 00:28:09",
+ "test_functions": 6,
+ "syntax_ok": true,
+ "usage": null,
+ "raw_answer_chars": 2276,
+ "run": {
+  "ran_at": "2026-12-06 00:28:09",
+  "total": 6,
+  "passed": 4,
+  "failed": 2,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": "FF....                                                                   [100%]\n=================================== FAILURES ===================================\n_____________________ test_unmask_cell_single_replacement ______________________\n\n    def test_unmask_cell_single_replacement():\n        masked_src = '\"MASK_1\"\\nx = 1\\n'\n        replacements = [Replacement(mask=\"MASK_1\", src=\"%%time\\n\")]\n    \n        with patch(\n            \"black.handle_ipynb_magics.mask_cell\",\n            return_value=(masked_src, replacements),\n        ):\n            result = unmask_cell(masked_src, replacements)\n    \n>       assert result == '%%time\\nx = 1\\n'\nE       assert '\"%%time\\n\"\\nx = 1\\n' == '%%time\\nx = 1\\n'\nE         \nE         - %%time\nE         + \"%%time\nE         ? +\nE         + \"\nE           x = 1\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/black/test_black__black_handle_ipynb_magics__unmask_cell.py:18: AssertionError\n_______________ test_unmask_cell_multiple_replacements_in_order ________________\n\n    def test_unmask_cell_multiple_replacements_in_order():\n        masked_src = 'a = \"MASK_A\"\\nb = \"MASK_B\"\\n'\n        replacements = [\n            Replacement(mask=\"MASK_A\", src=\"10\"),\n            Replacement(mask=\"MASK_B\", src=\"20\"),\n        ]\n    \n        with patch(\n            \"black.handle_ipynb_magics.mask_cell\",\n            return_value=(masked_src, replacements),\n        ):\n            result = unmask_cell(masked_src, replacements)\n    \n>       assert result == \"a = 10\\nb = 20\\n\"\nE       assert 'a = \"10\"\\nb = \"20\"\\n' == 'a = 10\\nb = 20\\n'\nE         \nE         - a = 10\nE         + a = \"10\"\nE         ?     +  +\nE         - b = 20\nE         + b = \"20\"\nE         ?     +  +\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/black/test_black__black_handle_ipynb_magics__unmask_cell.py:34: AssertionError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmp_863x1aw::test_unmask_cell_single_replacement\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmp_863x1aw::test_unmask_cell_multiple_replacements_in_order\n2 failed, 4 passed in 0.05s\n"
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "tool": "gemini",
+ "tool_name": "Gemini",
+ "source": "pasted",
+ "model": null,
+ "saved_at": "2026-12-06 00:04:45",
+ "test_functions": 8,
+ "syntax_ok": true,
+ "usage": null,
+ "raw_answer_chars": 2567,
+ "run": {
+  "ran_at": "2026-12-06 00:04:45",
+  "total": 8,
+  "passed": 6,
+  "failed": 2,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": "...FF...                                                                 [100%]\n=================================== FAILURES ===================================\n___ test_require_same_type_true_returns_not_implemented_for_different_types ____\n\n    def test_require_same_type_true_returns_not_implemented_for_different_types():\n        cls = cmp_using(eq=lambda a, b: a == b, lt=lambda a, b: a < b, require_same_type=True)\n        obj = cls(10)\n    \n>       assert obj.__eq__(\"10\") is NotImplemented\n               ^^^^^^^^^^^^^^^^\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/attrs/test_attrs__attr__cmp__cmp_using.py:54: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n/Users/mahnazameer/msc-thesis-mahnaz/research_projects/attrs/src/attr/_cmp.py:132: in method\n    if not self._is_comparable_to(other):\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/Users/mahnazameer/msc-thesis-mahnaz/research_projects/attrs/src/attr/_cmp.py:153: in _is_comparable_to\n    return all(func(self, other) for func in self._requirements)\n           ^^^\n/Users/mahnazameer/msc-thesis-mahnaz/research_projects/attrs/src/attr/_cmp.py:153: in <genexpr>\n    return all(func(self, other) for func in self._requirements)\n               ^^^^^^^^^^^^^^^^^\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\nself = <types.Comparable object at 0x106f80550>, other = '10'\n\n    def _check_same_type(self, other):\n        \"\"\"\n        Return True if *self* and *other* are of the same type, False otherwise.\n        \"\"\"\n>       return other.value.__class__ is self.value.__class__\n               ^^^^^^^^^^^\nE       AttributeError: 'str' object has no attribute 'value'\n\n/Users/mahnazameer/msc-thesis-mahnaz/research_projects/attrs/src/attr/_cmp.py:160: AttributeError\n__________ test_require_same_type_false_allows_cross_type_comparison ___________\n\n    def test_require_same_type_false_allows_cross_type_comparison():\n        cls = cmp_using(eq=lambda a, b: a == b, lt=lambda a, b: a < b, require_same_type=False)\n        obj = cls(10)\n    \n>       assert obj == 10\n               ^^^^^^^^^\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/attrs/test_attrs__attr__cmp__cmp_using.py:66: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\nself = <types.Comparable object at 0x106f82140>, other = 10\n\n    def method(self, other):\n        if not self._is_comparable_to(other):\n            return NotImplemented\n    \n>       result = func(self.value, other.value)\n                                  ^^^^^^^^^^^\nE       AttributeError: 'int' object has no attribute 'value'\n\n/Users/mahnazameer/msc-thesis-mahnaz/research_projects/attrs/src/attr/_cmp.py:135: AttributeError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmp1sxucob2::test_require_same_type_true_returns_not_implemented_for_different_types\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmp1sxucob2::test_require_same_type_false_allows_cross_type_comparison\n2 failed, 6 passed in 0.02s\n"
+ }
+}
