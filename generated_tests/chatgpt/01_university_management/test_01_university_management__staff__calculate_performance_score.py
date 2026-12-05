@@ -27,3 +27,23 @@ def test_calculate_performance_score_05_duplicate_elements_ratings():
     result = calculate_performance_score(ratings=[1, 1])
     assert type(result).__name__ == 'float'
     assert json.dumps(result, ensure_ascii=False, default=repr) == '1.0'
+
+def test_calculate_performance_score_additional_06_edge_collection_ratings():
+    result = calculate_performance_score(ratings=[2])
+    assert type(result).__name__ == 'float'
+
+def test_calculate_performance_score_additional_07_edge_collection_ratings():
+    with pytest.raises(TypeError):
+        calculate_performance_score(ratings=['x'])
+
+def test_calculate_performance_score_additional_08_edge_collection_ratings():
+    with pytest.raises(TypeError):
+        calculate_performance_score(ratings=['x', 'y'])
+
+def test_calculate_performance_score_additional_09_edge_collection_ratings():
+    result = calculate_performance_score(ratings=[0])
+    assert type(result).__name__ == 'NoneType'
+
+def test_calculate_performance_score_additional_10_edge_collection_ratings():
+    with pytest.raises(TypeError):
+        calculate_performance_score(ratings=['missing'])

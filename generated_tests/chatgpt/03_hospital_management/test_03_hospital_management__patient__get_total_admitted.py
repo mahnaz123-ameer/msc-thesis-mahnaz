@@ -20,3 +20,27 @@ def test_get_total_admitted_03_none_input_patients():
 def test_get_total_admitted_04_unmatched_key_patients():
     with pytest.raises(TypeError):
         get_total_admitted(patients={'__edge__': 1})
+
+def test_get_total_admitted_additional_05_alternate_mapping_patients():
+    with pytest.raises(TypeError):
+        get_total_admitted(patients={'__case_0__': 0})
+
+def test_get_total_admitted_additional_06_alternate_mapping_patients():
+    with pytest.raises(TypeError):
+        get_total_admitted(patients={'__case_1__': 1})
+
+def test_get_total_admitted_additional_07_alternate_mapping_patients():
+    with pytest.raises(TypeError):
+        get_total_admitted(patients={'__case_2__': 2})
+
+def test_get_total_admitted_additional_08_alternate_mapping_patients():
+    with pytest.raises(TypeError):
+        get_total_admitted(patients={'__case_3__': 3})
+
+def test_get_total_admitted_additional_09_alternate_mapping_patients():
+    with pytest.raises(TypeError):
+        get_total_admitted(patients={'__case_4__': 4})
+
+def test_get_total_admitted_additional_10_alternate_mapping_patients():
+    with pytest.raises(TypeError):
+        get_total_admitted(patients={'__case_5__': 5})

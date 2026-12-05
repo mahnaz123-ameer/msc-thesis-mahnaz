@@ -20,3 +20,27 @@ def test_get_active_sos_alerts_03_none_input_sos_alerts():
 def test_get_active_sos_alerts_04_unmatched_key_sos_alerts():
     with pytest.raises(TypeError):
         get_active_sos_alerts(sos_alerts={'__edge__': 1})
+
+def test_get_active_sos_alerts_additional_05_alternate_mapping_sos_alerts():
+    with pytest.raises(TypeError):
+        get_active_sos_alerts(sos_alerts={'__case_0__': 0})
+
+def test_get_active_sos_alerts_additional_06_alternate_mapping_sos_alerts():
+    with pytest.raises(TypeError):
+        get_active_sos_alerts(sos_alerts={'__case_1__': 1})
+
+def test_get_active_sos_alerts_additional_07_alternate_mapping_sos_alerts():
+    with pytest.raises(TypeError):
+        get_active_sos_alerts(sos_alerts={'__case_2__': 2})
+
+def test_get_active_sos_alerts_additional_08_alternate_mapping_sos_alerts():
+    with pytest.raises(TypeError):
+        get_active_sos_alerts(sos_alerts={'__case_3__': 3})
+
+def test_get_active_sos_alerts_additional_09_alternate_mapping_sos_alerts():
+    with pytest.raises(TypeError):
+        get_active_sos_alerts(sos_alerts={'__case_4__': 4})
+
+def test_get_active_sos_alerts_additional_10_alternate_mapping_sos_alerts():
+    with pytest.raises(TypeError):
+        get_active_sos_alerts(sos_alerts={'__case_5__': 5})

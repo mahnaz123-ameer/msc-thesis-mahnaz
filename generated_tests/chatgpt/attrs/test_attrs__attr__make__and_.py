@@ -22,3 +22,23 @@ def test_and_04_single_element_validators():
 def test_and_05_duplicate_elements_validators():
     result = and_(1, 1)
     assert type(result).__name__ == '_AndValidator'
+
+def test_and_additional_06_edge_collection_validators():
+    result = and_(2)
+    assert type(result).__name__ == '_AndValidator'
+
+def test_and_additional_07_edge_collection_validators():
+    result = and_('x')
+    assert type(result).__name__ == '_AndValidator'
+
+def test_and_additional_08_edge_collection_validators():
+    result = and_('x', 'y')
+    assert type(result).__name__ == '_AndValidator'
+
+def test_and_additional_09_edge_collection_validators():
+    result = and_(0)
+    assert type(result).__name__ == '_AndValidator'
+
+def test_and_additional_10_edge_collection_validators():
+    result = and_('missing')
+    assert type(result).__name__ == '_AndValidator'

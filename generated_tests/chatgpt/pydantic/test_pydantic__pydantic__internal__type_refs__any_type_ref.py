@@ -1,39 +1,45 @@
 from pydantic._internal._type_refs import any_type_ref
-import json
-import pytest
 
 
-def test_any_type_ref_01_normal_example():
-    result = any_type_ref(type_=None)
-    assert type(result).__name__ == 'str'
-    assert json.dumps(result, ensure_ascii=False, default=repr) == '"<No __module__>.<No __qualname__: None>:4368758856"'
+def test_none_has_fallback_reference():
+    result = any_type_ref(None)
+    assert result.startswith("<No __module__>.<No __qualname__: None>:")
 
-def test_any_type_ref_02_empty_value_type():
-    result = any_type_ref(type_='')
-    assert type(result).__name__ == 'str'
-    assert json.dumps(result, ensure_ascii=False, default=repr) == '"<No __module__>.<No __qualname__: >:4362928888"'
 
-def test_any_type_ref_03_zero_value_type():
-    result = any_type_ref(type_=0)
-    assert type(result).__name__ == 'str'
-    assert json.dumps(result, ensure_ascii=False, default=repr) == '"<No __module__>.<No __qualname__: 0>:4365021120"'
+def test_empty_string_has_fallback_reference():
+    result = any_type_ref("")
+    assert result.startswith("<No __module__>.<No __qualname__: >:")
 
-def test_any_type_ref_04_empty_value_origin():
-    result = any_type_ref(type_=None, origin='')
-    assert type(result).__name__ == 'str'
-    assert json.dumps(result, ensure_ascii=False, default=repr) == '"<No __module__>.<No __qualname__: >:4329997048"'
 
-def test_any_type_ref_05_zero_value_origin():
-    result = any_type_ref(type_=None, origin=0)
-    assert type(result).__name__ == 'str'
-    assert json.dumps(result, ensure_ascii=False, default=repr) == '"<No __module__>.<No __qualname__: 0>:4363251648"'
+def test_integer_value_has_fallback_reference():
+    result = any_type_ref(0)
+    assert result.startswith("<No __module__>.<No __qualname__: 0>:")
 
-def test_any_type_ref_06_combined_boundary_inputs():
-    result = any_type_ref(type_='', origin=0)
-    assert type(result).__name__ == 'str'
-    assert json.dumps(result, ensure_ascii=False, default=repr) == '"<No __module__>.<No __qualname__: 0>:4397313984"'
 
-def test_any_type_ref_07_combined_boundary_inputs():
-    result = any_type_ref(type_=0, origin=0)
-    assert type(result).__name__ == 'str'
-    assert json.dumps(result, ensure_ascii=False, default=repr) == '"<No __module__>.<No __qualname__: 0>:4394561472"'
+def test_builtin_type_uses_qualified_name():
+    assert any_type_ref(int).startswith("builtins.int:")
+
+
+def test_string_type_uses_qualified_name():
+    assert any_type_ref(str).startswith("builtins.str:")
+
+
+def test_list_type_uses_qualified_name():
+    assert any_type_ref(list).startswith("builtins.list:")
+
+
+def test_origin_overrides_none_type():
+    assert any_type_ref(None, origin=int).startswith("builtins.int:")
+
+
+def test_explicit_origin_is_used():
+    assert any_type_ref(str, origin=list).startswith("builtins.list:")
+
+
+def test_none_type_class_has_builtin_reference():
+    assert any_type_ref(type(None)).startswith("builtins.NoneType:")
+
+
+def test_reference_is_nonempty_for_unusual_object():
+    result = any_type_ref(object())
+    assert isinstance(result, str) and ":" in result

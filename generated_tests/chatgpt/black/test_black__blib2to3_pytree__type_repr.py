@@ -32,3 +32,19 @@ def test_type_repr_06_upper_boundary_type_num():
     result = type_repr(type_num=2)
     assert type(result).__name__ == 'int'
     assert json.dumps(result, ensure_ascii=False, default=repr) == '2'
+
+def test_type_repr_additional_07_boundary_value_type_num():
+    result = type_repr(type_num=3)
+    assert type(result).__name__ == 'int'
+
+def test_type_repr_additional_08_boundary_value_type_num():
+    result = type_repr(type_num=7)
+    assert type(result).__name__ == 'int'
+
+def test_type_repr_additional_09_boundary_value_type_num():
+    result = type_repr(type_num=1000)
+    assert type(result).__name__ == 'int'
+
+def test_type_repr_additional_10_boundary_value_type_num():
+    result = type_repr(type_num=0.5)
+    assert type(result).__name__ == 'float'

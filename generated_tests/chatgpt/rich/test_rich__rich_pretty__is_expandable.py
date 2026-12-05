@@ -17,3 +17,15 @@ def test_is_expandable_03_zero_value_obj():
     result = is_expandable(obj=0)
     assert type(result).__name__ == 'bool'
     assert json.dumps(result, ensure_ascii=False, default=repr) == 'false'
+
+def test_is_expandable_additional_04_edge_value_obj():
+    result = is_expandable(obj=1)
+    assert type(result).__name__ == 'bool'
+
+def test_is_expandable_additional_05_edge_value_obj():
+    result = is_expandable(obj=[])
+    assert type(result).__name__ == 'bool'
+
+def test_is_expandable_additional_06_edge_value_obj():
+    result = is_expandable(obj={})
+    assert type(result).__name__ == 'bool'

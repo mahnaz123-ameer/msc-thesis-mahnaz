@@ -19,3 +19,11 @@ def test_validate_ordinal_03_empty_value_value():
 def test_validate_ordinal_04_zero_value_value():
     with pytest.raises(ValueError):
         validate_ordinal(value=0)
+
+def test_validate_ordinal_additional_05_edge_value_value():
+    with pytest.raises(TypeError):
+        validate_ordinal(value=[])
+
+def test_validate_ordinal_additional_06_edge_value_value():
+    with pytest.raises(TypeError):
+        validate_ordinal(value={})

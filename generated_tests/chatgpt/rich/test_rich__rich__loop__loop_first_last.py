@@ -30,3 +30,15 @@ def test_loop_first_last_06_single_element_values():
 def test_loop_first_last_07_duplicate_elements_values():
     result = loop_first_last(values=[1, 1])
     assert type(result).__name__ == 'generator'
+
+def test_loop_first_last_additional_08_edge_collection_values():
+    result = loop_first_last(values=[2])
+    assert type(result).__name__ == 'generator'
+
+def test_loop_first_last_additional_09_edge_collection_values():
+    result = loop_first_last(values=['x'])
+    assert type(result).__name__ == 'generator'
+
+def test_loop_first_last_additional_10_edge_collection_values():
+    result = loop_first_last(values=['x', 'y'])
+    assert type(result).__name__ == 'generator'

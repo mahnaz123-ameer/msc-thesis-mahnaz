@@ -28,3 +28,19 @@ def test_calculate_medicine_bill_05_single_element_medicines():
 def test_calculate_medicine_bill_06_duplicate_elements_medicines():
     with pytest.raises(TypeError):
         calculate_medicine_bill(medicines=[1, 1])
+
+def test_calculate_medicine_bill_additional_07_edge_collection_medicines():
+    with pytest.raises(TypeError):
+        calculate_medicine_bill(medicines=[2])
+
+def test_calculate_medicine_bill_additional_08_edge_collection_medicines():
+    with pytest.raises(ValueError):
+        calculate_medicine_bill(medicines=['x'])
+
+def test_calculate_medicine_bill_additional_09_edge_collection_medicines():
+    with pytest.raises(ValueError):
+        calculate_medicine_bill(medicines=['x', 'y'])
+
+def test_calculate_medicine_bill_additional_10_edge_collection_medicines():
+    with pytest.raises(TypeError):
+        calculate_medicine_bill(medicines=[0])

@@ -47,3 +47,7 @@ def test_calculate_experience_level_09_upper_boundary_experience_years():
     result = calculate_experience_level(experience_years=16)
     assert type(result).__name__ == 'str'
     assert json.dumps(result, ensure_ascii=False, default=repr) == '"Expert"'
+
+def test_calculate_experience_level_additional_10_boundary_value_experience_ye():
+    result = calculate_experience_level(experience_years=3)
+    assert type(result).__name__ == 'str'

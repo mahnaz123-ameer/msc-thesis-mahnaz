@@ -47,3 +47,7 @@ def test_calculate_patient_age_group_09_upper_boundary_age():
     result = calculate_patient_age_group(age=61)
     assert type(result).__name__ == 'str'
     assert json.dumps(result, ensure_ascii=False, default=repr) == '"Senior"'
+
+def test_calculate_patient_age_group_additional_10_boundary_value_age():
+    result = calculate_patient_age_group(age=2)
+    assert type(result).__name__ == 'str'

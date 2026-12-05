@@ -41,3 +41,11 @@ def test_lines_with_leading_tabs_expanded_08_alternate_value_s():
     result = lines_with_leading_tabs_expanded(s='\tx_edge')
     assert type(result).__name__ == 'list'
     assert json.dumps(result, ensure_ascii=False, default=repr) == '["    x_edge"]'
+
+def test_lines_with_leading_tabs_expanded_additional_09_edge_string_s():
+    result = lines_with_leading_tabs_expanded(s='edge')
+    assert type(result).__name__ == 'list'
+
+def test_lines_with_leading_tabs_expanded_additional_10_edge_string_s():
+    result = lines_with_leading_tabs_expanded(s='test')
+    assert type(result).__name__ == 'list'

@@ -17,3 +17,15 @@ def test_is_timestamp_03_zero_value_value():
     result = is_timestamp(value=0)
     assert type(result).__name__ == 'bool'
     assert json.dumps(result, ensure_ascii=False, default=repr) == 'true'
+
+def test_is_timestamp_additional_04_edge_value_value():
+    result = is_timestamp(value=1)
+    assert type(result).__name__ == 'bool'
+
+def test_is_timestamp_additional_05_edge_value_value():
+    result = is_timestamp(value=[])
+    assert type(result).__name__ == 'bool'
+
+def test_is_timestamp_additional_06_edge_value_value():
+    result = is_timestamp(value={})
+    assert type(result).__name__ == 'bool'

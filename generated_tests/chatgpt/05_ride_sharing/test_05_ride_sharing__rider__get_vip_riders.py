@@ -20,3 +20,27 @@ def test_get_vip_riders_03_none_input_riders():
 def test_get_vip_riders_04_unmatched_key_riders():
     with pytest.raises(TypeError):
         get_vip_riders(riders={'__edge__': 1})
+
+def test_get_vip_riders_additional_05_alternate_mapping_riders():
+    with pytest.raises(TypeError):
+        get_vip_riders(riders={'__case_0__': 0})
+
+def test_get_vip_riders_additional_06_alternate_mapping_riders():
+    with pytest.raises(TypeError):
+        get_vip_riders(riders={'__case_1__': 1})
+
+def test_get_vip_riders_additional_07_alternate_mapping_riders():
+    with pytest.raises(TypeError):
+        get_vip_riders(riders={'__case_2__': 2})
+
+def test_get_vip_riders_additional_08_alternate_mapping_riders():
+    with pytest.raises(TypeError):
+        get_vip_riders(riders={'__case_3__': 3})
+
+def test_get_vip_riders_additional_09_alternate_mapping_riders():
+    with pytest.raises(TypeError):
+        get_vip_riders(riders={'__case_4__': 4})
+
+def test_get_vip_riders_additional_10_alternate_mapping_riders():
+    with pytest.raises(TypeError):
+        get_vip_riders(riders={'__case_5__': 5})

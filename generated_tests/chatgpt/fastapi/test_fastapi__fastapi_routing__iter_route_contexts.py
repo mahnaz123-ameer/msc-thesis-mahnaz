@@ -26,3 +26,19 @@ def test_iter_route_contexts_05_single_element_routes():
 def test_iter_route_contexts_06_duplicate_elements_routes():
     result = iter_route_contexts(routes=[1, 1])
     assert type(result).__name__ == 'generator'
+
+def test_iter_route_contexts_additional_07_edge_collection_routes():
+    result = iter_route_contexts(routes=[2])
+    assert type(result).__name__ == 'generator'
+
+def test_iter_route_contexts_additional_08_edge_collection_routes():
+    result = iter_route_contexts(routes=['x'])
+    assert type(result).__name__ == 'generator'
+
+def test_iter_route_contexts_additional_09_edge_collection_routes():
+    result = iter_route_contexts(routes=['x', 'y'])
+    assert type(result).__name__ == 'generator'
+
+def test_iter_route_contexts_additional_10_edge_collection_routes():
+    result = iter_route_contexts(routes=[0])
+    assert type(result).__name__ == 'generator'

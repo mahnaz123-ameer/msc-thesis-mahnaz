@@ -36,3 +36,15 @@ def test_unicode_is_ascii_07_alternate_value_u_string():
     result = unicode_is_ascii(u_string='test_edge')
     assert type(result).__name__ == 'bool'
     assert json.dumps(result, ensure_ascii=False, default=repr) == 'true'
+
+def test_unicode_is_ascii_additional_08_edge_string_u_string():
+    result = unicode_is_ascii(u_string='edge')
+    assert type(result).__name__ == 'bool'
+
+def test_unicode_is_ascii_additional_09_edge_string_u_string():
+    result = unicode_is_ascii(u_string='unknown')
+    assert type(result).__name__ == 'bool'
+
+def test_unicode_is_ascii_additional_10_edge_string_u_string():
+    result = unicode_is_ascii(u_string='x')
+    assert type(result).__name__ == 'bool'

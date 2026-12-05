@@ -14,3 +14,15 @@ def test_ensure_property_02_empty_value_f():
 def test_ensure_property_03_zero_value_f():
     result = ensure_property(f=0)
     assert type(result).__name__ == 'property'
+
+def test_ensure_property_additional_04_edge_value_f():
+    result = ensure_property(f=1)
+    assert type(result).__name__ == 'property'
+
+def test_ensure_property_additional_05_edge_value_f():
+    result = ensure_property(f=[])
+    assert type(result).__name__ == 'property'
+
+def test_ensure_property_additional_06_edge_value_f():
+    result = ensure_property(f={})
+    assert type(result).__name__ == 'property'

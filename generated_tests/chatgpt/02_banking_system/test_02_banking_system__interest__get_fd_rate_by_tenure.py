@@ -47,3 +47,7 @@ def test_get_fd_rate_by_tenure_09_upper_boundary_tenure_months():
     result = get_fd_rate_by_tenure(tenure_months=37)
     assert type(result).__name__ == 'float'
     assert json.dumps(result, ensure_ascii=False, default=repr) == '7.5'
+
+def test_get_fd_rate_by_tenure_additional_10_boundary_value_tenure_months():
+    result = get_fd_rate_by_tenure(tenure_months=2)
+    assert type(result).__name__ == 'NoneType'

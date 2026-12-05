@@ -25,3 +25,23 @@ def test_calculate_cgpa_04_single_element_all_semesters():
 def test_calculate_cgpa_05_duplicate_elements_all_semesters():
     with pytest.raises(TypeError):
         calculate_cgpa(all_semesters=[1, 1])
+
+def test_calculate_cgpa_additional_06_edge_collection_all_semester():
+    with pytest.raises(TypeError):
+        calculate_cgpa(all_semesters=[2])
+
+def test_calculate_cgpa_additional_07_edge_collection_all_semester():
+    with pytest.raises(ValueError):
+        calculate_cgpa(all_semesters=['x'])
+
+def test_calculate_cgpa_additional_08_edge_collection_all_semester():
+    with pytest.raises(ValueError):
+        calculate_cgpa(all_semesters=['x', 'y'])
+
+def test_calculate_cgpa_additional_09_edge_collection_all_semester():
+    with pytest.raises(TypeError):
+        calculate_cgpa(all_semesters=[0])
+
+def test_calculate_cgpa_additional_10_edge_collection_all_semester():
+    with pytest.raises(ValueError):
+        calculate_cgpa(all_semesters=['missing'])

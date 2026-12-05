@@ -26,3 +26,19 @@ def test_expand_grouped_metadata_05_single_element_annotations():
 def test_expand_grouped_metadata_06_duplicate_elements_annotations():
     result = expand_grouped_metadata(annotations=[1, 1])
     assert type(result).__name__ == 'generator'
+
+def test_expand_grouped_metadata_additional_07_edge_collection_annotations():
+    result = expand_grouped_metadata(annotations=[2])
+    assert type(result).__name__ == 'generator'
+
+def test_expand_grouped_metadata_additional_08_edge_collection_annotations():
+    result = expand_grouped_metadata(annotations=['x'])
+    assert type(result).__name__ == 'generator'
+
+def test_expand_grouped_metadata_additional_09_edge_collection_annotations():
+    result = expand_grouped_metadata(annotations=['x', 'y'])
+    assert type(result).__name__ == 'generator'
+
+def test_expand_grouped_metadata_additional_10_edge_collection_annotations():
+    result = expand_grouped_metadata(annotations=[0])
+    assert type(result).__name__ == 'generator'

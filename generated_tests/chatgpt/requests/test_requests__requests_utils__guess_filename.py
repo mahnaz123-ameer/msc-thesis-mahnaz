@@ -17,3 +17,15 @@ def test_guess_filename_03_zero_value_obj():
     result = guess_filename(obj=0)
     assert type(result).__name__ == 'NoneType'
     assert json.dumps(result, ensure_ascii=False, default=repr) == 'null'
+
+def test_guess_filename_additional_04_edge_value_obj():
+    result = guess_filename(obj=1)
+    assert type(result).__name__ == 'NoneType'
+
+def test_guess_filename_additional_05_edge_value_obj():
+    result = guess_filename(obj=[])
+    assert type(result).__name__ == 'NoneType'
+
+def test_guess_filename_additional_06_edge_value_obj():
+    result = guess_filename(obj={})
+    assert type(result).__name__ == 'NoneType'

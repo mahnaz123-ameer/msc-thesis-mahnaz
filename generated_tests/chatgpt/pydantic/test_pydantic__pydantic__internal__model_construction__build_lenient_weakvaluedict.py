@@ -22,3 +22,27 @@ def test_build_lenient_weakvaluedict_04_unmatched_key_d():
     result = build_lenient_weakvaluedict(d={'__edge__': 1})
     assert type(result).__name__ == 'dict'
     assert json.dumps(result, ensure_ascii=False, default=repr) == '{"__edge__": 1}'
+
+def test_build_lenient_weakvaluedict_additional_05_alternate_mapping_d():
+    result = build_lenient_weakvaluedict(d={'__case_0__': 0})
+    assert type(result).__name__ == 'dict'
+
+def test_build_lenient_weakvaluedict_additional_06_alternate_mapping_d():
+    result = build_lenient_weakvaluedict(d={'__case_1__': 1})
+    assert type(result).__name__ == 'dict'
+
+def test_build_lenient_weakvaluedict_additional_07_alternate_mapping_d():
+    result = build_lenient_weakvaluedict(d={'__case_2__': 2})
+    assert type(result).__name__ == 'dict'
+
+def test_build_lenient_weakvaluedict_additional_08_alternate_mapping_d():
+    result = build_lenient_weakvaluedict(d={'__case_3__': 3})
+    assert type(result).__name__ == 'dict'
+
+def test_build_lenient_weakvaluedict_additional_09_alternate_mapping_d():
+    result = build_lenient_weakvaluedict(d={'__case_4__': 4})
+    assert type(result).__name__ == 'dict'
+
+def test_build_lenient_weakvaluedict_additional_10_alternate_mapping_d():
+    result = build_lenient_weakvaluedict(d={'__case_5__': 5})
+    assert type(result).__name__ == 'dict'

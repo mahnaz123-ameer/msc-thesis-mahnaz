@@ -17,3 +17,15 @@ def test_get_stream_item_type_03_zero_value_annotation():
     result = get_stream_item_type(annotation=0)
     assert type(result).__name__ == 'NoneType'
     assert json.dumps(result, ensure_ascii=False, default=repr) == 'null'
+
+def test_get_stream_item_type_additional_04_edge_value_annotation():
+    result = get_stream_item_type(annotation=1)
+    assert type(result).__name__ == 'NoneType'
+
+def test_get_stream_item_type_additional_05_edge_value_annotation():
+    result = get_stream_item_type(annotation=[])
+    assert type(result).__name__ == 'NoneType'
+
+def test_get_stream_item_type_additional_06_edge_value_annotation():
+    result = get_stream_item_type(annotation={})
+    assert type(result).__name__ == 'NoneType'

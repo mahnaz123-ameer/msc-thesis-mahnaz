@@ -28,3 +28,19 @@ def test_calculate_sgpa_05_single_element_courses():
 def test_calculate_sgpa_06_duplicate_elements_courses():
     with pytest.raises(TypeError):
         calculate_sgpa(courses=[1, 1])
+
+def test_calculate_sgpa_additional_07_edge_collection_courses():
+    with pytest.raises(TypeError):
+        calculate_sgpa(courses=[2])
+
+def test_calculate_sgpa_additional_08_edge_collection_courses():
+    with pytest.raises(ValueError):
+        calculate_sgpa(courses=['x'])
+
+def test_calculate_sgpa_additional_09_edge_collection_courses():
+    with pytest.raises(ValueError):
+        calculate_sgpa(courses=['x', 'y'])
+
+def test_calculate_sgpa_additional_10_edge_collection_courses():
+    with pytest.raises(TypeError):
+        calculate_sgpa(courses=[0])

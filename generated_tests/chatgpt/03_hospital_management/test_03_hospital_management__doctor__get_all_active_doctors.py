@@ -20,3 +20,27 @@ def test_get_all_active_doctors_03_none_input_doctors():
 def test_get_all_active_doctors_04_unmatched_key_doctors():
     with pytest.raises(TypeError):
         get_all_active_doctors(doctors={'__edge__': 1})
+
+def test_get_all_active_doctors_additional_05_alternate_mapping_doctors():
+    with pytest.raises(TypeError):
+        get_all_active_doctors(doctors={'__case_0__': 0})
+
+def test_get_all_active_doctors_additional_06_alternate_mapping_doctors():
+    with pytest.raises(TypeError):
+        get_all_active_doctors(doctors={'__case_1__': 1})
+
+def test_get_all_active_doctors_additional_07_alternate_mapping_doctors():
+    with pytest.raises(TypeError):
+        get_all_active_doctors(doctors={'__case_2__': 2})
+
+def test_get_all_active_doctors_additional_08_alternate_mapping_doctors():
+    with pytest.raises(TypeError):
+        get_all_active_doctors(doctors={'__case_3__': 3})
+
+def test_get_all_active_doctors_additional_09_alternate_mapping_doctors():
+    with pytest.raises(TypeError):
+        get_all_active_doctors(doctors={'__case_4__': 4})
+
+def test_get_all_active_doctors_additional_10_alternate_mapping_doctors():
+    with pytest.raises(TypeError):
+        get_all_active_doctors(doctors={'__case_5__': 5})

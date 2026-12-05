@@ -17,3 +17,15 @@ def test_is_uploadfile_or_nonable_uploadfile_annotation_03_zero_value_annotation
     result = is_uploadfile_or_nonable_uploadfile_annotation(annotation=0)
     assert type(result).__name__ == 'bool'
     assert json.dumps(result, ensure_ascii=False, default=repr) == 'false'
+
+def test_is_uploadfile_or_nonable_uploadfile_annotation_additional_04_edge_value_annotation():
+    result = is_uploadfile_or_nonable_uploadfile_annotation(annotation=1)
+    assert type(result).__name__ == 'bool'
+
+def test_is_uploadfile_or_nonable_uploadfile_annotation_additional_05_edge_value_annotation():
+    result = is_uploadfile_or_nonable_uploadfile_annotation(annotation=[])
+    assert type(result).__name__ == 'bool'
+
+def test_is_uploadfile_or_nonable_uploadfile_annotation_additional_06_edge_value_annotation():
+    result = is_uploadfile_or_nonable_uploadfile_annotation(annotation={})
+    assert type(result).__name__ == 'bool'

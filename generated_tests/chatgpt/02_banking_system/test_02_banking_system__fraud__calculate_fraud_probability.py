@@ -42,3 +42,11 @@ def test_calculate_fraud_probability_08_upper_boundary_risk_score():
     result = calculate_fraud_probability(risk_score=86)
     assert type(result).__name__ == 'float'
     assert json.dumps(result, ensure_ascii=False, default=repr) == '73.1'
+
+def test_calculate_fraud_probability_additional_09_boundary_value_risk_score():
+    result = calculate_fraud_probability(risk_score=2)
+    assert type(result).__name__ == 'float'
+
+def test_calculate_fraud_probability_additional_10_boundary_value_risk_score():
+    result = calculate_fraud_probability(risk_score=3)
+    assert type(result).__name__ == 'float'

@@ -37,3 +37,7 @@ def test_validate_pin_07_combined_boundary_inputs():
     result = validate_pin(stored_pin=None, entered_pin=None)
     assert type(result).__name__ == 'bool'
     assert json.dumps(result, ensure_ascii=False, default=repr) == 'false'
+
+def test_validate_pin_additional_08_combined_edge_values():
+    result = validate_pin(stored_pin=None, entered_pin=False)
+    assert type(result).__name__ == 'bool'

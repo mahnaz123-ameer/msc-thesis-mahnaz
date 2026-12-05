@@ -17,3 +17,15 @@ def test_get_module_ns_of_03_zero_value_obj():
     result = get_module_ns_of(obj=0)
     assert type(result).__name__ == 'dict'
     assert json.dumps(result, ensure_ascii=False, default=repr) == '{}'
+
+def test_get_module_ns_of_additional_04_edge_value_obj():
+    result = get_module_ns_of(obj=1)
+    assert type(result).__name__ == 'dict'
+
+def test_get_module_ns_of_additional_05_edge_value_obj():
+    result = get_module_ns_of(obj=[])
+    assert type(result).__name__ == 'dict'
+
+def test_get_module_ns_of_additional_06_edge_value_obj():
+    result = get_module_ns_of(obj={})
+    assert type(result).__name__ == 'dict'

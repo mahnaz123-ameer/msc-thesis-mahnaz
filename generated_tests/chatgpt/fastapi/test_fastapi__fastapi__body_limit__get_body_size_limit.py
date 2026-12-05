@@ -27,3 +27,23 @@ def test_get_body_size_limit_05_duplicate_elements_limits():
     result = get_body_size_limit(1, 1)
     assert type(result).__name__ == 'int'
     assert json.dumps(result, ensure_ascii=False, default=repr) == '1'
+
+def test_get_body_size_limit_additional_06_edge_collection_limits():
+    result = get_body_size_limit(2)
+    assert type(result).__name__ == 'int'
+
+def test_get_body_size_limit_additional_07_edge_collection_limits():
+    result = get_body_size_limit('x')
+    assert type(result).__name__ == 'str'
+
+def test_get_body_size_limit_additional_08_edge_collection_limits():
+    result = get_body_size_limit('x', 'y')
+    assert type(result).__name__ == 'str'
+
+def test_get_body_size_limit_additional_09_edge_collection_limits():
+    result = get_body_size_limit(0)
+    assert type(result).__name__ == 'int'
+
+def test_get_body_size_limit_additional_10_edge_collection_limits():
+    result = get_body_size_limit('missing')
+    assert type(result).__name__ == 'str'

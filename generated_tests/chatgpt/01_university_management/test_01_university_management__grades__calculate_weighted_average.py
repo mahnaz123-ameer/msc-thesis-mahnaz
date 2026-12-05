@@ -28,3 +28,19 @@ def test_calculate_weighted_average_05_single_element_assessments():
 def test_calculate_weighted_average_06_duplicate_elements_assessments():
     with pytest.raises(TypeError):
         calculate_weighted_average(assessments=[1, 1])
+
+def test_calculate_weighted_average_additional_07_edge_collection_assessments():
+    with pytest.raises(TypeError):
+        calculate_weighted_average(assessments=[2])
+
+def test_calculate_weighted_average_additional_08_edge_collection_assessments():
+    with pytest.raises(ValueError):
+        calculate_weighted_average(assessments=['x'])
+
+def test_calculate_weighted_average_additional_09_edge_collection_assessments():
+    with pytest.raises(ValueError):
+        calculate_weighted_average(assessments=['x', 'y'])
+
+def test_calculate_weighted_average_additional_10_edge_collection_assessments():
+    with pytest.raises(TypeError):
+        calculate_weighted_average(assessments=[0])

@@ -46,3 +46,7 @@ def test_to_camel_09_alternate_value_snake():
     result = to_camel(snake='alreadyCamel_edge')
     assert type(result).__name__ == 'str'
     assert json.dumps(result, ensure_ascii=False, default=repr) == '"alreadycamelEdge"'
+
+def test_to_camel_additional_10_edge_string_snake():
+    result = to_camel(snake='edge')
+    assert type(result).__name__ == 'str'

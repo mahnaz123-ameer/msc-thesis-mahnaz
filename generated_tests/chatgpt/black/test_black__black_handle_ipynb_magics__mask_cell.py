@@ -22,3 +22,23 @@ def test_mask_cell_04_none_input_src():
 def test_mask_cell_05_alternate_value_src():
     result = mask_cell(src='x = 1\n_edge')
     assert type(result).__name__ == 'tuple'
+
+def test_mask_cell_additional_06_edge_string_src():
+    result = mask_cell(src='edge')
+    assert type(result).__name__ == 'tuple'
+
+def test_mask_cell_additional_07_edge_string_src():
+    result = mask_cell(src='test')
+    assert type(result).__name__ == 'tuple'
+
+def test_mask_cell_additional_08_edge_string_src():
+    result = mask_cell(src='unknown')
+    assert type(result).__name__ == 'tuple'
+
+def test_mask_cell_additional_09_edge_string_src():
+    result = mask_cell(src='x')
+    assert type(result).__name__ == 'tuple'
+
+def test_mask_cell_additional_10_edge_string_src():
+    result = mask_cell(src='A1')
+    assert type(result).__name__ == 'tuple'

@@ -42,3 +42,11 @@ def test_calculate_income_tax_08_upper_boundary_gross_salary():
     result = calculate_income_tax(gross_salary=50001)
     assert type(result).__name__ == 'float'
     assert json.dumps(result, ensure_ascii=False, default=repr) == '2083.43'
+
+def test_calculate_income_tax_additional_09_boundary_value_gross_salary():
+    result = calculate_income_tax(gross_salary=2)
+    assert type(result).__name__ == 'int'
+
+def test_calculate_income_tax_additional_10_boundary_value_gross_salary():
+    result = calculate_income_tax(gross_salary=3)
+    assert type(result).__name__ == 'int'

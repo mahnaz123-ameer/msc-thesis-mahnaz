@@ -30,3 +30,15 @@ def test_join_options_06_single_element_options():
 def test_join_options_07_duplicate_elements_options():
     with pytest.raises(TypeError):
         join_options(options=[1, 1])
+
+def test_join_options_additional_08_edge_collection_options():
+    with pytest.raises(TypeError):
+        join_options(options=[2])
+
+def test_join_options_additional_09_edge_collection_options():
+    result = join_options(options=['x'])
+    assert type(result).__name__ == 'tuple'
+
+def test_join_options_additional_10_edge_collection_options():
+    result = join_options(options=['x', 'y'])
+    assert type(result).__name__ == 'tuple'

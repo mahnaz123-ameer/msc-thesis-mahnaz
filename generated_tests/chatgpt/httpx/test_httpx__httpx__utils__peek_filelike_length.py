@@ -17,3 +17,15 @@ def test_peek_filelike_length_03_zero_value_stream():
     result = peek_filelike_length(stream=0)
     assert type(result).__name__ == 'NoneType'
     assert json.dumps(result, ensure_ascii=False, default=repr) == 'null'
+
+def test_peek_filelike_length_additional_04_edge_value_stream():
+    result = peek_filelike_length(stream=1)
+    assert type(result).__name__ == 'NoneType'
+
+def test_peek_filelike_length_additional_05_edge_value_stream():
+    result = peek_filelike_length(stream=[])
+    assert type(result).__name__ == 'NoneType'
+
+def test_peek_filelike_length_additional_06_edge_value_stream():
+    result = peek_filelike_length(stream={})
+    assert type(result).__name__ == 'NoneType'

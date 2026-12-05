@@ -21,3 +21,27 @@ def test_infer_target_version_04_unmatched_key_pyproject_toml():
     result = infer_target_version(pyproject_toml={'__edge__': 1})
     assert type(result).__name__ == 'NoneType'
     assert json.dumps(result, ensure_ascii=False, default=repr) == 'null'
+
+def test_infer_target_version_additional_05_alternate_mapping_pyproject_():
+    result = infer_target_version(pyproject_toml={'__case_0__': 0})
+    assert type(result).__name__ == 'NoneType'
+
+def test_infer_target_version_additional_06_alternate_mapping_pyproject_():
+    result = infer_target_version(pyproject_toml={'__case_1__': 1})
+    assert type(result).__name__ == 'NoneType'
+
+def test_infer_target_version_additional_07_alternate_mapping_pyproject_():
+    result = infer_target_version(pyproject_toml={'__case_2__': 2})
+    assert type(result).__name__ == 'NoneType'
+
+def test_infer_target_version_additional_08_alternate_mapping_pyproject_():
+    result = infer_target_version(pyproject_toml={'__case_3__': 3})
+    assert type(result).__name__ == 'NoneType'
+
+def test_infer_target_version_additional_09_alternate_mapping_pyproject_():
+    result = infer_target_version(pyproject_toml={'__case_4__': 4})
+    assert type(result).__name__ == 'NoneType'
+
+def test_infer_target_version_additional_10_alternate_mapping_pyproject_():
+    result = infer_target_version(pyproject_toml={'__case_5__': 5})
+    assert type(result).__name__ == 'NoneType'

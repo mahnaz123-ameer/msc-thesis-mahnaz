@@ -20,3 +20,27 @@ def test_get_failed_deliveries_03_none_input_deliveries():
 def test_get_failed_deliveries_04_unmatched_key_deliveries():
     with pytest.raises(TypeError):
         get_failed_deliveries(deliveries={'__edge__': 1})
+
+def test_get_failed_deliveries_additional_05_alternate_mapping_deliveries():
+    with pytest.raises(TypeError):
+        get_failed_deliveries(deliveries={'__case_0__': 0})
+
+def test_get_failed_deliveries_additional_06_alternate_mapping_deliveries():
+    with pytest.raises(TypeError):
+        get_failed_deliveries(deliveries={'__case_1__': 1})
+
+def test_get_failed_deliveries_additional_07_alternate_mapping_deliveries():
+    with pytest.raises(TypeError):
+        get_failed_deliveries(deliveries={'__case_2__': 2})
+
+def test_get_failed_deliveries_additional_08_alternate_mapping_deliveries():
+    with pytest.raises(TypeError):
+        get_failed_deliveries(deliveries={'__case_3__': 3})
+
+def test_get_failed_deliveries_additional_09_alternate_mapping_deliveries():
+    with pytest.raises(TypeError):
+        get_failed_deliveries(deliveries={'__case_4__': 4})
+
+def test_get_failed_deliveries_additional_10_alternate_mapping_deliveries():
+    with pytest.raises(TypeError):
+        get_failed_deliveries(deliveries={'__case_5__': 5})

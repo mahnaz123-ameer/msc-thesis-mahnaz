@@ -42,3 +42,11 @@ def test_calculate_level_08_upper_boundary_total_rides():
     result = calculate_level(total_rides=501)
     assert type(result).__name__ == 'str'
     assert json.dumps(result, ensure_ascii=False, default=repr) == '"Platinum"'
+
+def test_calculate_level_additional_09_boundary_value_total_rides():
+    result = calculate_level(total_rides=2)
+    assert type(result).__name__ == 'str'
+
+def test_calculate_level_additional_10_boundary_value_total_rides():
+    result = calculate_level(total_rides=3)
+    assert type(result).__name__ == 'str'

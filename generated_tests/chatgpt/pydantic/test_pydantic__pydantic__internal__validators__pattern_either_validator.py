@@ -14,3 +14,15 @@ def test_pattern_either_validator_02_empty_value_input_value():
 def test_pattern_either_validator_03_zero_value_input_value():
     with pytest.raises(Exception):
         pattern_either_validator(0)
+
+def test_pattern_either_validator_additional_04_edge_value_input_value():
+    with pytest.raises(Exception):
+        pattern_either_validator(1)
+
+def test_pattern_either_validator_additional_05_edge_value_input_value():
+    with pytest.raises(Exception):
+        pattern_either_validator([])
+
+def test_pattern_either_validator_additional_06_edge_value_input_value():
+    with pytest.raises(Exception):
+        pattern_either_validator({})

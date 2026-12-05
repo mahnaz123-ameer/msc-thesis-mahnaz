@@ -26,3 +26,19 @@ def test_measure_table_05_single_element_rows():
 def test_measure_table_06_duplicate_elements_rows():
     with pytest.raises(TypeError):
         measure_table(rows=[1, 1])
+
+def test_measure_table_additional_07_edge_collection_rows():
+    with pytest.raises(TypeError):
+        measure_table(rows=[2])
+
+def test_measure_table_additional_08_edge_collection_rows():
+    result = measure_table(rows=['x'])
+    assert type(result).__name__ == 'tuple'
+
+def test_measure_table_additional_09_edge_collection_rows():
+    result = measure_table(rows=['x', 'y'])
+    assert type(result).__name__ == 'tuple'
+
+def test_measure_table_additional_10_edge_collection_rows():
+    with pytest.raises(TypeError):
+        measure_table(rows=[0])

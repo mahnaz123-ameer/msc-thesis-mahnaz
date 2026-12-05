@@ -40,3 +40,11 @@ def test_update_not_none_08_combined_boundary_inputs():
     result = update_not_none(mapping={'__edge__': 1}, __edge__=1)
     assert type(result).__name__ == 'NoneType'
     assert json.dumps(result, ensure_ascii=False, default=repr) == 'null'
+
+def test_update_not_none_additional_09_alternate_mapping_mapping():
+    result = update_not_none(mapping={'__case_0__': 0})
+    assert type(result).__name__ == 'NoneType'
+
+def test_update_not_none_additional_10_alternate_mapping_mapping():
+    result = update_not_none(mapping={'__case_1__': 1})
+    assert type(result).__name__ == 'NoneType'

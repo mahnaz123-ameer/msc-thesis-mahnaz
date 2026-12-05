@@ -27,3 +27,11 @@ def test_calculate_order_item_count_05_zero_value_order():
     result = calculate_order_item_count(order=0)
     assert type(result).__name__ == 'int'
     assert json.dumps(result, ensure_ascii=False, default=repr) == '0'
+
+def test_calculate_order_item_count_additional_06_edge_value_order():
+    with pytest.raises(TypeError):
+        calculate_order_item_count(order=1)
+
+def test_calculate_order_item_count_additional_07_edge_value_order():
+    result = calculate_order_item_count(order=[])
+    assert type(result).__name__ == 'int'

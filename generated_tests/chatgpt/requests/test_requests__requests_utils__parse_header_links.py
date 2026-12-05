@@ -31,3 +31,19 @@ def test_parse_header_links_06_alternate_value_value():
     result = parse_header_links(value='<http:/.../front.jpeg>; rel=front; type="image/jpeg"_edge')
     assert type(result).__name__ == 'list'
     assert json.dumps(result, ensure_ascii=False, default=repr) == '[{"url": "http:/.../front.jpeg", "rel": "front", "type": "image/jpeg\\"_edge"}]'
+
+def test_parse_header_links_additional_07_edge_string_value():
+    result = parse_header_links(value='edge')
+    assert type(result).__name__ == 'list'
+
+def test_parse_header_links_additional_08_edge_string_value():
+    result = parse_header_links(value='test')
+    assert type(result).__name__ == 'list'
+
+def test_parse_header_links_additional_09_edge_string_value():
+    result = parse_header_links(value='unknown')
+    assert type(result).__name__ == 'list'
+
+def test_parse_header_links_additional_10_edge_string_value():
+    result = parse_header_links(value='x')
+    assert type(result).__name__ == 'list'

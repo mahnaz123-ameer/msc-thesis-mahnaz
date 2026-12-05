@@ -27,3 +27,19 @@ def test_max_delimiter_priority_05_single_element_children():
 def test_max_delimiter_priority_06_duplicate_elements_children():
     with pytest.raises(AttributeError):
         max_delimiter_priority(children=[1, 1])
+
+def test_max_delimiter_priority_additional_07_edge_collection_children():
+    with pytest.raises(AttributeError):
+        max_delimiter_priority(children=[2])
+
+def test_max_delimiter_priority_additional_08_edge_collection_children():
+    with pytest.raises(AttributeError):
+        max_delimiter_priority(children=['x'])
+
+def test_max_delimiter_priority_additional_09_edge_collection_children():
+    with pytest.raises(AttributeError):
+        max_delimiter_priority(children=['x', 'y'])
+
+def test_max_delimiter_priority_additional_10_edge_collection_children():
+    with pytest.raises(AttributeError):
+        max_delimiter_priority(children=[0])

@@ -1,54 +1,48 @@
 from fastapi.routing import serialize_response
-import json
-import pytest
+import asyncio
+
+def serialize(**kwargs):
+    return asyncio.run(serialize_response(**kwargs))
 
 
-def test_serialize_response_01_normal_example():
-    result = serialize_response(response_content=None)
-    assert type(result).__name__ == 'NoneType'
-    assert json.dumps(result, ensure_ascii=False, default=repr) == 'null'
+def test_none_response_is_preserved():
+    assert serialize(response_content=None) is None
 
-def test_serialize_response_02_empty_value_response_content():
-    result = serialize_response(response_content='')
-    assert type(result).__name__ == 'str'
-    assert json.dumps(result, ensure_ascii=False, default=repr) == '""'
 
-def test_serialize_response_03_zero_value_response_content():
-    result = serialize_response(response_content=0)
-    assert type(result).__name__ == 'int'
-    assert json.dumps(result, ensure_ascii=False, default=repr) == '0'
+def test_string_response_is_preserved():
+    assert serialize(response_content="hello") == "hello"
 
-def test_serialize_response_04_no_by_alias():
-    result = serialize_response(response_content=None, by_alias=False)
-    assert type(result).__name__ == 'NoneType'
-    assert json.dumps(result, ensure_ascii=False, default=repr) == 'null'
 
-def test_serialize_response_05_none_input_by_alias():
-    result = serialize_response(response_content=None, by_alias=None)
-    assert type(result).__name__ == 'NoneType'
-    assert json.dumps(result, ensure_ascii=False, default=repr) == 'null'
+def test_integer_response_is_preserved():
+    assert serialize(response_content=42) == 42
 
-def test_serialize_response_06_yes_exclude_unset():
-    result = serialize_response(response_content=None, exclude_unset=True)
-    assert type(result).__name__ == 'NoneType'
-    assert json.dumps(result, ensure_ascii=False, default=repr) == 'null'
 
-def test_serialize_response_07_none_input_exclude_unset():
-    result = serialize_response(response_content=None, exclude_unset=None)
-    assert type(result).__name__ == 'NoneType'
-    assert json.dumps(result, ensure_ascii=False, default=repr) == 'null'
+def test_boolean_response_is_preserved():
+    assert serialize(response_content=True) is True
 
-def test_serialize_response_08_yes_exclude_defaults():
-    result = serialize_response(response_content=None, exclude_defaults=True)
-    assert type(result).__name__ == 'NoneType'
-    assert json.dumps(result, ensure_ascii=False, default=repr) == 'null'
 
-def test_serialize_response_09_none_input_exclude_defaults():
-    result = serialize_response(response_content=None, exclude_defaults=None)
-    assert type(result).__name__ == 'NoneType'
-    assert json.dumps(result, ensure_ascii=False, default=repr) == 'null'
+def test_list_response_is_preserved():
+    assert serialize(response_content=[1, "two", None]) == [1, "two", None]
 
-def test_serialize_response_10_yes_exclude_none():
-    result = serialize_response(response_content=None, exclude_none=True)
-    assert type(result).__name__ == 'NoneType'
-    assert json.dumps(result, ensure_ascii=False, default=repr) == 'null'
+
+def test_nested_mapping_response_is_preserved():
+    data = {"items": [{"id": 1}], "active": True}
+    assert serialize(response_content=data) == data
+
+
+def test_empty_mapping_response_is_preserved():
+    assert serialize(response_content={}) == {}
+
+
+def test_alias_flag_does_not_change_unvalidated_response():
+    data = {"field_name": "value"}
+    assert serialize(response_content=data, by_alias=False) == data
+
+
+def test_exclude_flags_do_not_change_unvalidated_mapping():
+    data = {"value": None, "count": 0}
+    assert serialize(response_content=data, exclude_none=True, exclude_unset=True) == data
+
+
+def test_dump_json_still_serializes_unvalidated_data():
+    assert serialize(response_content={"ok": True}, dump_json=True) == {"ok": True}

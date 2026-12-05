@@ -14,3 +14,15 @@ def test_pattern_str_validator_02_empty_value_input_value():
 def test_pattern_str_validator_03_zero_value_input_value():
     with pytest.raises(Exception):
         pattern_str_validator(0)
+
+def test_pattern_str_validator_additional_04_edge_value_input_value():
+    with pytest.raises(Exception):
+        pattern_str_validator(1)
+
+def test_pattern_str_validator_additional_05_edge_value_input_value():
+    with pytest.raises(Exception):
+        pattern_str_validator([])
+
+def test_pattern_str_validator_additional_06_edge_value_input_value():
+    with pytest.raises(Exception):
+        pattern_str_validator({})

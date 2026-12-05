@@ -20,3 +20,27 @@ def test_get_online_drivers_03_none_input_drivers():
 def test_get_online_drivers_04_unmatched_key_drivers():
     with pytest.raises(TypeError):
         get_online_drivers(drivers={'__edge__': 1})
+
+def test_get_online_drivers_additional_05_alternate_mapping_drivers():
+    with pytest.raises(TypeError):
+        get_online_drivers(drivers={'__case_0__': 0})
+
+def test_get_online_drivers_additional_06_alternate_mapping_drivers():
+    with pytest.raises(TypeError):
+        get_online_drivers(drivers={'__case_1__': 1})
+
+def test_get_online_drivers_additional_07_alternate_mapping_drivers():
+    with pytest.raises(TypeError):
+        get_online_drivers(drivers={'__case_2__': 2})
+
+def test_get_online_drivers_additional_08_alternate_mapping_drivers():
+    with pytest.raises(TypeError):
+        get_online_drivers(drivers={'__case_3__': 3})
+
+def test_get_online_drivers_additional_09_alternate_mapping_drivers():
+    with pytest.raises(TypeError):
+        get_online_drivers(drivers={'__case_4__': 4})
+
+def test_get_online_drivers_additional_10_alternate_mapping_drivers():
+    with pytest.raises(TypeError):
+        get_online_drivers(drivers={'__case_5__': 5})

@@ -27,3 +27,19 @@ def test_contains_pragma_comment_05_single_element_comment_list():
 def test_contains_pragma_comment_06_duplicate_elements_comment_list():
     with pytest.raises(AttributeError):
         contains_pragma_comment(comment_list=[1, 1])
+
+def test_contains_pragma_comment_additional_07_edge_collection_comment_list():
+    with pytest.raises(AttributeError):
+        contains_pragma_comment(comment_list=[2])
+
+def test_contains_pragma_comment_additional_08_edge_collection_comment_list():
+    with pytest.raises(AttributeError):
+        contains_pragma_comment(comment_list=['x'])
+
+def test_contains_pragma_comment_additional_09_edge_collection_comment_list():
+    with pytest.raises(AttributeError):
+        contains_pragma_comment(comment_list=['x', 'y'])
+
+def test_contains_pragma_comment_additional_10_edge_collection_comment_list():
+    with pytest.raises(AttributeError):
+        contains_pragma_comment(comment_list=[0])

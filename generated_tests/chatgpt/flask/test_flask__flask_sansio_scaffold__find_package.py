@@ -26,3 +26,19 @@ def test_find_package_05_none_input_import_name():
 def test_find_package_06_alternate_value_import_name():
     result = find_package(import_name='hello_edge')
     assert type(result).__name__ == 'tuple'
+
+def test_find_package_additional_07_edge_string_import_name():
+    result = find_package(import_name='edge')
+    assert type(result).__name__ == 'tuple'
+
+def test_find_package_additional_08_edge_string_import_name():
+    result = find_package(import_name='test')
+    assert type(result).__name__ == 'tuple'
+
+def test_find_package_additional_09_edge_string_import_name():
+    result = find_package(import_name='unknown')
+    assert type(result).__name__ == 'tuple'
+
+def test_find_package_additional_10_edge_string_import_name():
+    result = find_package(import_name='x')
+    assert type(result).__name__ == 'tuple'

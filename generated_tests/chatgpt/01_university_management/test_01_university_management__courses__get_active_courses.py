@@ -20,3 +20,27 @@ def test_get_active_courses_03_none_input_courses():
 def test_get_active_courses_04_unmatched_key_courses():
     with pytest.raises(TypeError):
         get_active_courses(courses={'__edge__': 1})
+
+def test_get_active_courses_additional_05_alternate_mapping_courses():
+    with pytest.raises(TypeError):
+        get_active_courses(courses={'__case_0__': 0})
+
+def test_get_active_courses_additional_06_alternate_mapping_courses():
+    with pytest.raises(TypeError):
+        get_active_courses(courses={'__case_1__': 1})
+
+def test_get_active_courses_additional_07_alternate_mapping_courses():
+    with pytest.raises(TypeError):
+        get_active_courses(courses={'__case_2__': 2})
+
+def test_get_active_courses_additional_08_alternate_mapping_courses():
+    with pytest.raises(TypeError):
+        get_active_courses(courses={'__case_3__': 3})
+
+def test_get_active_courses_additional_09_alternate_mapping_courses():
+    with pytest.raises(TypeError):
+        get_active_courses(courses={'__case_4__': 4})
+
+def test_get_active_courses_additional_10_alternate_mapping_courses():
+    with pytest.raises(TypeError):
+        get_active_courses(courses={'__case_5__': 5})

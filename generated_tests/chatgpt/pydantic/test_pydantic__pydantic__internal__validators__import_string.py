@@ -20,3 +20,15 @@ def test_import_string_04_zero_value_value():
     result = import_string(value=0)
     assert type(result).__name__ == 'int'
     assert json.dumps(result, ensure_ascii=False, default=repr) == '0'
+
+def test_import_string_additional_05_edge_value_value():
+    result = import_string(value=1)
+    assert type(result).__name__ == 'int'
+
+def test_import_string_additional_06_edge_value_value():
+    result = import_string(value=[])
+    assert type(result).__name__ == 'list'
+
+def test_import_string_additional_07_edge_value_value():
+    result = import_string(value={})
+    assert type(result).__name__ == 'dict'

@@ -20,3 +20,27 @@ def test_get_active_rides_03_none_input_rides():
 def test_get_active_rides_04_unmatched_key_rides():
     with pytest.raises(TypeError):
         get_active_rides(rides={'__edge__': 1})
+
+def test_get_active_rides_additional_05_alternate_mapping_rides():
+    with pytest.raises(TypeError):
+        get_active_rides(rides={'__case_0__': 0})
+
+def test_get_active_rides_additional_06_alternate_mapping_rides():
+    with pytest.raises(TypeError):
+        get_active_rides(rides={'__case_1__': 1})
+
+def test_get_active_rides_additional_07_alternate_mapping_rides():
+    with pytest.raises(TypeError):
+        get_active_rides(rides={'__case_2__': 2})
+
+def test_get_active_rides_additional_08_alternate_mapping_rides():
+    with pytest.raises(TypeError):
+        get_active_rides(rides={'__case_3__': 3})
+
+def test_get_active_rides_additional_09_alternate_mapping_rides():
+    with pytest.raises(TypeError):
+        get_active_rides(rides={'__case_4__': 4})
+
+def test_get_active_rides_additional_10_alternate_mapping_rides():
+    with pytest.raises(TypeError):
+        get_active_rides(rides={'__case_5__': 5})

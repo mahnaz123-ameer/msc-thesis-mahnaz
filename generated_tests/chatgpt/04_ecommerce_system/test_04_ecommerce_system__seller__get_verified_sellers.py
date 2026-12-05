@@ -20,3 +20,27 @@ def test_get_verified_sellers_03_none_input_sellers():
 def test_get_verified_sellers_04_unmatched_key_sellers():
     with pytest.raises(TypeError):
         get_verified_sellers(sellers={'__edge__': 1})
+
+def test_get_verified_sellers_additional_05_alternate_mapping_sellers():
+    with pytest.raises(TypeError):
+        get_verified_sellers(sellers={'__case_0__': 0})
+
+def test_get_verified_sellers_additional_06_alternate_mapping_sellers():
+    with pytest.raises(TypeError):
+        get_verified_sellers(sellers={'__case_1__': 1})
+
+def test_get_verified_sellers_additional_07_alternate_mapping_sellers():
+    with pytest.raises(TypeError):
+        get_verified_sellers(sellers={'__case_2__': 2})
+
+def test_get_verified_sellers_additional_08_alternate_mapping_sellers():
+    with pytest.raises(TypeError):
+        get_verified_sellers(sellers={'__case_3__': 3})
+
+def test_get_verified_sellers_additional_09_alternate_mapping_sellers():
+    with pytest.raises(TypeError):
+        get_verified_sellers(sellers={'__case_4__': 4})
+
+def test_get_verified_sellers_additional_10_alternate_mapping_sellers():
+    with pytest.raises(TypeError):
+        get_verified_sellers(sellers={'__case_5__': 5})

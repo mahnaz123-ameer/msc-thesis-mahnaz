@@ -14,3 +14,15 @@ def test_iter_contained_typevars_02_empty_value_v():
 def test_iter_contained_typevars_03_zero_value_v():
     result = iter_contained_typevars(v=0)
     assert type(result).__name__ == 'generator'
+
+def test_iter_contained_typevars_additional_04_edge_value_v():
+    result = iter_contained_typevars(v=1)
+    assert type(result).__name__ == 'generator'
+
+def test_iter_contained_typevars_additional_05_edge_value_v():
+    result = iter_contained_typevars(v=[])
+    assert type(result).__name__ == 'generator'
+
+def test_iter_contained_typevars_additional_06_edge_value_v():
+    result = iter_contained_typevars(v={})
+    assert type(result).__name__ == 'generator'

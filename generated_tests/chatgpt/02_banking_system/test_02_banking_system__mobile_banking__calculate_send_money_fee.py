@@ -47,3 +47,7 @@ def test_calculate_send_money_fee_09_upper_boundary_amount():
     result = calculate_send_money_fee(amount=10002)
     assert type(result).__name__ == 'int'
     assert json.dumps(result, ensure_ascii=False, default=repr) == '20'
+
+def test_calculate_send_money_fee_additional_10_boundary_value_amount():
+    result = calculate_send_money_fee(amount=2)
+    assert type(result).__name__ == 'int'

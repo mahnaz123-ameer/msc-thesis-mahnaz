@@ -1,5 +1,6 @@
 from flask.cli import prepare_import
 import json
+from pathlib import Path
 import pytest
 
 
@@ -46,7 +47,7 @@ def test_prepare_import_08_sample_file_path():
 def test_prepare_import_09_empty_string_path():
     result = prepare_import(path='')
     assert type(result).__name__ == 'str'
-    assert json.dumps(result, ensure_ascii=False, default=repr) == '"T"'
+    assert result == Path.cwd().name
 
 def test_prepare_import_10_missing_value_path():
     result = prepare_import(path='__missing__')

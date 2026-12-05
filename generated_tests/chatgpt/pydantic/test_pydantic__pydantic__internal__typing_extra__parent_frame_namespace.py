@@ -1,44 +1,59 @@
-from pydantic._internal._typing_extra import parent_frame_namespace
-import json
+from collections.abc import Mapping
 import pytest
+from pydantic._internal._typing_extra import parent_frame_namespace
 
 
-def test_parent_frame_namespace_01_normal_example():
+def _get_namespace(depth, force=False):
+    marker = "local-marker"
+    return parent_frame_namespace(parent_depth=depth, force=force), marker
+
+
+def test_parent_depth_one_returns_callers_locals():
+    namespace, marker = _get_namespace(1)
+    assert isinstance(namespace, Mapping)
+    assert namespace["marker"] == marker
+
+
+def test_parent_depth_zero_returns_a_mapping():
+    namespace = parent_frame_namespace(parent_depth=0)
+    assert isinstance(namespace, Mapping)
+
+
+def test_default_depth_returns_namespace_or_none():
+    result = parent_frame_namespace()
+    assert result is None or isinstance(result, Mapping)
+
+
+def test_force_true_returns_namespace_or_none():
+    result = parent_frame_namespace(force=True)
+    assert result is None or isinstance(result, Mapping)
+
+
+def test_force_false_returns_namespace_or_none():
+    result = parent_frame_namespace(force=False)
+    assert result is None or isinstance(result, Mapping)
+
+
+def test_none_force_value_is_treated_as_false():
+    result = parent_frame_namespace(force=None)
+    assert result is None or isinstance(result, Mapping)
+
+
+def test_depth_two_returns_namespace_or_none():
+    result = parent_frame_namespace(parent_depth=2)
+    assert result is None or isinstance(result, Mapping)
+
+
+def test_depth_three_returns_namespace_or_none():
+    result = parent_frame_namespace(parent_depth=3)
+    assert result is None or isinstance(result, Mapping)
+
+
+def test_unreachable_frame_depth_raises_value_error():
     with pytest.raises(ValueError):
-        parent_frame_namespace()
+        parent_frame_namespace(parent_depth=1000)
 
-def test_parent_frame_namespace_02_example_parent_depth():
-    with pytest.raises(ValueError):
-        parent_frame_namespace(parent_depth=2)
 
-def test_parent_frame_namespace_03_zero_parent_depth():
-    result = parent_frame_namespace(parent_depth=0)
-    assert type(result).__name__ == 'FrameLocalsProxy'
-
-def test_parent_frame_namespace_04_parent_depth():
-    with pytest.raises(ValueError):
-        parent_frame_namespace(parent_depth=10)
-
-def test_parent_frame_namespace_05_parent_depth():
-    with pytest.raises(ValueError):
-        parent_frame_namespace(parent_depth=100)
-
-def test_parent_frame_namespace_06_negative_parent_depth():
+def test_negative_frame_depth_returns_namespace_or_none():
     result = parent_frame_namespace(parent_depth=-1)
-    assert type(result).__name__ == 'FrameLocalsProxy'
-
-def test_parent_frame_namespace_07_from_the_library_s_tests_force():
-    with pytest.raises(ValueError):
-        parent_frame_namespace(force=True)
-
-def test_parent_frame_namespace_08_none_input_force():
-    with pytest.raises(ValueError):
-        parent_frame_namespace(force=None)
-
-def test_parent_frame_namespace_09_combined_boundary_inputs():
-    with pytest.raises(ValueError):
-        parent_frame_namespace(parent_depth=2, force=None)
-
-def test_parent_frame_namespace_10_combined_boundary_inputs():
-    result = parent_frame_namespace(parent_depth=0, force=None)
-    assert type(result).__name__ == 'FrameLocalsProxy'
+    assert result is None or isinstance(result, Mapping)

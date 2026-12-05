@@ -17,3 +17,15 @@ def test_make_str_03_zero_value_value():
     result = make_str(value=0)
     assert type(result).__name__ == 'str'
     assert json.dumps(result, ensure_ascii=False, default=repr) == '"0"'
+
+def test_make_str_additional_04_edge_value_value():
+    result = make_str(value=1)
+    assert type(result).__name__ == 'str'
+
+def test_make_str_additional_05_edge_value_value():
+    result = make_str(value=[])
+    assert type(result).__name__ == 'str'
+
+def test_make_str_additional_06_edge_value_value():
+    result = make_str(value={})
+    assert type(result).__name__ == 'str'

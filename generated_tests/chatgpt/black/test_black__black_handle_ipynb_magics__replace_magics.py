@@ -22,3 +22,23 @@ def test_replace_magics_04_none_input_src():
 def test_replace_magics_05_alternate_value_src():
     result = replace_magics(src='x = 1\n_edge')
     assert type(result).__name__ == 'tuple'
+
+def test_replace_magics_additional_06_edge_string_src():
+    result = replace_magics(src='edge')
+    assert type(result).__name__ == 'tuple'
+
+def test_replace_magics_additional_07_edge_string_src():
+    result = replace_magics(src='test')
+    assert type(result).__name__ == 'tuple'
+
+def test_replace_magics_additional_08_edge_string_src():
+    result = replace_magics(src='unknown')
+    assert type(result).__name__ == 'tuple'
+
+def test_replace_magics_additional_09_edge_string_src():
+    result = replace_magics(src='x')
+    assert type(result).__name__ == 'tuple'
+
+def test_replace_magics_additional_10_edge_string_src():
+    result = replace_magics(src='A1')
+    assert type(result).__name__ == 'tuple'

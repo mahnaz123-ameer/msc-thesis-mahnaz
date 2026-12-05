@@ -26,3 +26,23 @@ def test_calculate_lab_test_fee_05_duplicate_elements_tests():
     result = calculate_lab_test_fee(tests=[1, 1])
     assert type(result).__name__ == 'NoneType'
     assert json.dumps(result, ensure_ascii=False, default=repr) == 'null'
+
+def test_calculate_lab_test_fee_additional_06_edge_collection_tests():
+    result = calculate_lab_test_fee(tests=[2])
+    assert type(result).__name__ == 'NoneType'
+
+def test_calculate_lab_test_fee_additional_07_edge_collection_tests():
+    result = calculate_lab_test_fee(tests=['x'])
+    assert type(result).__name__ == 'NoneType'
+
+def test_calculate_lab_test_fee_additional_08_edge_collection_tests():
+    result = calculate_lab_test_fee(tests=['x', 'y'])
+    assert type(result).__name__ == 'NoneType'
+
+def test_calculate_lab_test_fee_additional_09_edge_collection_tests():
+    result = calculate_lab_test_fee(tests=[0])
+    assert type(result).__name__ == 'NoneType'
+
+def test_calculate_lab_test_fee_additional_10_edge_collection_tests():
+    result = calculate_lab_test_fee(tests=['missing'])
+    assert type(result).__name__ == 'NoneType'

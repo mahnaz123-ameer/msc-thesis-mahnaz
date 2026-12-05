@@ -20,3 +20,27 @@ def test_calculate_total_hospital_capacity_03_none_input_wards():
 def test_calculate_total_hospital_capacity_04_unmatched_key_wards():
     with pytest.raises(TypeError):
         calculate_total_hospital_capacity(wards={'__edge__': 1})
+
+def test_calculate_total_hospital_capacity_additional_05_alternate_mapping_wards():
+    with pytest.raises(TypeError):
+        calculate_total_hospital_capacity(wards={'__case_0__': 0})
+
+def test_calculate_total_hospital_capacity_additional_06_alternate_mapping_wards():
+    with pytest.raises(TypeError):
+        calculate_total_hospital_capacity(wards={'__case_1__': 1})
+
+def test_calculate_total_hospital_capacity_additional_07_alternate_mapping_wards():
+    with pytest.raises(TypeError):
+        calculate_total_hospital_capacity(wards={'__case_2__': 2})
+
+def test_calculate_total_hospital_capacity_additional_08_alternate_mapping_wards():
+    with pytest.raises(TypeError):
+        calculate_total_hospital_capacity(wards={'__case_3__': 3})
+
+def test_calculate_total_hospital_capacity_additional_09_alternate_mapping_wards():
+    with pytest.raises(TypeError):
+        calculate_total_hospital_capacity(wards={'__case_4__': 4})
+
+def test_calculate_total_hospital_capacity_additional_10_alternate_mapping_wards():
+    with pytest.raises(TypeError):
+        calculate_total_hospital_capacity(wards={'__case_5__': 5})

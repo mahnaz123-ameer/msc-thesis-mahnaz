@@ -31,3 +31,19 @@ def test_is_valid_cidr_06_alternate_value_string_network():
     result = is_valid_cidr(string_network='192.168.1.0/24_edge')
     assert type(result).__name__ == 'bool'
     assert json.dumps(result, ensure_ascii=False, default=repr) == 'false'
+
+def test_is_valid_cidr_additional_07_edge_string_string_network():
+    result = is_valid_cidr(string_network='edge')
+    assert type(result).__name__ == 'bool'
+
+def test_is_valid_cidr_additional_08_edge_string_string_network():
+    result = is_valid_cidr(string_network='test')
+    assert type(result).__name__ == 'bool'
+
+def test_is_valid_cidr_additional_09_edge_string_string_network():
+    result = is_valid_cidr(string_network='unknown')
+    assert type(result).__name__ == 'bool'
+
+def test_is_valid_cidr_additional_10_edge_string_string_network():
+    result = is_valid_cidr(string_network='x')
+    assert type(result).__name__ == 'bool'

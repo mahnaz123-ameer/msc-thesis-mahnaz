@@ -41,3 +41,11 @@ def test_validate_max_body_size_08_upper_boundary_max_body_size():
     result = validate_max_body_size(max_body_size=11)
     assert type(result).__name__ == 'NoneType'
     assert json.dumps(result, ensure_ascii=False, default=repr) == 'null'
+
+def test_validate_max_body_size_additional_09_boundary_value_max_body_size():
+    result = validate_max_body_size(max_body_size=2)
+    assert type(result).__name__ == 'NoneType'
+
+def test_validate_max_body_size_additional_10_boundary_value_max_body_size():
+    result = validate_max_body_size(max_body_size=3)
+    assert type(result).__name__ == 'NoneType'
