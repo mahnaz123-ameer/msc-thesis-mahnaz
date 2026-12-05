@@ -1,0 +1,24 @@
+{
+ "tool": "gemini",
+ "tool_name": "Gemini",
+ "source": "api",
+ "model": "gemini-3.5-flash-lite",
+ "saved_at": "2026-12-06 02:39:02",
+ "test_functions": 6,
+ "syntax_ok": true,
+ "usage": {
+  "input_tokens": 295,
+  "output_tokens": 1048
+ },
+ "raw_answer_chars": 3130,
+ "run": {
+  "ran_at": "2026-12-06 02:39:03",
+  "total": 6,
+  "passed": 5,
+  "failed": 1,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": ".....F                                                                   [100%]\n=================================== FAILURES ===================================\n___________ test_get_course_attendance_summary_boundary_eligibility ____________\n\nmock_calculate_percentage = <MagicMock name='calculate_attendance_percentage' id='4371850176'>\n\n    def test_get_course_attendance_summary_boundary_eligibility(mock_calculate_percentage):\n        records = {\n            \"s1\": {\"CS101\": []},\n            \"s2\": {\"CS101\": []}\n        }\n        # Exactly 75.0 should be eligible, just below 75.0 should not\n        mock_calculate_percentage.side_effect = [75.0, 74.99]\n    \n        summary = get_course_attendance_summary(records, \"CS101\")\n    \n>       assert summary == {\n            \"total_students\": 2,\n            \"average_attendance\": 74.995, # (75.0 + 74.99) / 2 = 74.995 -> rounded to 2 decimals\n            \"highest\": 75.0,\n            \"lowest\": 74.99,\n            \"eligible_count\": 1,\n        }\nE       AssertionError: assert {'total_stude...': 74.99, ...} == {'total_stude...': 74.99, ...}\nE         \nE         Omitting 4 identical items, use -vv to show\nE         Differing items:\nE         {'average_attendance': 75.0} != {'average_attendance': 74.995}\nE         Use -v to get more diff\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/01_university_management/test_01_university_management__attendance__get_course_attendance_summary.py:94: AssertionError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmp4nzidjn2::test_get_course_attendance_summary_boundary_eligibility\n1 failed, 5 passed in 0.03s\n"
+ }
+}

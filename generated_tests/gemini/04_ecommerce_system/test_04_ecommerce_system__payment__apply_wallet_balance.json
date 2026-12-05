@@ -1,0 +1,24 @@
+{
+ "tool": "gemini",
+ "tool_name": "Gemini",
+ "source": "api",
+ "model": "gemini-3.5-flash-lite",
+ "saved_at": "2026-12-06 02:22:11",
+ "test_functions": 7,
+ "syntax_ok": true,
+ "usage": {
+  "input_tokens": 233,
+  "output_tokens": 728
+ },
+ "raw_answer_chars": 2193,
+ "run": {
+  "ran_at": "2026-12-06 02:22:11",
+  "total": 7,
+  "passed": 6,
+  "failed": 1,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": "....F..                                                                  [100%]\n=================================== FAILURES ===================================\n________________________ test_floating_point_precision _________________________\n\n    def test_floating_point_precision():\n        \"\"\"Test that amounts and remaining balances are correctly rounded to 2 decimal places.\"\"\"\n        wallets = {\"user1\": 10.333}\n        used, remaining = apply_wallet_balance(wallets, \"user1\", 5.111)\n    \n        assert used == 5.11\n        assert remaining == 0.0\n>       assert wallets[\"user1\"] == 5.223\nE       assert 5.222 == 5.223\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/04_ecommerce_system/test_04_ecommerce_system__payment__apply_wallet_balance.py:52: AssertionError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpnqcbup6z::test_floating_point_precision\n1 failed, 6 passed in 0.02s\n"
+ }
+}

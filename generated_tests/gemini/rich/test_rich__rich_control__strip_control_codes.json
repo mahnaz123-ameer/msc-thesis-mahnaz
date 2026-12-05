@@ -1,0 +1,24 @@
+{
+ "tool": "gemini",
+ "tool_name": "Gemini",
+ "source": "api",
+ "model": "gemini-3.5-flash-lite",
+ "saved_at": "2026-12-06 02:33:33",
+ "test_functions": 7,
+ "syntax_ok": true,
+ "usage": {
+  "input_tokens": 226,
+  "output_tokens": 629
+ },
+ "raw_answer_chars": 2163,
+ "run": {
+  "ran_at": "2026-12-06 02:33:33",
+  "total": 7,
+  "passed": 3,
+  "failed": 4,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": "F..FF.F                                                                  [100%]\n=================================== FAILURES ===================================\n_______________________ test_strip_control_codes_normal ________________________\n\n    def test_strip_control_codes_normal():\n        \"\"\"Test removing typical ANSI escape/control codes from a string.\"\"\"\n        # Standard SGR (Select Graphic Rendition) ANSI escape sequence embedded in text\n        text = \"Hello \\x1b[31mWorld\\x1b[0m!\"\n>       assert strip_control_codes(text) == \"Hello World!\"\nE       AssertionError: assert 'Hello \\x1b[31mWorld\\x1b[0m!' == 'Hello World!'\nE         \nE         - Hello World!\nE         + Hello \u001b[31mWorld\u001b[0m!\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/rich/test_rich__rich_control__strip_control_codes.py:9: AssertionError\n_____________________ test_strip_control_codes_only_codes ______________________\n\n    def test_strip_control_codes_only_codes():\n        \"\"\"Test a string consisting solely of control codes.\"\"\"\n        text = \"\\x1b[31m\\x1b[0m\\x07\"\n>       assert strip_control_codes(text) == \"\"\nE       AssertionError: assert '\\x1b[31m\\x1b[0m' == ''\nE         \nE         + \u001b[31m\u001b[0m\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/rich/test_rich__rich_control__strip_control_codes.py:26: AssertionError\n_______________ test_strip_control_codes_various_ascii_controls ________________\n\n    def test_strip_control_codes_various_ascii_controls():\n        \"\"\"Test stripping various ASCII control characters (like bell, backspace, etc.).\"\"\"\n        # \\x07 (bell), \\x08 (backspace), \\x1b (escape)\n        text = \"A\\x07B\\x08C\\x1bD\"\n        result = strip_control_codes(text)\n        # Depending on the exact translation table, typical C0 control codes are stripped.\n        # Let's verify that the control codes are removed.\n        assert \"\\x07\" not in result\n        assert \"\\x08\" not in result\n>       assert \"\\x1b\" not in result\nE       AssertionError: assert '\\x1b' not in 'ABC\\x1bD'\nE         \nE         '\\x1b' is contained here:\nE           ABC\u001bD\nE         ?    +\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/rich/test_rich__rich_control__strip_control_codes.py:38: AssertionError\n___________________ test_strip_control_codes_invalid_inputs ____________________\n\n    def test_strip_control_codes_invalid_inputs():\n        \"\"\"Test edge cases with invalid types where str methods would fail or raise TypeError.\"\"\"\n        with pytest.raises(TypeError):\n            # Passing an integer instead of a string should raise a TypeError in .translate()\n>           strip_control_codes(123)  # type: ignore\n            ^^^^^^^^^^^^^^^^^^^^^^^^\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/rich/test_rich__rich_control__strip_control_codes.py:53: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\ntext = 123, _translate_table = {7: None, 8: None, 11: None, 12: None, ...}\n\n    def strip_control_codes(\n        text: str, _translate_table: dict[int, None] = _CONTROL_STRIP_TRANSLATE\n    ) -> str:\n        \"\"\"Remove control codes from text.\n    \n        Args:\n            text (str): A string possibly contain control codes.\n    \n        Returns:\n            str: String with control codes removed.\n        \"\"\"\n>       return text.translate(_translate_table)\n               ^^^^^^^^^^^^^^\nE       AttributeError: 'int' object has no attribute 'translate'\n\n/Users/mahnazameer/msc-thesis-mahnaz/research_projects/rich/rich/control.py:192: AttributeError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpq0rfmv86::test_strip_control_codes_normal\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpq0rfmv86::test_strip_control_codes_only_codes\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpq0rfmv86::test_strip_control_codes_various_ascii_controls\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpq0rfmv86::test_strip_control_codes_invalid_inputs\n4 failed, 3 passed in 0.03s\n"
+ }
+}

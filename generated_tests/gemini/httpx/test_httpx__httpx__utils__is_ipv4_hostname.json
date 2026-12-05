@@ -1,0 +1,24 @@
+{
+ "tool": "gemini",
+ "tool_name": "Gemini",
+ "source": "api",
+ "model": "gemini-3.5-flash-lite",
+ "saved_at": "2026-12-06 02:30:41",
+ "test_functions": 3,
+ "syntax_ok": true,
+ "usage": {
+  "input_tokens": 185,
+  "output_tokens": 428
+ },
+ "raw_answer_chars": 995,
+ "run": {
+  "ran_at": "2026-12-06 02:30:41",
+  "total": 20,
+  "passed": 19,
+  "failed": 1,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": "..................F.                                                     [100%]\n=================================== FAILURES ===================================\n_________________ test_is_ipv4_hostname_invalid[127.0.0.1/33] __________________\n\nhostname = '127.0.0.1/33'\n\n    @pytest.mark.parametrize(\n        \"hostname\",\n        [\n            \"example.com\",\n            \"localhost\",\n            \"256.0.0.1\",\n            \"192.168.1\",\n            \"192.168.1.1.1\",\n            \"abc.def.ghi.jkl\",\n            \"::1\",\n            \"2001:db8::\",\n            \"\",\n            \"   \",\n            \"127.0.0.1/33\",\n            \"invalid/127.0.0.1\",\n        ],\n    )\n    def test_is_ipv4_hostname_invalid(hostname: str) -> None:\n>       assert is_ipv4_hostname(hostname) is False\nE       AssertionError: assert True is False\nE        +  where True = is_ipv4_hostname('127.0.0.1/33')\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/httpx/test_httpx__httpx__utils__is_ipv4_hostname.py:49: AssertionError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmp5k4hoj1b::test_is_ipv4_hostname_invalid[127.0.0.1/33]\n1 failed, 19 passed in 0.05s\n"
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "tool": "gemini",
+ "tool_name": "Gemini",
+ "source": "api",
+ "model": "gemini-3.5-flash-lite",
+ "saved_at": "2026-12-06 02:30:47",
+ "test_functions": 5,
+ "syntax_ok": true,
+ "usage": {
+  "input_tokens": 228,
+  "output_tokens": 421
+ },
+ "raw_answer_chars": 1546,
+ "run": {
+  "ran_at": "2026-12-06 02:30:47",
+  "total": 5,
+  "passed": 4,
+  "failed": 1,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": "....F                                                                    [100%]\n=================================== FAILURES ===================================\n________________________ test_get_origin_invalid_inputs ________________________\n\n    def test_get_origin_invalid_inputs():\n        # Edge cases where attributes might raise errors or non-standard inputs\n        class BadAttribute:\n            @property\n            def __pydantic_generic_metadata__(self):\n                raise AttributeError(\"fail\")\n    \n>       with pytest.raises(AttributeError):\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nE       Failed: DID NOT RAISE AttributeError\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/pydantic/test_pydantic__pydantic__internal__generics__get_origin.py:47: Failed\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmp_9pqt1f5::test_get_origin_invalid_inputs\n1 failed, 4 passed in 0.03s\n"
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "tool": "gemini",
+ "tool_name": "Gemini",
+ "source": "api",
+ "model": "gemini-3.8-flash",
+ "saved_at": "2026-12-06 01:49:59",
+ "test_functions": 19,
+ "syntax_ok": true,
+ "usage": {
+  "input_tokens": 188,
+  "output_tokens": 1201
+ },
+ "raw_answer_chars": 3258,
+ "run": {
+  "ran_at": "2026-12-06 01:50:00",
+  "total": 19,
+  "passed": 17,
+  "failed": 2,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": "..........F......F.                                                      [100%]\n=================================== FAILURES ===================================\n____________________ test_exam_highest_missing_results_key _____________________\n\n    def test_exam_highest_missing_results_key():\n        exams = {\"CS101\": {}}\n>       assert get_exam_highest(exams, \"CS101\") is None\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/01_university_management/test_01_university_management__examination__get_exam_highest.py:63: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n/Users/mahnazameer/msc-thesis-mahnaz/research_projects/01_university_management/examination.py:65: in get_exam_highest\n    results = get_exam_results(exams, exam_id)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\nexams = {'CS101': {}}, exam_id = 'CS101'\n\n    def get_exam_results(exams, exam_id):\n        \"\"\"Get all results for an exam.\"\"\"\n        if exam_id not in exams:\n            return {}\n>       return exams[exam_id][\"results\"]\n               ^^^^^^^^^^^^^^^^^^^^^^^^^\nE       KeyError: 'results'\n\n/Users/mahnazameer/msc-thesis-mahnaz/research_projects/01_university_management/examination.py:52: KeyError\n_____________________ test_exam_highest_invalid_exams_type _____________________\n\n    def test_exam_highest_invalid_exams_type():\n>       with pytest.raises((TypeError, AttributeError)):\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nE       Failed: DID NOT RAISE any of (TypeError, AttributeError)\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/01_university_management/test_01_university_management__examination__get_exam_highest.py:97: Failed\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpvq_xhg4y::test_exam_highest_missing_results_key\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpvq_xhg4y::test_exam_highest_invalid_exams_type\n2 failed, 17 passed in 0.03s\n"
+ }
+}

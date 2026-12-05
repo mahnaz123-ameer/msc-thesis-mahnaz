@@ -1,0 +1,24 @@
+{
+ "tool": "gemini",
+ "tool_name": "Gemini",
+ "source": "api",
+ "model": "gemini-3.5-flash-lite",
+ "saved_at": "2026-12-06 02:33:39",
+ "test_functions": 9,
+ "syntax_ok": true,
+ "usage": {
+  "input_tokens": 540,
+  "output_tokens": 784
+ },
+ "raw_answer_chars": 2270,
+ "run": {
+  "ran_at": "2026-12-06 02:33:39",
+  "total": 9,
+  "passed": 7,
+  "failed": 2,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": "...F.F...                                                                [100%]\n=================================== FAILURES ===================================\n_________________________ test_pretty_repr_indent_size _________________________\n\n    def test_pretty_repr_indent_size():\n        data = {\"key\": [1, 2]}\n        result_indent_2 = pretty_repr(data, max_width=1, indent_size=2, expand_all=True)\n        result_indent_4 = pretty_repr(data, max_width=1, indent_size=4, expand_all=True)\n    \n        # Check that indentation difference is reflected in the output\n>       assert \"  key\" in result_indent_2\nE       assert '  key' in \"{\\n  'key': [\\n    1,\\n    2\\n  ]\\n}\"\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/rich/test_rich__rich_pretty__pretty_repr.py:37: AssertionError\n_________________________ test_pretty_repr_max_string __________________________\n\n    def test_pretty_repr_max_string():\n        long_string = \"a\" * 100\n        result = pretty_repr(long_string, max_string=10)\n        assert len(result) < 50\n>       assert \"...\" in result\nE       assert '...' in \"'aaaaaaaaaa'+90\"\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/rich/test_rich__rich_pretty__pretty_repr.py:51: AssertionError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpfth66hfn::test_pretty_repr_indent_size\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpfth66hfn::test_pretty_repr_max_string\n2 failed, 7 passed in 0.04s\n"
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "tool": "gemini",
+ "tool_name": "Gemini",
+ "source": "api",
+ "model": "gemini-3.5-flash-lite",
+ "saved_at": "2026-12-06 02:31:20",
+ "test_functions": 8,
+ "syntax_ok": true,
+ "usage": {
+  "input_tokens": 242,
+  "output_tokens": 474
+ },
+ "raw_answer_chars": 1478,
+ "run": {
+  "ran_at": "2026-12-06 02:31:20",
+  "total": 8,
+  "passed": 6,
+  "failed": 2,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": "..F.F...                                                                 [100%]\n=================================== FAILURES ===================================\n________________________ test_to_pascal_already_pascal _________________________\n\n    def test_to_pascal_already_pascal():\n        # .title() turns 'HelloWorld' into 'HelloWorld' via title-casing\n>       assert to_pascal(\"HelloWorld\") == \"HelloWorld\"\nE       AssertionError: assert 'Helloworld' == 'HelloWorld'\nE         \nE         - HelloWorld\nE         ?      ^\nE         + Helloworld\nE         ?      ^\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/pydantic/test_pydantic__pydantic_alias_generators__to_pascal.py:17: AssertionError\n____________________ test_to_pascal_consecutive_underscores ____________________\n\n    def test_to_pascal_consecutive_underscores():\n        # Consecutive underscores lead to empty intermediate parts in title()\n>       assert to_pascal(\"hello__world\") == \"Hello_World\"\nE       AssertionError: assert 'Hello__World' == 'Hello_World'\nE         \nE         - Hello_World\nE         + Hello__World\nE         ?       +\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/pydantic/test_pydantic__pydantic_alias_generators__to_pascal.py:28: AssertionError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmprohj5los::test_to_pascal_already_pascal\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmprohj5los::test_to_pascal_consecutive_underscores\n2 failed, 6 passed in 0.03s\n"
+ }
+}

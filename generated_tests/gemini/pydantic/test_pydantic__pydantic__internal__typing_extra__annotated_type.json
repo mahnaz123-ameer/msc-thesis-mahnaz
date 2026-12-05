@@ -1,0 +1,24 @@
+{
+ "tool": "gemini",
+ "tool_name": "Gemini",
+ "source": "api",
+ "model": "gemini-3.5-flash-lite",
+ "saved_at": "2026-12-06 02:31:14",
+ "test_functions": 4,
+ "syntax_ok": true,
+ "usage": {
+  "input_tokens": 206,
+  "output_tokens": 333
+ },
+ "raw_answer_chars": 1177,
+ "run": {
+  "ran_at": "2026-12-06 02:31:14",
+  "total": 4,
+  "passed": 3,
+  "failed": 1,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": ".F..                                                                     [100%]\n=================================== FAILURES ===================================\n__________________________ test_annotated_type_nested __________________________\n\n    def test_annotated_type_nested():\n        # Annotated wrapping another Annotated\n        Inner = Annotated[int, \"inner\"]\n        Outer = Annotated[Inner, \"outer\"]\n        # get_origin(Outer) is Annotated, so it returns its __origin__, which is Inner\n>       assert annotated_type(Outer) == Inner\nE       AssertionError: assert <class 'int'> == typing.Annotated[int, 'inner']\nE        +  where <class 'int'> = annotated_type(typing.Annotated[int, 'inner', 'outer'])\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/pydantic/test_pydantic__pydantic__internal__typing_extra__annotated_type.py:19: AssertionError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmp59f205tc::test_annotated_type_nested\n1 failed, 3 passed in 0.02s\n"
+ }
+}

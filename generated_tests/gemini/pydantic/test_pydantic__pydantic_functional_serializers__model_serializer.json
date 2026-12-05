@@ -1,0 +1,24 @@
+{
+ "tool": "gemini",
+ "tool_name": "Gemini",
+ "source": "api",
+ "model": "gemini-3.5-flash-lite",
+ "saved_at": "2026-12-06 02:31:22",
+ "test_functions": 6,
+ "syntax_ok": true,
+ "usage": {
+  "input_tokens": 168,
+  "output_tokens": 658
+ },
+ "raw_answer_chars": 2299,
+ "run": {
+  "ran_at": "2026-12-06 02:31:22",
+  "total": 6,
+  "passed": 5,
+  "failed": 1,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": ".....F                                                                   [100%]\n=================================== FAILURES ===================================\n___________________ test_model_serializer_invalid_arguments ____________________\n\n    def test_model_serializer_invalid_arguments():\n        # Invalid mode should raise configuration errors during class construction\n        with pytest.raises((ValidationError, ValueError, TypeError)):\n>           class Model(BaseModel):\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/pydantic/test_pydantic__pydantic_functional_serializers__model_serializer.py:77: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n/Users/mahnazameer/msc-thesis-mahnaz/research_projects/pydantic/pydantic/_internal/_model_construction.py:252: in __new__\n    complete_model_class(\n/Users/mahnazameer/msc-thesis-mahnaz/research_projects/pydantic/pydantic/_internal/_model_construction.py:613: in complete_model_class\n    schema = gen_schema.generate_schema(cls)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/Users/mahnazameer/msc-thesis-mahnaz/research_projects/pydantic/pydantic/_internal/_generate_schema.py:824: in generate_schema\n    schema = self._generate_schema_inner(obj, origin)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/Users/mahnazameer/msc-thesis-mahnaz/research_projects/pydantic/pydantic/_internal/_generate_schema.py:1107: in _generate_schema_inner\n    return self._model_schema(obj)\n           ^^^^^^^^^^^^^^^^^^^^^^^\n/Users/mahnazameer/msc-thesis-mahnaz/research_projects/pydantic/pydantic/_internal/_generate_schema.py:972: in _model_schema\n    schema = self._apply_model_serializers(model_schema, decorators.model_serializers.values())\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/Users/mahnazameer/msc-thesis-mahnaz/research_projects/pydantic/pydantic/_internal/_generate_schema.py:2531: in _apply_model_serializers\n    info_arg = inspect_model_serializer(serializer.func, serializer.info.mode)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/Users/mahnazameer/msc-thesis-mahnaz/research_projects/pydantic/pydantic/_internal/_decorators.py:643: in inspect_model_serializer\n    info_arg = _serializer_info_arg(mode, count_positional_required_params(sig))\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\nmode = 'invalid_mode', n_positional = 1\n\n    def _serializer_info_arg(mode: Literal['plain', 'wrap'], n_positional: int) -> bool | None:\n        if mode == 'plain':\n            if n_positional == 1:\n                # (input_value: Any, /) -> Any\n                return False\n            elif n_positional == 2:\n                # (model: Any, input_value: Any, /) -> Any\n                return True\n        else:\n>           assert mode == 'wrap', f\"invalid mode: {mode!r}, expected 'plain' or 'wrap'\"\n                   ^^^^^^^^^^^^^^\nE           AssertionError: invalid mode: 'invalid_mode', expected 'plain' or 'wrap'\n\n/Users/mahnazameer/msc-thesis-mahnaz/research_projects/pydantic/pydantic/_internal/_decorators.py:662: AssertionError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmp65nuznw7::test_model_serializer_invalid_arguments\n1 failed, 5 passed in 0.07s\n"
+ }
+}

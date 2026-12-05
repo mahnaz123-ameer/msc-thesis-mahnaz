@@ -1,0 +1,24 @@
+{
+ "tool": "gemini",
+ "tool_name": "Gemini",
+ "source": "api",
+ "model": "gemini-3.5-flash-lite",
+ "saved_at": "2026-12-06 02:26:22",
+ "test_functions": 4,
+ "syntax_ok": true,
+ "usage": {
+  "input_tokens": 198,
+  "output_tokens": 402
+ },
+ "raw_answer_chars": 1338,
+ "run": {
+  "ran_at": "2026-12-06 02:26:22",
+  "total": 4,
+  "passed": 2,
+  "failed": 2,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": "F.F.                                                                     [100%]\n=================================== FAILURES ===================================\n______________________ test_format_complex_number_normal _______________________\n\n    def test_format_complex_number_normal():\n        # Test typical complex number strings ending in 'j' or 'J'\n        assert format_complex_number(\"10j\") == \"10j\"\n        assert format_complex_number(\"3.14j\") == \"3.14j\"\n        assert format_complex_number(\"0j\") == \"0j\"\n>       assert format_complex_number(\"1.0e10j\") == \"1.0e+10j\"  # depends on format_float_or_int_string behavior\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nE       AssertionError: assert '1.0e10j' == '1.0e+10j'\nE         \nE         - 1.0e+10j\nE         ?     -\nE         + 1.0e10j\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/black/test_black__black_numerics__format_complex_number.py:10: AssertionError\n_______________________ test_format_complex_number_edges _______________________\n\n    def test_format_complex_number_edges():\n        # Test edge cases where the number part might need specific formatting\n        assert format_complex_number(\".5j\") == \"0.5j\"\n        assert format_complex_number(\"1.j\") == \"1.0j\"\n>       assert format_complex_number(\"1e3j\") == \"1000.0j\"\nE       AssertionError: assert '1e3j' == '1000.0j'\nE         \nE         - 1000.0j\nE         + 1e3j\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/black/test_black__black_numerics__format_complex_number.py:23: AssertionError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpm1iuyrom::test_format_complex_number_normal\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpm1iuyrom::test_format_complex_number_edges\n2 failed, 2 passed in 0.05s\n"
+ }
+}

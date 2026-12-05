@@ -1,0 +1,24 @@
+{
+ "tool": "gemini",
+ "tool_name": "Gemini",
+ "source": "api",
+ "model": "gemini-3.5-flash-lite",
+ "saved_at": "2026-12-06 02:30:43",
+ "test_functions": 4,
+ "syntax_ok": true,
+ "usage": {
+  "input_tokens": 185,
+  "output_tokens": 523
+ },
+ "raw_answer_chars": 1273,
+ "run": {
+  "ran_at": "2026-12-06 02:30:43",
+  "total": 20,
+  "passed": 19,
+  "failed": 1,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": ".....F..............                                                     [100%]\n=================================== FAILURES ===================================\n__________________ test_valid_ipv6_hostnames[:ffff:192.0.2.1] __________________\n\nhostname = ':ffff:192.0.2.1'\n\n    @pytest.mark.parametrize(\n        \"hostname\",\n        [\n            \"::1\",\n            \"2001:db8::1\",\n            \"fe80::1ff:fe23:4567:890a\",\n            \"::\",\n            \"2001:db8:3333:4444:5555:6666:7777:8888\",\n            \":ffff:192.0.2.1\",\n        ],\n    )\n    def test_valid_ipv6_hostnames(hostname: str) -> None:\n>       assert is_ipv6_hostname(hostname) is True\nE       AssertionError: assert False is True\nE        +  where False = is_ipv6_hostname(':ffff:192.0.2.1')\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/httpx/test_httpx__httpx__utils__is_ipv6_hostname.py:17: AssertionError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmp2d81c7bv::test_valid_ipv6_hostnames[:ffff:192.0.2.1]\n1 failed, 19 passed in 0.06s\n"
+ }
+}

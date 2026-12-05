@@ -1,0 +1,24 @@
+{
+ "tool": "gemini",
+ "tool_name": "Gemini",
+ "source": "api",
+ "model": "gemini-3.5-flash-lite",
+ "saved_at": "2026-12-06 02:17:25",
+ "test_functions": 7,
+ "syntax_ok": true,
+ "usage": {
+  "input_tokens": 207,
+  "output_tokens": 563
+ },
+ "raw_answer_chars": 1719,
+ "run": {
+  "ran_at": "2026-12-06 02:17:25",
+  "total": 7,
+  "passed": 6,
+  "failed": 1,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": "......F                                                                  [100%]\n=================================== FAILURES ===================================\n__________________ test_calculate_net_interest_invalid_types ___________________\n\n    def test_calculate_net_interest_invalid_types():\n        # Passing invalid types like strings should result in None or raise an exception\n        # Assuming calculate_tax_on_interest returns None for invalid types:\n>       result = calculate_net_interest(\"one hundred\", 10)\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/02_banking_system/test_02_banking_system__interest__calculate_net_interest.py:35: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n/Users/mahnazameer/msc-thesis-mahnaz/research_projects/02_banking_system/interest.py:84: in calculate_net_interest\n    tax = calculate_tax_on_interest(interest_earned, tax_rate_percent)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\ninterest_earned = 'one hundred', tax_rate_percent = 10\n\n    def calculate_tax_on_interest(interest_earned, tax_rate_percent=10):\n        \"\"\"Calculate tax deducted at source on interest.\"\"\"\n>       if interest_earned < 0 or tax_rate_percent < 0:\n           ^^^^^^^^^^^^^^^^^^^\nE       TypeError: '<' not supported between instances of 'str' and 'int'\n\n/Users/mahnazameer/msc-thesis-mahnaz/research_projects/02_banking_system/interest.py:77: TypeError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpuer9lj2_::test_calculate_net_interest_invalid_types\n1 failed, 6 passed in 0.02s\n"
+ }
+}

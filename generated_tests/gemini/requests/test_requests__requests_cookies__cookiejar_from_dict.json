@@ -1,0 +1,21 @@
+{
+ "tool": "gemini",
+ "tool_name": "Gemini",
+ "source": "pasted",
+ "model": null,
+ "saved_at": "2026-12-06 02:16:46",
+ "test_functions": 6,
+ "syntax_ok": true,
+ "usage": null,
+ "raw_answer_chars": 2378,
+ "run": {
+  "ran_at": "2026-12-06 02:16:46",
+  "total": 6,
+  "passed": 4,
+  "failed": 2,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": "....FF                                                                   [100%]\n=================================== FAILURES ===================================\n_____________ test_cookiejar_from_dict_non_string_values_edge_case _____________\n\n    def test_cookiejar_from_dict_non_string_values_edge_case():\n>       jar = cookiejar_from_dict({\"num\": 42, \"flag\": True})  # type: ignore[dict-item]\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/requests/test_requests__requests_cookies__cookiejar_from_dict.py:62: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n/Users/mahnazameer/msc-thesis-mahnaz/research_projects/requests/src/requests/cookies.py:599: in cookiejar_from_dict\n    cookiejar.set_cookie(create_cookie(name, cookie_dict[name]))\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\nself = <RequestsCookieJar[]>\ncookie = Cookie(version=0, name='num', value=42, port=None, port_specified=False, domain='', domain_specified=False, domain_ini...True, secure=False, expires=None, discard=True, comment=None, comment_url=None, rest={'HttpOnly': None}, rfc2109=False)\nargs = (), kwargs = {}\n\n    def set_cookie(self, cookie: Cookie, *args: Any, **kwargs: Any) -> None:\n        if (\n            (value := cookie.value) is not None\n>           and value.startswith('\"')\n                ^^^^^^^^^^^^^^^^\n            and value.endswith('\"')\n        ):\nE       AttributeError: 'int' object has no attribute 'startswith'\n\n/Users/mahnazameer/msc-thesis-mahnaz/research_projects/requests/src/requests/cookies.py:385: AttributeError\n______ test_cookiejar_from_dict_invalid_inputs_raise_expected_exceptions _______\n\n    def test_cookiejar_from_dict_invalid_inputs_raise_expected_exceptions():\n        with pytest.raises(AttributeError):\n>           cookiejar_from_dict([\"not\", \"a\", \"dict\"])  # type: ignore[arg-type]\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/requests/test_requests__requests_cookies__cookiejar_from_dict.py:69: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\ncookie_dict = ['not', 'a', 'dict'], cookiejar = <RequestsCookieJar[]>\noverwrite = True\n\n    def cookiejar_from_dict(\n        cookie_dict: dict[str, str] | None,\n        cookiejar: CookieJar | None = None,\n        overwrite: bool = True,\n    ) -> CookieJar:\n        \"\"\"Returns a CookieJar from a key/value dictionary.\n    \n        :param cookie_dict: Dict of key/values to insert into CookieJar.\n        :param cookiejar: (optional) A cookiejar to add the cookies to.\n        :param overwrite: (optional) If False, will not replace cookies\n            already in the jar with new ones.\n        :rtype: CookieJar\n        \"\"\"\n        if cookiejar is None:\n            cookiejar = RequestsCookieJar()\n    \n        if cookie_dict is not None:\n            names_from_jar = [cookie.name for cookie in cookiejar]\n            for name in cookie_dict:\n                if overwrite or (name not in names_from_jar):\n>                   cookiejar.set_cookie(create_cookie(name, cookie_dict[name]))\n                                                             ^^^^^^^^^^^^^^^^^\nE                   TypeError: list indices must be integers or slices, not str\n\n/Users/mahnazameer/msc-thesis-mahnaz/research_projects/requests/src/requests/cookies.py:599: TypeError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpoxm_hn2d::test_cookiejar_from_dict_non_string_values_edge_case\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpoxm_hn2d::test_cookiejar_from_dict_invalid_inputs_raise_expected_exceptions\n2 failed, 4 passed in 0.07s\n"
+ }
+}

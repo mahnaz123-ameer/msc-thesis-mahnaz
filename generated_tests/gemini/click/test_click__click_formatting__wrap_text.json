@@ -1,0 +1,21 @@
+{
+ "tool": "gemini",
+ "tool_name": "Gemini",
+ "source": "pasted",
+ "model": null,
+ "saved_at": "2026-12-06 02:27:37",
+ "test_functions": 6,
+ "syntax_ok": true,
+ "usage": null,
+ "raw_answer_chars": 2170,
+ "run": {
+  "ran_at": "2026-12-06 02:27:38",
+  "total": 6,
+  "passed": 5,
+  "failed": 1,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": ".....F                                                                   [100%]\n=================================== FAILURES ===================================\n___________ test_wrap_text_invalid_inputs_raise_expected_exceptions ____________\n\n    def test_wrap_text_invalid_inputs_raise_expected_exceptions():\n        with pytest.raises(TypeError):\n>           wrap_text(None)  # type: ignore[arg-type]\n            ^^^^^^^^^^^^^^^\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/click/test_click__click_formatting__wrap_text.py:62: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\ntext = None, width = 78, initial_indent = '', subsequent_indent = ''\npreserve_paragraphs = False\n\n    def wrap_text(\n        text: str,\n        width: int = 78,\n        initial_indent: str = \"\",\n        subsequent_indent: str = \"\",\n        preserve_paragraphs: bool = False,\n    ) -> str:\n        \"\"\"A helper function that intelligently wraps text.  By default, it\n        assumes that it operates on a single paragraph of text but if the\n        `preserve_paragraphs` parameter is provided it will intelligently\n        handle paragraphs (defined by two empty lines).\n    \n        If paragraphs are handled, a paragraph can be prefixed with an empty\n        line containing the ``\\\\b`` character (``\\\\x08``) to indicate that\n        no rewrapping should happen in that block.\n    \n        :param text: the text that should be rewrapped.\n        :param width: the maximum width for the text. A word wider than that is not cut, and\n                      goes on a line of its own.\n        :param initial_indent: the initial indent that should be placed on the\n                               first line as a string.\n        :param subsequent_indent: the indent string that should be placed on\n                                  each consecutive line.\n        :param preserve_paragraphs: if this flag is set then the wrapping will\n                                    intelligently handle paragraphs.\n    \n        .. versionchanged:: 8.6.0\n            Lines no longer break within a hyphenated word or a long word. A word\n            wider than ``width`` goes on a line of its own.\n    \n        .. versionchanged:: 8.4.0\n            Width is measured in visible characters. ANSI escape sequences in\n            ``text``, ``initial_indent``, or ``subsequent_indent`` no longer\n            count toward the width budget, so styled input wraps based on what\n            the user sees instead of raw byte length.\n        \"\"\"\n        from ._textwrap import TextWrapper\n    \n>       text = text.expandtabs()\n               ^^^^^^^^^^^^^^^\nE       AttributeError: 'NoneType' object has no attribute 'expandtabs'\n\n/Users/mahnazameer/msc-thesis-mahnaz/research_projects/click/src/click/formatting.py:69: AttributeError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpmjc3i7gg::test_wrap_text_invalid_inputs_raise_expected_exceptions\n1 failed, 5 passed in 0.02s\n"
+ }
+}

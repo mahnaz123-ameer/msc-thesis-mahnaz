@@ -1,0 +1,24 @@
+{
+ "tool": "gemini",
+ "tool_name": "Gemini",
+ "source": "api",
+ "model": "gemini-3.5-flash-lite",
+ "saved_at": "2026-12-06 02:42:22",
+ "test_functions": 6,
+ "syntax_ok": true,
+ "usage": {
+  "input_tokens": 392,
+  "output_tokens": 860
+ },
+ "raw_answer_chars": 2871,
+ "run": {
+  "ran_at": "2026-12-06 02:42:22",
+  "total": 13,
+  "passed": 12,
+  "failed": 1,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": "............F                                                            [100%]\n=================================== FAILURES ===================================\n___________ test_create_account_below_minimum_deposit[student--1-0] ____________\n\naccount_type = 'student', initial_deposit = -1, expected_min = 0\n\n    @pytest.mark.parametrize(\n        \"account_type,initial_deposit,expected_min\",\n        [\n            (\"savings\", 499, 500),\n            (\"current\", 999, 1000),\n            (\"fixed_deposit\", 4999, 5000),\n            (\"student\", -1, 0),  # Handled by negative check earlier if < 0, but if 0 is min, let's test just below min for others\n        ],\n    )\n    def test_create_account_below_minimum_deposit(account_type, initial_deposit, expected_min):\n        accounts = {}\n        success, message = create_account(\n            accounts, \"ACC001\", \"Alice\", account_type=account_type, initial_deposit=initial_deposit\n        )\n        assert success is False\n>       assert message == f\"Minimum deposit for {account_type} is {expected_min}\"\nE       AssertionError: assert 'Initial depo...t be negative' == 'Minimum depo... student is 0'\nE         \nE         - Minimum deposit for student is 0\nE         + Initial deposit cannot be negative\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/02_banking_system/test_02_banking_system__account__create_account.py:80: AssertionError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpbl4xhebp::test_create_account_below_minimum_deposit[student--1-0]\n1 failed, 12 passed in 0.02s\n"
+ }
+}

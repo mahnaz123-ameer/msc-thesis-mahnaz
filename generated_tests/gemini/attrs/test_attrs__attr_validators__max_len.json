@@ -1,0 +1,24 @@
+{
+ "tool": "gemini",
+ "tool_name": "Gemini",
+ "source": "api",
+ "model": "gemini-3.5-flash-lite",
+ "saved_at": "2026-12-06 02:25:17",
+ "test_functions": 5,
+ "syntax_ok": true,
+ "usage": {
+  "input_tokens": 212,
+  "output_tokens": 644
+ },
+ "raw_answer_chars": 2171,
+ "run": {
+  "ran_at": "2026-12-06 02:25:17",
+  "total": 5,
+  "passed": 4,
+  "failed": 1,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": ".F...                                                                    [100%]\n=================================== FAILURES ===================================\n____________________________ test_max_len_exceeded _____________________________\n\n    def test_max_len_exceeded():\n        \"\"\"Test that iterables/strings longer than max_len raise ValueError.\"\"\"\n        validator = max_len(3)\n    \n        with pytest.raises(ValueError) as exc_info:\n            validator(None, DummyAttr(), [1, 2, 3, 4])\n>       assert \"Length of 'test_attr' must be <= 3: got 4\" in str(exc_info.value)\nE       assert \"Length of 'test_attr' must be <= 3: got 4\" in \"Length of 'test_attr' must be <= 3: 4\"\nE        +  where \"Length of 'test_attr' must be <= 3: 4\" = str(ValueError(\"Length of 'test_attr' must be <= 3: 4\"))\nE        +    where ValueError(\"Length of 'test_attr' must be <= 3: 4\") = <ExceptionInfo ValueError(\"Length of 'test_attr' must be <= 3: 4\") tblen=2>.value\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/attrs/test_attrs__attr_validators__max_len.py:31: AssertionError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpjjcsespx::test_max_len_exceeded\n1 failed, 4 passed in 0.02s\n"
+ }
+}

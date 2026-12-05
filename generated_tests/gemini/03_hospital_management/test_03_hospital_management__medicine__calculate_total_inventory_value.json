@@ -1,0 +1,24 @@
+{
+ "tool": "gemini",
+ "tool_name": "Gemini",
+ "source": "api",
+ "model": "gemini-3.5-flash-lite",
+ "saved_at": "2026-12-06 02:19:17",
+ "test_functions": 6,
+ "syntax_ok": true,
+ "usage": {
+  "input_tokens": 181,
+  "output_tokens": 533
+ },
+ "raw_answer_chars": 1464,
+ "run": {
+  "ran_at": "2026-12-06 02:19:17",
+  "total": 6,
+  "passed": 5,
+  "failed": 1,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": "....F.                                                                   [100%]\n=================================== FAILURES ===================================\n___________ test_calculate_total_inventory_value_invalid_input_type ____________\n\n    def test_calculate_total_inventory_value_invalid_input_type():\n        with pytest.raises(TypeError):\n>           calculate_total_inventory_value(None)\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/03_hospital_management/test_03_hospital_management__medicine__calculate_total_inventory_value.py:33: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\ninventory = None\n\n    def calculate_total_inventory_value(inventory):\n        \"\"\"Calculate total value of medicine inventory.\"\"\"\n>       return round(sum(info[\"stock\"] * info[\"unit_price\"] for info in inventory.values()), 2)\n                                                                        ^^^^^^^^^^^^^^^^\nE       AttributeError: 'NoneType' object has no attribute 'values'\n\n/Users/mahnazameer/msc-thesis-mahnaz/research_projects/03_hospital_management/medicine.py:119: AttributeError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpu5zwxf30::test_calculate_total_inventory_value_invalid_input_type\n1 failed, 5 passed in 0.02s\n"
+ }
+}

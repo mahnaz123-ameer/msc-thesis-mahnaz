@@ -1,0 +1,24 @@
+{
+ "tool": "gemini",
+ "tool_name": "Gemini",
+ "source": "api",
+ "model": "gemini-3.5-flash-lite",
+ "saved_at": "2026-12-06 02:20:43",
+ "test_functions": 8,
+ "syntax_ok": true,
+ "usage": {
+  "input_tokens": 192,
+  "output_tokens": 982
+ },
+ "raw_answer_chars": 3127,
+ "run": {
+  "ran_at": "2026-12-06 02:20:44",
+  "total": 8,
+  "passed": 7,
+  "failed": 1,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": ".......F                                                                 [100%]\n=================================== FAILURES ===================================\n____________ test_calculate_cart_item_count_get_items_returns_none _____________\n\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x103692a80>\n\n    def test_calculate_cart_item_count_get_items_returns_none(monkeypatch):\n        import cart\n        monkeypatch.setattr(cart, \"get_cart_items\", lambda c, u: None)\n    \n        with pytest.raises(TypeError):\n>           calculate_cart_item_count({}, user_id=1)\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/04_ecommerce_system/test_04_ecommerce_system__cart__calculate_cart_item_count.py:84: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\ncarts = {}, user_id = 1\n\n    def calculate_cart_item_count(carts, user_id):\n        \"\"\"Get total number of items in cart.\"\"\"\n        items = get_cart_items(carts, user_id)\n>       return sum(item[\"quantity\"] for item in items.values())\n                                                ^^^^^^^^^^^^\nE       AttributeError: 'NoneType' object has no attribute 'values'\n\n/Users/mahnazameer/msc-thesis-mahnaz/research_projects/04_ecommerce_system/cart.py:62: AttributeError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpueuxsnrz::test_calculate_cart_item_count_get_items_returns_none\n1 failed, 7 passed in 0.02s\n"
+ }
+}

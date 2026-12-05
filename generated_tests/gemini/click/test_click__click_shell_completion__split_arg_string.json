@@ -1,0 +1,24 @@
+{
+ "tool": "gemini",
+ "tool_name": "Gemini",
+ "source": "api",
+ "model": "gemini-3.5-flash-lite",
+ "saved_at": "2026-12-06 02:27:32",
+ "test_functions": 9,
+ "syntax_ok": true,
+ "usage": {
+  "input_tokens": 418,
+  "output_tokens": 503
+ },
+ "raw_answer_chars": 1869,
+ "run": {
+  "ran_at": "2026-12-06 02:27:32",
+  "total": 9,
+  "passed": 8,
+  "failed": 1,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": "........F                                                                [100%]\n=================================== FAILURES ===================================\n___________________ test_unclosed_quote_with_trailing_escape ___________________\n\n    def test_unclosed_quote_with_trailing_escape():\n        \"\"\"Test complex incomplete strings like unclosed quotes combined with escapes.\"\"\"\n        result = split_arg_string('foo \"bar\\\\')\n>       assert result == [\"foo\", \"bar\\\\\"]\nE       AssertionError: assert ['foo', 'bar'] == ['foo', 'bar\\\\']\nE         \nE         At index 1 diff: 'bar' != 'bar\\\\'\nE         Use -v to get more diff\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/click/test_click__click_shell_completion__split_arg_string.py:56: AssertionError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpnm8e6hmy::test_unclosed_quote_with_trailing_escape\n1 failed, 8 passed in 0.02s\n"
+ }
+}

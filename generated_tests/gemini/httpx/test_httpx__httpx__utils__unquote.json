@@ -1,0 +1,24 @@
+{
+ "tool": "gemini",
+ "tool_name": "Gemini",
+ "source": "api",
+ "model": "gemini-3.5-flash-lite",
+ "saved_at": "2026-12-06 02:30:44",
+ "test_functions": 7,
+ "syntax_ok": true,
+ "usage": {
+  "input_tokens": 168,
+  "output_tokens": 282
+ },
+ "raw_answer_chars": 1017,
+ "run": {
+  "ran_at": "2026-12-06 02:30:44",
+  "total": 7,
+  "passed": 5,
+  "failed": 2,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": "..F.F..                                                                  [100%]\n=================================== FAILURES ===================================\n_____________________ test_unquote_single_quote_edge_case ______________________\n\n    def test_unquote_single_quote_edge_case():\n        # Edge case: string with only one quote (length 1)\n>       assert unquote('\"') == '\"'\nE       assert '' == '\"'\nE         \nE         - \"\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/httpx/test_httpx__httpx__utils__unquote.py:17: AssertionError\n__________________________ test_unquote_empty_string ___________________________\n\n    def test_unquote_empty_string():\n        # Edge case: empty string\n>       assert unquote('') == ''\n               ^^^^^^^^^^^\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/httpx/test_httpx__httpx__utils__unquote.py:28: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\nvalue = ''\n\n    def unquote(value: str) -> str:\n>       return value[1:-1] if value[0] == value[-1] == '\"' else value\n                              ^^^^^^^^\nE       IndexError: string index out of range\n\n/Users/mahnazameer/msc-thesis-mahnaz/research_projects/httpx/httpx/_utils.py:92: IndexError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmp4kw7smzn::test_unquote_single_quote_edge_case\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmp4kw7smzn::test_unquote_empty_string\n2 failed, 5 passed in 0.05s\n"
+ }
+}

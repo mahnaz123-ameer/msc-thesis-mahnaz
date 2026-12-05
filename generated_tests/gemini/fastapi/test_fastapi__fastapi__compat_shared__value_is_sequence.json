@@ -1,0 +1,24 @@
+{
+ "tool": "gemini",
+ "tool_name": "Gemini",
+ "source": "api",
+ "model": "gemini-3.5-flash-lite",
+ "saved_at": "2026-12-06 02:28:13",
+ "test_functions": 2,
+ "syntax_ok": true,
+ "usage": {
+  "input_tokens": 174,
+  "output_tokens": 304
+ },
+ "raw_answer_chars": 857,
+ "run": {
+  "ran_at": "2026-12-06 02:28:13",
+  "total": 15,
+  "passed": 12,
+  "failed": 3,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": ".....F..FF.....                                                          [100%]\n=================================== FAILURES ===================================\n_____________________ test_value_is_sequence_true[value5] ______________________\n\nvalue = <list_iterator object at 0x100b4c7f0>\n\n    @pytest.mark.parametrize(\n        \"value\",\n        [\n            [1, 2, 3],  # List\n            (1, 2, 3),  # Tuple\n            {1, 2, 3},  # Set\n            frozenset([1, 2, 3]),  # Frozenset\n            range(5),  # Range\n            iter([1, 2, 3]),  # Iterator\n        ],\n    )\n    def test_value_is_sequence_true(value):\n>       assert value_is_sequence(value) is True\nE       assert False is True\nE        +  where False = value_is_sequence(<list_iterator object at 0x100b4c7f0>)\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/fastapi/test_fastapi__fastapi__compat_shared__value_is_sequence.py:17: AssertionError\n_____________________ test_value_is_sequence_false[value2] _____________________\n\nvalue = bytearray(b'hello')\n\n    @pytest.mark.parametrize(\n        \"value\",\n        [\n            \"hello\",  # String\n            b\"hello\",  # Bytes\n            bytearray(b\"hello\"),  # Bytearray\n            memoryview(b\"hello\"),  # Memoryview\n            {\"a\": 1, \"b\": 2},  # Dict (mapping, not sequence)\n            123,  # Integer\n            3.14,  # Float\n            None,  # NoneType\n            object(),  # Generic object\n        ],\n    )\n    def test_value_is_sequence_false(value):\n>       assert value_is_sequence(value) is False\nE       AssertionError: assert True is False\nE        +  where True = value_is_sequence(bytearray(b'hello'))\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/fastapi/test_fastapi__fastapi__compat_shared__value_is_sequence.py:35: AssertionError\n_____________________ test_value_is_sequence_false[value3] _____________________\n\nvalue = <memory at 0x103dab880>\n\n    @pytest.mark.parametrize(\n        \"value\",\n        [\n            \"hello\",  # String\n            b\"hello\",  # Bytes\n            bytearray(b\"hello\"),  # Bytearray\n            memoryview(b\"hello\"),  # Memoryview\n            {\"a\": 1, \"b\": 2},  # Dict (mapping, not sequence)\n            123,  # Integer\n            3.14,  # Float\n            None,  # NoneType\n            object(),  # Generic object\n        ],\n    )\n    def test_value_is_sequence_false(value):\n>       assert value_is_sequence(value) is False\nE       assert True is False\nE        +  where True = value_is_sequence(<memory at 0x103dab880>)\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/fastapi/test_fastapi__fastapi__compat_shared__value_is_sequence.py:35: AssertionError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmp0psurjno::test_value_is_sequence_true[value5]\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmp0psurjno::test_value_is_sequence_false[value2]\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmp0psurjno::test_value_is_sequence_false[value3]\n3 failed, 12 passed in 0.10s\n"
+ }
+}

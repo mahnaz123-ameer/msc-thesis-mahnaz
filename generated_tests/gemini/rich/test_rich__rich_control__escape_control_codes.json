@@ -1,0 +1,24 @@
+{
+ "tool": "gemini",
+ "tool_name": "Gemini",
+ "source": "api",
+ "model": "gemini-3.5-flash-lite",
+ "saved_at": "2026-12-06 02:33:32",
+ "test_functions": 5,
+ "syntax_ok": true,
+ "usage": {
+  "input_tokens": 250,
+  "output_tokens": 431
+ },
+ "raw_answer_chars": 1512,
+ "run": {
+  "ran_at": "2026-12-06 02:33:32",
+  "total": 5,
+  "passed": 3,
+  "failed": 2,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": "F...F                                                                    [100%]\n=================================== FAILURES ===================================\n_______________________ test_escape_control_codes_normal _______________________\n\n    def test_escape_control_codes_normal():\n        # Standard control characters like backspace, newline, carriage return, tab\n        text = \"Hello\\bWorld\\nNew\\rLine\\tTab\"\n        result = escape_control_codes(text)\n>       assert result == \"Hello\\\\bWorld\\\\nNew\\\\rLine\\\\tTab\"\nE       AssertionError: assert 'Hello\\\\bWorl...w\\\\rLine\\tTab' == 'Hello\\\\bWorl...\\\\rLine\\\\tTab'\nE         \nE         - Hello\\bWorld\\nNew\\rLine\\tTab\nE         + Hello\\bWorld\nE         + New\\rLine\tTab\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/rich/test_rich__rich_control__escape_control_codes.py:9: AssertionError\n___________________ test_escape_control_codes_invalid_inputs ___________________\n\n    def test_escape_control_codes_invalid_inputs():\n        # Passing non-string inputs should raise a TypeError (inherent to str.translate)\n        with pytest.raises(TypeError):\n>           escape_control_codes(None)  # type: ignore\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/rich/test_rich__rich_control__escape_control_codes.py:39: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\ntext = None, _translate_table = {7: '\\\\a', 8: '\\\\b', 11: '\\\\v', 12: '\\\\f', ...}\n\n    def escape_control_codes(\n        text: str,\n        _translate_table: dict[int, str] = CONTROL_ESCAPE,\n    ) -> str:\n        \"\"\"Replace control codes with their \"escaped\" equivalent in the given text.\n        (e.g. \"\\b\" becomes \"\\\\b\")\n    \n        Args:\n            text (str): A string possibly containing control codes.\n    \n        Returns:\n            str: String with control codes replaced with their escaped version.\n        \"\"\"\n>       return text.translate(_translate_table)\n               ^^^^^^^^^^^^^^\nE       AttributeError: 'NoneType' object has no attribute 'translate'\n\n/Users/mahnazameer/msc-thesis-mahnaz/research_projects/rich/rich/control.py:208: AttributeError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpu7bbf2uv::test_escape_control_codes_normal\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpu7bbf2uv::test_escape_control_codes_invalid_inputs\n2 failed, 3 passed in 0.02s\n"
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "tool": "gemini",
+ "tool_name": "Gemini",
+ "source": "api",
+ "model": "gemini-3.5-flash-lite",
+ "saved_at": "2026-12-06 02:24:29",
+ "test_functions": 9,
+ "syntax_ok": true,
+ "usage": {
+  "input_tokens": 186,
+  "output_tokens": 607
+ },
+ "raw_answer_chars": 2190,
+ "run": {
+  "ran_at": "2026-12-06 02:24:29",
+  "total": 9,
+  "passed": 6,
+  "failed": 3,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": "FF....F..                                                                [100%]\n=================================== FAILURES ===================================\n__________________________ test_normal_generic_alias ___________________________\n\n    def test_normal_generic_alias():\n        \"\"\"Test that a generic alias returns its origin class.\"\"\"\n        MyClass = typing.Generic[typing.TypeVar(\"T\")]\n>       generic_instance = MyClass[str]\n                           ^^^^^^^^^^^^\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/attrs/test_attrs__attr__compat__get_generic_base.py:11: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/typing.py:402: in inner\n    return func(*args, **kwds)\n           ^^^^^^^^^^^^^^^^^^^\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\nself = typing.Generic[~T], args = <class 'str'>\n\n    @_tp_cache\n    def __getitem__(self, args):\n        # Parameterizes an already-parameterized object.\n        #\n        # For example, we arrive here doing something like:\n        #   T1 = TypeVar('T1')\n        #   T2 = TypeVar('T2')\n        #   T3 = TypeVar('T3')\n        #   class A(Generic[T1]): pass\n        #   B = A[T2]  # B is a _GenericAlias\n        #   C = B[T3]  # Invokes _GenericAlias.__getitem__\n        #\n        # We also arrive here when parameterizing a generic `Callable` alias:\n        #   T = TypeVar('T')\n        #   C = Callable[[T], None]\n        #   C[int]  # Invokes _GenericAlias.__getitem__\n    \n        if self.__origin__ in (Generic, Protocol):\n            # Can't subscript Generic[...] or Protocol[...].\n>           raise TypeError(f\"Cannot subscript already-subscripted {self}\")\nE           TypeError: Cannot subscript already-subscripted typing.Generic[~T]\n\n/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/typing.py:1389: TypeError\n_________________ test_normal_generic_alias_with_multiple_args _________________\n\n    def test_normal_generic_alias_with_multiple_args():\n        \"\"\"Test a generic alias with multiple type arguments.\"\"\"\n        DictGeneric = typing.Mapping[str, int]\n    \n        base = get_generic_base(DictGeneric)\n>       assert base is typing.Mapping\nE       AssertionError: assert <class 'collections.abc.Mapping'> is typing.Mapping\nE        +  where typing.Mapping = typing.Mapping\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/attrs/test_attrs__attr__compat__get_generic_base.py:22: AssertionError\n___________________________ test_types_generic_alias ___________________________\n\n    @pytest.mark.skipif(\n        sys.version_info < (3, 9),\n        reason=\"types.GenericAlias introduced in Python 3.9\"\n    )\n    def test_types_generic_alias():\n        \"\"\"Test Python 3.9+ built-in generic types (e.g., list[int]).\"\"\"\n        builtin_generic = list[int]\n    \n        base = get_generic_base(builtin_generic)\n>       assert base is list\nE       assert None is list\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/attrs/test_attrs__attr__compat__get_generic_base.py:67: AssertionError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpaa_0_wel::test_normal_generic_alias\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpaa_0_wel::test_normal_generic_alias_with_multiple_args\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpaa_0_wel::test_types_generic_alias\n3 failed, 6 passed in 0.04s\n"
+ }
+}

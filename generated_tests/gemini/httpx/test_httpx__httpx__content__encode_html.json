@@ -1,0 +1,24 @@
+{
+ "tool": "gemini",
+ "tool_name": "Gemini",
+ "source": "api",
+ "model": "gemini-3.5-flash-lite",
+ "saved_at": "2026-12-06 02:29:22",
+ "test_functions": 4,
+ "syntax_ok": true,
+ "usage": {
+  "input_tokens": 228,
+  "output_tokens": 415
+ },
+ "raw_answer_chars": 1374,
+ "run": {
+  "ran_at": "2026-12-06 02:29:22",
+  "total": 4,
+  "passed": 3,
+  "failed": 1,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": "...F                                                                     [100%]\n=================================== FAILURES ===================================\n________________________ test_encode_html_invalid_input ________________________\n\n    def test_encode_html_invalid_input():\n        # encode_html expects a str. Passing non-string inputs should raise a TypeError.\n        with pytest.raises(TypeError):\n>           encode_html(None)  # type: ignore\n            ^^^^^^^^^^^^^^^^^\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/httpx/test_httpx__httpx__content__encode_html.py:46: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\nhtml = None\n\n    def encode_html(html: str) -> tuple[dict[str, str], ByteStream]:\n>       body = html.encode(\"utf-8\")\n               ^^^^^^^^^^^\nE       AttributeError: 'NoneType' object has no attribute 'encode'\n\n/Users/mahnazameer/msc-thesis-mahnaz/research_projects/httpx/httpx/_content.py:169: AttributeError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmphk9y931u::test_encode_html_invalid_input\n1 failed, 3 passed in 0.06s\n"
+ }
+}

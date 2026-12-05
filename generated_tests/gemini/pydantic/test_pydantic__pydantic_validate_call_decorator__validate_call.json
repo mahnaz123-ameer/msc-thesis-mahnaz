@@ -1,0 +1,24 @@
+{
+ "tool": "gemini",
+ "tool_name": "Gemini",
+ "source": "api",
+ "model": "gemini-3.5-flash-lite",
+ "saved_at": "2026-12-06 02:31:25",
+ "test_functions": 7,
+ "syntax_ok": true,
+ "usage": {
+  "input_tokens": 187,
+  "output_tokens": 597
+ },
+ "raw_answer_chars": 1956,
+ "run": {
+  "ran_at": "2026-12-06 02:31:25",
+  "total": 7,
+  "passed": 6,
+  "failed": 1,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": "..F....                                                                  [100%]\n=================================== FAILURES ===================================\n______________________ test_validate_call_invalid_inputs _______________________\n\n    def test_validate_call_invalid_inputs():\n        @validate_call\n        def repeat_string(s: str, times: int) -> str:\n            return s * times\n    \n        with pytest.raises(ValidationError) as exc_info:\n            repeat_string(\"hello\", \"not-an-int\")\n    \n        errors = exc_info.value.errors()\n        assert len(errors) == 1\n>       assert errors[0][\"loc\"] == (\"times\",)\nE       AssertionError: assert (1,) == ('times',)\nE         \nE         At index 0 diff: 1 != 'times'\nE         Use -v to get more diff\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/pydantic/test_pydantic__pydantic_validate_call_decorator__validate_call.py:33: AssertionError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpvs5v3twk::test_validate_call_invalid_inputs\n1 failed, 6 passed in 0.05s\n"
+ }
+}

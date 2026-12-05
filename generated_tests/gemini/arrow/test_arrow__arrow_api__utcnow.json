@@ -1,0 +1,24 @@
+{
+ "tool": "gemini",
+ "tool_name": "Gemini",
+ "source": "api",
+ "model": "gemini-3.5-flash-lite",
+ "saved_at": "2026-12-06 02:24:32",
+ "test_functions": 4,
+ "syntax_ok": true,
+ "usage": {
+  "input_tokens": 169,
+  "output_tokens": 298
+ },
+ "raw_answer_chars": 1104,
+ "run": {
+  "ran_at": "2026-12-06 02:24:32",
+  "total": 4,
+  "passed": 3,
+  "failed": 1,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": ".F..                                                                     [100%]\n=================================== FAILURES ===================================\n______________________ test_utcnow_is_timezone_aware_utc _______________________\n\n    def test_utcnow_is_timezone_aware_utc():\n        \"\"\"Test that the returned Arrow object is in the UTC timezone.\"\"\"\n        result = utcnow()\n        assert result.tzinfo is not None\n>       assert result.to(\"UTC\").tzinfo.zone == \"UTC\" or result.tzinfo.utcoffset(None).total_seconds() == 0\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nE       AttributeError: 'datetime.timezone' object has no attribute 'zone'\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/arrow/test_arrow__arrow_api__utcnow.py:17: AttributeError\n=============================== warnings summary ===============================\n::test_utcnow_is_close_to_current_time\n  /Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/arrow/test_arrow__arrow_api__utcnow.py:22: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).\n    before = datetime.utcnow()\n\n::test_utcnow_is_close_to_current_time\n  /Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/arrow/test_arrow__arrow_api__utcnow.py:24: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).\n    after = datetime.utcnow()\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmp64lul2nh::test_utcnow_is_timezone_aware_utc\n1 failed, 3 passed, 2 warnings in 0.03s\n"
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "tool": "gemini",
+ "tool_name": "Gemini",
+ "source": "pasted",
+ "model": null,
+ "saved_at": "2026-12-06 02:24:32",
+ "test_functions": 6,
+ "syntax_ok": true,
+ "usage": null,
+ "raw_answer_chars": 2123,
+ "run": {
+  "ran_at": "2026-12-06 02:24:32",
+  "total": 6,
+  "passed": 4,
+  "failed": 2,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": "...F.F                                                                   [100%]\n=================================== FAILURES ===================================\n______________ test_super_len_fileno_binary_and_text_mode_warning ______________\n\n    def test_super_len_fileno_binary_and_text_mode_warning():\n        binary_file = SimpleNamespace(fileno=lambda: 7, mode=\"rb\")\n        with (\n            patch(\"requests.utils.os.fstat\", return_value=SimpleNamespace(st_size=128)),\n>           pytest.warns(None) as record,\n            ^^^^^^^^^^^^^^^^^^\n        ):\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/requests/test_requests__requests_utils__super_len.py:33: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\nself = WarningsChecker(record=True), expected_warning = None, match_expr = None\n_ispytest = True\n\n    def __init__(\n        self,\n        expected_warning: type[Warning] | tuple[type[Warning], ...] = Warning,\n        match_expr: str | re.Pattern[str] | None = None,\n        *,\n        _ispytest: bool = False,\n    ) -> None:\n        check_ispytest(_ispytest)\n        super().__init__(_ispytest=True)\n    \n        msg = \"exceptions must be derived from Warning, not %s\"\n        if isinstance(expected_warning, tuple):\n            for exc in expected_warning:\n                if not issubclass(exc, Warning):\n                    raise TypeError(msg % type(exc))\n            expected_warning_tup = expected_warning\n        elif isinstance(expected_warning, type) and issubclass(\n            expected_warning, Warning\n        ):\n            expected_warning_tup = (expected_warning,)\n        else:\n>           raise TypeError(msg % type(expected_warning))\nE           TypeError: exceptions must be derived from Warning, not <class 'NoneType'>\n\n/Users/mahnazameer/msc-thesis-mahnaz/backend/.venv-libs/lib/python3.14/site-packages/_pytest/recwarn.py:287: TypeError\n___________ test_super_len_invalid_inputs_raise_expected_exceptions ____________\n\n    def test_super_len_invalid_inputs_raise_expected_exceptions():\n        bad_len_obj = SimpleNamespace(__len__=lambda: -5)\n        with pytest.raises(ValueError):\n>           super_len(bad_len_obj)\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/requests/test_requests__requests_utils__super_len.py:68: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\no = namespace(__len__=<function test_super_len_invalid_inputs_raise_expected_exceptions.<locals>.<lambda> at 0x107327b60>)\n\n    def super_len(o: Any) -> int:\n        total_length = None\n        current_position = 0\n    \n        if not is_urllib3_1 and isinstance(o, str):\n            # urllib3 2.x+ treats all strings as utf-8 instead\n            # of latin-1 (iso-8859-1) like http.client.\n            o = o.encode(\"utf-8\")\n    \n        if hasattr(o, \"__len__\"):\n>           total_length = len(o)\n                           ^^^^^^\nE           TypeError: object of type 'types.SimpleNamespace' has no len()\n\n/Users/mahnazameer/msc-thesis-mahnaz/research_projects/requests/src/requests/utils.py:170: TypeError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpetn1y_80::test_super_len_fileno_binary_and_text_mode_warning\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpetn1y_80::test_super_len_invalid_inputs_raise_expected_exceptions\n2 failed, 4 passed in 0.06s\n"
+ }
+}

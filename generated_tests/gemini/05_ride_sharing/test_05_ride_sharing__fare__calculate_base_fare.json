@@ -1,0 +1,24 @@
+{
+ "tool": "gemini",
+ "tool_name": "Gemini",
+ "source": "api",
+ "model": "gemini-3.5-flash-lite",
+ "saved_at": "2026-12-06 02:23:42",
+ "test_functions": 7,
+ "syntax_ok": true,
+ "usage": {
+  "input_tokens": 212,
+  "output_tokens": 306
+ },
+ "raw_answer_chars": 980,
+ "run": {
+  "ran_at": "2026-12-06 02:23:42",
+  "total": 7,
+  "passed": 6,
+  "failed": 1,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": "......F                                                                  [100%]\n=================================== FAILURES ===================================\n____________________ test_calculate_base_fare_invalid_types ____________________\n\n    def test_calculate_base_fare_invalid_types():\n        # Test with non-string inputs, should return the default value 40 safely\n        assert calculate_base_fare(None) == 40\n        assert calculate_base_fare(123) == 40\n>       assert calculate_base_fare([\"car\"]) == 40\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/05_ride_sharing/test_05_ride_sharing__fare__calculate_base_fare.py:36: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\nride_type = ['car']\n\n    def calculate_base_fare(ride_type):\n        \"\"\"Get base fare for a ride type.\"\"\"\n        base_fares = {\"bike\": 25, \"cng\": 40, \"auto\": 35, \"car\": 80, \"premium\": 150}\n>       return base_fares.get(ride_type, 40)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nE       TypeError: cannot use 'list' as a dict key (unhashable type: 'list')\n\n/Users/mahnazameer/msc-thesis-mahnaz/research_projects/05_ride_sharing/fare.py:10: TypeError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpx7dtitds::test_calculate_base_fare_invalid_types\n1 failed, 6 passed in 0.02s\n"
+ }
+}

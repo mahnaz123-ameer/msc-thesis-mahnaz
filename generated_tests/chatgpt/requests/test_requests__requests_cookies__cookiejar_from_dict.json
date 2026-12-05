@@ -1,0 +1,21 @@
+{
+ "tool": "chatgpt",
+ "tool_name": "ChatGPT",
+ "source": "pasted",
+ "model": null,
+ "saved_at": "2026-12-06 02:16:56",
+ "test_functions": 21,
+ "syntax_ok": true,
+ "usage": null,
+ "raw_answer_chars": 5150,
+ "run": {
+  "ran_at": "2026-12-06 02:16:56",
+  "total": 21,
+  "passed": 19,
+  "failed": 2,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": "...........FF........                                                    [100%]\n=================================== FAILURES ===================================\n_______________ test_cookiejar_from_dict_with_non_string_values ________________\n\n    def test_cookiejar_from_dict_with_non_string_values():\n>       jar = cookiejar_from_dict({\"count\": 123, \"enabled\": True})\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/chatgpt/requests/test_requests__requests_cookies__cookiejar_from_dict.py:117: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n/Users/mahnazameer/msc-thesis-mahnaz/research_projects/requests/src/requests/cookies.py:599: in cookiejar_from_dict\n    cookiejar.set_cookie(create_cookie(name, cookie_dict[name]))\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\nself = <RequestsCookieJar[]>\ncookie = Cookie(version=0, name='count', value=123, port=None, port_specified=False, domain='', domain_specified=False, domain_...True, secure=False, expires=None, discard=True, comment=None, comment_url=None, rest={'HttpOnly': None}, rfc2109=False)\nargs = (), kwargs = {}\n\n    def set_cookie(self, cookie: Cookie, *args: Any, **kwargs: Any) -> None:\n        if (\n            (value := cookie.value) is not None\n>           and value.startswith('\"')\n                ^^^^^^^^^^^^^^^^\n            and value.endswith('\"')\n        ):\nE       AttributeError: 'int' object has no attribute 'startswith'\n\n/Users/mahnazameer/msc-thesis-mahnaz/research_projects/requests/src/requests/cookies.py:385: AttributeError\n_____________ test_cookiejar_from_dict_with_non_string_cookie_name _____________\n\n    def test_cookiejar_from_dict_with_non_string_cookie_name():\n>       with pytest.raises((TypeError, AttributeError)):\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nE       Failed: DID NOT RAISE any of (TypeError, AttributeError)\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/chatgpt/requests/test_requests__requests_cookies__cookiejar_from_dict.py:124: Failed\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpxg583oi0::test_cookiejar_from_dict_with_non_string_values\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpxg583oi0::test_cookiejar_from_dict_with_non_string_cookie_name\n2 failed, 19 passed in 0.06s\n"
+ }
+}

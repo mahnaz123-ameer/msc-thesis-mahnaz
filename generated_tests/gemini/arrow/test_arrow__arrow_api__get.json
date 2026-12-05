@@ -1,0 +1,24 @@
+{
+ "tool": "gemini",
+ "tool_name": "Gemini",
+ "source": "api",
+ "model": "gemini-3.5-flash-lite",
+ "saved_at": "2026-12-06 02:24:42",
+ "test_functions": 8,
+ "syntax_ok": true,
+ "usage": {
+  "input_tokens": 188,
+  "output_tokens": 368
+ },
+ "raw_answer_chars": 1273,
+ "run": {
+  "ran_at": "2026-12-06 02:24:42",
+  "total": 8,
+  "passed": 4,
+  "failed": 4,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": "...F.FFF                                                                 [100%]\n=================================== FAILURES ===================================\n_____________________________ test_get_with_locale _____________________________\n\n    def test_get_with_locale():\n        result = get(locale=\"fr\")\n        assert isinstance(result, Arrow)\n>       assert result.locale == \"fr\"\n               ^^^^^^^^^^^^^\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/arrow/test_arrow__arrow_api__get.py:29: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\nself = <Arrow [2026-12-05T20:24:42.204101+00:00]>, name = 'locale'\n\n    def __getattr__(self, name: str) -> Any:\n        if name == \"week\":\n            return self.isocalendar()[1]\n    \n        if name == \"quarter\":\n            return int((self.month - 1) / self._MONTHS_PER_QUARTER) + 1\n    \n        if not name.startswith(\"_\"):\n            value: Optional[Any] = getattr(self._datetime, name, None)\n    \n            if value is not None:\n                return value\n    \n>       return cast(int, object.__getattribute__(self, name))\n                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nE       AttributeError: 'Arrow' object has no attribute 'locale'\n\n/Users/mahnazameer/msc-thesis-mahnaz/research_projects/arrow/arrow/arrow.py:826: AttributeError\n_________________________ test_get_combined_arguments __________________________\n\n    def test_get_combined_arguments():\n        result = get(locale=\"es\", tzinfo=\"UTC\", normalize_whitespace=True)\n        assert isinstance(result, Arrow)\n>       assert result.locale == \"es\"\n               ^^^^^^^^^^^^^\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/arrow/test_arrow__arrow_api__get.py:40: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\nself = <Arrow [2026-12-05T20:24:42.220248+00:00]>, name = 'locale'\n\n    def __getattr__(self, name: str) -> Any:\n        if name == \"week\":\n            return self.isocalendar()[1]\n    \n        if name == \"quarter\":\n            return int((self.month - 1) / self._MONTHS_PER_QUARTER) + 1\n    \n        if not name.startswith(\"_\"):\n            value: Optional[Any] = getattr(self._datetime, name, None)\n    \n            if value is not None:\n                return value\n    \n>       return cast(int, object.__getattribute__(self, name))\n                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nE       AttributeError: 'Arrow' object has no attribute 'locale'\n\n/Users/mahnazameer/msc-thesis-mahnaz/research_projects/arrow/arrow/arrow.py:826: AttributeError\n_________________________ test_get_invalid_tzinfo_type _________________________\n\n    def test_get_invalid_tzinfo_type():\n>       with pytest.raises((TypeError, ValueError)):\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nE       Failed: DID NOT RAISE any of (TypeError, ValueError)\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/arrow/test_arrow__arrow_api__get.py:45: Failed\n_________________________ test_get_invalid_locale_type _________________________\n\n    def test_get_invalid_locale_type():\n>       with pytest.raises((TypeError, AttributeError)):\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nE       Failed: DID NOT RAISE any of (TypeError, AttributeError)\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/arrow/test_arrow__arrow_api__get.py:50: Failed\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmppx3d9qqh::test_get_with_locale\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmppx3d9qqh::test_get_combined_arguments\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmppx3d9qqh::test_get_invalid_tzinfo_type\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmppx3d9qqh::test_get_invalid_locale_type\n4 failed, 4 passed in 0.04s\n"
+ }
+}

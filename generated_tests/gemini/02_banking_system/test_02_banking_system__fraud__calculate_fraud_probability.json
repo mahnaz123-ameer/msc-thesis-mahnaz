@@ -1,0 +1,24 @@
+{
+ "tool": "gemini",
+ "tool_name": "Gemini",
+ "source": "api",
+ "model": "gemini-3.5-flash-lite",
+ "saved_at": "2026-12-06 02:43:45",
+ "test_functions": 5,
+ "syntax_ok": true,
+ "usage": {
+  "input_tokens": 193,
+  "output_tokens": 378
+ },
+ "raw_answer_chars": 1136,
+ "run": {
+  "ran_at": "2026-12-06 02:43:46",
+  "total": 5,
+  "passed": 4,
+  "failed": 1,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": ".F...                                                                    [100%]\n=================================== FAILURES ===================================\n___________________________ test_rounding_precision ____________________________\n\n    def test_rounding_precision():\n        # Test values that require rounding to 2 decimal places\n        # e.g., 33 * 0.85 = 28.05\n        assert calculate_fraud_probability(33) == 28.05\n        # e.g., 33.3 * 0.85 = 28.305 -> rounds to 28.31\n>       assert calculate_fraud_probability(33.3) == 28.31\nE       assert 28.3 == 28.31\nE        +  where 28.3 = calculate_fraud_probability(33.3)\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/02_banking_system/test_02_banking_system__fraud__calculate_fraud_probability.py:17: AssertionError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpvigmxh3s::test_rounding_precision\n1 failed, 4 passed in 0.02s\n"
+ }
+}

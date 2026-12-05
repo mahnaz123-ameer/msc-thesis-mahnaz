@@ -1,0 +1,21 @@
+{
+ "tool": "chatgpt",
+ "tool_name": "ChatGPT",
+ "source": "pasted",
+ "model": null,
+ "saved_at": "2026-12-06 02:05:29",
+ "test_functions": 35,
+ "syntax_ok": true,
+ "usage": null,
+ "raw_answer_chars": 4009,
+ "run": {
+  "ran_at": "2026-12-06 02:05:30",
+  "total": 35,
+  "passed": 31,
+  "failed": 4,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": ".......F.....F...F....F............                                      [100%]\n=================================== FAILURES ===================================\n_________________ test_multiple_words_split_at_word_boundaries _________________\n\n    def test_multiple_words_split_at_word_boundaries():\n>       assert divide_line(\"one two three\", 7) == [4, 8]\nE       assert [8] == [4, 8]\nE         \nE         At index 0 diff: 8 != 4\nE         Right contains one more item: 8\nE         Use -v to get more diff\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/chatgpt/rich/test_rich__rich__wrap__divide_line.py:35: AssertionError\n_____________________ test_multiple_breaks_with_long_words _____________________\n\n    def test_multiple_breaks_with_long_words():\n>       assert divide_line(\"abcdefgh ijklmnop\", 4) == [4, 8, 13]\nE       assert [4, 8, 9, 13] == [4, 8, 13]\nE         \nE         At index 2 diff: 9 != 13\nE         Left contains one more item: 13\nE         Use -v to get more diff\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/chatgpt/rich/test_rich__rich__wrap__divide_line.py:59: AssertionError\n____________________ test_negative_width_with_nonempty_text ____________________\n\n    def test_negative_width_with_nonempty_text():\n>       with pytest.raises((ValueError, ZeroDivisionError)):\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nE       Failed: DID NOT RAISE any of (ValueError, ZeroDivisionError)\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/chatgpt/rich/test_rich__rich__wrap__divide_line.py:76: Failed\n_____________________ test_tabs_are_counted_as_text_cells ______________________\n\n    def test_tabs_are_counted_as_text_cells():\n>       assert divide_line(\"a\\tb\", 2) == [2]\nE       assert [] == [2]\nE         \nE         Right contains one more item: 2\nE         Use -v to get more diff\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/chatgpt/rich/test_rich__rich__wrap__divide_line.py:97: AssertionError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpc0mlg_h3::test_multiple_words_split_at_word_boundaries\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpc0mlg_h3::test_multiple_breaks_with_long_words\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpc0mlg_h3::test_negative_width_with_nonempty_text\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpc0mlg_h3::test_tabs_are_counted_as_text_cells\n4 failed, 31 passed in 0.03s\n"
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "tool": "gemini",
+ "tool_name": "Gemini",
+ "source": "api",
+ "model": "gemini-3.5-flash-lite",
+ "saved_at": "2026-12-06 02:28:19",
+ "test_functions": 8,
+ "syntax_ok": true,
+ "usage": {
+  "input_tokens": 2353,
+  "output_tokens": 647
+ },
+ "raw_answer_chars": 2294,
+ "run": {
+  "ran_at": "2026-12-06 02:28:20",
+  "total": 8,
+  "passed": 4,
+  "failed": 4,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": "...FFFF.                                                                 [100%]\n=================================== FAILURES ===================================\n_____________________ test_cookie_with_alias_and_metadata ______________________\n\n    def test_cookie_with_alias_and_metadata():\n        cookie_param = Cookie(\n            alias=\"session_id\",\n            title=\"Session ID\",\n            description=\"The session identifier stored in cookies\",\n            min_length=10,\n            max_length=50,\n            include_in_schema=True,\n        )\n        assert isinstance(cookie_param, ParamCookie)\n        assert cookie_param.alias == \"session_id\"\n        assert cookie_param.title == \"Session ID\"\n        assert cookie_param.description == \"The session identifier stored in cookies\"\n>       assert cookie_param.min_length == 10\n               ^^^^^^^^^^^^^^^^^^^^^^^\nE       AttributeError: 'Cookie' object has no attribute 'min_length'\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/fastapi/test_fastapi__fastapi_param_functions__Cookie.py:36: AttributeError\n_____________________ test_cookie_with_numeric_constraints _____________________\n\n    def test_cookie_with_numeric_constraints():\n        cookie_param = Cookie(gt=0, le=100, multiple_of=5)\n        assert isinstance(cookie_param, ParamCookie)\n>       assert cookie_param.gt == 0\n               ^^^^^^^^^^^^^^^\nE       AttributeError: 'Cookie' object has no attribute 'gt'\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/fastapi/test_fastapi__fastapi_param_functions__Cookie.py:44: AttributeError\n___________________________ test_cookie_with_pattern ___________________________\n\n    def test_cookie_with_pattern():\n        cookie_param = Cookie(pattern=r\"^user_\\d+$\")\n        assert isinstance(cookie_param, ParamCookie)\n>       assert cookie_param.pattern == r\"^user_\\d+$\"\n               ^^^^^^^^^^^^^^^^^^^^\nE       AttributeError: 'Cookie' object has no attribute 'pattern'\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/fastapi/test_fastapi__fastapi_param_functions__Cookie.py:52: AttributeError\n______________________ test_cookie_with_deprecated_regex _______________________\n\n    def test_cookie_with_deprecated_regex():\n        # Testing backward compatibility for the deprecated regex parameter\n        cookie_param = Cookie(regex=r\"^[A-Z]+$\")\n        assert isinstance(cookie_param, ParamCookie)\n>       assert cookie_param.regex == r\"^[A-Z]+$\"\n               ^^^^^^^^^^^^^^^^^^\nE       AttributeError: 'Cookie' object has no attribute 'regex'\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/fastapi/test_fastapi__fastapi_param_functions__Cookie.py:59: AttributeError\n=============================== warnings summary ===============================\n::test_cookie_with_deprecated_regex\n  /Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/fastapi/test_fastapi__fastapi_param_functions__Cookie.py:57: FastAPIDeprecationWarning: `regex` has been deprecated, please use `pattern` instead\n    cookie_param = Cookie(regex=r\"^[A-Z]+$\")\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmp6xprqcen::test_cookie_with_alias_and_metadata\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmp6xprqcen::test_cookie_with_numeric_constraints\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmp6xprqcen::test_cookie_with_pattern\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmp6xprqcen::test_cookie_with_deprecated_regex\n4 failed, 4 passed, 1 warning in 0.11s\n"
+ }
+}

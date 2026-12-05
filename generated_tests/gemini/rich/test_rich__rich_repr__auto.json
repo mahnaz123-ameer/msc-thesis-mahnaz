@@ -1,0 +1,21 @@
+{
+ "tool": "gemini",
+ "tool_name": "Gemini",
+ "source": "pasted",
+ "model": null,
+ "saved_at": "2026-12-06 02:08:18",
+ "test_functions": 5,
+ "syntax_ok": true,
+ "usage": null,
+ "raw_answer_chars": 1488,
+ "run": {
+  "ran_at": "2026-12-06 02:08:19",
+  "total": 5,
+  "passed": 4,
+  "failed": 1,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": "....F                                                                    [100%]\n=================================== FAILURES ===================================\n______________ test_auto_invalid_inputs_raise_expected_exceptions ______________\n\n    def test_auto_invalid_inputs_raise_expected_exceptions():\n        with pytest.raises(TypeError):\n>           auto(\"not-a-class\")  # type: ignore[arg-type]\n            ^^^^^^^^^^^^^^^^^^^\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/rich/test_rich__rich_repr__auto.py:63: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n/Users/mahnazameer/msc-thesis-mahnaz/research_projects/rich/rich/repr.py:89: in auto\n    return do_replace(cls, angular=angular)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\ncls = 'not-a-class', angular = None\n\n    def do_replace(cls: type[T], angular: bool | None = None) -> type[T]:\n        def auto_repr(self: T) -> str:\n            \"\"\"Create repr string from __rich_repr__\"\"\"\n            repr_str: list[str] = []\n            append = repr_str.append\n    \n            angular: bool = getattr(self.__rich_repr__, \"angular\", False)  # type: ignore[attr-defined]\n            for arg in self.__rich_repr__():  # type: ignore[attr-defined]\n                if isinstance(arg, tuple):\n                    if len(arg) == 1:\n                        append(repr(arg[0]))\n                    else:\n                        key, value, *default = arg\n                        if key is None:\n                            append(repr(value))\n                        else:\n                            if default and default[0] == value:\n                                continue\n                            append(f\"{key}={value!r}\")\n                else:\n                    append(repr(arg))\n            if angular:\n                return f\"<{self.__class__.__name__} {' '.join(repr_str)}>\"\n            else:\n                return f\"{self.__class__.__name__}({', '.join(repr_str)})\"\n    \n        def auto_rich_repr(self: type[T]) -> Result:\n            \"\"\"Auto generate __rich_rep__ from signature of __init__\"\"\"\n            try:\n                import inspect\n    \n                signature = inspect.signature(self.__init__)\n                for name, param in signature.parameters.items():\n                    if param.kind == param.POSITIONAL_ONLY:\n                        yield getattr(self, name)\n                    elif param.kind in (\n                        param.POSITIONAL_OR_KEYWORD,\n                        param.KEYWORD_ONLY,\n                    ):\n                        if param.default is param.empty:\n                            yield getattr(self, param.name)\n                        else:\n                            yield param.name, getattr(self, param.name), param.default\n            except Exception as error:\n                raise ReprError(\n                    f\"Failed to auto generate __rich_repr__; {error}\"\n                ) from None\n    \n        if not hasattr(cls, \"__rich_repr__\"):\n            auto_rich_repr.__doc__ = \"Build a rich repr\"\n>           cls.__rich_repr__ = auto_rich_repr  # type: ignore[attr-defined]\n            ^^^^^^^^^^^^^^^^^\nE           AttributeError: 'str' object has no attribute '__rich_repr__' and no __dict__ for setting new attributes\n\n/Users/mahnazameer/msc-thesis-mahnaz/research_projects/rich/rich/repr.py:78: AttributeError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpjyk3p4wd::test_auto_invalid_inputs_raise_expected_exceptions\n1 failed, 4 passed in 0.02s\n"
+ }
+}

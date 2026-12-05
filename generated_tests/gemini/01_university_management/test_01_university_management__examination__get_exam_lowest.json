@@ -1,0 +1,24 @@
+{
+ "tool": "gemini",
+ "tool_name": "Gemini",
+ "source": "api",
+ "model": "gemini-3.8-flash",
+ "saved_at": "2026-12-06 01:49:12",
+ "test_functions": 18,
+ "syntax_ok": true,
+ "usage": {
+  "input_tokens": 188,
+  "output_tokens": 1592
+ },
+ "raw_answer_chars": 4528,
+ "run": {
+  "ran_at": "2026-12-06 01:49:12",
+  "total": 18,
+  "passed": 17,
+  "failed": 1,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": "..........F.......                                                       [100%]\n=================================== FAILURES ===================================\n________________ test_get_exam_lowest_exam_without_results_key _________________\n\n    def test_get_exam_lowest_exam_without_results_key():\n        exams = {\n            \"EX01\": {\n                \"course_id\": \"CS101\",\n            }\n        }\n>       assert get_exam_lowest(exams, \"EX01\") is None\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/01_university_management/test_01_university_management__examination__get_exam_lowest.py:131: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n/Users/mahnazameer/msc-thesis-mahnaz/research_projects/01_university_management/examination.py:73: in get_exam_lowest\n    results = get_exam_results(exams, exam_id)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\nexams = {'EX01': {'course_id': 'CS101'}}, exam_id = 'EX01'\n\n    def get_exam_results(exams, exam_id):\n        \"\"\"Get all results for an exam.\"\"\"\n        if exam_id not in exams:\n            return {}\n>       return exams[exam_id][\"results\"]\n               ^^^^^^^^^^^^^^^^^^^^^^^^^\nE       KeyError: 'results'\n\n/Users/mahnazameer/msc-thesis-mahnaz/research_projects/01_university_management/examination.py:52: KeyError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpchp8psih::test_get_exam_lowest_exam_without_results_key\n1 failed, 17 passed in 0.02s\n"
+ }
+}

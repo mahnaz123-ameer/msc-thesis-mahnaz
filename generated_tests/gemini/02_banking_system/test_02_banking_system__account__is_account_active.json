@@ -1,0 +1,24 @@
+{
+ "tool": "gemini",
+ "tool_name": "Gemini",
+ "source": "api",
+ "model": "gemini-3.5-flash-lite",
+ "saved_at": "2026-12-06 02:17:13",
+ "test_functions": 6,
+ "syntax_ok": true,
+ "usage": {
+  "input_tokens": 177,
+  "output_tokens": 312
+ },
+ "raw_answer_chars": 1019,
+ "run": {
+  "ran_at": "2026-12-06 02:17:13",
+  "total": 6,
+  "passed": 5,
+  "failed": 1,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": ".....F                                                                   [100%]\n=================================== FAILURES ===================================\n_________________________ test_account_id_not_hashable _________________________\n\n    def test_account_id_not_hashable():\n        accounts = {\"ACC001\": {\"active\": True}}\n        # Passing a list (unhashable type) as account_id should return False safely instead of raising TypeError\n>       assert is_account_active(accounts, [\"ACC001\"]) is False\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/02_banking_system/test_02_banking_system__account__is_account_active.py:33: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\naccounts = {'ACC001': {'active': True}}, account_id = ['ACC001']\n\n    def is_account_active(accounts, account_id):\n        \"\"\"Check if account is active.\"\"\"\n>       if account_id not in accounts:\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^\nE       TypeError: cannot use 'list' as a dict key (unhashable type: 'list')\n\n/Users/mahnazameer/msc-thesis-mahnaz/research_projects/02_banking_system/account.py:133: TypeError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpz5tcust7::test_account_id_not_hashable\n1 failed, 5 passed in 0.02s\n"
+ }
+}

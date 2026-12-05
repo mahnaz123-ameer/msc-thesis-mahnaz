@@ -1,0 +1,24 @@
+{
+ "tool": "gemini",
+ "tool_name": "Gemini",
+ "source": "api",
+ "model": "gemini-3.5-flash-lite",
+ "saved_at": "2026-12-06 02:29:18",
+ "test_functions": 5,
+ "syntax_ok": true,
+ "usage": {
+  "input_tokens": 220,
+  "output_tokens": 521
+ },
+ "raw_answer_chars": 1634,
+ "run": {
+  "ran_at": "2026-12-06 02:29:19",
+  "total": 20,
+  "passed": 19,
+  "failed": 1,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": "......F.............                                                     [100%]\n=================================== FAILURES ===================================\n__________________________ test_debug_flag_falsy[00] ___________________________\n\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x107a90650>\nfalsy_value = '00'\n\n    @pytest.mark.parametrize(\"falsy_value\", [\"0\", \"false\", \"no\", \"FALSE\", \"No\", \"00\"])\n    def test_debug_flag_falsy(monkeypatch, falsy_value):\n        \"\"\"Test values that should evaluate to False.\"\"\"\n        if falsy_value == \"00\":\n            # \"00\" is truthy in Python's bool(\"00\"), but wait,\n            # let's check the function logic: bool(\"00\" and \"00\".lower() not in {\"0\", \"false\", \"no\"})\n            # \"00\".lower() is not in the set, so it returns bool(\"00\") which is True.\n            # Ah, let's stick to true falsy values as defined by the function.\n            pass\n        monkeypatch.setenv(\"FLASK_DEBUG\", falsy_value)\n>       assert get_debug_flag() is False\nE       assert True is False\nE        +  where True = get_debug_flag()\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/flask/test_flask__flask_helpers__get_debug_flag.py:22: AssertionError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpruyyhtdu::test_debug_flag_falsy[00]\n1 failed, 19 passed in 0.05s\n"
+ }
+}

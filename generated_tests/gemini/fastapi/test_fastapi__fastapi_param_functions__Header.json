@@ -1,0 +1,24 @@
+{
+ "tool": "gemini",
+ "tool_name": "Gemini",
+ "source": "api",
+ "model": "gemini-3.5-flash-lite",
+ "saved_at": "2026-12-06 02:30:39",
+ "test_functions": 9,
+ "syntax_ok": true,
+ "usage": {
+  "input_tokens": 2449,
+  "output_tokens": 763
+ },
+ "raw_answer_chars": 2684,
+ "run": {
+  "ran_at": "2026-12-06 02:30:40",
+  "total": 9,
+  "passed": 5,
+  "failed": 4,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": "F...FF..F                                                                [100%]\n=================================== FAILURES ===================================\n_____________________________ test_header_default ______________________________\n\n    def test_header_default() -> None:\n        header_param = Header()\n        assert isinstance(header_param, Param)\n>       assert header_param.default is ...\nE       assert PydanticUndefined is Ellipsis\nE        +  where PydanticUndefined = Header(PydanticUndefined).default\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/fastapi/test_fastapi__fastapi_param_functions__Header.py:9: AssertionError\n________________________ test_header_string_constraints ________________________\n\n    def test_header_string_constraints() -> None:\n        header_param = Header(min_length=5, max_length=10, pattern=\"^[A-Z]+$\")\n>       assert header_param.min_length == 5\n               ^^^^^^^^^^^^^^^^^^^^^^^\nE       AttributeError: 'Header' object has no attribute 'min_length'\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/fastapi/test_fastapi__fastapi_param_functions__Header.py:34: AttributeError\n_______________________ test_header_numeric_constraints ________________________\n\n    def test_header_numeric_constraints() -> None:\n        header_param = Header(ge=1, le=10, gt=0, lt=11, multiple_of=2)\n>       assert header_param.ge == 1\n               ^^^^^^^^^^^^^^^\nE       AttributeError: 'Header' object has no attribute 'ge'\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/fastapi/test_fastapi__fastapi_param_functions__Header.py:41: AttributeError\n_________________ test_header_invalid_arguments_type_handling __________________\n\n    def test_header_invalid_arguments_type_handling() -> None:\n        # FastAPI/Pydantic param definitions generally accept standard keyword arguments,\n        # but passing conflicting or invalid types might raise TypeError or Pydantic errors.\n        # Here we verify standard initialization behavior with unexpected types or edge values.\n        header_param = Header(min_length=\"not-an-int\")  # type: ignore\n>       assert header_param.min_length == \"not-an-int\"\n               ^^^^^^^^^^^^^^^^^^^^^^^\nE       AttributeError: 'Header' object has no attribute 'min_length'\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/fastapi/test_fastapi__fastapi_param_functions__Header.py:77: AttributeError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpb4pqqy3n::test_header_default\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpb4pqqy3n::test_header_string_constraints\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpb4pqqy3n::test_header_numeric_constraints\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpb4pqqy3n::test_header_invalid_arguments_type_handling\n4 failed, 5 passed in 0.11s\n"
+ }
+}

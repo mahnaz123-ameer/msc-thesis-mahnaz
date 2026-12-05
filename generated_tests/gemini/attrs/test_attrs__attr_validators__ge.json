@@ -1,0 +1,24 @@
+{
+ "tool": "gemini",
+ "tool_name": "Gemini",
+ "source": "api",
+ "model": "gemini-3.5-flash-lite",
+ "saved_at": "2026-12-06 02:25:10",
+ "test_functions": 4,
+ "syntax_ok": true,
+ "usage": {
+  "input_tokens": 221,
+  "output_tokens": 480
+ },
+ "raw_answer_chars": 1685,
+ "run": {
+  "ran_at": "2026-12-06 02:25:10",
+  "total": 4,
+  "passed": 3,
+  "failed": 1,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": ".F..                                                                     [100%]\n=================================== FAILURES ===================================\n____________________________ test_ge_invalid_values ____________________________\n\n    def test_ge_invalid_values():\n        \"\"\"Test that values smaller than the bound raise a ValueError.\"\"\"\n        validator = ge(10)\n    \n        with pytest.raises(ValueError) as exc_info:\n            validator(None, DummyAttribute(), 9)\n    \n>       assert \"'test_attr' must be >= 10 (got 9)\" in str(exc_info.value)\nE       assert \"'test_attr' must be >= 10 (got 9)\" in \"'test_attr' must be >= 10: 9\"\nE        +  where \"'test_attr' must be >= 10: 9\" = str(ValueError(\"'test_attr' must be >= 10: 9\"))\nE        +    where ValueError(\"'test_attr' must be >= 10: 9\") = <ExceptionInfo ValueError(\"'test_attr' must be >= 10: 9\") tblen=2>.value\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/attrs/test_attrs__attr_validators__ge.py:28: AssertionError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmphd676660::test_ge_invalid_values\n1 failed, 3 passed in 0.02s\n"
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "tool": "gemini",
+ "tool_name": "Gemini",
+ "source": "api",
+ "model": "gemini-3.5-flash-lite",
+ "saved_at": "2026-12-06 02:30:41",
+ "test_functions": 1,
+ "syntax_ok": true,
+ "usage": {
+  "input_tokens": 926,
+  "output_tokens": 282
+ },
+ "raw_answer_chars": 1138,
+ "run": {
+  "ran_at": "2026-12-06 02:30:41",
+  "total": 1,
+  "passed": 0,
+  "failed": 1,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n__________________________ test_print_help_execution ___________________________\n\n    def test_print_help_execution():\n        \"\"\"Test that print_help runs successfully and outputs the expected help content via Rich.\"\"\"\n        with patch(\"rich.console.Console.print\") as mock_print:\n            print_help()\n    \n            # Ensure the console print method was called multiple times for different lines/tables\n            assert mock_print.called\n            assert mock_print.call_count >= 3\n    \n            # Collect all text/objects printed to the console\n            printed_arguments = [call.args for call in mock_print.call_codes if call.args]\n            # Alternatively, check flat calls:\n            all_args = [arg for call in mock_print.mock_calls for arg in call.args]\n    \n            # Verify key parts of the help message are present in the output arguments\n            joined_args = str(all_args)\n            assert \"HTTPX\" in joined_args\n            assert \"A next generation HTTP client.\" in joined_args\n            assert \"Usage:\" in joined_args\n>           assert \"--method\" in joined_args\nE           assert '--method' in \"['[bold]HTTPX :butterfly:', 'A next generation HTTP client.', 'Usage: [bold]httpx[/bold] [cyan]<URL> [OPTIONS][/cyan] ', <rich.table.Table object at 0x10361cc20>]\"\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/httpx/test_httpx__httpx__main__print_help.py:25: AssertionError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmp8y9zrw25::test_print_help_execution\n1 failed in 0.05s\n"
+ }
+}

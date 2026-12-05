@@ -1,0 +1,24 @@
+{
+ "tool": "gemini",
+ "tool_name": "Gemini",
+ "source": "api",
+ "model": "gemini-3.5-flash-lite",
+ "saved_at": "2026-12-06 02:25:21",
+ "test_functions": 6,
+ "syntax_ok": true,
+ "usage": {
+  "input_tokens": 447,
+  "output_tokens": 715
+ },
+ "raw_answer_chars": 2577,
+ "run": {
+  "ran_at": "2026-12-06 02:25:21",
+  "total": 6,
+  "passed": 3,
+  "failed": 3,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": ".F.FF.                                                                   [100%]\n=================================== FAILURES ===================================\n_______________ test_not_validator_raises_when_wrapped_succeeds ________________\n\n    def test_not_validator_raises_when_wrapped_succeeds():\n        \"\"\"\n        If the wrapped validator succeeds (doesn't raise), not_() should raise ValueError.\n        \"\"\"\n        v = not_(dummy_validator_success)\n        with pytest.raises(ValueError) as exc_info:\n            v(None, MockAttribute(), 42)\n    \n>       assert \"must raise\" in str(exc_info.value)\nE       assert 'must raise' in '(\"not_ validator child \\'<function dummy_validator_success at 0x1051c6da0>\\' did not raise a captured error\", <test_a... 0x105225e50>, <function dummy_validator_success at 0x1051c6da0>, 42, (<class \\'ValueError\\'>, <class \\'TypeError\\'>))'\nE        +  where '(\"not_ validator child \\'<function dummy_validator_success at 0x1051c6da0>\\' did not raise a captured error\", <test_a... 0x105225e50>, <function dummy_validator_success at 0x1051c6da0>, 42, (<class \\'ValueError\\'>, <class \\'TypeError\\'>))' = str(ValueError(\"not_ validator child '<function dummy_validator_success at 0x1051c6da0>' did not raise a captured error\", ...ct at 0x105225e50>, <function dummy_validator_success at 0x1051c6da0>, 42, (<class 'ValueError'>, <class 'TypeError'>)))\nE        +    where ValueError(\"not_ validator child '<function dummy_validator_success at 0x1051c6da0>' did not raise a captured error\", ...ct at 0x105225e50>, <function dummy_validator_success at 0x1051c6da0>, 42, (<class 'ValueError'>, <class 'TypeError'>)) = <ExceptionInfo ValueError(\"not_ validator child '<function dummy_validator_success at 0x1051c6da0>' did not raise a ca...05225e50>, <function dummy_validator_success at 0x1051c6da0>, 42, (<class 'ValueError'>, <class 'TypeError'>)) tblen=2>.value\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/attrs/test_attrs__attr_validators__not_.py:42: AssertionError\n__________________ test_not_validator_custom_exc_types_tuple ___________________\n\n    def test_not_validator_custom_exc_types_tuple():\n        \"\"\"\n        Custom exception types tuple can be specified.\n        \"\"\"\n        v = not_(dummy_validator_fail_other, exc_types=(KeyError,))\n        # Since KeyError is now captured, not_() should suppress it and fail validation\n>       with pytest.raises(ValueError):\n             ^^^^^^^^^^^^^^^^^^^^^^^^^\nE       Failed: DID NOT RAISE ValueError\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/attrs/test_attrs__attr_validators__not_.py:60: Failed\n__________________ test_not_validator_custom_exc_types_single __________________\n\n    def test_not_validator_custom_exc_types_single():\n        \"\"\"\n        A single exception type (not in a tuple) should be automatically converted.\n        \"\"\"\n        v = not_(dummy_validator_fail_other, exc_types=KeyError)\n>       with pytest.raises(ValueError):\n             ^^^^^^^^^^^^^^^^^^^^^^^^^\nE       Failed: DID NOT RAISE ValueError\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/attrs/test_attrs__attr_validators__not_.py:69: Failed\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpx4n4uh52::test_not_validator_raises_when_wrapped_succeeds\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpx4n4uh52::test_not_validator_custom_exc_types_tuple\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpx4n4uh52::test_not_validator_custom_exc_types_single\n3 failed, 3 passed in 0.02s\n"
+ }
+}

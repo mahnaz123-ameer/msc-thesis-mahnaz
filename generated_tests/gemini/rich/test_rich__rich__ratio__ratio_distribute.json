@@ -1,0 +1,21 @@
+{
+ "tool": "gemini",
+ "tool_name": "Gemini",
+ "source": "pasted",
+ "model": null,
+ "saved_at": "2026-12-06 01:59:05",
+ "test_functions": 6,
+ "syntax_ok": true,
+ "usage": null,
+ "raw_answer_chars": 1633,
+ "run": {
+  "ran_at": "2026-12-06 01:59:05",
+  "total": 6,
+  "passed": 5,
+  "failed": 1,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": "...F..                                                                   [100%]\n=================================== FAILURES ===================================\n_________ test_ratio_distribute_single_slot_and_zero_total_edge_cases __________\n\n    def test_ratio_distribute_single_slot_and_zero_total_edge_cases():\n        assert ratio_distribute(42, [5]) == [42]\n        assert ratio_distribute(0, [1, 2]) == [0, 0]\n>       assert ratio_distribute(10, [1, 1], minimums=[0, 0]) == [5, 5]\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/rich/test_rich__rich__ratio__ratio_distribute.py:27: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\ntotal = 10, ratios = [0, 0], minimums = [0, 0]\n\n    def ratio_distribute(\n        total: int, ratios: list[int], minimums: list[int] | None = None\n    ) -> list[int]:\n        \"\"\"Distribute an integer total in to parts based on ratios.\n    \n        Args:\n            total (int): The total to divide.\n            ratios (list[int]): A list of integer ratios.\n            minimums (list[int]): List of minimum values for each slot.\n    \n        Returns:\n            list[int]: A list of integers guaranteed to sum to total.\n        \"\"\"\n        if minimums:\n            ratios = [ratio if _min else 0 for ratio, _min in zip(ratios, minimums)]\n        total_ratio = sum(ratios)\n>       assert total_ratio > 0, \"Sum of ratios must be > 0\"\n               ^^^^^^^^^^^^^^^\nE       AssertionError: Sum of ratios must be > 0\n\n/Users/mahnazameer/msc-thesis-mahnaz/research_projects/rich/rich/_ratio.py:123: AssertionError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpvi_9rzhv::test_ratio_distribute_single_slot_and_zero_total_edge_cases\n1 failed, 5 passed in 0.02s\n"
+ }
+}

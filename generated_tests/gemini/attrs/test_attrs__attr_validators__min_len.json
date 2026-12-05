@@ -1,0 +1,24 @@
+{
+ "tool": "gemini",
+ "tool_name": "Gemini",
+ "source": "api",
+ "model": "gemini-3.5-flash-lite",
+ "saved_at": "2026-12-06 02:25:19",
+ "test_functions": 9,
+ "syntax_ok": true,
+ "usage": {
+  "input_tokens": 213,
+  "output_tokens": 673
+ },
+ "raw_answer_chars": 2443,
+ "run": {
+  "ran_at": "2026-12-06 02:25:19",
+  "total": 9,
+  "passed": 7,
+  "failed": 2,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": "....FF...                                                                [100%]\n=================================== FAILURES ===================================\n_________________________ test_min_len_invalid_string __________________________\n\n    def test_min_len_invalid_string():\n        \"\"\"A string shorter than the minimum length raises ValueError.\"\"\"\n        validator = min_len(4)\n        with pytest.raises(ValueError) as exc_info:\n            validator(None, DummyAttribute(), \"abc\")\n    \n>       assert \"Length of 'test_attr' must be >= 4: got 3\" in str(exc_info.value)\nE       assert \"Length of 'test_attr' must be >= 4: got 3\" in \"Length of 'test_attr' must be >= 4: 3\"\nE        +  where \"Length of 'test_attr' must be >= 4: 3\" = str(ValueError(\"Length of 'test_attr' must be >= 4: 3\"))\nE        +    where ValueError(\"Length of 'test_attr' must be >= 4: 3\") = <ExceptionInfo ValueError(\"Length of 'test_attr' must be >= 4: 3\") tblen=2>.value\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/attrs/test_attrs__attr_validators__min_len.py:43: AssertionError\n__________________________ test_min_len_invalid_list ___________________________\n\n    def test_min_len_invalid_list():\n        \"\"\"An iterable shorter than the minimum length raises ValueError.\"\"\"\n        validator = min_len(3)\n        with pytest.raises(ValueError) as exc_info:\n            validator(None, DummyAttribute(), [1, 2])\n    \n>       assert \"Length of 'test_attr' must be >= 3: got 2\" in str(exc_info.value)\nE       assert \"Length of 'test_attr' must be >= 3: got 2\" in \"Length of 'test_attr' must be >= 3: 2\"\nE        +  where \"Length of 'test_attr' must be >= 3: 2\" = str(ValueError(\"Length of 'test_attr' must be >= 3: 2\"))\nE        +    where ValueError(\"Length of 'test_attr' must be >= 3: 2\") = <ExceptionInfo ValueError(\"Length of 'test_attr' must be >= 3: 2\") tblen=2>.value\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/attrs/test_attrs__attr_validators__min_len.py:52: AssertionError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpzmvspbh0::test_min_len_invalid_string\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpzmvspbh0::test_min_len_invalid_list\n2 failed, 7 passed in 0.02s\n"
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "tool": "gemini",
+ "tool_name": "Gemini",
+ "source": "api",
+ "model": "gemini-3.5-flash-lite",
+ "saved_at": "2026-12-06 02:22:16",
+ "test_functions": 8,
+ "syntax_ok": true,
+ "usage": {
+  "input_tokens": 175,
+  "output_tokens": 478
+ },
+ "raw_answer_chars": 1671,
+ "run": {
+  "ran_at": "2026-12-06 02:22:17",
+  "total": 8,
+  "passed": 4,
+  "failed": 4,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": "..FF..FF                                                                 [100%]\n=================================== FAILURES ===================================\n_________________ test_generate_referral_code_lowercase_string _________________\n\n    def test_generate_referral_code_lowercase_string():\n        \"\"\"Test that lowercase string user IDs are converted to uppercase.\"\"\"\n>       assert generate_referral_code(\"user123\") == \"REFUSER1\"\nE       AssertionError: assert 'REFUSER12' == 'REFUSER1'\nE         \nE         - REFUSER1\nE         + REFUSER12\nE         ?         +\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/04_ecommerce_system/test_04_ecommerce_system__promotions__generate_referral_code.py:17: AssertionError\n____________________ test_generate_referral_code_long_input ____________________\n\n    def test_generate_referral_code_long_input():\n        \"\"\"Test that user IDs longer than 6 characters are truncated to the first 6 characters.\"\"\"\n>       assert generate_referral_code(\"abcdefghijkl\") == \"REFABCDE\"\nE       AssertionError: assert 'REFABCDEF' == 'REFABCDE'\nE         \nE         - REFABCDE\nE         + REFABCDEF\nE         ?         +\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/04_ecommerce_system/test_04_ecommerce_system__promotions__generate_referral_code.py:22: AssertionError\n________________ test_generate_referral_code_special_characters ________________\n\n    def test_generate_referral_code_special_characters():\n        \"\"\"Test user IDs containing special characters or symbols.\"\"\"\n>       assert generate_referral_code(\"a-b_c!d\") == \"REFA-B_C\"\nE       AssertionError: assert 'REFA-B_C!' == 'REFA-B_C'\nE         \nE         - REFA-B_C\nE         + REFA-B_C!\nE         ?         +\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/04_ecommerce_system/test_04_ecommerce_system__promotions__generate_referral_code.py:39: AssertionError\n________________ test_generate_referral_code_none_raises_error _________________\n\n    def test_generate_referral_code_none_raises_error():\n        \"\"\"Test that passing None as a user_id raises a TypeError due to string conversion/slicing.\"\"\"\n>       with pytest.raises(TypeError):\n             ^^^^^^^^^^^^^^^^^^^^^^^^\nE       Failed: DID NOT RAISE TypeError\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/04_ecommerce_system/test_04_ecommerce_system__promotions__generate_referral_code.py:44: Failed\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpyn1co39s::test_generate_referral_code_lowercase_string\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpyn1co39s::test_generate_referral_code_long_input\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpyn1co39s::test_generate_referral_code_special_characters\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpyn1co39s::test_generate_referral_code_none_raises_error\n4 failed, 4 passed in 0.02s\n"
+ }
+}

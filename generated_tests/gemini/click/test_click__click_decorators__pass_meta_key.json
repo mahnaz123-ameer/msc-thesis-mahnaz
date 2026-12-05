@@ -1,0 +1,24 @@
+{
+ "tool": "gemini",
+ "tool_name": "Gemini",
+ "source": "api",
+ "model": "gemini-3.5-flash-lite",
+ "saved_at": "2026-12-06 02:27:28",
+ "test_functions": 6,
+ "syntax_ok": true,
+ "usage": {
+  "input_tokens": 468,
+  "output_tokens": 659
+ },
+ "raw_answer_chars": 2173,
+ "run": {
+  "ran_at": "2026-12-06 02:27:28",
+  "total": 6,
+  "passed": 3,
+  "failed": 3,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": "F.FF..                                                                   [100%]\n=================================== FAILURES ===================================\n__________________________ test_pass_meta_key_normal ___________________________\n\n    def test_pass_meta_key_normal():\n        @click.command()\n        @click.pass_context\n        @pass_meta_key(\"test_key\")\n        def cli(ctx, meta_val, arg1):\n            return meta_val, arg1\n    \n        @click.pass_context\n        def invoke_cli(ctx):\n            ctx.meta[\"test_key\"] = \"hello_meta\"\n            return cli.invoke(ctx, args=[\"arg_val\"])\n    \n        # Test via click context invocation\n>       result = invoke_cli.main(args=[], standalone_mode=False)\n                 ^^^^^^^^^^^^^^^\nE       AttributeError: 'function' object has no attribute 'main'\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/click/test_click__click_decorators__pass_meta_key.py:19: AttributeError\n__________________ test_pass_meta_key_custom_doc_description ___________________\n\n    def test_pass_meta_key_custom_doc_description():\n        @pass_meta_key(\"my_key\", doc_description=\"a custom description\")\n        def sample_func(meta_value):\n            return meta_value\n    \n>       assert \"a custom description\" in sample_func.__doc__\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nE       TypeError: argument of type 'NoneType' is not a container or iterable\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/click/test_click__click_decorators__pass_meta_key.py:44: TypeError\n__________________ test_pass_meta_key_default_doc_description __________________\n\n    def test_pass_meta_key_default_doc_description():\n        @pass_meta_key(\"some_key\")\n        def sample_func(meta_value):\n            return meta_value\n    \n>       assert \"'some_key'\" in sample_func.__doc__\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nE       TypeError: argument of type 'NoneType' is not a container or iterable\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/click/test_click__click_decorators__pass_meta_key.py:52: TypeError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmp03t6bpiw::test_pass_meta_key_normal\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmp03t6bpiw::test_pass_meta_key_custom_doc_description\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmp03t6bpiw::test_pass_meta_key_default_doc_description\n3 failed, 3 passed in 0.02s\n"
+ }
+}

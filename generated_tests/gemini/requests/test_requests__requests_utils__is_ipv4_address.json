@@ -1,0 +1,24 @@
+{
+ "tool": "gemini",
+ "tool_name": "Gemini",
+ "source": "api",
+ "model": "gemini-3.5-flash-lite",
+ "saved_at": "2026-12-06 02:32:25",
+ "test_functions": 6,
+ "syntax_ok": true,
+ "usage": {
+  "input_tokens": 192,
+  "output_tokens": 714
+ },
+ "raw_answer_chars": 2032,
+ "run": {
+  "ran_at": "2026-12-06 02:32:25",
+  "total": 6,
+  "passed": 4,
+  "failed": 2,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": "..F..F                                                                   [100%]\n=================================== FAILURES ===================================\n___________________ test_invalid_ipv4_addresses_wrong_format ___________________\n\n    def test_invalid_ipv4_addresses_wrong_format():\n        \"\"\"Test malformed IP strings or extra/missing octets.\"\"\"\n>       assert is_ipv4_address(\"192.168.1\") is False\nE       AssertionError: assert True is False\nE        +  where True = is_ipv4_address('192.168.1')\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/requests/test_requests__requests_utils__is_ipv4_address.py:22: AssertionError\n___________________ test_edge_cases_socket_inet_aton_quirks ____________________\n\n    def test_edge_cases_socket_inet_aton_quirks():\n        \"\"\"\n        Test edge cases accepted or rejected by socket.inet_aton.\n        Note: socket.inet_aton in some platforms accepts fewer than 4 parts\n        or octet overflows differently, but we test typical robust behavior.\n        \"\"\"\n        # Just a number might be interpreted by inet_aton as a 32-bit integer on some systems,\n        # but strictly checking standard dotted-quad format behavior:\n>       assert is_ipv4_address(\"192.168.1\") is False\nE       AssertionError: assert True is False\nE        +  where True = is_ipv4_address('192.168.1')\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/requests/test_requests__requests_utils__is_ipv4_address.py:52: AssertionError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpk8gwk6n2::test_invalid_ipv4_addresses_wrong_format\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpk8gwk6n2::test_edge_cases_socket_inet_aton_quirks\n2 failed, 4 passed in 0.05s\n"
+ }
+}

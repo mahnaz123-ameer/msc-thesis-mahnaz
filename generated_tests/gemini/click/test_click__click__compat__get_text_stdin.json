@@ -1,0 +1,24 @@
+{
+ "tool": "gemini",
+ "tool_name": "Gemini",
+ "source": "api",
+ "model": "gemini-3.5-flash-lite",
+ "saved_at": "2026-12-06 02:27:18",
+ "test_functions": 4,
+ "syntax_ok": true,
+ "usage": {
+  "input_tokens": 221,
+  "output_tokens": 546
+ },
+ "raw_answer_chars": 2012,
+ "run": {
+  "ran_at": "2026-12-06 02:27:18",
+  "total": 4,
+  "passed": 3,
+  "failed": 1,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": "...F                                                                     [100%]\n=================================== FAILURES ===================================\n_____________________ test_get_text_stdin_invalid_encoding _____________________\n\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x10553a360>\n\n    def test_get_text_stdin_invalid_encoding(monkeypatch):\n        \"\"\"Test passing an invalid encoding raises an appropriate lookup or value error.\"\"\"\n        mock_stdin = io.StringIO(\"invalid encoding test\")\n        monkeypatch.setattr(sys, \"stdin\", mock_stdin)\n    \n        import click._compat\n        monkeypatch.setattr(click._compat, \"_get_windows_console_stream\", lambda *args: None)\n    \n>       with pytest.raises((LookupError, ValueError)):\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nE       Failed: DID NOT RAISE any of (LookupError, ValueError)\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/click/test_click__click__compat__get_text_stdin.py:51: Failed\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpfna5n7ob::test_get_text_stdin_invalid_encoding\n1 failed, 3 passed in 0.02s\n"
+ }
+}

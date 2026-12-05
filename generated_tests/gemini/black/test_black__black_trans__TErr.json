@@ -1,0 +1,24 @@
+{
+ "tool": "gemini",
+ "tool_name": "Gemini",
+ "source": "api",
+ "model": "gemini-3.5-flash-lite",
+ "saved_at": "2026-12-06 02:26:35",
+ "test_functions": 5,
+ "syntax_ok": true,
+ "usage": {
+  "input_tokens": 193,
+  "output_tokens": 497
+ },
+ "raw_answer_chars": 1788,
+ "run": {
+  "ran_at": "2026-12-06 02:26:35",
+  "total": 5,
+  "passed": 0,
+  "failed": 5,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": "FFFFF                                                                    [100%]\n=================================== FAILURES ===================================\n____________________________ test_terr_normal_case _____________________________\n\n    def test_terr_normal_case():\n        err_msg = \"Transformation failed due to syntax error.\"\n        result = TErr(err_msg)\n    \n        # Check that it returns an Err instance (assuming standard Result type pattern)\n>       assert result.is_err()  # Common method on Result/Err types\n               ^^^^^^^^^^^^^\nE       AttributeError: 'Err' object has no attribute 'is_err'\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/black/test_black__black_trans__TErr.py:12: AttributeError\n____________________________ test_terr_empty_string ____________________________\n\n    def test_terr_empty_string():\n        err_msg = \"\"\n        result = TErr(err_msg)\n    \n        assert str(result.err()) == err_msg\n>       assert isinstance(result.err(), CannotTransform)\n                                        ^^^^^^^^^^^^^^^\nE       NameError: name 'CannotTransform' is not defined\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/black/test_black__black_trans__TErr.py:28: NameError\n_________________________ test_terr_special_characters _________________________\n\n    def test_terr_special_characters():\n        err_msg = \"Error: \\n\\t invalid syntax at line 42! @#%^&*()\"\n        result = TErr(err_msg)\n    \n        assert str(result.err()) == err_msg\n>       assert isinstance(result.err(), CannotTransform)\n                                        ^^^^^^^^^^^^^^^\nE       NameError: name 'CannotTransform' is not defined\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/black/test_black__black_trans__TErr.py:36: NameError\n____________________________ test_terr_long_string _____________________________\n\n    def test_terr_long_string():\n        err_msg = \"A\" * 10000\n        result = TErr(err_msg)\n    \n        assert str(result.err()) == err_msg\n>       assert isinstance(result.err(), CannotTransform)\n                                        ^^^^^^^^^^^^^^^\nE       NameError: name 'CannotTransform' is not defined\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/black/test_black__black_trans__TErr.py:44: NameError\n_________________________ test_terr_invalid_type_input _________________________\n\n    def test_terr_invalid_type_input():\n        # If a non-string is passed, check how it handles it (e.g., TypeError or conversion)\n        # Python's type hint says str, but at runtime it might receive something else.\n>       with pytest.raises((TypeError, AttributeError)):\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nE       Failed: DID NOT RAISE any of (TypeError, AttributeError)\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/black/test_black__black_trans__TErr.py:50: Failed\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmp7fcch9r0::test_terr_normal_case\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmp7fcch9r0::test_terr_empty_string\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmp7fcch9r0::test_terr_special_characters\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmp7fcch9r0::test_terr_long_string\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmp7fcch9r0::test_terr_invalid_type_input\n5 failed in 0.05s\n"
+ }
+}

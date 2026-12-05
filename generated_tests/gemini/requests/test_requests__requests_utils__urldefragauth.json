@@ -1,0 +1,24 @@
+{
+ "tool": "gemini",
+ "tool_name": "Gemini",
+ "source": "api",
+ "model": "gemini-3.5-flash-lite",
+ "saved_at": "2026-12-06 02:32:29",
+ "test_functions": 9,
+ "syntax_ok": true,
+ "usage": {
+  "input_tokens": 260,
+  "output_tokens": 655
+ },
+ "raw_answer_chars": 2268,
+ "run": {
+  "ran_at": "2026-12-06 02:32:29",
+  "total": 9,
+  "passed": 8,
+  "failed": 1,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": ".......F.                                                                [100%]\n=================================== FAILURES ===================================\n______________________ test_urldefragauth_netloc_in_path _______________________\n\n    def test_urldefragauth_netloc_in_path():\n        \"\"\"Test URL without scheme where netloc falls back to path (prepend_scheme_if_needed style).\"\"\"\n        url = \"user:pass@example.com/path#fragment\"\n        expected = \"example.com/path\"\n>       assert urldefragauth(url) == expected\nE       AssertionError: assert 'user://example.com/path' == 'example.com/path'\nE         \nE         - example.com/path\nE         + user://example.com/path\nE         ? +++++++\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/requests/test_requests__requests_utils__urldefragauth.py:58: AssertionError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpa1fr5byk::test_urldefragauth_netloc_in_path\n1 failed, 8 passed in 0.05s\n"
+ }
+}

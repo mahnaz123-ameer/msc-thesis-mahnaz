@@ -1,0 +1,24 @@
+{
+ "tool": "gemini",
+ "tool_name": "Gemini",
+ "source": "api",
+ "model": "gemini-3.5-flash-lite",
+ "saved_at": "2026-12-06 02:44:25",
+ "test_functions": 8,
+ "syntax_ok": true,
+ "usage": {
+  "input_tokens": 272,
+  "output_tokens": 670
+ },
+ "raw_answer_chars": 1717,
+ "run": {
+  "ran_at": "2026-12-06 02:44:25",
+  "total": 8,
+  "passed": 7,
+  "failed": 1,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": "F.......                                                                 [100%]\n=================================== FAILURES ===================================\n_______________________________ test_normal_case _______________________________\n\n    def test_normal_case():\n        # Principal = 10000, monthly fee = 10, interest rate = 0.5% (monthly interest = 50)\n        # monthly_interest (50) > monthly_fee (10)\n        # months = 10 / (50 - 10) = 10 / 40 = 0.25 -> rounded to 0.3\n        result = calculate_break_even_months(10000, 10, 0.5)\n>       assert result == 0.3\nE       assert 0.2 == 0.3\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/02_banking_system/test_02_banking_system__interest__calculate_break_even_months.py:9: AssertionError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmp8sl4a28f::test_normal_case\n1 failed, 7 passed in 0.02s\n"
+ }
+}

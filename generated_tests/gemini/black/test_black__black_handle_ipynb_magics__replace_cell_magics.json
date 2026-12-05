@@ -1,0 +1,24 @@
+{
+ "tool": "gemini",
+ "tool_name": "Gemini",
+ "source": "api",
+ "model": "gemini-3.5-flash-lite",
+ "saved_at": "2026-12-06 02:26:17",
+ "test_functions": 5,
+ "syntax_ok": true,
+ "usage": {
+  "input_tokens": 397,
+  "output_tokens": 517
+ },
+ "raw_answer_chars": 1732,
+ "run": {
+  "ran_at": "2026-12-06 02:26:17",
+  "total": 5,
+  "passed": 4,
+  "failed": 1,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": ".F...                                                                    [100%]\n=================================== FAILURES ===================================\n_____________________________ test_with_cell_magic _____________________________\n\n    def test_with_cell_magic():\n        \"\"\"Test source code with a standard IPython cell magic.\"\"\"\n        # After IPython's TransformerManager().transform_cell, cell magics look like this:\n        src = \"get_ipython().run_cell_magic('time', '-n1', 'x = [i for i in range(10)]\\\\n')\\n\"\n        new_src, replacements = replace_cell_magics(src)\n    \n        # It should replace the run_cell_magic call with a token and the body\n        assert len(replacements) == 1\n        assert \"x = [i for i in range(10)]\" in new_src\n        assert \"get_ipython().run_cell_magic\" not in new_src\n>       assert replacements[0].src == \"get_ipython().run_cell_magic('time', '-n1', 'x = [i for i in range(10)]\\\\n')\"\nE       assert '%%time -n1' == \"get_ipython(...nge(10)]\\\\n')\"\nE         \nE         - get_ipython().run_cell_magic('time', '-n1', 'x = [i for i in range(10)]\\n')\nE         + %%time -n1\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/black/test_black__black_handle_ipynb_magics__replace_cell_magics.py:24: AssertionError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpie_q22mb::test_with_cell_magic\n1 failed, 4 passed in 0.04s\n"
+ }
+}

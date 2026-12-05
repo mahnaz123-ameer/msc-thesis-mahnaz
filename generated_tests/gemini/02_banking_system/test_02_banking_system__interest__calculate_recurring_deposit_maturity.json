@@ -1,0 +1,24 @@
+{
+ "tool": "gemini",
+ "tool_name": "Gemini",
+ "source": "api",
+ "model": "gemini-3.5-flash-lite",
+ "saved_at": "2026-12-06 02:44:29",
+ "test_functions": 9,
+ "syntax_ok": true,
+ "usage": {
+  "input_tokens": 255,
+  "output_tokens": 646
+ },
+ "raw_answer_chars": 1783,
+ "run": {
+  "ran_at": "2026-12-06 02:44:29",
+  "total": 9,
+  "passed": 8,
+  "failed": 1,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": "F........                                                                [100%]\n=================================== FAILURES ===================================\n_______________________________ test_normal_case _______________________________\n\n    def test_normal_case():\n        # Example: 1000 per month, 6% annual rate, 12 months\n        # monthly_rate = 0.06 / 12 = 0.005\n        # maturity = 1000 * (((1.005**12 - 1) / 0.005) * 1.005)\n        result = calculate_recurring_deposit_maturity(1000, 6.0, 12)\n        assert result is not None\n        assert isinstance(result, float)\n        # Expected value is approximately 12335.56\n>       assert result == 12335.56\nE       assert 12397.24 == 12335.56\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/02_banking_system/test_02_banking_system__interest__calculate_recurring_deposit_maturity.py:13: AssertionError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpcluuw2yl::test_normal_case\n1 failed, 8 passed in 0.02s\n"
+ }
+}

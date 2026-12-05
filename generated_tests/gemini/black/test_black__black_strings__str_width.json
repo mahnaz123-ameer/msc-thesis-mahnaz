@@ -1,0 +1,24 @@
+{
+ "tool": "gemini",
+ "tool_name": "Gemini",
+ "source": "api",
+ "model": "gemini-3.5-flash-lite",
+ "saved_at": "2026-12-06 02:26:33",
+ "test_functions": 7,
+ "syntax_ok": true,
+ "usage": {
+  "input_tokens": 256,
+  "output_tokens": 414
+ },
+ "raw_answer_chars": 1327,
+ "run": {
+  "ran_at": "2026-12-06 02:26:33",
+  "total": 7,
+  "passed": 6,
+  "failed": 1,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": "......F                                                                  [100%]\n=================================== FAILURES ===================================\n________________________ test_str_width_invalid_inputs _________________________\n\n    def test_str_width_invalid_inputs():\n        # Type checking / invalid inputs: str_width expects a str.\n        # Passing non-string inputs should raise a TypeError.\n        with pytest.raises(TypeError):\n>           str_width(None)  # type: ignore[arg-type]\n            ^^^^^^^^^^^^^^^\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/black/test_black__black_strings__str_width.py:42: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\nline_str = None\n\n    def str_width(line_str: str) -> int:\n        \"\"\"Return the width of `line_str` as it would be displayed in a terminal\n        or editor (which respects Unicode East Asian Width).\n    \n        You could utilize this function to determine, for example, if a string\n        is too wide to display in a terminal or editor.\n        \"\"\"\n>       if line_str.isascii():\n           ^^^^^^^^^^^^^^^^\nE       AttributeError: 'NoneType' object has no attribute 'isascii'\n\n/Users/mahnazameer/msc-thesis-mahnaz/research_projects/black/src/black/strings.py:479: AttributeError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmp1as94cl8::test_str_width_invalid_inputs\n1 failed, 6 passed in 0.04s\n"
+ }
+}

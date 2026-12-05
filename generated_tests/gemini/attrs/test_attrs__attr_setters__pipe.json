@@ -1,0 +1,24 @@
+{
+ "tool": "gemini",
+ "tool_name": "Gemini",
+ "source": "api",
+ "model": "gemini-3.5-flash-lite",
+ "saved_at": "2026-12-06 02:25:10",
+ "test_functions": 4,
+ "syntax_ok": true,
+ "usage": {
+  "input_tokens": 242,
+  "output_tokens": 526
+ },
+ "raw_answer_chars": 1839,
+ "run": {
+  "ran_at": "2026-12-06 02:25:10",
+  "total": 4,
+  "passed": 3,
+  "failed": 1,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": "F...                                                                     [100%]\n=================================== FAILURES ===================================\n__________________________ test_pipe_normal_execution __________________________\n\n    def test_pipe_normal_execution():\n        \"\"\"Test that multiple setters run in sequence and the last return value is used.\"\"\"\n        setter1_called = []\n        setter2_called = []\n    \n        def setter1(instance, attrib, new_value):\n            setter1_called.append((instance, attrib, new_value))\n            return new_value + \" modified by 1\"\n    \n        def setter2(instance, attrib, new_value):\n            setter2_called.append((instance, attrib, new_value))\n            return new_value + \" modified by 2\"\n    \n        chained = pipe(setter1, setter2)\n    \n        dummy_instance = object()\n        dummy_attrib = object()\n    \n        result = chained(dummy_instance, dummy_attrib, \"initial\")\n    \n        assert setter1_called == [(dummy_instance, dummy_attrib, \"initial\")]\n        assert setter2_called == [(dummy_instance, dummy_attrib, \"initial modified by 1\")]\n>       assert result == \"initial modified by 2\"\nE       AssertionError: assert 'initial modi...modified by 2' == 'initial modified by 2'\nE         \nE         - initial modified by 2\nE         + initial modified by 1 modified by 2\nE         ?                     ++++++++++++++\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/attrs/test_attrs__attr_setters__pipe.py:27: AssertionError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmp38gelkel::test_pipe_normal_execution\n1 failed, 3 passed in 0.02s\n"
+ }
+}

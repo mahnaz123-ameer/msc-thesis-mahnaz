@@ -1,0 +1,24 @@
+{
+ "tool": "gemini",
+ "tool_name": "Gemini",
+ "source": "api",
+ "model": "gemini-3.5-flash-lite",
+ "saved_at": "2026-12-06 02:33:23",
+ "test_functions": 4,
+ "syntax_ok": true,
+ "usage": {
+  "input_tokens": 219,
+  "output_tokens": 515
+ },
+ "raw_answer_chars": 1938,
+ "run": {
+  "ran_at": "2026-12-06 02:33:23",
+  "total": 4,
+  "passed": 3,
+  "failed": 1,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": "...F                                                                     [100%]\n=================================== FAILURES ===================================\n________________________ test_timer_exception_handling _________________________\n\ncapsys = <_pytest.capture.CaptureFixture object at 0x1033bbbb0>\n\n    def test_timer_exception_handling(capsys: pytest.CaptureFixture[str]) -> None:\n        \"\"\"Test that the timer still prints elapsed time even if an exception occurs inside the block.\"\"\"\n        with pytest.raises(ValueError, match=\"test error\"):\n            with timer(\"error_block\"):\n                raise ValueError(\"test error\")\n    \n        captured = capsys.readouterr()\n>       assert \"error_block elapsed\" in captured.out\nE       AssertionError: assert 'error_block elapsed' in ''\nE        +  where '' = CaptureResult(out='', err='').out\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/rich/test_rich__rich__timer__timer.py:57: AssertionError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpz31oexg1::test_timer_exception_handling\n1 failed, 3 passed in 0.03s\n"
+ }
+}

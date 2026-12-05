@@ -1,0 +1,24 @@
+{
+ "tool": "gemini",
+ "tool_name": "Gemini",
+ "source": "api",
+ "model": "gemini-3.5-flash-lite",
+ "saved_at": "2026-12-06 02:42:14",
+ "test_functions": 5,
+ "syntax_ok": true,
+ "usage": {
+  "input_tokens": 226,
+  "output_tokens": 570
+ },
+ "raw_answer_chars": 1892,
+ "run": {
+  "ran_at": "2026-12-06 02:42:14",
+  "total": 9,
+  "passed": 8,
+  "failed": 1,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": "...F.....                                                                [100%]\n=================================== FAILURES ===================================\n___________________ test_update_student_year_invalid_year[6] ___________________\n\ninvalid_year = 6\n\n    @pytest.mark.parametrize(\"invalid_year\", [0, -1, 6, 7])\n    def test_update_student_year_invalid_year(invalid_year):\n        \"\"\"Test updating with years outside the valid range [1, 6].\"\"\"\n        students = {\n            101: {\"name\": \"Alice\", \"year\": 2}\n        }\n        success, message = update_student_year(students, 101, invalid_year)\n    \n>       assert success is False\nE       assert True is False\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/01_university_management/test_01_university_management__student__update_student_year.py:25: AssertionError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpnhvxvoko::test_update_student_year_invalid_year[6]\n1 failed, 8 passed in 0.03s\n"
+ }
+}

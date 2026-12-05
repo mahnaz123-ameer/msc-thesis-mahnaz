@@ -1,0 +1,24 @@
+{
+ "tool": "gemini",
+ "tool_name": "Gemini",
+ "source": "api",
+ "model": "gemini-3.5-flash-lite",
+ "saved_at": "2026-12-06 02:29:06",
+ "test_functions": 5,
+ "syntax_ok": true,
+ "usage": {
+  "input_tokens": 2830,
+  "output_tokens": 424
+ },
+ "raw_answer_chars": 1440,
+ "run": {
+  "ran_at": "2026-12-06 02:29:06",
+  "total": 5,
+  "passed": 3,
+  "failed": 2,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": ".FF..                                                                    [100%]\n=================================== FAILURES ===================================\n______________________ test_path_with_numeric_validations ______________________\n\n    def test_path_with_numeric_validations():\n        \"\"\"Test Path function with numeric validation constraints (gt, ge, lt, le).\"\"\"\n        param = Path(gt=0, ge=1, lt=10, le=9)\n>       assert param.gt == 0\n               ^^^^^^^^\nE       AttributeError: 'Path' object has no attribute 'gt'\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/fastapi/test_fastapi__fastapi_param_functions__Path.py:14: AttributeError\n______________________ test_path_with_string_validations _______________________\n\n    def test_path_with_string_validations():\n        \"\"\"Test Path function with string length and pattern constraints.\"\"\"\n        param = Path(min_length=2, max_length=5, pattern=\"^[a-z]+$\")\n>       assert param.min_length == 2\n               ^^^^^^^^^^^^^^^^\nE       AttributeError: 'Path' object has no attribute 'min_length'\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/fastapi/test_fastapi__fastapi_param_functions__Path.py:23: AttributeError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpv7oomobt::test_path_with_numeric_validations\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpv7oomobt::test_path_with_string_validations\n2 failed, 3 passed in 0.10s\n"
+ }
+}

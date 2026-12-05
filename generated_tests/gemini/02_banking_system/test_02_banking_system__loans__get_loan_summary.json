@@ -1,0 +1,24 @@
+{
+ "tool": "gemini",
+ "tool_name": "Gemini",
+ "source": "api",
+ "model": "gemini-3.5-flash-lite",
+ "saved_at": "2026-12-06 02:18:45",
+ "test_functions": 4,
+ "syntax_ok": true,
+ "usage": {
+  "input_tokens": 305,
+  "output_tokens": 683
+ },
+ "raw_answer_chars": 2068,
+ "run": {
+  "ran_at": "2026-12-06 02:18:45",
+  "total": 4,
+  "passed": 2,
+  "failed": 2,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": "..FF                                                                     [100%]\n=================================== FAILURES ===================================\n_____________________ test_get_loan_summary_zero_principal _____________________\n\n    def test_get_loan_summary_zero_principal():\n        # Test edge case where principal is 0\n        summary = get_loan_summary(0, 5.0, 12)\n    \n>       assert summary is not None\nE       assert None is not None\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/02_banking_system/test_02_banking_system__loans__get_loan_summary.py:39: AssertionError\n_____________________ test_get_loan_summary_invalid_inputs _____________________\n\n    def test_get_loan_summary_invalid_inputs():\n        # Test invalid inputs that should cause internal calculate_emi to return None\n        # Negative principal\n        assert get_loan_summary(-100000, 5.0, 12) is None\n    \n        # Negative tenure\n        assert get_loan_summary(100000, 5.0, -12) is None\n    \n        # Zero tenure (division by zero in EMI calculation)\n        assert get_loan_summary(100000, 5.0, 0) is None\n    \n        # Negative interest rate (if unsupported by underlying calculation)\n>       assert get_loan_summary(100000, -5.0, 12) is None\nE       AssertionError: assert {'principal': 100000, 'annual_rate': -5.0, 'tenure_months': 12, 'emi': 8109.37, ...} is None\nE        +  where {'principal': 100000, 'annual_rate': -5.0, 'tenure_months': 12, 'emi': 8109.37, ...} = get_loan_summary(100000, -5.0, 12)\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/02_banking_system/test_02_banking_system__loans__get_loan_summary.py:58: AssertionError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpsf4g2c0p::test_get_loan_summary_zero_principal\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpsf4g2c0p::test_get_loan_summary_invalid_inputs\n2 failed, 2 passed in 0.02s\n"
+ }
+}

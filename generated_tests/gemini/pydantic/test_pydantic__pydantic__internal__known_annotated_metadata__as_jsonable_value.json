@@ -1,0 +1,24 @@
+{
+ "tool": "gemini",
+ "tool_name": "Gemini",
+ "source": "api",
+ "model": "gemini-3.5-flash-lite",
+ "saved_at": "2026-12-06 02:30:50",
+ "test_functions": 6,
+ "syntax_ok": true,
+ "usage": {
+  "input_tokens": 209,
+  "output_tokens": 749
+ },
+ "raw_answer_chars": 2284,
+ "run": {
+  "ran_at": "2026-12-06 02:30:50",
+  "total": 6,
+  "passed": 5,
+  "failed": 1,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": ".....F                                                                   [100%]\n=================================== FAILURES ===================================\n______________________ test_invalid_or_unsupported_types _______________________\n\n    def test_invalid_or_unsupported_types():\n        \"\"\"Test objects that cannot be easily serialized raise appropriate errors.\"\"\"\n        class UnsupportedObject:\n            pass\n    \n        obj = UnsupportedObject()\n        with pytest.raises(TypeError):\n>           as_jsonable_value(obj)\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/gemini/pydantic/test_pydantic__pydantic__internal__known_annotated_metadata__as_jsonable_value.py:68: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\nv = <test_pydantic__pydantic__internal__known_annotated_metadata__as_jsonable_value.test_invalid_or_unsupported_types.<locals>.UnsupportedObject object at 0x105ec96a0>\n\n    def as_jsonable_value(v: Any) -> Any:\n        if type(v) not in (int, str, float, bytes, bool, type(None)):\n>           return to_jsonable_python(v)\n                   ^^^^^^^^^^^^^^^^^^^^^\nE           pydantic_core._pydantic_core.PydanticSerializationError: Unable to serialize unknown type: <class 'test_pydantic__pydantic__internal__known_annotated_metadata__as_jsonable_value.test_invalid_or_unsupported_types.<locals>.UnsupportedObject'>\n\n/Users/mahnazameer/msc-thesis-mahnaz/research_projects/pydantic/pydantic/_internal/_known_annotated_metadata.py:101: PydanticSerializationError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmp9q5f2xtd::test_invalid_or_unsupported_types\n1 failed, 5 passed in 0.03s\n"
+ }
+}
