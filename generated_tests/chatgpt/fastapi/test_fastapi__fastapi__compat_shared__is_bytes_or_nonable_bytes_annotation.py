@@ -29,3 +29,22 @@ def test_is_bytes_or_nonable_bytes_annotation_additional_05_edge_value_annotatio
 def test_is_bytes_or_nonable_bytes_annotation_additional_06_edge_value_annotation():
     result = is_bytes_or_nonable_bytes_annotation(annotation={})
     assert type(result).__name__ == 'bool'
+
+def test_is_bytes_or_nonable_bytes_annotation_edge_07():
+    result = is_bytes_or_nonable_bytes_annotation(annotation=-1)
+    assert type(result).__name__ == 'bool'
+
+
+def test_is_bytes_or_nonable_bytes_annotation_edge_08():
+    result = is_bytes_or_nonable_bytes_annotation(annotation=1.5)
+    assert type(result).__name__ == 'bool'
+
+
+def test_is_bytes_or_nonable_bytes_annotation_edge_09():
+    result = is_bytes_or_nonable_bytes_annotation(annotation=True)
+    assert type(result).__name__ == 'bool'
+
+
+def test_is_bytes_or_nonable_bytes_annotation_edge_10():
+    result = is_bytes_or_nonable_bytes_annotation(annotation=False)
+    assert type(result).__name__ == 'bool'

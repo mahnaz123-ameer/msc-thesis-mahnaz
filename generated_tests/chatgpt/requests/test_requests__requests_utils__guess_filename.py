@@ -29,3 +29,22 @@ def test_guess_filename_additional_05_edge_value_obj():
 def test_guess_filename_additional_06_edge_value_obj():
     result = guess_filename(obj={})
     assert type(result).__name__ == 'NoneType'
+
+def test_guess_filename_edge_07():
+    result = guess_filename(obj=-1)
+    assert type(result).__name__ == 'NoneType'
+
+
+def test_guess_filename_edge_08():
+    result = guess_filename(obj=1.5)
+    assert type(result).__name__ == 'NoneType'
+
+
+def test_guess_filename_edge_09():
+    result = guess_filename(obj=True)
+    assert type(result).__name__ == 'NoneType'
+
+
+def test_guess_filename_edge_10():
+    result = guess_filename(obj=False)
+    assert type(result).__name__ == 'NoneType'

@@ -27,3 +27,22 @@ def test_validate_ordinal_additional_05_edge_value_value():
 def test_validate_ordinal_additional_06_edge_value_value():
     with pytest.raises(TypeError):
         validate_ordinal(value={})
+
+def test_validate_ordinal_edge_07():
+    with pytest.raises(ValueError):
+        validate_ordinal(value=-1)
+
+
+def test_validate_ordinal_edge_08():
+    with pytest.raises(TypeError):
+        validate_ordinal(value=1.5)
+
+
+def test_validate_ordinal_edge_09():
+    with pytest.raises(TypeError):
+        validate_ordinal(value=True)
+
+
+def test_validate_ordinal_edge_10():
+    with pytest.raises(TypeError):
+        validate_ordinal(value=False)

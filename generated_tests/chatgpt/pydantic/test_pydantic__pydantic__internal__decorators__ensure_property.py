@@ -26,3 +26,22 @@ def test_ensure_property_additional_05_edge_value_f():
 def test_ensure_property_additional_06_edge_value_f():
     result = ensure_property(f={})
     assert type(result).__name__ == 'property'
+
+def test_ensure_property_edge_07():
+    result = ensure_property(f=-1)
+    assert type(result).__name__ == 'property'
+
+
+def test_ensure_property_edge_08():
+    result = ensure_property(f=1.5)
+    assert type(result).__name__ == 'property'
+
+
+def test_ensure_property_edge_09():
+    result = ensure_property(f=True)
+    assert type(result).__name__ == 'property'
+
+
+def test_ensure_property_edge_10():
+    result = ensure_property(f=False)
+    assert type(result).__name__ == 'property'

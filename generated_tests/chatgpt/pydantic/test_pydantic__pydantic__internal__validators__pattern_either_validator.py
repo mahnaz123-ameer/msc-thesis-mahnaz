@@ -26,3 +26,22 @@ def test_pattern_either_validator_additional_05_edge_value_input_value():
 def test_pattern_either_validator_additional_06_edge_value_input_value():
     with pytest.raises(Exception):
         pattern_either_validator({})
+
+def test_pattern_either_validator_edge_07():
+    with pytest.raises(Exception):
+        pattern_either_validator(-1)
+
+
+def test_pattern_either_validator_edge_08():
+    with pytest.raises(Exception):
+        pattern_either_validator(1.5)
+
+
+def test_pattern_either_validator_edge_09():
+    with pytest.raises(Exception):
+        pattern_either_validator(True)
+
+
+def test_pattern_either_validator_edge_10():
+    with pytest.raises(Exception):
+        pattern_either_validator(False)

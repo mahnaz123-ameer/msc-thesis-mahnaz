@@ -29,3 +29,22 @@ def test_get_standard_typevars_map_additional_05_edge_value_cls():
 def test_get_standard_typevars_map_additional_06_edge_value_cls():
     result = get_standard_typevars_map(cls={})
     assert type(result).__name__ == 'NoneType'
+
+def test_get_standard_typevars_map_edge_07():
+    result = get_standard_typevars_map(cls=-1)
+    assert type(result).__name__ == 'NoneType'
+
+
+def test_get_standard_typevars_map_edge_08():
+    result = get_standard_typevars_map(cls=1.5)
+    assert type(result).__name__ == 'NoneType'
+
+
+def test_get_standard_typevars_map_edge_09():
+    result = get_standard_typevars_map(cls=True)
+    assert type(result).__name__ == 'NoneType'
+
+
+def test_get_standard_typevars_map_edge_10():
+    result = get_standard_typevars_map(cls=False)
+    assert type(result).__name__ == 'NoneType'

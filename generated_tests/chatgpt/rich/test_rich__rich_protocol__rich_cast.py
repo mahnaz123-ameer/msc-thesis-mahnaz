@@ -29,3 +29,22 @@ def test_rich_cast_additional_05_edge_value_renderable():
 def test_rich_cast_additional_06_edge_value_renderable():
     result = rich_cast(renderable={})
     assert type(result).__name__ == 'dict'
+
+def test_rich_cast_edge_07():
+    result = rich_cast(renderable=-1)
+    assert type(result).__name__ == 'int'
+
+
+def test_rich_cast_edge_08():
+    result = rich_cast(renderable=1.5)
+    assert type(result).__name__ == 'float'
+
+
+def test_rich_cast_edge_09():
+    result = rich_cast(renderable=True)
+    assert type(result).__name__ == 'bool'
+
+
+def test_rich_cast_edge_10():
+    result = rich_cast(renderable=False)
+    assert type(result).__name__ == 'bool'

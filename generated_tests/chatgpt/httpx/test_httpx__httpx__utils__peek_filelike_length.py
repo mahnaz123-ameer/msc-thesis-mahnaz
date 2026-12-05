@@ -29,3 +29,22 @@ def test_peek_filelike_length_additional_05_edge_value_stream():
 def test_peek_filelike_length_additional_06_edge_value_stream():
     result = peek_filelike_length(stream={})
     assert type(result).__name__ == 'NoneType'
+
+def test_peek_filelike_length_edge_07():
+    result = peek_filelike_length(stream=-1)
+    assert type(result).__name__ == 'NoneType'
+
+
+def test_peek_filelike_length_edge_08():
+    result = peek_filelike_length(stream=1.5)
+    assert type(result).__name__ == 'NoneType'
+
+
+def test_peek_filelike_length_edge_09():
+    result = peek_filelike_length(stream=True)
+    assert type(result).__name__ == 'NoneType'
+
+
+def test_peek_filelike_length_edge_10():
+    result = peek_filelike_length(stream=False)
+    assert type(result).__name__ == 'NoneType'

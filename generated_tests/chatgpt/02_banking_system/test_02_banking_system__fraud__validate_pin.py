@@ -41,3 +41,12 @@ def test_validate_pin_07_combined_boundary_inputs():
 def test_validate_pin_additional_08_combined_edge_values():
     result = validate_pin(stored_pin=None, entered_pin=False)
     assert type(result).__name__ == 'bool'
+
+def test_validate_pin_edge_09():
+    result = validate_pin(stored_pin=0, entered_pin=True)
+    assert type(result).__name__ == 'bool'
+
+
+def test_validate_pin_edge_10():
+    result = validate_pin(stored_pin=1, entered_pin=True)
+    assert type(result).__name__ == 'bool'
