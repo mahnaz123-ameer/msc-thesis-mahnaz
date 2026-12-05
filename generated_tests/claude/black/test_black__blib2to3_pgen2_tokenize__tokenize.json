@@ -1,0 +1,21 @@
+{
+ "tool": "claude",
+ "tool_name": "Claude",
+ "source": "pasted",
+ "model": null,
+ "saved_at": "2026-12-06 01:01:09",
+ "test_functions": 29,
+ "syntax_ok": true,
+ "usage": null,
+ "raw_answer_chars": 5646,
+ "run": {
+  "ran_at": "2026-12-06 01:01:09",
+  "total": 48,
+  "passed": 45,
+  "failed": 3,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": "....................FF.....................F....                         [100%]\n=================================== FAILURES ===================================\n__ test_lazy_is_keyword_before_import_at_statement_start[x; lazy import os\\n] __\n\nsource = 'x; lazy import os\\n'\n\n    @pytest.mark.parametrize(\n        \"source\",\n        [\n            \"lazy import os\\n\",\n            \"lazy from os import path\\n\",\n            \"x; lazy import os\\n\",\n            \"if x: lazy import os\\n\",\n            \"if x:\\n    lazy import os\\n\",\n            \"x\\nlazy import os\\n\",\n            \"# comment\\nlazy import os\\n\",\n            \"\\nlazy import os\\n\",\n        ],\n    )\n    def test_lazy_is_keyword_before_import_at_statement_start(source):\n>       assert types_of(source, \"lazy\") == [token.LAZY]\nE       assert [1] == [58]\nE         \nE         At index 0 diff: 1 != 58\nE         Use -v to get more diff\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/claude/black/test_black__blib2to3_pgen2_tokenize__tokenize.py:142: AssertionError\n_ test_lazy_is_keyword_before_import_at_statement_start[if x: lazy import os\\n] _\n\nsource = 'if x: lazy import os\\n'\n\n    @pytest.mark.parametrize(\n        \"source\",\n        [\n            \"lazy import os\\n\",\n            \"lazy from os import path\\n\",\n            \"x; lazy import os\\n\",\n            \"if x: lazy import os\\n\",\n            \"if x:\\n    lazy import os\\n\",\n            \"x\\nlazy import os\\n\",\n            \"# comment\\nlazy import os\\n\",\n            \"\\nlazy import os\\n\",\n        ],\n    )\n    def test_lazy_is_keyword_before_import_at_statement_start(source):\n>       assert types_of(source, \"lazy\") == [token.LAZY]\nE       assert [1] == [58]\nE         \nE         At index 0 diff: 1 != 58\nE         Use -v to get more diff\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/claude/black/test_black__blib2to3_pgen2_tokenize__tokenize.py:142: AssertionError\n___________________________ test_inconsistent_dedent ___________________________\n\n    def test_inconsistent_dedent():\n>       with pytest.raises(TokenError) as exc_info:\n             ^^^^^^^^^^^^^^^^^^^^^^^^^\nE       Failed: DID NOT RAISE TokenError\n\n/Users/mahnazameer/msc-thesis-mahnaz/generated_tests/claude/black/test_black__blib2to3_pgen2_tokenize__tokenize.py:203: Failed\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpg1uph0i7::test_lazy_is_keyword_before_import_at_statement_start[x; lazy import os\\n]\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpg1uph0i7::test_lazy_is_keyword_before_import_at_statement_start[if x: lazy import os\\n]\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpg1uph0i7::test_inconsistent_dedent\n3 failed, 45 passed in 0.04s\n"
+ }
+}
