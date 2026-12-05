@@ -1,0 +1,29 @@
+from fastapi._body_limit import get_body_size_limit
+import json
+import pytest
+
+
+def test_get_body_size_limit_01_normal_example():
+    result = get_body_size_limit()
+    assert type(result).__name__ == 'NoneType'
+    assert json.dumps(result, ensure_ascii=False, default=repr) == 'null'
+
+def test_get_body_size_limit_02_one_value_limits():
+    result = get_body_size_limit('hello')
+    assert type(result).__name__ == 'str'
+    assert json.dumps(result, ensure_ascii=False, default=repr) == '"hello"'
+
+def test_get_body_size_limit_03_two_values_limits():
+    result = get_body_size_limit('hello', 'world')
+    assert type(result).__name__ == 'str'
+    assert json.dumps(result, ensure_ascii=False, default=repr) == '"hello"'
+
+def test_get_body_size_limit_04_single_element_limits():
+    result = get_body_size_limit(1)
+    assert type(result).__name__ == 'int'
+    assert json.dumps(result, ensure_ascii=False, default=repr) == '1'
+
+def test_get_body_size_limit_05_duplicate_elements_limits():
+    result = get_body_size_limit(1, 1)
+    assert type(result).__name__ == 'int'
+    assert json.dumps(result, ensure_ascii=False, default=repr) == '1'

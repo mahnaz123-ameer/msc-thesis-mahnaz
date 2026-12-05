@@ -1,0 +1,16 @@
+from pydantic._internal._decorators import get_callable_return_type
+import json
+import pytest
+
+
+def test_get_callable_return_type_01_normal_example():
+    result = get_callable_return_type(callable_obj=None)
+    assert type(result).__name__ == 'PydanticUndefinedType'
+
+def test_get_callable_return_type_02_empty_value_callable_obj():
+    result = get_callable_return_type(callable_obj='')
+    assert type(result).__name__ == 'PydanticUndefinedType'
+
+def test_get_callable_return_type_03_zero_value_callable_obj():
+    result = get_callable_return_type(callable_obj=0)
+    assert type(result).__name__ == 'PydanticUndefinedType'

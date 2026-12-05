@@ -1,0 +1,21 @@
+{
+ "tool": "chatgpt",
+ "tool_name": "ChatGPT",
+ "source": "pasted",
+ "model": "ChatGPT (in-session moderate multi-case)",
+ "saved_at": "2026-12-06 04:37:44",
+ "test_functions": 6,
+ "syntax_ok": true,
+ "usage": null,
+ "raw_answer_chars": 1210,
+ "run": {
+  "ran_at": "2026-12-06 04:39:31",
+  "total": 6,
+  "passed": 2,
+  "failed": 4,
+  "errors": 0,
+  "skipped": 0,
+  "could_run": true,
+  "output": "F.FF.F                                                                   [100%]\n=================================== FAILURES ===================================\n_____________________ test_create_token_01_normal_example ______________________\n\n    def test_create_token_01_normal_example():\n        result = create_token(n_chars=1)\n        assert type(result).__name__ == 'str'\n>       assert json.dumps(result, ensure_ascii=False, default=repr) == '\"g\"'\nE       assert '\"G\"' == '\"g\"'\nE         \nE         - \"g\"\nE         + \"G\"\n\n/var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpqt61fn7v/test_black__black_handle_ipynb_magics__create_token.py:9: AssertionError\n_________________________ test_create_token_03_n_chars _________________________\n\n    def test_create_token_03_n_chars():\n        result = create_token(n_chars=10)\n        assert type(result).__name__ == 'str'\n>       assert json.dumps(result, ensure_ascii=False, default=repr) == '\"b\\\\\"7f2f67f\\\\\"\"'\nE       assert '\"b\\\\\"4525527\\\\\"\"' == '\"b\\\\\"7f2f67f\\\\\"\"'\nE         \nE         - \"b\\\"7f2f67f\\\"\"\nE         + \"b\\\"4525527\\\"\"\n\n/var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpqt61fn7v/test_black__black_handle_ipynb_magics__create_token.py:18: AssertionError\n_________________________ test_create_token_04_n_chars _________________________\n\n    def test_create_token_04_n_chars():\n        result = create_token(n_chars=100)\n        assert type(result).__name__ == 'str'\n>       assert json.dumps(result, ensure_ascii=False, default=repr) == '\"b\\\\\"0d5e142ff8e9fa357f3bc66055020d47f7002b5b55ba8aea5622b9c6ed672770d32ad079e85186aea90912c549b6a0cc7\\\\\"\"'\nE       assert '\"b\\\\\"8111af7...f2a719ca0\\\\\"\"' == '\"b\\\\\"0d5e142...49b6a0cc7\\\\\"\"'\nE         \nE         - \"b\\\"0d5e142ff8e9fa357f3bc66055020d47f7002b5b55ba8aea5622b9c6ed672770d32ad079e85186aea90912c549b6a0cc7\\\"\"\nE         + \"b\\\"8111af7310c65d76ed9f93a6bb991c5ea793703715a2a0c1cc59a13bcf68dad9c14fe698d245b9bc60758606f2a719ca0\\\"\"\n\n/var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpqt61fn7v/test_black__black_handle_ipynb_magics__create_token.py:23: AssertionError\n_________________ test_create_token_06_upper_boundary_n_chars __________________\n\n    def test_create_token_06_upper_boundary_n_chars():\n        result = create_token(n_chars=2)\n        assert type(result).__name__ == 'str'\n>       assert json.dumps(result, ensure_ascii=False, default=repr) == '\"_p\"'\nE       assert '\"_2\"' == '\"_p\"'\nE         \nE         - \"_p\"\nE         ?   ^\nE         + \"_2\"\nE         ?   ^\n\n/var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpqt61fn7v/test_black__black_handle_ipynb_magics__create_token.py:32: AssertionError\n=========================== short test summary info ============================\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpqt61fn7v/test_black__black_handle_ipynb_magics__create_token.py::test_create_token_01_normal_example\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpqt61fn7v/test_black__black_handle_ipynb_magics__create_token.py::test_create_token_03_n_chars\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpqt61fn7v/test_black__black_handle_ipynb_magics__create_token.py::test_create_token_04_n_chars\nFAILED ../../../../../../../var/folders/pr/5r4_yh411yzg57nwfs3r79sh0000gn/T/tmpqt61fn7v/test_black__black_handle_ipynb_magics__create_token.py::test_create_token_06_upper_boundary_n_chars\n4 failed, 2 passed in 0.05s\n"
+ }
+}

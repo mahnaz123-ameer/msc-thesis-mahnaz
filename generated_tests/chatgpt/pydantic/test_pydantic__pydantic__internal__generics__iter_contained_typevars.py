@@ -1,0 +1,16 @@
+from pydantic._internal._generics import iter_contained_typevars
+import json
+import pytest
+
+
+def test_iter_contained_typevars_01_normal_example():
+    result = iter_contained_typevars(v=None)
+    assert type(result).__name__ == 'generator'
+
+def test_iter_contained_typevars_02_empty_value_v():
+    result = iter_contained_typevars(v='')
+    assert type(result).__name__ == 'generator'
+
+def test_iter_contained_typevars_03_zero_value_v():
+    result = iter_contained_typevars(v=0)
+    assert type(result).__name__ == 'generator'
