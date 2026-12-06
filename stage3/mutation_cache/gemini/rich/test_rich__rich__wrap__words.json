@@ -1,0 +1,103 @@
+{
+ "key": "3c15131ee1de349d5268f7b19980e9c3c8e93280",
+ "module": "gemini/rich/test_rich__rich__wrap__words.py",
+ "target": "rich__rich._wrap__words",
+ "target_file": "research_projects/rich/rich/_wrap.py",
+ "function": "words",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_words_normal_sentence": "passed",
+  "test_words_multiple_spaces": "passed",
+  "test_words_leading_and_trailing_whitespace": "failed",
+  "test_words_empty_string": "passed",
+  "test_words_only_whitespace": "passed",
+  "test_words_punctuation_and_symbols": "passed",
+  "test_words_newlines": "passed",
+  "test_words_invalid_inputs[0]": "passed",
+  "test_words_invalid_inputs[1]": "passed",
+  "test_words_invalid_inputs[2]": "passed",
+  "test_words_invalid_inputs[3]": "passed",
+  "test_words_invalid_inputs[4]": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 17,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_words_normal_sentence",
+    "test_words_multiple_spaces",
+    "test_words_punctuation_and_symbols",
+    "test_words_newlines"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 17,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 19,
+   "desc": "negate While condition",
+   "status": "ok",
+   "killed_by": [
+    "test_words_normal_sentence",
+    "test_words_multiple_spaces",
+    "test_words_empty_string",
+    "test_words_only_whitespace",
+    "test_words_punctuation_and_symbols",
+    "test_words_newlines"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 19,
+   "desc": "IsNot -> Is",
+   "status": "ok",
+   "killed_by": [
+    "test_words_normal_sentence",
+    "test_words_multiple_spaces",
+    "test_words_empty_string",
+    "test_words_only_whitespace",
+    "test_words_punctuation_and_symbols",
+    "test_words_newlines"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 21,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_words_normal_sentence",
+    "test_words_multiple_spaces",
+    "test_words_punctuation_and_symbols",
+    "test_words_newlines"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 21,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_words_normal_sentence",
+    "test_words_multiple_spaces",
+    "test_words_punctuation_and_symbols",
+    "test_words_newlines"
+   ]
+  }
+ ],
+ "mutants_generated": 6
+}

@@ -1,0 +1,147 @@
+{
+ "key": "85b0c1ab3dc86dfa020ccb714962a3cbb7e0ab98",
+ "module": "claude/02_banking_system/test_02_banking_system__transactions__calculate_average_transaction.py",
+ "target": "02_banking_system__transactions__calculate_average_transaction",
+ "target_file": "research_projects/02_banking_system/transactions.py",
+ "function": "calculate_average_transaction",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_average_simple": "passed",
+  "test_average_includes_all_types": "passed",
+  "test_single_transaction": "passed",
+  "test_rounded_to_two_decimals": "passed",
+  "test_float_amounts": "passed",
+  "test_unknown_account_returns_zero": "passed",
+  "test_empty_history_list_returns_zero": "passed",
+  "test_empty_history_dict": "passed",
+  "test_does_not_modify_history": "passed",
+  "test_missing_amount_key_raises": "passed",
+  "test_none_history_raises": "passed",
+  "test_string_amount_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "UOD",
+   "line": 66,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_average_simple",
+    "test_average_includes_all_types",
+    "test_single_transaction",
+    "test_rounded_to_two_decimals",
+    "test_float_amounts",
+    "test_unknown_account_returns_zero",
+    "test_empty_history_list_returns_zero",
+    "test_empty_history_dict",
+    "test_missing_amount_key_raises",
+    "test_string_amount_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "RVR",
+   "line": 67,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_account_returns_zero",
+    "test_empty_history_list_returns_zero",
+    "test_empty_history_dict"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 67,
+   "desc": "0.0 -> 1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_account_returns_zero",
+    "test_empty_history_list_returns_zero",
+    "test_empty_history_dict"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 67,
+   "desc": "0.0 -> -1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_account_returns_zero",
+    "test_empty_history_list_returns_zero",
+    "test_empty_history_dict"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 68,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_average_simple",
+    "test_average_includes_all_types",
+    "test_single_transaction",
+    "test_rounded_to_two_decimals",
+    "test_float_amounts",
+    "test_missing_amount_key_raises",
+    "test_string_amount_raises"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "AOR",
+   "line": 68,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_average_simple",
+    "test_average_includes_all_types",
+    "test_rounded_to_two_decimals",
+    "test_float_amounts"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 68,
+   "desc": "'amount' -> 'XXamountXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_average_simple",
+    "test_average_includes_all_types",
+    "test_single_transaction",
+    "test_rounded_to_two_decimals",
+    "test_float_amounts",
+    "test_does_not_modify_history",
+    "test_string_amount_raises"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 68,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_rounded_to_two_decimals"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 68,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_rounded_to_two_decimals",
+    "test_float_amounts"
+   ]
+  }
+ ],
+ "mutants_generated": 9
+}

@@ -1,0 +1,121 @@
+{
+ "key": "1d7685d7e406193fd68e77ea4f56547aaa991883",
+ "module": "claude/01_university_management/test_01_university_management__courses__count_enrolled.py",
+ "target": "01_university_management__courses__count_enrolled",
+ "target_file": "research_projects/01_university_management/courses.py",
+ "function": "count_enrolled",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_count_multiple_enrolled": "passed",
+  "test_count_single_enrolled": "passed",
+  "test_count_empty_course": "passed",
+  "test_unknown_course_returns_zero": "passed",
+  "test_empty_courses_dict_returns_zero": "passed",
+  "test_course_id_is_case_sensitive": "passed",
+  "test_none_course_id_returns_zero": "passed",
+  "test_does_not_modify_courses": "passed",
+  "test_missing_enrolled_key_raises": "passed",
+  "test_none_courses_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 71,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_count_multiple_enrolled",
+    "test_count_single_enrolled",
+    "test_unknown_course_returns_zero",
+    "test_empty_courses_dict_returns_zero",
+    "test_course_id_is_case_sensitive",
+    "test_none_course_id_returns_zero",
+    "test_missing_enrolled_key_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 71,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_count_multiple_enrolled",
+    "test_count_single_enrolled",
+    "test_unknown_course_returns_zero",
+    "test_empty_courses_dict_returns_zero",
+    "test_course_id_is_case_sensitive",
+    "test_none_course_id_returns_zero",
+    "test_missing_enrolled_key_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 72,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_course_returns_zero",
+    "test_empty_courses_dict_returns_zero",
+    "test_course_id_is_case_sensitive",
+    "test_none_course_id_returns_zero"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 72,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_course_returns_zero",
+    "test_empty_courses_dict_returns_zero",
+    "test_course_id_is_case_sensitive",
+    "test_none_course_id_returns_zero"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 72,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_course_returns_zero",
+    "test_empty_courses_dict_returns_zero",
+    "test_course_id_is_case_sensitive",
+    "test_none_course_id_returns_zero"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "RVR",
+   "line": 73,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_count_multiple_enrolled",
+    "test_count_single_enrolled",
+    "test_count_empty_course",
+    "test_missing_enrolled_key_raises"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 73,
+   "desc": "'enrolled' -> 'XXenrolledXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_count_multiple_enrolled",
+    "test_count_single_enrolled",
+    "test_count_empty_course",
+    "test_does_not_modify_courses"
+   ]
+  }
+ ],
+ "mutants_generated": 7
+}

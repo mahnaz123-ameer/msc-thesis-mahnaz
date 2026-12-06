@@ -1,0 +1,160 @@
+{
+ "key": "e141a47e1b771744ef230804ed3b720df99a23b8",
+ "module": "gemini/01_university_management/test_01_university_management__fees__is_fee_cleared.py",
+ "target": "01_university_management__fees__is_fee_cleared",
+ "target_file": "research_projects/01_university_management/fees.py",
+ "function": "is_fee_cleared",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_fee_fully_paid": "passed",
+  "test_fee_overpaid": "passed",
+  "test_fee_within_tolerance": "passed",
+  "test_fee_outstanding_above_tolerance": "passed",
+  "test_fee_outstanding_none": "passed",
+  "test_custom_tolerance": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 71,
+   "desc": "0.01 -> 1.01",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 71,
+   "desc": "0.01 -> -0.99",
+   "status": "ok",
+   "killed_by": [
+    "test_fee_fully_paid"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 74,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_fee_fully_paid",
+    "test_fee_overpaid",
+    "test_fee_within_tolerance",
+    "test_fee_outstanding_none",
+    "test_custom_tolerance"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 74,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": [
+    "test_fee_fully_paid",
+    "test_fee_overpaid",
+    "test_fee_within_tolerance",
+    "test_fee_outstanding_none",
+    "test_custom_tolerance"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 75,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_fee_outstanding_none"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 75,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_fee_outstanding_none"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "RVR",
+   "line": 76,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_fee_fully_paid",
+    "test_fee_overpaid",
+    "test_fee_within_tolerance",
+    "test_fee_outstanding_above_tolerance",
+    "test_custom_tolerance"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 76,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 76,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_fee_fully_paid",
+    "test_fee_overpaid",
+    "test_fee_within_tolerance",
+    "test_fee_outstanding_above_tolerance",
+    "test_custom_tolerance"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 76,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_fee_fully_paid",
+    "test_fee_overpaid",
+    "test_fee_within_tolerance",
+    "test_fee_outstanding_above_tolerance",
+    "test_custom_tolerance"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 76,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_fee_fully_paid",
+    "test_fee_overpaid",
+    "test_fee_within_tolerance",
+    "test_custom_tolerance"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 76,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_fee_outstanding_above_tolerance",
+    "test_custom_tolerance"
+   ]
+  }
+ ],
+ "mutants_generated": 12
+}

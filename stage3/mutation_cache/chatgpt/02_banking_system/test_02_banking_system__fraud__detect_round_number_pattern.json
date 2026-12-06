@@ -1,0 +1,283 @@
+{
+ "key": "1f89f1ace6eddc5559ba7cadc1c38d316aca09ef",
+ "module": "chatgpt/02_banking_system/test_02_banking_system__fraud__detect_round_number_pattern.py",
+ "target": "02_banking_system__fraud__detect_round_number_pattern",
+ "target_file": "research_projects/02_banking_system/fraud.py",
+ "function": "detect_round_number_pattern",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_detect_round_number_pattern_01_normal_example": "passed",
+  "test_detect_round_number_pattern_02_empty_transactions": "passed",
+  "test_detect_round_number_pattern_03_none_input_transactions": "passed",
+  "test_detect_round_number_pattern_04_single_element_transactions": "passed",
+  "test_detect_round_number_pattern_05_duplicate_elements_transactions": "passed",
+  "test_detect_round_number_pattern_06_threshold": "passed",
+  "test_detect_round_number_pattern_07_zero_threshold": "passed",
+  "test_detect_round_number_pattern_08_one_threshold": "passed",
+  "test_detect_round_number_pattern_09_threshold": "passed",
+  "test_detect_round_number_pattern_10_threshold": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 96,
+   "desc": "5 -> 6",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 96,
+   "desc": "5 -> 4",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "UOD",
+   "line": 98,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_detect_round_number_pattern_03_none_input_transactions",
+    "test_detect_round_number_pattern_04_single_element_transactions",
+    "test_detect_round_number_pattern_05_duplicate_elements_transactions",
+    "test_detect_round_number_pattern_07_zero_threshold",
+    "test_detect_round_number_pattern_08_one_threshold"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "RVR",
+   "line": 99,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_detect_round_number_pattern_02_empty_transactions",
+    "test_detect_round_number_pattern_03_none_input_transactions"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 99,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_detect_round_number_pattern_02_empty_transactions",
+    "test_detect_round_number_pattern_03_none_input_transactions"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 100,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 100,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_detect_round_number_pattern_08_one_threshold"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 100,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_detect_round_number_pattern_08_one_threshold"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 100,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 100,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_detect_round_number_pattern_08_one_threshold"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 100,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 100,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_detect_round_number_pattern_08_one_threshold"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "AOR",
+   "line": 100,
+   "desc": "Mod -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_detect_round_number_pattern_08_one_threshold"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 100,
+   "desc": "'amount' -> 'XXamountXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_detect_round_number_pattern_01_normal_example",
+    "test_detect_round_number_pattern_06_threshold",
+    "test_detect_round_number_pattern_07_zero_threshold",
+    "test_detect_round_number_pattern_08_one_threshold",
+    "test_detect_round_number_pattern_09_threshold",
+    "test_detect_round_number_pattern_10_threshold"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 100,
+   "desc": "1000 -> 1001",
+   "status": "ok",
+   "killed_by": [
+    "test_detect_round_number_pattern_08_one_threshold"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 100,
+   "desc": "1000 -> 999",
+   "status": "ok",
+   "killed_by": [
+    "test_detect_round_number_pattern_08_one_threshold"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 100,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_detect_round_number_pattern_08_one_threshold"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 100,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_detect_round_number_pattern_08_one_threshold"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "RVR",
+   "line": 101,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_detect_round_number_pattern_01_normal_example",
+    "test_detect_round_number_pattern_06_threshold",
+    "test_detect_round_number_pattern_07_zero_threshold",
+    "test_detect_round_number_pattern_08_one_threshold",
+    "test_detect_round_number_pattern_09_threshold",
+    "test_detect_round_number_pattern_10_threshold"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 101,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_detect_round_number_pattern_01_normal_example",
+    "test_detect_round_number_pattern_06_threshold",
+    "test_detect_round_number_pattern_07_zero_threshold",
+    "test_detect_round_number_pattern_08_one_threshold",
+    "test_detect_round_number_pattern_09_threshold",
+    "test_detect_round_number_pattern_10_threshold"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 101,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_detect_round_number_pattern_01_normal_example",
+    "test_detect_round_number_pattern_06_threshold",
+    "test_detect_round_number_pattern_07_zero_threshold",
+    "test_detect_round_number_pattern_09_threshold",
+    "test_detect_round_number_pattern_10_threshold"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 101,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_detect_round_number_pattern_08_one_threshold"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "ROR",
+   "line": 101,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_detect_round_number_pattern_07_zero_threshold"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "ROR",
+   "line": 101,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_detect_round_number_pattern_01_normal_example",
+    "test_detect_round_number_pattern_06_threshold",
+    "test_detect_round_number_pattern_08_one_threshold",
+    "test_detect_round_number_pattern_09_threshold",
+    "test_detect_round_number_pattern_10_threshold"
+   ]
+  }
+ ],
+ "mutants_generated": 24
+}

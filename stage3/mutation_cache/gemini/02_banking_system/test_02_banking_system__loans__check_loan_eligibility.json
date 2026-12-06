@@ -1,0 +1,766 @@
+{
+ "key": "1f24f3f8e88e58d68650e42c63f5bdff1aa144e3",
+ "module": "gemini/02_banking_system/test_02_banking_system__loans__check_loan_eligibility.py",
+ "target": "02_banking_system__loans__check_loan_eligibility",
+ "target_file": "research_projects/02_banking_system/loans.py",
+ "function": "check_loan_eligibility",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_loan_eligibility_success": "passed",
+  "test_age_too_young": "passed",
+  "test_age_too_old": "passed",
+  "test_age_boundary_minimum": "passed",
+  "test_age_boundary_maximum": "passed",
+  "test_credit_score_too_low": "passed",
+  "test_credit_score_boundary": "passed",
+  "test_invalid_income_zero": "passed",
+  "test_invalid_income_negative": "passed",
+  "test_debt_to_income_ratio_too_high": "passed",
+  "test_debt_to_income_ratio_boundary": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 9,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_loan_eligibility_success",
+    "test_age_too_young",
+    "test_age_too_old",
+    "test_age_boundary_minimum",
+    "test_age_boundary_maximum",
+    "test_credit_score_too_low",
+    "test_credit_score_boundary",
+    "test_invalid_income_zero",
+    "test_invalid_income_negative",
+    "test_debt_to_income_ratio_too_high",
+    "test_debt_to_income_ratio_boundary"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 9,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_age_too_young",
+    "test_age_too_old"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 9,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_age_boundary_minimum"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 9,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_loan_eligibility_success",
+    "test_age_too_young",
+    "test_age_boundary_maximum",
+    "test_credit_score_too_low",
+    "test_credit_score_boundary",
+    "test_invalid_income_zero",
+    "test_invalid_income_negative",
+    "test_debt_to_income_ratio_too_high",
+    "test_debt_to_income_ratio_boundary"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 9,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_loan_eligibility_success",
+    "test_age_too_young",
+    "test_age_boundary_minimum",
+    "test_age_boundary_maximum",
+    "test_credit_score_too_low",
+    "test_credit_score_boundary",
+    "test_invalid_income_zero",
+    "test_invalid_income_negative",
+    "test_debt_to_income_ratio_too_high",
+    "test_debt_to_income_ratio_boundary"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 9,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_age_too_young",
+    "test_age_boundary_minimum"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 9,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_loan_eligibility_success",
+    "test_age_boundary_maximum",
+    "test_credit_score_too_low",
+    "test_credit_score_boundary",
+    "test_invalid_income_zero",
+    "test_invalid_income_negative",
+    "test_debt_to_income_ratio_too_high",
+    "test_debt_to_income_ratio_boundary"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 9,
+   "desc": "21 -> 22",
+   "status": "ok",
+   "killed_by": [
+    "test_age_boundary_minimum"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 9,
+   "desc": "21 -> 20",
+   "status": "ok",
+   "killed_by": [
+    "test_age_too_young"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 9,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_loan_eligibility_success",
+    "test_age_too_old",
+    "test_age_boundary_minimum",
+    "test_credit_score_too_low",
+    "test_credit_score_boundary",
+    "test_invalid_income_zero",
+    "test_invalid_income_negative",
+    "test_debt_to_income_ratio_too_high",
+    "test_debt_to_income_ratio_boundary"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 9,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_loan_eligibility_success",
+    "test_age_too_old",
+    "test_age_boundary_minimum",
+    "test_age_boundary_maximum",
+    "test_credit_score_too_low",
+    "test_credit_score_boundary",
+    "test_invalid_income_zero",
+    "test_invalid_income_negative",
+    "test_debt_to_income_ratio_too_high",
+    "test_debt_to_income_ratio_boundary"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 9,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_age_boundary_maximum"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 9,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_age_too_old",
+    "test_age_boundary_maximum"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 9,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_loan_eligibility_success",
+    "test_age_boundary_minimum",
+    "test_credit_score_too_low",
+    "test_credit_score_boundary",
+    "test_invalid_income_zero",
+    "test_invalid_income_negative",
+    "test_debt_to_income_ratio_too_high",
+    "test_debt_to_income_ratio_boundary"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 9,
+   "desc": "65 -> 66",
+   "status": "ok",
+   "killed_by": [
+    "test_age_too_old"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 9,
+   "desc": "65 -> 64",
+   "status": "ok",
+   "killed_by": [
+    "test_age_boundary_maximum"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "RVR",
+   "line": 10,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_age_too_young",
+    "test_age_too_old"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 10,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_age_too_young",
+    "test_age_too_old"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 10,
+   "desc": "'Age must be between 21 and 65' -> 'XXAge must be between 21 and 65XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_age_too_young",
+    "test_age_too_old"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "COI",
+   "line": 11,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_loan_eligibility_success",
+    "test_age_boundary_minimum",
+    "test_age_boundary_maximum",
+    "test_credit_score_too_low",
+    "test_credit_score_boundary",
+    "test_invalid_income_zero",
+    "test_invalid_income_negative",
+    "test_debt_to_income_ratio_too_high",
+    "test_debt_to_income_ratio_boundary"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 11,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_credit_score_boundary"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 11,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_loan_eligibility_success",
+    "test_age_boundary_minimum",
+    "test_age_boundary_maximum",
+    "test_credit_score_too_low",
+    "test_invalid_income_zero",
+    "test_invalid_income_negative",
+    "test_debt_to_income_ratio_too_high",
+    "test_debt_to_income_ratio_boundary"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "ROR",
+   "line": 11,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_loan_eligibility_success",
+    "test_age_boundary_minimum",
+    "test_age_boundary_maximum",
+    "test_credit_score_too_low",
+    "test_credit_score_boundary",
+    "test_invalid_income_zero",
+    "test_invalid_income_negative",
+    "test_debt_to_income_ratio_too_high",
+    "test_debt_to_income_ratio_boundary"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "ROR",
+   "line": 11,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_credit_score_too_low",
+    "test_credit_score_boundary"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "ROR",
+   "line": 11,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_loan_eligibility_success",
+    "test_age_boundary_minimum",
+    "test_age_boundary_maximum",
+    "test_invalid_income_zero",
+    "test_invalid_income_negative",
+    "test_debt_to_income_ratio_too_high",
+    "test_debt_to_income_ratio_boundary"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 11,
+   "desc": "600 -> 601",
+   "status": "ok",
+   "killed_by": [
+    "test_credit_score_boundary"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 11,
+   "desc": "600 -> 599",
+   "status": "ok",
+   "killed_by": [
+    "test_credit_score_too_low"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "RVR",
+   "line": 12,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_credit_score_too_low"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 12,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_credit_score_too_low"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "CRP",
+   "line": 12,
+   "desc": "'Credit score too low (minimum 600)' -> 'XXCredit score too low (minimum 600)XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_credit_score_too_low"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "COI",
+   "line": 13,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_loan_eligibility_success",
+    "test_age_boundary_minimum",
+    "test_age_boundary_maximum",
+    "test_credit_score_boundary",
+    "test_invalid_income_zero",
+    "test_invalid_income_negative",
+    "test_debt_to_income_ratio_too_high",
+    "test_debt_to_income_ratio_boundary"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "ROR",
+   "line": 13,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_income_zero"
+   ]
+  },
+  {
+   "id": "m032",
+   "op": "ROR",
+   "line": 13,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_loan_eligibility_success",
+    "test_age_boundary_minimum",
+    "test_age_boundary_maximum",
+    "test_credit_score_boundary",
+    "test_invalid_income_zero",
+    "test_invalid_income_negative",
+    "test_debt_to_income_ratio_too_high",
+    "test_debt_to_income_ratio_boundary"
+   ]
+  },
+  {
+   "id": "m033",
+   "op": "ROR",
+   "line": 13,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_loan_eligibility_success",
+    "test_age_boundary_minimum",
+    "test_age_boundary_maximum",
+    "test_credit_score_boundary",
+    "test_invalid_income_negative",
+    "test_debt_to_income_ratio_too_high",
+    "test_debt_to_income_ratio_boundary"
+   ]
+  },
+  {
+   "id": "m034",
+   "op": "ROR",
+   "line": 13,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_income_negative"
+   ]
+  },
+  {
+   "id": "m035",
+   "op": "ROR",
+   "line": 13,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_loan_eligibility_success",
+    "test_age_boundary_minimum",
+    "test_age_boundary_maximum",
+    "test_credit_score_boundary",
+    "test_invalid_income_zero",
+    "test_debt_to_income_ratio_too_high",
+    "test_debt_to_income_ratio_boundary"
+   ]
+  },
+  {
+   "id": "m036",
+   "op": "CRP",
+   "line": 13,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m037",
+   "op": "CRP",
+   "line": 13,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_income_zero"
+   ]
+  },
+  {
+   "id": "m038",
+   "op": "RVR",
+   "line": 14,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_income_zero",
+    "test_invalid_income_negative"
+   ]
+  },
+  {
+   "id": "m039",
+   "op": "CRP",
+   "line": 14,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_income_zero",
+    "test_invalid_income_negative"
+   ]
+  },
+  {
+   "id": "m040",
+   "op": "CRP",
+   "line": 14,
+   "desc": "'Invalid income' -> 'XXInvalid incomeXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_income_zero",
+    "test_invalid_income_negative"
+   ]
+  },
+  {
+   "id": "m041",
+   "op": "AOR",
+   "line": 15,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_debt_to_income_ratio_too_high"
+   ]
+  },
+  {
+   "id": "m042",
+   "op": "AOR",
+   "line": 15,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_loan_eligibility_success",
+    "test_age_boundary_minimum",
+    "test_age_boundary_maximum",
+    "test_credit_score_boundary",
+    "test_debt_to_income_ratio_boundary"
+   ]
+  },
+  {
+   "id": "m043",
+   "op": "CRP",
+   "line": 15,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_debt_to_income_ratio_boundary"
+   ]
+  },
+  {
+   "id": "m044",
+   "op": "CRP",
+   "line": 15,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m045",
+   "op": "COI",
+   "line": 16,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_loan_eligibility_success",
+    "test_age_boundary_minimum",
+    "test_age_boundary_maximum",
+    "test_credit_score_boundary",
+    "test_debt_to_income_ratio_too_high",
+    "test_debt_to_income_ratio_boundary"
+   ]
+  },
+  {
+   "id": "m046",
+   "op": "ROR",
+   "line": 16,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_loan_eligibility_success",
+    "test_age_boundary_minimum",
+    "test_age_boundary_maximum",
+    "test_credit_score_boundary",
+    "test_debt_to_income_ratio_too_high"
+   ]
+  },
+  {
+   "id": "m047",
+   "op": "ROR",
+   "line": 16,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_loan_eligibility_success",
+    "test_age_boundary_minimum",
+    "test_age_boundary_maximum",
+    "test_credit_score_boundary",
+    "test_debt_to_income_ratio_too_high",
+    "test_debt_to_income_ratio_boundary"
+   ]
+  },
+  {
+   "id": "m048",
+   "op": "ROR",
+   "line": 16,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_debt_to_income_ratio_boundary"
+   ]
+  },
+  {
+   "id": "m049",
+   "op": "ROR",
+   "line": 16,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_debt_to_income_ratio_too_high",
+    "test_debt_to_income_ratio_boundary"
+   ]
+  },
+  {
+   "id": "m050",
+   "op": "ROR",
+   "line": 16,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_loan_eligibility_success",
+    "test_age_boundary_minimum",
+    "test_age_boundary_maximum",
+    "test_credit_score_boundary"
+   ]
+  },
+  {
+   "id": "m051",
+   "op": "CRP",
+   "line": 16,
+   "desc": "50 -> 51",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m052",
+   "op": "CRP",
+   "line": 16,
+   "desc": "50 -> 49",
+   "status": "ok",
+   "killed_by": [
+    "test_debt_to_income_ratio_boundary"
+   ]
+  },
+  {
+   "id": "m053",
+   "op": "RVR",
+   "line": 17,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_debt_to_income_ratio_too_high"
+   ]
+  },
+  {
+   "id": "m054",
+   "op": "CRP",
+   "line": 17,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_debt_to_income_ratio_too_high"
+   ]
+  },
+  {
+   "id": "m055",
+   "op": "CRP",
+   "line": 17,
+   "desc": "'Debt-to-income ratio too high' -> 'XXDebt-to-income ratio too highXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_debt_to_income_ratio_too_high"
+   ]
+  },
+  {
+   "id": "m056",
+   "op": "RVR",
+   "line": 18,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_loan_eligibility_success",
+    "test_age_boundary_minimum",
+    "test_age_boundary_maximum",
+    "test_credit_score_boundary",
+    "test_debt_to_income_ratio_boundary"
+   ]
+  },
+  {
+   "id": "m057",
+   "op": "CRP",
+   "line": 18,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_loan_eligibility_success",
+    "test_age_boundary_minimum",
+    "test_age_boundary_maximum",
+    "test_credit_score_boundary",
+    "test_debt_to_income_ratio_boundary"
+   ]
+  },
+  {
+   "id": "m058",
+   "op": "CRP",
+   "line": 18,
+   "desc": "'Eligible for loan' -> 'XXEligible for loanXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_loan_eligibility_success",
+    "test_age_boundary_minimum",
+    "test_age_boundary_maximum",
+    "test_credit_score_boundary",
+    "test_debt_to_income_ratio_boundary"
+   ]
+  }
+ ],
+ "mutants_generated": 59
+}

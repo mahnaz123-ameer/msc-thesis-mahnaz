@@ -1,0 +1,68 @@
+{
+ "key": "4435e0bb0aab132bd04fa929733a6ac71db9afad",
+ "module": "claude/03_hospital_management/test_03_hospital_management__medicine__check_drug_interaction.py",
+ "target": "03_hospital_management__medicine__check_drug_interaction",
+ "target_file": "research_projects/03_hospital_management/medicine.py",
+ "function": "check_drug_interaction",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_known_interaction_in_sorted_order": "passed",
+  "test_known_interaction_in_reverse_order": "passed",
+  "test_second_known_interaction": "passed",
+  "test_no_interaction": "passed",
+  "test_empty_db_returns_false": "passed",
+  "test_db_as_set_of_pairs": "passed",
+  "test_db_as_list_of_pairs": "passed",
+  "test_unsorted_key_in_db_not_found": "passed",
+  "test_same_drug_twice": "passed",
+  "test_case_sensitive": "passed",
+  "test_returns_bool": "passed",
+  "test_mixed_types_raise_type_error": "passed",
+  "test_none_drug_with_string_raises_type_error": "passed",
+  "test_none_db_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 106,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_known_interaction_in_sorted_order",
+    "test_known_interaction_in_reverse_order",
+    "test_second_known_interaction",
+    "test_no_interaction",
+    "test_empty_db_returns_false",
+    "test_db_as_set_of_pairs",
+    "test_db_as_list_of_pairs",
+    "test_unsorted_key_in_db_not_found",
+    "test_same_drug_twice",
+    "test_case_sensitive",
+    "test_returns_bool",
+    "test_none_db_raises_type_error"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 106,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_known_interaction_in_sorted_order",
+    "test_known_interaction_in_reverse_order",
+    "test_second_known_interaction",
+    "test_no_interaction",
+    "test_empty_db_returns_false",
+    "test_db_as_set_of_pairs",
+    "test_db_as_list_of_pairs",
+    "test_unsorted_key_in_db_not_found",
+    "test_same_drug_twice",
+    "test_case_sensitive"
+   ]
+  }
+ ],
+ "mutants_generated": 2
+}

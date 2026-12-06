@@ -1,0 +1,220 @@
+{
+ "key": "1754c92c84184758c1a3cdcae94abfb3376e3540",
+ "module": "claude/02_banking_system/test_02_banking_system__mobile_banking__check_monthly_transaction_limit.py",
+ "target": "02_banking_system__mobile_banking__check_monthly_transaction_limit",
+ "target_file": "research_projects/02_banking_system/mobile_banking.py",
+ "function": "check_monthly_transaction_limit",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_below_limit": "passed",
+  "test_exactly_at_limit": "passed",
+  "test_above_limit": "passed",
+  "test_missing_monthly_total_defaults_to_zero": "passed",
+  "test_custom_limit": "passed",
+  "test_zero_limit_with_zero_total": "passed",
+  "test_unknown_wallet_returns_false": "passed",
+  "test_empty_wallets_returns_false": "passed",
+  "test_float_total": "passed",
+  "test_none_total_raises_type_error": "passed",
+  "test_wallets_none_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 116,
+   "desc": "200000 -> 200001",
+   "status": "ok",
+   "killed_by": [
+    "test_above_limit"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 116,
+   "desc": "200000 -> 199999",
+   "status": "ok",
+   "killed_by": [
+    "test_exactly_at_limit",
+    "test_float_total"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 118,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_below_limit",
+    "test_exactly_at_limit",
+    "test_missing_monthly_total_defaults_to_zero",
+    "test_custom_limit",
+    "test_zero_limit_with_zero_total",
+    "test_unknown_wallet_returns_false",
+    "test_empty_wallets_returns_false",
+    "test_float_total",
+    "test_none_total_raises_type_error"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 118,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_below_limit",
+    "test_exactly_at_limit",
+    "test_missing_monthly_total_defaults_to_zero",
+    "test_custom_limit",
+    "test_zero_limit_with_zero_total",
+    "test_unknown_wallet_returns_false",
+    "test_empty_wallets_returns_false",
+    "test_float_total",
+    "test_none_total_raises_type_error"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 119,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_wallet_returns_false",
+    "test_empty_wallets_returns_false"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 119,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_wallet_returns_false",
+    "test_empty_wallets_returns_false"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "RVR",
+   "line": 120,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_below_limit",
+    "test_exactly_at_limit",
+    "test_above_limit",
+    "test_missing_monthly_total_defaults_to_zero",
+    "test_custom_limit",
+    "test_zero_limit_with_zero_total",
+    "test_float_total",
+    "test_none_total_raises_type_error"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 120,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_exactly_at_limit",
+    "test_custom_limit",
+    "test_zero_limit_with_zero_total"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 120,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_below_limit",
+    "test_exactly_at_limit",
+    "test_above_limit",
+    "test_missing_monthly_total_defaults_to_zero",
+    "test_custom_limit",
+    "test_zero_limit_with_zero_total",
+    "test_float_total"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 120,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_below_limit",
+    "test_above_limit",
+    "test_missing_monthly_total_defaults_to_zero",
+    "test_custom_limit",
+    "test_float_total"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 120,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_below_limit",
+    "test_missing_monthly_total_defaults_to_zero",
+    "test_float_total",
+    "test_none_total_raises_type_error"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 120,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_exactly_at_limit",
+    "test_above_limit",
+    "test_custom_limit",
+    "test_zero_limit_with_zero_total",
+    "test_none_total_raises_type_error"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 120,
+   "desc": "'monthly_total' -> 'XXmonthly_totalXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_above_limit",
+    "test_custom_limit",
+    "test_none_total_raises_type_error"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 120,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_limit_with_zero_total"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 120,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 15
+}

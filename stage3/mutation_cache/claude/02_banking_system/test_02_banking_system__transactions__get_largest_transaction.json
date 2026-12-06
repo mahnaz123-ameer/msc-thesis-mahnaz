@@ -1,0 +1,81 @@
+{
+ "key": "0fcd496d573949d514a189998c75f1906526f296",
+ "module": "claude/02_banking_system/test_02_banking_system__transactions__get_largest_transaction.py",
+ "target": "02_banking_system__transactions__get_largest_transaction",
+ "target_file": "research_projects/02_banking_system/transactions.py",
+ "function": "get_largest_transaction",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_returns_largest": "passed",
+  "test_returns_same_object": "passed",
+  "test_single_transaction": "passed",
+  "test_empty_list_returns_none": "passed",
+  "test_unknown_account_returns_none": "passed",
+  "test_empty_history_returns_none": "passed",
+  "test_tie_returns_first": "passed",
+  "test_negative_amounts": "passed",
+  "test_float_amounts": "passed",
+  "test_does_not_modify_history": "passed",
+  "test_missing_amount_key_raises_key_error": "passed",
+  "test_mixed_types_raise_type_error": "passed",
+  "test_history_none_raises_attribute_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "UOD",
+   "line": 47,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_largest",
+    "test_returns_same_object",
+    "test_single_transaction",
+    "test_empty_list_returns_none",
+    "test_unknown_account_returns_none",
+    "test_empty_history_returns_none",
+    "test_tie_returns_first",
+    "test_negative_amounts",
+    "test_float_amounts",
+    "test_missing_amount_key_raises_key_error",
+    "test_mixed_types_raise_type_error"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "RVR",
+   "line": 49,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_largest",
+    "test_returns_same_object",
+    "test_single_transaction",
+    "test_tie_returns_first",
+    "test_negative_amounts",
+    "test_float_amounts",
+    "test_missing_amount_key_raises_key_error",
+    "test_mixed_types_raise_type_error"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 49,
+   "desc": "'amount' -> 'XXamountXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_largest",
+    "test_returns_same_object",
+    "test_single_transaction",
+    "test_tie_returns_first",
+    "test_negative_amounts",
+    "test_float_amounts",
+    "test_does_not_modify_history",
+    "test_mixed_types_raise_type_error"
+   ]
+  }
+ ],
+ "mutants_generated": 3
+}

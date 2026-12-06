@@ -1,0 +1,434 @@
+{
+ "key": "bb16b03d007165dbc2f5b693ca50f75c76f23d95",
+ "module": "claude/02_banking_system/test_02_banking_system__cards__upgrade_credit_limit.py",
+ "target": "02_banking_system__cards__upgrade_credit_limit",
+ "target_file": "research_projects/02_banking_system/cards.py",
+ "function": "upgrade_credit_limit",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_upgrade_success": "passed",
+  "test_upgrade_by_small_amount": "passed",
+  "test_upgrade_keeps_outstanding": "passed",
+  "test_same_limit_rejected": "passed",
+  "test_lower_limit_rejected": "passed",
+  "test_negative_limit_rejected": "passed",
+  "test_successive_upgrades": "passed",
+  "test_debit_card_rejected": "passed",
+  "test_unknown_card": "passed",
+  "test_none_limit_raises": "passed",
+  "test_string_limit_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 154,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_upgrade_success",
+    "test_upgrade_by_small_amount",
+    "test_same_limit_rejected",
+    "test_lower_limit_rejected",
+    "test_negative_limit_rejected",
+    "test_successive_upgrades",
+    "test_debit_card_rejected",
+    "test_unknown_card",
+    "test_none_limit_raises",
+    "test_string_limit_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 154,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_upgrade_success",
+    "test_upgrade_by_small_amount",
+    "test_same_limit_rejected",
+    "test_lower_limit_rejected",
+    "test_negative_limit_rejected",
+    "test_successive_upgrades",
+    "test_debit_card_rejected",
+    "test_unknown_card",
+    "test_none_limit_raises",
+    "test_string_limit_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 155,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_card"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 155,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_card"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 155,
+   "desc": "'Card not found' -> 'XXCard not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_card"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 156,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_upgrade_success",
+    "test_upgrade_by_small_amount",
+    "test_same_limit_rejected",
+    "test_lower_limit_rejected",
+    "test_negative_limit_rejected",
+    "test_successive_upgrades",
+    "test_debit_card_rejected",
+    "test_none_limit_raises",
+    "test_string_limit_raises"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 156,
+   "desc": "NotEq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_debit_card_rejected"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 156,
+   "desc": "NotEq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_upgrade_success",
+    "test_upgrade_by_small_amount",
+    "test_same_limit_rejected",
+    "test_lower_limit_rejected",
+    "test_negative_limit_rejected",
+    "test_successive_upgrades",
+    "test_debit_card_rejected",
+    "test_none_limit_raises",
+    "test_string_limit_raises"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 156,
+   "desc": "NotEq -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 156,
+   "desc": "NotEq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_upgrade_success",
+    "test_upgrade_by_small_amount",
+    "test_same_limit_rejected",
+    "test_lower_limit_rejected",
+    "test_negative_limit_rejected",
+    "test_successive_upgrades",
+    "test_none_limit_raises",
+    "test_string_limit_raises"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 156,
+   "desc": "NotEq -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_upgrade_success",
+    "test_upgrade_by_small_amount",
+    "test_same_limit_rejected",
+    "test_lower_limit_rejected",
+    "test_negative_limit_rejected",
+    "test_successive_upgrades",
+    "test_debit_card_rejected",
+    "test_none_limit_raises",
+    "test_string_limit_raises"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 156,
+   "desc": "'type' -> 'XXtypeXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_upgrade_success",
+    "test_upgrade_by_small_amount",
+    "test_upgrade_keeps_outstanding",
+    "test_same_limit_rejected",
+    "test_lower_limit_rejected",
+    "test_negative_limit_rejected",
+    "test_successive_upgrades",
+    "test_debit_card_rejected",
+    "test_none_limit_raises",
+    "test_string_limit_raises"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 156,
+   "desc": "'credit' -> 'XXcreditXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_upgrade_success",
+    "test_upgrade_by_small_amount",
+    "test_same_limit_rejected",
+    "test_lower_limit_rejected",
+    "test_negative_limit_rejected",
+    "test_successive_upgrades",
+    "test_none_limit_raises",
+    "test_string_limit_raises"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "RVR",
+   "line": 157,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_debit_card_rejected"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 157,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_debit_card_rejected"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 157,
+   "desc": "'Not a credit card' -> 'XXNot a credit cardXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_debit_card_rejected"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "COI",
+   "line": 158,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_upgrade_success",
+    "test_upgrade_by_small_amount",
+    "test_same_limit_rejected",
+    "test_lower_limit_rejected",
+    "test_negative_limit_rejected",
+    "test_successive_upgrades"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 158,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_same_limit_rejected"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 158,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_upgrade_success",
+    "test_upgrade_by_small_amount",
+    "test_same_limit_rejected",
+    "test_lower_limit_rejected",
+    "test_negative_limit_rejected",
+    "test_successive_upgrades"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 158,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_upgrade_success",
+    "test_upgrade_by_small_amount",
+    "test_lower_limit_rejected",
+    "test_negative_limit_rejected",
+    "test_successive_upgrades"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 158,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_lower_limit_rejected",
+    "test_negative_limit_rejected",
+    "test_successive_upgrades",
+    "test_none_limit_raises",
+    "test_string_limit_raises"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 158,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_upgrade_success",
+    "test_upgrade_by_small_amount",
+    "test_same_limit_rejected",
+    "test_successive_upgrades",
+    "test_none_limit_raises",
+    "test_string_limit_raises"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 158,
+   "desc": "'credit_limit' -> 'XXcredit_limitXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_upgrade_success",
+    "test_upgrade_by_small_amount",
+    "test_upgrade_keeps_outstanding",
+    "test_same_limit_rejected",
+    "test_lower_limit_rejected",
+    "test_negative_limit_rejected",
+    "test_successive_upgrades",
+    "test_none_limit_raises",
+    "test_string_limit_raises"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "RVR",
+   "line": 159,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_same_limit_rejected",
+    "test_lower_limit_rejected",
+    "test_negative_limit_rejected",
+    "test_successive_upgrades"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 159,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_same_limit_rejected",
+    "test_lower_limit_rejected",
+    "test_negative_limit_rejected",
+    "test_successive_upgrades"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 159,
+   "desc": "'New limit must be higher than current limit' -> 'XXNew limit must be higher tha",
+   "status": "ok",
+   "killed_by": [
+    "test_same_limit_rejected",
+    "test_lower_limit_rejected",
+    "test_negative_limit_rejected"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 160,
+   "desc": "'credit_limit' -> 'XXcredit_limitXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_upgrade_success",
+    "test_upgrade_by_small_amount",
+    "test_successive_upgrades"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "RVR",
+   "line": 161,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_upgrade_success",
+    "test_upgrade_by_small_amount",
+    "test_successive_upgrades"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 161,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_upgrade_success",
+    "test_upgrade_by_small_amount",
+    "test_successive_upgrades"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "CRP",
+   "line": 161,
+   "desc": "'Credit limit upgraded' -> 'XXCredit limit upgradedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_upgrade_success",
+    "test_upgrade_by_small_amount"
+   ]
+  }
+ ],
+ "mutants_generated": 30
+}

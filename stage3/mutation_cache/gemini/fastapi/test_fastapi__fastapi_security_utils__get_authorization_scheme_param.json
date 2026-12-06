@@ -1,0 +1,96 @@
+{
+ "key": "4bb8e1dab6899a988ac920a6b6615a69151de619",
+ "module": "gemini/fastapi/test_fastapi__fastapi_security_utils__get_authorization_scheme_param.py",
+ "target": "fastapi__fastapi.security.utils__get_authorization_scheme_param",
+ "target_file": "research_projects/fastapi/fastapi/security/utils.py",
+ "function": "get_authorization_scheme_param",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_get_authorization_scheme_param_normal": "passed",
+  "test_get_authorization_scheme_param_none": "passed",
+  "test_get_authorization_scheme_param_empty_string": "passed",
+  "test_get_authorization_scheme_param_only_scheme": "passed",
+  "test_get_authorization_scheme_param_extra_whitespace": "passed",
+  "test_get_authorization_scheme_param_multiple_spaces_in_header": "passed",
+  "test_get_authorization_scheme_param_malformed_leading_space": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "UOD",
+   "line": 4,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_get_authorization_scheme_param_normal",
+    "test_get_authorization_scheme_param_none",
+    "test_get_authorization_scheme_param_only_scheme",
+    "test_get_authorization_scheme_param_extra_whitespace",
+    "test_get_authorization_scheme_param_multiple_spaces_in_header",
+    "test_get_authorization_scheme_param_malformed_leading_space"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "RVR",
+   "line": 5,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_authorization_scheme_param_none",
+    "test_get_authorization_scheme_param_empty_string"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 5,
+   "desc": "'' -> 'XXXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_get_authorization_scheme_param_none",
+    "test_get_authorization_scheme_param_empty_string"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 5,
+   "desc": "'' -> 'XXXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_get_authorization_scheme_param_none",
+    "test_get_authorization_scheme_param_empty_string"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 6,
+   "desc": "' ' -> 'XX XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_get_authorization_scheme_param_normal",
+    "test_get_authorization_scheme_param_extra_whitespace",
+    "test_get_authorization_scheme_param_multiple_spaces_in_header",
+    "test_get_authorization_scheme_param_malformed_leading_space"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "RVR",
+   "line": 7,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_authorization_scheme_param_normal",
+    "test_get_authorization_scheme_param_only_scheme",
+    "test_get_authorization_scheme_param_extra_whitespace",
+    "test_get_authorization_scheme_param_multiple_spaces_in_header",
+    "test_get_authorization_scheme_param_malformed_leading_space"
+   ]
+  }
+ ],
+ "mutants_generated": 6
+}

@@ -1,0 +1,191 @@
+{
+ "key": "47f009b236a89d59c1bf59d2588bcf3fae96bd5b",
+ "module": "chatgpt/requests/test_requests__requests_utils__select_proxy.py",
+ "target": "requests__requests.utils__select_proxy",
+ "target_file": "research_projects/requests/src/requests/utils.py",
+ "function": "select_proxy",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_select_proxy_01_normal_example": "passed",
+  "test_select_proxy_02_empty_string_url": "passed",
+  "test_select_proxy_03_missing_value_url": "passed",
+  "test_select_proxy_04_none_input_url": "passed",
+  "test_select_proxy_05_alternate_value_url": "passed",
+  "test_select_proxy_06_nothing_none_proxies": "passed",
+  "test_select_proxy_07_empty_dictionary_proxies": "passed",
+  "test_select_proxy_08_proxies": "passed",
+  "test_select_proxy_09_unmatched_key_proxies": "passed",
+  "test_select_proxy_10_combined_boundary_inputs": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "LCR",
+   "line": 891,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_select_proxy_06_nothing_none_proxies"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "COI",
+   "line": 893,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_select_proxy_02_empty_string_url",
+    "test_select_proxy_03_missing_value_url",
+    "test_select_proxy_04_none_input_url",
+    "test_select_proxy_10_combined_boundary_inputs"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 893,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": [
+    "test_select_proxy_02_empty_string_url",
+    "test_select_proxy_03_missing_value_url",
+    "test_select_proxy_04_none_input_url",
+    "test_select_proxy_10_combined_boundary_inputs"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "RVR",
+   "line": 894,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 894,
+   "desc": "'all' -> 'XXallXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "AOR",
+   "line": 897,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_select_proxy_01_normal_example",
+    "test_select_proxy_05_alternate_value_url",
+    "test_select_proxy_06_nothing_none_proxies",
+    "test_select_proxy_07_empty_dictionary_proxies",
+    "test_select_proxy_08_proxies",
+    "test_select_proxy_09_unmatched_key_proxies"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "AOR",
+   "line": 897,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_select_proxy_01_normal_example",
+    "test_select_proxy_05_alternate_value_url",
+    "test_select_proxy_06_nothing_none_proxies",
+    "test_select_proxy_07_empty_dictionary_proxies",
+    "test_select_proxy_08_proxies",
+    "test_select_proxy_09_unmatched_key_proxies"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 897,
+   "desc": "'://' -> 'XX://XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "AOR",
+   "line": 899,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_select_proxy_01_normal_example",
+    "test_select_proxy_05_alternate_value_url",
+    "test_select_proxy_06_nothing_none_proxies",
+    "test_select_proxy_07_empty_dictionary_proxies",
+    "test_select_proxy_08_proxies",
+    "test_select_proxy_09_unmatched_key_proxies"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 899,
+   "desc": "'all://' -> 'XXall://XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 900,
+   "desc": "'all' -> 'XXallXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "COI",
+   "line": 904,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_select_proxy_01_normal_example",
+    "test_select_proxy_05_alternate_value_url",
+    "test_select_proxy_06_nothing_none_proxies",
+    "test_select_proxy_07_empty_dictionary_proxies",
+    "test_select_proxy_08_proxies",
+    "test_select_proxy_09_unmatched_key_proxies"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 904,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_select_proxy_01_normal_example",
+    "test_select_proxy_05_alternate_value_url",
+    "test_select_proxy_06_nothing_none_proxies",
+    "test_select_proxy_07_empty_dictionary_proxies",
+    "test_select_proxy_08_proxies",
+    "test_select_proxy_09_unmatched_key_proxies"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "BCR",
+   "line": 906,
+   "desc": "Break -> Continue",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m014",
+   "op": "RVR",
+   "line": 908,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 15
+}

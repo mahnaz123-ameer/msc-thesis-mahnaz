@@ -1,0 +1,73 @@
+{
+ "key": "074ba95e33f80b860531de9f8a8aaf8011d1d53f",
+ "module": "gemini/fastapi/test_fastapi__fastapi_utils__generate_operation_id_for_path.py",
+ "target": "fastapi__fastapi.utils__generate_operation_id_for_path",
+ "target_file": "research_projects/fastapi/fastapi/utils.py",
+ "function": "generate_operation_id_for_path",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_generate_operation_id_normal": "failed",
+  "test_generate_operation_id_special_characters": "failed",
+  "test_generate_operation_id_uppercase_method": "passed",
+  "test_generate_operation_id_edge_case_empty_strings": "failed",
+  "test_generate_operation_id_invalid_types": "failed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 84,
+   "desc": "'fastapi.utils.generate_operation_id_for_path() was deprecated, it is not used i",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 87,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 87,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 90,
+   "desc": "'\\\\W' -> 'XX\\\\WXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_generate_operation_id_uppercase_method"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 90,
+   "desc": "'_' -> 'XX_XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_generate_operation_id_uppercase_method"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "RVR",
+   "line": 92,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_generate_operation_id_uppercase_method"
+   ]
+  }
+ ],
+ "mutants_generated": 6
+}

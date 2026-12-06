@@ -1,0 +1,54 @@
+{
+ "key": "91862d2558788db92147ba460eabc9fbc11d5575",
+ "module": "gemini/04_ecommerce_system/test_04_ecommerce_system__delivery__is_deliverable_to_zone.py",
+ "target": "04_ecommerce_system__delivery__is_deliverable_to_zone",
+ "target_file": "research_projects/04_ecommerce_system/delivery.py",
+ "function": "is_deliverable_to_zone",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_deliverable_exact_match": "passed",
+  "test_deliverable_case_insensitive": "passed",
+  "test_not_deliverable": "passed",
+  "test_empty_zones_list": "passed",
+  "test_empty_target_zone": "passed",
+  "test_whitespace_in_zones_and_target": "passed",
+  "test_invalid_types_target_zone": "passed",
+  "test_invalid_types_zones_served": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 60,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_deliverable_exact_match",
+    "test_deliverable_case_insensitive",
+    "test_not_deliverable",
+    "test_empty_zones_list",
+    "test_empty_target_zone",
+    "test_whitespace_in_zones_and_target",
+    "test_invalid_types_target_zone",
+    "test_invalid_types_zones_served"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 60,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_deliverable_exact_match",
+    "test_deliverable_case_insensitive",
+    "test_not_deliverable",
+    "test_empty_zones_list",
+    "test_empty_target_zone",
+    "test_whitespace_in_zones_and_target"
+   ]
+  }
+ ],
+ "mutants_generated": 2
+}

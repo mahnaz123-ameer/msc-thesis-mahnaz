@@ -1,0 +1,209 @@
+{
+ "key": "65cf653bae84c00ab538495b6f3d55fd2b102d51",
+ "module": "claude/black/test_black__black_nodes__make_simple_prefix.py",
+ "target": "black__black.nodes__make_simple_prefix",
+ "target_file": "research_projects/black/src/black/nodes.py",
+ "function": "make_simple_prefix",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_no_form_feed_newlines": "passed",
+  "test_zero_newlines": "passed",
+  "test_one_newline": "passed",
+  "test_form_feed_one_newline": "passed",
+  "test_form_feed_multiple_newlines": "passed",
+  "test_form_feed_zero_newlines": "passed",
+  "test_custom_empty_line_without_form_feed": "passed",
+  "test_custom_empty_line_with_form_feed": "passed",
+  "test_empty_string_empty_line": "passed",
+  "test_negative_count_without_form_feed": "passed",
+  "test_truthy_non_bool_form_feed": "passed",
+  "test_non_int_count_raises_type_error": "passed",
+  "test_none_count_raises_type_error": "passed",
+  "test_missing_arguments_raise": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 441,
+   "desc": "'\\n' -> 'XX\\nXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_no_form_feed_newlines",
+    "test_one_newline",
+    "test_form_feed_one_newline",
+    "test_form_feed_multiple_newlines",
+    "test_form_feed_zero_newlines",
+    "test_truthy_non_bool_form_feed"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "COI",
+   "line": 443,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_no_form_feed_newlines",
+    "test_zero_newlines",
+    "test_one_newline",
+    "test_form_feed_one_newline",
+    "test_form_feed_multiple_newlines",
+    "test_form_feed_zero_newlines",
+    "test_custom_empty_line_without_form_feed",
+    "test_custom_empty_line_with_form_feed",
+    "test_empty_string_empty_line",
+    "test_negative_count_without_form_feed",
+    "test_truthy_non_bool_form_feed"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 444,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_form_feed_one_newline",
+    "test_form_feed_multiple_newlines",
+    "test_form_feed_zero_newlines",
+    "test_custom_empty_line_with_form_feed",
+    "test_empty_string_empty_line",
+    "test_truthy_non_bool_form_feed"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "AOR",
+   "line": 444,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_form_feed_one_newline",
+    "test_form_feed_multiple_newlines",
+    "test_form_feed_zero_newlines",
+    "test_custom_empty_line_with_form_feed",
+    "test_empty_string_empty_line",
+    "test_truthy_non_bool_form_feed"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "AOR",
+   "line": 444,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_form_feed_one_newline",
+    "test_form_feed_multiple_newlines",
+    "test_form_feed_zero_newlines",
+    "test_custom_empty_line_with_form_feed",
+    "test_empty_string_empty_line",
+    "test_truthy_non_bool_form_feed"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "AOR",
+   "line": 444,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_form_feed_one_newline",
+    "test_form_feed_multiple_newlines",
+    "test_form_feed_zero_newlines",
+    "test_custom_empty_line_with_form_feed",
+    "test_empty_string_empty_line",
+    "test_truthy_non_bool_form_feed"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "AOR",
+   "line": 444,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_form_feed_one_newline",
+    "test_form_feed_multiple_newlines",
+    "test_form_feed_zero_newlines",
+    "test_custom_empty_line_with_form_feed",
+    "test_truthy_non_bool_form_feed"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 444,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_form_feed_multiple_newlines",
+    "test_custom_empty_line_with_form_feed",
+    "test_truthy_non_bool_form_feed"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 444,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_form_feed_one_newline",
+    "test_form_feed_multiple_newlines",
+    "test_custom_empty_line_with_form_feed",
+    "test_truthy_non_bool_form_feed"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 444,
+   "desc": "'\\x0c' -> 'XX\\x0cXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_form_feed_one_newline",
+    "test_form_feed_multiple_newlines",
+    "test_form_feed_zero_newlines",
+    "test_custom_empty_line_with_form_feed",
+    "test_empty_string_empty_line",
+    "test_truthy_non_bool_form_feed"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "RVR",
+   "line": 445,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_no_form_feed_newlines",
+    "test_zero_newlines",
+    "test_one_newline",
+    "test_custom_empty_line_without_form_feed",
+    "test_empty_string_empty_line",
+    "test_negative_count_without_form_feed",
+    "test_non_int_count_raises_type_error",
+    "test_none_count_raises_type_error"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "AOR",
+   "line": 445,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_no_form_feed_newlines",
+    "test_zero_newlines",
+    "test_one_newline",
+    "test_custom_empty_line_without_form_feed",
+    "test_empty_string_empty_line",
+    "test_negative_count_without_form_feed"
+   ]
+  }
+ ],
+ "mutants_generated": 12
+}

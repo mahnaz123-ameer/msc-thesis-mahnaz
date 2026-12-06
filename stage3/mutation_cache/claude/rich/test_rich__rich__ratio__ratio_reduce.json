@@ -1,0 +1,393 @@
+{
+ "key": "5af02a0522065037de30afd884448d91715d9239",
+ "module": "claude/rich/test_rich__rich__ratio__ratio_reduce.py",
+ "target": "rich__rich._ratio__ratio_reduce",
+ "target_file": "research_projects/rich/rich/_ratio.py",
+ "function": "ratio_reduce",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_even_reduction_between_equal_ratios": "passed",
+  "test_proportional_reduction": "passed",
+  "test_single_slot_receives_whole_reduction": "passed",
+  "test_uneven_reduction_preserves_total": "passed",
+  "test_half_values_use_round_half_to_even": "passed",
+  "test_total_zero_leaves_values_unchanged": "passed",
+  "test_maximum_limits_slot_and_shifts_remainder": "passed",
+  "test_maximums_can_prevent_full_reduction": "passed",
+  "test_zero_maximum_excludes_slot": "passed",
+  "test_zero_ratio_excludes_slot": "passed",
+  "test_all_zero_ratios_returns_values": "passed",
+  "test_all_zero_maximums_returns_values": "passed",
+  "test_early_return_gives_copy_of_values": "passed",
+  "test_empty_lists_return_empty_list": "passed",
+  "test_inputs_are_not_mutated": "passed",
+  "test_reduction_can_make_values_negative": "passed",
+  "test_negative_total_increases_values": "passed",
+  "test_negative_ratio_sum_leaves_values_unchanged": "passed",
+  "test_ratios_cancelling_to_zero_leave_values_unchanged": "passed",
+  "test_shorter_values_truncates_result": "passed",
+  "test_shorter_maximums_truncates_result": "passed",
+  "test_none_ratios_raises_type_error": "passed",
+  "test_none_maximums_raises_type_error": "passed",
+  "test_none_values_raises_type_error": "passed",
+  "test_none_total_raises_type_error": "passed",
+  "test_string_ratios_raise_type_error": "passed",
+  "test_string_values_raise_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 89,
+   "desc": "negate IfExp condition",
+   "status": "ok",
+   "killed_by": [
+    "test_even_reduction_between_equal_ratios",
+    "test_proportional_reduction",
+    "test_single_slot_receives_whole_reduction",
+    "test_uneven_reduction_preserves_total",
+    "test_half_values_use_round_half_to_even",
+    "test_maximum_limits_slot_and_shifts_remainder",
+    "test_maximums_can_prevent_full_reduction",
+    "test_zero_maximum_excludes_slot",
+    "test_zero_ratio_excludes_slot",
+    "test_reduction_can_make_values_negative",
+    "test_negative_total_increases_values",
+    "test_shorter_values_truncates_result",
+    "test_shorter_maximums_truncates_result",
+    "test_none_total_raises_type_error",
+    "test_string_ratios_raise_type_error",
+    "test_string_values_raise_type_error"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 89,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 89,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_maximum_excludes_slot"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "UOD",
+   "line": 91,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_even_reduction_between_equal_ratios",
+    "test_proportional_reduction",
+    "test_single_slot_receives_whole_reduction",
+    "test_uneven_reduction_preserves_total",
+    "test_half_values_use_round_half_to_even",
+    "test_maximum_limits_slot_and_shifts_remainder",
+    "test_maximums_can_prevent_full_reduction",
+    "test_zero_maximum_excludes_slot",
+    "test_zero_ratio_excludes_slot",
+    "test_reduction_can_make_values_negative",
+    "test_negative_total_increases_values",
+    "test_shorter_values_truncates_result",
+    "test_shorter_maximums_truncates_result",
+    "test_none_total_raises_type_error",
+    "test_string_values_raise_type_error"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 92,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_all_zero_ratios_returns_values",
+    "test_all_zero_maximums_returns_values",
+    "test_early_return_gives_copy_of_values",
+    "test_empty_lists_return_empty_list",
+    "test_ratios_cancelling_to_zero_leave_values_unchanged"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 97,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_even_reduction_between_equal_ratios",
+    "test_proportional_reduction",
+    "test_single_slot_receives_whole_reduction",
+    "test_uneven_reduction_preserves_total",
+    "test_half_values_use_round_half_to_even",
+    "test_maximum_limits_slot_and_shifts_remainder",
+    "test_maximums_can_prevent_full_reduction",
+    "test_zero_maximum_excludes_slot",
+    "test_zero_ratio_excludes_slot",
+    "test_reduction_can_make_values_negative",
+    "test_negative_total_increases_values",
+    "test_negative_ratio_sum_leaves_values_unchanged",
+    "test_shorter_values_truncates_result",
+    "test_shorter_maximums_truncates_result",
+    "test_none_total_raises_type_error",
+    "test_string_values_raise_type_error"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "LCR",
+   "line": 97,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_ratio_sum_leaves_values_unchanged"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 97,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_even_reduction_between_equal_ratios",
+    "test_proportional_reduction",
+    "test_single_slot_receives_whole_reduction",
+    "test_uneven_reduction_preserves_total",
+    "test_half_values_use_round_half_to_even",
+    "test_maximum_limits_slot_and_shifts_remainder",
+    "test_maximums_can_prevent_full_reduction",
+    "test_zero_maximum_excludes_slot",
+    "test_zero_ratio_excludes_slot",
+    "test_reduction_can_make_values_negative",
+    "test_negative_total_increases_values",
+    "test_negative_ratio_sum_leaves_values_unchanged",
+    "test_shorter_values_truncates_result",
+    "test_shorter_maximums_truncates_result",
+    "test_none_total_raises_type_error",
+    "test_string_values_raise_type_error"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 97,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_even_reduction_between_equal_ratios",
+    "test_proportional_reduction",
+    "test_single_slot_receives_whole_reduction",
+    "test_uneven_reduction_preserves_total",
+    "test_half_values_use_round_half_to_even",
+    "test_maximum_limits_slot_and_shifts_remainder",
+    "test_maximums_can_prevent_full_reduction",
+    "test_zero_maximum_excludes_slot",
+    "test_zero_ratio_excludes_slot",
+    "test_reduction_can_make_values_negative",
+    "test_negative_total_increases_values",
+    "test_negative_ratio_sum_leaves_values_unchanged",
+    "test_shorter_values_truncates_result",
+    "test_shorter_maximums_truncates_result",
+    "test_none_total_raises_type_error",
+    "test_string_values_raise_type_error"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 97,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 97,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_even_reduction_between_equal_ratios",
+    "test_proportional_reduction",
+    "test_single_slot_receives_whole_reduction",
+    "test_uneven_reduction_preserves_total",
+    "test_half_values_use_round_half_to_even",
+    "test_maximum_limits_slot_and_shifts_remainder",
+    "test_maximums_can_prevent_full_reduction",
+    "test_zero_maximum_excludes_slot",
+    "test_zero_ratio_excludes_slot",
+    "test_reduction_can_make_values_negative",
+    "test_negative_total_increases_values",
+    "test_shorter_values_truncates_result",
+    "test_shorter_maximums_truncates_result",
+    "test_none_total_raises_type_error",
+    "test_string_values_raise_type_error"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 97,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_ratio_sum_leaves_values_unchanged"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 97,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_even_reduction_between_equal_ratios",
+    "test_uneven_reduction_preserves_total",
+    "test_half_values_use_round_half_to_even",
+    "test_maximum_limits_slot_and_shifts_remainder",
+    "test_maximums_can_prevent_full_reduction",
+    "test_zero_maximum_excludes_slot",
+    "test_zero_ratio_excludes_slot",
+    "test_reduction_can_make_values_negative",
+    "test_negative_total_increases_values",
+    "test_shorter_maximums_truncates_result",
+    "test_none_total_raises_type_error",
+    "test_string_values_raise_type_error"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 97,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m014",
+   "op": "AOR",
+   "line": 98,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_even_reduction_between_equal_ratios",
+    "test_proportional_reduction",
+    "test_single_slot_receives_whole_reduction",
+    "test_uneven_reduction_preserves_total",
+    "test_half_values_use_round_half_to_even",
+    "test_negative_total_increases_values",
+    "test_shorter_values_truncates_result"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "AOR",
+   "line": 98,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_even_reduction_between_equal_ratios",
+    "test_proportional_reduction",
+    "test_single_slot_receives_whole_reduction",
+    "test_uneven_reduction_preserves_total",
+    "test_half_values_use_round_half_to_even",
+    "test_total_zero_leaves_values_unchanged",
+    "test_maximum_limits_slot_and_shifts_remainder",
+    "test_maximums_can_prevent_full_reduction",
+    "test_zero_maximum_excludes_slot",
+    "test_zero_ratio_excludes_slot",
+    "test_reduction_can_make_values_negative",
+    "test_negative_total_increases_values",
+    "test_shorter_values_truncates_result",
+    "test_shorter_maximums_truncates_result"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "AOR",
+   "line": 99,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_even_reduction_between_equal_ratios",
+    "test_proportional_reduction",
+    "test_single_slot_receives_whole_reduction",
+    "test_uneven_reduction_preserves_total",
+    "test_half_values_use_round_half_to_even",
+    "test_maximum_limits_slot_and_shifts_remainder",
+    "test_maximums_can_prevent_full_reduction",
+    "test_zero_maximum_excludes_slot",
+    "test_zero_ratio_excludes_slot",
+    "test_reduction_can_make_values_negative",
+    "test_negative_total_increases_values",
+    "test_shorter_values_truncates_result",
+    "test_shorter_maximums_truncates_result"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ASR",
+   "line": 100,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_even_reduction_between_equal_ratios",
+    "test_proportional_reduction",
+    "test_uneven_reduction_preserves_total",
+    "test_half_values_use_round_half_to_even",
+    "test_maximum_limits_slot_and_shifts_remainder",
+    "test_negative_total_increases_values"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ASR",
+   "line": 101,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_even_reduction_between_equal_ratios",
+    "test_proportional_reduction",
+    "test_uneven_reduction_preserves_total",
+    "test_half_values_use_round_half_to_even",
+    "test_maximum_limits_slot_and_shifts_remainder",
+    "test_negative_total_increases_values"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "RVR",
+   "line": 104,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_even_reduction_between_equal_ratios",
+    "test_proportional_reduction",
+    "test_single_slot_receives_whole_reduction",
+    "test_uneven_reduction_preserves_total",
+    "test_half_values_use_round_half_to_even",
+    "test_total_zero_leaves_values_unchanged",
+    "test_maximum_limits_slot_and_shifts_remainder",
+    "test_maximums_can_prevent_full_reduction",
+    "test_zero_maximum_excludes_slot",
+    "test_zero_ratio_excludes_slot",
+    "test_reduction_can_make_values_negative",
+    "test_negative_total_increases_values",
+    "test_negative_ratio_sum_leaves_values_unchanged",
+    "test_shorter_values_truncates_result",
+    "test_shorter_maximums_truncates_result"
+   ]
+  }
+ ],
+ "mutants_generated": 20
+}

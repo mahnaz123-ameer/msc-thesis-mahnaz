@@ -1,0 +1,117 @@
+{
+ "key": "e5cf1a975906d399bd82b776afdbc24608a2f194",
+ "module": "chatgpt/pydantic/test_pydantic__pydantic__internal__git__have_git.py",
+ "target": "pydantic__pydantic._internal._git__have_git",
+ "target_file": "research_projects/pydantic/pydantic/_internal/_git.py",
+ "function": "have_git",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_returns_true_when_git_help_succeeds": "passed",
+  "test_returns_false_when_git_is_missing": "passed",
+  "test_returns_false_when_git_exits_unsuccessfully": "passed",
+  "test_passes_git_help_argument": "passed",
+  "test_success_with_empty_output": "passed",
+  "test_success_with_text_output": "passed",
+  "test_handles_permission_oserror": "passed",
+  "test_handles_file_not_found": "passed",
+  "test_handles_nonzero_exit_code": "passed",
+  "test_result_is_boolean": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 17,
+   "desc": "'git' -> 'XXgitXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_passes_git_help_argument"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 17,
+   "desc": "'--help' -> 'XX--helpXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_passes_git_help_argument"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 18,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_true_when_git_help_succeeds",
+    "test_passes_git_help_argument",
+    "test_success_with_empty_output",
+    "test_success_with_text_output",
+    "test_result_is_boolean"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 18,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_true_when_git_help_succeeds",
+    "test_passes_git_help_argument",
+    "test_success_with_empty_output",
+    "test_success_with_text_output"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 20,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_false_when_git_exits_unsuccessfully",
+    "test_handles_nonzero_exit_code"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 20,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_false_when_git_exits_unsuccessfully",
+    "test_handles_nonzero_exit_code"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "RVR",
+   "line": 22,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_false_when_git_is_missing",
+    "test_handles_permission_oserror",
+    "test_handles_file_not_found"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 22,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_false_when_git_is_missing",
+    "test_handles_permission_oserror",
+    "test_handles_file_not_found"
+   ]
+  }
+ ],
+ "mutants_generated": 8
+}

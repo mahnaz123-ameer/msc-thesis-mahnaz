@@ -1,0 +1,300 @@
+{
+ "key": "72146096ebaa6f87a559315182e0e6481cf33f47",
+ "module": "chatgpt/01_university_management/test_01_university_management__staff__calculate_leave_balance.py",
+ "target": "01_university_management__staff__calculate_leave_balance",
+ "target_file": "research_projects/01_university_management/staff.py",
+ "function": "calculate_leave_balance",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_calculate_leave_balance_01_normal_example": "passed",
+  "test_calculate_leave_balance_02_zero_total_leave_days": "passed",
+  "test_calculate_leave_balance_03_one_total_leave_days": "passed",
+  "test_calculate_leave_balance_04_total_leave_days": "passed",
+  "test_calculate_leave_balance_05_total_leave_days": "passed",
+  "test_calculate_leave_balance_06_negative_total_leave_days": "passed",
+  "test_calculate_leave_balance_07_lower_boundary_total_leave_days": "passed",
+  "test_calculate_leave_balance_08_upper_boundary_total_leave_days": "passed",
+  "test_calculate_leave_balance_09_zero_used_leave_days": "passed",
+  "test_calculate_leave_balance_10_one_used_leave_days": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 129,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_leave_balance_01_normal_example",
+    "test_calculate_leave_balance_02_zero_total_leave_days",
+    "test_calculate_leave_balance_03_one_total_leave_days",
+    "test_calculate_leave_balance_04_total_leave_days",
+    "test_calculate_leave_balance_05_total_leave_days",
+    "test_calculate_leave_balance_06_negative_total_leave_days",
+    "test_calculate_leave_balance_07_lower_boundary_total_leave_days",
+    "test_calculate_leave_balance_08_upper_boundary_total_leave_days",
+    "test_calculate_leave_balance_09_zero_used_leave_days",
+    "test_calculate_leave_balance_10_one_used_leave_days"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 129,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_leave_balance_06_negative_total_leave_days"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 129,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_leave_balance_02_zero_total_leave_days"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 129,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_leave_balance_01_normal_example",
+    "test_calculate_leave_balance_03_one_total_leave_days",
+    "test_calculate_leave_balance_04_total_leave_days",
+    "test_calculate_leave_balance_05_total_leave_days",
+    "test_calculate_leave_balance_06_negative_total_leave_days",
+    "test_calculate_leave_balance_07_lower_boundary_total_leave_days",
+    "test_calculate_leave_balance_08_upper_boundary_total_leave_days",
+    "test_calculate_leave_balance_09_zero_used_leave_days",
+    "test_calculate_leave_balance_10_one_used_leave_days"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 129,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_leave_balance_01_normal_example",
+    "test_calculate_leave_balance_02_zero_total_leave_days",
+    "test_calculate_leave_balance_03_one_total_leave_days",
+    "test_calculate_leave_balance_04_total_leave_days",
+    "test_calculate_leave_balance_05_total_leave_days",
+    "test_calculate_leave_balance_06_negative_total_leave_days",
+    "test_calculate_leave_balance_07_lower_boundary_total_leave_days",
+    "test_calculate_leave_balance_08_upper_boundary_total_leave_days",
+    "test_calculate_leave_balance_09_zero_used_leave_days",
+    "test_calculate_leave_balance_10_one_used_leave_days"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 129,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_leave_balance_02_zero_total_leave_days",
+    "test_calculate_leave_balance_06_negative_total_leave_days"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 129,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_leave_balance_01_normal_example",
+    "test_calculate_leave_balance_03_one_total_leave_days",
+    "test_calculate_leave_balance_04_total_leave_days",
+    "test_calculate_leave_balance_05_total_leave_days",
+    "test_calculate_leave_balance_07_lower_boundary_total_leave_days",
+    "test_calculate_leave_balance_08_upper_boundary_total_leave_days",
+    "test_calculate_leave_balance_09_zero_used_leave_days",
+    "test_calculate_leave_balance_10_one_used_leave_days"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 129,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_leave_balance_02_zero_total_leave_days"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 129,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_leave_balance_06_negative_total_leave_days"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 129,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_leave_balance_09_zero_used_leave_days"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 129,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_leave_balance_01_normal_example",
+    "test_calculate_leave_balance_02_zero_total_leave_days",
+    "test_calculate_leave_balance_03_one_total_leave_days",
+    "test_calculate_leave_balance_04_total_leave_days",
+    "test_calculate_leave_balance_05_total_leave_days",
+    "test_calculate_leave_balance_07_lower_boundary_total_leave_days",
+    "test_calculate_leave_balance_08_upper_boundary_total_leave_days",
+    "test_calculate_leave_balance_10_one_used_leave_days"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 129,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_leave_balance_01_normal_example",
+    "test_calculate_leave_balance_02_zero_total_leave_days",
+    "test_calculate_leave_balance_03_one_total_leave_days",
+    "test_calculate_leave_balance_04_total_leave_days",
+    "test_calculate_leave_balance_05_total_leave_days",
+    "test_calculate_leave_balance_07_lower_boundary_total_leave_days",
+    "test_calculate_leave_balance_08_upper_boundary_total_leave_days",
+    "test_calculate_leave_balance_09_zero_used_leave_days",
+    "test_calculate_leave_balance_10_one_used_leave_days"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 129,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_leave_balance_09_zero_used_leave_days"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 129,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_leave_balance_01_normal_example",
+    "test_calculate_leave_balance_02_zero_total_leave_days",
+    "test_calculate_leave_balance_03_one_total_leave_days",
+    "test_calculate_leave_balance_04_total_leave_days",
+    "test_calculate_leave_balance_05_total_leave_days",
+    "test_calculate_leave_balance_07_lower_boundary_total_leave_days",
+    "test_calculate_leave_balance_08_upper_boundary_total_leave_days",
+    "test_calculate_leave_balance_10_one_used_leave_days"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 129,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_leave_balance_09_zero_used_leave_days"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 129,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "RVR",
+   "line": 131,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_leave_balance_01_normal_example",
+    "test_calculate_leave_balance_02_zero_total_leave_days",
+    "test_calculate_leave_balance_03_one_total_leave_days",
+    "test_calculate_leave_balance_04_total_leave_days",
+    "test_calculate_leave_balance_05_total_leave_days",
+    "test_calculate_leave_balance_07_lower_boundary_total_leave_days",
+    "test_calculate_leave_balance_08_upper_boundary_total_leave_days",
+    "test_calculate_leave_balance_09_zero_used_leave_days",
+    "test_calculate_leave_balance_10_one_used_leave_days"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 131,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_leave_balance_01_normal_example",
+    "test_calculate_leave_balance_02_zero_total_leave_days",
+    "test_calculate_leave_balance_03_one_total_leave_days",
+    "test_calculate_leave_balance_04_total_leave_days",
+    "test_calculate_leave_balance_07_lower_boundary_total_leave_days"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 131,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_leave_balance_02_zero_total_leave_days",
+    "test_calculate_leave_balance_03_one_total_leave_days",
+    "test_calculate_leave_balance_04_total_leave_days",
+    "test_calculate_leave_balance_07_lower_boundary_total_leave_days"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "AOR",
+   "line": 131,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_leave_balance_01_normal_example",
+    "test_calculate_leave_balance_02_zero_total_leave_days",
+    "test_calculate_leave_balance_03_one_total_leave_days",
+    "test_calculate_leave_balance_04_total_leave_days",
+    "test_calculate_leave_balance_05_total_leave_days",
+    "test_calculate_leave_balance_07_lower_boundary_total_leave_days",
+    "test_calculate_leave_balance_08_upper_boundary_total_leave_days",
+    "test_calculate_leave_balance_10_one_used_leave_days"
+   ]
+  }
+ ],
+ "mutants_generated": 20
+}

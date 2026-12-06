@@ -1,0 +1,148 @@
+{
+ "key": "cdd9b95c5eaaa740ea2b0480c4e884ef65f25928",
+ "module": "claude/04_ecommerce_system/test_04_ecommerce_system__seller__calculate_seller_payout.py",
+ "target": "04_ecommerce_system__seller__calculate_seller_payout",
+ "target_file": "research_projects/04_ecommerce_system/seller.py",
+ "function": "calculate_seller_payout",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_payout_electronics": "passed",
+  "test_payout_beauty": "passed",
+  "test_payout_unknown_category_default_rate": "passed",
+  "test_payout_case_insensitive_category": "passed",
+  "test_payout_with_shipping_subsidy": "passed",
+  "test_payout_with_shipping_subsidy_keyword": "passed",
+  "test_payout_subsidy_exceeds_amount_clamped_to_zero": "passed",
+  "test_payout_subsidy_equals_net": "passed",
+  "test_payout_zero_sale": "passed",
+  "test_payout_negative_sale_clamped_to_zero": "passed",
+  "test_payout_rounded": "passed",
+  "test_payout_none_category_raises": "passed",
+  "test_payout_string_subsidy_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 41,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_payout_electronics",
+    "test_payout_beauty",
+    "test_payout_unknown_category_default_rate",
+    "test_payout_case_insensitive_category",
+    "test_payout_rounded"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 41,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_payout_electronics",
+    "test_payout_beauty",
+    "test_payout_unknown_category_default_rate",
+    "test_payout_case_insensitive_category",
+    "test_payout_zero_sale",
+    "test_payout_rounded"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "AOR",
+   "line": 44,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_payout_with_shipping_subsidy",
+    "test_payout_with_shipping_subsidy_keyword",
+    "test_payout_subsidy_exceeds_amount_clamped_to_zero",
+    "test_payout_subsidy_equals_net"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "AOR",
+   "line": 44,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_payout_electronics",
+    "test_payout_beauty",
+    "test_payout_unknown_category_default_rate",
+    "test_payout_case_insensitive_category",
+    "test_payout_with_shipping_subsidy",
+    "test_payout_with_shipping_subsidy_keyword",
+    "test_payout_subsidy_equals_net",
+    "test_payout_rounded"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 45,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_payout_electronics",
+    "test_payout_beauty",
+    "test_payout_unknown_category_default_rate",
+    "test_payout_case_insensitive_category",
+    "test_payout_with_shipping_subsidy",
+    "test_payout_with_shipping_subsidy_keyword",
+    "test_payout_subsidy_exceeds_amount_clamped_to_zero",
+    "test_payout_subsidy_equals_net",
+    "test_payout_zero_sale",
+    "test_payout_negative_sale_clamped_to_zero",
+    "test_payout_rounded"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 45,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_payout_subsidy_exceeds_amount_clamped_to_zero",
+    "test_payout_subsidy_equals_net",
+    "test_payout_zero_sale",
+    "test_payout_negative_sale_clamped_to_zero"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 45,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_payout_subsidy_exceeds_amount_clamped_to_zero",
+    "test_payout_negative_sale_clamped_to_zero"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 45,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 45,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_payout_rounded"
+   ]
+  }
+ ],
+ "mutants_generated": 9
+}

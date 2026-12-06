@@ -1,0 +1,121 @@
+{
+ "key": "f348cdb37939be602dcf3bce50c274be35dc6ef4",
+ "module": "gemini/01_university_management/test_01_university_management__examination__calculate_exam_average.py",
+ "target": "01_university_management__examination__calculate_exam_average",
+ "target_file": "research_projects/01_university_management/examination.py",
+ "function": "calculate_exam_average",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_calculate_exam_average_empty_results": "passed",
+  "test_calculate_exam_average_none_results": "passed",
+  "test_calculate_exam_average_single_student": "passed",
+  "test_calculate_exam_average_multiple_students_exact": "passed",
+  "test_calculate_exam_average_rounding": "passed",
+  "test_calculate_exam_average_float_rounding_half_up": "passed",
+  "test_calculate_exam_average_all_zero_marks": "passed",
+  "test_calculate_exam_average_passes_correct_arguments": "passed",
+  "test_calculate_exam_average_non_numeric_values_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "UOD",
+   "line": 58,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_exam_average_empty_results",
+    "test_calculate_exam_average_none_results",
+    "test_calculate_exam_average_single_student",
+    "test_calculate_exam_average_multiple_students_exact",
+    "test_calculate_exam_average_rounding",
+    "test_calculate_exam_average_float_rounding_half_up",
+    "test_calculate_exam_average_non_numeric_values_raises_type_error"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "RVR",
+   "line": 59,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_exam_average_empty_results",
+    "test_calculate_exam_average_none_results"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 59,
+   "desc": "0.0 -> 1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_exam_average_empty_results",
+    "test_calculate_exam_average_none_results"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 59,
+   "desc": "0.0 -> -1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_exam_average_empty_results",
+    "test_calculate_exam_average_none_results"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 60,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_exam_average_single_student",
+    "test_calculate_exam_average_multiple_students_exact",
+    "test_calculate_exam_average_rounding",
+    "test_calculate_exam_average_float_rounding_half_up",
+    "test_calculate_exam_average_all_zero_marks",
+    "test_calculate_exam_average_non_numeric_values_raises_type_error"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "AOR",
+   "line": 60,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_exam_average_multiple_students_exact",
+    "test_calculate_exam_average_rounding",
+    "test_calculate_exam_average_float_rounding_half_up"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 60,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_exam_average_rounding",
+    "test_calculate_exam_average_float_rounding_half_up"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 60,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_exam_average_rounding",
+    "test_calculate_exam_average_float_rounding_half_up"
+   ]
+  }
+ ],
+ "mutants_generated": 8
+}

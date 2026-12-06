@@ -1,0 +1,803 @@
+{
+ "key": "2a40cc3209ce8e72edad6e89fd67a0e4dc722cb6",
+ "module": "claude/03_hospital_management/test_03_hospital_management__patient__calculate_patient_age_group.py",
+ "target": "03_hospital_management__patient__calculate_patient_age_group",
+ "target_file": "research_projects/03_hospital_management/patient.py",
+ "function": "calculate_patient_age_group",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_infant[0]": "passed",
+  "test_infant[1]": "passed",
+  "test_infant[2]": "passed",
+  "test_child[0]": "passed",
+  "test_child[1]": "passed",
+  "test_child[2]": "passed",
+  "test_adolescent[0]": "passed",
+  "test_adolescent[1]": "passed",
+  "test_adolescent[2]": "passed",
+  "test_adult[0]": "passed",
+  "test_adult[1]": "passed",
+  "test_adult[2]": "passed",
+  "test_senior[0]": "passed",
+  "test_senior[1]": "passed",
+  "test_senior[2]": "passed",
+  "test_boundary_12_point_9_is_child": "passed",
+  "test_boundary_59_point_9_is_adult": "passed",
+  "test_negative_age_returns_none": "passed",
+  "test_small_negative_returns_none": "passed",
+  "test_string_age_raises": "passed",
+  "test_none_age_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 104,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_infant[0]",
+    "test_infant[1]",
+    "test_infant[2]",
+    "test_child[0]",
+    "test_child[1]",
+    "test_child[2]",
+    "test_adolescent[0]",
+    "test_adolescent[1]",
+    "test_adolescent[2]",
+    "test_adult[0]",
+    "test_adult[1]",
+    "test_adult[2]",
+    "test_senior[0]",
+    "test_senior[1]",
+    "test_senior[2]",
+    "test_boundary_12_point_9_is_child",
+    "test_boundary_59_point_9_is_adult",
+    "test_negative_age_returns_none",
+    "test_small_negative_returns_none"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 104,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_infant[0]"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 104,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_infant[1]",
+    "test_infant[2]",
+    "test_child[0]",
+    "test_child[1]",
+    "test_child[2]",
+    "test_adolescent[0]",
+    "test_adolescent[1]",
+    "test_adolescent[2]",
+    "test_adult[0]",
+    "test_adult[1]",
+    "test_adult[2]",
+    "test_senior[0]",
+    "test_senior[1]",
+    "test_senior[2]",
+    "test_boundary_12_point_9_is_child",
+    "test_boundary_59_point_9_is_adult",
+    "test_negative_age_returns_none",
+    "test_small_negative_returns_none"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 104,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_infant[0]",
+    "test_infant[1]",
+    "test_infant[2]",
+    "test_child[0]",
+    "test_child[1]",
+    "test_child[2]",
+    "test_adolescent[0]",
+    "test_adolescent[1]",
+    "test_adolescent[2]",
+    "test_adult[0]",
+    "test_adult[1]",
+    "test_adult[2]",
+    "test_senior[0]",
+    "test_senior[1]",
+    "test_senior[2]",
+    "test_boundary_12_point_9_is_child",
+    "test_boundary_59_point_9_is_adult",
+    "test_negative_age_returns_none",
+    "test_small_negative_returns_none"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 104,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_infant[0]",
+    "test_negative_age_returns_none",
+    "test_small_negative_returns_none"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 104,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_infant[1]",
+    "test_infant[2]",
+    "test_child[0]",
+    "test_child[1]",
+    "test_child[2]",
+    "test_adolescent[0]",
+    "test_adolescent[1]",
+    "test_adolescent[2]",
+    "test_adult[0]",
+    "test_adult[1]",
+    "test_adult[2]",
+    "test_senior[0]",
+    "test_senior[1]",
+    "test_senior[2]",
+    "test_boundary_12_point_9_is_child",
+    "test_boundary_59_point_9_is_adult",
+    "test_string_age_raises",
+    "test_none_age_raises"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 104,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_infant[0]"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 104,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_age_returns_none",
+    "test_small_negative_returns_none"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "COI",
+   "line": 106,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_infant[0]",
+    "test_infant[1]",
+    "test_infant[2]",
+    "test_child[0]",
+    "test_child[1]",
+    "test_child[2]",
+    "test_adolescent[0]",
+    "test_adolescent[1]",
+    "test_adolescent[2]",
+    "test_adult[0]",
+    "test_adult[1]",
+    "test_adult[2]",
+    "test_senior[0]",
+    "test_senior[1]",
+    "test_senior[2]",
+    "test_boundary_12_point_9_is_child",
+    "test_boundary_59_point_9_is_adult"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 106,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_child[0]"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 106,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_infant[0]",
+    "test_infant[1]",
+    "test_infant[2]",
+    "test_child[1]",
+    "test_child[2]",
+    "test_adolescent[0]",
+    "test_adolescent[1]",
+    "test_adolescent[2]",
+    "test_adult[0]",
+    "test_adult[1]",
+    "test_adult[2]",
+    "test_senior[0]",
+    "test_senior[1]",
+    "test_senior[2]",
+    "test_boundary_12_point_9_is_child",
+    "test_boundary_59_point_9_is_adult"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 106,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_infant[0]",
+    "test_infant[1]",
+    "test_infant[2]",
+    "test_child[0]",
+    "test_child[1]",
+    "test_child[2]",
+    "test_adolescent[0]",
+    "test_adolescent[1]",
+    "test_adolescent[2]",
+    "test_adult[0]",
+    "test_adult[1]",
+    "test_adult[2]",
+    "test_senior[0]",
+    "test_senior[1]",
+    "test_senior[2]",
+    "test_boundary_12_point_9_is_child",
+    "test_boundary_59_point_9_is_adult"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 106,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_infant[0]",
+    "test_infant[1]",
+    "test_infant[2]",
+    "test_child[0]"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 106,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_child[1]",
+    "test_child[2]",
+    "test_adolescent[0]",
+    "test_adolescent[1]",
+    "test_adolescent[2]",
+    "test_adult[0]",
+    "test_adult[1]",
+    "test_adult[2]",
+    "test_senior[0]",
+    "test_senior[1]",
+    "test_senior[2]",
+    "test_boundary_12_point_9_is_child",
+    "test_boundary_59_point_9_is_adult"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 106,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_child[0]"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 106,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_infant[1]",
+    "test_infant[2]"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "RVR",
+   "line": 107,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_infant[0]",
+    "test_infant[1]",
+    "test_infant[2]"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 107,
+   "desc": "'Infant' -> 'XXInfantXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_infant[0]",
+    "test_infant[1]",
+    "test_infant[2]"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "COI",
+   "line": 108,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_child[0]",
+    "test_child[1]",
+    "test_child[2]",
+    "test_adolescent[0]",
+    "test_adolescent[1]",
+    "test_adolescent[2]",
+    "test_adult[0]",
+    "test_adult[1]",
+    "test_adult[2]",
+    "test_senior[0]",
+    "test_senior[1]",
+    "test_senior[2]",
+    "test_boundary_12_point_9_is_child",
+    "test_boundary_59_point_9_is_adult"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 108,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_adolescent[0]"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 108,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_child[0]",
+    "test_child[1]",
+    "test_child[2]",
+    "test_adolescent[1]",
+    "test_adolescent[2]",
+    "test_adult[0]",
+    "test_adult[1]",
+    "test_adult[2]",
+    "test_senior[0]",
+    "test_senior[1]",
+    "test_senior[2]",
+    "test_boundary_12_point_9_is_child",
+    "test_boundary_59_point_9_is_adult"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 108,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_child[0]",
+    "test_child[1]",
+    "test_child[2]",
+    "test_adolescent[0]",
+    "test_adolescent[1]",
+    "test_adolescent[2]",
+    "test_adult[0]",
+    "test_adult[1]",
+    "test_adult[2]",
+    "test_senior[0]",
+    "test_senior[1]",
+    "test_senior[2]",
+    "test_boundary_12_point_9_is_child",
+    "test_boundary_59_point_9_is_adult"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "ROR",
+   "line": 108,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_child[0]",
+    "test_child[1]",
+    "test_child[2]",
+    "test_adolescent[0]",
+    "test_boundary_12_point_9_is_child"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "ROR",
+   "line": 108,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_adolescent[1]",
+    "test_adolescent[2]",
+    "test_adult[0]",
+    "test_adult[1]",
+    "test_adult[2]",
+    "test_senior[0]",
+    "test_senior[1]",
+    "test_senior[2]",
+    "test_boundary_59_point_9_is_adult"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 108,
+   "desc": "13 -> 14",
+   "status": "ok",
+   "killed_by": [
+    "test_adolescent[0]"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 108,
+   "desc": "13 -> 12",
+   "status": "ok",
+   "killed_by": [
+    "test_child[2]",
+    "test_boundary_12_point_9_is_child"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "RVR",
+   "line": 109,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_child[0]",
+    "test_child[1]",
+    "test_child[2]",
+    "test_boundary_12_point_9_is_child"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 109,
+   "desc": "'Child' -> 'XXChildXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_child[0]",
+    "test_child[1]",
+    "test_child[2]",
+    "test_boundary_12_point_9_is_child"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "COI",
+   "line": 110,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_adolescent[0]",
+    "test_adolescent[1]",
+    "test_adolescent[2]",
+    "test_adult[0]",
+    "test_adult[1]",
+    "test_adult[2]",
+    "test_senior[0]",
+    "test_senior[1]",
+    "test_senior[2]",
+    "test_boundary_59_point_9_is_adult"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "ROR",
+   "line": 110,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_adult[0]"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "ROR",
+   "line": 110,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_adolescent[0]",
+    "test_adolescent[1]",
+    "test_adolescent[2]",
+    "test_adult[1]",
+    "test_adult[2]",
+    "test_senior[0]",
+    "test_senior[1]",
+    "test_senior[2]",
+    "test_boundary_59_point_9_is_adult"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "ROR",
+   "line": 110,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_adolescent[0]",
+    "test_adolescent[1]",
+    "test_adolescent[2]",
+    "test_adult[0]",
+    "test_adult[1]",
+    "test_adult[2]",
+    "test_senior[0]",
+    "test_senior[1]",
+    "test_senior[2]",
+    "test_boundary_59_point_9_is_adult"
+   ]
+  },
+  {
+   "id": "m032",
+   "op": "ROR",
+   "line": 110,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_adolescent[0]",
+    "test_adolescent[1]",
+    "test_adolescent[2]",
+    "test_adult[0]"
+   ]
+  },
+  {
+   "id": "m033",
+   "op": "ROR",
+   "line": 110,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_adult[1]",
+    "test_adult[2]",
+    "test_senior[0]",
+    "test_senior[1]",
+    "test_senior[2]",
+    "test_boundary_59_point_9_is_adult"
+   ]
+  },
+  {
+   "id": "m034",
+   "op": "CRP",
+   "line": 110,
+   "desc": "18 -> 19",
+   "status": "ok",
+   "killed_by": [
+    "test_adult[0]"
+   ]
+  },
+  {
+   "id": "m035",
+   "op": "CRP",
+   "line": 110,
+   "desc": "18 -> 17",
+   "status": "ok",
+   "killed_by": [
+    "test_adolescent[2]"
+   ]
+  },
+  {
+   "id": "m036",
+   "op": "RVR",
+   "line": 111,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_adolescent[0]",
+    "test_adolescent[1]",
+    "test_adolescent[2]"
+   ]
+  },
+  {
+   "id": "m037",
+   "op": "CRP",
+   "line": 111,
+   "desc": "'Adolescent' -> 'XXAdolescentXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_adolescent[0]",
+    "test_adolescent[1]",
+    "test_adolescent[2]"
+   ]
+  },
+  {
+   "id": "m038",
+   "op": "COI",
+   "line": 112,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_adult[0]",
+    "test_adult[1]",
+    "test_adult[2]",
+    "test_senior[0]",
+    "test_senior[1]",
+    "test_senior[2]",
+    "test_boundary_59_point_9_is_adult"
+   ]
+  },
+  {
+   "id": "m039",
+   "op": "ROR",
+   "line": 112,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_senior[0]"
+   ]
+  },
+  {
+   "id": "m040",
+   "op": "ROR",
+   "line": 112,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_adult[0]",
+    "test_adult[1]",
+    "test_adult[2]",
+    "test_senior[1]",
+    "test_senior[2]",
+    "test_boundary_59_point_9_is_adult"
+   ]
+  },
+  {
+   "id": "m041",
+   "op": "ROR",
+   "line": 112,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_adult[0]",
+    "test_adult[1]",
+    "test_adult[2]",
+    "test_senior[0]",
+    "test_senior[1]",
+    "test_senior[2]",
+    "test_boundary_59_point_9_is_adult"
+   ]
+  },
+  {
+   "id": "m042",
+   "op": "ROR",
+   "line": 112,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_adult[0]",
+    "test_adult[1]",
+    "test_adult[2]",
+    "test_senior[0]",
+    "test_boundary_59_point_9_is_adult"
+   ]
+  },
+  {
+   "id": "m043",
+   "op": "ROR",
+   "line": 112,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_senior[1]",
+    "test_senior[2]"
+   ]
+  },
+  {
+   "id": "m044",
+   "op": "CRP",
+   "line": 112,
+   "desc": "60 -> 61",
+   "status": "ok",
+   "killed_by": [
+    "test_senior[0]"
+   ]
+  },
+  {
+   "id": "m045",
+   "op": "CRP",
+   "line": 112,
+   "desc": "60 -> 59",
+   "status": "ok",
+   "killed_by": [
+    "test_adult[2]",
+    "test_boundary_59_point_9_is_adult"
+   ]
+  },
+  {
+   "id": "m046",
+   "op": "RVR",
+   "line": 113,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_adult[0]",
+    "test_adult[1]",
+    "test_adult[2]",
+    "test_boundary_59_point_9_is_adult"
+   ]
+  },
+  {
+   "id": "m047",
+   "op": "CRP",
+   "line": 113,
+   "desc": "'Adult' -> 'XXAdultXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_adult[0]",
+    "test_adult[1]",
+    "test_adult[2]",
+    "test_boundary_59_point_9_is_adult"
+   ]
+  },
+  {
+   "id": "m048",
+   "op": "RVR",
+   "line": 115,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_senior[0]",
+    "test_senior[1]",
+    "test_senior[2]"
+   ]
+  },
+  {
+   "id": "m049",
+   "op": "CRP",
+   "line": 115,
+   "desc": "'Senior' -> 'XXSeniorXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_senior[0]",
+    "test_senior[1]",
+    "test_senior[2]"
+   ]
+  }
+ ],
+ "mutants_generated": 50
+}

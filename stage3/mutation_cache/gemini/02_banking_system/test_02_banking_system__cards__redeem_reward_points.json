@@ -1,0 +1,340 @@
+{
+ "key": "46e3c47a577fc6a10a987fbddd66ba57df9f0f44",
+ "module": "gemini/02_banking_system/test_02_banking_system__cards__redeem_reward_points.py",
+ "target": "02_banking_system__cards__redeem_reward_points",
+ "target_file": "research_projects/02_banking_system/cards.py",
+ "function": "redeem_reward_points",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_redeem_normal_case": "passed",
+  "test_redeem_default_value_per_point": "passed",
+  "test_redeem_custom_value_per_point": "passed",
+  "test_redeem_exact_points": "passed",
+  "test_card_not_found": "passed",
+  "test_zero_points": "passed",
+  "test_negative_points": "passed",
+  "test_insufficient_points": "passed",
+  "test_rounding_result": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 116,
+   "desc": "0.25 -> 1.25",
+   "status": "ok",
+   "killed_by": [
+    "test_redeem_default_value_per_point"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 116,
+   "desc": "0.25 -> -0.75",
+   "status": "ok",
+   "killed_by": [
+    "test_redeem_default_value_per_point"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 118,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_redeem_normal_case",
+    "test_redeem_default_value_per_point",
+    "test_redeem_custom_value_per_point",
+    "test_redeem_exact_points",
+    "test_card_not_found",
+    "test_rounding_result"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 118,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_redeem_normal_case",
+    "test_redeem_default_value_per_point",
+    "test_redeem_custom_value_per_point",
+    "test_redeem_exact_points",
+    "test_card_not_found",
+    "test_rounding_result"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "COI",
+   "line": 120,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_redeem_normal_case",
+    "test_redeem_default_value_per_point",
+    "test_redeem_custom_value_per_point",
+    "test_redeem_exact_points",
+    "test_zero_points",
+    "test_negative_points",
+    "test_rounding_result"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 120,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_points"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 120,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_redeem_normal_case",
+    "test_redeem_default_value_per_point",
+    "test_redeem_custom_value_per_point",
+    "test_redeem_exact_points",
+    "test_zero_points",
+    "test_negative_points",
+    "test_rounding_result"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 120,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_redeem_normal_case",
+    "test_redeem_default_value_per_point",
+    "test_redeem_custom_value_per_point",
+    "test_redeem_exact_points",
+    "test_negative_points",
+    "test_rounding_result"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 120,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_points"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 120,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_redeem_normal_case",
+    "test_redeem_default_value_per_point",
+    "test_redeem_custom_value_per_point",
+    "test_redeem_exact_points",
+    "test_zero_points",
+    "test_rounding_result"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 120,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 120,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_points"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "COI",
+   "line": 122,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_redeem_normal_case",
+    "test_redeem_default_value_per_point",
+    "test_redeem_custom_value_per_point",
+    "test_redeem_exact_points",
+    "test_insufficient_points",
+    "test_rounding_result"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 122,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_redeem_exact_points"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 122,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_redeem_normal_case",
+    "test_redeem_default_value_per_point",
+    "test_redeem_custom_value_per_point",
+    "test_insufficient_points",
+    "test_rounding_result"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 122,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_redeem_normal_case",
+    "test_redeem_default_value_per_point",
+    "test_redeem_custom_value_per_point",
+    "test_redeem_exact_points",
+    "test_insufficient_points",
+    "test_rounding_result"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "ROR",
+   "line": 122,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_redeem_exact_points",
+    "test_insufficient_points"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 122,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_redeem_normal_case",
+    "test_redeem_default_value_per_point",
+    "test_redeem_custom_value_per_point",
+    "test_rounding_result"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 122,
+   "desc": "'reward_points' -> 'XXreward_pointsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_redeem_normal_case",
+    "test_redeem_default_value_per_point",
+    "test_redeem_custom_value_per_point",
+    "test_redeem_exact_points",
+    "test_insufficient_points",
+    "test_rounding_result"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "ASR",
+   "line": 124,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_redeem_normal_case",
+    "test_redeem_default_value_per_point",
+    "test_redeem_custom_value_per_point",
+    "test_redeem_exact_points",
+    "test_rounding_result"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 124,
+   "desc": "'reward_points' -> 'XXreward_pointsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_redeem_normal_case",
+    "test_redeem_default_value_per_point",
+    "test_redeem_custom_value_per_point",
+    "test_redeem_exact_points",
+    "test_rounding_result"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "RVR",
+   "line": 125,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_redeem_normal_case",
+    "test_redeem_default_value_per_point",
+    "test_redeem_custom_value_per_point",
+    "test_redeem_exact_points",
+    "test_rounding_result"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "AOR",
+   "line": 125,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_redeem_normal_case",
+    "test_redeem_default_value_per_point",
+    "test_redeem_custom_value_per_point",
+    "test_redeem_exact_points",
+    "test_rounding_result"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 125,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_rounding_result"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 125,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 25
+}

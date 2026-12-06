@@ -1,0 +1,51 @@
+{
+ "key": "aff36be5c7b34e249cde483814b62d1b3a06669c",
+ "module": "gemini/rich/test_rich__rich_console__detect_legacy_windows.py",
+ "target": "rich__rich.console__detect_legacy_windows",
+ "target_file": "research_projects/rich/rich/console.py",
+ "function": "detect_legacy_windows",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_detect_legacy_windows_non_windows": "passed",
+  "test_detect_legacy_windows_modern_windows": "passed",
+  "test_detect_legacy_windows_true_legacy_windows": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 572,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_detect_legacy_windows_non_windows",
+    "test_detect_legacy_windows_modern_windows",
+    "test_detect_legacy_windows_true_legacy_windows"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 572,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_detect_legacy_windows_non_windows",
+    "test_detect_legacy_windows_modern_windows"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "UOD",
+   "line": 572,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_detect_legacy_windows_modern_windows",
+    "test_detect_legacy_windows_true_legacy_windows"
+   ]
+  }
+ ],
+ "mutants_generated": 3
+}

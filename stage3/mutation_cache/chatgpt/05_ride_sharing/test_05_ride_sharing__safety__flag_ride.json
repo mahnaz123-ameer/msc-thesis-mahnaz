@@ -1,0 +1,114 @@
+{
+ "key": "7c8cb3d649fc97297e019a5109eb01f9c411077e",
+ "module": "chatgpt/05_ride_sharing/test_05_ride_sharing__safety__flag_ride.py",
+ "target": "05_ride_sharing__safety__flag_ride",
+ "target_file": "research_projects/05_ride_sharing/safety.py",
+ "function": "flag_ride",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_flag_ride_case_1": "passed",
+  "test_flag_ride_case_2": "passed",
+  "test_flag_ride_case_3": "passed",
+  "test_flag_ride_case_4": "passed",
+  "test_flag_ride_case_5": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "UOD",
+   "line": 94,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "RVR",
+   "line": 95,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_flag_ride_case_3"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 95,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 95,
+   "desc": "'Invalid ride ID' -> 'XXInvalid ride IDXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 97,
+   "desc": "'reason' -> 'XXreasonXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 98,
+   "desc": "'flagged_by' -> 'XXflagged_byXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 99,
+   "desc": "'reviewed' -> 'XXreviewedXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 99,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "RVR",
+   "line": 101,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_flag_ride_case_1",
+    "test_flag_ride_case_2",
+    "test_flag_ride_case_4",
+    "test_flag_ride_case_5"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 101,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 101,
+   "desc": "'Ride flagged for review' -> 'XXRide flagged for reviewXX'",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 11
+}

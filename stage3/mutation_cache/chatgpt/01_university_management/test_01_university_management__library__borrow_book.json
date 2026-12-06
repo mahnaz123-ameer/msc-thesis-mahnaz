@@ -1,0 +1,766 @@
+{
+ "key": "ff589ec6d140d5ff1ee5a1bf8ad6208cd20c0d57",
+ "module": "chatgpt/01_university_management/test_01_university_management__library__borrow_book.py",
+ "target": "01_university_management__library__borrow_book",
+ "target_file": "research_projects/01_university_management/library.py",
+ "function": "borrow_book",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_borrow_book_successfully": "passed",
+  "test_borrow_book_with_custom_due_days": "passed",
+  "test_borrow_book_with_existing_student": "passed",
+  "test_borrow_book_not_found": "passed",
+  "test_borrow_book_no_copies_available": "passed",
+  "test_borrow_book_when_borrowed_exceeds_copies": "passed",
+  "test_student_already_has_same_book": "passed",
+  "test_student_can_borrow_different_book": "passed",
+  "test_multiple_students_can_borrow_same_book": "passed",
+  "test_last_available_copy_can_be_borrowed": "passed",
+  "test_no_copies_after_last_copy_is_borrowed": "passed",
+  "test_zero_copies_available": "passed",
+  "test_borrow_book_with_empty_catalog": "passed",
+  "test_borrow_book_preserves_other_students_records": "passed",
+  "test_borrow_book_with_zero_due_days": "passed",
+  "test_borrow_book_with_empty_borrow_date": "passed",
+  "test_borrow_book_with_invalid_book_id[0]": "passed",
+  "test_borrow_book_with_invalid_book_id[1]": "passed",
+  "test_borrow_book_with_invalid_book_id[2]": "passed",
+  "test_borrow_book_with_different_student_ids[0]": "passed",
+  "test_borrow_book_with_different_student_ids[1]": "passed",
+  "test_borrow_book_with_different_student_ids[2]": "passed",
+  "test_borrow_book_with_various_due_days[0]": "passed",
+  "test_borrow_book_with_various_due_days[1]": "passed",
+  "test_borrow_book_with_various_due_days[2]": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 34,
+   "desc": "14 -> 15",
+   "status": "ok",
+   "killed_by": [
+    "test_borrow_book_successfully"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 34,
+   "desc": "14 -> 13",
+   "status": "ok",
+   "killed_by": [
+    "test_borrow_book_successfully"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 36,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_borrow_book_successfully",
+    "test_borrow_book_with_custom_due_days",
+    "test_borrow_book_with_existing_student",
+    "test_borrow_book_not_found",
+    "test_borrow_book_no_copies_available",
+    "test_borrow_book_when_borrowed_exceeds_copies",
+    "test_student_already_has_same_book",
+    "test_student_can_borrow_different_book",
+    "test_multiple_students_can_borrow_same_book",
+    "test_last_available_copy_can_be_borrowed",
+    "test_no_copies_after_last_copy_is_borrowed",
+    "test_zero_copies_available",
+    "test_borrow_book_with_empty_catalog",
+    "test_borrow_book_preserves_other_students_records",
+    "test_borrow_book_with_zero_due_days",
+    "test_borrow_book_with_empty_borrow_date",
+    "test_borrow_book_with_invalid_book_id[0]",
+    "test_borrow_book_with_invalid_book_id[1]",
+    "test_borrow_book_with_invalid_book_id[2]",
+    "test_borrow_book_with_different_student_ids[0]",
+    "test_borrow_book_with_different_student_ids[1]",
+    "test_borrow_book_with_different_student_ids[2]",
+    "test_borrow_book_with_various_due_days[0]",
+    "test_borrow_book_with_various_due_days[1]",
+    "test_borrow_book_with_various_due_days[2]"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 36,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_borrow_book_successfully",
+    "test_borrow_book_with_custom_due_days",
+    "test_borrow_book_with_existing_student",
+    "test_borrow_book_not_found",
+    "test_borrow_book_no_copies_available",
+    "test_borrow_book_when_borrowed_exceeds_copies",
+    "test_student_already_has_same_book",
+    "test_student_can_borrow_different_book",
+    "test_multiple_students_can_borrow_same_book",
+    "test_last_available_copy_can_be_borrowed",
+    "test_no_copies_after_last_copy_is_borrowed",
+    "test_zero_copies_available",
+    "test_borrow_book_with_empty_catalog",
+    "test_borrow_book_preserves_other_students_records",
+    "test_borrow_book_with_zero_due_days",
+    "test_borrow_book_with_empty_borrow_date",
+    "test_borrow_book_with_invalid_book_id[0]",
+    "test_borrow_book_with_invalid_book_id[1]",
+    "test_borrow_book_with_invalid_book_id[2]",
+    "test_borrow_book_with_different_student_ids[0]",
+    "test_borrow_book_with_different_student_ids[1]",
+    "test_borrow_book_with_different_student_ids[2]",
+    "test_borrow_book_with_various_due_days[0]",
+    "test_borrow_book_with_various_due_days[1]",
+    "test_borrow_book_with_various_due_days[2]"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 37,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_borrow_book_not_found",
+    "test_no_copies_after_last_copy_is_borrowed",
+    "test_borrow_book_with_empty_catalog",
+    "test_borrow_book_with_invalid_book_id[0]",
+    "test_borrow_book_with_invalid_book_id[1]",
+    "test_borrow_book_with_invalid_book_id[2]"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 37,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_borrow_book_not_found",
+    "test_no_copies_after_last_copy_is_borrowed",
+    "test_borrow_book_with_empty_catalog",
+    "test_borrow_book_with_invalid_book_id[0]",
+    "test_borrow_book_with_invalid_book_id[1]",
+    "test_borrow_book_with_invalid_book_id[2]"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 37,
+   "desc": "'Book not found' -> 'XXBook not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_borrow_book_not_found",
+    "test_no_copies_after_last_copy_is_borrowed",
+    "test_borrow_book_with_empty_catalog",
+    "test_borrow_book_with_invalid_book_id[0]",
+    "test_borrow_book_with_invalid_book_id[1]",
+    "test_borrow_book_with_invalid_book_id[2]"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "AOR",
+   "line": 38,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_borrow_book_no_copies_available",
+    "test_borrow_book_when_borrowed_exceeds_copies"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 38,
+   "desc": "'copies' -> 'XXcopiesXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_borrow_book_successfully",
+    "test_borrow_book_with_custom_due_days",
+    "test_borrow_book_with_existing_student",
+    "test_borrow_book_no_copies_available",
+    "test_borrow_book_when_borrowed_exceeds_copies",
+    "test_student_already_has_same_book",
+    "test_student_can_borrow_different_book",
+    "test_multiple_students_can_borrow_same_book",
+    "test_last_available_copy_can_be_borrowed",
+    "test_no_copies_after_last_copy_is_borrowed",
+    "test_zero_copies_available",
+    "test_borrow_book_preserves_other_students_records",
+    "test_borrow_book_with_zero_due_days",
+    "test_borrow_book_with_empty_borrow_date",
+    "test_borrow_book_with_different_student_ids[0]",
+    "test_borrow_book_with_different_student_ids[1]",
+    "test_borrow_book_with_different_student_ids[2]",
+    "test_borrow_book_with_various_due_days[0]",
+    "test_borrow_book_with_various_due_days[1]",
+    "test_borrow_book_with_various_due_days[2]"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 38,
+   "desc": "'borrowed' -> 'XXborrowedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_borrow_book_successfully",
+    "test_borrow_book_with_custom_due_days",
+    "test_borrow_book_with_existing_student",
+    "test_borrow_book_no_copies_available",
+    "test_borrow_book_when_borrowed_exceeds_copies",
+    "test_student_already_has_same_book",
+    "test_student_can_borrow_different_book",
+    "test_multiple_students_can_borrow_same_book",
+    "test_last_available_copy_can_be_borrowed",
+    "test_no_copies_after_last_copy_is_borrowed",
+    "test_zero_copies_available",
+    "test_borrow_book_preserves_other_students_records",
+    "test_borrow_book_with_zero_due_days",
+    "test_borrow_book_with_empty_borrow_date",
+    "test_borrow_book_with_different_student_ids[0]",
+    "test_borrow_book_with_different_student_ids[1]",
+    "test_borrow_book_with_different_student_ids[2]",
+    "test_borrow_book_with_various_due_days[0]",
+    "test_borrow_book_with_various_due_days[1]",
+    "test_borrow_book_with_various_due_days[2]"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "COI",
+   "line": 39,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_borrow_book_successfully",
+    "test_borrow_book_with_custom_due_days",
+    "test_borrow_book_with_existing_student",
+    "test_borrow_book_no_copies_available",
+    "test_borrow_book_when_borrowed_exceeds_copies",
+    "test_student_already_has_same_book",
+    "test_student_can_borrow_different_book",
+    "test_multiple_students_can_borrow_same_book",
+    "test_last_available_copy_can_be_borrowed",
+    "test_zero_copies_available",
+    "test_borrow_book_preserves_other_students_records",
+    "test_borrow_book_with_zero_due_days",
+    "test_borrow_book_with_empty_borrow_date",
+    "test_borrow_book_with_different_student_ids[0]",
+    "test_borrow_book_with_different_student_ids[1]",
+    "test_borrow_book_with_different_student_ids[2]",
+    "test_borrow_book_with_various_due_days[0]",
+    "test_borrow_book_with_various_due_days[1]",
+    "test_borrow_book_with_various_due_days[2]"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 39,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_borrow_book_no_copies_available",
+    "test_zero_copies_available"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 39,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_borrow_book_successfully",
+    "test_borrow_book_with_custom_due_days",
+    "test_borrow_book_with_existing_student",
+    "test_borrow_book_no_copies_available",
+    "test_borrow_book_when_borrowed_exceeds_copies",
+    "test_student_already_has_same_book",
+    "test_student_can_borrow_different_book",
+    "test_multiple_students_can_borrow_same_book",
+    "test_last_available_copy_can_be_borrowed",
+    "test_zero_copies_available",
+    "test_borrow_book_preserves_other_students_records",
+    "test_borrow_book_with_zero_due_days",
+    "test_borrow_book_with_empty_borrow_date",
+    "test_borrow_book_with_different_student_ids[0]",
+    "test_borrow_book_with_different_student_ids[1]",
+    "test_borrow_book_with_different_student_ids[2]",
+    "test_borrow_book_with_various_due_days[0]",
+    "test_borrow_book_with_various_due_days[1]",
+    "test_borrow_book_with_various_due_days[2]"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 39,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_borrow_book_successfully",
+    "test_borrow_book_with_custom_due_days",
+    "test_borrow_book_with_existing_student",
+    "test_borrow_book_when_borrowed_exceeds_copies",
+    "test_student_already_has_same_book",
+    "test_student_can_borrow_different_book",
+    "test_multiple_students_can_borrow_same_book",
+    "test_last_available_copy_can_be_borrowed",
+    "test_borrow_book_preserves_other_students_records",
+    "test_borrow_book_with_zero_due_days",
+    "test_borrow_book_with_empty_borrow_date",
+    "test_borrow_book_with_different_student_ids[0]",
+    "test_borrow_book_with_different_student_ids[1]",
+    "test_borrow_book_with_different_student_ids[2]",
+    "test_borrow_book_with_various_due_days[0]",
+    "test_borrow_book_with_various_due_days[1]",
+    "test_borrow_book_with_various_due_days[2]"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 39,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_borrow_book_when_borrowed_exceeds_copies"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 39,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_borrow_book_successfully",
+    "test_borrow_book_with_custom_due_days",
+    "test_borrow_book_with_existing_student",
+    "test_borrow_book_no_copies_available",
+    "test_student_already_has_same_book",
+    "test_student_can_borrow_different_book",
+    "test_multiple_students_can_borrow_same_book",
+    "test_last_available_copy_can_be_borrowed",
+    "test_zero_copies_available",
+    "test_borrow_book_preserves_other_students_records",
+    "test_borrow_book_with_zero_due_days",
+    "test_borrow_book_with_empty_borrow_date",
+    "test_borrow_book_with_different_student_ids[0]",
+    "test_borrow_book_with_different_student_ids[1]",
+    "test_borrow_book_with_different_student_ids[2]",
+    "test_borrow_book_with_various_due_days[0]",
+    "test_borrow_book_with_various_due_days[1]",
+    "test_borrow_book_with_various_due_days[2]"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 39,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_last_available_copy_can_be_borrowed"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 39,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_borrow_book_no_copies_available",
+    "test_zero_copies_available"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "RVR",
+   "line": 40,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_borrow_book_no_copies_available",
+    "test_borrow_book_when_borrowed_exceeds_copies",
+    "test_zero_copies_available"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 40,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_borrow_book_no_copies_available",
+    "test_borrow_book_when_borrowed_exceeds_copies",
+    "test_zero_copies_available"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 40,
+   "desc": "'No copies available' -> 'XXNo copies availableXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_borrow_book_no_copies_available",
+    "test_borrow_book_when_borrowed_exceeds_copies",
+    "test_zero_copies_available"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "COI",
+   "line": 41,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_borrow_book_successfully",
+    "test_borrow_book_with_custom_due_days",
+    "test_student_already_has_same_book",
+    "test_student_can_borrow_different_book",
+    "test_multiple_students_can_borrow_same_book",
+    "test_last_available_copy_can_be_borrowed",
+    "test_no_copies_after_last_copy_is_borrowed",
+    "test_borrow_book_preserves_other_students_records",
+    "test_borrow_book_with_zero_due_days",
+    "test_borrow_book_with_empty_borrow_date",
+    "test_borrow_book_with_different_student_ids[0]",
+    "test_borrow_book_with_different_student_ids[1]",
+    "test_borrow_book_with_different_student_ids[2]",
+    "test_borrow_book_with_various_due_days[0]",
+    "test_borrow_book_with_various_due_days[1]",
+    "test_borrow_book_with_various_due_days[2]"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "ROR",
+   "line": 41,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_borrow_book_successfully",
+    "test_borrow_book_with_custom_due_days",
+    "test_student_already_has_same_book",
+    "test_student_can_borrow_different_book",
+    "test_multiple_students_can_borrow_same_book",
+    "test_last_available_copy_can_be_borrowed",
+    "test_no_copies_after_last_copy_is_borrowed",
+    "test_borrow_book_preserves_other_students_records",
+    "test_borrow_book_with_zero_due_days",
+    "test_borrow_book_with_empty_borrow_date",
+    "test_borrow_book_with_different_student_ids[0]",
+    "test_borrow_book_with_different_student_ids[1]",
+    "test_borrow_book_with_different_student_ids[2]",
+    "test_borrow_book_with_various_due_days[0]",
+    "test_borrow_book_with_various_due_days[1]",
+    "test_borrow_book_with_various_due_days[2]"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "ROR",
+   "line": 43,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_student_already_has_same_book",
+    "test_student_can_borrow_different_book"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "ROR",
+   "line": 43,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_student_can_borrow_different_book"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "ROR",
+   "line": 43,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_student_already_has_same_book"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "ROR",
+   "line": 43,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m027",
+   "op": "ROR",
+   "line": 43,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_student_already_has_same_book",
+    "test_student_can_borrow_different_book"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 43,
+   "desc": "'book_id' -> 'XXbook_idXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_student_already_has_same_book",
+    "test_student_can_borrow_different_book"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "COI",
+   "line": 44,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_borrow_book_successfully",
+    "test_borrow_book_with_custom_due_days",
+    "test_borrow_book_with_existing_student",
+    "test_student_already_has_same_book",
+    "test_student_can_borrow_different_book",
+    "test_multiple_students_can_borrow_same_book",
+    "test_last_available_copy_can_be_borrowed",
+    "test_borrow_book_preserves_other_students_records",
+    "test_borrow_book_with_zero_due_days",
+    "test_borrow_book_with_empty_borrow_date",
+    "test_borrow_book_with_different_student_ids[0]",
+    "test_borrow_book_with_different_student_ids[1]",
+    "test_borrow_book_with_different_student_ids[2]",
+    "test_borrow_book_with_various_due_days[0]",
+    "test_borrow_book_with_various_due_days[1]",
+    "test_borrow_book_with_various_due_days[2]"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "RVR",
+   "line": 45,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_student_already_has_same_book"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "CRP",
+   "line": 45,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_student_already_has_same_book"
+   ]
+  },
+  {
+   "id": "m032",
+   "op": "CRP",
+   "line": 45,
+   "desc": "'Student already has this book' -> 'XXStudent already has this bookXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_student_already_has_same_book"
+   ]
+  },
+  {
+   "id": "m033",
+   "op": "ASR",
+   "line": 46,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_borrow_book_successfully",
+    "test_student_can_borrow_different_book",
+    "test_multiple_students_can_borrow_same_book",
+    "test_last_available_copy_can_be_borrowed"
+   ]
+  },
+  {
+   "id": "m034",
+   "op": "CRP",
+   "line": 46,
+   "desc": "'borrowed' -> 'XXborrowedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_borrow_book_successfully",
+    "test_borrow_book_with_custom_due_days",
+    "test_borrow_book_with_existing_student",
+    "test_student_can_borrow_different_book",
+    "test_multiple_students_can_borrow_same_book",
+    "test_last_available_copy_can_be_borrowed",
+    "test_no_copies_after_last_copy_is_borrowed",
+    "test_borrow_book_preserves_other_students_records",
+    "test_borrow_book_with_zero_due_days",
+    "test_borrow_book_with_empty_borrow_date",
+    "test_borrow_book_with_different_student_ids[0]",
+    "test_borrow_book_with_different_student_ids[1]",
+    "test_borrow_book_with_different_student_ids[2]",
+    "test_borrow_book_with_various_due_days[0]",
+    "test_borrow_book_with_various_due_days[1]",
+    "test_borrow_book_with_various_due_days[2]"
+   ]
+  },
+  {
+   "id": "m035",
+   "op": "CRP",
+   "line": 46,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_borrow_book_successfully",
+    "test_student_can_borrow_different_book",
+    "test_multiple_students_can_borrow_same_book",
+    "test_last_available_copy_can_be_borrowed"
+   ]
+  },
+  {
+   "id": "m036",
+   "op": "CRP",
+   "line": 46,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_borrow_book_successfully",
+    "test_student_can_borrow_different_book",
+    "test_multiple_students_can_borrow_same_book",
+    "test_last_available_copy_can_be_borrowed"
+   ]
+  },
+  {
+   "id": "m037",
+   "op": "CRP",
+   "line": 48,
+   "desc": "'book_id' -> 'XXbook_idXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_borrow_book_successfully"
+   ]
+  },
+  {
+   "id": "m038",
+   "op": "CRP",
+   "line": 49,
+   "desc": "'borrow_date' -> 'XXborrow_dateXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_borrow_book_successfully",
+    "test_borrow_book_with_empty_borrow_date"
+   ]
+  },
+  {
+   "id": "m039",
+   "op": "CRP",
+   "line": 50,
+   "desc": "'due_days' -> 'XXdue_daysXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_borrow_book_successfully",
+    "test_borrow_book_with_custom_due_days",
+    "test_borrow_book_with_zero_due_days",
+    "test_borrow_book_with_various_due_days[0]",
+    "test_borrow_book_with_various_due_days[1]",
+    "test_borrow_book_with_various_due_days[2]"
+   ]
+  },
+  {
+   "id": "m040",
+   "op": "RVR",
+   "line": 52,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_borrow_book_successfully",
+    "test_borrow_book_with_custom_due_days",
+    "test_borrow_book_with_existing_student",
+    "test_student_can_borrow_different_book",
+    "test_multiple_students_can_borrow_same_book",
+    "test_last_available_copy_can_be_borrowed",
+    "test_borrow_book_preserves_other_students_records",
+    "test_borrow_book_with_zero_due_days",
+    "test_borrow_book_with_empty_borrow_date",
+    "test_borrow_book_with_different_student_ids[0]",
+    "test_borrow_book_with_different_student_ids[1]",
+    "test_borrow_book_with_different_student_ids[2]",
+    "test_borrow_book_with_various_due_days[0]",
+    "test_borrow_book_with_various_due_days[1]",
+    "test_borrow_book_with_various_due_days[2]"
+   ]
+  },
+  {
+   "id": "m041",
+   "op": "CRP",
+   "line": 52,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_borrow_book_successfully",
+    "test_borrow_book_with_custom_due_days",
+    "test_borrow_book_with_existing_student",
+    "test_student_can_borrow_different_book",
+    "test_multiple_students_can_borrow_same_book",
+    "test_last_available_copy_can_be_borrowed",
+    "test_borrow_book_preserves_other_students_records",
+    "test_borrow_book_with_zero_due_days",
+    "test_borrow_book_with_empty_borrow_date",
+    "test_borrow_book_with_different_student_ids[0]",
+    "test_borrow_book_with_different_student_ids[1]",
+    "test_borrow_book_with_different_student_ids[2]",
+    "test_borrow_book_with_various_due_days[0]",
+    "test_borrow_book_with_various_due_days[1]",
+    "test_borrow_book_with_various_due_days[2]"
+   ]
+  },
+  {
+   "id": "m042",
+   "op": "CRP",
+   "line": 52,
+   "desc": "'Book borrowed' -> 'XXBook borrowedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_borrow_book_successfully",
+    "test_borrow_book_with_custom_due_days",
+    "test_borrow_book_with_existing_student",
+    "test_student_can_borrow_different_book",
+    "test_multiple_students_can_borrow_same_book",
+    "test_last_available_copy_can_be_borrowed",
+    "test_borrow_book_preserves_other_students_records",
+    "test_borrow_book_with_zero_due_days",
+    "test_borrow_book_with_empty_borrow_date",
+    "test_borrow_book_with_different_student_ids[0]",
+    "test_borrow_book_with_different_student_ids[1]",
+    "test_borrow_book_with_different_student_ids[2]",
+    "test_borrow_book_with_various_due_days[0]",
+    "test_borrow_book_with_various_due_days[1]",
+    "test_borrow_book_with_various_due_days[2]"
+   ]
+  }
+ ],
+ "mutants_generated": 43
+}

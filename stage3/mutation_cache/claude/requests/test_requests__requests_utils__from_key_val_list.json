@@ -1,0 +1,130 @@
+{
+ "key": "2e80a7f22cecd3174a3d3727dbf6b4ac5a34a9e7",
+ "module": "claude/requests/test_requests__requests_utils__from_key_val_list.py",
+ "target": "requests__requests.utils__from_key_val_list",
+ "target_file": "research_projects/requests/src/requests/utils.py",
+ "function": "from_key_val_list",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_none_returns_none": "passed",
+  "test_list_of_tuples": "passed",
+  "test_dict_input": "passed",
+  "test_preserves_order": "passed",
+  "test_empty_list": "passed",
+  "test_empty_dict": "passed",
+  "test_duplicate_keys_last_wins": "passed",
+  "test_generator_of_pairs": "passed",
+  "test_returns_new_object": "passed",
+  "test_scalar_raises_value_error[0]": "passed",
+  "test_scalar_raises_value_error[1]": "passed",
+  "test_scalar_raises_value_error[2]": "passed",
+  "test_scalar_raises_value_error[3]": "passed",
+  "test_scalar_raises_value_error[4]": "passed",
+  "test_scalar_raises_value_error[5]": "passed",
+  "test_list_of_non_pairs_raises": "passed",
+  "test_list_of_triples_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 361,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_none_returns_none",
+    "test_list_of_tuples",
+    "test_dict_input",
+    "test_preserves_order",
+    "test_empty_list",
+    "test_empty_dict",
+    "test_duplicate_keys_last_wins",
+    "test_generator_of_pairs",
+    "test_scalar_raises_value_error[0]",
+    "test_scalar_raises_value_error[1]",
+    "test_scalar_raises_value_error[2]",
+    "test_scalar_raises_value_error[3]",
+    "test_scalar_raises_value_error[4]",
+    "test_scalar_raises_value_error[5]",
+    "test_list_of_non_pairs_raises",
+    "test_list_of_triples_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 361,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": [
+    "test_none_returns_none",
+    "test_list_of_tuples",
+    "test_dict_input",
+    "test_preserves_order",
+    "test_empty_list",
+    "test_empty_dict",
+    "test_duplicate_keys_last_wins",
+    "test_generator_of_pairs",
+    "test_scalar_raises_value_error[0]",
+    "test_scalar_raises_value_error[1]",
+    "test_scalar_raises_value_error[2]",
+    "test_scalar_raises_value_error[3]",
+    "test_scalar_raises_value_error[4]",
+    "test_scalar_raises_value_error[5]",
+    "test_list_of_non_pairs_raises",
+    "test_list_of_triples_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 364,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_list_of_tuples",
+    "test_dict_input",
+    "test_preserves_order",
+    "test_empty_list",
+    "test_empty_dict",
+    "test_duplicate_keys_last_wins",
+    "test_generator_of_pairs",
+    "test_returns_new_object",
+    "test_scalar_raises_value_error[0]",
+    "test_scalar_raises_value_error[1]",
+    "test_scalar_raises_value_error[2]",
+    "test_scalar_raises_value_error[3]",
+    "test_scalar_raises_value_error[4]",
+    "test_scalar_raises_value_error[5]"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 365,
+   "desc": "'cannot encode objects that are not 2-tuples' -> 'XXcannot encode objects that a",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 367,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_list_of_tuples",
+    "test_dict_input",
+    "test_preserves_order",
+    "test_empty_list",
+    "test_empty_dict",
+    "test_duplicate_keys_last_wins",
+    "test_generator_of_pairs",
+    "test_list_of_non_pairs_raises",
+    "test_list_of_triples_raises"
+   ]
+  }
+ ],
+ "mutants_generated": 5
+}

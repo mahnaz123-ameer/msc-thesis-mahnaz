@@ -1,0 +1,160 @@
+{
+ "key": "4ae3ced038728a92dc35c6d85fca10edcaf398ac",
+ "module": "claude/03_hospital_management/test_03_hospital_management__appointment__count_appointments_by_doctor.py",
+ "target": "03_hospital_management__appointment__count_appointments_by_doctor",
+ "target_file": "research_projects/03_hospital_management/appointment.py",
+ "function": "count_appointments_by_doctor",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_counts_multiple_appointments_for_doctor": "passed",
+  "test_counts_single_appointment_for_doctor": "passed",
+  "test_unknown_doctor_returns_zero": "passed",
+  "test_empty_appointments_returns_zero": "passed",
+  "test_counts_all_statuses": "passed",
+  "test_doctor_id_match_is_exact_and_case_sensitive": "passed",
+  "test_integer_doctor_ids": "passed",
+  "test_none_doctor_id_returns_zero": "passed",
+  "test_does_not_modify_input": "passed",
+  "test_missing_doctor_id_key_raises_key_error": "passed",
+  "test_none_appointments_raises_attribute_error": "passed",
+  "test_list_appointments_raises_attribute_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 101,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_counts_multiple_appointments_for_doctor",
+    "test_counts_single_appointment_for_doctor",
+    "test_unknown_doctor_returns_zero",
+    "test_empty_appointments_returns_zero",
+    "test_counts_all_statuses",
+    "test_doctor_id_match_is_exact_and_case_sensitive",
+    "test_integer_doctor_ids",
+    "test_none_doctor_id_returns_zero",
+    "test_missing_doctor_id_key_raises_key_error",
+    "test_none_appointments_raises_attribute_error",
+    "test_list_appointments_raises_attribute_error"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 101,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_counts_multiple_appointments_for_doctor",
+    "test_counts_single_appointment_for_doctor",
+    "test_counts_all_statuses",
+    "test_integer_doctor_ids"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 101,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_counts_multiple_appointments_for_doctor",
+    "test_counts_single_appointment_for_doctor",
+    "test_counts_all_statuses",
+    "test_integer_doctor_ids"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 101,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_counts_multiple_appointments_for_doctor",
+    "test_counts_single_appointment_for_doctor",
+    "test_unknown_doctor_returns_zero",
+    "test_counts_all_statuses",
+    "test_integer_doctor_ids",
+    "test_none_doctor_id_returns_zero"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 101,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_counts_single_appointment_for_doctor",
+    "test_unknown_doctor_returns_zero",
+    "test_none_doctor_id_returns_zero"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 101,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_counts_multiple_appointments_for_doctor",
+    "test_counts_single_appointment_for_doctor",
+    "test_counts_all_statuses",
+    "test_doctor_id_match_is_exact_and_case_sensitive",
+    "test_integer_doctor_ids",
+    "test_none_doctor_id_returns_zero"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 101,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_counts_multiple_appointments_for_doctor",
+    "test_doctor_id_match_is_exact_and_case_sensitive",
+    "test_integer_doctor_ids",
+    "test_none_doctor_id_returns_zero"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 101,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_counts_multiple_appointments_for_doctor",
+    "test_counts_single_appointment_for_doctor",
+    "test_unknown_doctor_returns_zero",
+    "test_counts_all_statuses",
+    "test_doctor_id_match_is_exact_and_case_sensitive",
+    "test_integer_doctor_ids",
+    "test_none_doctor_id_returns_zero"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 101,
+   "desc": "'doctor_id' -> 'XXdoctor_idXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_counts_multiple_appointments_for_doctor",
+    "test_counts_single_appointment_for_doctor",
+    "test_unknown_doctor_returns_zero",
+    "test_counts_all_statuses",
+    "test_doctor_id_match_is_exact_and_case_sensitive",
+    "test_integer_doctor_ids",
+    "test_none_doctor_id_returns_zero",
+    "test_does_not_modify_input"
+   ]
+  }
+ ],
+ "mutants_generated": 9
+}

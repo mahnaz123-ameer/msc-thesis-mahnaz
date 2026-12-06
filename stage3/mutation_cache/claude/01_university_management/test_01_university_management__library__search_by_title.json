@@ -1,0 +1,77 @@
+{
+ "key": "f2560803c2481a8cc4e2275b8d3f48e58e67f5be",
+ "module": "claude/01_university_management/test_01_university_management__library__search_by_title.py",
+ "target": "01_university_management__library__search_by_title",
+ "target_file": "research_projects/01_university_management/library.py",
+ "function": "search_by_title",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_keyword_matches_multiple": "passed",
+  "test_case_insensitive": "passed",
+  "test_full_title_match": "passed",
+  "test_substring_in_middle": "passed",
+  "test_no_match": "passed",
+  "test_empty_keyword_matches_all": "passed",
+  "test_empty_catalog": "passed",
+  "test_does_not_modify_catalog": "passed",
+  "test_single_character_keyword": "passed",
+  "test_none_keyword_raises": "passed",
+  "test_int_keyword_raises": "passed",
+  "test_missing_title_key_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 106,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_keyword_matches_multiple",
+    "test_case_insensitive",
+    "test_full_title_match",
+    "test_substring_in_middle",
+    "test_no_match",
+    "test_empty_keyword_matches_all",
+    "test_empty_catalog",
+    "test_single_character_keyword",
+    "test_missing_title_key_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 107,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_keyword_matches_multiple",
+    "test_case_insensitive",
+    "test_full_title_match",
+    "test_substring_in_middle",
+    "test_no_match",
+    "test_empty_keyword_matches_all",
+    "test_single_character_keyword"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 107,
+   "desc": "'title' -> 'XXtitleXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_keyword_matches_multiple",
+    "test_case_insensitive",
+    "test_full_title_match",
+    "test_substring_in_middle",
+    "test_no_match",
+    "test_empty_keyword_matches_all",
+    "test_does_not_modify_catalog",
+    "test_single_character_keyword"
+   ]
+  }
+ ],
+ "mutants_generated": 3
+}

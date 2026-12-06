@@ -1,0 +1,380 @@
+{
+ "key": "2437b06cfa620b58aa6f6d937aba3ad8d5a366fd",
+ "module": "claude/03_hospital_management/test_03_hospital_management__appointment__reschedule_appointment.py",
+ "target": "03_hospital_management__appointment__reschedule_appointment",
+ "target_file": "research_projects/03_hospital_management/appointment.py",
+ "function": "reschedule_appointment",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_successful_reschedule": "passed",
+  "test_reschedule_keeps_other_fields": "passed",
+  "test_reschedule_to_same_slot_is_not_conflict_with_itself": "passed",
+  "test_conflict_with_other_appointment_of_same_doctor": "passed",
+  "test_same_slot_different_doctor_is_not_conflict": "passed",
+  "test_completed_appointment_cannot_be_rescheduled": "passed",
+  "test_unknown_appointment": "passed",
+  "test_empty_appointments": "passed",
+  "test_reschedule_twice": "passed",
+  "test_rescheduled_slot_then_blocks_other": "passed",
+  "test_other_appointments_untouched": "passed",
+  "test_none_appointments_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 35,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_reschedule",
+    "test_reschedule_to_same_slot_is_not_conflict_with_itself",
+    "test_conflict_with_other_appointment_of_same_doctor",
+    "test_same_slot_different_doctor_is_not_conflict",
+    "test_completed_appointment_cannot_be_rescheduled",
+    "test_unknown_appointment",
+    "test_empty_appointments",
+    "test_reschedule_twice",
+    "test_rescheduled_slot_then_blocks_other"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 35,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_reschedule",
+    "test_reschedule_to_same_slot_is_not_conflict_with_itself",
+    "test_conflict_with_other_appointment_of_same_doctor",
+    "test_same_slot_different_doctor_is_not_conflict",
+    "test_completed_appointment_cannot_be_rescheduled",
+    "test_unknown_appointment",
+    "test_empty_appointments",
+    "test_reschedule_twice",
+    "test_rescheduled_slot_then_blocks_other"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 36,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_appointment",
+    "test_empty_appointments"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 36,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_appointment",
+    "test_empty_appointments"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 36,
+   "desc": "'Appointment not found' -> 'XXAppointment not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_appointment",
+    "test_empty_appointments"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 37,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_reschedule",
+    "test_reschedule_to_same_slot_is_not_conflict_with_itself",
+    "test_conflict_with_other_appointment_of_same_doctor",
+    "test_same_slot_different_doctor_is_not_conflict",
+    "test_completed_appointment_cannot_be_rescheduled",
+    "test_reschedule_twice",
+    "test_rescheduled_slot_then_blocks_other"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 37,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_completed_appointment_cannot_be_rescheduled"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 37,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 37,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_reschedule",
+    "test_reschedule_to_same_slot_is_not_conflict_with_itself",
+    "test_conflict_with_other_appointment_of_same_doctor",
+    "test_same_slot_different_doctor_is_not_conflict",
+    "test_completed_appointment_cannot_be_rescheduled",
+    "test_reschedule_twice",
+    "test_rescheduled_slot_then_blocks_other"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 37,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_reschedule",
+    "test_reschedule_to_same_slot_is_not_conflict_with_itself",
+    "test_conflict_with_other_appointment_of_same_doctor",
+    "test_same_slot_different_doctor_is_not_conflict",
+    "test_reschedule_twice",
+    "test_rescheduled_slot_then_blocks_other"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 37,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_reschedule",
+    "test_reschedule_to_same_slot_is_not_conflict_with_itself",
+    "test_conflict_with_other_appointment_of_same_doctor",
+    "test_same_slot_different_doctor_is_not_conflict",
+    "test_completed_appointment_cannot_be_rescheduled",
+    "test_reschedule_twice",
+    "test_rescheduled_slot_then_blocks_other"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 37,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_reschedule",
+    "test_reschedule_keeps_other_fields",
+    "test_reschedule_to_same_slot_is_not_conflict_with_itself",
+    "test_conflict_with_other_appointment_of_same_doctor",
+    "test_same_slot_different_doctor_is_not_conflict",
+    "test_completed_appointment_cannot_be_rescheduled",
+    "test_reschedule_twice",
+    "test_rescheduled_slot_then_blocks_other",
+    "test_other_appointments_untouched"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 37,
+   "desc": "'completed' -> 'XXcompletedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_completed_appointment_cannot_be_rescheduled"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "RVR",
+   "line": 38,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_completed_appointment_cannot_be_rescheduled"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 38,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_completed_appointment_cannot_be_rescheduled"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 38,
+   "desc": "'Cannot reschedule completed appointment' -> 'XXCannot reschedule completed appo",
+   "status": "ok",
+   "killed_by": [
+    "test_completed_appointment_cannot_be_rescheduled"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 39,
+   "desc": "'doctor_id' -> 'XXdoctor_idXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_reschedule",
+    "test_reschedule_keeps_other_fields",
+    "test_reschedule_to_same_slot_is_not_conflict_with_itself",
+    "test_conflict_with_other_appointment_of_same_doctor",
+    "test_same_slot_different_doctor_is_not_conflict",
+    "test_reschedule_twice",
+    "test_rescheduled_slot_then_blocks_other",
+    "test_other_appointments_untouched"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "COI",
+   "line": 41,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_reschedule",
+    "test_reschedule_to_same_slot_is_not_conflict_with_itself",
+    "test_conflict_with_other_appointment_of_same_doctor",
+    "test_same_slot_different_doctor_is_not_conflict",
+    "test_reschedule_twice"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "RVR",
+   "line": 42,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_conflict_with_other_appointment_of_same_doctor",
+    "test_rescheduled_slot_then_blocks_other"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 42,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_conflict_with_other_appointment_of_same_doctor",
+    "test_rescheduled_slot_then_blocks_other"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 42,
+   "desc": "'Doctor not available at new time' -> 'XXDoctor not available at new timeXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_conflict_with_other_appointment_of_same_doctor",
+    "test_rescheduled_slot_then_blocks_other"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 43,
+   "desc": "'date' -> 'XXdateXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_reschedule",
+    "test_reschedule_twice",
+    "test_rescheduled_slot_then_blocks_other"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 44,
+   "desc": "'time_slot' -> 'XXtime_slotXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_reschedule",
+    "test_rescheduled_slot_then_blocks_other"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 45,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_reschedule",
+    "test_reschedule_twice"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 45,
+   "desc": "'rescheduled' -> 'XXrescheduledXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_reschedule",
+    "test_reschedule_twice"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "RVR",
+   "line": 46,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_reschedule",
+    "test_reschedule_to_same_slot_is_not_conflict_with_itself",
+    "test_same_slot_different_doctor_is_not_conflict",
+    "test_reschedule_twice"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 46,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_reschedule",
+    "test_reschedule_to_same_slot_is_not_conflict_with_itself",
+    "test_same_slot_different_doctor_is_not_conflict",
+    "test_reschedule_twice"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 46,
+   "desc": "'Appointment rescheduled' -> 'XXAppointment rescheduledXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_reschedule",
+    "test_reschedule_to_same_slot_is_not_conflict_with_itself"
+   ]
+  }
+ ],
+ "mutants_generated": 28
+}

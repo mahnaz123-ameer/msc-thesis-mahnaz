@@ -1,0 +1,129 @@
+{
+ "key": "b7aeca4663b7be83608b07e3951cd14706613ea2",
+ "module": "gemini/01_university_management/test_01_university_management__library__has_exceeded_borrow_limit.py",
+ "target": "01_university_management__library__has_exceeded_borrow_limit",
+ "target_file": "research_projects/01_university_management/library.py",
+ "function": "has_exceeded_borrow_limit",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_has_exceeded_limit_true": "passed",
+  "test_has_exceeded_limit_higher": "passed",
+  "test_has_exceeded_limit_false": "passed",
+  "test_has_exceeded_limit_zero": "passed",
+  "test_has_exceeded_limit_default_max": "passed",
+  "test_has_exceeded_limit_custom_max": "passed",
+  "test_has_exceeded_limit_invalid_max_books_type": "passed",
+  "test_has_exceeded_limit_none_student": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 98,
+   "desc": "5 -> 6",
+   "status": "ok",
+   "killed_by": [
+    "test_has_exceeded_limit_default_max"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 98,
+   "desc": "5 -> 4",
+   "status": "ok",
+   "killed_by": [
+    "test_has_exceeded_limit_default_max"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 100,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_has_exceeded_limit_true",
+    "test_has_exceeded_limit_higher",
+    "test_has_exceeded_limit_false",
+    "test_has_exceeded_limit_zero",
+    "test_has_exceeded_limit_default_max",
+    "test_has_exceeded_limit_custom_max",
+    "test_has_exceeded_limit_invalid_max_books_type",
+    "test_has_exceeded_limit_none_student"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 100,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_has_exceeded_limit_true",
+    "test_has_exceeded_limit_higher",
+    "test_has_exceeded_limit_false",
+    "test_has_exceeded_limit_zero",
+    "test_has_exceeded_limit_default_max",
+    "test_has_exceeded_limit_custom_max",
+    "test_has_exceeded_limit_none_student"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 100,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_has_exceeded_limit_higher",
+    "test_has_exceeded_limit_false",
+    "test_has_exceeded_limit_zero",
+    "test_has_exceeded_limit_default_max",
+    "test_has_exceeded_limit_custom_max",
+    "test_has_exceeded_limit_none_student"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 100,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_has_exceeded_limit_true",
+    "test_has_exceeded_limit_default_max",
+    "test_has_exceeded_limit_custom_max"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 100,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_has_exceeded_limit_higher",
+    "test_has_exceeded_limit_invalid_max_books_type"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 100,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_has_exceeded_limit_true",
+    "test_has_exceeded_limit_false",
+    "test_has_exceeded_limit_zero",
+    "test_has_exceeded_limit_default_max",
+    "test_has_exceeded_limit_custom_max",
+    "test_has_exceeded_limit_invalid_max_books_type",
+    "test_has_exceeded_limit_none_student"
+   ]
+  }
+ ],
+ "mutants_generated": 8
+}

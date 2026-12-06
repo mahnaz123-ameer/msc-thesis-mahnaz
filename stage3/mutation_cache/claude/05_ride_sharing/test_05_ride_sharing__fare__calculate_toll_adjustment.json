@@ -1,0 +1,295 @@
+{
+ "key": "96be0a89245a70d0279861ecea755b0c902613e7",
+ "module": "claude/05_ride_sharing/test_05_ride_sharing__fare__calculate_toll_adjustment.py",
+ "target": "05_ride_sharing__fare__calculate_toll_adjustment",
+ "target_file": "research_projects/05_ride_sharing/fare.py",
+ "function": "calculate_toll_adjustment",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_adds_toll": "passed",
+  "test_rounding": "passed",
+  "test_zero_toll": "passed",
+  "test_zero_base": "passed",
+  "test_both_zero": "passed",
+  "test_negative_base_returns_none": "passed",
+  "test_negative_toll_returns_none": "passed",
+  "test_both_negative_returns_none": "passed",
+  "test_float_precision": "passed",
+  "test_large_values": "passed",
+  "test_none_raises": "passed",
+  "test_string_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 123,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_adds_toll",
+    "test_rounding",
+    "test_zero_toll",
+    "test_zero_base",
+    "test_both_zero",
+    "test_negative_base_returns_none",
+    "test_negative_toll_returns_none",
+    "test_both_negative_returns_none",
+    "test_float_precision",
+    "test_large_values"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 123,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_base_returns_none",
+    "test_negative_toll_returns_none"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 123,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_base",
+    "test_both_zero"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 123,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_adds_toll",
+    "test_rounding",
+    "test_zero_toll",
+    "test_negative_base_returns_none",
+    "test_float_precision",
+    "test_large_values",
+    "test_string_raises"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 123,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_adds_toll",
+    "test_rounding",
+    "test_zero_toll",
+    "test_zero_base",
+    "test_both_zero",
+    "test_negative_base_returns_none",
+    "test_float_precision",
+    "test_large_values",
+    "test_string_raises"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 123,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_base",
+    "test_both_zero",
+    "test_negative_base_returns_none"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 123,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_adds_toll",
+    "test_rounding",
+    "test_zero_toll",
+    "test_float_precision",
+    "test_large_values",
+    "test_none_raises",
+    "test_string_raises"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 123,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_base",
+    "test_both_zero",
+    "test_float_precision"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 123,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_base_returns_none"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 123,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_toll",
+    "test_both_zero"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 123,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_adds_toll",
+    "test_rounding",
+    "test_zero_base",
+    "test_negative_toll_returns_none",
+    "test_float_precision",
+    "test_large_values"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 123,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_adds_toll",
+    "test_rounding",
+    "test_zero_toll",
+    "test_zero_base",
+    "test_both_zero",
+    "test_negative_toll_returns_none",
+    "test_float_precision",
+    "test_large_values"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 123,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_toll",
+    "test_both_zero",
+    "test_negative_toll_returns_none"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 123,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_adds_toll",
+    "test_rounding",
+    "test_zero_base",
+    "test_float_precision",
+    "test_large_values",
+    "test_string_raises"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 123,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_toll",
+    "test_both_zero",
+    "test_float_precision",
+    "test_large_values"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 123,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_toll_returns_none"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "RVR",
+   "line": 125,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_adds_toll",
+    "test_rounding",
+    "test_zero_toll",
+    "test_zero_base",
+    "test_both_zero",
+    "test_float_precision",
+    "test_large_values"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "AOR",
+   "line": 125,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_adds_toll",
+    "test_rounding",
+    "test_zero_base",
+    "test_float_precision",
+    "test_large_values"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 125,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_rounding"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 125,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_rounding",
+    "test_zero_base"
+   ]
+  }
+ ],
+ "mutants_generated": 20
+}

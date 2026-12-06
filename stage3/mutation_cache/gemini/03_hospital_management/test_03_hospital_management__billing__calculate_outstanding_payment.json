@@ -1,0 +1,293 @@
+{
+ "key": "3bf696ebaa4ba02dc30bea0168682cf441dee99d",
+ "module": "gemini/03_hospital_management/test_03_hospital_management__billing__calculate_outstanding_payment.py",
+ "target": "03_hospital_management__billing__calculate_outstanding_payment",
+ "target_file": "research_projects/03_hospital_management/billing.py",
+ "function": "calculate_outstanding_payment",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_partial_advance_payment": "passed",
+  "test_full_advance_payment": "passed",
+  "test_overpayment_returns_zero": "passed",
+  "test_zero_bill_and_zero_advance": "passed",
+  "test_zero_advance_payment": "passed",
+  "test_float_rounding": "passed",
+  "test_negative_total_bill_returns_none": "passed",
+  "test_negative_advance_paid_returns_none": "passed",
+  "test_both_negative_returns_none": "passed",
+  "test_invalid_string_input_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 94,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_partial_advance_payment",
+    "test_full_advance_payment",
+    "test_overpayment_returns_zero",
+    "test_zero_bill_and_zero_advance",
+    "test_zero_advance_payment",
+    "test_float_rounding",
+    "test_negative_total_bill_returns_none",
+    "test_negative_advance_paid_returns_none",
+    "test_both_negative_returns_none"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 94,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_total_bill_returns_none",
+    "test_negative_advance_paid_returns_none"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 94,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_bill_and_zero_advance"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 94,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_partial_advance_payment",
+    "test_full_advance_payment",
+    "test_overpayment_returns_zero",
+    "test_zero_advance_payment",
+    "test_float_rounding",
+    "test_negative_total_bill_returns_none"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 94,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_partial_advance_payment",
+    "test_full_advance_payment",
+    "test_overpayment_returns_zero",
+    "test_zero_bill_and_zero_advance",
+    "test_zero_advance_payment",
+    "test_float_rounding",
+    "test_negative_total_bill_returns_none"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 94,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_bill_and_zero_advance",
+    "test_negative_total_bill_returns_none"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 94,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_partial_advance_payment",
+    "test_full_advance_payment",
+    "test_overpayment_returns_zero",
+    "test_zero_advance_payment",
+    "test_float_rounding",
+    "test_invalid_string_input_raises_type_error"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 94,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_bill_and_zero_advance"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 94,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 94,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_bill_and_zero_advance",
+    "test_zero_advance_payment"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 94,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_partial_advance_payment",
+    "test_full_advance_payment",
+    "test_overpayment_returns_zero",
+    "test_float_rounding",
+    "test_negative_advance_paid_returns_none"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 94,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_partial_advance_payment",
+    "test_full_advance_payment",
+    "test_overpayment_returns_zero",
+    "test_zero_bill_and_zero_advance",
+    "test_zero_advance_payment",
+    "test_float_rounding",
+    "test_negative_advance_paid_returns_none"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 94,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_bill_and_zero_advance",
+    "test_zero_advance_payment",
+    "test_negative_advance_paid_returns_none"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 94,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_partial_advance_payment",
+    "test_full_advance_payment",
+    "test_overpayment_returns_zero",
+    "test_float_rounding"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 94,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_bill_and_zero_advance",
+    "test_zero_advance_payment"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 94,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "RVR",
+   "line": 96,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_partial_advance_payment",
+    "test_full_advance_payment",
+    "test_overpayment_returns_zero",
+    "test_zero_bill_and_zero_advance",
+    "test_zero_advance_payment",
+    "test_float_rounding"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 96,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_full_advance_payment",
+    "test_overpayment_returns_zero",
+    "test_zero_bill_and_zero_advance"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 96,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_overpayment_returns_zero"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "AOR",
+   "line": 96,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_partial_advance_payment",
+    "test_full_advance_payment",
+    "test_overpayment_returns_zero",
+    "test_float_rounding"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 96,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_float_rounding"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 96,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_float_rounding"
+   ]
+  }
+ ],
+ "mutants_generated": 22
+}

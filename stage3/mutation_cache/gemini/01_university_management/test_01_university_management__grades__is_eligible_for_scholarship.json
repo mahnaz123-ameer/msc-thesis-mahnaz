@@ -1,0 +1,214 @@
+{
+ "key": "294f474b0212191c25ffbb62fcc7a4eb15c33bd6",
+ "module": "gemini/01_university_management/test_01_university_management__grades__is_eligible_for_scholarship.py",
+ "target": "01_university_management__grades__is_eligible_for_scholarship",
+ "target_file": "research_projects/01_university_management/grades.py",
+ "function": "is_eligible_for_scholarship",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_eligible_normal": "passed",
+  "test_eligible_exact_boundaries": "passed",
+  "test_ineligible_low_cgpa": "passed",
+  "test_ineligible_low_attendance": "passed",
+  "test_ineligible_both_low": "passed",
+  "test_edge_case_zero_values": "passed",
+  "test_edge_case_max_values": "passed",
+  "test_invalid_input_types": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 154,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_eligible_normal",
+    "test_eligible_exact_boundaries",
+    "test_ineligible_low_cgpa",
+    "test_ineligible_low_attendance",
+    "test_ineligible_both_low",
+    "test_edge_case_zero_values",
+    "test_edge_case_max_values",
+    "test_invalid_input_types"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 154,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_ineligible_low_cgpa",
+    "test_ineligible_low_attendance",
+    "test_invalid_input_types"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 154,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_eligible_normal",
+    "test_eligible_exact_boundaries",
+    "test_ineligible_low_cgpa",
+    "test_edge_case_max_values",
+    "test_invalid_input_types"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 154,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_eligible_normal",
+    "test_ineligible_low_cgpa",
+    "test_edge_case_max_values",
+    "test_invalid_input_types"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 154,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_eligible_exact_boundaries"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 154,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_eligible_normal",
+    "test_edge_case_max_values",
+    "test_invalid_input_types"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 154,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_eligible_exact_boundaries",
+    "test_ineligible_low_cgpa",
+    "test_invalid_input_types"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 154,
+   "desc": "3.75 -> 4.75",
+   "status": "ok",
+   "killed_by": [
+    "test_eligible_normal",
+    "test_eligible_exact_boundaries",
+    "test_edge_case_max_values",
+    "test_invalid_input_types"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 154,
+   "desc": "3.75 -> 2.75",
+   "status": "ok",
+   "killed_by": [
+    "test_ineligible_low_cgpa"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 154,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_eligible_normal",
+    "test_eligible_exact_boundaries",
+    "test_ineligible_low_attendance",
+    "test_edge_case_max_values"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 154,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_eligible_normal",
+    "test_ineligible_low_attendance",
+    "test_edge_case_max_values"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 154,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_eligible_exact_boundaries"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 154,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_eligible_normal",
+    "test_edge_case_max_values",
+    "test_invalid_input_types"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 154,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_eligible_exact_boundaries",
+    "test_ineligible_low_attendance",
+    "test_invalid_input_types"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 154,
+   "desc": "90 -> 91",
+   "status": "ok",
+   "killed_by": [
+    "test_eligible_exact_boundaries"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 154,
+   "desc": "90 -> 89",
+   "status": "ok",
+   "killed_by": [
+    "test_ineligible_low_attendance"
+   ]
+  }
+ ],
+ "mutants_generated": 16
+}

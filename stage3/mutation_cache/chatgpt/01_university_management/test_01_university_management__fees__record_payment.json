@@ -1,0 +1,209 @@
+{
+ "key": "8f0bca6597d14e873a046fa215ab6c201a34743e",
+ "module": "chatgpt/01_university_management/test_01_university_management__fees__record_payment.py",
+ "target": "01_university_management__fees__record_payment",
+ "target_file": "research_projects/01_university_management/fees.py",
+ "function": "record_payment",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_record_payment_01_normal_example": "passed",
+  "test_record_payment_02_empty_payments": "passed",
+  "test_record_payment_03_none_input_payments": "passed",
+  "test_record_payment_04_unmatched_key_payments": "passed",
+  "test_record_payment_05_empty_string_student_id": "passed",
+  "test_record_payment_06_missing_value_student_id": "passed",
+  "test_record_payment_07_none_input_student_id": "passed",
+  "test_record_payment_08_alternate_value_student_id": "passed",
+  "test_record_payment_09_zero_amount": "passed",
+  "test_record_payment_10_one_amount": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 56,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_record_payment_03_none_input_payments"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 56,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 56,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_record_payment_03_none_input_payments"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 56,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_record_payment_03_none_input_payments"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 56,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 56,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_record_payment_03_none_input_payments"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 56,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 56,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "RVR",
+   "line": 57,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_record_payment_09_zero_amount"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 57,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 57,
+   "desc": "'Invalid payment amount' -> 'XXInvalid payment amountXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "COI",
+   "line": 58,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_record_payment_02_empty_payments",
+    "test_record_payment_04_unmatched_key_payments",
+    "test_record_payment_05_empty_string_student_id",
+    "test_record_payment_06_missing_value_student_id",
+    "test_record_payment_07_none_input_student_id",
+    "test_record_payment_08_alternate_value_student_id"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 58,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_record_payment_02_empty_payments",
+    "test_record_payment_04_unmatched_key_payments",
+    "test_record_payment_05_empty_string_student_id",
+    "test_record_payment_06_missing_value_student_id",
+    "test_record_payment_07_none_input_student_id",
+    "test_record_payment_08_alternate_value_student_id"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "AOR",
+   "line": 60,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 60,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 60,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "RVR",
+   "line": 61,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_record_payment_01_normal_example",
+    "test_record_payment_02_empty_payments",
+    "test_record_payment_04_unmatched_key_payments",
+    "test_record_payment_05_empty_string_student_id",
+    "test_record_payment_06_missing_value_student_id",
+    "test_record_payment_07_none_input_student_id",
+    "test_record_payment_08_alternate_value_student_id",
+    "test_record_payment_10_one_amount"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 61,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 61,
+   "desc": "'Payment recorded' -> 'XXPayment recordedXX'",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 19
+}

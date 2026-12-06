@@ -1,0 +1,61 @@
+{
+ "key": "b366ce7fb6c9c7d7f0717f3da65d9ba398f4c7b1",
+ "module": "chatgpt/pydantic/test_pydantic__pydantic__internal__fields__is_valid_privateattr_name.py",
+ "target": "pydantic__pydantic._internal._fields__is_valid_privateattr_name",
+ "target_file": "research_projects/pydantic/pydantic/_internal/_fields.py",
+ "function": "is_valid_privateattr_name",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_is_valid_privateattr_name_case_1": "passed",
+  "test_is_valid_privateattr_name_case_2": "passed",
+  "test_is_valid_privateattr_name_case_3": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 800,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_is_valid_privateattr_name_case_1",
+    "test_is_valid_privateattr_name_case_2",
+    "test_is_valid_privateattr_name_case_3"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 800,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 800,
+   "desc": "'_' -> 'XX_XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m003",
+   "op": "UOD",
+   "line": 800,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 800,
+   "desc": "'__' -> 'XX__XX'",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 5
+}

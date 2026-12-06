@@ -1,0 +1,343 @@
+{
+ "key": "7080073d297d357fb11e01d20346c7cdbc66e3cb",
+ "module": "claude/requests/test_requests__requests_utils__iter_slices.py",
+ "target": "requests__requests.utils__iter_slices",
+ "target_file": "research_projects/requests/src/requests/utils.py",
+ "function": "iter_slices",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_returns_generator": "passed",
+  "test_string_even_split": "passed",
+  "test_string_uneven_split": "passed",
+  "test_bytes_split": "passed",
+  "test_slice_length_larger_than_string": "passed",
+  "test_slice_length_equal_to_string": "passed",
+  "test_slice_length_one": "passed",
+  "test_slice_length_none_returns_whole": "passed",
+  "test_slice_length_zero_returns_whole": "passed",
+  "test_negative_slice_length_returns_whole": "passed",
+  "test_empty_string": "passed",
+  "test_empty_bytes": "passed",
+  "test_concatenation_roundtrip": "passed",
+  "test_invalid_input_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 625,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_string_even_split",
+    "test_string_uneven_split",
+    "test_bytes_split",
+    "test_slice_length_larger_than_string",
+    "test_slice_length_equal_to_string",
+    "test_slice_length_one",
+    "test_slice_length_none_returns_whole",
+    "test_slice_length_zero_returns_whole",
+    "test_negative_slice_length_returns_whole",
+    "test_concatenation_roundtrip"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 625,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_string_even_split",
+    "test_string_uneven_split",
+    "test_bytes_split",
+    "test_slice_length_larger_than_string",
+    "test_slice_length_equal_to_string",
+    "test_slice_length_one",
+    "test_slice_length_none_returns_whole",
+    "test_slice_length_zero_returns_whole",
+    "test_negative_slice_length_returns_whole",
+    "test_empty_string",
+    "test_empty_bytes",
+    "test_concatenation_roundtrip"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 626,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_string_even_split",
+    "test_string_uneven_split",
+    "test_bytes_split",
+    "test_slice_length_one",
+    "test_slice_length_none_returns_whole",
+    "test_slice_length_zero_returns_whole",
+    "test_negative_slice_length_returns_whole"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "LCR",
+   "line": 626,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_slice_length_none_returns_whole",
+    "test_slice_length_zero_returns_whole",
+    "test_negative_slice_length_returns_whole"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 626,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": [
+    "test_string_even_split",
+    "test_string_uneven_split",
+    "test_bytes_split",
+    "test_slice_length_one",
+    "test_slice_length_none_returns_whole"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 626,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_slice_length_zero_returns_whole"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 626,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_string_even_split",
+    "test_string_uneven_split",
+    "test_bytes_split",
+    "test_slice_length_one",
+    "test_slice_length_zero_returns_whole",
+    "test_negative_slice_length_returns_whole"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 626,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_string_even_split",
+    "test_string_uneven_split",
+    "test_bytes_split",
+    "test_slice_length_one",
+    "test_negative_slice_length_returns_whole"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 626,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_slice_length_returns_whole"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 626,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_string_even_split",
+    "test_string_uneven_split",
+    "test_bytes_split",
+    "test_slice_length_one",
+    "test_slice_length_zero_returns_whole"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 626,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_slice_length_one"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 626,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_slice_length_zero_returns_whole"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "COI",
+   "line": 628,
+   "desc": "negate While condition",
+   "status": "ok",
+   "killed_by": [
+    "test_string_even_split",
+    "test_string_uneven_split",
+    "test_bytes_split",
+    "test_slice_length_larger_than_string",
+    "test_slice_length_equal_to_string",
+    "test_slice_length_one",
+    "test_slice_length_none_returns_whole",
+    "test_slice_length_zero_returns_whole",
+    "test_negative_slice_length_returns_whole",
+    "test_empty_string",
+    "test_empty_bytes",
+    "test_concatenation_roundtrip"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 628,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_string_even_split",
+    "test_slice_length_equal_to_string",
+    "test_slice_length_one",
+    "test_slice_length_none_returns_whole",
+    "test_slice_length_zero_returns_whole",
+    "test_negative_slice_length_returns_whole",
+    "test_empty_string",
+    "test_empty_bytes"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 628,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_string_even_split",
+    "test_string_uneven_split",
+    "test_bytes_split",
+    "test_slice_length_larger_than_string",
+    "test_slice_length_equal_to_string",
+    "test_slice_length_one",
+    "test_slice_length_none_returns_whole",
+    "test_slice_length_zero_returns_whole",
+    "test_negative_slice_length_returns_whole",
+    "test_concatenation_roundtrip"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 628,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_string_even_split",
+    "test_string_uneven_split",
+    "test_bytes_split",
+    "test_slice_length_larger_than_string",
+    "test_slice_length_equal_to_string",
+    "test_slice_length_one",
+    "test_slice_length_none_returns_whole",
+    "test_slice_length_zero_returns_whole",
+    "test_negative_slice_length_returns_whole",
+    "test_empty_string",
+    "test_empty_bytes",
+    "test_concatenation_roundtrip"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "ROR",
+   "line": 628,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_string_even_split",
+    "test_string_uneven_split",
+    "test_bytes_split",
+    "test_slice_length_larger_than_string",
+    "test_slice_length_equal_to_string",
+    "test_slice_length_one",
+    "test_slice_length_none_returns_whole",
+    "test_slice_length_zero_returns_whole",
+    "test_negative_slice_length_returns_whole",
+    "test_empty_string",
+    "test_empty_bytes",
+    "test_concatenation_roundtrip"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 628,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_string_uneven_split",
+    "test_bytes_split",
+    "test_slice_length_larger_than_string",
+    "test_concatenation_roundtrip"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "AOR",
+   "line": 629,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_string_even_split",
+    "test_string_uneven_split",
+    "test_bytes_split",
+    "test_slice_length_larger_than_string",
+    "test_slice_length_equal_to_string",
+    "test_slice_length_one",
+    "test_slice_length_none_returns_whole",
+    "test_slice_length_zero_returns_whole",
+    "test_negative_slice_length_returns_whole",
+    "test_concatenation_roundtrip"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "ASR",
+   "line": 630,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_string_even_split",
+    "test_string_uneven_split",
+    "test_bytes_split",
+    "test_slice_length_larger_than_string",
+    "test_slice_length_equal_to_string",
+    "test_slice_length_one",
+    "test_slice_length_none_returns_whole",
+    "test_slice_length_zero_returns_whole",
+    "test_negative_slice_length_returns_whole",
+    "test_concatenation_roundtrip"
+   ]
+  }
+ ],
+ "mutants_generated": 20
+}

@@ -1,0 +1,162 @@
+{
+ "key": "ff14013aea1f3ed0800d74fc57ef0eb30c0630c0",
+ "module": "claude/03_hospital_management/test_03_hospital_management__doctor__reactivate_doctor.py",
+ "target": "03_hospital_management__doctor__reactivate_doctor",
+ "target_file": "research_projects/03_hospital_management/doctor.py",
+ "function": "reactivate_doctor",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_reactivate_inactive_doctor_returns_success": "passed",
+  "test_reactivate_sets_active_true": "passed",
+  "test_reactivate_already_active_doctor": "passed",
+  "test_reactivate_twice_is_idempotent": "passed",
+  "test_reactivate_does_not_change_other_fields": "passed",
+  "test_reactivate_does_not_affect_other_doctors": "passed",
+  "test_reactivate_adds_active_key_if_missing": "passed",
+  "test_reactivate_unknown_doctor": "passed",
+  "test_reactivate_unknown_doctor_does_not_modify": "passed",
+  "test_reactivate_empty_doctors": "passed",
+  "test_reactivate_none_doctor_id": "passed",
+  "test_reactivate_unhashable_id_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 100,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_reactivate_inactive_doctor_returns_success",
+    "test_reactivate_sets_active_true",
+    "test_reactivate_already_active_doctor",
+    "test_reactivate_twice_is_idempotent",
+    "test_reactivate_adds_active_key_if_missing",
+    "test_reactivate_unknown_doctor",
+    "test_reactivate_unknown_doctor_does_not_modify",
+    "test_reactivate_empty_doctors",
+    "test_reactivate_none_doctor_id"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 100,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_reactivate_inactive_doctor_returns_success",
+    "test_reactivate_sets_active_true",
+    "test_reactivate_already_active_doctor",
+    "test_reactivate_twice_is_idempotent",
+    "test_reactivate_adds_active_key_if_missing",
+    "test_reactivate_unknown_doctor",
+    "test_reactivate_unknown_doctor_does_not_modify",
+    "test_reactivate_empty_doctors",
+    "test_reactivate_none_doctor_id"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 101,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_reactivate_unknown_doctor",
+    "test_reactivate_empty_doctors",
+    "test_reactivate_none_doctor_id"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 101,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_reactivate_unknown_doctor",
+    "test_reactivate_empty_doctors",
+    "test_reactivate_none_doctor_id"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 101,
+   "desc": "'Doctor not found' -> 'XXDoctor not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_reactivate_unknown_doctor",
+    "test_reactivate_empty_doctors",
+    "test_reactivate_none_doctor_id"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 102,
+   "desc": "'active' -> 'XXactiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_reactivate_sets_active_true",
+    "test_reactivate_twice_is_idempotent",
+    "test_reactivate_adds_active_key_if_missing"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 102,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_reactivate_sets_active_true",
+    "test_reactivate_already_active_doctor",
+    "test_reactivate_twice_is_idempotent",
+    "test_reactivate_adds_active_key_if_missing"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 103,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_reactivate_inactive_doctor_returns_success",
+    "test_reactivate_already_active_doctor",
+    "test_reactivate_twice_is_idempotent",
+    "test_reactivate_adds_active_key_if_missing"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 103,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_reactivate_inactive_doctor_returns_success",
+    "test_reactivate_already_active_doctor",
+    "test_reactivate_twice_is_idempotent",
+    "test_reactivate_adds_active_key_if_missing"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 103,
+   "desc": "'Doctor reactivated' -> 'XXDoctor reactivatedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_reactivate_inactive_doctor_returns_success",
+    "test_reactivate_already_active_doctor",
+    "test_reactivate_twice_is_idempotent",
+    "test_reactivate_adds_active_key_if_missing"
+   ]
+  }
+ ],
+ "mutants_generated": 10
+}

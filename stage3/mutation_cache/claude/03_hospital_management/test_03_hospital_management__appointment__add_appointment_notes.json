@@ -1,0 +1,159 @@
+{
+ "key": "a78917f30c7fd52133acca384611b8454c995a97",
+ "module": "claude/03_hospital_management/test_03_hospital_management__appointment__add_appointment_notes.py",
+ "target": "03_hospital_management__appointment__add_appointment_notes",
+ "target_file": "research_projects/03_hospital_management/appointment.py",
+ "function": "add_appointment_notes",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_add_notes_success": "passed",
+  "test_overwrites_existing_notes": "passed",
+  "test_missing_appointment": "passed",
+  "test_missing_appointment_does_not_change_dict": "passed",
+  "test_empty_appointments": "passed",
+  "test_other_fields_untouched": "passed",
+  "test_other_appointments_untouched": "passed",
+  "test_empty_string_notes": "passed",
+  "test_none_notes_stored": "passed",
+  "test_long_unicode_notes": "passed",
+  "test_non_string_notes_stored_as_is": "passed",
+  "test_called_twice_keeps_last": "passed",
+  "test_id_is_case_sensitive": "passed",
+  "test_returns_tuple": "passed",
+  "test_none_appointments_raises": "passed",
+  "test_unhashable_id_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 130,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_add_notes_success",
+    "test_overwrites_existing_notes",
+    "test_missing_appointment",
+    "test_missing_appointment_does_not_change_dict",
+    "test_empty_appointments",
+    "test_empty_string_notes",
+    "test_none_notes_stored",
+    "test_long_unicode_notes",
+    "test_non_string_notes_stored_as_is",
+    "test_called_twice_keeps_last",
+    "test_id_is_case_sensitive"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 130,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_add_notes_success",
+    "test_overwrites_existing_notes",
+    "test_missing_appointment",
+    "test_missing_appointment_does_not_change_dict",
+    "test_empty_appointments",
+    "test_empty_string_notes",
+    "test_none_notes_stored",
+    "test_long_unicode_notes",
+    "test_non_string_notes_stored_as_is",
+    "test_called_twice_keeps_last",
+    "test_id_is_case_sensitive"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 131,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_missing_appointment",
+    "test_empty_appointments",
+    "test_id_is_case_sensitive"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 131,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_missing_appointment",
+    "test_empty_appointments",
+    "test_id_is_case_sensitive"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 131,
+   "desc": "'Appointment not found' -> 'XXAppointment not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_missing_appointment",
+    "test_empty_appointments"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 132,
+   "desc": "'notes' -> 'XXnotesXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_add_notes_success",
+    "test_overwrites_existing_notes",
+    "test_empty_string_notes",
+    "test_none_notes_stored",
+    "test_long_unicode_notes",
+    "test_non_string_notes_stored_as_is",
+    "test_called_twice_keeps_last"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "RVR",
+   "line": 133,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_add_notes_success",
+    "test_overwrites_existing_notes",
+    "test_empty_string_notes",
+    "test_none_notes_stored",
+    "test_returns_tuple"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 133,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_add_notes_success",
+    "test_overwrites_existing_notes",
+    "test_empty_string_notes",
+    "test_none_notes_stored"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 133,
+   "desc": "'Notes added' -> 'XXNotes addedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_add_notes_success",
+    "test_empty_string_notes"
+   ]
+  }
+ ],
+ "mutants_generated": 9
+}

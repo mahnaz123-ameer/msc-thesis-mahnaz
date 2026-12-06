@@ -1,0 +1,171 @@
+{
+ "key": "cc7c094c8c76bb2f70c10f63a6707fccf091b057",
+ "module": "claude/05_ride_sharing/test_05_ride_sharing__fare__calculate_total_fare.py",
+ "target": "05_ride_sharing__fare__calculate_total_fare",
+ "target_file": "research_projects/05_ride_sharing/fare.py",
+ "function": "calculate_total_fare",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_returns_positive_number": "passed",
+  "test_rounded_to_two_decimals": "passed",
+  "test_longer_distance_costs_more": "passed",
+  "test_longer_duration_costs_more": "passed",
+  "test_surge_doubles_fare": "passed",
+  "test_default_surge_is_one": "passed",
+  "test_zero_distance_and_duration_is_at_least_base": "failed",
+  "test_low_surge_floored_at_base": "failed",
+  "test_premium_more_expensive_than_standard": "passed",
+  "test_negative_distance_returns_none": "passed",
+  "test_negative_duration_returns_none": "passed",
+  "test_invalid_ride_type": "failed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 31,
+   "desc": "1.0 -> 2.0",
+   "status": "ok",
+   "killed_by": [
+    "test_default_surge_is_one"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 31,
+   "desc": "1.0 -> 0.0",
+   "status": "ok",
+   "killed_by": [
+    "test_longer_distance_costs_more",
+    "test_longer_duration_costs_more",
+    "test_default_surge_is_one"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 36,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_positive_number",
+    "test_rounded_to_two_decimals",
+    "test_longer_distance_costs_more",
+    "test_longer_duration_costs_more",
+    "test_surge_doubles_fare",
+    "test_premium_more_expensive_than_standard",
+    "test_negative_distance_returns_none",
+    "test_negative_duration_returns_none"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "LCR",
+   "line": 36,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_distance_returns_none",
+    "test_negative_duration_returns_none"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 36,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_positive_number",
+    "test_rounded_to_two_decimals",
+    "test_longer_distance_costs_more",
+    "test_longer_duration_costs_more",
+    "test_surge_doubles_fare",
+    "test_premium_more_expensive_than_standard",
+    "test_negative_distance_returns_none"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 36,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_positive_number",
+    "test_rounded_to_two_decimals",
+    "test_longer_distance_costs_more",
+    "test_longer_duration_costs_more",
+    "test_surge_doubles_fare",
+    "test_premium_more_expensive_than_standard",
+    "test_negative_duration_returns_none"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "AOR",
+   "line": 38,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_surge_doubles_fare"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "AOR",
+   "line": 38,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_longer_duration_costs_more"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "AOR",
+   "line": 38,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_longer_distance_costs_more",
+    "test_longer_duration_costs_more",
+    "test_surge_doubles_fare"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "RVR",
+   "line": 39,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_positive_number",
+    "test_rounded_to_two_decimals",
+    "test_longer_distance_costs_more",
+    "test_longer_duration_costs_more",
+    "test_surge_doubles_fare",
+    "test_premium_more_expensive_than_standard"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 39,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 39,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 12
+}

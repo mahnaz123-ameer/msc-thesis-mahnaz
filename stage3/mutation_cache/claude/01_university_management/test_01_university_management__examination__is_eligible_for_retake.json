@@ -1,0 +1,402 @@
+{
+ "key": "5a234797cb612763854afab7a4f169bd7d0a0083",
+ "module": "claude/01_university_management/test_01_university_management__examination__is_eligible_for_retake.py",
+ "target": "01_university_management__examination__is_eligible_for_retake",
+ "target_file": "research_projects/01_university_management/examination.py",
+ "function": "is_eligible_for_retake",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_failed_with_no_retakes_is_eligible": "passed",
+  "test_failed_with_one_retake_is_eligible": "passed",
+  "test_passed_student_not_eligible": "passed",
+  "test_exact_pass_mark_not_eligible": "passed",
+  "test_just_below_pass_mark_eligible": "passed",
+  "test_max_retakes_reached": "passed",
+  "test_retakes_exceeded": "passed",
+  "test_passed_message_takes_priority_over_retakes": "passed",
+  "test_custom_max_retakes_allows_more": "passed",
+  "test_custom_max_retakes_zero": "passed",
+  "test_zero_marks_eligible": "passed",
+  "test_negative_marks_eligible": "passed",
+  "test_negative_retake_count_eligible": "passed",
+  "test_returns_tuple": "passed",
+  "test_none_marks_raises_type_error": "passed",
+  "test_string_marks_raises_type_error": "passed",
+  "test_none_retake_count_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 100,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_max_retakes_reached"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 100,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_failed_with_one_retake_is_eligible"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 102,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_failed_with_no_retakes_is_eligible",
+    "test_failed_with_one_retake_is_eligible",
+    "test_passed_student_not_eligible",
+    "test_exact_pass_mark_not_eligible",
+    "test_just_below_pass_mark_eligible",
+    "test_max_retakes_reached",
+    "test_retakes_exceeded",
+    "test_passed_message_takes_priority_over_retakes",
+    "test_custom_max_retakes_allows_more",
+    "test_custom_max_retakes_zero",
+    "test_zero_marks_eligible",
+    "test_negative_marks_eligible",
+    "test_negative_retake_count_eligible",
+    "test_none_retake_count_raises_type_error"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 102,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_failed_with_no_retakes_is_eligible",
+    "test_failed_with_one_retake_is_eligible",
+    "test_passed_student_not_eligible",
+    "test_exact_pass_mark_not_eligible",
+    "test_just_below_pass_mark_eligible",
+    "test_max_retakes_reached",
+    "test_retakes_exceeded",
+    "test_passed_message_takes_priority_over_retakes",
+    "test_custom_max_retakes_allows_more",
+    "test_custom_max_retakes_zero",
+    "test_zero_marks_eligible",
+    "test_negative_marks_eligible",
+    "test_negative_retake_count_eligible",
+    "test_none_retake_count_raises_type_error"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 102,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_failed_with_no_retakes_is_eligible",
+    "test_failed_with_one_retake_is_eligible",
+    "test_passed_student_not_eligible",
+    "test_just_below_pass_mark_eligible",
+    "test_max_retakes_reached",
+    "test_retakes_exceeded",
+    "test_passed_message_takes_priority_over_retakes",
+    "test_custom_max_retakes_allows_more",
+    "test_custom_max_retakes_zero",
+    "test_zero_marks_eligible",
+    "test_negative_marks_eligible",
+    "test_negative_retake_count_eligible",
+    "test_none_retake_count_raises_type_error"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 102,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_exact_pass_mark_not_eligible"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 102,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_passed_student_not_eligible",
+    "test_passed_message_takes_priority_over_retakes",
+    "test_none_marks_raises_type_error",
+    "test_string_marks_raises_type_error"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 102,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_failed_with_no_retakes_is_eligible",
+    "test_failed_with_one_retake_is_eligible",
+    "test_exact_pass_mark_not_eligible",
+    "test_just_below_pass_mark_eligible",
+    "test_max_retakes_reached",
+    "test_retakes_exceeded",
+    "test_custom_max_retakes_allows_more",
+    "test_custom_max_retakes_zero",
+    "test_zero_marks_eligible",
+    "test_negative_marks_eligible",
+    "test_negative_retake_count_eligible",
+    "test_none_marks_raises_type_error",
+    "test_string_marks_raises_type_error",
+    "test_none_retake_count_raises_type_error"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 102,
+   "desc": "40 -> 41",
+   "status": "ok",
+   "killed_by": [
+    "test_exact_pass_mark_not_eligible"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 102,
+   "desc": "40 -> 39",
+   "status": "ok",
+   "killed_by": [
+    "test_just_below_pass_mark_eligible"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "RVR",
+   "line": 103,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_passed_student_not_eligible",
+    "test_exact_pass_mark_not_eligible",
+    "test_passed_message_takes_priority_over_retakes"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 103,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_passed_student_not_eligible",
+    "test_exact_pass_mark_not_eligible",
+    "test_passed_message_takes_priority_over_retakes"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 103,
+   "desc": "'Student already passed' -> 'XXStudent already passedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_passed_student_not_eligible",
+    "test_exact_pass_mark_not_eligible",
+    "test_passed_message_takes_priority_over_retakes"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "COI",
+   "line": 104,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_failed_with_no_retakes_is_eligible",
+    "test_failed_with_one_retake_is_eligible",
+    "test_just_below_pass_mark_eligible",
+    "test_max_retakes_reached",
+    "test_retakes_exceeded",
+    "test_custom_max_retakes_allows_more",
+    "test_custom_max_retakes_zero",
+    "test_zero_marks_eligible",
+    "test_negative_marks_eligible",
+    "test_negative_retake_count_eligible"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 104,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_failed_with_no_retakes_is_eligible",
+    "test_failed_with_one_retake_is_eligible",
+    "test_just_below_pass_mark_eligible",
+    "test_max_retakes_reached",
+    "test_retakes_exceeded",
+    "test_custom_max_retakes_allows_more",
+    "test_custom_max_retakes_zero",
+    "test_zero_marks_eligible",
+    "test_negative_marks_eligible",
+    "test_negative_retake_count_eligible"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 104,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_failed_with_no_retakes_is_eligible",
+    "test_failed_with_one_retake_is_eligible",
+    "test_just_below_pass_mark_eligible",
+    "test_retakes_exceeded",
+    "test_custom_max_retakes_allows_more",
+    "test_zero_marks_eligible",
+    "test_negative_marks_eligible",
+    "test_negative_retake_count_eligible"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "ROR",
+   "line": 104,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_max_retakes_reached",
+    "test_custom_max_retakes_zero"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 104,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_retakes_exceeded",
+    "test_none_retake_count_raises_type_error"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 104,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_failed_with_no_retakes_is_eligible",
+    "test_failed_with_one_retake_is_eligible",
+    "test_just_below_pass_mark_eligible",
+    "test_max_retakes_reached",
+    "test_custom_max_retakes_allows_more",
+    "test_custom_max_retakes_zero",
+    "test_zero_marks_eligible",
+    "test_negative_marks_eligible",
+    "test_negative_retake_count_eligible",
+    "test_none_retake_count_raises_type_error"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "RVR",
+   "line": 105,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_max_retakes_reached",
+    "test_retakes_exceeded",
+    "test_custom_max_retakes_zero"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 105,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_max_retakes_reached",
+    "test_retakes_exceeded",
+    "test_custom_max_retakes_zero"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 105,
+   "desc": "'Maximum retakes exhausted' -> 'XXMaximum retakes exhaustedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_max_retakes_reached",
+    "test_retakes_exceeded",
+    "test_custom_max_retakes_zero"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "RVR",
+   "line": 106,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_failed_with_no_retakes_is_eligible",
+    "test_failed_with_one_retake_is_eligible",
+    "test_just_below_pass_mark_eligible",
+    "test_custom_max_retakes_allows_more",
+    "test_zero_marks_eligible",
+    "test_negative_marks_eligible",
+    "test_negative_retake_count_eligible",
+    "test_returns_tuple"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 106,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_failed_with_no_retakes_is_eligible",
+    "test_failed_with_one_retake_is_eligible",
+    "test_just_below_pass_mark_eligible",
+    "test_custom_max_retakes_allows_more",
+    "test_zero_marks_eligible",
+    "test_negative_marks_eligible",
+    "test_negative_retake_count_eligible"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 106,
+   "desc": "'Eligible for retake' -> 'XXEligible for retakeXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_failed_with_no_retakes_is_eligible",
+    "test_failed_with_one_retake_is_eligible",
+    "test_just_below_pass_mark_eligible",
+    "test_custom_max_retakes_allows_more",
+    "test_zero_marks_eligible",
+    "test_negative_marks_eligible",
+    "test_negative_retake_count_eligible"
+   ]
+  }
+ ],
+ "mutants_generated": 25
+}

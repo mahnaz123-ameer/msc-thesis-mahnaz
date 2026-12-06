@@ -1,0 +1,91 @@
+{
+ "key": "2f48bce4476cc717534dedd375b2ee941ccd10b2",
+ "module": "claude/01_university_management/test_01_university_management__courses__get_student_courses.py",
+ "target": "01_university_management__courses__get_student_courses",
+ "target_file": "research_projects/01_university_management/courses.py",
+ "function": "get_student_courses",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_student_in_multiple_courses": "passed",
+  "test_student_in_two_courses_order_preserved": "passed",
+  "test_student_in_single_course": "passed",
+  "test_student_not_enrolled_anywhere": "passed",
+  "test_inactive_courses_are_included": "passed",
+  "test_empty_courses_dict": "passed",
+  "test_course_with_empty_enrollment": "passed",
+  "test_returns_list_type": "passed",
+  "test_student_id_type_matters": "passed",
+  "test_none_student_id_not_found": "passed",
+  "test_does_not_modify_courses": "passed",
+  "test_enrolled_as_set_works": "passed",
+  "test_missing_enrolled_key_raises_keyerror": "passed",
+  "test_none_courses_raises_attribute_error": "passed",
+  "test_enrolled_none_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 66,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_student_in_multiple_courses",
+    "test_student_in_two_courses_order_preserved",
+    "test_student_in_single_course",
+    "test_student_not_enrolled_anywhere",
+    "test_inactive_courses_are_included",
+    "test_empty_courses_dict",
+    "test_course_with_empty_enrollment",
+    "test_returns_list_type",
+    "test_student_id_type_matters",
+    "test_none_student_id_not_found",
+    "test_enrolled_as_set_works",
+    "test_missing_enrolled_key_raises_keyerror",
+    "test_none_courses_raises_attribute_error",
+    "test_enrolled_none_raises_type_error"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 66,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_student_in_multiple_courses",
+    "test_student_in_two_courses_order_preserved",
+    "test_student_in_single_course",
+    "test_student_not_enrolled_anywhere",
+    "test_inactive_courses_are_included",
+    "test_course_with_empty_enrollment",
+    "test_student_id_type_matters",
+    "test_none_student_id_not_found",
+    "test_enrolled_as_set_works"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 66,
+   "desc": "'enrolled' -> 'XXenrolledXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_student_in_multiple_courses",
+    "test_student_in_two_courses_order_preserved",
+    "test_student_in_single_course",
+    "test_student_not_enrolled_anywhere",
+    "test_inactive_courses_are_included",
+    "test_course_with_empty_enrollment",
+    "test_returns_list_type",
+    "test_student_id_type_matters",
+    "test_none_student_id_not_found",
+    "test_does_not_modify_courses",
+    "test_enrolled_as_set_works",
+    "test_enrolled_none_raises_type_error"
+   ]
+  }
+ ],
+ "mutants_generated": 3
+}

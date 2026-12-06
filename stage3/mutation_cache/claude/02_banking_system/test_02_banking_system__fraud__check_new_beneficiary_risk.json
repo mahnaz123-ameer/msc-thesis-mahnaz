@@ -1,0 +1,69 @@
+{
+ "key": "f6a90b8bf061a00d24740f6f07173688ad6a0a3e",
+ "module": "claude/02_banking_system/test_02_banking_system__fraud__check_new_beneficiary_risk.py",
+ "target": "02_banking_system__fraud__check_new_beneficiary_risk",
+ "target_file": "research_projects/02_banking_system/fraud.py",
+ "function": "check_new_beneficiary_risk",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_known_beneficiary_not_risky": "passed",
+  "test_second_known_beneficiary_not_risky": "passed",
+  "test_unknown_beneficiary_is_risky": "passed",
+  "test_account_with_empty_list_is_risky": "passed",
+  "test_unknown_account_is_risky": "passed",
+  "test_empty_known_beneficiaries_is_risky": "passed",
+  "test_beneficiary_of_other_account_is_risky": "passed",
+  "test_case_sensitive_beneficiary": "passed",
+  "test_known_beneficiaries_as_set": "passed",
+  "test_does_not_modify_known": "passed",
+  "test_none_beneficiary_is_risky": "passed",
+  "test_known_beneficiaries_none_raises_attribute_error": "passed",
+  "test_known_beneficiaries_list_raises_attribute_error": "passed",
+  "test_unhashable_account_id_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 106,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_known_beneficiary_not_risky",
+    "test_second_known_beneficiary_not_risky",
+    "test_unknown_beneficiary_is_risky",
+    "test_account_with_empty_list_is_risky",
+    "test_unknown_account_is_risky",
+    "test_empty_known_beneficiaries_is_risky",
+    "test_beneficiary_of_other_account_is_risky",
+    "test_case_sensitive_beneficiary",
+    "test_known_beneficiaries_as_set",
+    "test_none_beneficiary_is_risky",
+    "test_known_beneficiaries_none_raises_attribute_error",
+    "test_known_beneficiaries_list_raises_attribute_error",
+    "test_unhashable_account_id_raises_type_error"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 106,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_known_beneficiary_not_risky",
+    "test_second_known_beneficiary_not_risky",
+    "test_unknown_beneficiary_is_risky",
+    "test_account_with_empty_list_is_risky",
+    "test_unknown_account_is_risky",
+    "test_empty_known_beneficiaries_is_risky",
+    "test_beneficiary_of_other_account_is_risky",
+    "test_case_sensitive_beneficiary",
+    "test_known_beneficiaries_as_set",
+    "test_none_beneficiary_is_risky"
+   ]
+  }
+ ],
+ "mutants_generated": 2
+}

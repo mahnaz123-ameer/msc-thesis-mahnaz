@@ -1,0 +1,305 @@
+{
+ "key": "c74ceda0588428b799c23882ba5ad9086e86197b",
+ "module": "gemini/05_ride_sharing/test_05_ride_sharing__rating__calculate_effective_rating.py",
+ "target": "05_ride_sharing__rating__calculate_effective_rating",
+ "target_file": "research_projects/05_ride_sharing/rating.py",
+ "function": "calculate_effective_rating",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_calculate_effective_rating_normal": "passed",
+  "test_calculate_effective_rating_clamped_at_one": "passed",
+  "test_calculate_effective_rating_out_of_range[0]": "passed",
+  "test_calculate_effective_rating_out_of_range[1]": "passed",
+  "test_calculate_effective_rating_out_of_range[2]": "passed",
+  "test_calculate_effective_rating_out_of_range[3]": "passed",
+  "test_calculate_effective_rating_out_of_range[4]": "passed",
+  "test_calculate_effective_rating_invalid_type_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 112,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_effective_rating_normal",
+    "test_calculate_effective_rating_clamped_at_one",
+    "test_calculate_effective_rating_out_of_range[0]",
+    "test_calculate_effective_rating_out_of_range[1]",
+    "test_calculate_effective_rating_out_of_range[2]",
+    "test_calculate_effective_rating_out_of_range[3]",
+    "test_calculate_effective_rating_out_of_range[4]"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 112,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_effective_rating_out_of_range[0]",
+    "test_calculate_effective_rating_out_of_range[1]",
+    "test_calculate_effective_rating_out_of_range[2]",
+    "test_calculate_effective_rating_out_of_range[3]",
+    "test_calculate_effective_rating_out_of_range[4]"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 112,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_effective_rating_clamped_at_one"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 112,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_effective_rating_normal",
+    "test_calculate_effective_rating_clamped_at_one",
+    "test_calculate_effective_rating_out_of_range[0]",
+    "test_calculate_effective_rating_out_of_range[1]",
+    "test_calculate_effective_rating_out_of_range[2]"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 112,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_effective_rating_normal",
+    "test_calculate_effective_rating_clamped_at_one",
+    "test_calculate_effective_rating_out_of_range[0]",
+    "test_calculate_effective_rating_out_of_range[1]",
+    "test_calculate_effective_rating_out_of_range[2]"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 112,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_effective_rating_clamped_at_one",
+    "test_calculate_effective_rating_out_of_range[0]",
+    "test_calculate_effective_rating_out_of_range[1]",
+    "test_calculate_effective_rating_out_of_range[2]"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 112,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_effective_rating_normal",
+    "test_calculate_effective_rating_clamped_at_one",
+    "test_calculate_effective_rating_invalid_type_raises"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 112,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_effective_rating_clamped_at_one"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 112,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_effective_rating_out_of_range[0]",
+    "test_calculate_effective_rating_out_of_range[1]"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 112,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_effective_rating_normal",
+    "test_calculate_effective_rating_clamped_at_one",
+    "test_calculate_effective_rating_out_of_range[3]",
+    "test_calculate_effective_rating_out_of_range[4]"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 112,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_effective_rating_normal",
+    "test_calculate_effective_rating_clamped_at_one",
+    "test_calculate_effective_rating_out_of_range[3]",
+    "test_calculate_effective_rating_out_of_range[4]"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 112,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_effective_rating_normal"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 112,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_effective_rating_normal",
+    "test_calculate_effective_rating_out_of_range[3]",
+    "test_calculate_effective_rating_out_of_range[4]"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 112,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_effective_rating_normal",
+    "test_calculate_effective_rating_clamped_at_one"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 112,
+   "desc": "5 -> 6",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_effective_rating_out_of_range[3]",
+    "test_calculate_effective_rating_out_of_range[4]"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 112,
+   "desc": "5 -> 4",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_effective_rating_normal"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "AOR",
+   "line": 114,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_effective_rating_normal"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 114,
+   "desc": "0.1 -> 1.1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_effective_rating_normal"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 114,
+   "desc": "0.1 -> -0.9",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_effective_rating_normal",
+    "test_calculate_effective_rating_clamped_at_one"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "RVR",
+   "line": 115,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_effective_rating_normal",
+    "test_calculate_effective_rating_clamped_at_one"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 115,
+   "desc": "1.0 -> 2.0",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_effective_rating_clamped_at_one"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 115,
+   "desc": "1.0 -> 0.0",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_effective_rating_clamped_at_one"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "AOR",
+   "line": 115,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_effective_rating_normal",
+    "test_calculate_effective_rating_clamped_at_one"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 115,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 115,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 25
+}

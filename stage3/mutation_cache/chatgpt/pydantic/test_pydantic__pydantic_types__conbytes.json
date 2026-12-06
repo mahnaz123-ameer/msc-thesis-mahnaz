@@ -1,0 +1,83 @@
+{
+ "key": "5f1d7a7855f0eb17b1b836ffd85c68176a552449",
+ "module": "chatgpt/pydantic/test_pydantic__pydantic_types__conbytes.py",
+ "target": "pydantic__pydantic.types__conbytes",
+ "target_file": "research_projects/pydantic/pydantic/types.py",
+ "function": "conbytes",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_conbytes_01_normal_example": "passed",
+  "test_conbytes_02_example_min_length": "passed",
+  "test_conbytes_03_default_min_length": "passed",
+  "test_conbytes_04_zero_min_length": "passed",
+  "test_conbytes_05_one_min_length": "passed",
+  "test_conbytes_06_min_length": "passed",
+  "test_conbytes_07_negative_min_length": "passed",
+  "test_conbytes_08_lower_boundary_min_length": "passed",
+  "test_conbytes_09_upper_boundary_min_length": "passed",
+  "test_conbytes_10_example_max_length": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 681,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_conbytes_01_normal_example",
+    "test_conbytes_02_example_min_length",
+    "test_conbytes_03_default_min_length",
+    "test_conbytes_04_zero_min_length",
+    "test_conbytes_05_one_min_length",
+    "test_conbytes_06_min_length",
+    "test_conbytes_07_negative_min_length",
+    "test_conbytes_08_lower_boundary_min_length",
+    "test_conbytes_09_upper_boundary_min_length",
+    "test_conbytes_10_example_max_length"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "COI",
+   "line": 683,
+   "desc": "negate IfExp condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 683,
+   "desc": "IsNot -> Is",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m003",
+   "op": "LCR",
+   "line": 684,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 684,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 684,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 6
+}

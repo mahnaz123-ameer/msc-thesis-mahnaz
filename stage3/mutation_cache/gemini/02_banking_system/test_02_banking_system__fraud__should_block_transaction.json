@@ -1,0 +1,150 @@
+{
+ "key": "155260a45635486e204ea4063205f91e158091f2",
+ "module": "gemini/02_banking_system/test_02_banking_system__fraud__should_block_transaction.py",
+ "target": "02_banking_system__fraud__should_block_transaction",
+ "target_file": "research_projects/02_banking_system/fraud.py",
+ "function": "should_block_transaction",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_normal_case_below_threshold": "passed",
+  "test_normal_case_above_threshold": "passed",
+  "test_edge_case_exactly_at_default_threshold": "passed",
+  "test_edge_case_just_below_default_threshold": "passed",
+  "test_edge_case_just_above_default_threshold": "passed",
+  "test_custom_threshold_below": "passed",
+  "test_custom_threshold_above": "passed",
+  "test_custom_threshold_exact": "passed",
+  "test_extreme_risk_scores": "passed",
+  "test_negative_risk_score": "passed",
+  "test_float_risk_score_and_threshold": "passed",
+  "test_invalid_input_types": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 43,
+   "desc": "70 -> 71",
+   "status": "ok",
+   "killed_by": [
+    "test_edge_case_exactly_at_default_threshold"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 43,
+   "desc": "70 -> 69",
+   "status": "ok",
+   "killed_by": [
+    "test_edge_case_just_below_default_threshold"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 45,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_below_threshold",
+    "test_normal_case_above_threshold",
+    "test_edge_case_exactly_at_default_threshold",
+    "test_edge_case_just_below_default_threshold",
+    "test_edge_case_just_above_default_threshold",
+    "test_custom_threshold_below",
+    "test_custom_threshold_above",
+    "test_custom_threshold_exact",
+    "test_extreme_risk_scores",
+    "test_negative_risk_score",
+    "test_float_risk_score_and_threshold",
+    "test_invalid_input_types"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 45,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_below_threshold",
+    "test_normal_case_above_threshold",
+    "test_edge_case_exactly_at_default_threshold",
+    "test_edge_case_just_below_default_threshold",
+    "test_edge_case_just_above_default_threshold",
+    "test_custom_threshold_below",
+    "test_custom_threshold_above",
+    "test_custom_threshold_exact",
+    "test_extreme_risk_scores",
+    "test_negative_risk_score",
+    "test_float_risk_score_and_threshold"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 45,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_below_threshold",
+    "test_normal_case_above_threshold",
+    "test_edge_case_just_below_default_threshold",
+    "test_edge_case_just_above_default_threshold",
+    "test_custom_threshold_below",
+    "test_custom_threshold_above",
+    "test_extreme_risk_scores",
+    "test_negative_risk_score",
+    "test_float_risk_score_and_threshold"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 45,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_edge_case_exactly_at_default_threshold",
+    "test_custom_threshold_exact",
+    "test_float_risk_score_and_threshold"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 45,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_above_threshold",
+    "test_edge_case_just_above_default_threshold",
+    "test_custom_threshold_above",
+    "test_extreme_risk_scores",
+    "test_float_risk_score_and_threshold",
+    "test_invalid_input_types"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 45,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_below_threshold",
+    "test_edge_case_exactly_at_default_threshold",
+    "test_edge_case_just_below_default_threshold",
+    "test_custom_threshold_below",
+    "test_custom_threshold_exact",
+    "test_extreme_risk_scores",
+    "test_negative_risk_score",
+    "test_float_risk_score_and_threshold",
+    "test_invalid_input_types"
+   ]
+  }
+ ],
+ "mutants_generated": 8
+}

@@ -1,0 +1,106 @@
+{
+ "key": "86aa5a04a7dd576db9b3319cb2144a0e9c70f91e",
+ "module": "gemini/02_banking_system/test_02_banking_system__transactions__calculate_total_credits.py",
+ "target": "02_banking_system__transactions__calculate_total_credits",
+ "target_file": "research_projects/02_banking_system/transactions.py",
+ "function": "calculate_total_credits",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_calculate_total_credits_normal_case": "passed",
+  "test_calculate_total_credits_no_matching_types": "passed",
+  "test_calculate_total_credits_account_not_found": "passed",
+  "test_calculate_total_credits_empty_history": "passed",
+  "test_calculate_total_credits_empty_transaction_list": "passed",
+  "test_calculate_total_credits_with_floats": "passed",
+  "test_calculate_total_credits_case_sensitivity": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 35,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_total_credits_normal_case",
+    "test_calculate_total_credits_no_matching_types",
+    "test_calculate_total_credits_account_not_found",
+    "test_calculate_total_credits_empty_history",
+    "test_calculate_total_credits_empty_transaction_list",
+    "test_calculate_total_credits_with_floats",
+    "test_calculate_total_credits_case_sensitivity"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 35,
+   "desc": "'amount' -> 'XXamountXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_total_credits_normal_case",
+    "test_calculate_total_credits_with_floats"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 35,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_total_credits_normal_case",
+    "test_calculate_total_credits_no_matching_types",
+    "test_calculate_total_credits_with_floats",
+    "test_calculate_total_credits_case_sensitivity"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 35,
+   "desc": "'type' -> 'XXtypeXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_total_credits_normal_case",
+    "test_calculate_total_credits_no_matching_types",
+    "test_calculate_total_credits_with_floats",
+    "test_calculate_total_credits_case_sensitivity"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 35,
+   "desc": "'deposit' -> 'XXdepositXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_total_credits_normal_case",
+    "test_calculate_total_credits_with_floats"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 35,
+   "desc": "'transfer_in' -> 'XXtransfer_inXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_total_credits_normal_case",
+    "test_calculate_total_credits_with_floats"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 35,
+   "desc": "'credit' -> 'XXcreditXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_total_credits_normal_case"
+   ]
+  }
+ ],
+ "mutants_generated": 7
+}

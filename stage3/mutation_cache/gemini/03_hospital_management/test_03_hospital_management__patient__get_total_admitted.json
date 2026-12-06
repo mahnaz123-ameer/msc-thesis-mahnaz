@@ -1,0 +1,69 @@
+{
+ "key": "eabe603b03599318c750f3290cfce8e7b1a229f0",
+ "module": "gemini/03_hospital_management/test_03_hospital_management__patient__get_total_admitted.py",
+ "target": "03_hospital_management__patient__get_total_admitted",
+ "target_file": "research_projects/03_hospital_management/patient.py",
+ "function": "get_total_admitted",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_get_total_admitted_mixed": "passed",
+  "test_get_total_admitted_empty": "passed",
+  "test_get_total_admitted_none": "passed",
+  "test_get_total_admitted_all": "passed",
+  "test_get_total_admitted_invalid_input": "passed",
+  "test_get_total_admitted_missing_key": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 133,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_total_admitted_mixed",
+    "test_get_total_admitted_empty",
+    "test_get_total_admitted_none",
+    "test_get_total_admitted_all",
+    "test_get_total_admitted_invalid_input",
+    "test_get_total_admitted_missing_key"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 133,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_get_total_admitted_mixed",
+    "test_get_total_admitted_all"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 133,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_get_total_admitted_mixed",
+    "test_get_total_admitted_all"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 133,
+   "desc": "'admitted' -> 'XXadmittedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_get_total_admitted_mixed",
+    "test_get_total_admitted_none",
+    "test_get_total_admitted_all"
+   ]
+  }
+ ],
+ "mutants_generated": 4
+}

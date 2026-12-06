@@ -1,0 +1,73 @@
+{
+ "key": "947bafd4747b3f68aef4fff32b5659e7135a37d5",
+ "module": "claude/04_ecommerce_system/test_04_ecommerce_system__promotions__generate_referral_code.py",
+ "target": "04_ecommerce_system__promotions__generate_referral_code",
+ "target_file": "research_projects/04_ecommerce_system/promotions.py",
+ "function": "generate_referral_code",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_short_lowercase_id": "passed",
+  "test_id_truncated_to_six_chars": "passed",
+  "test_id_exactly_six_chars": "passed",
+  "test_already_uppercase": "passed",
+  "test_integer_id": "passed",
+  "test_small_integer_id": "passed",
+  "test_empty_string_id": "passed",
+  "test_none_id_is_stringified": "passed",
+  "test_code_starts_with_ref": "passed",
+  "test_max_length_is_nine": "passed",
+  "test_deterministic": "passed",
+  "test_ids_sharing_prefix_collide": "passed",
+  "test_special_characters_preserved": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 96,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_short_lowercase_id",
+    "test_id_truncated_to_six_chars",
+    "test_id_exactly_six_chars",
+    "test_already_uppercase",
+    "test_integer_id",
+    "test_small_integer_id",
+    "test_empty_string_id",
+    "test_none_id_is_stringified",
+    "test_code_starts_with_ref",
+    "test_max_length_is_nine",
+    "test_special_characters_preserved"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 96,
+   "desc": "6 -> 7",
+   "status": "ok",
+   "killed_by": [
+    "test_id_truncated_to_six_chars",
+    "test_integer_id",
+    "test_max_length_is_nine",
+    "test_ids_sharing_prefix_collide"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 96,
+   "desc": "6 -> 5",
+   "status": "ok",
+   "killed_by": [
+    "test_id_truncated_to_six_chars",
+    "test_id_exactly_six_chars",
+    "test_integer_id",
+    "test_max_length_is_nine"
+   ]
+  }
+ ],
+ "mutants_generated": 3
+}

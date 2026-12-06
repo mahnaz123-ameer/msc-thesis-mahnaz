@@ -1,0 +1,257 @@
+{
+ "key": "5e3129964fce8924b45a1ce960e74657bcdb7a8e",
+ "module": "chatgpt/05_ride_sharing/test_05_ride_sharing__safety__calculate_distance.py",
+ "target": "05_ride_sharing__safety__calculate_distance",
+ "target_file": "research_projects/05_ride_sharing/safety.py",
+ "function": "calculate_distance",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_calculate_distance_01_normal_example": "passed",
+  "test_calculate_distance_02_empty_point1": "passed",
+  "test_calculate_distance_03_none_input_point1": "passed",
+  "test_calculate_distance_04_single_element_point1": "passed",
+  "test_calculate_distance_05_duplicate_elements_point1": "passed",
+  "test_calculate_distance_06_empty_point2": "passed",
+  "test_calculate_distance_07_none_input_point2": "passed",
+  "test_calculate_distance_08_single_element_point2": "passed",
+  "test_calculate_distance_09_duplicate_elements_point2": "passed",
+  "test_calculate_distance_10_combined_boundary_inputs": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 43,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_distance_01_normal_example",
+    "test_calculate_distance_02_empty_point1",
+    "test_calculate_distance_03_none_input_point1",
+    "test_calculate_distance_04_single_element_point1",
+    "test_calculate_distance_05_duplicate_elements_point1",
+    "test_calculate_distance_06_empty_point2",
+    "test_calculate_distance_07_none_input_point2",
+    "test_calculate_distance_08_single_element_point2",
+    "test_calculate_distance_09_duplicate_elements_point2",
+    "test_calculate_distance_10_combined_boundary_inputs"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 43,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_distance_02_empty_point1",
+    "test_calculate_distance_03_none_input_point1",
+    "test_calculate_distance_06_empty_point2",
+    "test_calculate_distance_07_none_input_point2"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "UOD",
+   "line": 43,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_distance_01_normal_example",
+    "test_calculate_distance_02_empty_point1",
+    "test_calculate_distance_03_none_input_point1",
+    "test_calculate_distance_04_single_element_point1",
+    "test_calculate_distance_05_duplicate_elements_point1",
+    "test_calculate_distance_08_single_element_point2",
+    "test_calculate_distance_09_duplicate_elements_point2"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "UOD",
+   "line": 43,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_distance_01_normal_example",
+    "test_calculate_distance_04_single_element_point1",
+    "test_calculate_distance_05_duplicate_elements_point1",
+    "test_calculate_distance_06_empty_point2",
+    "test_calculate_distance_07_none_input_point2",
+    "test_calculate_distance_08_single_element_point2",
+    "test_calculate_distance_09_duplicate_elements_point2"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 47,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_distance_01_normal_example",
+    "test_calculate_distance_05_duplicate_elements_point1",
+    "test_calculate_distance_09_duplicate_elements_point2"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "AOR",
+   "line": 47,
+   "desc": "Pow -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_distance_05_duplicate_elements_point1",
+    "test_calculate_distance_09_duplicate_elements_point2"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "AOR",
+   "line": 47,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_distance_05_duplicate_elements_point1",
+    "test_calculate_distance_09_duplicate_elements_point2"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "AOR",
+   "line": 47,
+   "desc": "Pow -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_distance_05_duplicate_elements_point1",
+    "test_calculate_distance_09_duplicate_elements_point2"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "AOR",
+   "line": 47,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_distance_01_normal_example",
+    "test_calculate_distance_05_duplicate_elements_point1",
+    "test_calculate_distance_09_duplicate_elements_point2"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 47,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_distance_05_duplicate_elements_point1",
+    "test_calculate_distance_09_duplicate_elements_point2"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 47,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_distance_05_duplicate_elements_point1",
+    "test_calculate_distance_09_duplicate_elements_point2"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "AOR",
+   "line": 47,
+   "desc": "Pow -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_distance_05_duplicate_elements_point1",
+    "test_calculate_distance_09_duplicate_elements_point2"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "AOR",
+   "line": 47,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_distance_01_normal_example",
+    "test_calculate_distance_05_duplicate_elements_point1",
+    "test_calculate_distance_09_duplicate_elements_point2"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 47,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_distance_05_duplicate_elements_point1",
+    "test_calculate_distance_09_duplicate_elements_point2"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 47,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_distance_05_duplicate_elements_point1",
+    "test_calculate_distance_09_duplicate_elements_point2"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 47,
+   "desc": "0.5 -> 1.5",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_distance_05_duplicate_elements_point1",
+    "test_calculate_distance_09_duplicate_elements_point2"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 47,
+   "desc": "0.5 -> -0.5",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_distance_01_normal_example",
+    "test_calculate_distance_05_duplicate_elements_point1",
+    "test_calculate_distance_09_duplicate_elements_point2"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 47,
+   "desc": "4 -> 5",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_distance_05_duplicate_elements_point1",
+    "test_calculate_distance_09_duplicate_elements_point2"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 47,
+   "desc": "4 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_distance_05_duplicate_elements_point1",
+    "test_calculate_distance_09_duplicate_elements_point2"
+   ]
+  }
+ ],
+ "mutants_generated": 19
+}

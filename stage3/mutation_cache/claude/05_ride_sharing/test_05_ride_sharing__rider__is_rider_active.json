@@ -1,0 +1,104 @@
+{
+ "key": "7f5cf1fe3956b93a7681d28add2e8703f79de150",
+ "module": "claude/05_ride_sharing/test_05_ride_sharing__rider__is_rider_active.py",
+ "target": "05_ride_sharing__rider__is_rider_active",
+ "target_file": "research_projects/05_ride_sharing/rider.py",
+ "function": "is_rider_active",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_active_rider_returns_true": "passed",
+  "test_inactive_rider_returns_false": "passed",
+  "test_unknown_rider_returns_false": "passed",
+  "test_empty_riders_returns_false": "passed",
+  "test_none_id_returns_false": "passed",
+  "test_returns_stored_value_unchanged": "passed",
+  "test_does_not_modify_riders": "passed",
+  "test_missing_active_key_raises_key_error": "passed",
+  "test_none_riders_raises_type_error": "passed",
+  "test_unhashable_id_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 132,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_active_rider_returns_true",
+    "test_unknown_rider_returns_false",
+    "test_empty_riders_returns_false",
+    "test_none_id_returns_false",
+    "test_returns_stored_value_unchanged",
+    "test_missing_active_key_raises_key_error"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 132,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_active_rider_returns_true",
+    "test_unknown_rider_returns_false",
+    "test_empty_riders_returns_false",
+    "test_none_id_returns_false",
+    "test_returns_stored_value_unchanged",
+    "test_missing_active_key_raises_key_error"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 133,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_rider_returns_false",
+    "test_empty_riders_returns_false",
+    "test_none_id_returns_false"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 133,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_rider_returns_false",
+    "test_empty_riders_returns_false",
+    "test_none_id_returns_false"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 134,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_active_rider_returns_true",
+    "test_inactive_rider_returns_false",
+    "test_returns_stored_value_unchanged",
+    "test_missing_active_key_raises_key_error"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 134,
+   "desc": "'active' -> 'XXactiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_active_rider_returns_true",
+    "test_inactive_rider_returns_false",
+    "test_returns_stored_value_unchanged",
+    "test_does_not_modify_riders"
+   ]
+  }
+ ],
+ "mutants_generated": 6
+}

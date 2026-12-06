@@ -1,0 +1,75 @@
+{
+ "key": "b56e65e4ab95b1ee946ea563742f1de3ebc83309",
+ "module": "chatgpt/pydantic/test_pydantic__pydantic_types__conint.py",
+ "target": "pydantic__pydantic.types__conint",
+ "target_file": "research_projects/pydantic/pydantic/types.py",
+ "function": "conint",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_conint_01_normal_example": "passed",
+  "test_conint_02_default_strict": "passed",
+  "test_conint_03_no_strict": "passed",
+  "test_conint_04_example_gt": "passed",
+  "test_conint_05_default_gt": "passed",
+  "test_conint_06_zero_gt": "passed",
+  "test_conint_07_gt": "passed",
+  "test_conint_08_gt": "passed",
+  "test_conint_09_negative_gt": "passed",
+  "test_conint_10_lower_boundary_gt": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 232,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_conint_01_normal_example",
+    "test_conint_02_default_strict",
+    "test_conint_03_no_strict",
+    "test_conint_04_example_gt",
+    "test_conint_05_default_gt",
+    "test_conint_06_zero_gt",
+    "test_conint_07_gt",
+    "test_conint_08_gt",
+    "test_conint_09_negative_gt",
+    "test_conint_10_lower_boundary_gt"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "COI",
+   "line": 234,
+   "desc": "negate IfExp condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 234,
+   "desc": "IsNot -> Is",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m003",
+   "op": "COI",
+   "line": 236,
+   "desc": "negate IfExp condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 236,
+   "desc": "IsNot -> Is",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 5
+}

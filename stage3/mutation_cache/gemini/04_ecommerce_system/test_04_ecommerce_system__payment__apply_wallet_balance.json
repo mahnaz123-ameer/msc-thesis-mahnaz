@@ -1,0 +1,147 @@
+{
+ "key": "064f400f58fc41e10cd6e4ae948ba3fcd5c046a9",
+ "module": "gemini/04_ecommerce_system/test_04_ecommerce_system__payment__apply_wallet_balance.py",
+ "target": "04_ecommerce_system__payment__apply_wallet_balance",
+ "target_file": "research_projects/04_ecommerce_system/payment.py",
+ "function": "apply_wallet_balance",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_user_not_in_wallets": "passed",
+  "test_wallet_balance_greater_than_amount": "passed",
+  "test_wallet_balance_less_than_amount": "passed",
+  "test_wallet_balance_equal_to_amount": "passed",
+  "test_floating_point_precision": "failed",
+  "test_zero_amount": "passed",
+  "test_zero_wallet_balance": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 144,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_user_not_in_wallets",
+    "test_wallet_balance_greater_than_amount",
+    "test_wallet_balance_less_than_amount",
+    "test_wallet_balance_equal_to_amount"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 144,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_user_not_in_wallets",
+    "test_wallet_balance_greater_than_amount",
+    "test_wallet_balance_less_than_amount",
+    "test_wallet_balance_equal_to_amount"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 145,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_user_not_in_wallets"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 145,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_user_not_in_wallets"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 145,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_user_not_in_wallets"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ASR",
+   "line": 148,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_wallet_balance_greater_than_amount",
+    "test_wallet_balance_less_than_amount",
+    "test_wallet_balance_equal_to_amount"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "AOR",
+   "line": 149,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_wallet_balance_greater_than_amount",
+    "test_wallet_balance_less_than_amount",
+    "test_wallet_balance_equal_to_amount"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 149,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 149,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "RVR",
+   "line": 150,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_wallet_balance_greater_than_amount",
+    "test_wallet_balance_less_than_amount",
+    "test_wallet_balance_equal_to_amount",
+    "test_zero_amount",
+    "test_zero_wallet_balance"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 150,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 150,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 12
+}

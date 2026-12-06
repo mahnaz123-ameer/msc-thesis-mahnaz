@@ -1,0 +1,295 @@
+{
+ "key": "ef5ee98be3f74ee276f65cb443eba59621c9f442",
+ "module": "claude/01_university_management/test_01_university_management__library__add_copies.py",
+ "target": "01_university_management__library__add_copies",
+ "target_file": "research_projects/01_university_management/library.py",
+ "function": "add_copies",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_add_copies_success": "passed",
+  "test_add_single_copy": "passed",
+  "test_book_not_found": "passed",
+  "test_zero_copies_rejected": "passed",
+  "test_negative_copies_rejected": "passed",
+  "test_not_found_checked_before_amount": "passed",
+  "test_repeated_additions_accumulate": "passed",
+  "test_borrowed_unchanged": "passed",
+  "test_empty_catalog": "passed",
+  "test_large_number": "passed",
+  "test_string_amount_raises_type_error": "passed",
+  "test_none_amount_raises_type_error": "passed",
+  "test_missing_copies_key_raises_keyerror": "passed",
+  "test_none_catalog_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 140,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_add_copies_success",
+    "test_add_single_copy",
+    "test_book_not_found",
+    "test_zero_copies_rejected",
+    "test_negative_copies_rejected",
+    "test_not_found_checked_before_amount",
+    "test_repeated_additions_accumulate",
+    "test_empty_catalog",
+    "test_large_number",
+    "test_string_amount_raises_type_error",
+    "test_none_amount_raises_type_error",
+    "test_missing_copies_key_raises_keyerror"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 140,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_add_copies_success",
+    "test_add_single_copy",
+    "test_book_not_found",
+    "test_zero_copies_rejected",
+    "test_negative_copies_rejected",
+    "test_not_found_checked_before_amount",
+    "test_repeated_additions_accumulate",
+    "test_empty_catalog",
+    "test_large_number",
+    "test_string_amount_raises_type_error",
+    "test_none_amount_raises_type_error",
+    "test_missing_copies_key_raises_keyerror"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 141,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_book_not_found",
+    "test_not_found_checked_before_amount",
+    "test_empty_catalog"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 141,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_book_not_found",
+    "test_not_found_checked_before_amount",
+    "test_empty_catalog"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 141,
+   "desc": "'Book not found' -> 'XXBook not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_book_not_found",
+    "test_not_found_checked_before_amount",
+    "test_empty_catalog"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 142,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_add_copies_success",
+    "test_add_single_copy",
+    "test_zero_copies_rejected",
+    "test_negative_copies_rejected",
+    "test_repeated_additions_accumulate",
+    "test_large_number",
+    "test_missing_copies_key_raises_keyerror"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 142,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_copies_rejected"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 142,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_add_copies_success",
+    "test_add_single_copy",
+    "test_zero_copies_rejected",
+    "test_negative_copies_rejected",
+    "test_repeated_additions_accumulate",
+    "test_large_number",
+    "test_missing_copies_key_raises_keyerror"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 142,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_add_copies_success",
+    "test_add_single_copy",
+    "test_negative_copies_rejected",
+    "test_repeated_additions_accumulate",
+    "test_large_number",
+    "test_missing_copies_key_raises_keyerror"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 142,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_copies_rejected"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 142,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_add_copies_success",
+    "test_add_single_copy",
+    "test_zero_copies_rejected",
+    "test_repeated_additions_accumulate",
+    "test_large_number",
+    "test_string_amount_raises_type_error",
+    "test_none_amount_raises_type_error",
+    "test_missing_copies_key_raises_keyerror"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 142,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_add_single_copy",
+    "test_missing_copies_key_raises_keyerror"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 142,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_copies_rejected"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "RVR",
+   "line": 143,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_copies_rejected",
+    "test_negative_copies_rejected"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 143,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_copies_rejected",
+    "test_negative_copies_rejected"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 143,
+   "desc": "'Must add at least 1 copy' -> 'XXMust add at least 1 copyXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_copies_rejected",
+    "test_negative_copies_rejected"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "ASR",
+   "line": 144,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_add_copies_success",
+    "test_add_single_copy",
+    "test_repeated_additions_accumulate",
+    "test_large_number"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 144,
+   "desc": "'copies' -> 'XXcopiesXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_add_copies_success",
+    "test_add_single_copy",
+    "test_repeated_additions_accumulate",
+    "test_borrowed_unchanged",
+    "test_large_number"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "RVR",
+   "line": 145,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_add_copies_success",
+    "test_add_single_copy",
+    "test_large_number"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 145,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_add_copies_success",
+    "test_add_single_copy",
+    "test_large_number"
+   ]
+  }
+ ],
+ "mutants_generated": 20
+}

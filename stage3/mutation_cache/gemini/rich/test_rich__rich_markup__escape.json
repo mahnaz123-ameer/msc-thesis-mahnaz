@@ -1,0 +1,144 @@
+{
+ "key": "4b787b0e198228a3025d2fa2323d9abf5cb1e061",
+ "module": "gemini/rich/test_rich__rich_markup__escape.py",
+ "target": "rich__rich.markup__escape",
+ "target_file": "research_projects/rich/rich/markup.py",
+ "function": "escape",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_escape_plain_text": "passed",
+  "test_escape_tags": "passed",
+  "test_escape_with_preceding_backslashes": "passed",
+  "test_escape_trailing_backslash": "passed",
+  "test_escape_non_tag_brackets": "passed",
+  "test_escape_invalid_type": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 50,
+   "desc": "'(\\\\\\\\*)(\\\\[[a-z#/@][^[]*?])' -> 'XX(\\\\\\\\*)(\\\\[[a-z#/@][^[]*?])XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_escape_tags",
+    "test_escape_with_preceding_backslashes"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "RVR",
+   "line": 64,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_escape_tags",
+    "test_escape_with_preceding_backslashes"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 67,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_escape_plain_text",
+    "test_escape_tags",
+    "test_escape_with_preceding_backslashes",
+    "test_escape_trailing_backslash",
+    "test_escape_non_tag_brackets"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "LCR",
+   "line": 67,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_escape_plain_text",
+    "test_escape_tags",
+    "test_escape_with_preceding_backslashes",
+    "test_escape_trailing_backslash",
+    "test_escape_non_tag_brackets"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 67,
+   "desc": "'\\\\' -> 'XX\\\\XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_escape_trailing_backslash"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "UOD",
+   "line": 67,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_escape_trailing_backslash"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 67,
+   "desc": "'\\\\\\\\' -> 'XX\\\\\\\\XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_escape_trailing_backslash"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 68,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_escape_trailing_backslash"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "AOR",
+   "line": 68,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_escape_trailing_backslash"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 68,
+   "desc": "'\\\\' -> 'XX\\\\XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_escape_trailing_backslash"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "RVR",
+   "line": 70,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_escape_plain_text",
+    "test_escape_tags",
+    "test_escape_with_preceding_backslashes",
+    "test_escape_trailing_backslash",
+    "test_escape_non_tag_brackets"
+   ]
+  }
+ ],
+ "mutants_generated": 11
+}

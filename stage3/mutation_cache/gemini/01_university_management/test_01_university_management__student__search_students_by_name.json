@@ -1,0 +1,63 @@
+{
+ "key": "f97c145f97a3c23c7e525953f0bfa10f985d164b",
+ "module": "gemini/01_university_management/test_01_university_management__student__search_students_by_name.py",
+ "target": "01_university_management__student__search_students_by_name",
+ "target_file": "research_projects/01_university_management/student.py",
+ "function": "search_students_by_name",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_search_exact_match": "passed",
+  "test_search_partial_match": "passed",
+  "test_search_case_insensitivity": "passed",
+  "test_search_empty_keyword": "passed",
+  "test_search_no_match": "passed",
+  "test_search_empty_students_dict": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 87,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_search_exact_match",
+    "test_search_partial_match",
+    "test_search_case_insensitivity",
+    "test_search_empty_keyword",
+    "test_search_no_match",
+    "test_search_empty_students_dict"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 88,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_search_exact_match",
+    "test_search_partial_match",
+    "test_search_case_insensitivity",
+    "test_search_empty_keyword",
+    "test_search_no_match"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 88,
+   "desc": "'name' -> 'XXnameXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_search_exact_match",
+    "test_search_partial_match",
+    "test_search_case_insensitivity",
+    "test_search_empty_keyword",
+    "test_search_no_match"
+   ]
+  }
+ ],
+ "mutants_generated": 3
+}

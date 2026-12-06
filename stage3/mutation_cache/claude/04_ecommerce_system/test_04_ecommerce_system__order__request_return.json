@@ -1,0 +1,339 @@
+{
+ "key": "58cd148dcdec4fa16d628471ef0c4a681cf7395b",
+ "module": "claude/04_ecommerce_system/test_04_ecommerce_system__order__request_return.py",
+ "target": "04_ecommerce_system__order__request_return",
+ "target_file": "research_projects/04_ecommerce_system/order.py",
+ "function": "request_return",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_return_delivered_order": "passed",
+  "test_order_not_found": "passed",
+  "test_non_delivered_cannot_be_returned[0]": "passed",
+  "test_non_delivered_cannot_be_returned[1]": "passed",
+  "test_non_delivered_cannot_be_returned[2]": "passed",
+  "test_non_delivered_cannot_be_returned[3]": "passed",
+  "test_non_delivered_cannot_be_returned[4]": "passed",
+  "test_non_delivered_cannot_be_returned[5]": "passed",
+  "test_second_return_request_fails": "passed",
+  "test_empty_reason_accepted": "passed",
+  "test_none_reason_stored": "passed",
+  "test_missing_status_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 51,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_return_delivered_order",
+    "test_order_not_found",
+    "test_non_delivered_cannot_be_returned[0]",
+    "test_non_delivered_cannot_be_returned[1]",
+    "test_non_delivered_cannot_be_returned[2]",
+    "test_non_delivered_cannot_be_returned[3]",
+    "test_non_delivered_cannot_be_returned[4]",
+    "test_non_delivered_cannot_be_returned[5]",
+    "test_second_return_request_fails",
+    "test_empty_reason_accepted",
+    "test_none_reason_stored",
+    "test_missing_status_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 51,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_return_delivered_order",
+    "test_order_not_found",
+    "test_non_delivered_cannot_be_returned[0]",
+    "test_non_delivered_cannot_be_returned[1]",
+    "test_non_delivered_cannot_be_returned[2]",
+    "test_non_delivered_cannot_be_returned[3]",
+    "test_non_delivered_cannot_be_returned[4]",
+    "test_non_delivered_cannot_be_returned[5]",
+    "test_second_return_request_fails",
+    "test_empty_reason_accepted",
+    "test_none_reason_stored",
+    "test_missing_status_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 52,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_order_not_found"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 52,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_order_not_found"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 52,
+   "desc": "'Order not found' -> 'XXOrder not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_order_not_found"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 53,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_return_delivered_order",
+    "test_non_delivered_cannot_be_returned[0]",
+    "test_non_delivered_cannot_be_returned[1]",
+    "test_non_delivered_cannot_be_returned[2]",
+    "test_non_delivered_cannot_be_returned[3]",
+    "test_non_delivered_cannot_be_returned[4]",
+    "test_non_delivered_cannot_be_returned[5]",
+    "test_second_return_request_fails",
+    "test_empty_reason_accepted",
+    "test_none_reason_stored"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 53,
+   "desc": "NotEq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_non_delivered_cannot_be_returned[0]",
+    "test_non_delivered_cannot_be_returned[2]",
+    "test_non_delivered_cannot_be_returned[3]",
+    "test_non_delivered_cannot_be_returned[5]",
+    "test_second_return_request_fails"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 53,
+   "desc": "NotEq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_return_delivered_order",
+    "test_non_delivered_cannot_be_returned[0]",
+    "test_non_delivered_cannot_be_returned[2]",
+    "test_non_delivered_cannot_be_returned[3]",
+    "test_non_delivered_cannot_be_returned[5]",
+    "test_second_return_request_fails",
+    "test_empty_reason_accepted",
+    "test_none_reason_stored"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 53,
+   "desc": "NotEq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_non_delivered_cannot_be_returned[1]",
+    "test_non_delivered_cannot_be_returned[4]"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 53,
+   "desc": "NotEq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_return_delivered_order",
+    "test_non_delivered_cannot_be_returned[1]",
+    "test_non_delivered_cannot_be_returned[4]",
+    "test_second_return_request_fails",
+    "test_empty_reason_accepted",
+    "test_none_reason_stored"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 53,
+   "desc": "NotEq -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_return_delivered_order",
+    "test_non_delivered_cannot_be_returned[0]",
+    "test_non_delivered_cannot_be_returned[1]",
+    "test_non_delivered_cannot_be_returned[2]",
+    "test_non_delivered_cannot_be_returned[3]",
+    "test_non_delivered_cannot_be_returned[4]",
+    "test_non_delivered_cannot_be_returned[5]",
+    "test_second_return_request_fails",
+    "test_empty_reason_accepted",
+    "test_none_reason_stored"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 53,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_return_delivered_order",
+    "test_non_delivered_cannot_be_returned[0]",
+    "test_non_delivered_cannot_be_returned[1]",
+    "test_non_delivered_cannot_be_returned[2]",
+    "test_non_delivered_cannot_be_returned[3]",
+    "test_non_delivered_cannot_be_returned[4]",
+    "test_non_delivered_cannot_be_returned[5]",
+    "test_second_return_request_fails",
+    "test_empty_reason_accepted",
+    "test_none_reason_stored"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 53,
+   "desc": "'delivered' -> 'XXdeliveredXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_return_delivered_order",
+    "test_second_return_request_fails",
+    "test_empty_reason_accepted",
+    "test_none_reason_stored"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "RVR",
+   "line": 54,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_non_delivered_cannot_be_returned[0]",
+    "test_non_delivered_cannot_be_returned[1]",
+    "test_non_delivered_cannot_be_returned[2]",
+    "test_non_delivered_cannot_be_returned[3]",
+    "test_non_delivered_cannot_be_returned[4]",
+    "test_non_delivered_cannot_be_returned[5]",
+    "test_second_return_request_fails"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 54,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_non_delivered_cannot_be_returned[0]",
+    "test_non_delivered_cannot_be_returned[1]",
+    "test_non_delivered_cannot_be_returned[2]",
+    "test_non_delivered_cannot_be_returned[3]",
+    "test_non_delivered_cannot_be_returned[4]",
+    "test_non_delivered_cannot_be_returned[5]",
+    "test_second_return_request_fails"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 54,
+   "desc": "'Can only return delivered orders' -> 'XXCan only return delivered ordersXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_non_delivered_cannot_be_returned[0]",
+    "test_non_delivered_cannot_be_returned[1]",
+    "test_non_delivered_cannot_be_returned[2]",
+    "test_non_delivered_cannot_be_returned[3]",
+    "test_non_delivered_cannot_be_returned[4]",
+    "test_non_delivered_cannot_be_returned[5]",
+    "test_second_return_request_fails"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 55,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_return_delivered_order",
+    "test_second_return_request_fails"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 55,
+   "desc": "'return_requested' -> 'XXreturn_requestedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_return_delivered_order"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 56,
+   "desc": "'return_reason' -> 'XXreturn_reasonXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_return_delivered_order",
+    "test_second_return_request_fails",
+    "test_empty_reason_accepted",
+    "test_none_reason_stored"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "RVR",
+   "line": 57,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_return_delivered_order",
+    "test_empty_reason_accepted"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 57,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_return_delivered_order",
+    "test_empty_reason_accepted"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 57,
+   "desc": "'Return requested' -> 'XXReturn requestedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_return_delivered_order"
+   ]
+  }
+ ],
+ "mutants_generated": 22
+}

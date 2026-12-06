@@ -1,0 +1,378 @@
+{
+ "key": "7837e5c3218c4a42d25405d49858c5463aa82759",
+ "module": "claude/black/test_black__black_handle_ipynb_magics__unmask_cell.py",
+ "target": "black__black.handle_ipynb_magics__unmask_cell",
+ "target_file": "research_projects/black/src/black/handle_ipynb_magics.py",
+ "function": "unmask_cell",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_no_replacements_returns_source_unchanged": "passed",
+  "test_no_replacements_empty_source": "passed",
+  "test_no_replacements_returns_same_object": "passed",
+  "test_no_replacements_with_invalid_python_is_fine": "passed",
+  "test_no_replacements_does_not_call_mask_cell": "passed",
+  "test_missing_mask_raises_nothing_changed": "passed",
+  "test_duplicate_mask_raises_nothing_changed": "passed",
+  "test_mask_in_empty_source_raises_nothing_changed": "passed",
+  "test_second_replacement_missing_raises_nothing_changed": "passed",
+  "test_mask_reintroduced_by_earlier_replacement_raises": "passed",
+  "test_empty_mask_counts_many_occurrences": "passed",
+  "test_unmasked_plain_python_mismatch_raises_nothing_changed": "passed",
+  "test_nothing_changed_is_exception_subclass": "passed",
+  "test_cell_magic_is_restored": "passed",
+  "test_line_magic_is_restored": "passed",
+  "test_multiple_replacements_restored_in_order": "passed",
+  "test_mask_cell_called_with_unmasked_source": "passed",
+  "test_mask_cell_called_once": "passed",
+  "test_only_src_values_compared_not_masks": "passed",
+  "test_mask_replaced_inside_line": "passed",
+  "test_replacement_with_empty_src": "passed",
+  "test_replacements_list_not_modified": "passed",
+  "test_syntax_error_from_mask_cell_raises_nothing_changed": "passed",
+  "test_syntax_error_cause_is_suppressed": "passed",
+  "test_other_errors_from_mask_cell_propagate": "passed",
+  "test_magic_no_longer_recognised_raises_nothing_changed": "passed",
+  "test_different_magic_found_raises_nothing_changed": "passed",
+  "test_extra_magic_found_raises_nothing_changed": "passed",
+  "test_magics_in_different_order_raise_nothing_changed": "passed",
+  "test_count_check_happens_before_mask_cell": "passed",
+  "test_none_src_with_replacements_raises": "passed",
+  "test_replacement_without_mask_attribute_raises": "passed",
+  "test_none_replacements_raises_type_error": "passed",
+  "test_non_string_mask_raises_type_error": "passed",
+  "test_missing_arguments_raise_type_error": "passed",
+  "test_replacement_is_frozen": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 327,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_duplicate_mask_raises_nothing_changed",
+    "test_empty_mask_counts_many_occurrences",
+    "test_cell_magic_is_restored",
+    "test_line_magic_is_restored",
+    "test_multiple_replacements_restored_in_order",
+    "test_mask_cell_called_with_unmasked_source",
+    "test_mask_cell_called_once",
+    "test_only_src_values_compared_not_masks",
+    "test_mask_replaced_inside_line",
+    "test_replacement_with_empty_src",
+    "test_replacements_list_not_modified",
+    "test_syntax_error_cause_is_suppressed",
+    "test_other_errors_from_mask_cell_propagate",
+    "test_count_check_happens_before_mask_cell"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 327,
+   "desc": "NotEq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_duplicate_mask_raises_nothing_changed",
+    "test_mask_reintroduced_by_earlier_replacement_raises",
+    "test_empty_mask_counts_many_occurrences"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 327,
+   "desc": "NotEq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_duplicate_mask_raises_nothing_changed",
+    "test_empty_mask_counts_many_occurrences",
+    "test_cell_magic_is_restored",
+    "test_line_magic_is_restored",
+    "test_multiple_replacements_restored_in_order",
+    "test_mask_cell_called_with_unmasked_source",
+    "test_mask_cell_called_once",
+    "test_only_src_values_compared_not_masks",
+    "test_mask_replaced_inside_line",
+    "test_replacement_with_empty_src",
+    "test_replacements_list_not_modified",
+    "test_syntax_error_cause_is_suppressed",
+    "test_other_errors_from_mask_cell_propagate"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 327,
+   "desc": "NotEq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_second_replacement_missing_raises_nothing_changed",
+    "test_count_check_happens_before_mask_cell"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 327,
+   "desc": "NotEq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_cell_magic_is_restored",
+    "test_line_magic_is_restored",
+    "test_multiple_replacements_restored_in_order",
+    "test_mask_cell_called_with_unmasked_source",
+    "test_mask_cell_called_once",
+    "test_only_src_values_compared_not_masks",
+    "test_mask_replaced_inside_line",
+    "test_replacement_with_empty_src",
+    "test_replacements_list_not_modified",
+    "test_syntax_error_cause_is_suppressed",
+    "test_other_errors_from_mask_cell_propagate",
+    "test_count_check_happens_before_mask_cell"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 327,
+   "desc": "NotEq -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_duplicate_mask_raises_nothing_changed",
+    "test_empty_mask_counts_many_occurrences",
+    "test_cell_magic_is_restored",
+    "test_line_magic_is_restored",
+    "test_multiple_replacements_restored_in_order",
+    "test_mask_cell_called_with_unmasked_source",
+    "test_mask_cell_called_once",
+    "test_only_src_values_compared_not_masks",
+    "test_mask_replaced_inside_line",
+    "test_replacement_with_empty_src",
+    "test_replacements_list_not_modified",
+    "test_syntax_error_cause_is_suppressed",
+    "test_other_errors_from_mask_cell_propagate",
+    "test_count_check_happens_before_mask_cell"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 327,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_duplicate_mask_raises_nothing_changed",
+    "test_cell_magic_is_restored",
+    "test_line_magic_is_restored",
+    "test_multiple_replacements_restored_in_order",
+    "test_mask_cell_called_with_unmasked_source",
+    "test_mask_cell_called_once",
+    "test_only_src_values_compared_not_masks",
+    "test_mask_replaced_inside_line",
+    "test_replacement_with_empty_src",
+    "test_replacements_list_not_modified",
+    "test_syntax_error_cause_is_suppressed",
+    "test_other_errors_from_mask_cell_propagate"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 327,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_cell_magic_is_restored",
+    "test_line_magic_is_restored",
+    "test_multiple_replacements_restored_in_order",
+    "test_mask_cell_called_with_unmasked_source",
+    "test_mask_cell_called_once",
+    "test_only_src_values_compared_not_masks",
+    "test_mask_replaced_inside_line",
+    "test_replacement_with_empty_src",
+    "test_replacements_list_not_modified",
+    "test_syntax_error_cause_is_suppressed",
+    "test_other_errors_from_mask_cell_propagate",
+    "test_count_check_happens_before_mask_cell"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 329,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 329,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_cell_magic_is_restored",
+    "test_line_magic_is_restored",
+    "test_multiple_replacements_restored_in_order",
+    "test_mask_cell_called_with_unmasked_source",
+    "test_only_src_values_compared_not_masks",
+    "test_mask_replaced_inside_line",
+    "test_replacement_with_empty_src"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "COI",
+   "line": 330,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_no_replacements_with_invalid_python_is_fine",
+    "test_no_replacements_does_not_call_mask_cell",
+    "test_unmasked_plain_python_mismatch_raises_nothing_changed",
+    "test_mask_cell_called_with_unmasked_source",
+    "test_mask_cell_called_once",
+    "test_syntax_error_from_mask_cell_raises_nothing_changed",
+    "test_syntax_error_cause_is_suppressed",
+    "test_other_errors_from_mask_cell_propagate",
+    "test_magic_no_longer_recognised_raises_nothing_changed",
+    "test_different_magic_found_raises_nothing_changed",
+    "test_extra_magic_found_raises_nothing_changed",
+    "test_magics_in_different_order_raise_nothing_changed"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "COI",
+   "line": 337,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_unmasked_plain_python_mismatch_raises_nothing_changed",
+    "test_cell_magic_is_restored",
+    "test_line_magic_is_restored",
+    "test_multiple_replacements_restored_in_order",
+    "test_mask_cell_called_with_unmasked_source",
+    "test_mask_cell_called_once",
+    "test_only_src_values_compared_not_masks",
+    "test_mask_replaced_inside_line",
+    "test_replacement_with_empty_src",
+    "test_replacements_list_not_modified",
+    "test_magic_no_longer_recognised_raises_nothing_changed",
+    "test_different_magic_found_raises_nothing_changed",
+    "test_extra_magic_found_raises_nothing_changed",
+    "test_magics_in_different_order_raise_nothing_changed"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 337,
+   "desc": "NotEq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_different_magic_found_raises_nothing_changed",
+    "test_extra_magic_found_raises_nothing_changed",
+    "test_magics_in_different_order_raise_nothing_changed"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 337,
+   "desc": "NotEq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_cell_magic_is_restored",
+    "test_line_magic_is_restored",
+    "test_multiple_replacements_restored_in_order",
+    "test_mask_cell_called_with_unmasked_source",
+    "test_mask_cell_called_once",
+    "test_only_src_values_compared_not_masks",
+    "test_mask_replaced_inside_line",
+    "test_replacement_with_empty_src",
+    "test_replacements_list_not_modified",
+    "test_different_magic_found_raises_nothing_changed",
+    "test_extra_magic_found_raises_nothing_changed",
+    "test_magics_in_different_order_raise_nothing_changed"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 337,
+   "desc": "NotEq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_unmasked_plain_python_mismatch_raises_nothing_changed",
+    "test_magic_no_longer_recognised_raises_nothing_changed"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 337,
+   "desc": "NotEq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_unmasked_plain_python_mismatch_raises_nothing_changed",
+    "test_cell_magic_is_restored",
+    "test_line_magic_is_restored",
+    "test_multiple_replacements_restored_in_order",
+    "test_mask_cell_called_with_unmasked_source",
+    "test_mask_cell_called_once",
+    "test_only_src_values_compared_not_masks",
+    "test_mask_replaced_inside_line",
+    "test_replacement_with_empty_src",
+    "test_replacements_list_not_modified",
+    "test_magic_no_longer_recognised_raises_nothing_changed"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "ROR",
+   "line": 337,
+   "desc": "NotEq -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_unmasked_plain_python_mismatch_raises_nothing_changed",
+    "test_cell_magic_is_restored",
+    "test_line_magic_is_restored",
+    "test_multiple_replacements_restored_in_order",
+    "test_mask_cell_called_with_unmasked_source",
+    "test_mask_cell_called_once",
+    "test_only_src_values_compared_not_masks",
+    "test_mask_replaced_inside_line",
+    "test_replacement_with_empty_src",
+    "test_replacements_list_not_modified",
+    "test_magic_no_longer_recognised_raises_nothing_changed",
+    "test_different_magic_found_raises_nothing_changed",
+    "test_extra_magic_found_raises_nothing_changed",
+    "test_magics_in_different_order_raise_nothing_changed"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "RVR",
+   "line": 339,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_no_replacements_returns_source_unchanged",
+    "test_no_replacements_empty_source",
+    "test_no_replacements_returns_same_object",
+    "test_no_replacements_with_invalid_python_is_fine",
+    "test_cell_magic_is_restored",
+    "test_line_magic_is_restored",
+    "test_multiple_replacements_restored_in_order",
+    "test_only_src_values_compared_not_masks",
+    "test_mask_replaced_inside_line",
+    "test_replacement_with_empty_src"
+   ]
+  }
+ ],
+ "mutants_generated": 18
+}

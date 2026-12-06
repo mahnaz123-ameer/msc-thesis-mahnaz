@@ -1,0 +1,628 @@
+{
+ "key": "67509b751bcec036c2087be06e0940532d6c0036",
+ "module": "claude/02_banking_system/test_02_banking_system__mobile_banking__calculate_send_money_fee.py",
+ "target": "02_banking_system__mobile_banking__calculate_send_money_fee",
+ "target_file": "research_projects/02_banking_system/mobile_banking.py",
+ "function": "calculate_send_money_fee",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_fee_tiers[0]": "passed",
+  "test_fee_tiers[1]": "passed",
+  "test_fee_tiers[2]": "passed",
+  "test_fee_tiers[3]": "passed",
+  "test_fee_tiers[4]": "passed",
+  "test_fee_tiers[5]": "passed",
+  "test_fee_tiers[6]": "passed",
+  "test_fee_tiers[7]": "passed",
+  "test_fee_tiers[8]": "passed",
+  "test_fee_tiers[9]": "passed",
+  "test_small_fractional_amount": "passed",
+  "test_zero_amount_returns_none": "passed",
+  "test_negative_amount_returns_none": "passed",
+  "test_fee_non_decreasing": "passed",
+  "test_none_raises": "passed",
+  "test_string_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 28,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_fee_tiers[0]",
+    "test_fee_tiers[1]",
+    "test_fee_tiers[2]",
+    "test_fee_tiers[3]",
+    "test_fee_tiers[4]",
+    "test_fee_tiers[5]",
+    "test_fee_tiers[6]",
+    "test_fee_tiers[7]",
+    "test_fee_tiers[8]",
+    "test_fee_tiers[9]",
+    "test_small_fractional_amount",
+    "test_zero_amount_returns_none",
+    "test_negative_amount_returns_none",
+    "test_fee_non_decreasing"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 28,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_amount_returns_none"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 28,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_fee_tiers[0]",
+    "test_fee_tiers[1]",
+    "test_fee_tiers[2]",
+    "test_fee_tiers[3]",
+    "test_fee_tiers[4]",
+    "test_fee_tiers[5]",
+    "test_fee_tiers[6]",
+    "test_fee_tiers[7]",
+    "test_fee_tiers[8]",
+    "test_fee_tiers[9]",
+    "test_small_fractional_amount",
+    "test_zero_amount_returns_none",
+    "test_negative_amount_returns_none",
+    "test_fee_non_decreasing"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 28,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_fee_tiers[0]",
+    "test_fee_tiers[1]",
+    "test_fee_tiers[2]",
+    "test_fee_tiers[3]",
+    "test_fee_tiers[4]",
+    "test_fee_tiers[5]",
+    "test_fee_tiers[6]",
+    "test_fee_tiers[7]",
+    "test_fee_tiers[8]",
+    "test_fee_tiers[9]",
+    "test_small_fractional_amount",
+    "test_negative_amount_returns_none",
+    "test_fee_non_decreasing"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 28,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_amount_returns_none"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 28,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_fee_tiers[0]",
+    "test_fee_tiers[1]",
+    "test_fee_tiers[2]",
+    "test_fee_tiers[3]",
+    "test_fee_tiers[4]",
+    "test_fee_tiers[5]",
+    "test_fee_tiers[6]",
+    "test_fee_tiers[7]",
+    "test_fee_tiers[8]",
+    "test_fee_tiers[9]",
+    "test_small_fractional_amount",
+    "test_zero_amount_returns_none",
+    "test_fee_non_decreasing",
+    "test_none_raises",
+    "test_string_raises"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 28,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_fee_tiers[0]",
+    "test_small_fractional_amount"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 28,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_amount_returns_none"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "COI",
+   "line": 30,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_fee_tiers[0]",
+    "test_fee_tiers[1]",
+    "test_fee_tiers[2]",
+    "test_fee_tiers[3]",
+    "test_fee_tiers[4]",
+    "test_fee_tiers[5]",
+    "test_fee_tiers[6]",
+    "test_fee_tiers[7]",
+    "test_fee_tiers[8]",
+    "test_fee_tiers[9]",
+    "test_small_fractional_amount",
+    "test_fee_non_decreasing"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 30,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_fee_tiers[2]"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 30,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_fee_tiers[0]",
+    "test_fee_tiers[1]",
+    "test_fee_tiers[2]",
+    "test_fee_tiers[3]",
+    "test_fee_tiers[4]",
+    "test_fee_tiers[5]",
+    "test_fee_tiers[6]",
+    "test_fee_tiers[7]",
+    "test_fee_tiers[8]",
+    "test_fee_tiers[9]",
+    "test_small_fractional_amount",
+    "test_fee_non_decreasing"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 30,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_fee_tiers[0]",
+    "test_fee_tiers[1]",
+    "test_fee_tiers[3]",
+    "test_fee_tiers[4]",
+    "test_fee_tiers[5]",
+    "test_fee_tiers[6]",
+    "test_fee_tiers[7]",
+    "test_fee_tiers[8]",
+    "test_fee_tiers[9]",
+    "test_small_fractional_amount",
+    "test_fee_non_decreasing"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 30,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_fee_tiers[0]",
+    "test_fee_tiers[1]",
+    "test_small_fractional_amount"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 30,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_fee_tiers[2]",
+    "test_fee_tiers[3]",
+    "test_fee_tiers[4]",
+    "test_fee_tiers[5]",
+    "test_fee_tiers[6]",
+    "test_fee_tiers[7]",
+    "test_fee_tiers[8]",
+    "test_fee_tiers[9]"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 30,
+   "desc": "1000 -> 1001",
+   "status": "ok",
+   "killed_by": [
+    "test_fee_tiers[3]",
+    "test_fee_tiers[4]"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 30,
+   "desc": "1000 -> 999",
+   "status": "ok",
+   "killed_by": [
+    "test_fee_tiers[2]"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "RVR",
+   "line": 31,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_fee_tiers[0]",
+    "test_fee_tiers[1]",
+    "test_fee_tiers[2]",
+    "test_small_fractional_amount",
+    "test_fee_non_decreasing"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 31,
+   "desc": "5 -> 6",
+   "status": "ok",
+   "killed_by": [
+    "test_fee_tiers[0]",
+    "test_fee_tiers[1]",
+    "test_fee_tiers[2]",
+    "test_small_fractional_amount"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 31,
+   "desc": "5 -> 4",
+   "status": "ok",
+   "killed_by": [
+    "test_fee_tiers[0]",
+    "test_fee_tiers[1]",
+    "test_fee_tiers[2]",
+    "test_small_fractional_amount"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "COI",
+   "line": 32,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_fee_tiers[3]",
+    "test_fee_tiers[4]",
+    "test_fee_tiers[5]",
+    "test_fee_tiers[6]",
+    "test_fee_tiers[7]",
+    "test_fee_tiers[8]",
+    "test_fee_tiers[9]",
+    "test_fee_non_decreasing"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 32,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_fee_tiers[5]"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 32,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_fee_tiers[3]",
+    "test_fee_tiers[4]",
+    "test_fee_tiers[5]",
+    "test_fee_tiers[6]",
+    "test_fee_tiers[7]",
+    "test_fee_tiers[8]",
+    "test_fee_tiers[9]",
+    "test_fee_non_decreasing"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "ROR",
+   "line": 32,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_fee_tiers[3]",
+    "test_fee_tiers[4]",
+    "test_fee_tiers[6]",
+    "test_fee_tiers[7]",
+    "test_fee_tiers[8]",
+    "test_fee_tiers[9]",
+    "test_fee_non_decreasing"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "ROR",
+   "line": 32,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_fee_tiers[3]",
+    "test_fee_tiers[4]"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "ROR",
+   "line": 32,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_fee_tiers[5]",
+    "test_fee_tiers[6]",
+    "test_fee_tiers[7]",
+    "test_fee_tiers[8]",
+    "test_fee_tiers[9]"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 32,
+   "desc": "5000 -> 5001",
+   "status": "ok",
+   "killed_by": [
+    "test_fee_tiers[6]"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 32,
+   "desc": "5000 -> 4999",
+   "status": "ok",
+   "killed_by": [
+    "test_fee_tiers[5]"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "RVR",
+   "line": 33,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_fee_tiers[3]",
+    "test_fee_tiers[4]",
+    "test_fee_tiers[5]",
+    "test_fee_non_decreasing"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 33,
+   "desc": "10 -> 11",
+   "status": "ok",
+   "killed_by": [
+    "test_fee_tiers[3]",
+    "test_fee_tiers[4]",
+    "test_fee_tiers[5]"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "CRP",
+   "line": 33,
+   "desc": "10 -> 9",
+   "status": "ok",
+   "killed_by": [
+    "test_fee_tiers[3]",
+    "test_fee_tiers[4]",
+    "test_fee_tiers[5]"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "COI",
+   "line": 34,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_fee_tiers[6]",
+    "test_fee_tiers[7]",
+    "test_fee_tiers[8]",
+    "test_fee_tiers[9]",
+    "test_fee_non_decreasing"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "ROR",
+   "line": 34,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_fee_tiers[7]"
+   ]
+  },
+  {
+   "id": "m032",
+   "op": "ROR",
+   "line": 34,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_fee_tiers[6]",
+    "test_fee_tiers[7]",
+    "test_fee_tiers[8]",
+    "test_fee_tiers[9]",
+    "test_fee_non_decreasing"
+   ]
+  },
+  {
+   "id": "m033",
+   "op": "ROR",
+   "line": 34,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_fee_tiers[6]",
+    "test_fee_tiers[8]",
+    "test_fee_tiers[9]",
+    "test_fee_non_decreasing"
+   ]
+  },
+  {
+   "id": "m034",
+   "op": "ROR",
+   "line": 34,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_fee_tiers[6]"
+   ]
+  },
+  {
+   "id": "m035",
+   "op": "ROR",
+   "line": 34,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_fee_tiers[7]",
+    "test_fee_tiers[8]",
+    "test_fee_tiers[9]"
+   ]
+  },
+  {
+   "id": "m036",
+   "op": "CRP",
+   "line": 34,
+   "desc": "10000 -> 10001",
+   "status": "ok",
+   "killed_by": [
+    "test_fee_tiers[8]"
+   ]
+  },
+  {
+   "id": "m037",
+   "op": "CRP",
+   "line": 34,
+   "desc": "10000 -> 9999",
+   "status": "ok",
+   "killed_by": [
+    "test_fee_tiers[7]"
+   ]
+  },
+  {
+   "id": "m038",
+   "op": "RVR",
+   "line": 35,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_fee_tiers[6]",
+    "test_fee_tiers[7]",
+    "test_fee_non_decreasing"
+   ]
+  },
+  {
+   "id": "m039",
+   "op": "CRP",
+   "line": 35,
+   "desc": "15 -> 16",
+   "status": "ok",
+   "killed_by": [
+    "test_fee_tiers[6]",
+    "test_fee_tiers[7]"
+   ]
+  },
+  {
+   "id": "m040",
+   "op": "CRP",
+   "line": 35,
+   "desc": "15 -> 14",
+   "status": "ok",
+   "killed_by": [
+    "test_fee_tiers[6]",
+    "test_fee_tiers[7]"
+   ]
+  },
+  {
+   "id": "m041",
+   "op": "RVR",
+   "line": 37,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_fee_tiers[8]",
+    "test_fee_tiers[9]",
+    "test_fee_non_decreasing"
+   ]
+  },
+  {
+   "id": "m042",
+   "op": "CRP",
+   "line": 37,
+   "desc": "20 -> 21",
+   "status": "ok",
+   "killed_by": [
+    "test_fee_tiers[8]",
+    "test_fee_tiers[9]"
+   ]
+  },
+  {
+   "id": "m043",
+   "op": "CRP",
+   "line": 37,
+   "desc": "20 -> 19",
+   "status": "ok",
+   "killed_by": [
+    "test_fee_tiers[8]",
+    "test_fee_tiers[9]"
+   ]
+  }
+ ],
+ "mutants_generated": 44
+}

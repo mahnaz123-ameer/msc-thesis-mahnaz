@@ -1,0 +1,224 @@
+{
+ "key": "fa1a90da1be4f6cea05d79bda12609a51b5f4e01",
+ "module": "chatgpt/black/test_black__black_handle_ipynb_magics__unmask_cell.py",
+ "target": "black__black.handle_ipynb_magics__unmask_cell",
+ "target_file": "research_projects/black/src/black/handle_ipynb_magics.py",
+ "function": "unmask_cell",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_unmask_single_replacement": "failed",
+  "test_unmask_multiple_replacements": "failed",
+  "test_unmask_replacement_inside_code": "failed",
+  "test_returns_original_source_when_no_replacements": "passed",
+  "test_returns_empty_source_when_no_replacements": "passed",
+  "test_preserves_source_without_matching_masks_when_no_replacements": "passed",
+  "test_raises_nothing_changed_when_mask_is_missing": "passed",
+  "test_raises_nothing_changed_when_mask_occurs_more_than_once": "passed",
+  "test_raises_nothing_changed_when_second_mask_is_missing": "passed",
+  "test_raises_nothing_changed_when_second_mask_occurs_more_than_once": "passed",
+  "test_replaces_masks_in_the_given_order": "failed",
+  "test_raises_nothing_changed_when_replacement_causes_duplicate_mask": "passed",
+  "test_raises_nothing_changed_when_unmasking_causes_syntax_error": "failed",
+  "test_raises_nothing_changed_when_mask_cell_returns_different_replacements": "passed",
+  "test_accepts_replacement_when_mask_cell_preserves_replacement_sources": "passed",
+  "test_empty_mask_is_rejected": "passed",
+  "test_empty_replacement_source_is_handled": "failed",
+  "test_replacement_can_restore_multiline_source": "failed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 327,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_raises_nothing_changed_when_mask_occurs_more_than_once",
+    "test_accepts_replacement_when_mask_cell_preserves_replacement_sources",
+    "test_empty_mask_is_rejected"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 327,
+   "desc": "NotEq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_raises_nothing_changed_when_mask_occurs_more_than_once",
+    "test_raises_nothing_changed_when_second_mask_occurs_more_than_once",
+    "test_raises_nothing_changed_when_replacement_causes_duplicate_mask",
+    "test_empty_mask_is_rejected"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 327,
+   "desc": "NotEq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_raises_nothing_changed_when_mask_occurs_more_than_once",
+    "test_accepts_replacement_when_mask_cell_preserves_replacement_sources",
+    "test_empty_mask_is_rejected"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 327,
+   "desc": "NotEq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_raises_nothing_changed_when_second_mask_is_missing"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 327,
+   "desc": "NotEq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_accepts_replacement_when_mask_cell_preserves_replacement_sources"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 327,
+   "desc": "NotEq -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_raises_nothing_changed_when_mask_occurs_more_than_once",
+    "test_accepts_replacement_when_mask_cell_preserves_replacement_sources",
+    "test_empty_mask_is_rejected"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 327,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_raises_nothing_changed_when_mask_occurs_more_than_once",
+    "test_accepts_replacement_when_mask_cell_preserves_replacement_sources"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 327,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_accepts_replacement_when_mask_cell_preserves_replacement_sources"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 329,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 329,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_accepts_replacement_when_mask_cell_preserves_replacement_sources"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "COI",
+   "line": 330,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_raises_nothing_changed_when_mask_cell_returns_different_replacements"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "COI",
+   "line": 337,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_raises_nothing_changed_when_mask_cell_returns_different_replacements",
+    "test_accepts_replacement_when_mask_cell_preserves_replacement_sources"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 337,
+   "desc": "NotEq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_raises_nothing_changed_when_mask_cell_returns_different_replacements"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 337,
+   "desc": "NotEq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_raises_nothing_changed_when_mask_cell_returns_different_replacements",
+    "test_accepts_replacement_when_mask_cell_preserves_replacement_sources"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 337,
+   "desc": "NotEq -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 337,
+   "desc": "NotEq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_accepts_replacement_when_mask_cell_preserves_replacement_sources"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "ROR",
+   "line": 337,
+   "desc": "NotEq -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_raises_nothing_changed_when_mask_cell_returns_different_replacements",
+    "test_accepts_replacement_when_mask_cell_preserves_replacement_sources"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "RVR",
+   "line": 339,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_original_source_when_no_replacements",
+    "test_returns_empty_source_when_no_replacements",
+    "test_preserves_source_without_matching_masks_when_no_replacements",
+    "test_accepts_replacement_when_mask_cell_preserves_replacement_sources"
+   ]
+  }
+ ],
+ "mutants_generated": 18
+}

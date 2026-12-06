@@ -1,0 +1,305 @@
+{
+ "key": "121d0b6424a852439b8cfe058237e47ca5d0cfe3",
+ "module": "claude/01_university_management/test_01_university_management__staff__calculate_leave_balance.py",
+ "target": "01_university_management__staff__calculate_leave_balance",
+ "target_file": "research_projects/01_university_management/staff.py",
+ "function": "calculate_leave_balance",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_normal_balance": "passed",
+  "test_no_leave_used": "passed",
+  "test_all_leave_used": "passed",
+  "test_overused_leave_clamped_to_zero": "passed",
+  "test_zero_total_zero_used": "passed",
+  "test_zero_total_some_used": "passed",
+  "test_fractional_days": "passed",
+  "test_negative_total_returns_none": "passed",
+  "test_negative_used_returns_none": "passed",
+  "test_both_negative_returns_none": "passed",
+  "test_large_values": "passed",
+  "test_none_total_raises": "passed",
+  "test_string_used_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 129,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_balance",
+    "test_no_leave_used",
+    "test_all_leave_used",
+    "test_overused_leave_clamped_to_zero",
+    "test_zero_total_zero_used",
+    "test_zero_total_some_used",
+    "test_fractional_days",
+    "test_negative_total_returns_none",
+    "test_negative_used_returns_none",
+    "test_both_negative_returns_none",
+    "test_large_values"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 129,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_total_returns_none",
+    "test_negative_used_returns_none"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 129,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_total_zero_used",
+    "test_zero_total_some_used"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 129,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_balance",
+    "test_no_leave_used",
+    "test_all_leave_used",
+    "test_overused_leave_clamped_to_zero",
+    "test_fractional_days",
+    "test_negative_total_returns_none",
+    "test_large_values",
+    "test_string_used_raises"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 129,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_balance",
+    "test_no_leave_used",
+    "test_all_leave_used",
+    "test_overused_leave_clamped_to_zero",
+    "test_zero_total_zero_used",
+    "test_zero_total_some_used",
+    "test_fractional_days",
+    "test_negative_total_returns_none",
+    "test_large_values",
+    "test_string_used_raises"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 129,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_total_zero_used",
+    "test_zero_total_some_used",
+    "test_negative_total_returns_none"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 129,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_balance",
+    "test_no_leave_used",
+    "test_all_leave_used",
+    "test_overused_leave_clamped_to_zero",
+    "test_fractional_days",
+    "test_large_values",
+    "test_none_total_raises",
+    "test_string_used_raises"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 129,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_total_zero_used",
+    "test_zero_total_some_used"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 129,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_total_returns_none"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 129,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_no_leave_used",
+    "test_zero_total_zero_used"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 129,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_balance",
+    "test_all_leave_used",
+    "test_overused_leave_clamped_to_zero",
+    "test_zero_total_some_used",
+    "test_fractional_days",
+    "test_negative_used_returns_none",
+    "test_large_values"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 129,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_balance",
+    "test_no_leave_used",
+    "test_all_leave_used",
+    "test_overused_leave_clamped_to_zero",
+    "test_zero_total_zero_used",
+    "test_zero_total_some_used",
+    "test_fractional_days",
+    "test_negative_used_returns_none",
+    "test_large_values"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 129,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_no_leave_used",
+    "test_zero_total_zero_used",
+    "test_negative_used_returns_none"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 129,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_balance",
+    "test_all_leave_used",
+    "test_overused_leave_clamped_to_zero",
+    "test_zero_total_some_used",
+    "test_fractional_days",
+    "test_large_values",
+    "test_string_used_raises"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 129,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_no_leave_used",
+    "test_zero_total_zero_used"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 129,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_used_returns_none"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "RVR",
+   "line": 131,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_balance",
+    "test_no_leave_used",
+    "test_all_leave_used",
+    "test_overused_leave_clamped_to_zero",
+    "test_zero_total_zero_used",
+    "test_zero_total_some_used",
+    "test_fractional_days",
+    "test_large_values"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 131,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_all_leave_used",
+    "test_overused_leave_clamped_to_zero",
+    "test_zero_total_zero_used",
+    "test_zero_total_some_used"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 131,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_overused_leave_clamped_to_zero",
+    "test_zero_total_some_used"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "AOR",
+   "line": 131,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_balance",
+    "test_all_leave_used",
+    "test_overused_leave_clamped_to_zero",
+    "test_zero_total_some_used",
+    "test_fractional_days",
+    "test_large_values"
+   ]
+  }
+ ],
+ "mutants_generated": 20
+}

@@ -1,0 +1,297 @@
+{
+ "key": "d6d845698ea7c8a9ee24105144cfa080a02751fd",
+ "module": "claude/pydantic/test_pydantic__pydantic_alias_generators__to_snake.py",
+ "target": "pydantic__pydantic.alias_generators__to_snake",
+ "target_file": "research_projects/pydantic/pydantic/alias_generators.py",
+ "function": "to_snake",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_camel_case": "passed",
+  "test_pascal_case": "passed",
+  "test_kebab_case": "passed",
+  "test_already_snake_case": "passed",
+  "test_acronym_followed_by_word": "passed",
+  "test_acronym_in_middle": "passed",
+  "test_all_uppercase": "passed",
+  "test_letter_then_digit": "passed",
+  "test_digit_then_uppercase": "passed",
+  "test_single_lowercase_word": "passed",
+  "test_empty_string": "passed",
+  "test_mixed_kebab_and_camel": "passed",
+  "test_non_string_raises_type_error[0]": "passed",
+  "test_non_string_raises_type_error[1]": "passed",
+  "test_non_string_raises_type_error[2]": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 53,
+   "desc": "'([A-Z]+)([A-Z][a-z])' -> 'XX([A-Z]+)([A-Z][a-z])XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_acronym_followed_by_word",
+    "test_acronym_in_middle"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 53,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_acronym_followed_by_word",
+    "test_acronym_in_middle"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 53,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_acronym_followed_by_word",
+    "test_acronym_in_middle"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 53,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_acronym_followed_by_word",
+    "test_acronym_in_middle"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 53,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_acronym_followed_by_word",
+    "test_acronym_in_middle"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 55,
+   "desc": "'([a-z])([A-Z])' -> 'XX([a-z])([A-Z])XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_camel_case",
+    "test_pascal_case",
+    "test_acronym_in_middle",
+    "test_mixed_kebab_and_camel"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 55,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_camel_case",
+    "test_pascal_case",
+    "test_acronym_in_middle",
+    "test_mixed_kebab_and_camel"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 55,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_camel_case",
+    "test_pascal_case",
+    "test_acronym_in_middle",
+    "test_mixed_kebab_and_camel"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 55,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_camel_case",
+    "test_pascal_case",
+    "test_acronym_in_middle",
+    "test_mixed_kebab_and_camel"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 55,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_camel_case",
+    "test_pascal_case",
+    "test_acronym_in_middle",
+    "test_mixed_kebab_and_camel"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 57,
+   "desc": "'([0-9])([A-Z])' -> 'XX([0-9])([A-Z])XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_digit_then_uppercase"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 57,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_digit_then_uppercase"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 57,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_digit_then_uppercase"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 57,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_digit_then_uppercase"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 57,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_digit_then_uppercase"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 59,
+   "desc": "'([a-z])([0-9])' -> 'XX([a-z])([0-9])XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_letter_then_digit",
+    "test_digit_then_uppercase"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 59,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_letter_then_digit",
+    "test_digit_then_uppercase"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 59,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_letter_then_digit",
+    "test_digit_then_uppercase"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 59,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_letter_then_digit",
+    "test_digit_then_uppercase"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 59,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_letter_then_digit",
+    "test_digit_then_uppercase"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 61,
+   "desc": "'-' -> 'XX-XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_kebab_case",
+    "test_mixed_kebab_and_camel"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 61,
+   "desc": "'_' -> 'XX_XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_kebab_case",
+    "test_mixed_kebab_and_camel"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "RVR",
+   "line": 62,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_camel_case",
+    "test_pascal_case",
+    "test_kebab_case",
+    "test_already_snake_case",
+    "test_acronym_followed_by_word",
+    "test_acronym_in_middle",
+    "test_all_uppercase",
+    "test_letter_then_digit",
+    "test_digit_then_uppercase",
+    "test_single_lowercase_word",
+    "test_empty_string",
+    "test_mixed_kebab_and_camel"
+   ]
+  }
+ ],
+ "mutants_generated": 23
+}

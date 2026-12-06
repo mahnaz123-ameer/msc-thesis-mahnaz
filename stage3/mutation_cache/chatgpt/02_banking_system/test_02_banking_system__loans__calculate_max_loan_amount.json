@@ -1,0 +1,741 @@
+{
+ "key": "42e2036ff0e2e46d3237e3e20dfab378fa75f187",
+ "module": "chatgpt/02_banking_system/test_02_banking_system__loans__calculate_max_loan_amount.py",
+ "target": "02_banking_system__loans__calculate_max_loan_amount",
+ "target_file": "research_projects/02_banking_system/loans.py",
+ "function": "calculate_max_loan_amount",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_calculate_max_loan_amount_01_normal_example": "passed",
+  "test_calculate_max_loan_amount_02_zero_monthly_income": "passed",
+  "test_calculate_max_loan_amount_03_one_monthly_income": "passed",
+  "test_calculate_max_loan_amount_04_monthly_income": "passed",
+  "test_calculate_max_loan_amount_05_monthly_income": "passed",
+  "test_calculate_max_loan_amount_06_negative_monthly_income": "passed",
+  "test_calculate_max_loan_amount_07_lower_boundary_monthly_income": "passed",
+  "test_calculate_max_loan_amount_08_upper_boundary_monthly_income": "passed",
+  "test_calculate_max_loan_amount_09_credit_score": "passed",
+  "test_calculate_max_loan_amount_10_zero_credit_score": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 21,
+   "desc": "'personal' -> 'XXpersonalXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "COI",
+   "line": 23,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_01_normal_example",
+    "test_calculate_max_loan_amount_02_zero_monthly_income",
+    "test_calculate_max_loan_amount_03_one_monthly_income",
+    "test_calculate_max_loan_amount_04_monthly_income",
+    "test_calculate_max_loan_amount_05_monthly_income",
+    "test_calculate_max_loan_amount_06_negative_monthly_income",
+    "test_calculate_max_loan_amount_07_lower_boundary_monthly_income",
+    "test_calculate_max_loan_amount_08_upper_boundary_monthly_income",
+    "test_calculate_max_loan_amount_09_credit_score",
+    "test_calculate_max_loan_amount_10_zero_credit_score"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 23,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_02_zero_monthly_income"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 23,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_01_normal_example",
+    "test_calculate_max_loan_amount_02_zero_monthly_income",
+    "test_calculate_max_loan_amount_03_one_monthly_income",
+    "test_calculate_max_loan_amount_04_monthly_income",
+    "test_calculate_max_loan_amount_05_monthly_income",
+    "test_calculate_max_loan_amount_06_negative_monthly_income",
+    "test_calculate_max_loan_amount_07_lower_boundary_monthly_income",
+    "test_calculate_max_loan_amount_08_upper_boundary_monthly_income",
+    "test_calculate_max_loan_amount_09_credit_score",
+    "test_calculate_max_loan_amount_10_zero_credit_score"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 23,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_01_normal_example",
+    "test_calculate_max_loan_amount_03_one_monthly_income",
+    "test_calculate_max_loan_amount_04_monthly_income",
+    "test_calculate_max_loan_amount_05_monthly_income",
+    "test_calculate_max_loan_amount_06_negative_monthly_income",
+    "test_calculate_max_loan_amount_07_lower_boundary_monthly_income",
+    "test_calculate_max_loan_amount_08_upper_boundary_monthly_income",
+    "test_calculate_max_loan_amount_09_credit_score",
+    "test_calculate_max_loan_amount_10_zero_credit_score"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 23,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_06_negative_monthly_income"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 23,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_01_normal_example",
+    "test_calculate_max_loan_amount_02_zero_monthly_income",
+    "test_calculate_max_loan_amount_03_one_monthly_income",
+    "test_calculate_max_loan_amount_04_monthly_income",
+    "test_calculate_max_loan_amount_05_monthly_income",
+    "test_calculate_max_loan_amount_07_lower_boundary_monthly_income",
+    "test_calculate_max_loan_amount_08_upper_boundary_monthly_income",
+    "test_calculate_max_loan_amount_09_credit_score",
+    "test_calculate_max_loan_amount_10_zero_credit_score"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 23,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_03_one_monthly_income"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 23,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_02_zero_monthly_income"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 25,
+   "desc": "'personal' -> 'XXpersonalXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 25,
+   "desc": "'home' -> 'XXhomeXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 25,
+   "desc": "'car' -> 'XXcarXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 25,
+   "desc": "'education' -> 'XXeducationXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 25,
+   "desc": "10 -> 11",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_01_normal_example",
+    "test_calculate_max_loan_amount_03_one_monthly_income",
+    "test_calculate_max_loan_amount_04_monthly_income",
+    "test_calculate_max_loan_amount_05_monthly_income",
+    "test_calculate_max_loan_amount_07_lower_boundary_monthly_income",
+    "test_calculate_max_loan_amount_08_upper_boundary_monthly_income",
+    "test_calculate_max_loan_amount_09_credit_score",
+    "test_calculate_max_loan_amount_10_zero_credit_score"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 25,
+   "desc": "10 -> 9",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_01_normal_example",
+    "test_calculate_max_loan_amount_03_one_monthly_income",
+    "test_calculate_max_loan_amount_04_monthly_income",
+    "test_calculate_max_loan_amount_05_monthly_income",
+    "test_calculate_max_loan_amount_07_lower_boundary_monthly_income",
+    "test_calculate_max_loan_amount_08_upper_boundary_monthly_income",
+    "test_calculate_max_loan_amount_09_credit_score",
+    "test_calculate_max_loan_amount_10_zero_credit_score"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 25,
+   "desc": "60 -> 61",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 25,
+   "desc": "60 -> 59",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 25,
+   "desc": "24 -> 25",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 25,
+   "desc": "24 -> 23",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 25,
+   "desc": "36 -> 37",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 25,
+   "desc": "36 -> 35",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m021",
+   "op": "AOR",
+   "line": 26,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_01_normal_example",
+    "test_calculate_max_loan_amount_03_one_monthly_income",
+    "test_calculate_max_loan_amount_04_monthly_income",
+    "test_calculate_max_loan_amount_05_monthly_income",
+    "test_calculate_max_loan_amount_07_lower_boundary_monthly_income",
+    "test_calculate_max_loan_amount_08_upper_boundary_monthly_income",
+    "test_calculate_max_loan_amount_09_credit_score",
+    "test_calculate_max_loan_amount_10_zero_credit_score"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 26,
+   "desc": "10 -> 11",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 26,
+   "desc": "10 -> 9",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m024",
+   "op": "COI",
+   "line": 27,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_01_normal_example",
+    "test_calculate_max_loan_amount_03_one_monthly_income",
+    "test_calculate_max_loan_amount_04_monthly_income",
+    "test_calculate_max_loan_amount_05_monthly_income",
+    "test_calculate_max_loan_amount_07_lower_boundary_monthly_income",
+    "test_calculate_max_loan_amount_08_upper_boundary_monthly_income",
+    "test_calculate_max_loan_amount_09_credit_score",
+    "test_calculate_max_loan_amount_10_zero_credit_score"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "ROR",
+   "line": 27,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_01_normal_example",
+    "test_calculate_max_loan_amount_03_one_monthly_income",
+    "test_calculate_max_loan_amount_04_monthly_income",
+    "test_calculate_max_loan_amount_05_monthly_income",
+    "test_calculate_max_loan_amount_07_lower_boundary_monthly_income",
+    "test_calculate_max_loan_amount_08_upper_boundary_monthly_income",
+    "test_calculate_max_loan_amount_09_credit_score",
+    "test_calculate_max_loan_amount_10_zero_credit_score"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "ROR",
+   "line": 27,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_01_normal_example",
+    "test_calculate_max_loan_amount_03_one_monthly_income",
+    "test_calculate_max_loan_amount_04_monthly_income",
+    "test_calculate_max_loan_amount_05_monthly_income",
+    "test_calculate_max_loan_amount_07_lower_boundary_monthly_income",
+    "test_calculate_max_loan_amount_08_upper_boundary_monthly_income",
+    "test_calculate_max_loan_amount_09_credit_score",
+    "test_calculate_max_loan_amount_10_zero_credit_score"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "ROR",
+   "line": 27,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m028",
+   "op": "ROR",
+   "line": 27,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m029",
+   "op": "ROR",
+   "line": 27,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_01_normal_example",
+    "test_calculate_max_loan_amount_03_one_monthly_income",
+    "test_calculate_max_loan_amount_04_monthly_income",
+    "test_calculate_max_loan_amount_05_monthly_income",
+    "test_calculate_max_loan_amount_07_lower_boundary_monthly_income",
+    "test_calculate_max_loan_amount_08_upper_boundary_monthly_income",
+    "test_calculate_max_loan_amount_09_credit_score",
+    "test_calculate_max_loan_amount_10_zero_credit_score"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "CRP",
+   "line": 27,
+   "desc": "750 -> 751",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m031",
+   "op": "CRP",
+   "line": 27,
+   "desc": "750 -> 749",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m032",
+   "op": "RVR",
+   "line": 28,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m033",
+   "op": "AOR",
+   "line": 28,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m034",
+   "op": "CRP",
+   "line": 28,
+   "desc": "1.2 -> 2.2",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m035",
+   "op": "CRP",
+   "line": 28,
+   "desc": "1.2 -> 0.19999999999999996",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m036",
+   "op": "COI",
+   "line": 29,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_01_normal_example",
+    "test_calculate_max_loan_amount_03_one_monthly_income",
+    "test_calculate_max_loan_amount_04_monthly_income",
+    "test_calculate_max_loan_amount_05_monthly_income",
+    "test_calculate_max_loan_amount_07_lower_boundary_monthly_income",
+    "test_calculate_max_loan_amount_08_upper_boundary_monthly_income",
+    "test_calculate_max_loan_amount_09_credit_score",
+    "test_calculate_max_loan_amount_10_zero_credit_score"
+   ]
+  },
+  {
+   "id": "m037",
+   "op": "ROR",
+   "line": 29,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_01_normal_example",
+    "test_calculate_max_loan_amount_03_one_monthly_income",
+    "test_calculate_max_loan_amount_04_monthly_income",
+    "test_calculate_max_loan_amount_05_monthly_income",
+    "test_calculate_max_loan_amount_07_lower_boundary_monthly_income",
+    "test_calculate_max_loan_amount_08_upper_boundary_monthly_income",
+    "test_calculate_max_loan_amount_09_credit_score",
+    "test_calculate_max_loan_amount_10_zero_credit_score"
+   ]
+  },
+  {
+   "id": "m038",
+   "op": "ROR",
+   "line": 29,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_01_normal_example",
+    "test_calculate_max_loan_amount_03_one_monthly_income",
+    "test_calculate_max_loan_amount_04_monthly_income",
+    "test_calculate_max_loan_amount_05_monthly_income",
+    "test_calculate_max_loan_amount_07_lower_boundary_monthly_income",
+    "test_calculate_max_loan_amount_08_upper_boundary_monthly_income",
+    "test_calculate_max_loan_amount_09_credit_score",
+    "test_calculate_max_loan_amount_10_zero_credit_score"
+   ]
+  },
+  {
+   "id": "m039",
+   "op": "ROR",
+   "line": 29,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m040",
+   "op": "ROR",
+   "line": 29,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_09_credit_score"
+   ]
+  },
+  {
+   "id": "m041",
+   "op": "ROR",
+   "line": 29,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_01_normal_example",
+    "test_calculate_max_loan_amount_03_one_monthly_income",
+    "test_calculate_max_loan_amount_04_monthly_income",
+    "test_calculate_max_loan_amount_05_monthly_income",
+    "test_calculate_max_loan_amount_07_lower_boundary_monthly_income",
+    "test_calculate_max_loan_amount_08_upper_boundary_monthly_income",
+    "test_calculate_max_loan_amount_10_zero_credit_score"
+   ]
+  },
+  {
+   "id": "m042",
+   "op": "CRP",
+   "line": 29,
+   "desc": "700 -> 701",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m043",
+   "op": "CRP",
+   "line": 29,
+   "desc": "700 -> 699",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m044",
+   "op": "RVR",
+   "line": 30,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_09_credit_score"
+   ]
+  },
+  {
+   "id": "m045",
+   "op": "AOR",
+   "line": 30,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_09_credit_score"
+   ]
+  },
+  {
+   "id": "m046",
+   "op": "CRP",
+   "line": 30,
+   "desc": "1.1 -> 2.1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_09_credit_score"
+   ]
+  },
+  {
+   "id": "m047",
+   "op": "CRP",
+   "line": 30,
+   "desc": "1.1 -> 0.10000000000000009",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_09_credit_score"
+   ]
+  },
+  {
+   "id": "m048",
+   "op": "COI",
+   "line": 31,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_01_normal_example",
+    "test_calculate_max_loan_amount_03_one_monthly_income",
+    "test_calculate_max_loan_amount_04_monthly_income",
+    "test_calculate_max_loan_amount_05_monthly_income",
+    "test_calculate_max_loan_amount_07_lower_boundary_monthly_income",
+    "test_calculate_max_loan_amount_08_upper_boundary_monthly_income",
+    "test_calculate_max_loan_amount_10_zero_credit_score"
+   ]
+  },
+  {
+   "id": "m049",
+   "op": "ROR",
+   "line": 31,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_01_normal_example",
+    "test_calculate_max_loan_amount_03_one_monthly_income",
+    "test_calculate_max_loan_amount_04_monthly_income",
+    "test_calculate_max_loan_amount_05_monthly_income",
+    "test_calculate_max_loan_amount_07_lower_boundary_monthly_income",
+    "test_calculate_max_loan_amount_08_upper_boundary_monthly_income",
+    "test_calculate_max_loan_amount_10_zero_credit_score"
+   ]
+  },
+  {
+   "id": "m050",
+   "op": "ROR",
+   "line": 31,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_01_normal_example",
+    "test_calculate_max_loan_amount_03_one_monthly_income",
+    "test_calculate_max_loan_amount_04_monthly_income",
+    "test_calculate_max_loan_amount_05_monthly_income",
+    "test_calculate_max_loan_amount_07_lower_boundary_monthly_income",
+    "test_calculate_max_loan_amount_08_upper_boundary_monthly_income",
+    "test_calculate_max_loan_amount_10_zero_credit_score"
+   ]
+  },
+  {
+   "id": "m051",
+   "op": "ROR",
+   "line": 31,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m052",
+   "op": "ROR",
+   "line": 31,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m053",
+   "op": "ROR",
+   "line": 31,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_01_normal_example",
+    "test_calculate_max_loan_amount_03_one_monthly_income",
+    "test_calculate_max_loan_amount_04_monthly_income",
+    "test_calculate_max_loan_amount_05_monthly_income",
+    "test_calculate_max_loan_amount_07_lower_boundary_monthly_income",
+    "test_calculate_max_loan_amount_08_upper_boundary_monthly_income",
+    "test_calculate_max_loan_amount_10_zero_credit_score"
+   ]
+  },
+  {
+   "id": "m054",
+   "op": "CRP",
+   "line": 31,
+   "desc": "650 -> 651",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m055",
+   "op": "CRP",
+   "line": 31,
+   "desc": "650 -> 649",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_01_normal_example",
+    "test_calculate_max_loan_amount_03_one_monthly_income",
+    "test_calculate_max_loan_amount_04_monthly_income",
+    "test_calculate_max_loan_amount_05_monthly_income",
+    "test_calculate_max_loan_amount_07_lower_boundary_monthly_income",
+    "test_calculate_max_loan_amount_08_upper_boundary_monthly_income"
+   ]
+  },
+  {
+   "id": "m056",
+   "op": "RVR",
+   "line": 32,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m057",
+   "op": "RVR",
+   "line": 34,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_01_normal_example",
+    "test_calculate_max_loan_amount_03_one_monthly_income",
+    "test_calculate_max_loan_amount_04_monthly_income",
+    "test_calculate_max_loan_amount_05_monthly_income",
+    "test_calculate_max_loan_amount_07_lower_boundary_monthly_income",
+    "test_calculate_max_loan_amount_08_upper_boundary_monthly_income",
+    "test_calculate_max_loan_amount_10_zero_credit_score"
+   ]
+  },
+  {
+   "id": "m058",
+   "op": "AOR",
+   "line": 34,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_01_normal_example",
+    "test_calculate_max_loan_amount_03_one_monthly_income",
+    "test_calculate_max_loan_amount_04_monthly_income",
+    "test_calculate_max_loan_amount_05_monthly_income",
+    "test_calculate_max_loan_amount_07_lower_boundary_monthly_income",
+    "test_calculate_max_loan_amount_08_upper_boundary_monthly_income",
+    "test_calculate_max_loan_amount_10_zero_credit_score"
+   ]
+  },
+  {
+   "id": "m059",
+   "op": "CRP",
+   "line": 34,
+   "desc": "0.8 -> 1.8",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_01_normal_example",
+    "test_calculate_max_loan_amount_03_one_monthly_income",
+    "test_calculate_max_loan_amount_04_monthly_income",
+    "test_calculate_max_loan_amount_05_monthly_income",
+    "test_calculate_max_loan_amount_07_lower_boundary_monthly_income",
+    "test_calculate_max_loan_amount_08_upper_boundary_monthly_income",
+    "test_calculate_max_loan_amount_10_zero_credit_score"
+   ]
+  },
+  {
+   "id": "m060",
+   "op": "CRP",
+   "line": 34,
+   "desc": "0.8 -> -0.19999999999999996",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_01_normal_example",
+    "test_calculate_max_loan_amount_03_one_monthly_income",
+    "test_calculate_max_loan_amount_04_monthly_income",
+    "test_calculate_max_loan_amount_05_monthly_income",
+    "test_calculate_max_loan_amount_07_lower_boundary_monthly_income",
+    "test_calculate_max_loan_amount_08_upper_boundary_monthly_income",
+    "test_calculate_max_loan_amount_10_zero_credit_score"
+   ]
+  }
+ ],
+ "mutants_generated": 61
+}

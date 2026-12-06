@@ -1,0 +1,268 @@
+{
+ "key": "8f80f6cb8d7af461ddbd25cb965fb702c34d68bc",
+ "module": "claude/05_ride_sharing/test_05_ride_sharing__rider__top_up_wallet.py",
+ "target": "05_ride_sharing__rider__top_up_wallet",
+ "target_file": "research_projects/05_ride_sharing/rider.py",
+ "function": "top_up_wallet",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_top_up_success": "passed",
+  "test_top_up_float": "passed",
+  "test_multiple_top_ups": "passed",
+  "test_rider_not_found": "passed",
+  "test_zero_amount_invalid": "passed",
+  "test_negative_amount_invalid": "passed",
+  "test_not_found_checked_first": "passed",
+  "test_string_amount_raises": "passed",
+  "test_missing_wallet_key_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 24,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_top_up_success",
+    "test_top_up_float",
+    "test_multiple_top_ups",
+    "test_rider_not_found",
+    "test_zero_amount_invalid",
+    "test_negative_amount_invalid",
+    "test_not_found_checked_first",
+    "test_string_amount_raises",
+    "test_missing_wallet_key_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 24,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_top_up_success",
+    "test_top_up_float",
+    "test_multiple_top_ups",
+    "test_rider_not_found",
+    "test_zero_amount_invalid",
+    "test_negative_amount_invalid",
+    "test_not_found_checked_first",
+    "test_string_amount_raises",
+    "test_missing_wallet_key_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 25,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_rider_not_found",
+    "test_not_found_checked_first"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 25,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_rider_not_found",
+    "test_not_found_checked_first"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 25,
+   "desc": "'Rider not found' -> 'XXRider not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_rider_not_found",
+    "test_not_found_checked_first"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 26,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_top_up_success",
+    "test_top_up_float",
+    "test_multiple_top_ups",
+    "test_zero_amount_invalid",
+    "test_negative_amount_invalid",
+    "test_missing_wallet_key_raises"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 26,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_amount_invalid"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 26,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_top_up_success",
+    "test_top_up_float",
+    "test_multiple_top_ups",
+    "test_zero_amount_invalid",
+    "test_negative_amount_invalid",
+    "test_missing_wallet_key_raises"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 26,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_top_up_success",
+    "test_top_up_float",
+    "test_multiple_top_ups",
+    "test_negative_amount_invalid",
+    "test_missing_wallet_key_raises"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 26,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_amount_invalid"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 26,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_top_up_success",
+    "test_top_up_float",
+    "test_multiple_top_ups",
+    "test_zero_amount_invalid",
+    "test_string_amount_raises",
+    "test_missing_wallet_key_raises"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 26,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 26,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_amount_invalid"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "RVR",
+   "line": 27,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_amount_invalid",
+    "test_negative_amount_invalid"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 27,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_amount_invalid",
+    "test_negative_amount_invalid"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 27,
+   "desc": "'Invalid amount' -> 'XXInvalid amountXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_amount_invalid",
+    "test_negative_amount_invalid"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "ASR",
+   "line": 28,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_top_up_success",
+    "test_top_up_float",
+    "test_multiple_top_ups"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 28,
+   "desc": "'wallet_balance' -> 'XXwallet_balanceXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_top_up_success",
+    "test_top_up_float",
+    "test_multiple_top_ups"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "RVR",
+   "line": 29,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_top_up_success",
+    "test_top_up_float"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 29,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_top_up_success",
+    "test_top_up_float"
+   ]
+  }
+ ],
+ "mutants_generated": 20
+}

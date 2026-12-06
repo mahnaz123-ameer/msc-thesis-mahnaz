@@ -1,0 +1,488 @@
+{
+ "key": "5adaf5adf3e9751e719f7395a7ed92abd5d08ee5",
+ "module": "gemini/04_ecommerce_system/test_04_ecommerce_system__order__cancel_order.py",
+ "target": "04_ecommerce_system__order__cancel_order",
+ "target_file": "research_projects/04_ecommerce_system/order.py",
+ "function": "cancel_order",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_cancel_pending_order_default_reason": "passed",
+  "test_cancel_processing_order_custom_reason": "passed",
+  "test_cancel_order_does_not_affect_other_orders": "passed",
+  "test_cancel_order_not_found_in_empty_orders": "passed",
+  "test_cancel_order_not_found_in_non_empty_orders": "passed",
+  "test_cancel_shipped_order_fails": "passed",
+  "test_cancel_delivered_order_fails": "passed",
+  "test_cancel_already_cancelled_order_fails": "passed",
+  "test_cancel_order_twice_returns_already_cancelled": "passed",
+  "test_cancel_order_with_integer_id": "passed",
+  "test_cancel_order_with_empty_or_none_reason[0]": "passed",
+  "test_cancel_order_with_empty_or_none_reason[1]": "passed",
+  "test_cancel_order_status_comparison_is_case_sensitive": "passed",
+  "test_cancel_order_invalid_orders_none_raises_type_error": "passed",
+  "test_cancel_order_invalid_orders_non_iterable_raises_type_error": "passed",
+  "test_cancel_order_missing_status_key_raises_key_error": "passed",
+  "test_cancel_order_none_order_entry_raises_type_error": "passed",
+  "test_cancel_order_unhashable_order_id_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 23,
+   "desc": "'Customer request' -> 'XXCustomer requestXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_cancel_pending_order_default_reason"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "COI",
+   "line": 25,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_cancel_pending_order_default_reason",
+    "test_cancel_processing_order_custom_reason",
+    "test_cancel_order_does_not_affect_other_orders",
+    "test_cancel_order_not_found_in_empty_orders",
+    "test_cancel_order_not_found_in_non_empty_orders",
+    "test_cancel_shipped_order_fails",
+    "test_cancel_delivered_order_fails",
+    "test_cancel_already_cancelled_order_fails",
+    "test_cancel_order_twice_returns_already_cancelled",
+    "test_cancel_order_with_integer_id",
+    "test_cancel_order_with_empty_or_none_reason[0]",
+    "test_cancel_order_with_empty_or_none_reason[1]",
+    "test_cancel_order_status_comparison_is_case_sensitive",
+    "test_cancel_order_missing_status_key_raises_key_error",
+    "test_cancel_order_none_order_entry_raises_type_error"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 25,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_cancel_pending_order_default_reason",
+    "test_cancel_processing_order_custom_reason",
+    "test_cancel_order_does_not_affect_other_orders",
+    "test_cancel_order_not_found_in_empty_orders",
+    "test_cancel_order_not_found_in_non_empty_orders",
+    "test_cancel_shipped_order_fails",
+    "test_cancel_delivered_order_fails",
+    "test_cancel_already_cancelled_order_fails",
+    "test_cancel_order_twice_returns_already_cancelled",
+    "test_cancel_order_with_integer_id",
+    "test_cancel_order_with_empty_or_none_reason[0]",
+    "test_cancel_order_with_empty_or_none_reason[1]",
+    "test_cancel_order_status_comparison_is_case_sensitive",
+    "test_cancel_order_missing_status_key_raises_key_error",
+    "test_cancel_order_none_order_entry_raises_type_error"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "RVR",
+   "line": 26,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_cancel_order_not_found_in_empty_orders",
+    "test_cancel_order_not_found_in_non_empty_orders"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 26,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_cancel_order_not_found_in_empty_orders",
+    "test_cancel_order_not_found_in_non_empty_orders"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 26,
+   "desc": "'Order not found' -> 'XXOrder not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_cancel_order_not_found_in_empty_orders",
+    "test_cancel_order_not_found_in_non_empty_orders"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "COI",
+   "line": 27,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_cancel_pending_order_default_reason",
+    "test_cancel_processing_order_custom_reason",
+    "test_cancel_order_does_not_affect_other_orders",
+    "test_cancel_shipped_order_fails",
+    "test_cancel_delivered_order_fails",
+    "test_cancel_already_cancelled_order_fails",
+    "test_cancel_order_twice_returns_already_cancelled",
+    "test_cancel_order_with_integer_id",
+    "test_cancel_order_with_empty_or_none_reason[0]",
+    "test_cancel_order_with_empty_or_none_reason[1]",
+    "test_cancel_order_status_comparison_is_case_sensitive"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 27,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_cancel_pending_order_default_reason",
+    "test_cancel_processing_order_custom_reason",
+    "test_cancel_order_does_not_affect_other_orders",
+    "test_cancel_shipped_order_fails",
+    "test_cancel_delivered_order_fails",
+    "test_cancel_already_cancelled_order_fails",
+    "test_cancel_order_twice_returns_already_cancelled",
+    "test_cancel_order_with_integer_id",
+    "test_cancel_order_with_empty_or_none_reason[0]",
+    "test_cancel_order_with_empty_or_none_reason[1]",
+    "test_cancel_order_status_comparison_is_case_sensitive"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 27,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_cancel_pending_order_default_reason",
+    "test_cancel_processing_order_custom_reason",
+    "test_cancel_order_does_not_affect_other_orders",
+    "test_cancel_shipped_order_fails",
+    "test_cancel_delivered_order_fails",
+    "test_cancel_already_cancelled_order_fails",
+    "test_cancel_order_twice_returns_already_cancelled",
+    "test_cancel_order_with_integer_id",
+    "test_cancel_order_with_empty_or_none_reason[0]",
+    "test_cancel_order_with_empty_or_none_reason[1]",
+    "test_cancel_order_status_comparison_is_case_sensitive"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 27,
+   "desc": "'shipped' -> 'XXshippedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_cancel_shipped_order_fails"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 27,
+   "desc": "'delivered' -> 'XXdeliveredXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_cancel_delivered_order_fails"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "RVR",
+   "line": 28,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_cancel_shipped_order_fails",
+    "test_cancel_delivered_order_fails"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 28,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_cancel_shipped_order_fails",
+    "test_cancel_delivered_order_fails"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 28,
+   "desc": "'Cannot cancel shipped or delivered order' -> 'XXCannot cancel shipped or delive",
+   "status": "ok",
+   "killed_by": [
+    "test_cancel_shipped_order_fails",
+    "test_cancel_delivered_order_fails"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "COI",
+   "line": 29,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_cancel_pending_order_default_reason",
+    "test_cancel_processing_order_custom_reason",
+    "test_cancel_order_does_not_affect_other_orders",
+    "test_cancel_already_cancelled_order_fails",
+    "test_cancel_order_twice_returns_already_cancelled",
+    "test_cancel_order_with_integer_id",
+    "test_cancel_order_with_empty_or_none_reason[0]",
+    "test_cancel_order_with_empty_or_none_reason[1]",
+    "test_cancel_order_status_comparison_is_case_sensitive"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 29,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_cancel_already_cancelled_order_fails",
+    "test_cancel_order_twice_returns_already_cancelled",
+    "test_cancel_order_status_comparison_is_case_sensitive"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "ROR",
+   "line": 29,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_cancel_order_status_comparison_is_case_sensitive"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 29,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_cancel_pending_order_default_reason",
+    "test_cancel_processing_order_custom_reason",
+    "test_cancel_order_does_not_affect_other_orders",
+    "test_cancel_already_cancelled_order_fails",
+    "test_cancel_order_twice_returns_already_cancelled",
+    "test_cancel_order_with_integer_id",
+    "test_cancel_order_with_empty_or_none_reason[0]",
+    "test_cancel_order_with_empty_or_none_reason[1]"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 29,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_cancel_pending_order_default_reason",
+    "test_cancel_processing_order_custom_reason",
+    "test_cancel_order_does_not_affect_other_orders",
+    "test_cancel_order_twice_returns_already_cancelled",
+    "test_cancel_order_with_integer_id",
+    "test_cancel_order_with_empty_or_none_reason[0]",
+    "test_cancel_order_with_empty_or_none_reason[1]"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 29,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_cancel_pending_order_default_reason",
+    "test_cancel_processing_order_custom_reason",
+    "test_cancel_order_does_not_affect_other_orders",
+    "test_cancel_already_cancelled_order_fails",
+    "test_cancel_order_twice_returns_already_cancelled",
+    "test_cancel_order_with_integer_id",
+    "test_cancel_order_with_empty_or_none_reason[0]",
+    "test_cancel_order_with_empty_or_none_reason[1]",
+    "test_cancel_order_status_comparison_is_case_sensitive"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 29,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_cancel_pending_order_default_reason",
+    "test_cancel_processing_order_custom_reason",
+    "test_cancel_order_does_not_affect_other_orders",
+    "test_cancel_already_cancelled_order_fails",
+    "test_cancel_order_twice_returns_already_cancelled",
+    "test_cancel_order_with_integer_id",
+    "test_cancel_order_with_empty_or_none_reason[0]",
+    "test_cancel_order_with_empty_or_none_reason[1]",
+    "test_cancel_order_status_comparison_is_case_sensitive"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 29,
+   "desc": "'cancelled' -> 'XXcancelledXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_cancel_already_cancelled_order_fails",
+    "test_cancel_order_twice_returns_already_cancelled"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "RVR",
+   "line": 30,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_cancel_already_cancelled_order_fails",
+    "test_cancel_order_twice_returns_already_cancelled"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 30,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_cancel_already_cancelled_order_fails",
+    "test_cancel_order_twice_returns_already_cancelled"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 30,
+   "desc": "'Order already cancelled' -> 'XXOrder already cancelledXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_cancel_already_cancelled_order_fails",
+    "test_cancel_order_twice_returns_already_cancelled"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 31,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_cancel_pending_order_default_reason",
+    "test_cancel_processing_order_custom_reason",
+    "test_cancel_order_does_not_affect_other_orders",
+    "test_cancel_order_twice_returns_already_cancelled",
+    "test_cancel_order_with_integer_id",
+    "test_cancel_order_with_empty_or_none_reason[0]",
+    "test_cancel_order_with_empty_or_none_reason[1]",
+    "test_cancel_order_status_comparison_is_case_sensitive"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 31,
+   "desc": "'cancelled' -> 'XXcancelledXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_cancel_pending_order_default_reason",
+    "test_cancel_processing_order_custom_reason",
+    "test_cancel_order_does_not_affect_other_orders",
+    "test_cancel_order_twice_returns_already_cancelled",
+    "test_cancel_order_with_integer_id",
+    "test_cancel_order_with_empty_or_none_reason[0]",
+    "test_cancel_order_with_empty_or_none_reason[1]",
+    "test_cancel_order_status_comparison_is_case_sensitive"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 32,
+   "desc": "'cancellation_reason' -> 'XXcancellation_reasonXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_cancel_pending_order_default_reason",
+    "test_cancel_processing_order_custom_reason",
+    "test_cancel_order_twice_returns_already_cancelled",
+    "test_cancel_order_with_empty_or_none_reason[0]",
+    "test_cancel_order_with_empty_or_none_reason[1]"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "RVR",
+   "line": 33,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_cancel_pending_order_default_reason",
+    "test_cancel_processing_order_custom_reason",
+    "test_cancel_order_does_not_affect_other_orders",
+    "test_cancel_order_twice_returns_already_cancelled",
+    "test_cancel_order_with_integer_id",
+    "test_cancel_order_with_empty_or_none_reason[0]",
+    "test_cancel_order_with_empty_or_none_reason[1]",
+    "test_cancel_order_status_comparison_is_case_sensitive"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "CRP",
+   "line": 33,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_cancel_pending_order_default_reason",
+    "test_cancel_processing_order_custom_reason",
+    "test_cancel_order_does_not_affect_other_orders",
+    "test_cancel_order_twice_returns_already_cancelled",
+    "test_cancel_order_with_integer_id",
+    "test_cancel_order_with_empty_or_none_reason[0]",
+    "test_cancel_order_with_empty_or_none_reason[1]",
+    "test_cancel_order_status_comparison_is_case_sensitive"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "CRP",
+   "line": 33,
+   "desc": "'Order cancelled' -> 'XXOrder cancelledXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_cancel_pending_order_default_reason",
+    "test_cancel_processing_order_custom_reason",
+    "test_cancel_order_does_not_affect_other_orders",
+    "test_cancel_order_twice_returns_already_cancelled",
+    "test_cancel_order_with_integer_id",
+    "test_cancel_order_with_empty_or_none_reason[0]",
+    "test_cancel_order_with_empty_or_none_reason[1]",
+    "test_cancel_order_status_comparison_is_case_sensitive"
+   ]
+  }
+ ],
+ "mutants_generated": 31
+}

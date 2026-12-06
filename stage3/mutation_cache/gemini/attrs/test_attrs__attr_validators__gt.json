@@ -1,0 +1,42 @@
+{
+ "key": "d170f56d36d1ed115fc25ba22189b93ebe7d22e5",
+ "module": "gemini/attrs/test_attrs__attr_validators__gt.py",
+ "target": "attrs__attr.validators__gt",
+ "target_file": "research_projects/attrs/src/attr/validators.py",
+ "function": "gt",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_gt_normal_case": "passed",
+  "test_gt_equal_to_bound": "passed",
+  "test_gt_less_than_bound": "passed",
+  "test_gt_different_types": "passed",
+  "test_gt_repr": "failed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 536,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_gt_equal_to_bound",
+    "test_gt_less_than_bound",
+    "test_gt_different_types"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 536,
+   "desc": "'>' -> 'XX>XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_gt_equal_to_bound",
+    "test_gt_less_than_bound"
+   ]
+  }
+ ],
+ "mutants_generated": 2
+}

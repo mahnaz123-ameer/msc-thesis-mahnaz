@@ -1,0 +1,164 @@
+{
+ "key": "ba24d71c35777e76aea9f65c85cd8e2340db2cb3",
+ "module": "gemini/black/test_black__black___init____validate_metadata.py",
+ "target": "black__black.__init____validate_metadata",
+ "target_file": "research_projects/black/src/black/__init__.py",
+ "function": "validate_metadata",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_validate_metadata_python_language": "passed",
+  "test_validate_metadata_empty_dict": "passed",
+  "test_validate_metadata_missing_language_info": "passed",
+  "test_validate_metadata_missing_name": "passed",
+  "test_validate_metadata_none_language_name": "passed",
+  "test_validate_metadata_non_python_raises_nothing_changed": "passed",
+  "test_validate_metadata_case_sensitive_non_python": "passed",
+  "test_validate_metadata_invalid_input_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 1343,
+   "desc": "'metadata' -> 'XXmetadataXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_validate_metadata_non_python_raises_nothing_changed",
+    "test_validate_metadata_case_sensitive_non_python"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 1343,
+   "desc": "'language_info' -> 'XXlanguage_infoXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_validate_metadata_non_python_raises_nothing_changed",
+    "test_validate_metadata_case_sensitive_non_python"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 1343,
+   "desc": "'name' -> 'XXnameXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_validate_metadata_non_python_raises_nothing_changed",
+    "test_validate_metadata_case_sensitive_non_python"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "COI",
+   "line": 1344,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_validate_metadata_python_language",
+    "test_validate_metadata_empty_dict",
+    "test_validate_metadata_missing_language_info",
+    "test_validate_metadata_missing_name",
+    "test_validate_metadata_none_language_name",
+    "test_validate_metadata_non_python_raises_nothing_changed",
+    "test_validate_metadata_case_sensitive_non_python"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "LCR",
+   "line": 1344,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_validate_metadata_python_language",
+    "test_validate_metadata_empty_dict",
+    "test_validate_metadata_missing_language_info",
+    "test_validate_metadata_missing_name",
+    "test_validate_metadata_none_language_name"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 1344,
+   "desc": "IsNot -> Is",
+   "status": "ok",
+   "killed_by": [
+    "test_validate_metadata_empty_dict",
+    "test_validate_metadata_missing_language_info",
+    "test_validate_metadata_missing_name",
+    "test_validate_metadata_none_language_name",
+    "test_validate_metadata_non_python_raises_nothing_changed",
+    "test_validate_metadata_case_sensitive_non_python"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 1344,
+   "desc": "NotEq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_validate_metadata_non_python_raises_nothing_changed"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 1344,
+   "desc": "NotEq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_validate_metadata_python_language",
+    "test_validate_metadata_non_python_raises_nothing_changed"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 1344,
+   "desc": "NotEq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_validate_metadata_case_sensitive_non_python"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 1344,
+   "desc": "NotEq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_validate_metadata_python_language",
+    "test_validate_metadata_case_sensitive_non_python"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 1344,
+   "desc": "NotEq -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_validate_metadata_python_language",
+    "test_validate_metadata_non_python_raises_nothing_changed",
+    "test_validate_metadata_case_sensitive_non_python"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 1344,
+   "desc": "'python' -> 'XXpythonXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_validate_metadata_python_language"
+   ]
+  }
+ ],
+ "mutants_generated": 12
+}

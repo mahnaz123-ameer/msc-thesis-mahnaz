@@ -1,0 +1,144 @@
+{
+ "key": "a0edbd28984eb3d3f1be860d78980623a0f7283d",
+ "module": "claude/01_university_management/test_01_university_management__library__has_exceeded_borrow_limit.py",
+ "target": "01_university_management__library__has_exceeded_borrow_limit",
+ "target_file": "research_projects/01_university_management/library.py",
+ "function": "has_exceeded_borrow_limit",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_below_default_limit": "passed",
+  "test_one_below_default_limit": "passed",
+  "test_at_default_limit_counts_as_exceeded": "passed",
+  "test_above_default_limit": "passed",
+  "test_no_books_borrowed": "passed",
+  "test_unknown_student": "passed",
+  "test_empty_borrowed_dict": "passed",
+  "test_custom_limit_reached": "passed",
+  "test_custom_limit_not_reached": "passed",
+  "test_zero_limit_always_true": "passed",
+  "test_invalid_max_books_type_raises": "passed",
+  "test_none_borrowed_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 98,
+   "desc": "5 -> 6",
+   "status": "ok",
+   "killed_by": [
+    "test_at_default_limit_counts_as_exceeded"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 98,
+   "desc": "5 -> 4",
+   "status": "ok",
+   "killed_by": [
+    "test_one_below_default_limit"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 100,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_below_default_limit",
+    "test_one_below_default_limit",
+    "test_at_default_limit_counts_as_exceeded",
+    "test_above_default_limit",
+    "test_no_books_borrowed",
+    "test_unknown_student",
+    "test_empty_borrowed_dict",
+    "test_custom_limit_reached",
+    "test_custom_limit_not_reached",
+    "test_zero_limit_always_true",
+    "test_invalid_max_books_type_raises",
+    "test_none_borrowed_raises"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 100,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_below_default_limit",
+    "test_one_below_default_limit",
+    "test_at_default_limit_counts_as_exceeded",
+    "test_above_default_limit",
+    "test_no_books_borrowed",
+    "test_unknown_student",
+    "test_empty_borrowed_dict",
+    "test_custom_limit_reached",
+    "test_custom_limit_not_reached",
+    "test_zero_limit_always_true"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 100,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_below_default_limit",
+    "test_one_below_default_limit",
+    "test_above_default_limit",
+    "test_no_books_borrowed",
+    "test_unknown_student",
+    "test_empty_borrowed_dict",
+    "test_custom_limit_not_reached"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 100,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_at_default_limit_counts_as_exceeded",
+    "test_custom_limit_reached",
+    "test_zero_limit_always_true"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 100,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_above_default_limit",
+    "test_invalid_max_books_type_raises"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 100,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_below_default_limit",
+    "test_one_below_default_limit",
+    "test_at_default_limit_counts_as_exceeded",
+    "test_no_books_borrowed",
+    "test_unknown_student",
+    "test_empty_borrowed_dict",
+    "test_custom_limit_reached",
+    "test_custom_limit_not_reached",
+    "test_zero_limit_always_true",
+    "test_invalid_max_books_type_raises"
+   ]
+  }
+ ],
+ "mutants_generated": 8
+}

@@ -1,0 +1,407 @@
+{
+ "key": "e3c3ade4cf35fd04dd471073bfefaa742b28e5db",
+ "module": "gemini/01_university_management/test_01_university_management__attendance__has_consecutive_absences.py",
+ "target": "01_university_management__attendance__has_consecutive_absences",
+ "target_file": "research_projects/01_university_management/attendance.py",
+ "function": "has_consecutive_absences",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_student_not_in_records": "passed",
+  "test_course_not_in_records": "passed",
+  "test_no_absences": "passed",
+  "test_below_threshold": "passed",
+  "test_exact_threshold": "passed",
+  "test_above_threshold": "passed",
+  "test_reset_consecutive_absences": "passed",
+  "test_custom_threshold": "passed",
+  "test_unsorted_dates": "passed",
+  "test_empty_records_for_course": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 140,
+   "desc": "3 -> 4",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 140,
+   "desc": "3 -> 2",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 142,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_student_not_in_records",
+    "test_course_not_in_records",
+    "test_exact_threshold",
+    "test_above_threshold",
+    "test_custom_threshold",
+    "test_unsorted_dates"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "LCR",
+   "line": 142,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_student_not_in_records",
+    "test_course_not_in_records"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 142,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_student_not_in_records",
+    "test_exact_threshold",
+    "test_above_threshold",
+    "test_custom_threshold",
+    "test_unsorted_dates"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 142,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_course_not_in_records",
+    "test_exact_threshold",
+    "test_above_threshold",
+    "test_custom_threshold",
+    "test_unsorted_dates"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "RVR",
+   "line": 143,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_student_not_in_records",
+    "test_course_not_in_records"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 143,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_student_not_in_records",
+    "test_course_not_in_records"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 145,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_reset_consecutive_absences",
+    "test_custom_threshold"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 145,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_custom_threshold",
+    "test_unsorted_dates"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "COI",
+   "line": 147,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_no_absences",
+    "test_exact_threshold",
+    "test_above_threshold",
+    "test_custom_threshold",
+    "test_unsorted_dates"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 147,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_exact_threshold",
+    "test_above_threshold",
+    "test_custom_threshold",
+    "test_unsorted_dates"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 147,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 147,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_no_absences",
+    "test_exact_threshold",
+    "test_above_threshold",
+    "test_custom_threshold",
+    "test_unsorted_dates"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 147,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_no_absences",
+    "test_below_threshold",
+    "test_reset_consecutive_absences"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 147,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_no_absences",
+    "test_exact_threshold",
+    "test_above_threshold",
+    "test_custom_threshold",
+    "test_unsorted_dates"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 147,
+   "desc": "'absent' -> 'XXabsentXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_exact_threshold",
+    "test_above_threshold",
+    "test_custom_threshold",
+    "test_unsorted_dates"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ASR",
+   "line": 148,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_exact_threshold",
+    "test_above_threshold",
+    "test_custom_threshold",
+    "test_unsorted_dates"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 148,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_below_threshold",
+    "test_reset_consecutive_absences",
+    "test_custom_threshold"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 148,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_exact_threshold",
+    "test_above_threshold",
+    "test_custom_threshold",
+    "test_unsorted_dates"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "COI",
+   "line": 149,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_below_threshold",
+    "test_reset_consecutive_absences",
+    "test_custom_threshold"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 149,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_below_threshold",
+    "test_reset_consecutive_absences",
+    "test_custom_threshold"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "ROR",
+   "line": 149,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_below_threshold",
+    "test_reset_consecutive_absences",
+    "test_custom_threshold"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "ROR",
+   "line": 149,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_exact_threshold",
+    "test_custom_threshold",
+    "test_unsorted_dates"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "ROR",
+   "line": 149,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m025",
+   "op": "ROR",
+   "line": 149,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_below_threshold",
+    "test_reset_consecutive_absences",
+    "test_custom_threshold"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "RVR",
+   "line": 150,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_exact_threshold",
+    "test_above_threshold",
+    "test_custom_threshold",
+    "test_unsorted_dates"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 150,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_exact_threshold",
+    "test_above_threshold",
+    "test_custom_threshold",
+    "test_unsorted_dates"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 152,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_below_threshold",
+    "test_reset_consecutive_absences"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "CRP",
+   "line": 152,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_exact_threshold"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "RVR",
+   "line": 153,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_no_absences",
+    "test_below_threshold",
+    "test_reset_consecutive_absences",
+    "test_custom_threshold",
+    "test_empty_records_for_course"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "CRP",
+   "line": 153,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_no_absences",
+    "test_below_threshold",
+    "test_reset_consecutive_absences",
+    "test_custom_threshold",
+    "test_empty_records_for_course"
+   ]
+  }
+ ],
+ "mutants_generated": 32
+}

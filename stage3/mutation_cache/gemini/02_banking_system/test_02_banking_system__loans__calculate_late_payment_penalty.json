@@ -1,0 +1,296 @@
+{
+ "key": "6fa93dcf5da2bb94e7f7e1061cc5d0b05eb5a236",
+ "module": "gemini/02_banking_system/test_02_banking_system__loans__calculate_late_payment_penalty.py",
+ "target": "02_banking_system__loans__calculate_late_payment_penalty",
+ "target_file": "research_projects/02_banking_system/loans.py",
+ "function": "calculate_late_payment_penalty",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_normal_case_default_rate": "passed",
+  "test_normal_case_custom_rate": "passed",
+  "test_zero_days_late": "passed",
+  "test_rounding_precision": "passed",
+  "test_invalid_emi_zero": "passed",
+  "test_invalid_emi_negative": "passed",
+  "test_invalid_days_late_negative": "passed",
+  "test_zero_penalty_rate": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 112,
+   "desc": "0.02 -> 1.02",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_default_rate",
+    "test_rounding_precision"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 112,
+   "desc": "0.02 -> -0.98",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_default_rate",
+    "test_rounding_precision"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 114,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_default_rate",
+    "test_normal_case_custom_rate",
+    "test_zero_days_late",
+    "test_rounding_precision",
+    "test_invalid_emi_zero",
+    "test_invalid_emi_negative",
+    "test_invalid_days_late_negative",
+    "test_zero_penalty_rate"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "LCR",
+   "line": 114,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_emi_zero",
+    "test_invalid_emi_negative",
+    "test_invalid_days_late_negative"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 114,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_emi_zero"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 114,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_default_rate",
+    "test_normal_case_custom_rate",
+    "test_zero_days_late",
+    "test_rounding_precision",
+    "test_invalid_emi_zero",
+    "test_invalid_emi_negative",
+    "test_zero_penalty_rate"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 114,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_default_rate",
+    "test_normal_case_custom_rate",
+    "test_zero_days_late",
+    "test_rounding_precision",
+    "test_invalid_emi_negative",
+    "test_zero_penalty_rate"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 114,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_emi_negative"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 114,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_default_rate",
+    "test_normal_case_custom_rate",
+    "test_zero_days_late",
+    "test_rounding_precision",
+    "test_invalid_emi_zero",
+    "test_zero_penalty_rate"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 114,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 114,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_emi_zero"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 114,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_days_late"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 114,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_default_rate",
+    "test_normal_case_custom_rate",
+    "test_rounding_precision",
+    "test_invalid_days_late_negative",
+    "test_zero_penalty_rate"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 114,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_default_rate",
+    "test_normal_case_custom_rate",
+    "test_zero_days_late",
+    "test_rounding_precision",
+    "test_invalid_days_late_negative",
+    "test_zero_penalty_rate"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 114,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_days_late",
+    "test_invalid_days_late_negative"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 114,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_default_rate",
+    "test_normal_case_custom_rate",
+    "test_rounding_precision",
+    "test_zero_penalty_rate"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 114,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_days_late"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 114,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_days_late_negative"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "RVR",
+   "line": 116,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_default_rate",
+    "test_normal_case_custom_rate",
+    "test_zero_days_late",
+    "test_rounding_precision",
+    "test_zero_penalty_rate"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "AOR",
+   "line": 116,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_default_rate",
+    "test_normal_case_custom_rate",
+    "test_zero_days_late",
+    "test_rounding_precision"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "AOR",
+   "line": 116,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_default_rate",
+    "test_normal_case_custom_rate",
+    "test_rounding_precision",
+    "test_zero_penalty_rate"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 116,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 116,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 23
+}

@@ -1,0 +1,250 @@
+{
+ "key": "a10e821175eb7cd63b171fd77880d1a5f472c680",
+ "module": "chatgpt/03_hospital_management/test_03_hospital_management__ward__get_occupancy_rate.py",
+ "target": "03_hospital_management__ward__get_occupancy_rate",
+ "target_file": "research_projects/03_hospital_management/ward.py",
+ "function": "get_occupancy_rate",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_get_occupancy_rate_01_normal_example": "passed",
+  "test_get_occupancy_rate_02_empty_wards": "passed",
+  "test_get_occupancy_rate_03_none_input_wards": "passed",
+  "test_get_occupancy_rate_04_unmatched_key_wards": "passed",
+  "test_get_occupancy_rate_05_empty_string_ward_id": "passed",
+  "test_get_occupancy_rate_06_missing_value_ward_id": "passed",
+  "test_get_occupancy_rate_07_none_input_ward_id": "passed",
+  "test_get_occupancy_rate_08_alternate_value_ward_id": "passed",
+  "test_get_occupancy_rate_09_combined_boundary_inputs": "passed",
+  "test_get_occupancy_rate_10_combined_boundary_inputs": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 69,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_get_occupancy_rate_01_normal_example",
+    "test_get_occupancy_rate_02_empty_wards",
+    "test_get_occupancy_rate_04_unmatched_key_wards",
+    "test_get_occupancy_rate_05_empty_string_ward_id",
+    "test_get_occupancy_rate_06_missing_value_ward_id",
+    "test_get_occupancy_rate_07_none_input_ward_id",
+    "test_get_occupancy_rate_08_alternate_value_ward_id",
+    "test_get_occupancy_rate_09_combined_boundary_inputs"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 69,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_get_occupancy_rate_01_normal_example",
+    "test_get_occupancy_rate_02_empty_wards",
+    "test_get_occupancy_rate_04_unmatched_key_wards",
+    "test_get_occupancy_rate_05_empty_string_ward_id",
+    "test_get_occupancy_rate_06_missing_value_ward_id",
+    "test_get_occupancy_rate_07_none_input_ward_id",
+    "test_get_occupancy_rate_08_alternate_value_ward_id",
+    "test_get_occupancy_rate_09_combined_boundary_inputs"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 72,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_get_occupancy_rate_01_normal_example"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 72,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 72,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 72,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_get_occupancy_rate_01_normal_example"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 72,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_get_occupancy_rate_01_normal_example"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 72,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_get_occupancy_rate_01_normal_example"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 72,
+   "desc": "'total_beds' -> 'XXtotal_bedsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_get_occupancy_rate_01_normal_example"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 72,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 72,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "RVR",
+   "line": 73,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 73,
+   "desc": "0.0 -> 1.0",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 73,
+   "desc": "0.0 -> -1.0",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m014",
+   "op": "RVR",
+   "line": 74,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_occupancy_rate_01_normal_example"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "AOR",
+   "line": 74,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_get_occupancy_rate_01_normal_example"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "AOR",
+   "line": 74,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_get_occupancy_rate_01_normal_example"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 74,
+   "desc": "'occupied_beds' -> 'XXoccupied_bedsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_get_occupancy_rate_01_normal_example"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 74,
+   "desc": "'total_beds' -> 'XXtotal_bedsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_get_occupancy_rate_01_normal_example"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 74,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_get_occupancy_rate_01_normal_example"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 74,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_get_occupancy_rate_01_normal_example"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 74,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 74,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 23
+}

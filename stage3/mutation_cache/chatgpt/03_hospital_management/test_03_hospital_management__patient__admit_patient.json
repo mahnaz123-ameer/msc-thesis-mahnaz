@@ -1,0 +1,173 @@
+{
+ "key": "b046fe75d7a72f602b489b061aa8f28ce0fc0ca3",
+ "module": "chatgpt/03_hospital_management/test_03_hospital_management__patient__admit_patient.py",
+ "target": "03_hospital_management__patient__admit_patient",
+ "target_file": "research_projects/03_hospital_management/patient.py",
+ "function": "admit_patient",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_admit_patient_01_normal_example": "passed",
+  "test_admit_patient_02_empty_patients": "passed",
+  "test_admit_patient_03_none_input_patients": "passed",
+  "test_admit_patient_04_unmatched_key_patients": "passed",
+  "test_admit_patient_05_empty_string_patient_id": "passed",
+  "test_admit_patient_06_missing_value_patient_id": "passed",
+  "test_admit_patient_07_none_input_patient_id": "passed",
+  "test_admit_patient_08_alternate_value_patient_id": "passed",
+  "test_admit_patient_09_empty_string_ward": "passed",
+  "test_admit_patient_10_missing_value_ward": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 40,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_admit_patient_02_empty_patients",
+    "test_admit_patient_04_unmatched_key_patients",
+    "test_admit_patient_05_empty_string_patient_id",
+    "test_admit_patient_06_missing_value_patient_id",
+    "test_admit_patient_07_none_input_patient_id",
+    "test_admit_patient_08_alternate_value_patient_id"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 40,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_admit_patient_02_empty_patients",
+    "test_admit_patient_04_unmatched_key_patients",
+    "test_admit_patient_05_empty_string_patient_id",
+    "test_admit_patient_06_missing_value_patient_id",
+    "test_admit_patient_07_none_input_patient_id",
+    "test_admit_patient_08_alternate_value_patient_id"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 41,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_admit_patient_02_empty_patients",
+    "test_admit_patient_04_unmatched_key_patients",
+    "test_admit_patient_05_empty_string_patient_id",
+    "test_admit_patient_06_missing_value_patient_id",
+    "test_admit_patient_07_none_input_patient_id",
+    "test_admit_patient_08_alternate_value_patient_id"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 41,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 41,
+   "desc": "'Patient not found' -> 'XXPatient not foundXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 42,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 42,
+   "desc": "'admitted' -> 'XXadmittedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_admit_patient_01_normal_example",
+    "test_admit_patient_09_empty_string_ward",
+    "test_admit_patient_10_missing_value_ward"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 43,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 43,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 43,
+   "desc": "'Patient already admitted' -> 'XXPatient already admittedXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 44,
+   "desc": "'admitted' -> 'XXadmittedXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 44,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 45,
+   "desc": "'ward' -> 'XXwardXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "RVR",
+   "line": 46,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_admit_patient_01_normal_example",
+    "test_admit_patient_09_empty_string_ward",
+    "test_admit_patient_10_missing_value_ward"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 46,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 15
+}

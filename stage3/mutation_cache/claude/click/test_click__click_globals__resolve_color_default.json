@@ -1,0 +1,121 @@
+{
+ "key": "9395436687c3334eb143fce4c885f01dd8f94574",
+ "module": "claude/click/test_click__click_globals__resolve_color_default.py",
+ "target": "click__click.globals__resolve_color_default",
+ "target_file": "research_projects/click/src/click/globals.py",
+ "function": "resolve_color_default",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_explicit_true_returned": "passed",
+  "test_explicit_false_returned": "passed",
+  "test_none_without_context_returns_none": "passed",
+  "test_uses_context_color_true": "passed",
+  "test_uses_context_color_false": "passed",
+  "test_context_color_default_none": "passed",
+  "test_explicit_value_overrides_context": "passed",
+  "test_child_context_inherits_color": "passed",
+  "test_after_context_exit_returns_none": "passed",
+  "test_non_bool_value_returned_unchanged": "passed",
+  "test_inside_command_invocation": "failed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 59,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_explicit_true_returned",
+    "test_explicit_false_returned",
+    "test_uses_context_color_true",
+    "test_uses_context_color_false",
+    "test_explicit_value_overrides_context",
+    "test_child_context_inherits_color",
+    "test_non_bool_value_returned_unchanged"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 59,
+   "desc": "IsNot -> Is",
+   "status": "ok",
+   "killed_by": [
+    "test_explicit_true_returned",
+    "test_explicit_false_returned",
+    "test_uses_context_color_true",
+    "test_uses_context_color_false",
+    "test_explicit_value_overrides_context",
+    "test_child_context_inherits_color",
+    "test_non_bool_value_returned_unchanged"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 60,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_explicit_true_returned",
+    "test_explicit_false_returned",
+    "test_explicit_value_overrides_context",
+    "test_non_bool_value_returned_unchanged"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 62,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_none_without_context_returns_none",
+    "test_after_context_exit_returns_none"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "COI",
+   "line": 64,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_none_without_context_returns_none",
+    "test_uses_context_color_true",
+    "test_uses_context_color_false",
+    "test_child_context_inherits_color",
+    "test_after_context_exit_returns_none"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 64,
+   "desc": "IsNot -> Is",
+   "status": "ok",
+   "killed_by": [
+    "test_none_without_context_returns_none",
+    "test_uses_context_color_true",
+    "test_uses_context_color_false",
+    "test_child_context_inherits_color",
+    "test_after_context_exit_returns_none"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "RVR",
+   "line": 65,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_uses_context_color_true",
+    "test_uses_context_color_false",
+    "test_child_context_inherits_color"
+   ]
+  }
+ ],
+ "mutants_generated": 7
+}

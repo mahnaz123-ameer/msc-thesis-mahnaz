@@ -1,0 +1,266 @@
+{
+ "key": "09d349f2b869548756ad67803c1a06c37fb33f2e",
+ "module": "gemini/02_banking_system/test_02_banking_system__fraud__calculate_risk_score.py",
+ "target": "02_banking_system__fraud__calculate_risk_score",
+ "target_file": "research_projects/02_banking_system/fraud.py",
+ "function": "calculate_risk_score",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_calculate_risk_score_empty_factors": "passed",
+  "test_calculate_risk_score_none_factors": "passed",
+  "test_calculate_risk_score_single_true_factors": "passed",
+  "test_calculate_risk_score_all_false_factors": "passed",
+  "test_calculate_risk_score_mixed_factors": "passed",
+  "test_calculate_risk_score_max_cap": "passed",
+  "test_calculate_risk_score_unknown_keys": "passed",
+  "test_calculate_risk_score_falsy_values": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "UOD",
+   "line": 31,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_risk_score_single_true_factors",
+    "test_calculate_risk_score_mixed_factors",
+    "test_calculate_risk_score_max_cap",
+    "test_calculate_risk_score_unknown_keys",
+    "test_calculate_risk_score_falsy_values"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "RVR",
+   "line": 32,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_risk_score_empty_factors",
+    "test_calculate_risk_score_none_factors"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 32,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_risk_score_empty_factors",
+    "test_calculate_risk_score_none_factors"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 32,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_risk_score_empty_factors",
+    "test_calculate_risk_score_none_factors"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 34,
+   "desc": "'amount_anomaly' -> 'XXamount_anomalyXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_risk_score_single_true_factors",
+    "test_calculate_risk_score_mixed_factors",
+    "test_calculate_risk_score_max_cap",
+    "test_calculate_risk_score_unknown_keys",
+    "test_calculate_risk_score_falsy_values"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 35,
+   "desc": "'velocity' -> 'XXvelocityXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_risk_score_single_true_factors",
+    "test_calculate_risk_score_max_cap"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 36,
+   "desc": "'location_mismatch' -> 'XXlocation_mismatchXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_risk_score_single_true_factors",
+    "test_calculate_risk_score_max_cap"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 37,
+   "desc": "'odd_hour' -> 'XXodd_hourXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_risk_score_single_true_factors",
+    "test_calculate_risk_score_mixed_factors",
+    "test_calculate_risk_score_max_cap",
+    "test_calculate_risk_score_falsy_values"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 34,
+   "desc": "30 -> 31",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_risk_score_single_true_factors",
+    "test_calculate_risk_score_mixed_factors",
+    "test_calculate_risk_score_unknown_keys",
+    "test_calculate_risk_score_falsy_values"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 34,
+   "desc": "30 -> 29",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_risk_score_single_true_factors",
+    "test_calculate_risk_score_mixed_factors",
+    "test_calculate_risk_score_max_cap",
+    "test_calculate_risk_score_unknown_keys",
+    "test_calculate_risk_score_falsy_values"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 35,
+   "desc": "25 -> 26",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_risk_score_single_true_factors"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 35,
+   "desc": "25 -> 24",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_risk_score_single_true_factors",
+    "test_calculate_risk_score_max_cap"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 36,
+   "desc": "35 -> 36",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_risk_score_single_true_factors"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 36,
+   "desc": "35 -> 34",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_risk_score_single_true_factors",
+    "test_calculate_risk_score_max_cap"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 37,
+   "desc": "10 -> 11",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_risk_score_single_true_factors",
+    "test_calculate_risk_score_mixed_factors",
+    "test_calculate_risk_score_falsy_values"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 37,
+   "desc": "10 -> 9",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_risk_score_single_true_factors",
+    "test_calculate_risk_score_mixed_factors",
+    "test_calculate_risk_score_max_cap",
+    "test_calculate_risk_score_falsy_values"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 39,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_risk_score_unknown_keys"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 39,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_risk_score_max_cap",
+    "test_calculate_risk_score_unknown_keys"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "RVR",
+   "line": 40,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_risk_score_single_true_factors",
+    "test_calculate_risk_score_all_false_factors",
+    "test_calculate_risk_score_mixed_factors",
+    "test_calculate_risk_score_max_cap",
+    "test_calculate_risk_score_unknown_keys",
+    "test_calculate_risk_score_falsy_values"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 40,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 40,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_risk_score_max_cap"
+   ]
+  }
+ ],
+ "mutants_generated": 21
+}

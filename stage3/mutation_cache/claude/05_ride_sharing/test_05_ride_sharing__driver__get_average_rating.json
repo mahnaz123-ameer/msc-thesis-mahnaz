@@ -1,0 +1,177 @@
+{
+ "key": "4439583ccaf02c60e211355a15ba5fba33ca17bd",
+ "module": "claude/05_ride_sharing/test_05_ride_sharing__driver__get_average_rating.py",
+ "target": "05_ride_sharing__driver__get_average_rating",
+ "target_file": "research_projects/05_ride_sharing/driver.py",
+ "function": "get_average_rating",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_average_of_ratings": "passed",
+  "test_rounded_two_decimals": "passed",
+  "test_single_rating": "passed",
+  "test_empty_ratings_default_five": "passed",
+  "test_none_ratings_default_five": "passed",
+  "test_unknown_driver_returns_none": "passed",
+  "test_empty_drivers": "passed",
+  "test_float_ratings": "passed",
+  "test_does_not_mutate": "passed",
+  "test_missing_rating_key_raises": "passed",
+  "test_non_numeric_ratings_raise": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 87,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_average_of_ratings",
+    "test_rounded_two_decimals",
+    "test_single_rating",
+    "test_empty_ratings_default_five",
+    "test_none_ratings_default_five",
+    "test_unknown_driver_returns_none",
+    "test_empty_drivers",
+    "test_float_ratings",
+    "test_missing_rating_key_raises",
+    "test_non_numeric_ratings_raise"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 87,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_average_of_ratings",
+    "test_rounded_two_decimals",
+    "test_single_rating",
+    "test_empty_ratings_default_five",
+    "test_none_ratings_default_five",
+    "test_unknown_driver_returns_none",
+    "test_empty_drivers",
+    "test_float_ratings",
+    "test_missing_rating_key_raises",
+    "test_non_numeric_ratings_raise"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 89,
+   "desc": "'rating' -> 'XXratingXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_average_of_ratings",
+    "test_rounded_two_decimals",
+    "test_single_rating",
+    "test_empty_ratings_default_five",
+    "test_none_ratings_default_five",
+    "test_float_ratings",
+    "test_does_not_mutate",
+    "test_non_numeric_ratings_raise"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "UOD",
+   "line": 90,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_average_of_ratings",
+    "test_rounded_two_decimals",
+    "test_single_rating",
+    "test_empty_ratings_default_five",
+    "test_none_ratings_default_five",
+    "test_float_ratings",
+    "test_non_numeric_ratings_raise"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 91,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_ratings_default_five",
+    "test_none_ratings_default_five"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 91,
+   "desc": "5.0 -> 6.0",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_ratings_default_five",
+    "test_none_ratings_default_five"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 91,
+   "desc": "5.0 -> 4.0",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_ratings_default_five",
+    "test_none_ratings_default_five"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 92,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_average_of_ratings",
+    "test_rounded_two_decimals",
+    "test_single_rating",
+    "test_float_ratings",
+    "test_non_numeric_ratings_raise"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "AOR",
+   "line": 92,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_average_of_ratings",
+    "test_rounded_two_decimals",
+    "test_float_ratings"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 92,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_rounded_two_decimals",
+    "test_float_ratings"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 92,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_rounded_two_decimals",
+    "test_float_ratings"
+   ]
+  }
+ ],
+ "mutants_generated": 11
+}

@@ -1,0 +1,157 @@
+{
+ "key": "18ec93c72912224ddd78defeecd8b15c329bd96a",
+ "module": "chatgpt/03_hospital_management/test_03_hospital_management__patient__transfer_ward.py",
+ "target": "03_hospital_management__patient__transfer_ward",
+ "target_file": "research_projects/03_hospital_management/patient.py",
+ "function": "transfer_ward",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_transfer_ward_01_normal_example": "passed",
+  "test_transfer_ward_02_empty_patients": "passed",
+  "test_transfer_ward_03_none_input_patients": "passed",
+  "test_transfer_ward_04_unmatched_key_patients": "passed",
+  "test_transfer_ward_05_empty_string_patient_id": "passed",
+  "test_transfer_ward_06_missing_value_patient_id": "passed",
+  "test_transfer_ward_07_none_input_patient_id": "passed",
+  "test_transfer_ward_08_alternate_value_patient_id": "passed",
+  "test_transfer_ward_09_empty_string_new_ward": "passed",
+  "test_transfer_ward_10_missing_value_new_ward": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 145,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_transfer_ward_02_empty_patients",
+    "test_transfer_ward_04_unmatched_key_patients",
+    "test_transfer_ward_05_empty_string_patient_id",
+    "test_transfer_ward_06_missing_value_patient_id",
+    "test_transfer_ward_07_none_input_patient_id",
+    "test_transfer_ward_08_alternate_value_patient_id"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 145,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_transfer_ward_02_empty_patients",
+    "test_transfer_ward_04_unmatched_key_patients",
+    "test_transfer_ward_05_empty_string_patient_id",
+    "test_transfer_ward_06_missing_value_patient_id",
+    "test_transfer_ward_07_none_input_patient_id",
+    "test_transfer_ward_08_alternate_value_patient_id"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 146,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_transfer_ward_02_empty_patients",
+    "test_transfer_ward_04_unmatched_key_patients",
+    "test_transfer_ward_05_empty_string_patient_id",
+    "test_transfer_ward_06_missing_value_patient_id",
+    "test_transfer_ward_07_none_input_patient_id",
+    "test_transfer_ward_08_alternate_value_patient_id"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 146,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 146,
+   "desc": "'Patient not found' -> 'XXPatient not foundXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "UOD",
+   "line": 147,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 147,
+   "desc": "'admitted' -> 'XXadmittedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_transfer_ward_01_normal_example",
+    "test_transfer_ward_09_empty_string_new_ward",
+    "test_transfer_ward_10_missing_value_new_ward"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 148,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 148,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 148,
+   "desc": "'Patient is not admitted' -> 'XXPatient is not admittedXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 149,
+   "desc": "'ward' -> 'XXwardXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "RVR",
+   "line": 150,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_transfer_ward_01_normal_example",
+    "test_transfer_ward_09_empty_string_new_ward",
+    "test_transfer_ward_10_missing_value_new_ward"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 150,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 13
+}

@@ -1,0 +1,315 @@
+{
+ "key": "bd7987e863c3c3833ecb95d6eb8d8d45d1161753",
+ "module": "claude/02_banking_system/test_02_banking_system__fraud__lock_account_after_failed_attempts.py",
+ "target": "02_banking_system__fraud__lock_account_after_failed_attempts",
+ "target_file": "research_projects/02_banking_system/fraud.py",
+ "function": "lock_account_after_failed_attempts",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_locks_at_max_attempts": "passed",
+  "test_locks_above_max_attempts": "passed",
+  "test_one_below_max": "passed",
+  "test_zero_failed_attempts": "passed",
+  "test_custom_max_attempts": "passed",
+  "test_max_attempts_zero_locks_immediately": "passed",
+  "test_negative_failed_attempts": "passed",
+  "test_already_frozen_account_still_reports_locked": "passed",
+  "test_lock_adds_frozen_key_if_missing": "passed",
+  "test_unknown_account": "passed",
+  "test_none_attempts_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 73,
+   "desc": "3 -> 4",
+   "status": "ok",
+   "killed_by": [
+    "test_locks_at_max_attempts",
+    "test_one_below_max",
+    "test_zero_failed_attempts",
+    "test_negative_failed_attempts",
+    "test_already_frozen_account_still_reports_locked",
+    "test_lock_adds_frozen_key_if_missing"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 73,
+   "desc": "3 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_one_below_max",
+    "test_zero_failed_attempts",
+    "test_negative_failed_attempts"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 75,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_locks_at_max_attempts",
+    "test_locks_above_max_attempts",
+    "test_one_below_max",
+    "test_zero_failed_attempts",
+    "test_custom_max_attempts",
+    "test_max_attempts_zero_locks_immediately",
+    "test_negative_failed_attempts",
+    "test_already_frozen_account_still_reports_locked",
+    "test_lock_adds_frozen_key_if_missing",
+    "test_unknown_account",
+    "test_none_attempts_raises"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 75,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_locks_at_max_attempts",
+    "test_locks_above_max_attempts",
+    "test_one_below_max",
+    "test_zero_failed_attempts",
+    "test_custom_max_attempts",
+    "test_max_attempts_zero_locks_immediately",
+    "test_negative_failed_attempts",
+    "test_already_frozen_account_still_reports_locked",
+    "test_lock_adds_frozen_key_if_missing",
+    "test_unknown_account",
+    "test_none_attempts_raises"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 76,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_account"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 76,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_account"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 76,
+   "desc": "'Account not found' -> 'XXAccount not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_account"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "COI",
+   "line": 77,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_locks_at_max_attempts",
+    "test_locks_above_max_attempts",
+    "test_one_below_max",
+    "test_zero_failed_attempts",
+    "test_custom_max_attempts",
+    "test_max_attempts_zero_locks_immediately",
+    "test_negative_failed_attempts",
+    "test_already_frozen_account_still_reports_locked",
+    "test_lock_adds_frozen_key_if_missing"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 77,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_locks_at_max_attempts",
+    "test_locks_above_max_attempts",
+    "test_one_below_max",
+    "test_zero_failed_attempts",
+    "test_custom_max_attempts",
+    "test_max_attempts_zero_locks_immediately",
+    "test_negative_failed_attempts",
+    "test_already_frozen_account_still_reports_locked",
+    "test_lock_adds_frozen_key_if_missing"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 77,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_locks_above_max_attempts",
+    "test_one_below_max",
+    "test_zero_failed_attempts",
+    "test_custom_max_attempts",
+    "test_negative_failed_attempts"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 77,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_locks_at_max_attempts",
+    "test_custom_max_attempts",
+    "test_max_attempts_zero_locks_immediately",
+    "test_already_frozen_account_still_reports_locked",
+    "test_lock_adds_frozen_key_if_missing"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 77,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_locks_above_max_attempts"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 77,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_locks_at_max_attempts",
+    "test_one_below_max",
+    "test_zero_failed_attempts",
+    "test_custom_max_attempts",
+    "test_max_attempts_zero_locks_immediately",
+    "test_negative_failed_attempts",
+    "test_already_frozen_account_still_reports_locked",
+    "test_lock_adds_frozen_key_if_missing",
+    "test_none_attempts_raises"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 78,
+   "desc": "'frozen' -> 'XXfrozenXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_locks_at_max_attempts",
+    "test_locks_above_max_attempts",
+    "test_lock_adds_frozen_key_if_missing"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 78,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_locks_at_max_attempts",
+    "test_locks_above_max_attempts",
+    "test_already_frozen_account_still_reports_locked",
+    "test_lock_adds_frozen_key_if_missing"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "RVR",
+   "line": 79,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_locks_at_max_attempts",
+    "test_locks_above_max_attempts",
+    "test_custom_max_attempts",
+    "test_max_attempts_zero_locks_immediately",
+    "test_already_frozen_account_still_reports_locked"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 79,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_locks_at_max_attempts",
+    "test_locks_above_max_attempts",
+    "test_custom_max_attempts",
+    "test_max_attempts_zero_locks_immediately",
+    "test_already_frozen_account_still_reports_locked"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 79,
+   "desc": "'Account locked due to multiple failed attempts' -> 'XXAccount locked due to mul",
+   "status": "ok",
+   "killed_by": [
+    "test_locks_at_max_attempts"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "RVR",
+   "line": 80,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_one_below_max",
+    "test_zero_failed_attempts",
+    "test_custom_max_attempts",
+    "test_negative_failed_attempts"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 80,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_one_below_max",
+    "test_zero_failed_attempts",
+    "test_custom_max_attempts",
+    "test_negative_failed_attempts"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "AOR",
+   "line": 80,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_one_below_max",
+    "test_custom_max_attempts",
+    "test_negative_failed_attempts"
+   ]
+  }
+ ],
+ "mutants_generated": 21
+}

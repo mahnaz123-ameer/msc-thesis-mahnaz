@@ -1,0 +1,184 @@
+{
+ "key": "725cb5cb979490640c214dc213bc300de27bc04a",
+ "module": "claude/01_university_management/test_01_university_management__examination__calculate_retake_fee.py",
+ "target": "01_university_management__examination__calculate_retake_fee",
+ "target_file": "research_projects/01_university_management/examination.py",
+ "function": "calculate_retake_fee",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_first_retake_equals_original_fee": "passed",
+  "test_second_retake_doubles_fee": "passed",
+  "test_third_retake_triples_fee": "passed",
+  "test_float_original_fee": "passed",
+  "test_zero_original_fee": "passed",
+  "test_large_retake_number": "passed",
+  "test_zero_retake_number_returns_none": "passed",
+  "test_negative_retake_number_returns_none": "passed",
+  "test_non_positive_retake_numbers_return_none[0]": "passed",
+  "test_non_positive_retake_numbers_return_none[1]": "passed",
+  "test_non_positive_retake_numbers_return_none[2]": "passed",
+  "test_negative_original_fee_is_multiplied": "passed",
+  "test_none_retake_number_raises": "passed",
+  "test_string_retake_number_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 111,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_first_retake_equals_original_fee",
+    "test_second_retake_doubles_fee",
+    "test_third_retake_triples_fee",
+    "test_float_original_fee",
+    "test_zero_original_fee",
+    "test_large_retake_number",
+    "test_zero_retake_number_returns_none",
+    "test_negative_retake_number_returns_none",
+    "test_non_positive_retake_numbers_return_none[0]",
+    "test_non_positive_retake_numbers_return_none[1]",
+    "test_non_positive_retake_numbers_return_none[2]",
+    "test_negative_original_fee_is_multiplied"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 111,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_retake_number_returns_none",
+    "test_non_positive_retake_numbers_return_none[0]"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 111,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_first_retake_equals_original_fee",
+    "test_second_retake_doubles_fee",
+    "test_third_retake_triples_fee",
+    "test_float_original_fee",
+    "test_zero_original_fee",
+    "test_large_retake_number",
+    "test_zero_retake_number_returns_none",
+    "test_negative_retake_number_returns_none",
+    "test_non_positive_retake_numbers_return_none[0]",
+    "test_non_positive_retake_numbers_return_none[1]",
+    "test_non_positive_retake_numbers_return_none[2]",
+    "test_negative_original_fee_is_multiplied"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 111,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_first_retake_equals_original_fee",
+    "test_second_retake_doubles_fee",
+    "test_third_retake_triples_fee",
+    "test_float_original_fee",
+    "test_zero_original_fee",
+    "test_large_retake_number",
+    "test_negative_retake_number_returns_none",
+    "test_non_positive_retake_numbers_return_none[1]",
+    "test_non_positive_retake_numbers_return_none[2]",
+    "test_negative_original_fee_is_multiplied"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 111,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_retake_number_returns_none",
+    "test_non_positive_retake_numbers_return_none[1]",
+    "test_non_positive_retake_numbers_return_none[2]",
+    "test_string_retake_number_raises"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 111,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_first_retake_equals_original_fee",
+    "test_second_retake_doubles_fee",
+    "test_third_retake_triples_fee",
+    "test_float_original_fee",
+    "test_zero_original_fee",
+    "test_large_retake_number",
+    "test_zero_retake_number_returns_none",
+    "test_non_positive_retake_numbers_return_none[0]",
+    "test_negative_original_fee_is_multiplied",
+    "test_none_retake_number_raises",
+    "test_string_retake_number_raises"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 111,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_first_retake_equals_original_fee"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 111,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_retake_number_returns_none",
+    "test_non_positive_retake_numbers_return_none[0]"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "RVR",
+   "line": 113,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_first_retake_equals_original_fee",
+    "test_second_retake_doubles_fee",
+    "test_third_retake_triples_fee",
+    "test_float_original_fee",
+    "test_zero_original_fee",
+    "test_large_retake_number",
+    "test_negative_original_fee_is_multiplied"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "AOR",
+   "line": 113,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_second_retake_doubles_fee",
+    "test_third_retake_triples_fee",
+    "test_float_original_fee",
+    "test_large_retake_number",
+    "test_negative_original_fee_is_multiplied"
+   ]
+  }
+ ],
+ "mutants_generated": 10
+}

@@ -1,0 +1,330 @@
+{
+ "key": "8c4d201f9ab3e15ce275b8cf48f2b3f052a81ab4",
+ "module": "chatgpt/pydantic/test_pydantic__pydantic_functional_validators__field_validator.py",
+ "target": "pydantic__pydantic.functional_validators__field_validator",
+ "target_file": "research_projects/pydantic/pydantic/functional_validators.py",
+ "function": "field_validator",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_validator_parses_string_integer": "passed",
+  "test_validator_preserves_integer": "passed",
+  "test_validator_parses_zero": "passed",
+  "test_validator_parses_negative": "passed",
+  "test_validator_rejects_non_numeric": "passed",
+  "test_validator_rejects_blank": "passed",
+  "test_validator_works_in_validate_python": "passed",
+  "test_validator_errors_on_none": "passed",
+  "test_validator_is_applied_each_instance": "passed",
+  "test_validator_output_is_typed": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 407,
+   "desc": "'after' -> 'XXafterXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "COI",
+   "line": 472,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_validator_parses_string_integer",
+    "test_validator_preserves_integer",
+    "test_validator_parses_zero",
+    "test_validator_parses_negative",
+    "test_validator_rejects_non_numeric",
+    "test_validator_rejects_blank",
+    "test_validator_works_in_validate_python",
+    "test_validator_errors_on_none",
+    "test_validator_is_applied_each_instance",
+    "test_validator_output_is_typed"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "LCR",
+   "line": 472,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 474,
+   "desc": "\"The `@field_validator` decorator cannot be used without arguments, at least one",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 476,
+   "desc": "'decorator-missing-arguments' -> 'XXdecorator-missing-argumentsXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 479,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_validator_parses_string_integer",
+    "test_validator_preserves_integer",
+    "test_validator_parses_zero",
+    "test_validator_parses_negative",
+    "test_validator_rejects_non_numeric",
+    "test_validator_rejects_blank",
+    "test_validator_works_in_validate_python",
+    "test_validator_errors_on_none",
+    "test_validator_is_applied_each_instance",
+    "test_validator_output_is_typed"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "LCR",
+   "line": 479,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 479,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 479,
+   "desc": "'before' -> 'XXbeforeXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 479,
+   "desc": "'plain' -> 'XXplainXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 479,
+   "desc": "'wrap' -> 'XXwrapXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 479,
+   "desc": "IsNot -> Is",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 482,
+   "desc": "'validator-input-type' -> 'XXvalidator-input-typeXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "COI",
+   "line": 485,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m014",
+   "op": "LCR",
+   "line": 485,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 485,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "ROR",
+   "line": 485,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 485,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 485,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 485,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 485,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 485,
+   "desc": "'plain' -> 'XXplainXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m022",
+   "op": "UOD",
+   "line": 489,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_validator_parses_string_integer",
+    "test_validator_preserves_integer",
+    "test_validator_parses_zero",
+    "test_validator_parses_negative",
+    "test_validator_rejects_non_numeric",
+    "test_validator_rejects_blank",
+    "test_validator_works_in_validate_python",
+    "test_validator_errors_on_none",
+    "test_validator_is_applied_each_instance",
+    "test_validator_output_is_typed"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 491,
+   "desc": "\"The provided field names to the `@field_validator` decorator should be strings.",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 493,
+   "desc": "'decorator-invalid-fields' -> 'XXdecorator-invalid-fieldsXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m025",
+   "op": "COI",
+   "line": 499,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_validator_parses_string_integer",
+    "test_validator_preserves_integer",
+    "test_validator_parses_zero",
+    "test_validator_parses_negative",
+    "test_validator_rejects_non_numeric",
+    "test_validator_rejects_blank",
+    "test_validator_works_in_validate_python",
+    "test_validator_errors_on_none",
+    "test_validator_is_applied_each_instance",
+    "test_validator_output_is_typed"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 501,
+   "desc": "'The `@field_validator` decorator cannot be applied to instance methods' -> 'XXT",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 502,
+   "desc": "'validator-instance-method' -> 'XXvalidator-instance-methodXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m028",
+   "op": "RVR",
+   "line": 511,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_validator_parses_string_integer",
+    "test_validator_preserves_integer",
+    "test_validator_parses_zero",
+    "test_validator_parses_negative",
+    "test_validator_rejects_non_numeric",
+    "test_validator_rejects_blank",
+    "test_validator_works_in_validate_python",
+    "test_validator_errors_on_none",
+    "test_validator_is_applied_each_instance",
+    "test_validator_output_is_typed"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "RVR",
+   "line": 513,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_validator_parses_string_integer",
+    "test_validator_preserves_integer",
+    "test_validator_parses_zero",
+    "test_validator_parses_negative",
+    "test_validator_rejects_non_numeric",
+    "test_validator_rejects_blank",
+    "test_validator_works_in_validate_python",
+    "test_validator_errors_on_none",
+    "test_validator_is_applied_each_instance",
+    "test_validator_output_is_typed"
+   ]
+  }
+ ],
+ "mutants_generated": 30
+}

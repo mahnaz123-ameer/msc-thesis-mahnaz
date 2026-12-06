@@ -1,0 +1,51 @@
+{
+ "key": "1e721c0de4f0cee6a539cdabe01ce4ab2e1a06bb",
+ "module": "gemini/04_ecommerce_system/test_04_ecommerce_system__cart__calculate_cart_item_count.py",
+ "target": "04_ecommerce_system__cart__calculate_cart_item_count",
+ "target_file": "research_projects/04_ecommerce_system/cart.py",
+ "function": "calculate_cart_item_count",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_calculate_cart_item_count_normal": "passed",
+  "test_calculate_cart_item_count_single_item": "passed",
+  "test_calculate_cart_item_count_empty_cart": "passed",
+  "test_calculate_cart_item_count_zero_quantities": "passed",
+  "test_calculate_cart_item_count_large_quantities": "passed",
+  "test_calculate_cart_item_count_invalid_items_format": "passed",
+  "test_calculate_cart_item_count_missing_quantity_key": "passed",
+  "test_calculate_cart_item_count_get_items_returns_none": "failed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 62,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_cart_item_count_normal",
+    "test_calculate_cart_item_count_single_item",
+    "test_calculate_cart_item_count_empty_cart",
+    "test_calculate_cart_item_count_zero_quantities",
+    "test_calculate_cart_item_count_large_quantities",
+    "test_calculate_cart_item_count_invalid_items_format",
+    "test_calculate_cart_item_count_missing_quantity_key"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 62,
+   "desc": "'quantity' -> 'XXquantityXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_cart_item_count_normal",
+    "test_calculate_cart_item_count_single_item",
+    "test_calculate_cart_item_count_zero_quantities",
+    "test_calculate_cart_item_count_large_quantities"
+   ]
+  }
+ ],
+ "mutants_generated": 2
+}

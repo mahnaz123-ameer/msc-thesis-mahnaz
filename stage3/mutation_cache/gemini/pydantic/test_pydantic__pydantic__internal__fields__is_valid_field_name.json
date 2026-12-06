@@ -1,0 +1,51 @@
+{
+ "key": "201ae79d4de8539b726c0ab3d4606e10cff69d4a",
+ "module": "gemini/pydantic/test_pydantic__pydantic__internal__fields__is_valid_field_name.py",
+ "target": "pydantic__pydantic._internal._fields__is_valid_field_name",
+ "target_file": "research_projects/pydantic/pydantic/_internal/_fields.py",
+ "function": "is_valid_field_name",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_normal_field_names": "passed",
+  "test_invalid_field_names_starting_with_underscore": "passed",
+  "test_edge_cases": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 796,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_field_names",
+    "test_invalid_field_names_starting_with_underscore",
+    "test_edge_cases"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "UOD",
+   "line": 796,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_field_names",
+    "test_invalid_field_names_starting_with_underscore",
+    "test_edge_cases"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 796,
+   "desc": "'_' -> 'XX_XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_field_names_starting_with_underscore"
+   ]
+  }
+ ],
+ "mutants_generated": 3
+}

@@ -1,0 +1,90 @@
+{
+ "key": "0f51cc0ffa0837bd52fc7f496df713a7a8831442",
+ "module": "chatgpt/04_ecommerce_system/test_04_ecommerce_system__product__search_products.py",
+ "target": "04_ecommerce_system__product__search_products",
+ "target_file": "research_projects/04_ecommerce_system/product.py",
+ "function": "search_products",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_search_products_01_normal_example": "passed",
+  "test_search_products_02_empty_products": "passed",
+  "test_search_products_03_none_input_products": "passed",
+  "test_search_products_04_unmatched_key_products": "passed",
+  "test_search_products_05_empty_string_keyword": "passed",
+  "test_search_products_06_missing_value_keyword": "passed",
+  "test_search_products_07_none_input_keyword": "passed",
+  "test_search_products_08_alternate_value_keyword": "passed",
+  "test_search_products_09_combined_boundary_inputs": "passed",
+  "test_search_products_10_combined_boundary_inputs": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 76,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_search_products_01_normal_example",
+    "test_search_products_02_empty_products",
+    "test_search_products_03_none_input_products",
+    "test_search_products_04_unmatched_key_products",
+    "test_search_products_05_empty_string_keyword",
+    "test_search_products_06_missing_value_keyword",
+    "test_search_products_08_alternate_value_keyword",
+    "test_search_products_09_combined_boundary_inputs",
+    "test_search_products_10_combined_boundary_inputs"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 77,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_search_products_06_missing_value_keyword",
+    "test_search_products_08_alternate_value_keyword"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 77,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_search_products_01_normal_example",
+    "test_search_products_05_empty_string_keyword",
+    "test_search_products_06_missing_value_keyword",
+    "test_search_products_08_alternate_value_keyword"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 77,
+   "desc": "'name' -> 'XXnameXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_search_products_01_normal_example",
+    "test_search_products_05_empty_string_keyword",
+    "test_search_products_06_missing_value_keyword",
+    "test_search_products_08_alternate_value_keyword"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 77,
+   "desc": "'active' -> 'XXactiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_search_products_01_normal_example",
+    "test_search_products_05_empty_string_keyword"
+   ]
+  }
+ ],
+ "mutants_generated": 5
+}

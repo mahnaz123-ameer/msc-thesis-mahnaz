@@ -1,0 +1,206 @@
+{
+ "key": "6750c5916d6de18617fd0c0b13f62a52bd304c7d",
+ "module": "gemini/01_university_management/test_01_university_management__staff__calculate_net_salary.py",
+ "target": "01_university_management__staff__calculate_net_salary",
+ "target_file": "research_projects/01_university_management/staff.py",
+ "function": "calculate_net_salary",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_calculate_net_salary_normal": "passed",
+  "test_calculate_net_salary_default_other_deductions": "passed",
+  "test_calculate_net_salary_zero_values": "passed",
+  "test_calculate_net_salary_floating_point_rounding": "passed",
+  "test_calculate_net_salary_negative_gross": "passed",
+  "test_calculate_net_salary_negative_tax": "passed",
+  "test_calculate_net_salary_negative_provident_fund": "passed",
+  "test_calculate_net_salary_negative_other_deductions": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 63,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_net_salary_default_other_deductions"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 63,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_net_salary_default_other_deductions"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 65,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_net_salary_normal",
+    "test_calculate_net_salary_default_other_deductions",
+    "test_calculate_net_salary_zero_values",
+    "test_calculate_net_salary_floating_point_rounding",
+    "test_calculate_net_salary_negative_gross",
+    "test_calculate_net_salary_negative_tax",
+    "test_calculate_net_salary_negative_provident_fund",
+    "test_calculate_net_salary_negative_other_deductions"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 65,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_net_salary_default_other_deductions",
+    "test_calculate_net_salary_zero_values",
+    "test_calculate_net_salary_floating_point_rounding"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 65,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_net_salary_normal",
+    "test_calculate_net_salary_default_other_deductions",
+    "test_calculate_net_salary_floating_point_rounding"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 65,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_net_salary_normal",
+    "test_calculate_net_salary_default_other_deductions",
+    "test_calculate_net_salary_zero_values",
+    "test_calculate_net_salary_floating_point_rounding"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 65,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_net_salary_default_other_deductions",
+    "test_calculate_net_salary_zero_values",
+    "test_calculate_net_salary_floating_point_rounding",
+    "test_calculate_net_salary_negative_other_deductions"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 65,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_net_salary_normal",
+    "test_calculate_net_salary_default_other_deductions",
+    "test_calculate_net_salary_floating_point_rounding"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 65,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_net_salary_default_other_deductions",
+    "test_calculate_net_salary_zero_values",
+    "test_calculate_net_salary_floating_point_rounding"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 65,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "RVR",
+   "line": 67,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_net_salary_normal",
+    "test_calculate_net_salary_default_other_deductions",
+    "test_calculate_net_salary_zero_values",
+    "test_calculate_net_salary_floating_point_rounding"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "AOR",
+   "line": 67,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_net_salary_normal"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "AOR",
+   "line": 67,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_net_salary_normal",
+    "test_calculate_net_salary_default_other_deductions",
+    "test_calculate_net_salary_floating_point_rounding"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "AOR",
+   "line": 67,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_net_salary_normal",
+    "test_calculate_net_salary_default_other_deductions",
+    "test_calculate_net_salary_floating_point_rounding"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 67,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 67,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_net_salary_floating_point_rounding"
+   ]
+  }
+ ],
+ "mutants_generated": 16
+}

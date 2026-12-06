@@ -1,0 +1,436 @@
+{
+ "key": "8d8570d73e52f3b2e3f1b4b0b91a12bfd3677499",
+ "module": "claude/02_banking_system/test_02_banking_system__cards__charge_to_credit_card.py",
+ "target": "02_banking_system__cards__charge_to_credit_card",
+ "target_file": "research_projects/02_banking_system/cards.py",
+ "function": "charge_to_credit_card",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_charge_success": "passed",
+  "test_charge_exactly_available_credit": "passed",
+  "test_charge_exceeding_available_credit": "passed",
+  "test_consecutive_charges_reduce_available_credit": "passed",
+  "test_zero_charge_is_applied": "passed",
+  "test_unknown_card": "passed",
+  "test_debit_card_rejected": "passed",
+  "test_blocked_card_rejected": "passed",
+  "test_invalid_card_message_comes_from_validation": "passed",
+  "test_none_amount_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 81,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_charge_success",
+    "test_charge_exactly_available_credit",
+    "test_charge_exceeding_available_credit",
+    "test_consecutive_charges_reduce_available_credit",
+    "test_zero_charge_is_applied",
+    "test_debit_card_rejected",
+    "test_invalid_card_message_comes_from_validation",
+    "test_none_amount_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 81,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_charge_success",
+    "test_charge_exactly_available_credit",
+    "test_charge_exceeding_available_credit",
+    "test_consecutive_charges_reduce_available_credit",
+    "test_zero_charge_is_applied",
+    "test_debit_card_rejected",
+    "test_invalid_card_message_comes_from_validation",
+    "test_none_amount_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 82,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_card"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 82,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_card"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 82,
+   "desc": "'Card not found' -> 'XXCard not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_card"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "UOD",
+   "line": 84,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_charge_success",
+    "test_charge_exactly_available_credit",
+    "test_charge_exceeding_available_credit",
+    "test_consecutive_charges_reduce_available_credit",
+    "test_zero_charge_is_applied",
+    "test_debit_card_rejected",
+    "test_blocked_card_rejected",
+    "test_invalid_card_message_comes_from_validation",
+    "test_none_amount_raises"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "RVR",
+   "line": 85,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_blocked_card_rejected",
+    "test_invalid_card_message_comes_from_validation"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 85,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_blocked_card_rejected",
+    "test_invalid_card_message_comes_from_validation"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "COI",
+   "line": 86,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_charge_success",
+    "test_charge_exactly_available_credit",
+    "test_charge_exceeding_available_credit",
+    "test_consecutive_charges_reduce_available_credit",
+    "test_zero_charge_is_applied",
+    "test_debit_card_rejected",
+    "test_none_amount_raises"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 86,
+   "desc": "NotEq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_debit_card_rejected"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 86,
+   "desc": "NotEq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_charge_success",
+    "test_charge_exactly_available_credit",
+    "test_charge_exceeding_available_credit",
+    "test_consecutive_charges_reduce_available_credit",
+    "test_zero_charge_is_applied",
+    "test_debit_card_rejected",
+    "test_none_amount_raises"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 86,
+   "desc": "NotEq -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 86,
+   "desc": "NotEq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_charge_success",
+    "test_charge_exactly_available_credit",
+    "test_charge_exceeding_available_credit",
+    "test_consecutive_charges_reduce_available_credit",
+    "test_zero_charge_is_applied",
+    "test_none_amount_raises"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 86,
+   "desc": "NotEq -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_charge_success",
+    "test_charge_exactly_available_credit",
+    "test_charge_exceeding_available_credit",
+    "test_consecutive_charges_reduce_available_credit",
+    "test_zero_charge_is_applied",
+    "test_debit_card_rejected",
+    "test_none_amount_raises"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 86,
+   "desc": "'type' -> 'XXtypeXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_charge_success",
+    "test_charge_exactly_available_credit",
+    "test_charge_exceeding_available_credit",
+    "test_consecutive_charges_reduce_available_credit",
+    "test_zero_charge_is_applied",
+    "test_debit_card_rejected",
+    "test_none_amount_raises"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 86,
+   "desc": "'credit' -> 'XXcreditXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_charge_success",
+    "test_charge_exactly_available_credit",
+    "test_charge_exceeding_available_credit",
+    "test_consecutive_charges_reduce_available_credit",
+    "test_zero_charge_is_applied",
+    "test_none_amount_raises"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "RVR",
+   "line": 87,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_debit_card_rejected"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 87,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_debit_card_rejected"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 87,
+   "desc": "'Not a credit card' -> 'XXNot a credit cardXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_debit_card_rejected"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "COI",
+   "line": 89,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_charge_success",
+    "test_charge_exactly_available_credit",
+    "test_charge_exceeding_available_credit",
+    "test_zero_charge_is_applied"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 89,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_charge_success",
+    "test_charge_exceeding_available_credit",
+    "test_zero_charge_is_applied"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 89,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_charge_success",
+    "test_charge_exactly_available_credit",
+    "test_charge_exceeding_available_credit",
+    "test_zero_charge_is_applied"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "ROR",
+   "line": 89,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_charge_exactly_available_credit"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "ROR",
+   "line": 89,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_charge_exactly_available_credit",
+    "test_charge_exceeding_available_credit",
+    "test_consecutive_charges_reduce_available_credit"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "ROR",
+   "line": 89,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_charge_success",
+    "test_zero_charge_is_applied",
+    "test_none_amount_raises"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "RVR",
+   "line": 90,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_charge_exceeding_available_credit",
+    "test_consecutive_charges_reduce_available_credit"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 90,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_charge_exceeding_available_credit",
+    "test_consecutive_charges_reduce_available_credit"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 90,
+   "desc": "'Insufficient credit limit' -> 'XXInsufficient credit limitXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_charge_exceeding_available_credit",
+    "test_consecutive_charges_reduce_available_credit"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "ASR",
+   "line": 91,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_charge_success",
+    "test_charge_exactly_available_credit",
+    "test_consecutive_charges_reduce_available_credit"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "CRP",
+   "line": 91,
+   "desc": "'outstanding' -> 'XXoutstandingXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_charge_success",
+    "test_charge_exactly_available_credit",
+    "test_consecutive_charges_reduce_available_credit",
+    "test_zero_charge_is_applied"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "RVR",
+   "line": 92,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_charge_success",
+    "test_charge_exactly_available_credit",
+    "test_zero_charge_is_applied"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "CRP",
+   "line": 92,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_charge_success",
+    "test_charge_exactly_available_credit",
+    "test_zero_charge_is_applied"
+   ]
+  },
+  {
+   "id": "m032",
+   "op": "CRP",
+   "line": 92,
+   "desc": "'Charge applied' -> 'XXCharge appliedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_charge_success",
+    "test_charge_exactly_available_credit",
+    "test_zero_charge_is_applied"
+   ]
+  }
+ ],
+ "mutants_generated": 33
+}

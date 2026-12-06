@@ -1,0 +1,653 @@
+{
+ "key": "bb6f2127acf4a8f7495ef5429d049d995f370274",
+ "module": "chatgpt/02_banking_system/test_02_banking_system__fraud__generate_fraud_alert.py",
+ "target": "02_banking_system__fraud__generate_fraud_alert",
+ "target_file": "research_projects/02_banking_system/fraud.py",
+ "function": "generate_fraud_alert",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_generate_fraud_alert_01_normal_example": "passed",
+  "test_generate_fraud_alert_02_empty_string_account_id": "passed",
+  "test_generate_fraud_alert_03_missing_value_account_id": "passed",
+  "test_generate_fraud_alert_04_none_input_account_id": "passed",
+  "test_generate_fraud_alert_05_alternate_value_account_id": "passed",
+  "test_generate_fraud_alert_06_zero_risk_score": "passed",
+  "test_generate_fraud_alert_07_one_risk_score": "passed",
+  "test_generate_fraud_alert_08_risk_score": "passed",
+  "test_generate_fraud_alert_09_risk_score": "passed",
+  "test_generate_fraud_alert_10_negative_risk_score": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 118,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_generate_fraud_alert_01_normal_example",
+    "test_generate_fraud_alert_02_empty_string_account_id",
+    "test_generate_fraud_alert_03_missing_value_account_id",
+    "test_generate_fraud_alert_04_none_input_account_id",
+    "test_generate_fraud_alert_05_alternate_value_account_id",
+    "test_generate_fraud_alert_06_zero_risk_score",
+    "test_generate_fraud_alert_07_one_risk_score",
+    "test_generate_fraud_alert_08_risk_score",
+    "test_generate_fraud_alert_09_risk_score",
+    "test_generate_fraud_alert_10_negative_risk_score"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 118,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_generate_fraud_alert_10_negative_risk_score"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 118,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_generate_fraud_alert_06_zero_risk_score"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 118,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_generate_fraud_alert_01_normal_example",
+    "test_generate_fraud_alert_02_empty_string_account_id",
+    "test_generate_fraud_alert_03_missing_value_account_id",
+    "test_generate_fraud_alert_04_none_input_account_id",
+    "test_generate_fraud_alert_05_alternate_value_account_id",
+    "test_generate_fraud_alert_07_one_risk_score",
+    "test_generate_fraud_alert_08_risk_score",
+    "test_generate_fraud_alert_09_risk_score",
+    "test_generate_fraud_alert_10_negative_risk_score"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 118,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_generate_fraud_alert_01_normal_example",
+    "test_generate_fraud_alert_02_empty_string_account_id",
+    "test_generate_fraud_alert_03_missing_value_account_id",
+    "test_generate_fraud_alert_04_none_input_account_id",
+    "test_generate_fraud_alert_05_alternate_value_account_id",
+    "test_generate_fraud_alert_06_zero_risk_score",
+    "test_generate_fraud_alert_07_one_risk_score",
+    "test_generate_fraud_alert_08_risk_score",
+    "test_generate_fraud_alert_09_risk_score",
+    "test_generate_fraud_alert_10_negative_risk_score"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 118,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_generate_fraud_alert_06_zero_risk_score",
+    "test_generate_fraud_alert_10_negative_risk_score"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 118,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_generate_fraud_alert_01_normal_example",
+    "test_generate_fraud_alert_02_empty_string_account_id",
+    "test_generate_fraud_alert_03_missing_value_account_id",
+    "test_generate_fraud_alert_04_none_input_account_id",
+    "test_generate_fraud_alert_05_alternate_value_account_id",
+    "test_generate_fraud_alert_07_one_risk_score",
+    "test_generate_fraud_alert_08_risk_score",
+    "test_generate_fraud_alert_09_risk_score"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 118,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_generate_fraud_alert_06_zero_risk_score"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 118,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_generate_fraud_alert_10_negative_risk_score"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 118,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_generate_fraud_alert_01_normal_example",
+    "test_generate_fraud_alert_02_empty_string_account_id",
+    "test_generate_fraud_alert_03_missing_value_account_id",
+    "test_generate_fraud_alert_04_none_input_account_id",
+    "test_generate_fraud_alert_05_alternate_value_account_id",
+    "test_generate_fraud_alert_06_zero_risk_score",
+    "test_generate_fraud_alert_07_one_risk_score",
+    "test_generate_fraud_alert_08_risk_score"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 118,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_generate_fraud_alert_01_normal_example",
+    "test_generate_fraud_alert_02_empty_string_account_id",
+    "test_generate_fraud_alert_03_missing_value_account_id",
+    "test_generate_fraud_alert_04_none_input_account_id",
+    "test_generate_fraud_alert_05_alternate_value_account_id",
+    "test_generate_fraud_alert_06_zero_risk_score",
+    "test_generate_fraud_alert_07_one_risk_score",
+    "test_generate_fraud_alert_08_risk_score",
+    "test_generate_fraud_alert_09_risk_score"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 118,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_generate_fraud_alert_09_risk_score"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 118,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_generate_fraud_alert_09_risk_score"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 118,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_generate_fraud_alert_01_normal_example",
+    "test_generate_fraud_alert_02_empty_string_account_id",
+    "test_generate_fraud_alert_03_missing_value_account_id",
+    "test_generate_fraud_alert_04_none_input_account_id",
+    "test_generate_fraud_alert_05_alternate_value_account_id",
+    "test_generate_fraud_alert_06_zero_risk_score",
+    "test_generate_fraud_alert_07_one_risk_score",
+    "test_generate_fraud_alert_08_risk_score"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 118,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 118,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_generate_fraud_alert_09_risk_score"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "COI",
+   "line": 120,
+   "desc": "negate IfExp condition",
+   "status": "ok",
+   "killed_by": [
+    "test_generate_fraud_alert_01_normal_example",
+    "test_generate_fraud_alert_02_empty_string_account_id",
+    "test_generate_fraud_alert_03_missing_value_account_id",
+    "test_generate_fraud_alert_04_none_input_account_id",
+    "test_generate_fraud_alert_05_alternate_value_account_id",
+    "test_generate_fraud_alert_06_zero_risk_score",
+    "test_generate_fraud_alert_07_one_risk_score",
+    "test_generate_fraud_alert_08_risk_score",
+    "test_generate_fraud_alert_09_risk_score"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 120,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_generate_fraud_alert_01_normal_example",
+    "test_generate_fraud_alert_02_empty_string_account_id",
+    "test_generate_fraud_alert_03_missing_value_account_id",
+    "test_generate_fraud_alert_04_none_input_account_id",
+    "test_generate_fraud_alert_05_alternate_value_account_id",
+    "test_generate_fraud_alert_06_zero_risk_score",
+    "test_generate_fraud_alert_07_one_risk_score",
+    "test_generate_fraud_alert_08_risk_score",
+    "test_generate_fraud_alert_09_risk_score"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 120,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_generate_fraud_alert_01_normal_example",
+    "test_generate_fraud_alert_02_empty_string_account_id",
+    "test_generate_fraud_alert_03_missing_value_account_id",
+    "test_generate_fraud_alert_04_none_input_account_id",
+    "test_generate_fraud_alert_05_alternate_value_account_id",
+    "test_generate_fraud_alert_06_zero_risk_score",
+    "test_generate_fraud_alert_07_one_risk_score",
+    "test_generate_fraud_alert_08_risk_score",
+    "test_generate_fraud_alert_09_risk_score"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 120,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 120,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_generate_fraud_alert_01_normal_example",
+    "test_generate_fraud_alert_02_empty_string_account_id",
+    "test_generate_fraud_alert_03_missing_value_account_id",
+    "test_generate_fraud_alert_04_none_input_account_id",
+    "test_generate_fraud_alert_05_alternate_value_account_id",
+    "test_generate_fraud_alert_09_risk_score"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 120,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_generate_fraud_alert_06_zero_risk_score",
+    "test_generate_fraud_alert_07_one_risk_score",
+    "test_generate_fraud_alert_08_risk_score"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 120,
+   "desc": "70 -> 71",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 120,
+   "desc": "70 -> 69",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 120,
+   "desc": "'HIGH' -> 'XXHIGHXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_generate_fraud_alert_01_normal_example",
+    "test_generate_fraud_alert_02_empty_string_account_id",
+    "test_generate_fraud_alert_03_missing_value_account_id",
+    "test_generate_fraud_alert_04_none_input_account_id",
+    "test_generate_fraud_alert_05_alternate_value_account_id",
+    "test_generate_fraud_alert_09_risk_score"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "COI",
+   "line": 120,
+   "desc": "negate IfExp condition",
+   "status": "ok",
+   "killed_by": [
+    "test_generate_fraud_alert_06_zero_risk_score",
+    "test_generate_fraud_alert_07_one_risk_score",
+    "test_generate_fraud_alert_08_risk_score"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "ROR",
+   "line": 120,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_generate_fraud_alert_06_zero_risk_score",
+    "test_generate_fraud_alert_07_one_risk_score",
+    "test_generate_fraud_alert_08_risk_score"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "ROR",
+   "line": 120,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_generate_fraud_alert_06_zero_risk_score",
+    "test_generate_fraud_alert_07_one_risk_score",
+    "test_generate_fraud_alert_08_risk_score"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "ROR",
+   "line": 120,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m029",
+   "op": "ROR",
+   "line": 120,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m030",
+   "op": "ROR",
+   "line": 120,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_generate_fraud_alert_06_zero_risk_score",
+    "test_generate_fraud_alert_07_one_risk_score",
+    "test_generate_fraud_alert_08_risk_score"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "CRP",
+   "line": 120,
+   "desc": "40 -> 41",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m032",
+   "op": "CRP",
+   "line": 120,
+   "desc": "40 -> 39",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m033",
+   "op": "CRP",
+   "line": 120,
+   "desc": "'MEDIUM' -> 'XXMEDIUMXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m034",
+   "op": "CRP",
+   "line": 120,
+   "desc": "'LOW' -> 'XXLOWXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_generate_fraud_alert_06_zero_risk_score",
+    "test_generate_fraud_alert_07_one_risk_score",
+    "test_generate_fraud_alert_08_risk_score"
+   ]
+  },
+  {
+   "id": "m035",
+   "op": "RVR",
+   "line": 121,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_generate_fraud_alert_01_normal_example",
+    "test_generate_fraud_alert_02_empty_string_account_id",
+    "test_generate_fraud_alert_03_missing_value_account_id",
+    "test_generate_fraud_alert_04_none_input_account_id",
+    "test_generate_fraud_alert_05_alternate_value_account_id",
+    "test_generate_fraud_alert_06_zero_risk_score",
+    "test_generate_fraud_alert_07_one_risk_score",
+    "test_generate_fraud_alert_08_risk_score",
+    "test_generate_fraud_alert_09_risk_score"
+   ]
+  },
+  {
+   "id": "m036",
+   "op": "CRP",
+   "line": 122,
+   "desc": "'account_id' -> 'XXaccount_idXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_generate_fraud_alert_01_normal_example",
+    "test_generate_fraud_alert_02_empty_string_account_id",
+    "test_generate_fraud_alert_03_missing_value_account_id",
+    "test_generate_fraud_alert_04_none_input_account_id",
+    "test_generate_fraud_alert_05_alternate_value_account_id",
+    "test_generate_fraud_alert_06_zero_risk_score",
+    "test_generate_fraud_alert_07_one_risk_score",
+    "test_generate_fraud_alert_08_risk_score",
+    "test_generate_fraud_alert_09_risk_score"
+   ]
+  },
+  {
+   "id": "m037",
+   "op": "CRP",
+   "line": 123,
+   "desc": "'risk_score' -> 'XXrisk_scoreXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_generate_fraud_alert_01_normal_example",
+    "test_generate_fraud_alert_02_empty_string_account_id",
+    "test_generate_fraud_alert_03_missing_value_account_id",
+    "test_generate_fraud_alert_04_none_input_account_id",
+    "test_generate_fraud_alert_05_alternate_value_account_id",
+    "test_generate_fraud_alert_06_zero_risk_score",
+    "test_generate_fraud_alert_07_one_risk_score",
+    "test_generate_fraud_alert_08_risk_score",
+    "test_generate_fraud_alert_09_risk_score"
+   ]
+  },
+  {
+   "id": "m038",
+   "op": "CRP",
+   "line": 124,
+   "desc": "'severity' -> 'XXseverityXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_generate_fraud_alert_01_normal_example",
+    "test_generate_fraud_alert_02_empty_string_account_id",
+    "test_generate_fraud_alert_03_missing_value_account_id",
+    "test_generate_fraud_alert_04_none_input_account_id",
+    "test_generate_fraud_alert_05_alternate_value_account_id",
+    "test_generate_fraud_alert_06_zero_risk_score",
+    "test_generate_fraud_alert_07_one_risk_score",
+    "test_generate_fraud_alert_08_risk_score",
+    "test_generate_fraud_alert_09_risk_score"
+   ]
+  },
+  {
+   "id": "m039",
+   "op": "CRP",
+   "line": 125,
+   "desc": "'reason' -> 'XXreasonXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_generate_fraud_alert_01_normal_example",
+    "test_generate_fraud_alert_02_empty_string_account_id",
+    "test_generate_fraud_alert_03_missing_value_account_id",
+    "test_generate_fraud_alert_04_none_input_account_id",
+    "test_generate_fraud_alert_05_alternate_value_account_id",
+    "test_generate_fraud_alert_06_zero_risk_score",
+    "test_generate_fraud_alert_07_one_risk_score",
+    "test_generate_fraud_alert_08_risk_score",
+    "test_generate_fraud_alert_09_risk_score"
+   ]
+  },
+  {
+   "id": "m040",
+   "op": "CRP",
+   "line": 126,
+   "desc": "'action_required' -> 'XXaction_requiredXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_generate_fraud_alert_01_normal_example",
+    "test_generate_fraud_alert_02_empty_string_account_id",
+    "test_generate_fraud_alert_03_missing_value_account_id",
+    "test_generate_fraud_alert_04_none_input_account_id",
+    "test_generate_fraud_alert_05_alternate_value_account_id",
+    "test_generate_fraud_alert_06_zero_risk_score",
+    "test_generate_fraud_alert_07_one_risk_score",
+    "test_generate_fraud_alert_08_risk_score",
+    "test_generate_fraud_alert_09_risk_score"
+   ]
+  },
+  {
+   "id": "m041",
+   "op": "ROR",
+   "line": 126,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_generate_fraud_alert_01_normal_example",
+    "test_generate_fraud_alert_02_empty_string_account_id",
+    "test_generate_fraud_alert_03_missing_value_account_id",
+    "test_generate_fraud_alert_04_none_input_account_id",
+    "test_generate_fraud_alert_05_alternate_value_account_id",
+    "test_generate_fraud_alert_06_zero_risk_score",
+    "test_generate_fraud_alert_07_one_risk_score",
+    "test_generate_fraud_alert_08_risk_score",
+    "test_generate_fraud_alert_09_risk_score"
+   ]
+  },
+  {
+   "id": "m042",
+   "op": "ROR",
+   "line": 126,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_generate_fraud_alert_01_normal_example",
+    "test_generate_fraud_alert_02_empty_string_account_id",
+    "test_generate_fraud_alert_03_missing_value_account_id",
+    "test_generate_fraud_alert_04_none_input_account_id",
+    "test_generate_fraud_alert_05_alternate_value_account_id",
+    "test_generate_fraud_alert_06_zero_risk_score",
+    "test_generate_fraud_alert_07_one_risk_score",
+    "test_generate_fraud_alert_08_risk_score",
+    "test_generate_fraud_alert_09_risk_score"
+   ]
+  },
+  {
+   "id": "m043",
+   "op": "ROR",
+   "line": 126,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m044",
+   "op": "ROR",
+   "line": 126,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_generate_fraud_alert_01_normal_example",
+    "test_generate_fraud_alert_02_empty_string_account_id",
+    "test_generate_fraud_alert_03_missing_value_account_id",
+    "test_generate_fraud_alert_04_none_input_account_id",
+    "test_generate_fraud_alert_05_alternate_value_account_id",
+    "test_generate_fraud_alert_09_risk_score"
+   ]
+  },
+  {
+   "id": "m045",
+   "op": "ROR",
+   "line": 126,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_generate_fraud_alert_06_zero_risk_score",
+    "test_generate_fraud_alert_07_one_risk_score",
+    "test_generate_fraud_alert_08_risk_score"
+   ]
+  },
+  {
+   "id": "m046",
+   "op": "CRP",
+   "line": 126,
+   "desc": "70 -> 71",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m047",
+   "op": "CRP",
+   "line": 126,
+   "desc": "70 -> 69",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 48
+}

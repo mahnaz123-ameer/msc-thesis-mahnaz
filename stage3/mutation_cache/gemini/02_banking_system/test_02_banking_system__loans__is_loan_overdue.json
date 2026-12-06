@@ -1,0 +1,87 @@
+{
+ "key": "22832e40e1e602ca7b2bc8b46c63467d9c0158d6",
+ "module": "gemini/02_banking_system/test_02_banking_system__loans__is_loan_overdue.py",
+ "target": "02_banking_system__loans__is_loan_overdue",
+ "target_file": "research_projects/02_banking_system/loans.py",
+ "function": "is_loan_overdue",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_payment_after_due_date_is_overdue": "passed",
+  "test_payment_on_due_date_is_not_overdue": "passed",
+  "test_payment_before_due_date_is_not_overdue": "passed",
+  "test_invalid_input_types_raise_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 121,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_payment_after_due_date_is_overdue",
+    "test_payment_on_due_date_is_not_overdue",
+    "test_payment_before_due_date_is_not_overdue",
+    "test_invalid_input_types_raise_type_error"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 121,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_payment_after_due_date_is_overdue",
+    "test_payment_before_due_date_is_not_overdue"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 121,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_payment_after_due_date_is_overdue",
+    "test_payment_on_due_date_is_not_overdue",
+    "test_payment_before_due_date_is_not_overdue"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 121,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_payment_on_due_date_is_not_overdue"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 121,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_payment_after_due_date_is_overdue",
+    "test_payment_on_due_date_is_not_overdue",
+    "test_invalid_input_types_raise_type_error"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 121,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_payment_before_due_date_is_not_overdue",
+    "test_invalid_input_types_raise_type_error"
+   ]
+  }
+ ],
+ "mutants_generated": 6
+}

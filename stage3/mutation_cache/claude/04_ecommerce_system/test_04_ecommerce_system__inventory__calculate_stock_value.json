@@ -1,0 +1,72 @@
+{
+ "key": "0beb5b23cd85c75859bb1e2f7885d32466c8a825",
+ "module": "claude/04_ecommerce_system/test_04_ecommerce_system__inventory__calculate_stock_value.py",
+ "target": "04_ecommerce_system__inventory__calculate_stock_value",
+ "target_file": "research_projects/04_ecommerce_system/inventory.py",
+ "function": "calculate_stock_value",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_stock_value_multiple_warehouses": "passed",
+  "test_stock_value_single_warehouse": "passed",
+  "test_stock_value_unknown_product_is_zero": "passed",
+  "test_stock_value_zero_cost": "passed",
+  "test_stock_value_product_with_no_warehouses": "passed",
+  "test_stock_value_rounded": "passed",
+  "test_stock_value_empty_inventory": "passed",
+  "test_stock_value_does_not_modify_inventory": "passed",
+  "test_stock_value_none_inventory_raises": "passed",
+  "test_stock_value_string_cost_raises": "passed",
+  "test_stock_value_none_cost_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 82,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_stock_value_multiple_warehouses",
+    "test_stock_value_single_warehouse",
+    "test_stock_value_unknown_product_is_zero",
+    "test_stock_value_zero_cost",
+    "test_stock_value_product_with_no_warehouses",
+    "test_stock_value_rounded",
+    "test_stock_value_empty_inventory",
+    "test_stock_value_string_cost_raises",
+    "test_stock_value_none_cost_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "AOR",
+   "line": 82,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_stock_value_multiple_warehouses",
+    "test_stock_value_single_warehouse",
+    "test_stock_value_zero_cost",
+    "test_stock_value_rounded"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 82,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 82,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 4
+}

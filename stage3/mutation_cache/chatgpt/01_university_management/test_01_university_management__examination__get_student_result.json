@@ -1,0 +1,62 @@
+{
+ "key": "6590401af328a68d6e0d88794c719b4340bd97ac",
+ "module": "chatgpt/01_university_management/test_01_university_management__examination__get_student_result.py",
+ "target": "01_university_management__examination__get_student_result",
+ "target_file": "research_projects/01_university_management/examination.py",
+ "function": "get_student_result",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_get_student_result_case_1": "passed",
+  "test_get_student_result_case_2": "passed",
+  "test_get_student_result_case_3": "passed",
+  "test_get_student_result_case_4": "passed",
+  "test_get_student_result_case_5": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 43,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_get_student_result_case_2",
+    "test_get_student_result_case_3",
+    "test_get_student_result_case_4"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 43,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_get_student_result_case_2",
+    "test_get_student_result_case_3",
+    "test_get_student_result_case_4"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 45,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 45,
+   "desc": "'results' -> 'XXresultsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_get_student_result_case_1",
+    "test_get_student_result_case_5"
+   ]
+  }
+ ],
+ "mutants_generated": 4
+}

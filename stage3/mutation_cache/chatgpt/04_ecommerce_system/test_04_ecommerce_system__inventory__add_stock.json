@@ -1,0 +1,209 @@
+{
+ "key": "b0847c3c628f121ac11bf1c8fdd89155309e0415",
+ "module": "chatgpt/04_ecommerce_system/test_04_ecommerce_system__inventory__add_stock.py",
+ "target": "04_ecommerce_system__inventory__add_stock",
+ "target_file": "research_projects/04_ecommerce_system/inventory.py",
+ "function": "add_stock",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_add_stock_01_normal_example": "passed",
+  "test_add_stock_02_empty_inventory": "passed",
+  "test_add_stock_03_none_input_inventory": "passed",
+  "test_add_stock_04_unmatched_key_inventory": "passed",
+  "test_add_stock_05_empty_string_product_id": "passed",
+  "test_add_stock_06_missing_value_product_id": "passed",
+  "test_add_stock_07_none_input_product_id": "passed",
+  "test_add_stock_08_alternate_value_product_id": "passed",
+  "test_add_stock_09_zero_quantity": "passed",
+  "test_add_stock_10_one_quantity": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 7,
+   "desc": "'main' -> 'XXmainXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "COI",
+   "line": 9,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_add_stock_03_none_input_inventory"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 9,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 9,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_add_stock_03_none_input_inventory"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 9,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_add_stock_03_none_input_inventory"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 9,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 9,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_add_stock_03_none_input_inventory"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 9,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 9,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "RVR",
+   "line": 10,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_add_stock_09_zero_quantity"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 10,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 10,
+   "desc": "'Quantity must be positive' -> 'XXQuantity must be positiveXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "COI",
+   "line": 11,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_add_stock_02_empty_inventory",
+    "test_add_stock_04_unmatched_key_inventory",
+    "test_add_stock_05_empty_string_product_id",
+    "test_add_stock_06_missing_value_product_id",
+    "test_add_stock_07_none_input_product_id",
+    "test_add_stock_08_alternate_value_product_id"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 11,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_add_stock_02_empty_inventory",
+    "test_add_stock_04_unmatched_key_inventory",
+    "test_add_stock_05_empty_string_product_id",
+    "test_add_stock_06_missing_value_product_id",
+    "test_add_stock_07_none_input_product_id",
+    "test_add_stock_08_alternate_value_product_id"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "AOR",
+   "line": 13,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 13,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 13,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m017",
+   "op": "RVR",
+   "line": 14,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_add_stock_01_normal_example",
+    "test_add_stock_02_empty_inventory",
+    "test_add_stock_04_unmatched_key_inventory",
+    "test_add_stock_05_empty_string_product_id",
+    "test_add_stock_06_missing_value_product_id",
+    "test_add_stock_07_none_input_product_id",
+    "test_add_stock_08_alternate_value_product_id",
+    "test_add_stock_10_one_quantity"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 14,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 19
+}

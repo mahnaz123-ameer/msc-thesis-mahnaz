@@ -1,0 +1,102 @@
+{
+ "key": "bc8839b16b066413a3952e280dc5a57695f649ae",
+ "module": "gemini/httpx/test_httpx__httpx__urlparse__percent_encoded.py",
+ "target": "httpx__httpx._urlparse__percent_encoded",
+ "target_file": "research_projects/httpx/httpx/_urlparse.py",
+ "function": "percent_encoded",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_percent_encoded_unreserved_unchanged": "passed",
+  "test_percent_encoded_escapes_unsafe_chars": "passed",
+  "test_percent_encoded_respects_safe_chars": "passed",
+  "test_percent_encoded_utf8_multibyte": "passed",
+  "test_percent_encoded_empty_string": "passed",
+  "test_percent_encoded_invalid_input": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "AOR",
+   "line": 486,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_percent_encoded_unreserved_unchanged",
+    "test_percent_encoded_escapes_unsafe_chars",
+    "test_percent_encoded_respects_safe_chars",
+    "test_percent_encoded_utf8_multibyte",
+    "test_percent_encoded_empty_string",
+    "test_percent_encoded_invalid_input"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "UOD",
+   "line": 489,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_percent_encoded_escapes_unsafe_chars",
+    "test_percent_encoded_utf8_multibyte"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 490,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_percent_encoded_unreserved_unchanged",
+    "test_percent_encoded_respects_safe_chars",
+    "test_percent_encoded_empty_string"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "RVR",
+   "line": 492,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_percent_encoded_escapes_unsafe_chars",
+    "test_percent_encoded_utf8_multibyte"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 492,
+   "desc": "'' -> 'XXXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_percent_encoded_escapes_unsafe_chars",
+    "test_percent_encoded_utf8_multibyte"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 493,
+   "desc": "negate IfExp condition",
+   "status": "ok",
+   "killed_by": [
+    "test_percent_encoded_escapes_unsafe_chars",
+    "test_percent_encoded_utf8_multibyte"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 493,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_percent_encoded_escapes_unsafe_chars",
+    "test_percent_encoded_utf8_multibyte"
+   ]
+  }
+ ],
+ "mutants_generated": 7
+}

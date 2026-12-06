@@ -1,0 +1,173 @@
+{
+ "key": "422dc18f246df2655c9209ab9cdb4ff65d8dec26",
+ "module": "chatgpt/02_banking_system/test_02_banking_system__cards__block_card.py",
+ "target": "02_banking_system__cards__block_card",
+ "target_file": "research_projects/02_banking_system/cards.py",
+ "function": "block_card",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_block_card_01_normal_example": "passed",
+  "test_block_card_02_empty_cards": "passed",
+  "test_block_card_03_none_input_cards": "passed",
+  "test_block_card_04_unmatched_key_cards": "passed",
+  "test_block_card_05_empty_string_card_id": "passed",
+  "test_block_card_06_missing_value_card_id": "passed",
+  "test_block_card_07_none_input_card_id": "passed",
+  "test_block_card_08_alternate_value_card_id": "passed",
+  "test_block_card_09_reason": "passed",
+  "test_block_card_10_empty_string_reason": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 27,
+   "desc": "'Lost/Stolen' -> 'XXLost/StolenXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "COI",
+   "line": 29,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_block_card_02_empty_cards",
+    "test_block_card_04_unmatched_key_cards",
+    "test_block_card_05_empty_string_card_id",
+    "test_block_card_06_missing_value_card_id",
+    "test_block_card_07_none_input_card_id",
+    "test_block_card_08_alternate_value_card_id"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 29,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_block_card_02_empty_cards",
+    "test_block_card_04_unmatched_key_cards",
+    "test_block_card_05_empty_string_card_id",
+    "test_block_card_06_missing_value_card_id",
+    "test_block_card_07_none_input_card_id",
+    "test_block_card_08_alternate_value_card_id"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "RVR",
+   "line": 30,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_block_card_02_empty_cards",
+    "test_block_card_04_unmatched_key_cards",
+    "test_block_card_05_empty_string_card_id",
+    "test_block_card_06_missing_value_card_id",
+    "test_block_card_07_none_input_card_id",
+    "test_block_card_08_alternate_value_card_id"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 30,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 30,
+   "desc": "'Card not found' -> 'XXCard not foundXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "COI",
+   "line": 31,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 31,
+   "desc": "'blocked' -> 'XXblockedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_block_card_01_normal_example",
+    "test_block_card_09_reason",
+    "test_block_card_10_empty_string_reason"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "RVR",
+   "line": 32,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 32,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 32,
+   "desc": "'Card already blocked' -> 'XXCard already blockedXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 33,
+   "desc": "'blocked' -> 'XXblockedXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 33,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "RVR",
+   "line": 34,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_block_card_01_normal_example",
+    "test_block_card_09_reason",
+    "test_block_card_10_empty_string_reason"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 34,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 15
+}

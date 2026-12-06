@@ -1,0 +1,68 @@
+{
+ "key": "dd811b2425adb21868bd447727ee92b7bceed189",
+ "module": "gemini/01_university_management/test_01_university_management__library__search_by_title.py",
+ "target": "01_university_management__library__search_by_title",
+ "target_file": "research_projects/01_university_management/library.py",
+ "function": "search_by_title",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_search_exact_match": "passed",
+  "test_search_case_insensitive": "passed",
+  "test_search_partial_match": "passed",
+  "test_search_matching_lowercase_title_in_catalog": "passed",
+  "test_search_no_match": "passed",
+  "test_search_empty_keyword": "passed",
+  "test_search_empty_catalog": "passed",
+  "test_search_invalid_keyword_type": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 106,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_search_exact_match",
+    "test_search_case_insensitive",
+    "test_search_partial_match",
+    "test_search_matching_lowercase_title_in_catalog",
+    "test_search_no_match",
+    "test_search_empty_keyword",
+    "test_search_empty_catalog"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 107,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_search_exact_match",
+    "test_search_case_insensitive",
+    "test_search_partial_match",
+    "test_search_matching_lowercase_title_in_catalog",
+    "test_search_no_match",
+    "test_search_empty_keyword"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 107,
+   "desc": "'title' -> 'XXtitleXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_search_exact_match",
+    "test_search_case_insensitive",
+    "test_search_partial_match",
+    "test_search_matching_lowercase_title_in_catalog",
+    "test_search_no_match",
+    "test_search_empty_keyword"
+   ]
+  }
+ ],
+ "mutants_generated": 3
+}

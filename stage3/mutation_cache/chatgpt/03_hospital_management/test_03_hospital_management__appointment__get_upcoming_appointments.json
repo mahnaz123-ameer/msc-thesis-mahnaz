@@ -1,0 +1,224 @@
+{
+ "key": "bf907a05a5b9e696036ccba0e2af565cdbf081ff",
+ "module": "chatgpt/03_hospital_management/test_03_hospital_management__appointment__get_upcoming_appointments.py",
+ "target": "03_hospital_management__appointment__get_upcoming_appointments",
+ "target_file": "research_projects/03_hospital_management/appointment.py",
+ "function": "get_upcoming_appointments",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_get_upcoming_appointments_01_normal_example": "passed",
+  "test_get_upcoming_appointments_02_empty_appointments": "passed",
+  "test_get_upcoming_appointments_03_none_input_appointments": "passed",
+  "test_get_upcoming_appointments_04_unmatched_key_appointments": "passed",
+  "test_get_upcoming_appointments_05_zero_today": "passed",
+  "test_get_upcoming_appointments_06_one_today": "passed",
+  "test_get_upcoming_appointments_07_today": "passed",
+  "test_get_upcoming_appointments_08_negative_today": "passed",
+  "test_get_upcoming_appointments_09_lower_boundary_today": "passed",
+  "test_get_upcoming_appointments_10_upper_boundary_today": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 138,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_upcoming_appointments_01_normal_example",
+    "test_get_upcoming_appointments_02_empty_appointments",
+    "test_get_upcoming_appointments_03_none_input_appointments",
+    "test_get_upcoming_appointments_04_unmatched_key_appointments",
+    "test_get_upcoming_appointments_05_zero_today",
+    "test_get_upcoming_appointments_06_one_today",
+    "test_get_upcoming_appointments_07_today",
+    "test_get_upcoming_appointments_08_negative_today",
+    "test_get_upcoming_appointments_09_lower_boundary_today",
+    "test_get_upcoming_appointments_10_upper_boundary_today"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 139,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_get_upcoming_appointments_07_today",
+    "test_get_upcoming_appointments_10_upper_boundary_today"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 139,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_get_upcoming_appointments_01_normal_example",
+    "test_get_upcoming_appointments_05_zero_today",
+    "test_get_upcoming_appointments_06_one_today",
+    "test_get_upcoming_appointments_08_negative_today",
+    "test_get_upcoming_appointments_09_lower_boundary_today"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 139,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 139,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_get_upcoming_appointments_01_normal_example",
+    "test_get_upcoming_appointments_05_zero_today",
+    "test_get_upcoming_appointments_06_one_today",
+    "test_get_upcoming_appointments_08_negative_today",
+    "test_get_upcoming_appointments_09_lower_boundary_today"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 139,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 139,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_get_upcoming_appointments_01_normal_example",
+    "test_get_upcoming_appointments_05_zero_today",
+    "test_get_upcoming_appointments_06_one_today",
+    "test_get_upcoming_appointments_08_negative_today",
+    "test_get_upcoming_appointments_09_lower_boundary_today"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 139,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_get_upcoming_appointments_01_normal_example",
+    "test_get_upcoming_appointments_05_zero_today",
+    "test_get_upcoming_appointments_06_one_today",
+    "test_get_upcoming_appointments_07_today",
+    "test_get_upcoming_appointments_08_negative_today",
+    "test_get_upcoming_appointments_09_lower_boundary_today",
+    "test_get_upcoming_appointments_10_upper_boundary_today"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 139,
+   "desc": "'scheduled' -> 'XXscheduledXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_get_upcoming_appointments_01_normal_example",
+    "test_get_upcoming_appointments_05_zero_today",
+    "test_get_upcoming_appointments_06_one_today",
+    "test_get_upcoming_appointments_08_negative_today",
+    "test_get_upcoming_appointments_09_lower_boundary_today"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 139,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_get_upcoming_appointments_01_normal_example",
+    "test_get_upcoming_appointments_05_zero_today",
+    "test_get_upcoming_appointments_06_one_today",
+    "test_get_upcoming_appointments_07_today",
+    "test_get_upcoming_appointments_08_negative_today",
+    "test_get_upcoming_appointments_09_lower_boundary_today",
+    "test_get_upcoming_appointments_10_upper_boundary_today"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 139,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_get_upcoming_appointments_05_zero_today",
+    "test_get_upcoming_appointments_06_one_today",
+    "test_get_upcoming_appointments_07_today",
+    "test_get_upcoming_appointments_08_negative_today",
+    "test_get_upcoming_appointments_09_lower_boundary_today",
+    "test_get_upcoming_appointments_10_upper_boundary_today"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 139,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_get_upcoming_appointments_01_normal_example"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 139,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_get_upcoming_appointments_05_zero_today",
+    "test_get_upcoming_appointments_06_one_today",
+    "test_get_upcoming_appointments_08_negative_today",
+    "test_get_upcoming_appointments_09_lower_boundary_today"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 139,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_get_upcoming_appointments_01_normal_example",
+    "test_get_upcoming_appointments_07_today",
+    "test_get_upcoming_appointments_10_upper_boundary_today"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 139,
+   "desc": "'date' -> 'XXdateXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_get_upcoming_appointments_01_normal_example",
+    "test_get_upcoming_appointments_05_zero_today",
+    "test_get_upcoming_appointments_06_one_today",
+    "test_get_upcoming_appointments_07_today",
+    "test_get_upcoming_appointments_08_negative_today",
+    "test_get_upcoming_appointments_09_lower_boundary_today",
+    "test_get_upcoming_appointments_10_upper_boundary_today"
+   ]
+  }
+ ],
+ "mutants_generated": 15
+}

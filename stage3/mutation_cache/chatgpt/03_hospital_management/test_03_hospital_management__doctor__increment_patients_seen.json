@@ -1,0 +1,130 @@
+{
+ "key": "fb1661ce9d7aa6cb69baaf2a2b11fc28cff0939c",
+ "module": "chatgpt/03_hospital_management/test_03_hospital_management__doctor__increment_patients_seen.py",
+ "target": "03_hospital_management__doctor__increment_patients_seen",
+ "target_file": "research_projects/03_hospital_management/doctor.py",
+ "function": "increment_patients_seen",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_increment_patients_seen_case_1": "passed",
+  "test_increment_patients_seen_case_2": "passed",
+  "test_increment_patients_seen_case_3": "passed",
+  "test_increment_patients_seen_case_4": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 84,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_increment_patients_seen_case_2",
+    "test_increment_patients_seen_case_3",
+    "test_increment_patients_seen_case_4"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 84,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_increment_patients_seen_case_2",
+    "test_increment_patients_seen_case_3",
+    "test_increment_patients_seen_case_4"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 85,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_increment_patients_seen_case_2",
+    "test_increment_patients_seen_case_3",
+    "test_increment_patients_seen_case_4"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 85,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 85,
+   "desc": "'Doctor not found' -> 'XXDoctor not foundXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "ASR",
+   "line": 86,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 86,
+   "desc": "'patients_seen' -> 'XXpatients_seenXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_increment_patients_seen_case_1"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 86,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 86,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "RVR",
+   "line": 87,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_increment_patients_seen_case_1"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 87,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 87,
+   "desc": "'Patient count updated' -> 'XXPatient count updatedXX'",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 12
+}

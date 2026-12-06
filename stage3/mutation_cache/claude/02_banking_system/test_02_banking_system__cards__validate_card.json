@@ -1,0 +1,235 @@
+{
+ "key": "480c24729952d3886fddf4f8bab3775e196303b6",
+ "module": "claude/02_banking_system/test_02_banking_system__cards__validate_card.py",
+ "target": "02_banking_system__cards__validate_card",
+ "target_file": "research_projects/02_banking_system/cards.py",
+ "function": "validate_card",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_valid_card": "passed",
+  "test_inactive_card": "passed",
+  "test_blocked_card": "passed",
+  "test_inactive_checked_before_blocked": "passed",
+  "test_unknown_card": "passed",
+  "test_empty_cards": "passed",
+  "test_does_not_mutate": "passed",
+  "test_missing_active_key_raises": "passed",
+  "test_missing_blocked_key_raises": "passed",
+  "test_none_cards_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 49,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_card",
+    "test_inactive_card",
+    "test_blocked_card",
+    "test_inactive_checked_before_blocked",
+    "test_unknown_card",
+    "test_empty_cards",
+    "test_missing_active_key_raises",
+    "test_missing_blocked_key_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 49,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_card",
+    "test_inactive_card",
+    "test_blocked_card",
+    "test_inactive_checked_before_blocked",
+    "test_unknown_card",
+    "test_empty_cards",
+    "test_missing_active_key_raises",
+    "test_missing_blocked_key_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 50,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_card",
+    "test_empty_cards"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 50,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_card",
+    "test_empty_cards"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 50,
+   "desc": "'Card not found' -> 'XXCard not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_card",
+    "test_empty_cards"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "UOD",
+   "line": 51,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_card",
+    "test_inactive_card",
+    "test_blocked_card",
+    "test_inactive_checked_before_blocked",
+    "test_missing_blocked_key_raises"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 51,
+   "desc": "'active' -> 'XXactiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_card",
+    "test_inactive_card",
+    "test_blocked_card",
+    "test_inactive_checked_before_blocked",
+    "test_does_not_mutate"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 52,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_inactive_card",
+    "test_inactive_checked_before_blocked"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 52,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_inactive_card",
+    "test_inactive_checked_before_blocked"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 52,
+   "desc": "'Card is not active' -> 'XXCard is not activeXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_inactive_card",
+    "test_inactive_checked_before_blocked"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "COI",
+   "line": 53,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_card",
+    "test_blocked_card"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 53,
+   "desc": "'blocked' -> 'XXblockedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_card",
+    "test_blocked_card",
+    "test_does_not_mutate"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "RVR",
+   "line": 54,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_blocked_card"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 54,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_blocked_card"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 54,
+   "desc": "'Card is blocked' -> 'XXCard is blockedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_blocked_card"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "RVR",
+   "line": 55,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_card"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 55,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_card"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 55,
+   "desc": "'Card valid' -> 'XXCard validXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_card"
+   ]
+  }
+ ],
+ "mutants_generated": 18
+}

@@ -1,0 +1,90 @@
+{
+ "key": "1d026d9ca9e4c47f7a1f20ac291b4de1627d0ec1",
+ "module": "chatgpt/01_university_management/test_01_university_management__courses__count_enrolled.py",
+ "target": "01_university_management__courses__count_enrolled",
+ "target_file": "research_projects/01_university_management/courses.py",
+ "function": "count_enrolled",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_count_enrolled_case_1": "passed",
+  "test_count_enrolled_case_2": "passed",
+  "test_count_enrolled_case_3": "passed",
+  "test_count_enrolled_case_4": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 71,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_count_enrolled_case_2",
+    "test_count_enrolled_case_3",
+    "test_count_enrolled_case_4"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 71,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_count_enrolled_case_2",
+    "test_count_enrolled_case_3",
+    "test_count_enrolled_case_4"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 72,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_count_enrolled_case_2",
+    "test_count_enrolled_case_3",
+    "test_count_enrolled_case_4"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 72,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 72,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "RVR",
+   "line": 73,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_count_enrolled_case_1"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 73,
+   "desc": "'enrolled' -> 'XXenrolledXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_count_enrolled_case_1"
+   ]
+  }
+ ],
+ "mutants_generated": 7
+}

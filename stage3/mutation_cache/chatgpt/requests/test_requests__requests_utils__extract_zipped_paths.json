@@ -1,0 +1,371 @@
+{
+ "key": "48232a9c8de1cb1de04776af7e685ec786d0f8ee",
+ "module": "chatgpt/requests/test_requests__requests_utils__extract_zipped_paths.py",
+ "target": "requests__requests.utils__extract_zipped_paths",
+ "target_file": "research_projects/requests/src/requests/utils.py",
+ "function": "extract_zipped_paths",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_existing_file_path_is_returned_unchanged": "passed",
+  "test_existing_directory_path_is_returned_unchanged": "passed",
+  "test_nonexistent_regular_path_is_returned_unchanged": "passed",
+  "test_non_zip_archive_path_is_returned_unchanged": "passed",
+  "test_zip_archive_with_existing_member_extracts_file": "passed",
+  "test_extracts_member_with_nested_path": "passed",
+  "test_missing_member_returns_original_path": "passed",
+  "test_extracts_member_without_extension": "passed",
+  "test_extracts_member_with_multiple_suffixes": "passed",
+  "test_extracts_empty_member": "passed",
+  "test_extracts_binary_member": "passed",
+  "test_extracts_member_with_unicode_name": "passed",
+  "test_extracts_member_with_spaces_in_name": "passed",
+  "test_uses_first_existing_archive_in_path": "passed",
+  "test_returns_original_path_when_archive_member_is_not_found": "passed",
+  "test_returns_original_path_when_archive_is_empty": "passed",
+  "test_extracts_member_from_archive_with_multiple_members": "passed",
+  "test_extracted_paths_are_distinct_for_repeated_calls": "passed",
+  "test_path_with_existing_parent_but_not_zip_returns_unchanged": "passed",
+  "test_path_with_nonexistent_parent_returns_unchanged": "passed",
+  "test_edge_case_path_strings_are_returned_or_handled[0]": "passed",
+  "test_edge_case_path_strings_are_returned_or_handled[1]": "passed",
+  "test_edge_case_path_strings_are_returned_or_handled[2]": "passed",
+  "test_invalid_non_string_path_raises_type_error": "passed",
+  "test_invalid_integer_path_raises_type_error": "passed",
+  "test_invalid_pathlike_object_raises_type_error": "failed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 295,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_zip_archive_with_existing_member_extracts_file",
+    "test_extracts_member_with_nested_path",
+    "test_extracts_member_without_extension",
+    "test_extracts_member_with_multiple_suffixes",
+    "test_extracts_empty_member",
+    "test_extracts_binary_member",
+    "test_extracts_member_with_unicode_name",
+    "test_extracts_member_with_spaces_in_name",
+    "test_uses_first_existing_archive_in_path",
+    "test_extracts_member_from_archive_with_multiple_members",
+    "test_extracted_paths_are_distinct_for_repeated_calls",
+    "test_invalid_integer_path_raises_type_error"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "RVR",
+   "line": 297,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_existing_file_path_is_returned_unchanged",
+    "test_existing_directory_path_is_returned_unchanged",
+    "test_edge_case_path_strings_are_returned_or_handled[1]",
+    "test_edge_case_path_strings_are_returned_or_handled[2]"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 302,
+   "desc": "negate While condition",
+   "status": "ok",
+   "killed_by": [
+    "test_zip_archive_with_existing_member_extracts_file",
+    "test_extracts_member_with_nested_path",
+    "test_extracts_member_without_extension",
+    "test_extracts_member_with_multiple_suffixes",
+    "test_extracts_empty_member",
+    "test_extracts_binary_member",
+    "test_extracts_member_with_unicode_name",
+    "test_extracts_member_with_spaces_in_name",
+    "test_uses_first_existing_archive_in_path",
+    "test_extracts_member_from_archive_with_multiple_members",
+    "test_extracted_paths_are_distinct_for_repeated_calls"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "LCR",
+   "line": 302,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_zip_archive_with_existing_member_extracts_file",
+    "test_extracts_member_with_nested_path",
+    "test_extracts_member_without_extension",
+    "test_extracts_member_with_multiple_suffixes",
+    "test_extracts_empty_member",
+    "test_extracts_binary_member",
+    "test_extracts_member_with_unicode_name",
+    "test_extracts_member_with_spaces_in_name",
+    "test_uses_first_existing_archive_in_path",
+    "test_extracts_member_from_archive_with_multiple_members",
+    "test_extracted_paths_are_distinct_for_repeated_calls"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "UOD",
+   "line": 302,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_zip_archive_with_existing_member_extracts_file",
+    "test_extracts_member_with_nested_path",
+    "test_extracts_member_without_extension",
+    "test_extracts_member_with_multiple_suffixes",
+    "test_extracts_empty_member",
+    "test_extracts_binary_member",
+    "test_extracts_member_with_unicode_name",
+    "test_extracts_member_with_spaces_in_name",
+    "test_uses_first_existing_archive_in_path",
+    "test_extracts_member_from_archive_with_multiple_members",
+    "test_extracted_paths_are_distinct_for_repeated_calls"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "UOD",
+   "line": 304,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_extracts_member_with_nested_path",
+    "test_uses_first_existing_archive_in_path"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "BCR",
+   "line": 307,
+   "desc": "Break -> Continue",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 308,
+   "desc": "'/' -> 'XX/XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_extracts_member_with_nested_path",
+    "test_uses_first_existing_archive_in_path"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "UOD",
+   "line": 310,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_nonexistent_regular_path_is_returned_unchanged",
+    "test_non_zip_archive_path_is_returned_unchanged",
+    "test_zip_archive_with_existing_member_extracts_file",
+    "test_extracts_member_with_nested_path",
+    "test_extracts_member_without_extension",
+    "test_extracts_member_with_multiple_suffixes",
+    "test_extracts_empty_member",
+    "test_extracts_binary_member",
+    "test_extracts_member_with_unicode_name",
+    "test_extracts_member_with_spaces_in_name",
+    "test_uses_first_existing_archive_in_path",
+    "test_extracts_member_from_archive_with_multiple_members",
+    "test_extracted_paths_are_distinct_for_repeated_calls",
+    "test_path_with_existing_parent_but_not_zip_returns_unchanged",
+    "test_path_with_nonexistent_parent_returns_unchanged",
+    "test_edge_case_path_strings_are_returned_or_handled[0]"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "RVR",
+   "line": 311,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_nonexistent_regular_path_is_returned_unchanged",
+    "test_non_zip_archive_path_is_returned_unchanged",
+    "test_path_with_existing_parent_but_not_zip_returns_unchanged",
+    "test_path_with_nonexistent_parent_returns_unchanged",
+    "test_edge_case_path_strings_are_returned_or_handled[0]"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "COI",
+   "line": 314,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_zip_archive_with_existing_member_extracts_file",
+    "test_extracts_member_with_nested_path",
+    "test_missing_member_returns_original_path",
+    "test_extracts_member_without_extension",
+    "test_extracts_member_with_multiple_suffixes",
+    "test_extracts_empty_member",
+    "test_extracts_binary_member",
+    "test_extracts_member_with_unicode_name",
+    "test_extracts_member_with_spaces_in_name",
+    "test_uses_first_existing_archive_in_path",
+    "test_returns_original_path_when_archive_member_is_not_found",
+    "test_returns_original_path_when_archive_is_empty",
+    "test_extracts_member_from_archive_with_multiple_members",
+    "test_extracted_paths_are_distinct_for_repeated_calls"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 314,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_zip_archive_with_existing_member_extracts_file",
+    "test_extracts_member_with_nested_path",
+    "test_missing_member_returns_original_path",
+    "test_extracts_member_without_extension",
+    "test_extracts_member_with_multiple_suffixes",
+    "test_extracts_empty_member",
+    "test_extracts_binary_member",
+    "test_extracts_member_with_unicode_name",
+    "test_extracts_member_with_spaces_in_name",
+    "test_uses_first_existing_archive_in_path",
+    "test_returns_original_path_when_archive_member_is_not_found",
+    "test_returns_original_path_when_archive_is_empty",
+    "test_extracts_member_from_archive_with_multiple_members",
+    "test_extracted_paths_are_distinct_for_repeated_calls"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "RVR",
+   "line": 315,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_missing_member_returns_original_path",
+    "test_returns_original_path_when_archive_member_is_not_found",
+    "test_returns_original_path_when_archive_is_empty"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 318,
+   "desc": "'/' -> 'XX/XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m014",
+   "op": "UOD",
+   "line": 318,
+   "desc": "remove USub",
+   "status": "ok",
+   "killed_by": [
+    "test_zip_archive_with_existing_member_extracts_file",
+    "test_extracts_member_with_nested_path",
+    "test_extracts_member_without_extension",
+    "test_extracts_member_with_multiple_suffixes",
+    "test_extracts_empty_member",
+    "test_extracts_binary_member",
+    "test_extracts_member_with_unicode_name",
+    "test_extracts_member_with_spaces_in_name",
+    "test_extracts_member_from_archive_with_multiple_members",
+    "test_extracted_paths_are_distinct_for_repeated_calls"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 318,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_zip_archive_with_existing_member_extracts_file",
+    "test_extracts_member_with_nested_path",
+    "test_extracts_member_without_extension",
+    "test_extracts_member_with_multiple_suffixes",
+    "test_extracts_empty_member",
+    "test_extracts_binary_member",
+    "test_extracts_member_with_unicode_name",
+    "test_extracts_member_with_spaces_in_name",
+    "test_extracts_member_from_archive_with_multiple_members",
+    "test_extracted_paths_are_distinct_for_repeated_calls"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 318,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_extracts_member_with_nested_path"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "UOD",
+   "line": 318,
+   "desc": "remove USub",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 318,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_zip_archive_with_existing_member_extracts_file",
+    "test_extracts_member_with_nested_path",
+    "test_extracts_member_with_multiple_suffixes",
+    "test_extracts_binary_member"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 318,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_zip_archive_with_existing_member_extracts_file",
+    "test_extracts_member_with_nested_path",
+    "test_extracts_member_with_multiple_suffixes",
+    "test_extracts_binary_member"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "RVR",
+   "line": 325,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_zip_archive_with_existing_member_extracts_file",
+    "test_extracts_member_with_nested_path",
+    "test_extracts_member_without_extension",
+    "test_extracts_member_with_multiple_suffixes",
+    "test_extracts_empty_member",
+    "test_extracts_binary_member",
+    "test_extracts_member_with_unicode_name",
+    "test_extracts_member_with_spaces_in_name",
+    "test_uses_first_existing_archive_in_path",
+    "test_extracts_member_from_archive_with_multiple_members",
+    "test_extracted_paths_are_distinct_for_repeated_calls"
+   ]
+  }
+ ],
+ "mutants_generated": 21
+}

@@ -1,0 +1,152 @@
+{
+ "key": "fd5a083ce138664b74f684d694d5661496c0c842",
+ "module": "gemini/05_ride_sharing/test_05_ride_sharing__driver__verify_driver.py",
+ "target": "05_ride_sharing__driver__verify_driver",
+ "target_file": "research_projects/05_ride_sharing/driver.py",
+ "function": "verify_driver",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_verify_driver_success": "passed",
+  "test_verify_driver_already_verified": "passed",
+  "test_verify_driver_not_found": "passed",
+  "test_verify_driver_empty_dictionary": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 24,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_verify_driver_success",
+    "test_verify_driver_already_verified",
+    "test_verify_driver_not_found",
+    "test_verify_driver_empty_dictionary"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 24,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_verify_driver_success",
+    "test_verify_driver_already_verified",
+    "test_verify_driver_not_found",
+    "test_verify_driver_empty_dictionary"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 25,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_verify_driver_not_found",
+    "test_verify_driver_empty_dictionary"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 25,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_verify_driver_not_found",
+    "test_verify_driver_empty_dictionary"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 25,
+   "desc": "'Driver not found' -> 'XXDriver not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_verify_driver_not_found",
+    "test_verify_driver_empty_dictionary"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 26,
+   "desc": "'verified' -> 'XXverifiedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_verify_driver_success"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 26,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_verify_driver_success",
+    "test_verify_driver_already_verified"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 27,
+   "desc": "'active' -> 'XXactiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_verify_driver_success"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 27,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_verify_driver_success",
+    "test_verify_driver_already_verified"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "RVR",
+   "line": 28,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_verify_driver_success",
+    "test_verify_driver_already_verified"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 28,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_verify_driver_success",
+    "test_verify_driver_already_verified"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 28,
+   "desc": "'Driver verified and activated' -> 'XXDriver verified and activatedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_verify_driver_success",
+    "test_verify_driver_already_verified"
+   ]
+  }
+ ],
+ "mutants_generated": 12
+}

@@ -1,0 +1,188 @@
+{
+ "key": "ca686c44fa4f335fb2949f378af3245a8bd59c19",
+ "module": "gemini/02_banking_system/test_02_banking_system__cards__block_card.py",
+ "target": "02_banking_system__cards__block_card",
+ "target_file": "research_projects/02_banking_system/cards.py",
+ "function": "block_card",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_block_card_success_default_reason": "passed",
+  "test_block_card_success_custom_reason": "passed",
+  "test_block_card_not_found": "passed",
+  "test_block_card_already_blocked": "passed",
+  "test_block_card_empty_cards_dict": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 27,
+   "desc": "'Lost/Stolen' -> 'XXLost/StolenXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_block_card_success_default_reason"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "COI",
+   "line": 29,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_block_card_success_default_reason",
+    "test_block_card_success_custom_reason",
+    "test_block_card_not_found",
+    "test_block_card_already_blocked",
+    "test_block_card_empty_cards_dict"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 29,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_block_card_success_default_reason",
+    "test_block_card_success_custom_reason",
+    "test_block_card_not_found",
+    "test_block_card_already_blocked",
+    "test_block_card_empty_cards_dict"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "RVR",
+   "line": 30,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_block_card_not_found",
+    "test_block_card_empty_cards_dict"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 30,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_block_card_not_found",
+    "test_block_card_empty_cards_dict"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 30,
+   "desc": "'Card not found' -> 'XXCard not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_block_card_not_found",
+    "test_block_card_empty_cards_dict"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "COI",
+   "line": 31,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_block_card_success_default_reason",
+    "test_block_card_success_custom_reason",
+    "test_block_card_already_blocked"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 31,
+   "desc": "'blocked' -> 'XXblockedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_block_card_success_default_reason",
+    "test_block_card_success_custom_reason",
+    "test_block_card_already_blocked"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "RVR",
+   "line": 32,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_block_card_already_blocked"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 32,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_block_card_already_blocked"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 32,
+   "desc": "'Card already blocked' -> 'XXCard already blockedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_block_card_already_blocked"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 33,
+   "desc": "'blocked' -> 'XXblockedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_block_card_success_default_reason",
+    "test_block_card_success_custom_reason"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 33,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_block_card_success_default_reason",
+    "test_block_card_success_custom_reason"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "RVR",
+   "line": 34,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_block_card_success_default_reason",
+    "test_block_card_success_custom_reason"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 34,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_block_card_success_default_reason",
+    "test_block_card_success_custom_reason"
+   ]
+  }
+ ],
+ "mutants_generated": 15
+}

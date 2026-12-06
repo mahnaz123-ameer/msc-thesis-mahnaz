@@ -1,0 +1,110 @@
+{
+ "key": "bb9b5e555cd031b13953a5a4f1d74bab4fa630b0",
+ "module": "gemini/03_hospital_management/test_03_hospital_management__billing__calculate_medicine_bill.py",
+ "target": "03_hospital_management__billing__calculate_medicine_bill",
+ "target_file": "research_projects/03_hospital_management/billing.py",
+ "function": "calculate_medicine_bill",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_normal_case": "passed",
+  "test_single_item": "passed",
+  "test_empty_list": "passed",
+  "test_rounding_precision": "passed",
+  "test_zero_quantity_or_price": "passed",
+  "test_floating_point_quantities": "passed",
+  "test_invalid_input_type": "failed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "UOD",
+   "line": 31,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case",
+    "test_single_item",
+    "test_rounding_precision",
+    "test_floating_point_quantities"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "RVR",
+   "line": 32,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_list"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 32,
+   "desc": "0.0 -> 1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_list"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 32,
+   "desc": "0.0 -> -1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_list"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 33,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case",
+    "test_single_item",
+    "test_rounding_precision",
+    "test_zero_quantity_or_price",
+    "test_floating_point_quantities"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "AOR",
+   "line": 33,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case",
+    "test_single_item",
+    "test_rounding_precision",
+    "test_zero_quantity_or_price",
+    "test_floating_point_quantities"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 33,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_rounding_precision"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 33,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 8
+}

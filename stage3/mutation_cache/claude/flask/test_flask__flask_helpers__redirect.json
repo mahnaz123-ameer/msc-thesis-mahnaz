@@ -1,0 +1,141 @@
+{
+ "key": "8ab7e1129d9eb579e703374bce0934d5ef3f270a",
+ "module": "claude/flask/test_flask__flask_helpers__redirect.py",
+ "target": "flask__flask.helpers__redirect",
+ "target_file": "research_projects/flask/src/flask/helpers.py",
+ "function": "redirect",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_default_code_is_303_without_app": "passed",
+  "test_location_header_without_app": "passed",
+  "test_absolute_url_location": "passed",
+  "test_custom_codes[0]": "passed",
+  "test_custom_codes[1]": "passed",
+  "test_custom_codes[2]": "passed",
+  "test_custom_codes[3]": "passed",
+  "test_body_contains_location": "passed",
+  "test_body_escapes_html": "passed",
+  "test_custom_response_class_without_app": "passed",
+  "test_default_response_class_without_app": "passed",
+  "test_inside_app_context_uses_app_response_class": "passed",
+  "test_inside_app_context_ignores_response_argument": "passed",
+  "test_inside_app_context_calls_app_redirect": "passed",
+  "test_inside_request_context": "passed",
+  "test_in_view_function": "passed",
+  "test_empty_location": "passed",
+  "test_missing_location_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 255,
+   "desc": "303 -> 304",
+   "status": "ok",
+   "killed_by": [
+    "test_default_code_is_303_without_app",
+    "test_inside_app_context_uses_app_response_class",
+    "test_in_view_function",
+    "test_empty_location"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 255,
+   "desc": "303 -> 302",
+   "status": "ok",
+   "killed_by": [
+    "test_default_code_is_303_without_app",
+    "test_inside_app_context_uses_app_response_class",
+    "test_in_view_function",
+    "test_empty_location"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 275,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_default_code_is_303_without_app",
+    "test_location_header_without_app",
+    "test_absolute_url_location",
+    "test_custom_codes[0]",
+    "test_custom_codes[1]",
+    "test_custom_codes[2]",
+    "test_custom_codes[3]",
+    "test_body_contains_location",
+    "test_body_escapes_html",
+    "test_custom_response_class_without_app",
+    "test_default_response_class_without_app",
+    "test_inside_app_context_uses_app_response_class",
+    "test_inside_app_context_ignores_response_argument",
+    "test_inside_app_context_calls_app_redirect",
+    "test_empty_location"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 275,
+   "desc": "IsNot -> Is",
+   "status": "ok",
+   "killed_by": [
+    "test_default_code_is_303_without_app",
+    "test_location_header_without_app",
+    "test_absolute_url_location",
+    "test_custom_codes[0]",
+    "test_custom_codes[1]",
+    "test_custom_codes[2]",
+    "test_custom_codes[3]",
+    "test_body_contains_location",
+    "test_body_escapes_html",
+    "test_custom_response_class_without_app",
+    "test_default_response_class_without_app",
+    "test_inside_app_context_uses_app_response_class",
+    "test_inside_app_context_ignores_response_argument",
+    "test_inside_app_context_calls_app_redirect",
+    "test_empty_location"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 276,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_inside_app_context_uses_app_response_class",
+    "test_inside_app_context_ignores_response_argument",
+    "test_inside_app_context_calls_app_redirect",
+    "test_inside_request_context",
+    "test_in_view_function"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "RVR",
+   "line": 278,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_default_code_is_303_without_app",
+    "test_location_header_without_app",
+    "test_absolute_url_location",
+    "test_custom_codes[0]",
+    "test_custom_codes[1]",
+    "test_custom_codes[2]",
+    "test_custom_codes[3]",
+    "test_body_contains_location",
+    "test_body_escapes_html",
+    "test_custom_response_class_without_app",
+    "test_default_response_class_without_app",
+    "test_empty_location"
+   ]
+  }
+ ],
+ "mutants_generated": 6
+}

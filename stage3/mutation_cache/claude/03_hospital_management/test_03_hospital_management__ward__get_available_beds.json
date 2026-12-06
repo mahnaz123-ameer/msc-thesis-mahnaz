@@ -1,0 +1,162 @@
+{
+ "key": "2959abd13c609a087753f3ec9e920aad6fc37c5d",
+ "module": "claude/03_hospital_management/test_03_hospital_management__ward__get_available_beds.py",
+ "target": "03_hospital_management__ward__get_available_beds",
+ "target_file": "research_projects/03_hospital_management/ward.py",
+ "function": "get_available_beds",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_available_beds_partially_occupied": "passed",
+  "test_available_beds_full_ward": "passed",
+  "test_available_beds_empty_ward": "passed",
+  "test_available_beds_over_capacity_is_negative": "passed",
+  "test_available_beds_zero_capacity": "passed",
+  "test_available_beds_unknown_ward_returns_zero": "passed",
+  "test_available_beds_empty_wards": "passed",
+  "test_available_beds_none_id": "passed",
+  "test_available_beds_case_sensitive": "passed",
+  "test_available_beds_does_not_modify": "passed",
+  "test_available_beds_missing_key_raises_key_error": "passed",
+  "test_available_beds_non_numeric_raises_type_error": "passed",
+  "test_available_beds_unhashable_id_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 62,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_available_beds_partially_occupied",
+    "test_available_beds_empty_ward",
+    "test_available_beds_over_capacity_is_negative",
+    "test_available_beds_unknown_ward_returns_zero",
+    "test_available_beds_empty_wards",
+    "test_available_beds_none_id",
+    "test_available_beds_case_sensitive",
+    "test_available_beds_missing_key_raises_key_error",
+    "test_available_beds_non_numeric_raises_type_error"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 62,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_available_beds_partially_occupied",
+    "test_available_beds_empty_ward",
+    "test_available_beds_over_capacity_is_negative",
+    "test_available_beds_unknown_ward_returns_zero",
+    "test_available_beds_empty_wards",
+    "test_available_beds_none_id",
+    "test_available_beds_case_sensitive",
+    "test_available_beds_missing_key_raises_key_error",
+    "test_available_beds_non_numeric_raises_type_error"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 63,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_available_beds_unknown_ward_returns_zero",
+    "test_available_beds_empty_wards",
+    "test_available_beds_none_id",
+    "test_available_beds_case_sensitive"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 63,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_available_beds_unknown_ward_returns_zero",
+    "test_available_beds_empty_wards",
+    "test_available_beds_none_id",
+    "test_available_beds_case_sensitive"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 63,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_available_beds_unknown_ward_returns_zero",
+    "test_available_beds_empty_wards",
+    "test_available_beds_none_id",
+    "test_available_beds_case_sensitive"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "RVR",
+   "line": 64,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_available_beds_partially_occupied",
+    "test_available_beds_full_ward",
+    "test_available_beds_empty_ward",
+    "test_available_beds_over_capacity_is_negative",
+    "test_available_beds_zero_capacity",
+    "test_available_beds_missing_key_raises_key_error",
+    "test_available_beds_non_numeric_raises_type_error"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "AOR",
+   "line": 64,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_available_beds_partially_occupied",
+    "test_available_beds_full_ward",
+    "test_available_beds_over_capacity_is_negative"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 64,
+   "desc": "'total_beds' -> 'XXtotal_bedsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_available_beds_partially_occupied",
+    "test_available_beds_full_ward",
+    "test_available_beds_empty_ward",
+    "test_available_beds_over_capacity_is_negative",
+    "test_available_beds_zero_capacity",
+    "test_available_beds_does_not_modify",
+    "test_available_beds_non_numeric_raises_type_error"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 64,
+   "desc": "'occupied_beds' -> 'XXoccupied_bedsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_available_beds_partially_occupied",
+    "test_available_beds_full_ward",
+    "test_available_beds_empty_ward",
+    "test_available_beds_over_capacity_is_negative",
+    "test_available_beds_zero_capacity",
+    "test_available_beds_does_not_modify",
+    "test_available_beds_non_numeric_raises_type_error"
+   ]
+  }
+ ],
+ "mutants_generated": 9
+}

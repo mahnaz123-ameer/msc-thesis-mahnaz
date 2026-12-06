@@ -1,0 +1,167 @@
+{
+ "key": "c2ef58d0f64391c3bb8c022d0aa6e7c60fecb4e7",
+ "module": "chatgpt/pydantic/test_pydantic__pydantic_functional_serializers__field_serializer.py",
+ "target": "pydantic__pydantic.functional_serializers__field_serializer",
+ "target_file": "research_projects/pydantic/pydantic/functional_serializers.py",
+ "function": "field_serializer",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_plain_serializer_changes_output": "passed",
+  "test_plain_serializer_handles_mixed_case": "passed",
+  "test_plain_serializer_string_json": "passed",
+  "test_plain_serializer_does_not_change_model_value": "passed",
+  "test_serializer_with_json_mode": "passed",
+  "test_wrap_serializer_uses_handler": "passed",
+  "test_wrap_serializer_json_dump": "passed",
+  "test_serializer_for_empty_text": "passed",
+  "test_serializer_for_unicode": "passed",
+  "test_serializer_field_remains_validated": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 228,
+   "desc": "'plain' -> 'XXplainXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 230,
+   "desc": "'always' -> 'XXalwaysXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_plain_serializer_changes_output",
+    "test_plain_serializer_handles_mixed_case",
+    "test_plain_serializer_string_json",
+    "test_plain_serializer_does_not_change_model_value",
+    "test_serializer_with_json_mode",
+    "test_wrap_serializer_uses_handler",
+    "test_wrap_serializer_json_dump",
+    "test_serializer_for_empty_text",
+    "test_serializer_for_unicode",
+    "test_serializer_field_remains_validated"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 281,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_plain_serializer_changes_output",
+    "test_plain_serializer_handles_mixed_case",
+    "test_plain_serializer_string_json",
+    "test_plain_serializer_does_not_change_model_value",
+    "test_serializer_with_json_mode",
+    "test_wrap_serializer_uses_handler",
+    "test_wrap_serializer_json_dump",
+    "test_serializer_for_empty_text",
+    "test_serializer_for_unicode",
+    "test_serializer_field_remains_validated"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "LCR",
+   "line": 281,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 283,
+   "desc": "\"The `@field_serializer` decorator cannot be used without arguments, at least on",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 285,
+   "desc": "'decorator-missing-arguments' -> 'XXdecorator-missing-argumentsXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "UOD",
+   "line": 289,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_plain_serializer_changes_output",
+    "test_plain_serializer_handles_mixed_case",
+    "test_plain_serializer_string_json",
+    "test_plain_serializer_does_not_change_model_value",
+    "test_serializer_with_json_mode",
+    "test_wrap_serializer_uses_handler",
+    "test_wrap_serializer_json_dump",
+    "test_serializer_for_empty_text",
+    "test_serializer_for_unicode",
+    "test_serializer_field_remains_validated"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 291,
+   "desc": "\"The provided field names to the `@field_serializer` decorator should be strings",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 293,
+   "desc": "'decorator-invalid-fields' -> 'XXdecorator-invalid-fieldsXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "RVR",
+   "line": 304,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_plain_serializer_changes_output",
+    "test_plain_serializer_handles_mixed_case",
+    "test_plain_serializer_string_json",
+    "test_plain_serializer_does_not_change_model_value",
+    "test_serializer_with_json_mode",
+    "test_wrap_serializer_uses_handler",
+    "test_wrap_serializer_json_dump",
+    "test_serializer_for_empty_text",
+    "test_serializer_for_unicode",
+    "test_serializer_field_remains_validated"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "RVR",
+   "line": 306,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_plain_serializer_changes_output",
+    "test_plain_serializer_handles_mixed_case",
+    "test_plain_serializer_string_json",
+    "test_plain_serializer_does_not_change_model_value",
+    "test_serializer_with_json_mode",
+    "test_wrap_serializer_uses_handler",
+    "test_wrap_serializer_json_dump",
+    "test_serializer_for_empty_text",
+    "test_serializer_for_unicode",
+    "test_serializer_field_remains_validated"
+   ]
+  }
+ ],
+ "mutants_generated": 11
+}

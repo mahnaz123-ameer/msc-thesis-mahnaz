@@ -1,0 +1,183 @@
+{
+ "key": "9631d3322cb94d15b0f10b334103fdb52904e7b3",
+ "module": "gemini/05_ride_sharing/test_05_ride_sharing__safety__resolve_sos.py",
+ "target": "05_ride_sharing__safety__resolve_sos",
+ "target_file": "research_projects/05_ride_sharing/safety.py",
+ "function": "resolve_sos",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_resolve_sos_normal_case": "passed",
+  "test_resolve_sos_default_resolution_note": "passed",
+  "test_resolve_sos_alert_not_found": "passed",
+  "test_resolve_sos_empty_dictionary": "passed",
+  "test_resolve_sos_already_resolved": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 20,
+   "desc": "'' -> 'XXXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_resolve_sos_default_resolution_note"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "COI",
+   "line": 22,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_resolve_sos_normal_case",
+    "test_resolve_sos_default_resolution_note",
+    "test_resolve_sos_alert_not_found",
+    "test_resolve_sos_empty_dictionary",
+    "test_resolve_sos_already_resolved"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 22,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_resolve_sos_normal_case",
+    "test_resolve_sos_default_resolution_note",
+    "test_resolve_sos_alert_not_found",
+    "test_resolve_sos_empty_dictionary",
+    "test_resolve_sos_already_resolved"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "RVR",
+   "line": 23,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_resolve_sos_alert_not_found",
+    "test_resolve_sos_empty_dictionary"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 23,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_resolve_sos_alert_not_found",
+    "test_resolve_sos_empty_dictionary"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 23,
+   "desc": "'Alert not found' -> 'XXAlert not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_resolve_sos_alert_not_found",
+    "test_resolve_sos_empty_dictionary"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 24,
+   "desc": "'resolved' -> 'XXresolvedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_resolve_sos_normal_case",
+    "test_resolve_sos_default_resolution_note"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 24,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_resolve_sos_normal_case",
+    "test_resolve_sos_default_resolution_note",
+    "test_resolve_sos_already_resolved"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 25,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_resolve_sos_normal_case",
+    "test_resolve_sos_default_resolution_note"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 25,
+   "desc": "'resolved' -> 'XXresolvedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_resolve_sos_normal_case",
+    "test_resolve_sos_default_resolution_note",
+    "test_resolve_sos_already_resolved"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 26,
+   "desc": "'resolution' -> 'XXresolutionXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_resolve_sos_normal_case",
+    "test_resolve_sos_already_resolved"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "RVR",
+   "line": 27,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_resolve_sos_normal_case",
+    "test_resolve_sos_default_resolution_note",
+    "test_resolve_sos_already_resolved"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 27,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_resolve_sos_normal_case",
+    "test_resolve_sos_default_resolution_note",
+    "test_resolve_sos_already_resolved"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 27,
+   "desc": "'SOS resolved' -> 'XXSOS resolvedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_resolve_sos_normal_case",
+    "test_resolve_sos_default_resolution_note",
+    "test_resolve_sos_already_resolved"
+   ]
+  }
+ ],
+ "mutants_generated": 14
+}

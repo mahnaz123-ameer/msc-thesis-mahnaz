@@ -1,0 +1,137 @@
+{
+ "key": "f8e7ec483dded5610dd3ca8218da63a4ced29374",
+ "module": "claude/03_hospital_management/test_03_hospital_management__patient__has_allergy.py",
+ "target": "03_hospital_management__patient__has_allergy",
+ "target_file": "research_projects/03_hospital_management/patient.py",
+ "function": "has_allergy",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_patient_has_allergy": "passed",
+  "test_patient_has_second_allergy": "passed",
+  "test_patient_does_not_have_allergy": "passed",
+  "test_patient_with_no_allergies": "passed",
+  "test_unknown_patient_returns_false": "passed",
+  "test_empty_patients_returns_false": "passed",
+  "test_substance_case_sensitive": "passed",
+  "test_empty_substance_not_matched": "passed",
+  "test_allergies_as_set": "passed",
+  "test_none_patient_id_returns_false": "passed",
+  "test_does_not_modify_patients": "passed",
+  "test_missing_allergies_key_raises_key_error": "passed",
+  "test_none_allergies_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 71,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_patient_has_allergy",
+    "test_patient_has_second_allergy",
+    "test_unknown_patient_returns_false",
+    "test_empty_patients_returns_false",
+    "test_allergies_as_set",
+    "test_none_patient_id_returns_false",
+    "test_missing_allergies_key_raises_key_error",
+    "test_none_allergies_raises_type_error"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 71,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_patient_has_allergy",
+    "test_patient_has_second_allergy",
+    "test_unknown_patient_returns_false",
+    "test_empty_patients_returns_false",
+    "test_allergies_as_set",
+    "test_none_patient_id_returns_false",
+    "test_missing_allergies_key_raises_key_error",
+    "test_none_allergies_raises_type_error"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 72,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_patient_returns_false",
+    "test_empty_patients_returns_false",
+    "test_none_patient_id_returns_false"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 72,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_patient_returns_false",
+    "test_empty_patients_returns_false",
+    "test_none_patient_id_returns_false"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 73,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_patient_has_allergy",
+    "test_patient_has_second_allergy",
+    "test_patient_does_not_have_allergy",
+    "test_patient_with_no_allergies",
+    "test_substance_case_sensitive",
+    "test_empty_substance_not_matched",
+    "test_allergies_as_set",
+    "test_missing_allergies_key_raises_key_error",
+    "test_none_allergies_raises_type_error"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 73,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_patient_has_allergy",
+    "test_patient_has_second_allergy",
+    "test_patient_does_not_have_allergy",
+    "test_patient_with_no_allergies",
+    "test_substance_case_sensitive",
+    "test_empty_substance_not_matched",
+    "test_allergies_as_set"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 73,
+   "desc": "'allergies' -> 'XXallergiesXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_patient_has_allergy",
+    "test_patient_has_second_allergy",
+    "test_patient_does_not_have_allergy",
+    "test_patient_with_no_allergies",
+    "test_substance_case_sensitive",
+    "test_empty_substance_not_matched",
+    "test_allergies_as_set",
+    "test_does_not_modify_patients",
+    "test_none_allergies_raises_type_error"
+   ]
+  }
+ ],
+ "mutants_generated": 7
+}

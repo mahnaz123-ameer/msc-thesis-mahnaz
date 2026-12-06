@@ -1,0 +1,182 @@
+{
+ "key": "b01fccc989608e23abb0e652b93345552f7e24d2",
+ "module": "claude/httpx/test_httpx__httpx__utils__is_ipv4_hostname.py",
+ "target": "httpx__httpx._utils__is_ipv4_hostname",
+ "target_file": "research_projects/httpx/httpx/_utils.py",
+ "function": "is_ipv4_hostname",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_valid_ipv4_addresses[0]": "passed",
+  "test_valid_ipv4_addresses[1]": "passed",
+  "test_valid_ipv4_addresses[2]": "passed",
+  "test_valid_ipv4_addresses[3]": "passed",
+  "test_valid_ipv4_addresses[4]": "passed",
+  "test_valid_ipv4_addresses[5]": "passed",
+  "test_ipv4_with_cidr_suffix": "passed",
+  "test_ipv4_with_slash_and_anything_after": "passed",
+  "test_ipv4_trailing_slash": "passed",
+  "test_domain_names_are_not_ipv4[0]": "passed",
+  "test_domain_names_are_not_ipv4[1]": "passed",
+  "test_domain_names_are_not_ipv4[2]": "passed",
+  "test_domain_names_are_not_ipv4[3]": "passed",
+  "test_ipv6_addresses_are_not_ipv4[0]": "passed",
+  "test_ipv6_addresses_are_not_ipv4[1]": "passed",
+  "test_ipv6_addresses_are_not_ipv4[2]": "passed",
+  "test_malformed_ipv4_addresses[0]": "passed",
+  "test_malformed_ipv4_addresses[1]": "passed",
+  "test_malformed_ipv4_addresses[2]": "passed",
+  "test_malformed_ipv4_addresses[3]": "passed",
+  "test_malformed_ipv4_addresses[4]": "passed",
+  "test_malformed_ipv4_addresses[5]": "passed",
+  "test_empty_string": "passed",
+  "test_only_slash": "passed",
+  "test_whitespace_around_address": "passed",
+  "test_ipv4_with_port_is_not_ipv4": "passed",
+  "test_none_returns_false": "passed",
+  "test_integer_returns_false": "passed",
+  "test_bytes_returns_false": "passed",
+  "test_returns_bool": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 231,
+   "desc": "'/' -> 'XX/XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_ipv4_with_cidr_suffix",
+    "test_ipv4_with_slash_and_anything_after",
+    "test_ipv4_trailing_slash"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 231,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_ipv4_addresses[0]",
+    "test_valid_ipv4_addresses[1]",
+    "test_valid_ipv4_addresses[2]",
+    "test_valid_ipv4_addresses[3]",
+    "test_valid_ipv4_addresses[4]",
+    "test_valid_ipv4_addresses[5]",
+    "test_ipv4_with_cidr_suffix",
+    "test_ipv4_with_slash_and_anything_after",
+    "test_ipv4_trailing_slash"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 231,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_ipv4_with_cidr_suffix",
+    "test_ipv4_with_slash_and_anything_after",
+    "test_ipv4_trailing_slash"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "RVR",
+   "line": 233,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_domain_names_are_not_ipv4[0]",
+    "test_domain_names_are_not_ipv4[1]",
+    "test_domain_names_are_not_ipv4[2]",
+    "test_domain_names_are_not_ipv4[3]",
+    "test_ipv6_addresses_are_not_ipv4[0]",
+    "test_ipv6_addresses_are_not_ipv4[1]",
+    "test_ipv6_addresses_are_not_ipv4[2]",
+    "test_malformed_ipv4_addresses[0]",
+    "test_malformed_ipv4_addresses[1]",
+    "test_malformed_ipv4_addresses[2]",
+    "test_malformed_ipv4_addresses[3]",
+    "test_malformed_ipv4_addresses[4]",
+    "test_malformed_ipv4_addresses[5]",
+    "test_empty_string",
+    "test_only_slash",
+    "test_whitespace_around_address",
+    "test_ipv4_with_port_is_not_ipv4",
+    "test_none_returns_false",
+    "test_integer_returns_false",
+    "test_bytes_returns_false",
+    "test_returns_bool"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 233,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_domain_names_are_not_ipv4[0]",
+    "test_domain_names_are_not_ipv4[1]",
+    "test_domain_names_are_not_ipv4[2]",
+    "test_domain_names_are_not_ipv4[3]",
+    "test_ipv6_addresses_are_not_ipv4[0]",
+    "test_ipv6_addresses_are_not_ipv4[1]",
+    "test_ipv6_addresses_are_not_ipv4[2]",
+    "test_malformed_ipv4_addresses[0]",
+    "test_malformed_ipv4_addresses[1]",
+    "test_malformed_ipv4_addresses[2]",
+    "test_malformed_ipv4_addresses[3]",
+    "test_malformed_ipv4_addresses[4]",
+    "test_malformed_ipv4_addresses[5]",
+    "test_empty_string",
+    "test_only_slash",
+    "test_whitespace_around_address",
+    "test_ipv4_with_port_is_not_ipv4",
+    "test_none_returns_false",
+    "test_integer_returns_false",
+    "test_bytes_returns_false"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "RVR",
+   "line": 234,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_ipv4_addresses[0]",
+    "test_valid_ipv4_addresses[1]",
+    "test_valid_ipv4_addresses[2]",
+    "test_valid_ipv4_addresses[3]",
+    "test_valid_ipv4_addresses[4]",
+    "test_valid_ipv4_addresses[5]",
+    "test_ipv4_with_cidr_suffix",
+    "test_ipv4_with_slash_and_anything_after",
+    "test_ipv4_trailing_slash",
+    "test_returns_bool"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 234,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_ipv4_addresses[0]",
+    "test_valid_ipv4_addresses[1]",
+    "test_valid_ipv4_addresses[2]",
+    "test_valid_ipv4_addresses[3]",
+    "test_valid_ipv4_addresses[4]",
+    "test_valid_ipv4_addresses[5]",
+    "test_ipv4_with_cidr_suffix",
+    "test_ipv4_with_slash_and_anything_after",
+    "test_ipv4_trailing_slash"
+   ]
+  }
+ ],
+ "mutants_generated": 7
+}

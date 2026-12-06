@@ -1,0 +1,1063 @@
+{
+ "key": "4865aa5f0da4d8c0ed253321d341d54200e820ba",
+ "module": "chatgpt/black/test_black__black_strings__normalize_fstring_quotes.py",
+ "target": "black__black.strings__normalize_fstring_quotes",
+ "target_file": "research_projects/black/src/black/strings.py",
+ "function": "normalize_fstring_quotes",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_triple_double_quote_returns_unchanged": "passed",
+  "test_single_quote_prefers_double_quote": "passed",
+  "test_double_quote_prefers_single_quote_when_no_extra_escaping": "passed",
+  "test_triple_single_quote_converts_to_triple_double_quote": "passed",
+  "test_raw_fstring_converts_single_quote_to_double_quote": "passed",
+  "test_raw_fstring_keeps_original_quote_if_new_quote_is_unescaped": "passed",
+  "test_raw_fstring_does_not_modify_backslashes": "passed",
+  "test_escaped_new_quote_is_unescaped": "failed",
+  "test_unescaped_new_quote_causes_backslash_insertion": "failed",
+  "test_original_quote_escapes_are_removed_when_switching": "passed",
+  "test_does_not_switch_when_conversion_requires_more_escaping": "passed",
+  "test_multiple_middle_segments_are_processed": "passed",
+  "test_empty_middle_segment": "passed",
+  "test_empty_middle_list_with_triple_single_quote": "passed",
+  "test_empty_middle_list_with_raw_fstring": "passed",
+  "test_empty_middle_list_with_triple_double_quote": "passed",
+  "test_multiple_segments_preserve_original_list_identity": "passed",
+  "test_raw_fstring_with_escaped_new_quote_can_convert": "passed",
+  "test_invalid_quote_string_uses_double_quote_as_target": "passed",
+  "test_non_string_middle_value_raises_attribute_error": "failed",
+  "test_middle_without_value_attribute_raises_attribute_error": "passed",
+  "test_triple_quote_conversion_handles_ending_unescaped_quote": "failed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 294,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_triple_double_quote_returns_unchanged",
+    "test_single_quote_prefers_double_quote",
+    "test_triple_single_quote_converts_to_triple_double_quote",
+    "test_raw_fstring_converts_single_quote_to_double_quote",
+    "test_raw_fstring_does_not_modify_backslashes",
+    "test_original_quote_escapes_are_removed_when_switching",
+    "test_multiple_middle_segments_are_processed",
+    "test_empty_middle_segment",
+    "test_empty_middle_list_with_triple_single_quote",
+    "test_empty_middle_list_with_raw_fstring",
+    "test_empty_middle_list_with_triple_double_quote",
+    "test_raw_fstring_with_escaped_new_quote_can_convert",
+    "test_invalid_quote_string_uses_double_quote_as_target",
+    "test_middle_without_value_attribute_raises_attribute_error"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 294,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_triple_double_quote_returns_unchanged",
+    "test_empty_middle_list_with_triple_double_quote"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 294,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 294,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_triple_double_quote_returns_unchanged",
+    "test_single_quote_prefers_double_quote",
+    "test_triple_single_quote_converts_to_triple_double_quote",
+    "test_raw_fstring_converts_single_quote_to_double_quote",
+    "test_raw_fstring_does_not_modify_backslashes",
+    "test_original_quote_escapes_are_removed_when_switching",
+    "test_multiple_middle_segments_are_processed",
+    "test_empty_middle_segment",
+    "test_empty_middle_list_with_triple_single_quote",
+    "test_empty_middle_list_with_raw_fstring",
+    "test_empty_middle_list_with_triple_double_quote",
+    "test_raw_fstring_with_escaped_new_quote_can_convert",
+    "test_invalid_quote_string_uses_double_quote_as_target",
+    "test_middle_without_value_attribute_raises_attribute_error"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 294,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_single_quote_prefers_double_quote",
+    "test_triple_single_quote_converts_to_triple_double_quote",
+    "test_raw_fstring_converts_single_quote_to_double_quote",
+    "test_raw_fstring_does_not_modify_backslashes",
+    "test_original_quote_escapes_are_removed_when_switching",
+    "test_multiple_middle_segments_are_processed",
+    "test_empty_middle_segment",
+    "test_empty_middle_list_with_triple_single_quote",
+    "test_empty_middle_list_with_raw_fstring",
+    "test_raw_fstring_with_escaped_new_quote_can_convert",
+    "test_invalid_quote_string_uses_double_quote_as_target",
+    "test_middle_without_value_attribute_raises_attribute_error"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 294,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_triple_double_quote_returns_unchanged",
+    "test_single_quote_prefers_double_quote",
+    "test_triple_single_quote_converts_to_triple_double_quote",
+    "test_raw_fstring_converts_single_quote_to_double_quote",
+    "test_raw_fstring_does_not_modify_backslashes",
+    "test_original_quote_escapes_are_removed_when_switching",
+    "test_multiple_middle_segments_are_processed",
+    "test_empty_middle_segment",
+    "test_empty_middle_list_with_triple_single_quote",
+    "test_empty_middle_list_with_raw_fstring",
+    "test_empty_middle_list_with_triple_double_quote",
+    "test_raw_fstring_with_escaped_new_quote_can_convert",
+    "test_invalid_quote_string_uses_double_quote_as_target",
+    "test_middle_without_value_attribute_raises_attribute_error"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 294,
+   "desc": "'\"\"\"' -> 'XX\"\"\"XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_triple_double_quote_returns_unchanged",
+    "test_empty_middle_list_with_triple_double_quote"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 295,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_triple_double_quote_returns_unchanged",
+    "test_empty_middle_list_with_triple_double_quote"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "COI",
+   "line": 297,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_single_quote_prefers_double_quote",
+    "test_triple_single_quote_converts_to_triple_double_quote",
+    "test_raw_fstring_keeps_original_quote_if_new_quote_is_unescaped",
+    "test_original_quote_escapes_are_removed_when_switching",
+    "test_does_not_switch_when_conversion_requires_more_escaping",
+    "test_multiple_middle_segments_are_processed",
+    "test_empty_middle_segment",
+    "test_empty_middle_list_with_triple_single_quote",
+    "test_invalid_quote_string_uses_double_quote_as_target"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 297,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_single_quote_prefers_double_quote",
+    "test_triple_single_quote_converts_to_triple_double_quote",
+    "test_raw_fstring_keeps_original_quote_if_new_quote_is_unescaped",
+    "test_original_quote_escapes_are_removed_when_switching",
+    "test_does_not_switch_when_conversion_requires_more_escaping",
+    "test_multiple_middle_segments_are_processed",
+    "test_empty_middle_segment",
+    "test_empty_middle_list_with_triple_single_quote"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 297,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_single_quote_prefers_double_quote",
+    "test_raw_fstring_keeps_original_quote_if_new_quote_is_unescaped",
+    "test_original_quote_escapes_are_removed_when_switching",
+    "test_does_not_switch_when_conversion_requires_more_escaping",
+    "test_multiple_middle_segments_are_processed",
+    "test_empty_middle_segment"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 297,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_triple_single_quote_converts_to_triple_double_quote",
+    "test_empty_middle_list_with_triple_single_quote",
+    "test_invalid_quote_string_uses_double_quote_as_target"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 297,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_quote_string_uses_double_quote_as_target"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 297,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_single_quote_prefers_double_quote",
+    "test_triple_single_quote_converts_to_triple_double_quote",
+    "test_raw_fstring_keeps_original_quote_if_new_quote_is_unescaped",
+    "test_original_quote_escapes_are_removed_when_switching",
+    "test_does_not_switch_when_conversion_requires_more_escaping",
+    "test_multiple_middle_segments_are_processed",
+    "test_empty_middle_segment",
+    "test_empty_middle_list_with_triple_single_quote",
+    "test_invalid_quote_string_uses_double_quote_as_target"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 297,
+   "desc": "\"'''\" -> \"XX'''XX\"",
+   "status": "ok",
+   "killed_by": [
+    "test_triple_single_quote_converts_to_triple_double_quote",
+    "test_empty_middle_list_with_triple_single_quote"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 298,
+   "desc": "'\"\"\"' -> 'XX\"\"\"XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_triple_single_quote_converts_to_triple_double_quote",
+    "test_empty_middle_list_with_triple_single_quote"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "COI",
+   "line": 299,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_single_quote_prefers_double_quote",
+    "test_raw_fstring_keeps_original_quote_if_new_quote_is_unescaped",
+    "test_original_quote_escapes_are_removed_when_switching",
+    "test_multiple_middle_segments_are_processed",
+    "test_empty_middle_segment",
+    "test_invalid_quote_string_uses_double_quote_as_target"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 299,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 299,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 299,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_single_quote_prefers_double_quote",
+    "test_raw_fstring_keeps_original_quote_if_new_quote_is_unescaped",
+    "test_original_quote_escapes_are_removed_when_switching",
+    "test_multiple_middle_segments_are_processed",
+    "test_empty_middle_segment",
+    "test_invalid_quote_string_uses_double_quote_as_target"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 299,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_single_quote_prefers_double_quote",
+    "test_raw_fstring_keeps_original_quote_if_new_quote_is_unescaped",
+    "test_original_quote_escapes_are_removed_when_switching",
+    "test_multiple_middle_segments_are_processed",
+    "test_empty_middle_segment",
+    "test_invalid_quote_string_uses_double_quote_as_target"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 299,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_single_quote_prefers_double_quote",
+    "test_raw_fstring_keeps_original_quote_if_new_quote_is_unescaped",
+    "test_original_quote_escapes_are_removed_when_switching",
+    "test_multiple_middle_segments_are_processed",
+    "test_empty_middle_segment",
+    "test_invalid_quote_string_uses_double_quote_as_target"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 299,
+   "desc": "'\"' -> 'XX\"XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 300,
+   "desc": "\"'\" -> \"XX'XX\"",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 302,
+   "desc": "'\"' -> 'XX\"XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_single_quote_prefers_double_quote",
+    "test_raw_fstring_keeps_original_quote_if_new_quote_is_unescaped",
+    "test_original_quote_escapes_are_removed_when_switching",
+    "test_does_not_switch_when_conversion_requires_more_escaping",
+    "test_multiple_middle_segments_are_processed",
+    "test_empty_middle_segment",
+    "test_invalid_quote_string_uses_double_quote_as_target"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "COI",
+   "line": 307,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_triple_single_quote_converts_to_triple_double_quote",
+    "test_raw_fstring_does_not_modify_backslashes",
+    "test_original_quote_escapes_are_removed_when_switching",
+    "test_empty_middle_list_with_triple_single_quote",
+    "test_raw_fstring_with_escaped_new_quote_can_convert"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "COI",
+   "line": 309,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_raw_fstring_converts_single_quote_to_double_quote",
+    "test_raw_fstring_keeps_original_quote_if_new_quote_is_unescaped",
+    "test_raw_fstring_does_not_modify_backslashes",
+    "test_raw_fstring_with_escaped_new_quote_can_convert"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "RVR",
+   "line": 312,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_raw_fstring_keeps_original_quote_if_new_quote_is_unescaped"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "RVR",
+   "line": 315,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_raw_fstring_converts_single_quote_to_double_quote",
+    "test_raw_fstring_does_not_modify_backslashes",
+    "test_empty_middle_list_with_raw_fstring",
+    "test_raw_fstring_with_escaped_new_quote_can_convert"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "CRP",
+   "line": 315,
+   "desc": "'\"' -> 'XX\"XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_raw_fstring_converts_single_quote_to_double_quote",
+    "test_raw_fstring_does_not_modify_backslashes",
+    "test_empty_middle_list_with_raw_fstring",
+    "test_raw_fstring_with_escaped_new_quote_can_convert"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "COI",
+   "line": 322,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m031",
+   "op": "ROR",
+   "line": 322,
+   "desc": "NotEq -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m032",
+   "op": "ROR",
+   "line": 322,
+   "desc": "NotEq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m033",
+   "op": "ROR",
+   "line": 322,
+   "desc": "NotEq -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m034",
+   "op": "ROR",
+   "line": 322,
+   "desc": "NotEq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m035",
+   "op": "ROR",
+   "line": 322,
+   "desc": "NotEq -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m036",
+   "op": "COI",
+   "line": 330,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_single_quote_prefers_double_quote",
+    "test_triple_single_quote_converts_to_triple_double_quote",
+    "test_original_quote_escapes_are_removed_when_switching",
+    "test_multiple_middle_segments_are_processed",
+    "test_empty_middle_segment",
+    "test_invalid_quote_string_uses_double_quote_as_target"
+   ]
+  },
+  {
+   "id": "m037",
+   "op": "LCR",
+   "line": 330,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_triple_single_quote_converts_to_triple_double_quote"
+   ]
+  },
+  {
+   "id": "m038",
+   "op": "ROR",
+   "line": 330,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_middle_list_with_triple_single_quote"
+   ]
+  },
+  {
+   "id": "m039",
+   "op": "ROR",
+   "line": 330,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m040",
+   "op": "ROR",
+   "line": 330,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_middle_list_with_triple_single_quote"
+   ]
+  },
+  {
+   "id": "m041",
+   "op": "ROR",
+   "line": 330,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m042",
+   "op": "ROR",
+   "line": 330,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_middle_list_with_triple_single_quote"
+   ]
+  },
+  {
+   "id": "m043",
+   "op": "CRP",
+   "line": 330,
+   "desc": "'\"\"\"' -> 'XX\"\"\"XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_middle_list_with_triple_single_quote"
+   ]
+  },
+  {
+   "id": "m044",
+   "op": "UOD",
+   "line": 330,
+   "desc": "remove USub",
+   "status": "ok",
+   "killed_by": [
+    "test_triple_single_quote_converts_to_triple_double_quote"
+   ]
+  },
+  {
+   "id": "m045",
+   "op": "CRP",
+   "line": 330,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_triple_single_quote_converts_to_triple_double_quote"
+   ]
+  },
+  {
+   "id": "m046",
+   "op": "CRP",
+   "line": 330,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m047",
+   "op": "UOD",
+   "line": 332,
+   "desc": "remove USub",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m048",
+   "op": "CRP",
+   "line": 332,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m049",
+   "op": "CRP",
+   "line": 332,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m050",
+   "op": "AOR",
+   "line": 332,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m051",
+   "op": "UOD",
+   "line": 332,
+   "desc": "remove USub",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m052",
+   "op": "CRP",
+   "line": 332,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m053",
+   "op": "CRP",
+   "line": 332,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m054",
+   "op": "UOD",
+   "line": 332,
+   "desc": "remove USub",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m055",
+   "op": "CRP",
+   "line": 332,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m056",
+   "op": "CRP",
+   "line": 332,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m057",
+   "op": "CRP",
+   "line": 332,
+   "desc": "'\\\\\"' -> 'XX\\\\\"XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m058",
+   "op": "CRP",
+   "line": 334,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_double_quote_prefers_single_quote_when_no_extra_escaping"
+   ]
+  },
+  {
+   "id": "m059",
+   "op": "CRP",
+   "line": 334,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_single_quote_prefers_double_quote",
+    "test_triple_single_quote_converts_to_triple_double_quote",
+    "test_multiple_middle_segments_are_processed",
+    "test_empty_middle_segment",
+    "test_invalid_quote_string_uses_double_quote_as_target"
+   ]
+  },
+  {
+   "id": "m060",
+   "op": "CRP",
+   "line": 335,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_single_quote_prefers_double_quote",
+    "test_triple_single_quote_converts_to_triple_double_quote",
+    "test_multiple_middle_segments_are_processed",
+    "test_empty_middle_segment",
+    "test_invalid_quote_string_uses_double_quote_as_target"
+   ]
+  },
+  {
+   "id": "m061",
+   "op": "CRP",
+   "line": 335,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_double_quote_prefers_single_quote_when_no_extra_escaping"
+   ]
+  },
+  {
+   "id": "m062",
+   "op": "CRP",
+   "line": 336,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m063",
+   "op": "ASR",
+   "line": 337,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_original_quote_escapes_are_removed_when_switching"
+   ]
+  },
+  {
+   "id": "m064",
+   "op": "CRP",
+   "line": 337,
+   "desc": "'\\\\' -> 'XX\\\\XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m065",
+   "op": "ASR",
+   "line": 338,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_does_not_switch_when_conversion_requires_more_escaping"
+   ]
+  },
+  {
+   "id": "m066",
+   "op": "CRP",
+   "line": 338,
+   "desc": "'\\\\' -> 'XX\\\\XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_does_not_switch_when_conversion_requires_more_escaping"
+   ]
+  },
+  {
+   "id": "m067",
+   "op": "COI",
+   "line": 340,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_single_quote_prefers_double_quote",
+    "test_triple_single_quote_converts_to_triple_double_quote",
+    "test_original_quote_escapes_are_removed_when_switching",
+    "test_does_not_switch_when_conversion_requires_more_escaping",
+    "test_multiple_middle_segments_are_processed",
+    "test_empty_middle_segment",
+    "test_invalid_quote_string_uses_double_quote_as_target"
+   ]
+  },
+  {
+   "id": "m068",
+   "op": "ROR",
+   "line": 340,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_original_quote_escapes_are_removed_when_switching",
+    "test_does_not_switch_when_conversion_requires_more_escaping"
+   ]
+  },
+  {
+   "id": "m069",
+   "op": "ROR",
+   "line": 340,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_single_quote_prefers_double_quote",
+    "test_triple_single_quote_converts_to_triple_double_quote",
+    "test_original_quote_escapes_are_removed_when_switching",
+    "test_does_not_switch_when_conversion_requires_more_escaping",
+    "test_multiple_middle_segments_are_processed",
+    "test_empty_middle_segment",
+    "test_invalid_quote_string_uses_double_quote_as_target"
+   ]
+  },
+  {
+   "id": "m070",
+   "op": "ROR",
+   "line": 340,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_single_quote_prefers_double_quote",
+    "test_triple_single_quote_converts_to_triple_double_quote",
+    "test_multiple_middle_segments_are_processed",
+    "test_empty_middle_segment",
+    "test_invalid_quote_string_uses_double_quote_as_target"
+   ]
+  },
+  {
+   "id": "m071",
+   "op": "ROR",
+   "line": 340,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_single_quote_prefers_double_quote",
+    "test_triple_single_quote_converts_to_triple_double_quote",
+    "test_does_not_switch_when_conversion_requires_more_escaping",
+    "test_multiple_middle_segments_are_processed",
+    "test_empty_middle_segment",
+    "test_invalid_quote_string_uses_double_quote_as_target"
+   ]
+  },
+  {
+   "id": "m072",
+   "op": "ROR",
+   "line": 340,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_original_quote_escapes_are_removed_when_switching"
+   ]
+  },
+  {
+   "id": "m073",
+   "op": "RVR",
+   "line": 341,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_does_not_switch_when_conversion_requires_more_escaping"
+   ]
+  },
+  {
+   "id": "m074",
+   "op": "COI",
+   "line": 343,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_single_quote_prefers_double_quote",
+    "test_double_quote_prefers_single_quote_when_no_extra_escaping",
+    "test_triple_single_quote_converts_to_triple_double_quote",
+    "test_original_quote_escapes_are_removed_when_switching",
+    "test_multiple_middle_segments_are_processed",
+    "test_empty_middle_segment",
+    "test_invalid_quote_string_uses_double_quote_as_target"
+   ]
+  },
+  {
+   "id": "m075",
+   "op": "LCR",
+   "line": 343,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_single_quote_prefers_double_quote",
+    "test_triple_single_quote_converts_to_triple_double_quote",
+    "test_multiple_middle_segments_are_processed",
+    "test_empty_middle_segment",
+    "test_invalid_quote_string_uses_double_quote_as_target"
+   ]
+  },
+  {
+   "id": "m076",
+   "op": "ROR",
+   "line": 343,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_double_quote_prefers_single_quote_when_no_extra_escaping"
+   ]
+  },
+  {
+   "id": "m077",
+   "op": "ROR",
+   "line": 343,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m078",
+   "op": "ROR",
+   "line": 343,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_double_quote_prefers_single_quote_when_no_extra_escaping"
+   ]
+  },
+  {
+   "id": "m079",
+   "op": "ROR",
+   "line": 343,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m080",
+   "op": "ROR",
+   "line": 343,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_double_quote_prefers_single_quote_when_no_extra_escaping"
+   ]
+  },
+  {
+   "id": "m081",
+   "op": "ROR",
+   "line": 343,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_double_quote_prefers_single_quote_when_no_extra_escaping"
+   ]
+  },
+  {
+   "id": "m082",
+   "op": "ROR",
+   "line": 343,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m083",
+   "op": "ROR",
+   "line": 343,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_single_quote_prefers_double_quote",
+    "test_double_quote_prefers_single_quote_when_no_extra_escaping",
+    "test_triple_single_quote_converts_to_triple_double_quote",
+    "test_multiple_middle_segments_are_processed",
+    "test_empty_middle_segment",
+    "test_invalid_quote_string_uses_double_quote_as_target"
+   ]
+  },
+  {
+   "id": "m084",
+   "op": "ROR",
+   "line": 343,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_single_quote_prefers_double_quote",
+    "test_triple_single_quote_converts_to_triple_double_quote",
+    "test_multiple_middle_segments_are_processed",
+    "test_empty_middle_segment",
+    "test_invalid_quote_string_uses_double_quote_as_target"
+   ]
+  },
+  {
+   "id": "m085",
+   "op": "ROR",
+   "line": 343,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_single_quote_prefers_double_quote",
+    "test_double_quote_prefers_single_quote_when_no_extra_escaping",
+    "test_triple_single_quote_converts_to_triple_double_quote",
+    "test_multiple_middle_segments_are_processed",
+    "test_empty_middle_segment",
+    "test_invalid_quote_string_uses_double_quote_as_target"
+   ]
+  },
+  {
+   "id": "m086",
+   "op": "CRP",
+   "line": 343,
+   "desc": "'\"' -> 'XX\"XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_double_quote_prefers_single_quote_when_no_extra_escaping"
+   ]
+  },
+  {
+   "id": "m087",
+   "op": "RVR",
+   "line": 344,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_double_quote_prefers_single_quote_when_no_extra_escaping"
+   ]
+  },
+  {
+   "id": "m088",
+   "op": "CRP",
+   "line": 346,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m089",
+   "op": "RVR",
+   "line": 349,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_single_quote_prefers_double_quote",
+    "test_triple_single_quote_converts_to_triple_double_quote",
+    "test_original_quote_escapes_are_removed_when_switching",
+    "test_multiple_middle_segments_are_processed",
+    "test_empty_middle_segment",
+    "test_multiple_segments_preserve_original_list_identity",
+    "test_invalid_quote_string_uses_double_quote_as_target"
+   ]
+  }
+ ],
+ "mutants_generated": 90
+}

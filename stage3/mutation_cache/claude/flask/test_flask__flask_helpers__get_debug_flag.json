@@ -1,0 +1,171 @@
+{
+ "key": "00b61e3205f5be840988a74e48876a82f6acd879",
+ "module": "claude/flask/test_flask__flask_helpers__get_debug_flag.py",
+ "target": "flask__flask.helpers__get_debug_flag",
+ "target_file": "research_projects/flask/src/flask/helpers.py",
+ "function": "get_debug_flag",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_unset_returns_false": "passed",
+  "test_empty_string_returns_false": "passed",
+  "test_truthy_values[0]": "passed",
+  "test_truthy_values[1]": "passed",
+  "test_truthy_values[2]": "passed",
+  "test_truthy_values[3]": "passed",
+  "test_truthy_values[4]": "passed",
+  "test_truthy_values[5]": "passed",
+  "test_truthy_values[6]": "passed",
+  "test_truthy_values[7]": "passed",
+  "test_falsy_values[0]": "passed",
+  "test_falsy_values[1]": "passed",
+  "test_falsy_values[2]": "passed",
+  "test_falsy_values[3]": "passed",
+  "test_falsy_values[4]": "passed",
+  "test_falsy_values[5]": "passed",
+  "test_falsy_values[6]": "passed",
+  "test_off_is_treated_as_true": "passed",
+  "test_whitespace_padded_false_is_true": "passed",
+  "test_whitespace_only_is_true": "passed",
+  "test_reads_env_at_call_time": "passed",
+  "test_returns_bool": "passed",
+  "test_takes_no_arguments": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 32,
+   "desc": "'FLASK_DEBUG' -> 'XXFLASK_DEBUGXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_truthy_values[0]",
+    "test_truthy_values[1]",
+    "test_truthy_values[2]",
+    "test_truthy_values[3]",
+    "test_truthy_values[4]",
+    "test_truthy_values[5]",
+    "test_truthy_values[6]",
+    "test_truthy_values[7]",
+    "test_off_is_treated_as_true",
+    "test_whitespace_padded_false_is_true",
+    "test_whitespace_only_is_true",
+    "test_reads_env_at_call_time"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "RVR",
+   "line": 33,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_unset_returns_false",
+    "test_empty_string_returns_false",
+    "test_truthy_values[0]",
+    "test_truthy_values[1]",
+    "test_truthy_values[2]",
+    "test_truthy_values[3]",
+    "test_truthy_values[4]",
+    "test_truthy_values[5]",
+    "test_truthy_values[6]",
+    "test_truthy_values[7]",
+    "test_falsy_values[0]",
+    "test_falsy_values[1]",
+    "test_falsy_values[2]",
+    "test_falsy_values[3]",
+    "test_falsy_values[4]",
+    "test_falsy_values[5]",
+    "test_falsy_values[6]",
+    "test_off_is_treated_as_true",
+    "test_whitespace_padded_false_is_true",
+    "test_whitespace_only_is_true",
+    "test_reads_env_at_call_time",
+    "test_returns_bool"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "LCR",
+   "line": 33,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_unset_returns_false",
+    "test_empty_string_returns_false",
+    "test_falsy_values[0]",
+    "test_falsy_values[1]",
+    "test_falsy_values[2]",
+    "test_falsy_values[3]",
+    "test_falsy_values[4]",
+    "test_falsy_values[5]",
+    "test_falsy_values[6]",
+    "test_reads_env_at_call_time"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 33,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_truthy_values[0]",
+    "test_truthy_values[1]",
+    "test_truthy_values[2]",
+    "test_truthy_values[3]",
+    "test_truthy_values[4]",
+    "test_truthy_values[5]",
+    "test_truthy_values[6]",
+    "test_truthy_values[7]",
+    "test_falsy_values[0]",
+    "test_falsy_values[1]",
+    "test_falsy_values[2]",
+    "test_falsy_values[3]",
+    "test_falsy_values[4]",
+    "test_falsy_values[5]",
+    "test_falsy_values[6]",
+    "test_off_is_treated_as_true",
+    "test_whitespace_padded_false_is_true",
+    "test_whitespace_only_is_true",
+    "test_reads_env_at_call_time"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 33,
+   "desc": "'0' -> 'XX0XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_falsy_values[0]",
+    "test_reads_env_at_call_time"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 33,
+   "desc": "'false' -> 'XXfalseXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_falsy_values[1]",
+    "test_falsy_values[2]",
+    "test_falsy_values[3]"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 33,
+   "desc": "'no' -> 'XXnoXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_falsy_values[4]",
+    "test_falsy_values[5]",
+    "test_falsy_values[6]"
+   ]
+  }
+ ],
+ "mutants_generated": 7
+}

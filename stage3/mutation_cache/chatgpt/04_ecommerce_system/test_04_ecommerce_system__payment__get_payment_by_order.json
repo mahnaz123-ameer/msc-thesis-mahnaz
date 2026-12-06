@@ -1,0 +1,119 @@
+{
+ "key": "53de5afe39c9a6b7f3ee1f0df40acb513dfcee51",
+ "module": "chatgpt/04_ecommerce_system/test_04_ecommerce_system__payment__get_payment_by_order.py",
+ "target": "04_ecommerce_system__payment__get_payment_by_order",
+ "target_file": "research_projects/04_ecommerce_system/payment.py",
+ "function": "get_payment_by_order",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_get_payment_by_order_01_normal_example": "passed",
+  "test_get_payment_by_order_02_empty_payments": "passed",
+  "test_get_payment_by_order_03_none_input_payments": "passed",
+  "test_get_payment_by_order_04_unmatched_key_payments": "passed",
+  "test_get_payment_by_order_05_empty_string_order_id": "passed",
+  "test_get_payment_by_order_06_missing_value_order_id": "passed",
+  "test_get_payment_by_order_07_none_input_order_id": "passed",
+  "test_get_payment_by_order_08_alternate_value_order_id": "passed",
+  "test_get_payment_by_order_09_combined_boundary_inputs": "passed",
+  "test_get_payment_by_order_10_combined_boundary_inputs": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 108,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 108,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_get_payment_by_order_07_none_input_order_id"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 108,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_get_payment_by_order_07_none_input_order_id"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 108,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_get_payment_by_order_07_none_input_order_id"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 108,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_get_payment_by_order_07_none_input_order_id"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 108,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 108,
+   "desc": "'order_id' -> 'XXorder_idXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_get_payment_by_order_01_normal_example",
+    "test_get_payment_by_order_05_empty_string_order_id",
+    "test_get_payment_by_order_06_missing_value_order_id",
+    "test_get_payment_by_order_07_none_input_order_id",
+    "test_get_payment_by_order_08_alternate_value_order_id"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 109,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_payment_by_order_01_normal_example"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "RVR",
+   "line": 110,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_payment_by_order_02_empty_payments",
+    "test_get_payment_by_order_05_empty_string_order_id",
+    "test_get_payment_by_order_06_missing_value_order_id",
+    "test_get_payment_by_order_07_none_input_order_id",
+    "test_get_payment_by_order_08_alternate_value_order_id",
+    "test_get_payment_by_order_09_combined_boundary_inputs"
+   ]
+  }
+ ],
+ "mutants_generated": 9
+}

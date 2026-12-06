@@ -1,0 +1,77 @@
+{
+ "key": "101648b8b45bff23f81f9b2dd2ac96070c385f4e",
+ "module": "claude/httpx/test_httpx__httpx__utils__peek_filelike_length.py",
+ "target": "httpx__httpx._utils__peek_filelike_length",
+ "target_file": "research_projects/httpx/httpx/_utils.py",
+ "function": "peek_filelike_length",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_bytesio_length": "passed",
+  "test_empty_bytesio": "passed",
+  "test_bytesio_position_preserved": "passed",
+  "test_bytesio_content_still_readable": "passed",
+  "test_stringio_length": "passed",
+  "test_real_file": "passed",
+  "test_real_file_ignores_position": "passed",
+  "test_empty_real_file": "passed",
+  "test_object_without_methods_returns_none": "passed",
+  "test_none_returns_none": "passed",
+  "test_bytes_returns_none": "passed",
+  "test_generator_returns_none": "passed",
+  "test_fileno_raises_oserror_falls_back_to_seek": "passed",
+  "test_unseekable_returns_none": "passed",
+  "test_bytesio_fileno_unsupported_operation_handled": "passed",
+  "test_pipe_returns_size": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 111,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_bytesio_length",
+    "test_empty_bytesio",
+    "test_bytesio_position_preserved",
+    "test_stringio_length",
+    "test_fileno_raises_oserror_falls_back_to_seek",
+    "test_bytesio_fileno_unsupported_operation_handled"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 111,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_bytesio_length",
+    "test_bytesio_position_preserved",
+    "test_stringio_length",
+    "test_fileno_raises_oserror_falls_back_to_seek",
+    "test_bytesio_fileno_unsupported_operation_handled"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 117,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_bytesio_length",
+    "test_empty_bytesio",
+    "test_bytesio_position_preserved",
+    "test_stringio_length",
+    "test_real_file",
+    "test_real_file_ignores_position",
+    "test_empty_real_file",
+    "test_fileno_raises_oserror_falls_back_to_seek",
+    "test_bytesio_fileno_unsupported_operation_handled"
+   ]
+  }
+ ],
+ "mutants_generated": 3
+}

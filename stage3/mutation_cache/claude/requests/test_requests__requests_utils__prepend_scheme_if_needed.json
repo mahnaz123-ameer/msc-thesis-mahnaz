@@ -1,0 +1,201 @@
+{
+ "key": "b72c3219f7969d2d7bb12d87584b4cddcabcbcb3",
+ "module": "claude/requests/test_requests__requests_utils__prepend_scheme_if_needed.py",
+ "target": "requests__requests.utils__prepend_scheme_if_needed",
+ "target_file": "research_projects/requests/src/requests/utils.py",
+ "function": "prepend_scheme_if_needed",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_adds_scheme_to_bare_host": "passed",
+  "test_does_not_replace_existing_scheme": "passed",
+  "test_host_with_port": "passed",
+  "test_host_with_path": "passed",
+  "test_query_and_fragment_preserved": "passed",
+  "test_auth_preserved": "failed",
+  "test_auth_preserved_with_existing_scheme": "passed",
+  "test_ip_address": "passed",
+  "test_socks_scheme": "passed",
+  "test_existing_scheme_with_path_unchanged": "passed",
+  "test_returns_str": "passed",
+  "test_non_string_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "UOD",
+   "line": 1054,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_adds_scheme_to_bare_host",
+    "test_does_not_replace_existing_scheme",
+    "test_host_with_port",
+    "test_host_with_path",
+    "test_query_and_fragment_preserved",
+    "test_auth_preserved_with_existing_scheme",
+    "test_ip_address",
+    "test_socks_scheme",
+    "test_existing_scheme_with_path_unchanged"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "COI",
+   "line": 1057,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_adds_scheme_to_bare_host",
+    "test_does_not_replace_existing_scheme",
+    "test_host_with_port",
+    "test_host_with_path",
+    "test_query_and_fragment_preserved",
+    "test_auth_preserved_with_existing_scheme",
+    "test_ip_address",
+    "test_socks_scheme",
+    "test_existing_scheme_with_path_unchanged",
+    "test_returns_str"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 1061,
+   "desc": "'@' -> 'XX@XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_auth_preserved_with_existing_scheme"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "COI",
+   "line": 1062,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_adds_scheme_to_bare_host",
+    "test_does_not_replace_existing_scheme",
+    "test_host_with_port",
+    "test_host_with_path",
+    "test_query_and_fragment_preserved",
+    "test_auth_preserved_with_existing_scheme",
+    "test_ip_address",
+    "test_socks_scheme",
+    "test_existing_scheme_with_path_unchanged",
+    "test_returns_str"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 1062,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": [
+    "test_adds_scheme_to_bare_host",
+    "test_does_not_replace_existing_scheme",
+    "test_host_with_port",
+    "test_host_with_path",
+    "test_query_and_fragment_preserved",
+    "test_auth_preserved_with_existing_scheme",
+    "test_ip_address",
+    "test_socks_scheme",
+    "test_existing_scheme_with_path_unchanged",
+    "test_returns_str"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 1064,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_adds_scheme_to_bare_host",
+    "test_does_not_replace_existing_scheme",
+    "test_host_with_port",
+    "test_host_with_path",
+    "test_query_and_fragment_preserved",
+    "test_auth_preserved_with_existing_scheme",
+    "test_ip_address",
+    "test_socks_scheme",
+    "test_existing_scheme_with_path_unchanged",
+    "test_returns_str"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 1064,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": [
+    "test_adds_scheme_to_bare_host",
+    "test_does_not_replace_existing_scheme",
+    "test_host_with_port",
+    "test_host_with_path",
+    "test_query_and_fragment_preserved",
+    "test_auth_preserved_with_existing_scheme",
+    "test_ip_address",
+    "test_socks_scheme",
+    "test_existing_scheme_with_path_unchanged",
+    "test_returns_str"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 1065,
+   "desc": "'' -> 'XXXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_adds_scheme_to_bare_host",
+    "test_does_not_replace_existing_scheme",
+    "test_host_with_port",
+    "test_auth_preserved_with_existing_scheme",
+    "test_ip_address",
+    "test_socks_scheme"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "RVR",
+   "line": 1067,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_adds_scheme_to_bare_host",
+    "test_does_not_replace_existing_scheme",
+    "test_host_with_port",
+    "test_host_with_path",
+    "test_query_and_fragment_preserved",
+    "test_auth_preserved_with_existing_scheme",
+    "test_ip_address",
+    "test_socks_scheme",
+    "test_existing_scheme_with_path_unchanged",
+    "test_returns_str"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 1067,
+   "desc": "'' -> 'XXXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_adds_scheme_to_bare_host",
+    "test_does_not_replace_existing_scheme",
+    "test_host_with_port",
+    "test_host_with_path",
+    "test_query_and_fragment_preserved",
+    "test_auth_preserved_with_existing_scheme",
+    "test_ip_address",
+    "test_socks_scheme",
+    "test_existing_scheme_with_path_unchanged"
+   ]
+  }
+ ],
+ "mutants_generated": 10
+}

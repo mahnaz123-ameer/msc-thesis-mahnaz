@@ -1,0 +1,69 @@
+{
+ "key": "f1de6ca0949c3b021e63b6f689f516440609bec1",
+ "module": "chatgpt/black/test_black__black___init____re_compile_maybe_verbose.py",
+ "target": "black__black.__init____re_compile_maybe_verbose",
+ "target_file": "research_projects/black/src/black/__init__.py",
+ "function": "re_compile_maybe_verbose",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_re_compile_maybe_verbose_case_1": "passed",
+  "test_re_compile_maybe_verbose_case_2": "passed",
+  "test_re_compile_maybe_verbose_case_3": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 259,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 259,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 259,
+   "desc": "'\\n' -> 'XX\\nXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m003",
+   "op": "AOR",
+   "line": 260,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 260,
+   "desc": "'(?x)' -> 'XX(?x)XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "RVR",
+   "line": 262,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_re_compile_maybe_verbose_case_1",
+    "test_re_compile_maybe_verbose_case_2",
+    "test_re_compile_maybe_verbose_case_3"
+   ]
+  }
+ ],
+ "mutants_generated": 6
+}

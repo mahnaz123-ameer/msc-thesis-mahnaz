@@ -1,0 +1,335 @@
+{
+ "key": "c654eceefdd49a5467094c35c6c1b2ec4c9959be",
+ "module": "claude/01_university_management/test_01_university_management__grades__calculate_weighted_average.py",
+ "target": "01_university_management__grades__calculate_weighted_average",
+ "target_file": "research_projects/01_university_management/grades.py",
+ "function": "calculate_weighted_average",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_docstring_example": "passed",
+  "test_single_assessment_full_weight": "passed",
+  "test_three_assessments": "passed",
+  "test_empty_returns_zero": "passed",
+  "test_none_returns_zero": "passed",
+  "test_weights_under_100_returns_none": "passed",
+  "test_weights_over_100_returns_none": "passed",
+  "test_zero_weight_component_allowed": "passed",
+  "test_all_zero_marks": "passed",
+  "test_rounding_two_decimals": "passed",
+  "test_rounding_result": "passed",
+  "test_float_weights_summing_to_100": "passed",
+  "test_negative_weight_but_sum_100": "passed",
+  "test_float_weights_imprecise_sum_returns_none": "passed",
+  "test_malformed_tuple_raises_value_error": "passed",
+  "test_string_weight_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "UOD",
+   "line": 184,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_docstring_example",
+    "test_single_assessment_full_weight",
+    "test_three_assessments",
+    "test_empty_returns_zero",
+    "test_none_returns_zero",
+    "test_weights_under_100_returns_none",
+    "test_weights_over_100_returns_none",
+    "test_zero_weight_component_allowed",
+    "test_rounding_two_decimals",
+    "test_rounding_result",
+    "test_float_weights_summing_to_100",
+    "test_negative_weight_but_sum_100",
+    "test_float_weights_imprecise_sum_returns_none",
+    "test_malformed_tuple_raises_value_error",
+    "test_string_weight_raises_type_error"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "RVR",
+   "line": 185,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_returns_zero",
+    "test_none_returns_zero"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 185,
+   "desc": "0.0 -> 1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_returns_zero",
+    "test_none_returns_zero"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 185,
+   "desc": "0.0 -> -1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_returns_zero",
+    "test_none_returns_zero"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "COI",
+   "line": 187,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_docstring_example",
+    "test_single_assessment_full_weight",
+    "test_three_assessments",
+    "test_weights_under_100_returns_none",
+    "test_weights_over_100_returns_none",
+    "test_zero_weight_component_allowed",
+    "test_all_zero_marks",
+    "test_rounding_two_decimals",
+    "test_rounding_result",
+    "test_float_weights_summing_to_100",
+    "test_negative_weight_but_sum_100",
+    "test_float_weights_imprecise_sum_returns_none"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 187,
+   "desc": "NotEq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_weights_over_100_returns_none"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 187,
+   "desc": "NotEq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_docstring_example",
+    "test_single_assessment_full_weight",
+    "test_three_assessments",
+    "test_weights_over_100_returns_none",
+    "test_zero_weight_component_allowed",
+    "test_all_zero_marks",
+    "test_rounding_two_decimals",
+    "test_rounding_result",
+    "test_float_weights_summing_to_100",
+    "test_negative_weight_but_sum_100",
+    "test_float_weights_imprecise_sum_returns_none"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 187,
+   "desc": "NotEq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_weights_under_100_returns_none"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 187,
+   "desc": "NotEq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_docstring_example",
+    "test_single_assessment_full_weight",
+    "test_three_assessments",
+    "test_weights_under_100_returns_none",
+    "test_zero_weight_component_allowed",
+    "test_all_zero_marks",
+    "test_rounding_two_decimals",
+    "test_rounding_result",
+    "test_float_weights_summing_to_100",
+    "test_negative_weight_but_sum_100",
+    "test_float_weights_imprecise_sum_returns_none"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 187,
+   "desc": "NotEq -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_docstring_example",
+    "test_single_assessment_full_weight",
+    "test_three_assessments",
+    "test_weights_under_100_returns_none",
+    "test_weights_over_100_returns_none",
+    "test_zero_weight_component_allowed",
+    "test_all_zero_marks",
+    "test_rounding_two_decimals",
+    "test_rounding_result",
+    "test_float_weights_summing_to_100",
+    "test_negative_weight_but_sum_100",
+    "test_float_weights_imprecise_sum_returns_none"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 187,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_docstring_example",
+    "test_single_assessment_full_weight",
+    "test_three_assessments",
+    "test_zero_weight_component_allowed",
+    "test_all_zero_marks",
+    "test_rounding_two_decimals",
+    "test_rounding_result",
+    "test_float_weights_summing_to_100",
+    "test_negative_weight_but_sum_100",
+    "test_float_weights_imprecise_sum_returns_none"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 187,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_docstring_example",
+    "test_single_assessment_full_weight",
+    "test_three_assessments",
+    "test_zero_weight_component_allowed",
+    "test_all_zero_marks",
+    "test_rounding_two_decimals",
+    "test_rounding_result",
+    "test_float_weights_summing_to_100",
+    "test_negative_weight_but_sum_100",
+    "test_float_weights_imprecise_sum_returns_none"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "RVR",
+   "line": 189,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_docstring_example",
+    "test_single_assessment_full_weight",
+    "test_three_assessments",
+    "test_zero_weight_component_allowed",
+    "test_all_zero_marks",
+    "test_rounding_two_decimals",
+    "test_rounding_result",
+    "test_float_weights_summing_to_100",
+    "test_negative_weight_but_sum_100",
+    "test_float_weights_imprecise_sum_returns_none"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "AOR",
+   "line": 189,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_docstring_example",
+    "test_three_assessments",
+    "test_zero_weight_component_allowed",
+    "test_rounding_two_decimals",
+    "test_rounding_result",
+    "test_float_weights_summing_to_100",
+    "test_negative_weight_but_sum_100",
+    "test_float_weights_imprecise_sum_returns_none"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "AOR",
+   "line": 189,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_docstring_example",
+    "test_single_assessment_full_weight",
+    "test_three_assessments",
+    "test_zero_weight_component_allowed",
+    "test_rounding_two_decimals",
+    "test_rounding_result",
+    "test_float_weights_summing_to_100",
+    "test_negative_weight_but_sum_100",
+    "test_float_weights_imprecise_sum_returns_none"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 189,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_docstring_example",
+    "test_single_assessment_full_weight",
+    "test_three_assessments",
+    "test_zero_weight_component_allowed",
+    "test_rounding_two_decimals",
+    "test_rounding_result",
+    "test_float_weights_summing_to_100",
+    "test_negative_weight_but_sum_100",
+    "test_float_weights_imprecise_sum_returns_none"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 189,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_docstring_example",
+    "test_single_assessment_full_weight",
+    "test_three_assessments",
+    "test_zero_weight_component_allowed",
+    "test_rounding_two_decimals",
+    "test_rounding_result",
+    "test_float_weights_summing_to_100",
+    "test_negative_weight_but_sum_100",
+    "test_float_weights_imprecise_sum_returns_none"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 189,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 189,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_rounding_result"
+   ]
+  }
+ ],
+ "mutants_generated": 19
+}

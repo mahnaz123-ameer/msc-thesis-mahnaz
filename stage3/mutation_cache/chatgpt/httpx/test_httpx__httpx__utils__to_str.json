@@ -1,0 +1,55 @@
+{
+ "key": "d39551954c09659942089b843bc8367e370f04fb",
+ "module": "chatgpt/httpx/test_httpx__httpx__utils__to_str.py",
+ "target": "httpx__httpx._utils__to_str",
+ "target_file": "research_projects/httpx/httpx/_utils.py",
+ "function": "to_str",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_to_str_case_1": "passed",
+  "test_to_str_case_2": "passed",
+  "test_to_str_case_3": "passed",
+  "test_to_str_case_4": "passed",
+  "test_to_str_case_5": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 83,
+   "desc": "'utf-8' -> 'XXutf-8XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "RVR",
+   "line": 84,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_to_str_case_1",
+    "test_to_str_case_2",
+    "test_to_str_case_3",
+    "test_to_str_case_4",
+    "test_to_str_case_5"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 84,
+   "desc": "negate IfExp condition",
+   "status": "ok",
+   "killed_by": [
+    "test_to_str_case_1",
+    "test_to_str_case_2",
+    "test_to_str_case_3",
+    "test_to_str_case_4",
+    "test_to_str_case_5"
+   ]
+  }
+ ],
+ "mutants_generated": 3
+}

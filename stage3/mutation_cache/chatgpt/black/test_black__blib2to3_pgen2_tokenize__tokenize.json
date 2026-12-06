@@ -1,0 +1,1579 @@
+{
+ "key": "c34a1ffa63b5f2fc0b8b7a4a700559003de2c1c7",
+ "module": "chatgpt/black/test_black__blib2to3_pgen2_tokenize__tokenize.py",
+ "target": "black__blib2to3.pgen2.tokenize__tokenize",
+ "target_file": "research_projects/black/src/blib2to3/pgen2/tokenize.py",
+ "function": "tokenize",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_tokenize_empty_source": "failed",
+  "test_tokenize_simple_assignment": "passed",
+  "test_tokenize_variable_declaration": "failed",
+  "test_tokenize_multiple_statements": "passed",
+  "test_tokenize_source_with_trailing_newline": "passed",
+  "test_tokenize_source_without_trailing_newline": "failed",
+  "test_tokenize_python_keywords": "passed",
+  "test_tokenize_async_keyword": "failed",
+  "test_tokenize_await_keyword": "failed",
+  "test_tokenize_async_and_await_together": "failed",
+  "test_tokenize_ellipsis_as_three_dots": "passed",
+  "test_tokenize_ellipsis_inside_expression": "passed",
+  "test_tokenize_multiple_ellipses": "passed",
+  "test_tokenize_comments": "passed",
+  "test_tokenize_multiline_comments": "passed",
+  "test_tokenize_string_literals": "failed",
+  "test_tokenize_single_quoted_string": "failed",
+  "test_tokenize_triple_quoted_string": "failed",
+  "test_tokenize_multiline_string": "passed",
+  "test_tokenize_f_string": "failed",
+  "test_tokenize_raw_string": "failed",
+  "test_tokenize_import_statement": "passed",
+  "test_tokenize_from_import_statement": "passed",
+  "test_tokenize_lazy_import_statement": "failed",
+  "test_tokenize_lazy_as_identifier": "failed",
+  "test_tokenize_lazy_from_import": "failed",
+  "test_tokenize_lazy_not_at_statement_start": "failed",
+  "test_tokenize_lazy_after_semicolon": "failed",
+  "test_tokenize_lazy_after_colon": "failed",
+  "test_tokenize_lazy_before_non_import_statement": "failed",
+  "test_tokenize_indentation": "failed",
+  "test_tokenize_multiple_indentation_levels": "failed",
+  "test_tokenize_parentheses": "passed",
+  "test_tokenize_brackets_and_braces": "passed",
+  "test_tokenize_operators": "passed",
+  "test_tokenize_comparison_operators": "passed",
+  "test_tokenize_unicode_identifiers": "passed",
+  "test_tokenize_unicode_string_content": "failed",
+  "test_tokenize_source_line_metadata": "passed",
+  "test_tokenize_token_positions": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 155,
+   "desc": "'\\n' -> 'XX\\nXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_tokenize_multiple_statements",
+    "test_tokenize_python_keywords",
+    "test_tokenize_multiline_comments",
+    "test_tokenize_multiline_string",
+    "test_tokenize_source_line_metadata"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ASR",
+   "line": 156,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_tokenize_simple_assignment",
+    "test_tokenize_multiple_statements",
+    "test_tokenize_source_with_trailing_newline",
+    "test_tokenize_python_keywords",
+    "test_tokenize_ellipsis_as_three_dots",
+    "test_tokenize_ellipsis_inside_expression",
+    "test_tokenize_multiple_ellipses",
+    "test_tokenize_comments",
+    "test_tokenize_multiline_comments",
+    "test_tokenize_multiline_string",
+    "test_tokenize_import_statement",
+    "test_tokenize_from_import_statement",
+    "test_tokenize_parentheses",
+    "test_tokenize_brackets_and_braces",
+    "test_tokenize_operators",
+    "test_tokenize_comparison_operators",
+    "test_tokenize_unicode_identifiers",
+    "test_tokenize_source_line_metadata",
+    "test_tokenize_token_positions"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 156,
+   "desc": "'' -> 'XXXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 157,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 157,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 157,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 157,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 161,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "COI",
+   "line": 165,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_tokenize_simple_assignment",
+    "test_tokenize_multiple_statements",
+    "test_tokenize_source_with_trailing_newline",
+    "test_tokenize_python_keywords",
+    "test_tokenize_ellipsis_as_three_dots",
+    "test_tokenize_ellipsis_inside_expression",
+    "test_tokenize_multiple_ellipses",
+    "test_tokenize_comments",
+    "test_tokenize_multiline_comments",
+    "test_tokenize_multiline_string",
+    "test_tokenize_import_statement",
+    "test_tokenize_from_import_statement",
+    "test_tokenize_parentheses",
+    "test_tokenize_brackets_and_braces",
+    "test_tokenize_operators",
+    "test_tokenize_comparison_operators",
+    "test_tokenize_unicode_identifiers",
+    "test_tokenize_source_line_metadata",
+    "test_tokenize_token_positions"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 165,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": [
+    "test_tokenize_simple_assignment",
+    "test_tokenize_multiple_statements",
+    "test_tokenize_source_with_trailing_newline",
+    "test_tokenize_python_keywords",
+    "test_tokenize_ellipsis_as_three_dots",
+    "test_tokenize_ellipsis_inside_expression",
+    "test_tokenize_multiple_ellipses",
+    "test_tokenize_comments",
+    "test_tokenize_multiline_comments",
+    "test_tokenize_multiline_string",
+    "test_tokenize_import_statement",
+    "test_tokenize_from_import_statement",
+    "test_tokenize_parentheses",
+    "test_tokenize_brackets_and_braces",
+    "test_tokenize_operators",
+    "test_tokenize_comparison_operators",
+    "test_tokenize_unicode_identifiers",
+    "test_tokenize_source_line_metadata",
+    "test_tokenize_token_positions"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "COI",
+   "line": 170,
+   "desc": "negate IfExp condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "COI",
+   "line": 183,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_tokenize_simple_assignment",
+    "test_tokenize_multiple_statements",
+    "test_tokenize_source_with_trailing_newline",
+    "test_tokenize_python_keywords",
+    "test_tokenize_ellipsis_as_three_dots",
+    "test_tokenize_ellipsis_inside_expression",
+    "test_tokenize_multiple_ellipses",
+    "test_tokenize_comments",
+    "test_tokenize_multiline_comments",
+    "test_tokenize_multiline_string",
+    "test_tokenize_import_statement",
+    "test_tokenize_from_import_statement",
+    "test_tokenize_parentheses",
+    "test_tokenize_brackets_and_braces",
+    "test_tokenize_operators",
+    "test_tokenize_comparison_operators",
+    "test_tokenize_unicode_identifiers",
+    "test_tokenize_source_line_metadata",
+    "test_tokenize_token_positions"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 183,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_tokenize_simple_assignment",
+    "test_tokenize_multiple_statements",
+    "test_tokenize_source_with_trailing_newline",
+    "test_tokenize_python_keywords",
+    "test_tokenize_ellipsis_inside_expression",
+    "test_tokenize_multiple_ellipses",
+    "test_tokenize_comments",
+    "test_tokenize_multiline_comments",
+    "test_tokenize_multiline_string",
+    "test_tokenize_import_statement",
+    "test_tokenize_from_import_statement",
+    "test_tokenize_parentheses",
+    "test_tokenize_brackets_and_braces",
+    "test_tokenize_operators",
+    "test_tokenize_comparison_operators",
+    "test_tokenize_unicode_identifiers",
+    "test_tokenize_source_line_metadata",
+    "test_tokenize_token_positions"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 183,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 183,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_tokenize_simple_assignment",
+    "test_tokenize_multiple_statements",
+    "test_tokenize_source_with_trailing_newline",
+    "test_tokenize_python_keywords",
+    "test_tokenize_ellipsis_as_three_dots",
+    "test_tokenize_ellipsis_inside_expression",
+    "test_tokenize_multiple_ellipses",
+    "test_tokenize_comments",
+    "test_tokenize_multiline_comments",
+    "test_tokenize_multiline_string",
+    "test_tokenize_import_statement",
+    "test_tokenize_from_import_statement",
+    "test_tokenize_parentheses",
+    "test_tokenize_brackets_and_braces",
+    "test_tokenize_operators",
+    "test_tokenize_comparison_operators",
+    "test_tokenize_unicode_identifiers",
+    "test_tokenize_source_line_metadata",
+    "test_tokenize_token_positions"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 183,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_tokenize_simple_assignment",
+    "test_tokenize_multiple_statements",
+    "test_tokenize_source_with_trailing_newline",
+    "test_tokenize_python_keywords",
+    "test_tokenize_ellipsis_as_three_dots",
+    "test_tokenize_ellipsis_inside_expression",
+    "test_tokenize_multiple_ellipses",
+    "test_tokenize_comments",
+    "test_tokenize_multiline_comments",
+    "test_tokenize_multiline_string",
+    "test_tokenize_import_statement",
+    "test_tokenize_from_import_statement",
+    "test_tokenize_parentheses",
+    "test_tokenize_brackets_and_braces",
+    "test_tokenize_operators",
+    "test_tokenize_comparison_operators",
+    "test_tokenize_unicode_identifiers",
+    "test_tokenize_source_line_metadata",
+    "test_tokenize_token_positions"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "ROR",
+   "line": 183,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_tokenize_simple_assignment",
+    "test_tokenize_multiple_statements",
+    "test_tokenize_source_with_trailing_newline",
+    "test_tokenize_python_keywords",
+    "test_tokenize_ellipsis_as_three_dots",
+    "test_tokenize_ellipsis_inside_expression",
+    "test_tokenize_multiple_ellipses",
+    "test_tokenize_comments",
+    "test_tokenize_multiline_comments",
+    "test_tokenize_multiline_string",
+    "test_tokenize_import_statement",
+    "test_tokenize_from_import_statement",
+    "test_tokenize_parentheses",
+    "test_tokenize_brackets_and_braces",
+    "test_tokenize_operators",
+    "test_tokenize_comparison_operators",
+    "test_tokenize_unicode_identifiers",
+    "test_tokenize_source_line_metadata",
+    "test_tokenize_token_positions"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "BCR",
+   "line": 184,
+   "desc": "Continue -> Break",
+   "status": "ok",
+   "killed_by": [
+    "test_tokenize_simple_assignment",
+    "test_tokenize_multiple_statements",
+    "test_tokenize_source_with_trailing_newline",
+    "test_tokenize_python_keywords",
+    "test_tokenize_ellipsis_inside_expression",
+    "test_tokenize_multiple_ellipses",
+    "test_tokenize_comments",
+    "test_tokenize_multiline_comments",
+    "test_tokenize_multiline_string",
+    "test_tokenize_import_statement",
+    "test_tokenize_from_import_statement",
+    "test_tokenize_parentheses",
+    "test_tokenize_brackets_and_braces",
+    "test_tokenize_operators",
+    "test_tokenize_comparison_operators",
+    "test_tokenize_source_line_metadata",
+    "test_tokenize_token_positions"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "COI",
+   "line": 188,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_tokenize_simple_assignment",
+    "test_tokenize_multiple_statements",
+    "test_tokenize_source_with_trailing_newline",
+    "test_tokenize_python_keywords",
+    "test_tokenize_ellipsis_as_three_dots",
+    "test_tokenize_ellipsis_inside_expression",
+    "test_tokenize_multiple_ellipses",
+    "test_tokenize_comments",
+    "test_tokenize_multiline_comments",
+    "test_tokenize_multiline_string",
+    "test_tokenize_import_statement",
+    "test_tokenize_from_import_statement",
+    "test_tokenize_parentheses",
+    "test_tokenize_brackets_and_braces",
+    "test_tokenize_operators",
+    "test_tokenize_comparison_operators",
+    "test_tokenize_unicode_identifiers",
+    "test_tokenize_source_line_metadata",
+    "test_tokenize_token_positions"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "LCR",
+   "line": 188,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_tokenize_simple_assignment",
+    "test_tokenize_multiple_statements",
+    "test_tokenize_source_with_trailing_newline"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 188,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_tokenize_simple_assignment",
+    "test_tokenize_multiple_statements"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 188,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m022",
+   "op": "ROR",
+   "line": 188,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_tokenize_source_with_trailing_newline"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "ROR",
+   "line": 188,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_tokenize_simple_assignment",
+    "test_tokenize_multiple_statements",
+    "test_tokenize_source_with_trailing_newline"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "ROR",
+   "line": 188,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_tokenize_source_with_trailing_newline"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "ROR",
+   "line": 188,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_tokenize_simple_assignment",
+    "test_tokenize_multiple_statements"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "ROR",
+   "line": 188,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m027",
+   "op": "ROR",
+   "line": 188,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_tokenize_simple_assignment",
+    "test_tokenize_multiple_statements",
+    "test_tokenize_source_with_trailing_newline"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "ROR",
+   "line": 188,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_tokenize_multiple_statements",
+    "test_tokenize_source_with_trailing_newline"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "ROR",
+   "line": 188,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_tokenize_simple_assignment",
+    "test_tokenize_multiple_statements",
+    "test_tokenize_source_with_trailing_newline"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "CRP",
+   "line": 188,
+   "desc": "'' -> 'XXXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_tokenize_simple_assignment",
+    "test_tokenize_multiple_statements"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "BCR",
+   "line": 192,
+   "desc": "Continue -> Break",
+   "status": "ok",
+   "killed_by": [
+    "test_tokenize_simple_assignment",
+    "test_tokenize_multiple_statements"
+   ]
+  },
+  {
+   "id": "m032",
+   "op": "AOR",
+   "line": 194,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_tokenize_simple_assignment",
+    "test_tokenize_multiple_statements",
+    "test_tokenize_source_with_trailing_newline",
+    "test_tokenize_python_keywords",
+    "test_tokenize_ellipsis_as_three_dots",
+    "test_tokenize_ellipsis_inside_expression",
+    "test_tokenize_multiple_ellipses",
+    "test_tokenize_comments",
+    "test_tokenize_multiline_comments",
+    "test_tokenize_multiline_string",
+    "test_tokenize_import_statement",
+    "test_tokenize_from_import_statement",
+    "test_tokenize_parentheses",
+    "test_tokenize_brackets_and_braces",
+    "test_tokenize_operators",
+    "test_tokenize_comparison_operators",
+    "test_tokenize_unicode_identifiers",
+    "test_tokenize_source_line_metadata",
+    "test_tokenize_token_positions"
+   ]
+  },
+  {
+   "id": "m033",
+   "op": "CRP",
+   "line": 194,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_tokenize_source_line_metadata"
+   ]
+  },
+  {
+   "id": "m034",
+   "op": "CRP",
+   "line": 194,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_tokenize_simple_assignment",
+    "test_tokenize_multiple_statements",
+    "test_tokenize_python_keywords",
+    "test_tokenize_ellipsis_as_three_dots",
+    "test_tokenize_ellipsis_inside_expression",
+    "test_tokenize_multiple_ellipses",
+    "test_tokenize_comments",
+    "test_tokenize_multiline_comments",
+    "test_tokenize_multiline_string",
+    "test_tokenize_import_statement",
+    "test_tokenize_from_import_statement",
+    "test_tokenize_parentheses",
+    "test_tokenize_brackets_and_braces",
+    "test_tokenize_operators",
+    "test_tokenize_comparison_operators",
+    "test_tokenize_unicode_identifiers",
+    "test_tokenize_source_line_metadata",
+    "test_tokenize_token_positions"
+   ]
+  },
+  {
+   "id": "m035",
+   "op": "COI",
+   "line": 196,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m036",
+   "op": "LCR",
+   "line": 196,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m037",
+   "op": "ROR",
+   "line": 196,
+   "desc": "IsNot -> Is",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m038",
+   "op": "UOD",
+   "line": 196,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m039",
+   "op": "LCR",
+   "line": 197,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m040",
+   "op": "ROR",
+   "line": 197,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m041",
+   "op": "ROR",
+   "line": 197,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m042",
+   "op": "ROR",
+   "line": 197,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m043",
+   "op": "ROR",
+   "line": 197,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m044",
+   "op": "ROR",
+   "line": 197,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m045",
+   "op": "ROR",
+   "line": 197,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m046",
+   "op": "CRP",
+   "line": 197,
+   "desc": "'import' -> 'XXimportXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m047",
+   "op": "CRP",
+   "line": 197,
+   "desc": "'from' -> 'XXfromXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m048",
+   "op": "CRP",
+   "line": 199,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m049",
+   "op": "COI",
+   "line": 201,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_tokenize_ellipsis_as_three_dots",
+    "test_tokenize_ellipsis_inside_expression",
+    "test_tokenize_multiple_ellipses",
+    "test_tokenize_from_import_statement"
+   ]
+  },
+  {
+   "id": "m050",
+   "op": "LCR",
+   "line": 202,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_tokenize_ellipsis_as_three_dots",
+    "test_tokenize_multiple_ellipses",
+    "test_tokenize_from_import_statement"
+   ]
+  },
+  {
+   "id": "m051",
+   "op": "ROR",
+   "line": 202,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m052",
+   "op": "ROR",
+   "line": 202,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m053",
+   "op": "ROR",
+   "line": 202,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m054",
+   "op": "ROR",
+   "line": 202,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m055",
+   "op": "ROR",
+   "line": 202,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m056",
+   "op": "ROR",
+   "line": 203,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m057",
+   "op": "ROR",
+   "line": 203,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m058",
+   "op": "ROR",
+   "line": 203,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m059",
+   "op": "ROR",
+   "line": 203,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m060",
+   "op": "ROR",
+   "line": 203,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m061",
+   "op": "CRP",
+   "line": 203,
+   "desc": "'lazy' -> 'XXlazyXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m062",
+   "op": "CRP",
+   "line": 208,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m063",
+   "op": "BCR",
+   "line": 209,
+   "desc": "Continue -> Break",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m064",
+   "op": "COI",
+   "line": 211,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m065",
+   "op": "ROR",
+   "line": 211,
+   "desc": "IsNot -> Is",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m066",
+   "op": "CRP",
+   "line": 212,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m067",
+   "op": "COI",
+   "line": 214,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_tokenize_ellipsis_as_three_dots",
+    "test_tokenize_ellipsis_inside_expression",
+    "test_tokenize_multiple_ellipses"
+   ]
+  },
+  {
+   "id": "m068",
+   "op": "LCR",
+   "line": 214,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m069",
+   "op": "ROR",
+   "line": 214,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m070",
+   "op": "ROR",
+   "line": 214,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m071",
+   "op": "ROR",
+   "line": 214,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m072",
+   "op": "ROR",
+   "line": 214,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m073",
+   "op": "ROR",
+   "line": 214,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m074",
+   "op": "ROR",
+   "line": 214,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m075",
+   "op": "CRP",
+   "line": 214,
+   "desc": "'async' -> 'XXasyncXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m076",
+   "op": "CRP",
+   "line": 214,
+   "desc": "'await' -> 'XXawaitXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m077",
+   "op": "COI",
+   "line": 217,
+   "desc": "negate IfExp condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m078",
+   "op": "ROR",
+   "line": 217,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m079",
+   "op": "ROR",
+   "line": 217,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m080",
+   "op": "ROR",
+   "line": 217,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m081",
+   "op": "ROR",
+   "line": 217,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m082",
+   "op": "ROR",
+   "line": 217,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m083",
+   "op": "CRP",
+   "line": 217,
+   "desc": "'async' -> 'XXasyncXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m084",
+   "op": "COI",
+   "line": 223,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_tokenize_simple_assignment",
+    "test_tokenize_multiple_statements",
+    "test_tokenize_source_with_trailing_newline",
+    "test_tokenize_python_keywords",
+    "test_tokenize_ellipsis_as_three_dots",
+    "test_tokenize_ellipsis_inside_expression",
+    "test_tokenize_multiple_ellipses",
+    "test_tokenize_comments",
+    "test_tokenize_multiline_comments",
+    "test_tokenize_multiline_string",
+    "test_tokenize_import_statement",
+    "test_tokenize_from_import_statement",
+    "test_tokenize_parentheses",
+    "test_tokenize_brackets_and_braces",
+    "test_tokenize_operators",
+    "test_tokenize_comparison_operators",
+    "test_tokenize_unicode_identifiers",
+    "test_tokenize_source_line_metadata",
+    "test_tokenize_token_positions"
+   ]
+  },
+  {
+   "id": "m085",
+   "op": "LCR",
+   "line": 223,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_tokenize_simple_assignment",
+    "test_tokenize_multiple_statements",
+    "test_tokenize_source_with_trailing_newline",
+    "test_tokenize_python_keywords",
+    "test_tokenize_ellipsis_inside_expression",
+    "test_tokenize_multiple_ellipses",
+    "test_tokenize_comments",
+    "test_tokenize_multiline_comments",
+    "test_tokenize_multiline_string",
+    "test_tokenize_parentheses",
+    "test_tokenize_brackets_and_braces",
+    "test_tokenize_operators",
+    "test_tokenize_comparison_operators",
+    "test_tokenize_unicode_identifiers",
+    "test_tokenize_source_line_metadata",
+    "test_tokenize_token_positions"
+   ]
+  },
+  {
+   "id": "m086",
+   "op": "ROR",
+   "line": 223,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_tokenize_ellipsis_as_three_dots",
+    "test_tokenize_ellipsis_inside_expression",
+    "test_tokenize_multiple_ellipses"
+   ]
+  },
+  {
+   "id": "m087",
+   "op": "ROR",
+   "line": 223,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m088",
+   "op": "ROR",
+   "line": 223,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_tokenize_ellipsis_as_three_dots",
+    "test_tokenize_ellipsis_inside_expression",
+    "test_tokenize_multiple_ellipses"
+   ]
+  },
+  {
+   "id": "m089",
+   "op": "ROR",
+   "line": 223,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m090",
+   "op": "ROR",
+   "line": 223,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_tokenize_ellipsis_as_three_dots",
+    "test_tokenize_ellipsis_inside_expression",
+    "test_tokenize_multiple_ellipses"
+   ]
+  },
+  {
+   "id": "m091",
+   "op": "ROR",
+   "line": 223,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_tokenize_ellipsis_as_three_dots",
+    "test_tokenize_ellipsis_inside_expression",
+    "test_tokenize_multiple_ellipses",
+    "test_tokenize_parentheses",
+    "test_tokenize_brackets_and_braces",
+    "test_tokenize_operators",
+    "test_tokenize_comparison_operators"
+   ]
+  },
+  {
+   "id": "m092",
+   "op": "ROR",
+   "line": 223,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_tokenize_multiple_ellipses",
+    "test_tokenize_parentheses",
+    "test_tokenize_brackets_and_braces",
+    "test_tokenize_operators",
+    "test_tokenize_comparison_operators"
+   ]
+  },
+  {
+   "id": "m093",
+   "op": "ROR",
+   "line": 223,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_tokenize_simple_assignment",
+    "test_tokenize_multiple_statements",
+    "test_tokenize_source_with_trailing_newline",
+    "test_tokenize_python_keywords",
+    "test_tokenize_ellipsis_as_three_dots",
+    "test_tokenize_ellipsis_inside_expression",
+    "test_tokenize_multiple_ellipses",
+    "test_tokenize_comments",
+    "test_tokenize_multiline_comments",
+    "test_tokenize_multiline_string",
+    "test_tokenize_parentheses",
+    "test_tokenize_brackets_and_braces",
+    "test_tokenize_operators",
+    "test_tokenize_comparison_operators",
+    "test_tokenize_unicode_identifiers",
+    "test_tokenize_source_line_metadata",
+    "test_tokenize_token_positions"
+   ]
+  },
+  {
+   "id": "m094",
+   "op": "ROR",
+   "line": 223,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_tokenize_simple_assignment",
+    "test_tokenize_multiple_statements",
+    "test_tokenize_source_with_trailing_newline",
+    "test_tokenize_python_keywords",
+    "test_tokenize_ellipsis_inside_expression",
+    "test_tokenize_comments",
+    "test_tokenize_multiline_comments",
+    "test_tokenize_multiline_string",
+    "test_tokenize_parentheses",
+    "test_tokenize_brackets_and_braces",
+    "test_tokenize_operators",
+    "test_tokenize_comparison_operators",
+    "test_tokenize_unicode_identifiers",
+    "test_tokenize_source_line_metadata",
+    "test_tokenize_token_positions"
+   ]
+  },
+  {
+   "id": "m095",
+   "op": "ROR",
+   "line": 223,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_tokenize_simple_assignment",
+    "test_tokenize_multiple_statements",
+    "test_tokenize_source_with_trailing_newline",
+    "test_tokenize_python_keywords",
+    "test_tokenize_ellipsis_as_three_dots",
+    "test_tokenize_ellipsis_inside_expression",
+    "test_tokenize_multiple_ellipses",
+    "test_tokenize_comments",
+    "test_tokenize_multiline_comments",
+    "test_tokenize_multiline_string",
+    "test_tokenize_parentheses",
+    "test_tokenize_brackets_and_braces",
+    "test_tokenize_operators",
+    "test_tokenize_comparison_operators",
+    "test_tokenize_unicode_identifiers",
+    "test_tokenize_source_line_metadata",
+    "test_tokenize_token_positions"
+   ]
+  },
+  {
+   "id": "m096",
+   "op": "CRP",
+   "line": 223,
+   "desc": "'...' -> 'XX...XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_tokenize_ellipsis_as_three_dots",
+    "test_tokenize_ellipsis_inside_expression",
+    "test_tokenize_multiple_ellipses"
+   ]
+  },
+  {
+   "id": "m097",
+   "op": "ROR",
+   "line": 225,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_tokenize_ellipsis_as_three_dots",
+    "test_tokenize_ellipsis_inside_expression",
+    "test_tokenize_multiple_ellipses"
+   ]
+  },
+  {
+   "id": "m098",
+   "op": "ROR",
+   "line": 225,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m099",
+   "op": "ROR",
+   "line": 225,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_tokenize_ellipsis_as_three_dots",
+    "test_tokenize_ellipsis_inside_expression",
+    "test_tokenize_multiple_ellipses"
+   ]
+  },
+  {
+   "id": "m100",
+   "op": "ROR",
+   "line": 225,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m101",
+   "op": "ROR",
+   "line": 225,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_tokenize_ellipsis_as_three_dots",
+    "test_tokenize_ellipsis_inside_expression",
+    "test_tokenize_multiple_ellipses"
+   ]
+  },
+  {
+   "id": "m102",
+   "op": "ROR",
+   "line": 226,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_tokenize_ellipsis_as_three_dots",
+    "test_tokenize_ellipsis_inside_expression",
+    "test_tokenize_multiple_ellipses"
+   ]
+  },
+  {
+   "id": "m103",
+   "op": "ROR",
+   "line": 226,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m104",
+   "op": "ROR",
+   "line": 226,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_tokenize_ellipsis_as_three_dots",
+    "test_tokenize_ellipsis_inside_expression",
+    "test_tokenize_multiple_ellipses"
+   ]
+  },
+  {
+   "id": "m105",
+   "op": "ROR",
+   "line": 226,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m106",
+   "op": "ROR",
+   "line": 226,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_tokenize_ellipsis_as_three_dots",
+    "test_tokenize_ellipsis_inside_expression",
+    "test_tokenize_multiple_ellipses"
+   ]
+  },
+  {
+   "id": "m107",
+   "op": "AOR",
+   "line": 226,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_tokenize_ellipsis_as_three_dots",
+    "test_tokenize_ellipsis_inside_expression",
+    "test_tokenize_multiple_ellipses"
+   ]
+  },
+  {
+   "id": "m108",
+   "op": "CRP",
+   "line": 226,
+   "desc": "3 -> 4",
+   "status": "ok",
+   "killed_by": [
+    "test_tokenize_ellipsis_as_three_dots",
+    "test_tokenize_ellipsis_inside_expression",
+    "test_tokenize_multiple_ellipses"
+   ]
+  },
+  {
+   "id": "m109",
+   "op": "CRP",
+   "line": 226,
+   "desc": "3 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_tokenize_ellipsis_as_three_dots",
+    "test_tokenize_ellipsis_inside_expression",
+    "test_tokenize_multiple_ellipses"
+   ]
+  },
+  {
+   "id": "m110",
+   "op": "CRP",
+   "line": 228,
+   "desc": "'.' -> 'XX.XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_tokenize_ellipsis_as_three_dots",
+    "test_tokenize_ellipsis_inside_expression",
+    "test_tokenize_multiple_ellipses"
+   ]
+  },
+  {
+   "id": "m111",
+   "op": "AOR",
+   "line": 229,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_tokenize_ellipsis_as_three_dots",
+    "test_tokenize_ellipsis_inside_expression",
+    "test_tokenize_multiple_ellipses"
+   ]
+  },
+  {
+   "id": "m112",
+   "op": "CRP",
+   "line": 229,
+   "desc": "3 -> 4",
+   "status": "ok",
+   "killed_by": [
+    "test_tokenize_ellipsis_as_three_dots",
+    "test_tokenize_ellipsis_inside_expression",
+    "test_tokenize_multiple_ellipses"
+   ]
+  },
+  {
+   "id": "m113",
+   "op": "CRP",
+   "line": 229,
+   "desc": "3 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_tokenize_ellipsis_as_three_dots",
+    "test_tokenize_ellipsis_inside_expression",
+    "test_tokenize_multiple_ellipses"
+   ]
+  },
+  {
+   "id": "m114",
+   "op": "AOR",
+   "line": 230,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_tokenize_ellipsis_as_three_dots"
+   ]
+  },
+  {
+   "id": "m115",
+   "op": "CRP",
+   "line": 230,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_tokenize_ellipsis_as_three_dots"
+   ]
+  },
+  {
+   "id": "m116",
+   "op": "CRP",
+   "line": 230,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_tokenize_ellipsis_as_three_dots"
+   ]
+  },
+  {
+   "id": "m117",
+   "op": "COI",
+   "line": 240,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_tokenize_simple_assignment",
+    "test_tokenize_multiple_statements",
+    "test_tokenize_source_with_trailing_newline",
+    "test_tokenize_python_keywords",
+    "test_tokenize_ellipsis_as_three_dots",
+    "test_tokenize_ellipsis_inside_expression",
+    "test_tokenize_multiple_ellipses",
+    "test_tokenize_comments",
+    "test_tokenize_multiline_comments",
+    "test_tokenize_multiline_string",
+    "test_tokenize_import_statement",
+    "test_tokenize_from_import_statement",
+    "test_tokenize_parentheses",
+    "test_tokenize_brackets_and_braces",
+    "test_tokenize_operators",
+    "test_tokenize_comparison_operators",
+    "test_tokenize_unicode_identifiers",
+    "test_tokenize_source_line_metadata",
+    "test_tokenize_token_positions"
+   ]
+  },
+  {
+   "id": "m118",
+   "op": "ROR",
+   "line": 240,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": [
+    "test_tokenize_simple_assignment",
+    "test_tokenize_multiple_statements",
+    "test_tokenize_source_with_trailing_newline",
+    "test_tokenize_python_keywords",
+    "test_tokenize_ellipsis_as_three_dots",
+    "test_tokenize_ellipsis_inside_expression",
+    "test_tokenize_multiple_ellipses",
+    "test_tokenize_comments",
+    "test_tokenize_multiline_comments",
+    "test_tokenize_multiline_string",
+    "test_tokenize_import_statement",
+    "test_tokenize_from_import_statement",
+    "test_tokenize_parentheses",
+    "test_tokenize_brackets_and_braces",
+    "test_tokenize_operators",
+    "test_tokenize_comparison_operators",
+    "test_tokenize_unicode_identifiers",
+    "test_tokenize_source_line_metadata",
+    "test_tokenize_token_positions"
+   ]
+  },
+  {
+   "id": "m119",
+   "op": "COI",
+   "line": 251,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m120",
+   "op": "ROR",
+   "line": 251,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m121",
+   "op": "CRP",
+   "line": 258,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m122",
+   "op": "COI",
+   "line": 259,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m123",
+   "op": "ROR",
+   "line": 259,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m124",
+   "op": "CRP",
+   "line": 260,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m125",
+   "op": "CRP",
+   "line": 262,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m126",
+   "op": "CRP",
+   "line": 265,
+   "desc": "'Unexpected EOF in multi-line statement' -> 'XXUnexpected EOF in multi-line stat",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 127
+}

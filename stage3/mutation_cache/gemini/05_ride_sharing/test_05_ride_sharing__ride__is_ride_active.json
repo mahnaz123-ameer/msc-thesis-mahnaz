@@ -1,0 +1,147 @@
+{
+ "key": "c6fd6d8ffcc75f11a063b6a62febc1025e7e8e1c",
+ "module": "gemini/05_ride_sharing/test_05_ride_sharing__ride__is_ride_active.py",
+ "target": "05_ride_sharing__ride__is_ride_active",
+ "target_file": "research_projects/05_ride_sharing/ride.py",
+ "function": "is_ride_active",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_ride_active_requested": "passed",
+  "test_ride_active_accepted": "passed",
+  "test_ride_active_in_progress": "passed",
+  "test_ride_not_active_completed": "passed",
+  "test_ride_not_active_cancelled": "passed",
+  "test_ride_id_not_found": "passed",
+  "test_empty_rides_dictionary": "passed",
+  "test_unknown_status_string": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 119,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_ride_active_requested",
+    "test_ride_active_accepted",
+    "test_ride_active_in_progress",
+    "test_ride_id_not_found",
+    "test_empty_rides_dictionary"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 119,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_ride_active_requested",
+    "test_ride_active_accepted",
+    "test_ride_active_in_progress",
+    "test_ride_id_not_found",
+    "test_empty_rides_dictionary"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 120,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_ride_id_not_found",
+    "test_empty_rides_dictionary"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 120,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_ride_id_not_found",
+    "test_empty_rides_dictionary"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 121,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_ride_active_requested",
+    "test_ride_active_accepted",
+    "test_ride_active_in_progress",
+    "test_ride_not_active_completed",
+    "test_ride_not_active_cancelled",
+    "test_unknown_status_string"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 121,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_ride_active_requested",
+    "test_ride_active_accepted",
+    "test_ride_active_in_progress",
+    "test_ride_not_active_completed",
+    "test_ride_not_active_cancelled",
+    "test_unknown_status_string"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 121,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_ride_active_requested",
+    "test_ride_active_accepted",
+    "test_ride_active_in_progress",
+    "test_ride_not_active_completed",
+    "test_ride_not_active_cancelled",
+    "test_unknown_status_string"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 121,
+   "desc": "'requested' -> 'XXrequestedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_ride_active_requested"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 121,
+   "desc": "'accepted' -> 'XXacceptedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_ride_active_accepted"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 121,
+   "desc": "'in_progress' -> 'XXin_progressXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_ride_active_in_progress"
+   ]
+  }
+ ],
+ "mutants_generated": 10
+}

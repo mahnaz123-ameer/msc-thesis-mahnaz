@@ -1,0 +1,454 @@
+{
+ "key": "675d8b29e785cfa87692e6c9caf048768a02ece2",
+ "module": "claude/02_banking_system/test_02_banking_system__account__deposit.py",
+ "target": "02_banking_system__account__deposit",
+ "target_file": "research_projects/02_banking_system/account.py",
+ "function": "deposit",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_deposit_success": "passed",
+  "test_multiple_deposits_accumulate": "passed",
+  "test_float_deposit": "passed",
+  "test_tiny_positive_deposit": "passed",
+  "test_zero_deposit_rejected": "passed",
+  "test_negative_deposit_rejected": "passed",
+  "test_unknown_account": "passed",
+  "test_closed_account": "passed",
+  "test_frozen_account": "passed",
+  "test_closed_checked_before_frozen": "passed",
+  "test_status_checked_before_amount": "passed",
+  "test_none_amount_raises": "passed",
+  "test_string_amount_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 73,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_deposit_success",
+    "test_multiple_deposits_accumulate",
+    "test_float_deposit",
+    "test_tiny_positive_deposit",
+    "test_zero_deposit_rejected",
+    "test_negative_deposit_rejected",
+    "test_unknown_account",
+    "test_closed_account",
+    "test_frozen_account",
+    "test_closed_checked_before_frozen",
+    "test_status_checked_before_amount",
+    "test_none_amount_raises",
+    "test_string_amount_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 73,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_deposit_success",
+    "test_multiple_deposits_accumulate",
+    "test_float_deposit",
+    "test_tiny_positive_deposit",
+    "test_zero_deposit_rejected",
+    "test_negative_deposit_rejected",
+    "test_unknown_account",
+    "test_closed_account",
+    "test_frozen_account",
+    "test_closed_checked_before_frozen",
+    "test_status_checked_before_amount",
+    "test_none_amount_raises",
+    "test_string_amount_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 74,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_account"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 74,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_account"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 74,
+   "desc": "'Account not found' -> 'XXAccount not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_account"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "UOD",
+   "line": 75,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_deposit_success",
+    "test_multiple_deposits_accumulate",
+    "test_float_deposit",
+    "test_tiny_positive_deposit",
+    "test_zero_deposit_rejected",
+    "test_negative_deposit_rejected",
+    "test_closed_account",
+    "test_frozen_account",
+    "test_closed_checked_before_frozen",
+    "test_status_checked_before_amount",
+    "test_none_amount_raises",
+    "test_string_amount_raises"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 75,
+   "desc": "'active' -> 'XXactiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_deposit_success",
+    "test_multiple_deposits_accumulate",
+    "test_float_deposit",
+    "test_tiny_positive_deposit",
+    "test_zero_deposit_rejected",
+    "test_negative_deposit_rejected",
+    "test_closed_account",
+    "test_frozen_account",
+    "test_closed_checked_before_frozen",
+    "test_status_checked_before_amount",
+    "test_none_amount_raises",
+    "test_string_amount_raises"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 76,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_closed_account",
+    "test_closed_checked_before_frozen"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 76,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_closed_account",
+    "test_closed_checked_before_frozen"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 76,
+   "desc": "'Account is closed' -> 'XXAccount is closedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_closed_account",
+    "test_closed_checked_before_frozen"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "COI",
+   "line": 77,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_deposit_success",
+    "test_multiple_deposits_accumulate",
+    "test_float_deposit",
+    "test_tiny_positive_deposit",
+    "test_zero_deposit_rejected",
+    "test_negative_deposit_rejected",
+    "test_frozen_account",
+    "test_status_checked_before_amount",
+    "test_none_amount_raises",
+    "test_string_amount_raises"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 77,
+   "desc": "'frozen' -> 'XXfrozenXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_deposit_success",
+    "test_multiple_deposits_accumulate",
+    "test_float_deposit",
+    "test_tiny_positive_deposit",
+    "test_zero_deposit_rejected",
+    "test_negative_deposit_rejected",
+    "test_frozen_account",
+    "test_status_checked_before_amount",
+    "test_none_amount_raises",
+    "test_string_amount_raises"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "RVR",
+   "line": 78,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_frozen_account",
+    "test_status_checked_before_amount"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 78,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_frozen_account",
+    "test_status_checked_before_amount"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 78,
+   "desc": "'Account is frozen' -> 'XXAccount is frozenXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_frozen_account",
+    "test_status_checked_before_amount"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "COI",
+   "line": 79,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_deposit_success",
+    "test_multiple_deposits_accumulate",
+    "test_float_deposit",
+    "test_tiny_positive_deposit",
+    "test_zero_deposit_rejected",
+    "test_negative_deposit_rejected"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "ROR",
+   "line": 79,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_deposit_rejected"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 79,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_deposit_success",
+    "test_multiple_deposits_accumulate",
+    "test_float_deposit",
+    "test_tiny_positive_deposit",
+    "test_zero_deposit_rejected",
+    "test_negative_deposit_rejected"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 79,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_deposit_success",
+    "test_multiple_deposits_accumulate",
+    "test_float_deposit",
+    "test_tiny_positive_deposit",
+    "test_negative_deposit_rejected"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 79,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_deposit_rejected"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 79,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_deposit_success",
+    "test_multiple_deposits_accumulate",
+    "test_float_deposit",
+    "test_tiny_positive_deposit",
+    "test_zero_deposit_rejected",
+    "test_none_amount_raises",
+    "test_string_amount_raises"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 79,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_float_deposit",
+    "test_tiny_positive_deposit"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 79,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_deposit_rejected"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "RVR",
+   "line": 80,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_deposit_rejected",
+    "test_negative_deposit_rejected"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 80,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_deposit_rejected",
+    "test_negative_deposit_rejected"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 80,
+   "desc": "'Deposit amount must be positive' -> 'XXDeposit amount must be positiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_deposit_rejected",
+    "test_negative_deposit_rejected"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "ASR",
+   "line": 81,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_deposit_success",
+    "test_multiple_deposits_accumulate",
+    "test_float_deposit"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 81,
+   "desc": "'balance' -> 'XXbalanceXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_deposit_success",
+    "test_multiple_deposits_accumulate",
+    "test_float_deposit",
+    "test_tiny_positive_deposit"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 82,
+   "desc": "'transactions' -> 'XXtransactionsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_deposit_success",
+    "test_multiple_deposits_accumulate",
+    "test_float_deposit",
+    "test_tiny_positive_deposit"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "CRP",
+   "line": 82,
+   "desc": "'deposit' -> 'XXdepositXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_deposit_success",
+    "test_multiple_deposits_accumulate"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "RVR",
+   "line": 83,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_deposit_success",
+    "test_float_deposit",
+    "test_tiny_positive_deposit"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "CRP",
+   "line": 83,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_deposit_success",
+    "test_float_deposit",
+    "test_tiny_positive_deposit"
+   ]
+  }
+ ],
+ "mutants_generated": 32
+}

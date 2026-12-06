@@ -1,0 +1,222 @@
+{
+ "key": "8ccf261844a555207879febceae58596102128da",
+ "module": "claude/05_ride_sharing/test_05_ride_sharing__driver__calculate_driver_incentive.py",
+ "target": "05_ride_sharing__driver__calculate_driver_incentive",
+ "target_file": "research_projects/05_ride_sharing/driver.py",
+ "function": "calculate_driver_incentive",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_target_reached_exactly_gets_bonus": "passed",
+  "test_target_exceeded_gets_bonus": "passed",
+  "test_below_target_gets_zero": "passed",
+  "test_zero_rides_gets_zero": "passed",
+  "test_zero_target_always_bonus": "passed",
+  "test_bonus_not_scaled_by_extra_rides": "passed",
+  "test_zero_bonus": "passed",
+  "test_float_bonus_returned_unchanged": "passed",
+  "test_float_rides_and_target": "passed",
+  "test_negative_bonus_returned_as_is": "passed",
+  "test_negative_target_always_bonus": "passed",
+  "test_bonus_object_returned_identically": "passed",
+  "test_below_target_returns_int_zero": "passed",
+  "test_boundaries[0]": "passed",
+  "test_boundaries[1]": "passed",
+  "test_boundaries[2]": "passed",
+  "test_boundaries[3]": "passed",
+  "test_none_rides_raises": "passed",
+  "test_string_rides_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 105,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_target_reached_exactly_gets_bonus",
+    "test_target_exceeded_gets_bonus",
+    "test_below_target_gets_zero",
+    "test_zero_rides_gets_zero",
+    "test_zero_target_always_bonus",
+    "test_bonus_not_scaled_by_extra_rides",
+    "test_float_bonus_returned_unchanged",
+    "test_float_rides_and_target",
+    "test_negative_bonus_returned_as_is",
+    "test_negative_target_always_bonus",
+    "test_bonus_object_returned_identically",
+    "test_below_target_returns_int_zero",
+    "test_boundaries[0]",
+    "test_boundaries[1]",
+    "test_boundaries[2]",
+    "test_boundaries[3]"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 105,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_target_reached_exactly_gets_bonus",
+    "test_zero_target_always_bonus",
+    "test_float_bonus_returned_unchanged",
+    "test_float_rides_and_target",
+    "test_boundaries[1]"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 105,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_target_exceeded_gets_bonus",
+    "test_below_target_gets_zero",
+    "test_zero_rides_gets_zero",
+    "test_bonus_not_scaled_by_extra_rides",
+    "test_float_rides_and_target",
+    "test_negative_bonus_returned_as_is",
+    "test_negative_target_always_bonus",
+    "test_bonus_object_returned_identically",
+    "test_below_target_returns_int_zero",
+    "test_boundaries[0]",
+    "test_boundaries[2]",
+    "test_boundaries[3]"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 105,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_target_reached_exactly_gets_bonus",
+    "test_target_exceeded_gets_bonus",
+    "test_below_target_gets_zero",
+    "test_zero_rides_gets_zero",
+    "test_zero_target_always_bonus",
+    "test_bonus_not_scaled_by_extra_rides",
+    "test_float_bonus_returned_unchanged",
+    "test_float_rides_and_target",
+    "test_negative_bonus_returned_as_is",
+    "test_negative_target_always_bonus",
+    "test_bonus_object_returned_identically",
+    "test_below_target_returns_int_zero",
+    "test_boundaries[0]",
+    "test_boundaries[1]",
+    "test_boundaries[2]",
+    "test_boundaries[3]"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 105,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_target_reached_exactly_gets_bonus",
+    "test_below_target_gets_zero",
+    "test_zero_rides_gets_zero",
+    "test_zero_target_always_bonus",
+    "test_float_bonus_returned_unchanged",
+    "test_float_rides_and_target",
+    "test_below_target_returns_int_zero",
+    "test_boundaries[0]",
+    "test_boundaries[1]",
+    "test_boundaries[3]",
+    "test_none_rides_raises",
+    "test_string_rides_raises"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 105,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_target_exceeded_gets_bonus",
+    "test_bonus_not_scaled_by_extra_rides",
+    "test_negative_bonus_returned_as_is",
+    "test_negative_target_always_bonus",
+    "test_bonus_object_returned_identically",
+    "test_boundaries[2]",
+    "test_none_rides_raises",
+    "test_string_rides_raises"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "RVR",
+   "line": 106,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_below_target_gets_zero",
+    "test_zero_rides_gets_zero",
+    "test_float_rides_and_target",
+    "test_below_target_returns_int_zero",
+    "test_boundaries[0]",
+    "test_boundaries[3]"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 106,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_below_target_gets_zero",
+    "test_zero_rides_gets_zero",
+    "test_float_rides_and_target",
+    "test_below_target_returns_int_zero",
+    "test_boundaries[0]",
+    "test_boundaries[3]"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 106,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_below_target_gets_zero",
+    "test_zero_rides_gets_zero",
+    "test_float_rides_and_target",
+    "test_below_target_returns_int_zero",
+    "test_boundaries[0]",
+    "test_boundaries[3]"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "RVR",
+   "line": 107,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_target_reached_exactly_gets_bonus",
+    "test_target_exceeded_gets_bonus",
+    "test_zero_target_always_bonus",
+    "test_bonus_not_scaled_by_extra_rides",
+    "test_zero_bonus",
+    "test_float_bonus_returned_unchanged",
+    "test_float_rides_and_target",
+    "test_negative_bonus_returned_as_is",
+    "test_negative_target_always_bonus",
+    "test_bonus_object_returned_identically",
+    "test_boundaries[1]",
+    "test_boundaries[2]"
+   ]
+  }
+ ],
+ "mutants_generated": 10
+}

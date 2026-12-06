@@ -1,0 +1,55 @@
+{
+ "key": "7aaaa8d9dae7ea3eb4b7dacc4697967ddb2604cc",
+ "module": "gemini/fastapi/test_fastapi__fastapi__compat_v2__normalize_name.py",
+ "target": "fastapi__fastapi._compat.v2__normalize_name",
+ "target_file": "research_projects/fastapi/fastapi/_compat/v2.py",
+ "function": "normalize_name",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_normalize_name_normal_cases": "passed",
+  "test_normalize_name_special_characters": "passed",
+  "test_normalize_name_edge_cases": "passed",
+  "test_normalize_name_unicode": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 455,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_normalize_name_normal_cases",
+    "test_normalize_name_special_characters",
+    "test_normalize_name_edge_cases",
+    "test_normalize_name_unicode"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 455,
+   "desc": "'[^a-zA-Z0-9.\\\\-_]' -> 'XX[^a-zA-Z0-9.\\\\-_]XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_normalize_name_special_characters",
+    "test_normalize_name_edge_cases",
+    "test_normalize_name_unicode"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 455,
+   "desc": "'_' -> 'XX_XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_normalize_name_special_characters",
+    "test_normalize_name_edge_cases",
+    "test_normalize_name_unicode"
+   ]
+  }
+ ],
+ "mutants_generated": 3
+}

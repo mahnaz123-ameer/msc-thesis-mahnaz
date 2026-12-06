@@ -1,0 +1,47 @@
+{
+ "key": "64ac04c40da0836200dbcbb799be47488da17822",
+ "module": "gemini/rich/test_rich__rich_cells__cached_cell_len.py",
+ "target": "rich__rich.cells__cached_cell_len",
+ "target_file": "research_projects/rich/rich/cells.py",
+ "function": "cached_cell_len",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_cached_cell_len_normal_ascii": "passed",
+  "test_cached_cell_len_empty_string": "passed",
+  "test_cached_cell_len_wide_characters": "passed",
+  "test_cached_cell_len_mixed_characters": "passed",
+  "test_cached_cell_len_zero_width_and_control": "passed",
+  "test_cached_cell_len_unicode_versions": "passed",
+  "test_cached_cell_len_caching_behavior": "passed",
+  "test_cached_cell_len_invalid_inputs": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 82,
+   "desc": "'auto' -> 'XXautoXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "RVR",
+   "line": 95,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_cached_cell_len_normal_ascii",
+    "test_cached_cell_len_empty_string",
+    "test_cached_cell_len_wide_characters",
+    "test_cached_cell_len_mixed_characters",
+    "test_cached_cell_len_zero_width_and_control",
+    "test_cached_cell_len_unicode_versions",
+    "test_cached_cell_len_caching_behavior",
+    "test_cached_cell_len_invalid_inputs"
+   ]
+  }
+ ],
+ "mutants_generated": 2
+}

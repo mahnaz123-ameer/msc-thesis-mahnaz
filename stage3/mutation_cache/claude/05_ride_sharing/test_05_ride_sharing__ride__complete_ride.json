@@ -1,0 +1,626 @@
+{
+ "key": "0b9ea3d7d416e8b66a174263bf1718abe9fc68f1",
+ "module": "claude/05_ride_sharing/test_05_ride_sharing__ride__complete_ride.py",
+ "target": "05_ride_sharing__ride__complete_ride",
+ "target_file": "research_projects/05_ride_sharing/ride.py",
+ "function": "complete_ride",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_complete_in_progress_ride": "passed",
+  "test_complete_with_small_positive_values": "passed",
+  "test_ride_not_found": "passed",
+  "test_empty_rides": "passed",
+  "test_ride_not_in_progress[0]": "passed",
+  "test_ride_not_in_progress[1]": "passed",
+  "test_ride_not_in_progress[2]": "passed",
+  "test_ride_not_in_progress[3]": "passed",
+  "test_zero_distance_invalid": "passed",
+  "test_zero_fare_invalid": "passed",
+  "test_negative_distance_invalid": "passed",
+  "test_negative_fare_invalid": "passed",
+  "test_not_found_checked_before_values": "passed",
+  "test_status_checked_before_values": "passed",
+  "test_complete_twice_second_fails": "passed",
+  "test_string_distance_raises": "passed",
+  "test_none_fare_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 46,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_complete_in_progress_ride",
+    "test_complete_with_small_positive_values",
+    "test_ride_not_found",
+    "test_empty_rides",
+    "test_ride_not_in_progress[0]",
+    "test_ride_not_in_progress[1]",
+    "test_ride_not_in_progress[2]",
+    "test_ride_not_in_progress[3]",
+    "test_zero_distance_invalid",
+    "test_zero_fare_invalid",
+    "test_negative_distance_invalid",
+    "test_negative_fare_invalid",
+    "test_not_found_checked_before_values",
+    "test_status_checked_before_values",
+    "test_complete_twice_second_fails",
+    "test_string_distance_raises",
+    "test_none_fare_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 46,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_complete_in_progress_ride",
+    "test_complete_with_small_positive_values",
+    "test_ride_not_found",
+    "test_empty_rides",
+    "test_ride_not_in_progress[0]",
+    "test_ride_not_in_progress[1]",
+    "test_ride_not_in_progress[2]",
+    "test_ride_not_in_progress[3]",
+    "test_zero_distance_invalid",
+    "test_zero_fare_invalid",
+    "test_negative_distance_invalid",
+    "test_negative_fare_invalid",
+    "test_not_found_checked_before_values",
+    "test_status_checked_before_values",
+    "test_complete_twice_second_fails",
+    "test_string_distance_raises",
+    "test_none_fare_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 47,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_ride_not_found",
+    "test_empty_rides",
+    "test_not_found_checked_before_values"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 47,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_ride_not_found",
+    "test_empty_rides",
+    "test_not_found_checked_before_values"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 47,
+   "desc": "'Ride not found' -> 'XXRide not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_ride_not_found",
+    "test_empty_rides",
+    "test_not_found_checked_before_values"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 48,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_complete_in_progress_ride",
+    "test_complete_with_small_positive_values",
+    "test_ride_not_in_progress[0]",
+    "test_ride_not_in_progress[1]",
+    "test_ride_not_in_progress[2]",
+    "test_ride_not_in_progress[3]",
+    "test_zero_distance_invalid",
+    "test_zero_fare_invalid",
+    "test_negative_distance_invalid",
+    "test_negative_fare_invalid",
+    "test_status_checked_before_values",
+    "test_complete_twice_second_fails",
+    "test_string_distance_raises",
+    "test_none_fare_raises"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 48,
+   "desc": "NotEq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_ride_not_in_progress[0]",
+    "test_status_checked_before_values"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 48,
+   "desc": "NotEq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_complete_in_progress_ride",
+    "test_complete_with_small_positive_values",
+    "test_ride_not_in_progress[0]",
+    "test_zero_distance_invalid",
+    "test_zero_fare_invalid",
+    "test_negative_distance_invalid",
+    "test_negative_fare_invalid",
+    "test_status_checked_before_values",
+    "test_complete_twice_second_fails",
+    "test_string_distance_raises",
+    "test_none_fare_raises"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 48,
+   "desc": "NotEq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_ride_not_in_progress[1]",
+    "test_ride_not_in_progress[2]",
+    "test_ride_not_in_progress[3]",
+    "test_complete_twice_second_fails"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 48,
+   "desc": "NotEq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_complete_in_progress_ride",
+    "test_complete_with_small_positive_values",
+    "test_ride_not_in_progress[1]",
+    "test_ride_not_in_progress[2]",
+    "test_ride_not_in_progress[3]",
+    "test_zero_distance_invalid",
+    "test_zero_fare_invalid",
+    "test_negative_distance_invalid",
+    "test_negative_fare_invalid",
+    "test_complete_twice_second_fails",
+    "test_string_distance_raises",
+    "test_none_fare_raises"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 48,
+   "desc": "NotEq -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_complete_in_progress_ride",
+    "test_complete_with_small_positive_values",
+    "test_ride_not_in_progress[0]",
+    "test_ride_not_in_progress[1]",
+    "test_ride_not_in_progress[2]",
+    "test_ride_not_in_progress[3]",
+    "test_zero_distance_invalid",
+    "test_zero_fare_invalid",
+    "test_negative_distance_invalid",
+    "test_negative_fare_invalid",
+    "test_status_checked_before_values",
+    "test_complete_twice_second_fails",
+    "test_string_distance_raises",
+    "test_none_fare_raises"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 48,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_complete_in_progress_ride",
+    "test_complete_with_small_positive_values",
+    "test_ride_not_in_progress[0]",
+    "test_ride_not_in_progress[1]",
+    "test_ride_not_in_progress[2]",
+    "test_ride_not_in_progress[3]",
+    "test_zero_distance_invalid",
+    "test_zero_fare_invalid",
+    "test_negative_distance_invalid",
+    "test_negative_fare_invalid",
+    "test_status_checked_before_values",
+    "test_complete_twice_second_fails",
+    "test_string_distance_raises",
+    "test_none_fare_raises"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 48,
+   "desc": "'in_progress' -> 'XXin_progressXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_complete_in_progress_ride",
+    "test_complete_with_small_positive_values",
+    "test_zero_distance_invalid",
+    "test_zero_fare_invalid",
+    "test_negative_distance_invalid",
+    "test_negative_fare_invalid",
+    "test_complete_twice_second_fails",
+    "test_string_distance_raises",
+    "test_none_fare_raises"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "RVR",
+   "line": 49,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_ride_not_in_progress[0]",
+    "test_ride_not_in_progress[1]",
+    "test_ride_not_in_progress[2]",
+    "test_ride_not_in_progress[3]",
+    "test_status_checked_before_values",
+    "test_complete_twice_second_fails"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 49,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_ride_not_in_progress[0]",
+    "test_ride_not_in_progress[1]",
+    "test_ride_not_in_progress[2]",
+    "test_ride_not_in_progress[3]",
+    "test_status_checked_before_values",
+    "test_complete_twice_second_fails"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 49,
+   "desc": "'Ride not in progress' -> 'XXRide not in progressXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_ride_not_in_progress[0]",
+    "test_ride_not_in_progress[1]",
+    "test_ride_not_in_progress[2]",
+    "test_ride_not_in_progress[3]",
+    "test_status_checked_before_values",
+    "test_complete_twice_second_fails"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "COI",
+   "line": 50,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_complete_in_progress_ride",
+    "test_complete_with_small_positive_values",
+    "test_zero_distance_invalid",
+    "test_zero_fare_invalid",
+    "test_negative_distance_invalid",
+    "test_negative_fare_invalid",
+    "test_complete_twice_second_fails"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "LCR",
+   "line": 50,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_distance_invalid",
+    "test_zero_fare_invalid",
+    "test_negative_distance_invalid",
+    "test_negative_fare_invalid",
+    "test_none_fare_raises"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 50,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_distance_invalid"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 50,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_complete_in_progress_ride",
+    "test_complete_with_small_positive_values",
+    "test_zero_distance_invalid",
+    "test_negative_distance_invalid",
+    "test_complete_twice_second_fails",
+    "test_none_fare_raises"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 50,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_complete_in_progress_ride",
+    "test_complete_with_small_positive_values",
+    "test_negative_distance_invalid",
+    "test_complete_twice_second_fails",
+    "test_none_fare_raises"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 50,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_distance_invalid",
+    "test_string_distance_raises"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "ROR",
+   "line": 50,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_complete_in_progress_ride",
+    "test_complete_with_small_positive_values",
+    "test_zero_distance_invalid",
+    "test_complete_twice_second_fails",
+    "test_string_distance_raises",
+    "test_none_fare_raises"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 50,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_complete_with_small_positive_values"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 50,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_distance_invalid"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "ROR",
+   "line": 50,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_fare_invalid"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "ROR",
+   "line": 50,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_complete_in_progress_ride",
+    "test_complete_with_small_positive_values",
+    "test_zero_fare_invalid",
+    "test_negative_fare_invalid",
+    "test_complete_twice_second_fails"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "ROR",
+   "line": 50,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_complete_in_progress_ride",
+    "test_complete_with_small_positive_values",
+    "test_negative_fare_invalid",
+    "test_complete_twice_second_fails"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "ROR",
+   "line": 50,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_fare_invalid",
+    "test_none_fare_raises"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "ROR",
+   "line": 50,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_complete_in_progress_ride",
+    "test_complete_with_small_positive_values",
+    "test_zero_fare_invalid",
+    "test_complete_twice_second_fails",
+    "test_none_fare_raises"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "CRP",
+   "line": 50,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_complete_with_small_positive_values"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "CRP",
+   "line": 50,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_fare_invalid"
+   ]
+  },
+  {
+   "id": "m032",
+   "op": "RVR",
+   "line": 51,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_distance_invalid",
+    "test_zero_fare_invalid",
+    "test_negative_distance_invalid",
+    "test_negative_fare_invalid"
+   ]
+  },
+  {
+   "id": "m033",
+   "op": "CRP",
+   "line": 51,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_distance_invalid",
+    "test_zero_fare_invalid",
+    "test_negative_distance_invalid",
+    "test_negative_fare_invalid"
+   ]
+  },
+  {
+   "id": "m034",
+   "op": "CRP",
+   "line": 51,
+   "desc": "'Invalid distance or fare' -> 'XXInvalid distance or fareXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_distance_invalid",
+    "test_zero_fare_invalid",
+    "test_negative_distance_invalid",
+    "test_negative_fare_invalid"
+   ]
+  },
+  {
+   "id": "m035",
+   "op": "CRP",
+   "line": 52,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_complete_in_progress_ride",
+    "test_complete_twice_second_fails"
+   ]
+  },
+  {
+   "id": "m036",
+   "op": "CRP",
+   "line": 52,
+   "desc": "'completed' -> 'XXcompletedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_complete_in_progress_ride"
+   ]
+  },
+  {
+   "id": "m037",
+   "op": "CRP",
+   "line": 53,
+   "desc": "'distance_km' -> 'XXdistance_kmXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_complete_in_progress_ride"
+   ]
+  },
+  {
+   "id": "m038",
+   "op": "CRP",
+   "line": 54,
+   "desc": "'fare' -> 'XXfareXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_complete_in_progress_ride",
+    "test_complete_twice_second_fails"
+   ]
+  },
+  {
+   "id": "m039",
+   "op": "RVR",
+   "line": 55,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_complete_in_progress_ride",
+    "test_complete_with_small_positive_values"
+   ]
+  },
+  {
+   "id": "m040",
+   "op": "CRP",
+   "line": 55,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_complete_in_progress_ride",
+    "test_complete_with_small_positive_values"
+   ]
+  },
+  {
+   "id": "m041",
+   "op": "CRP",
+   "line": 55,
+   "desc": "'Ride completed' -> 'XXRide completedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_complete_in_progress_ride"
+   ]
+  }
+ ],
+ "mutants_generated": 42
+}

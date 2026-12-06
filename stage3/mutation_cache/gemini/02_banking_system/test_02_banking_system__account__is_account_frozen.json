@@ -1,0 +1,91 @@
+{
+ "key": "67cc3a9f51e8cc917624ebf4f5b1fba027fb33b7",
+ "module": "gemini/02_banking_system/test_02_banking_system__account__is_account_frozen.py",
+ "target": "02_banking_system__account__is_account_frozen",
+ "target_file": "research_projects/02_banking_system/account.py",
+ "function": "is_account_frozen",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_account_frozen_true": "passed",
+  "test_account_frozen_false": "passed",
+  "test_account_not_found": "passed",
+  "test_empty_accounts_dictionary": "passed",
+  "test_invalid_account_id_type": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 140,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_account_frozen_true",
+    "test_account_not_found",
+    "test_empty_accounts_dictionary",
+    "test_invalid_account_id_type"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 140,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_account_frozen_true",
+    "test_account_not_found",
+    "test_empty_accounts_dictionary",
+    "test_invalid_account_id_type"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 141,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_account_not_found",
+    "test_empty_accounts_dictionary",
+    "test_invalid_account_id_type"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 141,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_account_not_found",
+    "test_empty_accounts_dictionary",
+    "test_invalid_account_id_type"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 142,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_account_frozen_true",
+    "test_account_frozen_false"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 142,
+   "desc": "'frozen' -> 'XXfrozenXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_account_frozen_true",
+    "test_account_frozen_false"
+   ]
+  }
+ ],
+ "mutants_generated": 6
+}

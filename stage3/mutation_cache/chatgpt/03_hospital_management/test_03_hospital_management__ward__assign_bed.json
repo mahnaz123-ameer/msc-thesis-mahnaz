@@ -1,0 +1,341 @@
+{
+ "key": "2153259e71ec8ece581dbe0eff2e314d81a00de2",
+ "module": "chatgpt/03_hospital_management/test_03_hospital_management__ward__assign_bed.py",
+ "target": "03_hospital_management__ward__assign_bed",
+ "target_file": "research_projects/03_hospital_management/ward.py",
+ "function": "assign_bed",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_assign_bed_01_normal_example": "passed",
+  "test_assign_bed_02_empty_wards": "passed",
+  "test_assign_bed_03_none_input_wards": "passed",
+  "test_assign_bed_04_unmatched_key_wards": "passed",
+  "test_assign_bed_05_empty_string_ward_id": "passed",
+  "test_assign_bed_06_missing_value_ward_id": "passed",
+  "test_assign_bed_07_none_input_ward_id": "passed",
+  "test_assign_bed_08_alternate_value_ward_id": "passed",
+  "test_assign_bed_09_empty_string_patient_id": "passed",
+  "test_assign_bed_10_missing_value_patient_id": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 23,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_bed_02_empty_wards",
+    "test_assign_bed_04_unmatched_key_wards",
+    "test_assign_bed_05_empty_string_ward_id",
+    "test_assign_bed_06_missing_value_ward_id",
+    "test_assign_bed_07_none_input_ward_id",
+    "test_assign_bed_08_alternate_value_ward_id"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 23,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_bed_02_empty_wards",
+    "test_assign_bed_04_unmatched_key_wards",
+    "test_assign_bed_05_empty_string_ward_id",
+    "test_assign_bed_06_missing_value_ward_id",
+    "test_assign_bed_07_none_input_ward_id",
+    "test_assign_bed_08_alternate_value_ward_id"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 24,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_bed_02_empty_wards",
+    "test_assign_bed_04_unmatched_key_wards",
+    "test_assign_bed_05_empty_string_ward_id",
+    "test_assign_bed_06_missing_value_ward_id",
+    "test_assign_bed_07_none_input_ward_id",
+    "test_assign_bed_08_alternate_value_ward_id"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 24,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 24,
+   "desc": "'Ward not found' -> 'XXWard not foundXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "UOD",
+   "line": 25,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 25,
+   "desc": "'active' -> 'XXactiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_bed_01_normal_example",
+    "test_assign_bed_09_empty_string_patient_id",
+    "test_assign_bed_10_missing_value_patient_id"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 26,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 26,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 26,
+   "desc": "'Ward is not active' -> 'XXWard is not activeXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "COI",
+   "line": 27,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 27,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 27,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 27,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 27,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 27,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 27,
+   "desc": "'occupied_beds' -> 'XXoccupied_bedsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_bed_01_normal_example",
+    "test_assign_bed_09_empty_string_patient_id",
+    "test_assign_bed_10_missing_value_patient_id"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 27,
+   "desc": "'total_beds' -> 'XXtotal_bedsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_bed_01_normal_example",
+    "test_assign_bed_09_empty_string_patient_id",
+    "test_assign_bed_10_missing_value_patient_id"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "RVR",
+   "line": 28,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_bed_01_normal_example",
+    "test_assign_bed_09_empty_string_patient_id",
+    "test_assign_bed_10_missing_value_patient_id"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 28,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 28,
+   "desc": "'No beds available' -> 'XXNo beds availableXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m021",
+   "op": "COI",
+   "line": 29,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m022",
+   "op": "ROR",
+   "line": 29,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 29,
+   "desc": "'patients' -> 'XXpatientsXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m024",
+   "op": "RVR",
+   "line": 30,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 30,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 30,
+   "desc": "'Patient already in this ward' -> 'XXPatient already in this wardXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 31,
+   "desc": "'patients' -> 'XXpatientsXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m028",
+   "op": "ASR",
+   "line": 32,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m029",
+   "op": "CRP",
+   "line": 32,
+   "desc": "'occupied_beds' -> 'XXoccupied_bedsXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m030",
+   "op": "CRP",
+   "line": 32,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m031",
+   "op": "CRP",
+   "line": 32,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m032",
+   "op": "RVR",
+   "line": 33,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m033",
+   "op": "CRP",
+   "line": 33,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m034",
+   "op": "CRP",
+   "line": 33,
+   "desc": "'Bed assigned' -> 'XXBed assignedXX'",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 35
+}

@@ -1,0 +1,137 @@
+{
+ "key": "acad227505d784648d2a6d6fc34d804508a0331f",
+ "module": "gemini/05_ride_sharing/test_05_ride_sharing__driver__go_offline.py",
+ "target": "05_ride_sharing__driver__go_offline",
+ "target_file": "research_projects/05_ride_sharing/driver.py",
+ "function": "go_offline",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_go_offline_success": "passed",
+  "test_go_offline_already_offline": "passed",
+  "test_go_offline_driver_not_found": "passed",
+  "test_go_offline_empty_drivers_dict": "passed",
+  "test_go_offline_invalid_driver_id_type": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 45,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_go_offline_success",
+    "test_go_offline_already_offline",
+    "test_go_offline_driver_not_found",
+    "test_go_offline_empty_drivers_dict",
+    "test_go_offline_invalid_driver_id_type"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 45,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_go_offline_success",
+    "test_go_offline_already_offline",
+    "test_go_offline_driver_not_found",
+    "test_go_offline_empty_drivers_dict",
+    "test_go_offline_invalid_driver_id_type"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 46,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_go_offline_driver_not_found",
+    "test_go_offline_empty_drivers_dict",
+    "test_go_offline_invalid_driver_id_type"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 46,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_go_offline_driver_not_found",
+    "test_go_offline_empty_drivers_dict",
+    "test_go_offline_invalid_driver_id_type"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 46,
+   "desc": "'Driver not found' -> 'XXDriver not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_go_offline_driver_not_found",
+    "test_go_offline_empty_drivers_dict",
+    "test_go_offline_invalid_driver_id_type"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 47,
+   "desc": "'online' -> 'XXonlineXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_go_offline_success"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 47,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_go_offline_success",
+    "test_go_offline_already_offline"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 48,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_go_offline_success",
+    "test_go_offline_already_offline"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 48,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_go_offline_success",
+    "test_go_offline_already_offline"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 48,
+   "desc": "'Driver is now offline' -> 'XXDriver is now offlineXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_go_offline_success",
+    "test_go_offline_already_offline"
+   ]
+  }
+ ],
+ "mutants_generated": 10
+}

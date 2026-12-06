@@ -1,0 +1,269 @@
+{
+ "key": "fdfc78875ce0d990dd1e336245712c18809faa0e",
+ "module": "claude/04_ecommerce_system/test_04_ecommerce_system__cart__calculate_vat.py",
+ "target": "04_ecommerce_system__cart__calculate_vat",
+ "target_file": "research_projects/04_ecommerce_system/cart.py",
+ "function": "calculate_vat",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_vat_default_rate": "passed",
+  "test_vat_default_rate_other_amount": "passed",
+  "test_vat_custom_rate": "passed",
+  "test_vat_custom_rate_keyword": "passed",
+  "test_vat_zero_subtotal": "passed",
+  "test_vat_zero_rate": "passed",
+  "test_vat_rounded_to_two_decimals": "passed",
+  "test_vat_small_amount_rounds_to_zero": "passed",
+  "test_vat_negative_subtotal_returns_none": "passed",
+  "test_vat_large_negative_subtotal_returns_none": "passed",
+  "test_vat_string_subtotal_raises": "passed",
+  "test_vat_none_subtotal_raises": "passed",
+  "test_vat_string_rate_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 93,
+   "desc": "5 -> 6",
+   "status": "ok",
+   "killed_by": [
+    "test_vat_default_rate",
+    "test_vat_default_rate_other_amount",
+    "test_vat_rounded_to_two_decimals"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 93,
+   "desc": "5 -> 4",
+   "status": "ok",
+   "killed_by": [
+    "test_vat_default_rate",
+    "test_vat_default_rate_other_amount",
+    "test_vat_rounded_to_two_decimals"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 95,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_vat_default_rate",
+    "test_vat_default_rate_other_amount",
+    "test_vat_custom_rate",
+    "test_vat_custom_rate_keyword",
+    "test_vat_zero_subtotal",
+    "test_vat_zero_rate",
+    "test_vat_rounded_to_two_decimals",
+    "test_vat_small_amount_rounds_to_zero",
+    "test_vat_negative_subtotal_returns_none",
+    "test_vat_large_negative_subtotal_returns_none",
+    "test_vat_string_rate_raises"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 95,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_vat_zero_subtotal"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 95,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_vat_default_rate",
+    "test_vat_default_rate_other_amount",
+    "test_vat_custom_rate",
+    "test_vat_custom_rate_keyword",
+    "test_vat_zero_rate",
+    "test_vat_rounded_to_two_decimals",
+    "test_vat_small_amount_rounds_to_zero",
+    "test_vat_negative_subtotal_returns_none",
+    "test_vat_large_negative_subtotal_returns_none",
+    "test_vat_string_rate_raises"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 95,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_vat_default_rate",
+    "test_vat_default_rate_other_amount",
+    "test_vat_custom_rate",
+    "test_vat_custom_rate_keyword",
+    "test_vat_zero_subtotal",
+    "test_vat_zero_rate",
+    "test_vat_rounded_to_two_decimals",
+    "test_vat_small_amount_rounds_to_zero",
+    "test_vat_negative_subtotal_returns_none",
+    "test_vat_large_negative_subtotal_returns_none",
+    "test_vat_string_rate_raises"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 95,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_vat_zero_subtotal",
+    "test_vat_negative_subtotal_returns_none",
+    "test_vat_large_negative_subtotal_returns_none"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 95,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_vat_default_rate",
+    "test_vat_default_rate_other_amount",
+    "test_vat_custom_rate",
+    "test_vat_custom_rate_keyword",
+    "test_vat_zero_rate",
+    "test_vat_rounded_to_two_decimals",
+    "test_vat_small_amount_rounds_to_zero",
+    "test_vat_string_subtotal_raises",
+    "test_vat_none_subtotal_raises",
+    "test_vat_string_rate_raises"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 95,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_vat_zero_subtotal",
+    "test_vat_small_amount_rounds_to_zero"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 95,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_vat_negative_subtotal_returns_none"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "RVR",
+   "line": 97,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_vat_default_rate",
+    "test_vat_default_rate_other_amount",
+    "test_vat_custom_rate",
+    "test_vat_custom_rate_keyword",
+    "test_vat_zero_subtotal",
+    "test_vat_zero_rate",
+    "test_vat_rounded_to_two_decimals",
+    "test_vat_small_amount_rounds_to_zero",
+    "test_vat_string_rate_raises"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "AOR",
+   "line": 97,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_vat_default_rate",
+    "test_vat_default_rate_other_amount",
+    "test_vat_custom_rate",
+    "test_vat_custom_rate_keyword",
+    "test_vat_zero_rate",
+    "test_vat_rounded_to_two_decimals",
+    "test_vat_small_amount_rounds_to_zero"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "AOR",
+   "line": 97,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_vat_default_rate",
+    "test_vat_default_rate_other_amount",
+    "test_vat_custom_rate",
+    "test_vat_custom_rate_keyword",
+    "test_vat_rounded_to_two_decimals",
+    "test_vat_small_amount_rounds_to_zero"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 97,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_vat_default_rate",
+    "test_vat_default_rate_other_amount",
+    "test_vat_custom_rate",
+    "test_vat_custom_rate_keyword",
+    "test_vat_rounded_to_two_decimals"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 97,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_vat_default_rate",
+    "test_vat_default_rate_other_amount",
+    "test_vat_custom_rate",
+    "test_vat_custom_rate_keyword"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 97,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_vat_rounded_to_two_decimals",
+    "test_vat_small_amount_rounds_to_zero"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 97,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_vat_rounded_to_two_decimals"
+   ]
+  }
+ ],
+ "mutants_generated": 17
+}

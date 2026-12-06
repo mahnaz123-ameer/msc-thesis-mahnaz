@@ -1,0 +1,491 @@
+{
+ "key": "86a693b2639e919033566f65f7648025b024e2b3",
+ "module": "claude/04_ecommerce_system/test_04_ecommerce_system__payment__process_card_payment.py",
+ "target": "04_ecommerce_system__payment__process_card_payment",
+ "target_file": "research_projects/04_ecommerce_system/payment.py",
+ "function": "process_card_payment",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_successful_payment": "passed",
+  "test_integer_last4": "passed",
+  "test_integer_last4_with_leading_zero_fails": "passed",
+  "test_string_last4_with_leading_zero_ok": "passed",
+  "test_duplicate_payment_id": "passed",
+  "test_zero_amount": "passed",
+  "test_negative_amount": "passed",
+  "test_too_few_digits": "passed",
+  "test_too_many_digits": "passed",
+  "test_empty_digits": "passed",
+  "test_non_numeric_amount_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 9,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_payment",
+    "test_integer_last4",
+    "test_integer_last4_with_leading_zero_fails",
+    "test_string_last4_with_leading_zero_ok",
+    "test_duplicate_payment_id",
+    "test_zero_amount",
+    "test_negative_amount",
+    "test_too_few_digits",
+    "test_too_many_digits",
+    "test_empty_digits",
+    "test_non_numeric_amount_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 9,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_payment",
+    "test_integer_last4",
+    "test_integer_last4_with_leading_zero_fails",
+    "test_string_last4_with_leading_zero_ok",
+    "test_duplicate_payment_id",
+    "test_zero_amount",
+    "test_negative_amount",
+    "test_too_few_digits",
+    "test_too_many_digits",
+    "test_empty_digits",
+    "test_non_numeric_amount_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 10,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_duplicate_payment_id"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 10,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_duplicate_payment_id"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 10,
+   "desc": "'Payment ID already exists' -> 'XXPayment ID already existsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_duplicate_payment_id"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 11,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_payment",
+    "test_integer_last4",
+    "test_integer_last4_with_leading_zero_fails",
+    "test_string_last4_with_leading_zero_ok",
+    "test_zero_amount",
+    "test_negative_amount",
+    "test_too_few_digits",
+    "test_too_many_digits",
+    "test_empty_digits"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 11,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_amount"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 11,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_payment",
+    "test_integer_last4",
+    "test_integer_last4_with_leading_zero_fails",
+    "test_string_last4_with_leading_zero_ok",
+    "test_zero_amount",
+    "test_negative_amount",
+    "test_too_few_digits",
+    "test_too_many_digits",
+    "test_empty_digits"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 11,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_payment",
+    "test_integer_last4",
+    "test_integer_last4_with_leading_zero_fails",
+    "test_string_last4_with_leading_zero_ok",
+    "test_negative_amount",
+    "test_too_few_digits",
+    "test_too_many_digits",
+    "test_empty_digits"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 11,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_amount",
+    "test_non_numeric_amount_raises"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 11,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_payment",
+    "test_integer_last4",
+    "test_integer_last4_with_leading_zero_fails",
+    "test_string_last4_with_leading_zero_ok",
+    "test_zero_amount",
+    "test_too_few_digits",
+    "test_too_many_digits",
+    "test_empty_digits",
+    "test_non_numeric_amount_raises"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 11,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 11,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_amount",
+    "test_negative_amount"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "RVR",
+   "line": 12,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_amount",
+    "test_negative_amount"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 12,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_amount",
+    "test_negative_amount"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 12,
+   "desc": "'Invalid amount' -> 'XXInvalid amountXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_amount",
+    "test_negative_amount"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "COI",
+   "line": 13,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_payment",
+    "test_integer_last4",
+    "test_integer_last4_with_leading_zero_fails",
+    "test_string_last4_with_leading_zero_ok",
+    "test_too_few_digits",
+    "test_too_many_digits",
+    "test_empty_digits"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 13,
+   "desc": "NotEq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_too_many_digits"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 13,
+   "desc": "NotEq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_payment",
+    "test_integer_last4",
+    "test_string_last4_with_leading_zero_ok",
+    "test_too_many_digits"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 13,
+   "desc": "NotEq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_integer_last4_with_leading_zero_fails",
+    "test_too_few_digits",
+    "test_empty_digits"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 13,
+   "desc": "NotEq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_payment",
+    "test_integer_last4",
+    "test_integer_last4_with_leading_zero_fails",
+    "test_string_last4_with_leading_zero_ok",
+    "test_too_few_digits",
+    "test_empty_digits"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 13,
+   "desc": "NotEq -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_payment",
+    "test_integer_last4",
+    "test_integer_last4_with_leading_zero_fails",
+    "test_string_last4_with_leading_zero_ok",
+    "test_too_few_digits",
+    "test_too_many_digits",
+    "test_empty_digits"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 13,
+   "desc": "4 -> 5",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_payment",
+    "test_integer_last4",
+    "test_string_last4_with_leading_zero_ok",
+    "test_too_many_digits"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 13,
+   "desc": "4 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_payment",
+    "test_integer_last4",
+    "test_integer_last4_with_leading_zero_fails",
+    "test_string_last4_with_leading_zero_ok",
+    "test_too_few_digits"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "RVR",
+   "line": 14,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_integer_last4_with_leading_zero_fails",
+    "test_too_few_digits",
+    "test_too_many_digits",
+    "test_empty_digits"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 14,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_integer_last4_with_leading_zero_fails",
+    "test_too_few_digits",
+    "test_too_many_digits",
+    "test_empty_digits"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 14,
+   "desc": "'Invalid card digits' -> 'XXInvalid card digitsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_integer_last4_with_leading_zero_fails",
+    "test_too_few_digits",
+    "test_too_many_digits",
+    "test_empty_digits"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 16,
+   "desc": "'order_id' -> 'XXorder_idXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_payment"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 16,
+   "desc": "'amount' -> 'XXamountXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_payment"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "CRP",
+   "line": 17,
+   "desc": "'method' -> 'XXmethodXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_payment"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "CRP",
+   "line": 17,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_payment"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "CRP",
+   "line": 18,
+   "desc": "'card_last4' -> 'XXcard_last4XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_payment"
+   ]
+  },
+  {
+   "id": "m032",
+   "op": "CRP",
+   "line": 17,
+   "desc": "'card' -> 'XXcardXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_payment"
+   ]
+  },
+  {
+   "id": "m033",
+   "op": "CRP",
+   "line": 17,
+   "desc": "'completed' -> 'XXcompletedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_payment"
+   ]
+  },
+  {
+   "id": "m034",
+   "op": "RVR",
+   "line": 20,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_payment",
+    "test_integer_last4",
+    "test_string_last4_with_leading_zero_ok"
+   ]
+  },
+  {
+   "id": "m035",
+   "op": "CRP",
+   "line": 20,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_payment",
+    "test_integer_last4",
+    "test_string_last4_with_leading_zero_ok"
+   ]
+  },
+  {
+   "id": "m036",
+   "op": "CRP",
+   "line": 20,
+   "desc": "'Card payment successful' -> 'XXCard payment successfulXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_payment"
+   ]
+  }
+ ],
+ "mutants_generated": 37
+}

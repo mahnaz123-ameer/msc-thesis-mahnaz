@@ -1,0 +1,450 @@
+{
+ "key": "d91ed5daf7257412fd57a99c32cb6e8cc4e06241",
+ "module": "gemini/03_hospital_management/test_03_hospital_management__billing__apply_insurance.py",
+ "target": "03_hospital_management__billing__apply_insurance",
+ "target_file": "research_projects/03_hospital_management/billing.py",
+ "function": "apply_insurance",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_normal_case_no_max_coverage": "passed",
+  "test_normal_case_with_max_coverage_not_reached": "passed",
+  "test_normal_case_with_max_coverage_reached": "passed",
+  "test_zero_total_bill": "passed",
+  "test_zero_insurance_coverage": "passed",
+  "test_full_insurance_coverage": "passed",
+  "test_negative_total_bill": "passed",
+  "test_negative_insurance_coverage": "passed",
+  "test_excessive_insurance_coverage": "passed",
+  "test_rounding_behavior": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 62,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_no_max_coverage",
+    "test_normal_case_with_max_coverage_not_reached",
+    "test_normal_case_with_max_coverage_reached",
+    "test_zero_total_bill",
+    "test_zero_insurance_coverage",
+    "test_full_insurance_coverage",
+    "test_negative_total_bill",
+    "test_negative_insurance_coverage",
+    "test_excessive_insurance_coverage",
+    "test_rounding_behavior"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 62,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_total_bill",
+    "test_negative_insurance_coverage",
+    "test_excessive_insurance_coverage"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 62,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_total_bill"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 62,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_no_max_coverage",
+    "test_normal_case_with_max_coverage_not_reached",
+    "test_normal_case_with_max_coverage_reached",
+    "test_zero_insurance_coverage",
+    "test_full_insurance_coverage",
+    "test_negative_total_bill",
+    "test_rounding_behavior"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 62,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_no_max_coverage",
+    "test_normal_case_with_max_coverage_not_reached",
+    "test_normal_case_with_max_coverage_reached",
+    "test_zero_total_bill",
+    "test_zero_insurance_coverage",
+    "test_full_insurance_coverage",
+    "test_negative_total_bill",
+    "test_rounding_behavior"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 62,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_total_bill",
+    "test_negative_total_bill"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 62,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_no_max_coverage",
+    "test_normal_case_with_max_coverage_not_reached",
+    "test_normal_case_with_max_coverage_reached",
+    "test_zero_insurance_coverage",
+    "test_full_insurance_coverage",
+    "test_rounding_behavior"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 62,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_total_bill"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 62,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 62,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_insurance_coverage"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 62,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_no_max_coverage",
+    "test_normal_case_with_max_coverage_not_reached",
+    "test_normal_case_with_max_coverage_reached",
+    "test_zero_total_bill",
+    "test_full_insurance_coverage",
+    "test_negative_insurance_coverage",
+    "test_rounding_behavior"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 62,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_no_max_coverage",
+    "test_normal_case_with_max_coverage_not_reached",
+    "test_normal_case_with_max_coverage_reached",
+    "test_zero_total_bill",
+    "test_zero_insurance_coverage",
+    "test_full_insurance_coverage",
+    "test_negative_insurance_coverage",
+    "test_rounding_behavior"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 62,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_insurance_coverage",
+    "test_negative_insurance_coverage"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 62,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_no_max_coverage",
+    "test_normal_case_with_max_coverage_not_reached",
+    "test_normal_case_with_max_coverage_reached",
+    "test_zero_total_bill",
+    "test_full_insurance_coverage",
+    "test_rounding_behavior"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 62,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_insurance_coverage"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 62,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "ROR",
+   "line": 62,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_no_max_coverage",
+    "test_normal_case_with_max_coverage_not_reached",
+    "test_normal_case_with_max_coverage_reached",
+    "test_zero_total_bill",
+    "test_zero_insurance_coverage",
+    "test_excessive_insurance_coverage",
+    "test_rounding_behavior"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 62,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_no_max_coverage",
+    "test_normal_case_with_max_coverage_not_reached",
+    "test_normal_case_with_max_coverage_reached",
+    "test_zero_total_bill",
+    "test_zero_insurance_coverage",
+    "test_full_insurance_coverage",
+    "test_excessive_insurance_coverage",
+    "test_rounding_behavior"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 62,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_full_insurance_coverage"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 62,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_full_insurance_coverage",
+    "test_excessive_insurance_coverage"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 62,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_no_max_coverage",
+    "test_normal_case_with_max_coverage_not_reached",
+    "test_normal_case_with_max_coverage_reached",
+    "test_zero_total_bill",
+    "test_zero_insurance_coverage",
+    "test_rounding_behavior"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 62,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_excessive_insurance_coverage"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 62,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_full_insurance_coverage"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "AOR",
+   "line": 64,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_no_max_coverage",
+    "test_normal_case_with_max_coverage_not_reached",
+    "test_zero_insurance_coverage",
+    "test_rounding_behavior"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "AOR",
+   "line": 64,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_no_max_coverage",
+    "test_normal_case_with_max_coverage_not_reached",
+    "test_full_insurance_coverage",
+    "test_rounding_behavior"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 64,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_no_max_coverage",
+    "test_normal_case_with_max_coverage_not_reached",
+    "test_full_insurance_coverage",
+    "test_rounding_behavior"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 64,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_no_max_coverage",
+    "test_normal_case_with_max_coverage_not_reached",
+    "test_full_insurance_coverage",
+    "test_rounding_behavior"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "COI",
+   "line": 65,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_no_max_coverage",
+    "test_normal_case_with_max_coverage_reached",
+    "test_zero_total_bill",
+    "test_zero_insurance_coverage",
+    "test_full_insurance_coverage",
+    "test_rounding_behavior"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "ROR",
+   "line": 65,
+   "desc": "IsNot -> Is",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_no_max_coverage",
+    "test_normal_case_with_max_coverage_reached",
+    "test_zero_total_bill",
+    "test_zero_insurance_coverage",
+    "test_full_insurance_coverage",
+    "test_rounding_behavior"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "RVR",
+   "line": 67,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_no_max_coverage",
+    "test_normal_case_with_max_coverage_not_reached",
+    "test_normal_case_with_max_coverage_reached",
+    "test_zero_total_bill",
+    "test_zero_insurance_coverage",
+    "test_full_insurance_coverage",
+    "test_rounding_behavior"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "AOR",
+   "line": 67,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_no_max_coverage",
+    "test_normal_case_with_max_coverage_not_reached",
+    "test_normal_case_with_max_coverage_reached",
+    "test_full_insurance_coverage",
+    "test_rounding_behavior"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "CRP",
+   "line": 67,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_rounding_behavior"
+   ]
+  },
+  {
+   "id": "m032",
+   "op": "CRP",
+   "line": 67,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_rounding_behavior"
+   ]
+  }
+ ],
+ "mutants_generated": 33
+}

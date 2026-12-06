@@ -1,0 +1,97 @@
+{
+ "key": "45743625c29db8bbe7fbc2dd3b206f833ea5c9b7",
+ "module": "gemini/04_ecommerce_system/test_04_ecommerce_system__inventory__is_in_stock.py",
+ "target": "04_ecommerce_system__inventory__is_in_stock",
+ "target_file": "research_projects/04_ecommerce_system/inventory.py",
+ "function": "is_in_stock",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_in_stock_sufficient_quantity": "failed",
+  "test_in_stock_exact_quantity": "failed",
+  "test_in_stock_default_quantity": "failed",
+  "test_out_of_stock_insufficient_quantity": "failed",
+  "test_out_of_stock_zero_stock": "failed",
+  "test_out_of_stock_missing_product": "passed",
+  "test_in_stock_zero_quantity_needed": "failed",
+  "test_invalid_inventory_type": "passed",
+  "test_invalid_quantity_types": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 51,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 51,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 53,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_out_of_stock_missing_product",
+    "test_invalid_inventory_type",
+    "test_invalid_quantity_types"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 53,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_out_of_stock_missing_product"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 53,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_out_of_stock_missing_product"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 53,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 53,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 53,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_out_of_stock_missing_product"
+   ]
+  }
+ ],
+ "mutants_generated": 8
+}

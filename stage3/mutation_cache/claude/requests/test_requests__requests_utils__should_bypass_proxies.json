@@ -1,0 +1,803 @@
+{
+ "key": "7f5d728dbb3f445eed66e8e456d755dcb79c112b",
+ "module": "claude/requests/test_requests__requests_utils__should_bypass_proxies.py",
+ "target": "requests__requests.utils__should_bypass_proxies",
+ "target_file": "research_projects/requests/src/requests/utils.py",
+ "function": "should_bypass_proxies",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_no_proxy_not_defined_returns_false": "passed",
+  "test_empty_no_proxy_returns_false": "passed",
+  "test_url_without_hostname_is_bypassed[0]": "passed",
+  "test_url_without_hostname_is_bypassed[1]": "passed",
+  "test_url_without_hostname_is_bypassed[2]": "passed",
+  "test_url_without_hostname_is_bypassed[3]": "passed",
+  "test_exact_hostname_match": "passed",
+  "test_uppercase_url_hostname_matches": "passed",
+  "test_subdomain_match": "passed",
+  "test_leading_dot_matches_subdomain": "passed",
+  "test_leading_dot_matches_bare_domain": "passed",
+  "test_partial_domain_does_not_match": "passed",
+  "test_comma_separated_list_with_spaces_and_empty_items": "passed",
+  "test_matching_port": "passed",
+  "test_subdomain_with_matching_port": "passed",
+  "test_different_port_does_not_match": "passed",
+  "test_host_without_port_matches_any_port": "passed",
+  "test_credentials_are_not_part_of_hostname": "passed",
+  "test_exact_ipv4_match": "passed",
+  "test_ipv4_inside_cidr": "passed",
+  "test_ipv4_outside_cidr": "passed",
+  "test_invalid_cidr_does_not_match": "passed",
+  "test_lowercase_environment_variable_is_used": "passed",
+  "test_uppercase_environment_variable_is_used": "passed",
+  "test_lowercase_environment_variable_has_priority": "passed",
+  "test_argument_overrides_environment": "passed",
+  "test_environment_is_restored_after_call": "passed",
+  "test_system_proxy_bypass_returns_true": "passed",
+  "test_system_lookup_errors_return_false[0]": "passed",
+  "test_system_lookup_errors_return_false[1]": "passed",
+  "test_non_numeric_port_raises_value_error": "passed",
+  "test_malformed_ipv6_url_raises_value_error": "passed",
+  "test_integer_url_raises_error": "passed",
+  "test_integer_no_proxy_raises_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 820,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_lowercase_environment_variable_is_used",
+    "test_uppercase_environment_variable_is_used"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 820,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_lowercase_environment_variable_is_used",
+    "test_uppercase_environment_variable_is_used",
+    "test_lowercase_environment_variable_has_priority"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 825,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_exact_hostname_match",
+    "test_uppercase_url_hostname_matches",
+    "test_subdomain_match",
+    "test_leading_dot_matches_subdomain",
+    "test_leading_dot_matches_bare_domain",
+    "test_comma_separated_list_with_spaces_and_empty_items",
+    "test_matching_port",
+    "test_subdomain_with_matching_port",
+    "test_host_without_port_matches_any_port",
+    "test_credentials_are_not_part_of_hostname",
+    "test_exact_ipv4_match",
+    "test_ipv4_inside_cidr",
+    "test_lowercase_environment_variable_is_used",
+    "test_uppercase_environment_variable_is_used",
+    "test_argument_overrides_environment",
+    "test_non_numeric_port_raises_value_error"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 825,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": [
+    "test_exact_hostname_match",
+    "test_uppercase_url_hostname_matches",
+    "test_subdomain_match",
+    "test_leading_dot_matches_subdomain",
+    "test_leading_dot_matches_bare_domain",
+    "test_comma_separated_list_with_spaces_and_empty_items",
+    "test_matching_port",
+    "test_subdomain_with_matching_port",
+    "test_host_without_port_matches_any_port",
+    "test_credentials_are_not_part_of_hostname",
+    "test_exact_ipv4_match",
+    "test_ipv4_inside_cidr",
+    "test_lowercase_environment_variable_is_used",
+    "test_uppercase_environment_variable_is_used",
+    "test_argument_overrides_environment",
+    "test_non_numeric_port_raises_value_error"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 826,
+   "desc": "'no_proxy' -> 'XXno_proxyXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_lowercase_environment_variable_is_used",
+    "test_uppercase_environment_variable_is_used"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 830,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_no_proxy_not_defined_returns_false",
+    "test_empty_no_proxy_returns_false",
+    "test_url_without_hostname_is_bypassed[0]",
+    "test_url_without_hostname_is_bypassed[1]",
+    "test_url_without_hostname_is_bypassed[2]",
+    "test_url_without_hostname_is_bypassed[3]",
+    "test_partial_domain_does_not_match",
+    "test_different_port_does_not_match",
+    "test_ipv4_outside_cidr",
+    "test_invalid_cidr_does_not_match",
+    "test_lowercase_environment_variable_has_priority",
+    "test_argument_overrides_environment",
+    "test_system_lookup_errors_return_false[0]",
+    "test_system_lookup_errors_return_false[1]",
+    "test_non_numeric_port_raises_value_error",
+    "test_integer_no_proxy_raises_error"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 830,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": [
+    "test_no_proxy_not_defined_returns_false",
+    "test_empty_no_proxy_returns_false",
+    "test_url_without_hostname_is_bypassed[0]",
+    "test_url_without_hostname_is_bypassed[1]",
+    "test_url_without_hostname_is_bypassed[2]",
+    "test_url_without_hostname_is_bypassed[3]",
+    "test_partial_domain_does_not_match",
+    "test_different_port_does_not_match",
+    "test_ipv4_outside_cidr",
+    "test_invalid_cidr_does_not_match",
+    "test_lowercase_environment_variable_has_priority",
+    "test_argument_overrides_environment",
+    "test_system_lookup_errors_return_false[0]",
+    "test_system_lookup_errors_return_false[1]",
+    "test_non_numeric_port_raises_value_error",
+    "test_integer_no_proxy_raises_error"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 832,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_url_without_hostname_is_bypassed[0]",
+    "test_url_without_hostname_is_bypassed[1]",
+    "test_url_without_hostname_is_bypassed[2]",
+    "test_url_without_hostname_is_bypassed[3]"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 832,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_url_without_hostname_is_bypassed[0]",
+    "test_url_without_hostname_is_bypassed[1]",
+    "test_url_without_hostname_is_bypassed[2]",
+    "test_url_without_hostname_is_bypassed[3]"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "COI",
+   "line": 834,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_no_proxy_not_defined_returns_false",
+    "test_exact_hostname_match",
+    "test_uppercase_url_hostname_matches",
+    "test_subdomain_match",
+    "test_leading_dot_matches_subdomain",
+    "test_leading_dot_matches_bare_domain",
+    "test_comma_separated_list_with_spaces_and_empty_items",
+    "test_matching_port",
+    "test_subdomain_with_matching_port",
+    "test_host_without_port_matches_any_port",
+    "test_credentials_are_not_part_of_hostname",
+    "test_exact_ipv4_match",
+    "test_ipv4_inside_cidr",
+    "test_lowercase_environment_variable_is_used",
+    "test_uppercase_environment_variable_is_used",
+    "test_system_proxy_bypass_returns_true",
+    "test_system_lookup_errors_return_false[0]",
+    "test_system_lookup_errors_return_false[1]",
+    "test_non_numeric_port_raises_value_error"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 837,
+   "desc": "' ' -> 'XX XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_comma_separated_list_with_spaces_and_empty_items"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 837,
+   "desc": "'' -> 'XXXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_comma_separated_list_with_spaces_and_empty_items"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 837,
+   "desc": "',' -> 'XX,XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_comma_separated_list_with_spaces_and_empty_items"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "COI",
+   "line": 839,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_subdomain_match",
+    "test_leading_dot_matches_subdomain",
+    "test_leading_dot_matches_bare_domain",
+    "test_matching_port",
+    "test_subdomain_with_matching_port",
+    "test_ipv4_inside_cidr",
+    "test_non_numeric_port_raises_value_error"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "COI",
+   "line": 841,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_exact_ipv4_match",
+    "test_ipv4_inside_cidr",
+    "test_invalid_cidr_does_not_match"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "COI",
+   "line": 842,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_ipv4_inside_cidr",
+    "test_ipv4_outside_cidr"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "RVR",
+   "line": 843,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_ipv4_inside_cidr"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 843,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_ipv4_inside_cidr"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "COI",
+   "line": 844,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_exact_ipv4_match",
+    "test_invalid_cidr_does_not_match"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 844,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_exact_ipv4_match"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 844,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 844,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_exact_ipv4_match",
+    "test_invalid_cidr_does_not_match"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "ROR",
+   "line": 844,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_cidr_does_not_match"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "ROR",
+   "line": 844,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_exact_ipv4_match",
+    "test_invalid_cidr_does_not_match"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "RVR",
+   "line": 847,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_exact_ipv4_match"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 847,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_exact_ipv4_match"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "COI",
+   "line": 850,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_matching_port",
+    "test_subdomain_with_matching_port"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "ASR",
+   "line": 851,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_matching_port",
+    "test_subdomain_with_matching_port",
+    "test_different_port_does_not_match",
+    "test_host_without_port_matches_any_port"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 854,
+   "desc": "'.' -> 'XX.XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m029",
+   "op": "COI",
+   "line": 855,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_exact_hostname_match",
+    "test_uppercase_url_hostname_matches",
+    "test_leading_dot_matches_bare_domain",
+    "test_partial_domain_does_not_match",
+    "test_matching_port",
+    "test_different_port_does_not_match",
+    "test_host_without_port_matches_any_port",
+    "test_credentials_are_not_part_of_hostname",
+    "test_lowercase_environment_variable_is_used",
+    "test_uppercase_environment_variable_is_used",
+    "test_lowercase_environment_variable_has_priority",
+    "test_argument_overrides_environment"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "LCR",
+   "line": 855,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_matching_port",
+    "test_host_without_port_matches_any_port"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "ROR",
+   "line": 855,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_different_port_does_not_match",
+    "test_host_without_port_matches_any_port",
+    "test_lowercase_environment_variable_has_priority",
+    "test_argument_overrides_environment"
+   ]
+  },
+  {
+   "id": "m032",
+   "op": "ROR",
+   "line": 855,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_different_port_does_not_match",
+    "test_lowercase_environment_variable_has_priority",
+    "test_argument_overrides_environment"
+   ]
+  },
+  {
+   "id": "m033",
+   "op": "ROR",
+   "line": 855,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_partial_domain_does_not_match",
+    "test_host_without_port_matches_any_port"
+   ]
+  },
+  {
+   "id": "m034",
+   "op": "ROR",
+   "line": 855,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_partial_domain_does_not_match"
+   ]
+  },
+  {
+   "id": "m035",
+   "op": "ROR",
+   "line": 855,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_partial_domain_does_not_match",
+    "test_different_port_does_not_match",
+    "test_host_without_port_matches_any_port",
+    "test_lowercase_environment_variable_has_priority",
+    "test_argument_overrides_environment"
+   ]
+  },
+  {
+   "id": "m036",
+   "op": "ROR",
+   "line": 855,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_matching_port",
+    "test_lowercase_environment_variable_has_priority",
+    "test_argument_overrides_environment"
+   ]
+  },
+  {
+   "id": "m037",
+   "op": "ROR",
+   "line": 855,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_lowercase_environment_variable_has_priority",
+    "test_argument_overrides_environment"
+   ]
+  },
+  {
+   "id": "m038",
+   "op": "ROR",
+   "line": 855,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_partial_domain_does_not_match",
+    "test_matching_port",
+    "test_different_port_does_not_match"
+   ]
+  },
+  {
+   "id": "m039",
+   "op": "ROR",
+   "line": 855,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_partial_domain_does_not_match",
+    "test_different_port_does_not_match"
+   ]
+  },
+  {
+   "id": "m040",
+   "op": "ROR",
+   "line": 855,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_partial_domain_does_not_match",
+    "test_matching_port",
+    "test_different_port_does_not_match",
+    "test_lowercase_environment_variable_has_priority",
+    "test_argument_overrides_environment"
+   ]
+  },
+  {
+   "id": "m041",
+   "op": "RVR",
+   "line": 856,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_exact_hostname_match",
+    "test_uppercase_url_hostname_matches",
+    "test_leading_dot_matches_bare_domain",
+    "test_comma_separated_list_with_spaces_and_empty_items",
+    "test_matching_port",
+    "test_host_without_port_matches_any_port",
+    "test_credentials_are_not_part_of_hostname",
+    "test_lowercase_environment_variable_is_used",
+    "test_uppercase_environment_variable_is_used"
+   ]
+  },
+  {
+   "id": "m042",
+   "op": "CRP",
+   "line": 856,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_exact_hostname_match",
+    "test_uppercase_url_hostname_matches",
+    "test_leading_dot_matches_bare_domain",
+    "test_comma_separated_list_with_spaces_and_empty_items",
+    "test_matching_port",
+    "test_host_without_port_matches_any_port",
+    "test_credentials_are_not_part_of_hostname",
+    "test_lowercase_environment_variable_is_used",
+    "test_uppercase_environment_variable_is_used"
+   ]
+  },
+  {
+   "id": "m043",
+   "op": "AOR",
+   "line": 857,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_subdomain_match",
+    "test_leading_dot_matches_subdomain",
+    "test_partial_domain_does_not_match",
+    "test_comma_separated_list_with_spaces_and_empty_items",
+    "test_subdomain_with_matching_port",
+    "test_different_port_does_not_match",
+    "test_lowercase_environment_variable_has_priority",
+    "test_argument_overrides_environment",
+    "test_environment_is_restored_after_call"
+   ]
+  },
+  {
+   "id": "m044",
+   "op": "CRP",
+   "line": 857,
+   "desc": "'.' -> 'XX.XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_subdomain_match",
+    "test_leading_dot_matches_subdomain",
+    "test_subdomain_with_matching_port"
+   ]
+  },
+  {
+   "id": "m045",
+   "op": "COI",
+   "line": 858,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_subdomain_match",
+    "test_leading_dot_matches_subdomain",
+    "test_partial_domain_does_not_match",
+    "test_subdomain_with_matching_port",
+    "test_different_port_does_not_match",
+    "test_lowercase_environment_variable_has_priority",
+    "test_argument_overrides_environment"
+   ]
+  },
+  {
+   "id": "m046",
+   "op": "LCR",
+   "line": 858,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_subdomain_with_matching_port"
+   ]
+  },
+  {
+   "id": "m047",
+   "op": "RVR",
+   "line": 859,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_subdomain_match",
+    "test_leading_dot_matches_subdomain",
+    "test_subdomain_with_matching_port"
+   ]
+  },
+  {
+   "id": "m048",
+   "op": "CRP",
+   "line": 859,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_subdomain_match",
+    "test_leading_dot_matches_subdomain",
+    "test_subdomain_with_matching_port"
+   ]
+  },
+  {
+   "id": "m049",
+   "op": "CRP",
+   "line": 861,
+   "desc": "'no_proxy' -> 'XXno_proxyXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m050",
+   "op": "CRP",
+   "line": 865,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_system_lookup_errors_return_false[0]",
+    "test_system_lookup_errors_return_false[1]"
+   ]
+  },
+  {
+   "id": "m051",
+   "op": "COI",
+   "line": 867,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_no_proxy_not_defined_returns_false",
+    "test_empty_no_proxy_returns_false",
+    "test_partial_domain_does_not_match",
+    "test_different_port_does_not_match",
+    "test_ipv4_outside_cidr",
+    "test_invalid_cidr_does_not_match",
+    "test_lowercase_environment_variable_has_priority",
+    "test_argument_overrides_environment",
+    "test_system_proxy_bypass_returns_true",
+    "test_system_lookup_errors_return_false[0]",
+    "test_system_lookup_errors_return_false[1]"
+   ]
+  },
+  {
+   "id": "m052",
+   "op": "RVR",
+   "line": 868,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_system_proxy_bypass_returns_true"
+   ]
+  },
+  {
+   "id": "m053",
+   "op": "CRP",
+   "line": 868,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_system_proxy_bypass_returns_true"
+   ]
+  },
+  {
+   "id": "m054",
+   "op": "RVR",
+   "line": 870,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_no_proxy_not_defined_returns_false",
+    "test_empty_no_proxy_returns_false",
+    "test_partial_domain_does_not_match",
+    "test_different_port_does_not_match",
+    "test_ipv4_outside_cidr",
+    "test_invalid_cidr_does_not_match",
+    "test_lowercase_environment_variable_has_priority",
+    "test_argument_overrides_environment",
+    "test_system_lookup_errors_return_false[0]",
+    "test_system_lookup_errors_return_false[1]"
+   ]
+  },
+  {
+   "id": "m055",
+   "op": "CRP",
+   "line": 870,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_no_proxy_not_defined_returns_false",
+    "test_empty_no_proxy_returns_false",
+    "test_partial_domain_does_not_match",
+    "test_different_port_does_not_match",
+    "test_ipv4_outside_cidr",
+    "test_invalid_cidr_does_not_match",
+    "test_lowercase_environment_variable_has_priority",
+    "test_argument_overrides_environment",
+    "test_system_lookup_errors_return_false[0]",
+    "test_system_lookup_errors_return_false[1]"
+   ]
+  }
+ ],
+ "mutants_generated": 56
+}

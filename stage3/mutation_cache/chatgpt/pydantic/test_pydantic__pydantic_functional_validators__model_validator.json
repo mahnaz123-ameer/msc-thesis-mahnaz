@@ -1,0 +1,169 @@
+{
+ "key": "438efdb30a39b06de86f85b1e3a09f26d5a0e207",
+ "module": "chatgpt/pydantic/test_pydantic__pydantic_functional_validators__model_validator.py",
+ "target": "pydantic__pydantic.functional_validators__model_validator",
+ "target_file": "research_projects/pydantic/pydantic/functional_validators.py",
+ "function": "model_validator",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_after_validator_accepts_equal_values": "passed",
+  "test_after_validator_accepts_ascending_values": "passed",
+  "test_after_validator_rejects_descending_values": "passed",
+  "test_after_validator_runs_after_coercion": "passed",
+  "test_after_validator_rejects_invalid_field": "passed",
+  "test_validator_accepts_zero": "passed",
+  "test_validator_accepts_negative_order": "passed",
+  "test_validator_rejects_negative_reverse_order": "passed",
+  "test_validator_accepts_large_values": "passed",
+  "test_validator_returns_model_instance": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 726,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 726,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 726,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 726,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 726,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 726,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 726,
+   "desc": "'after' -> 'XXafterXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "COI",
+   "line": 727,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_after_validator_accepts_equal_values",
+    "test_after_validator_accepts_ascending_values",
+    "test_after_validator_rejects_descending_values",
+    "test_after_validator_runs_after_coercion",
+    "test_after_validator_rejects_invalid_field",
+    "test_validator_accepts_zero",
+    "test_validator_accepts_negative_order",
+    "test_validator_rejects_negative_reverse_order",
+    "test_validator_accepts_large_values",
+    "test_validator_returns_model_instance"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "LCR",
+   "line": 727,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 728,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 731,
+   "desc": "\"`@model_validator` with mode='after' must be applied on an instance method, not",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 732,
+   "desc": "'model-after-validator-classmethod' -> 'XXmodel-after-validator-classmethodXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "RVR",
+   "line": 739,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_after_validator_accepts_equal_values",
+    "test_after_validator_accepts_ascending_values",
+    "test_after_validator_rejects_descending_values",
+    "test_after_validator_runs_after_coercion",
+    "test_after_validator_rejects_invalid_field",
+    "test_validator_accepts_zero",
+    "test_validator_accepts_negative_order",
+    "test_validator_rejects_negative_reverse_order",
+    "test_validator_accepts_large_values",
+    "test_validator_returns_model_instance"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "RVR",
+   "line": 741,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_after_validator_accepts_equal_values",
+    "test_after_validator_accepts_ascending_values",
+    "test_after_validator_rejects_descending_values",
+    "test_after_validator_runs_after_coercion",
+    "test_after_validator_rejects_invalid_field",
+    "test_validator_accepts_zero",
+    "test_validator_accepts_negative_order",
+    "test_validator_rejects_negative_reverse_order",
+    "test_validator_accepts_large_values",
+    "test_validator_returns_model_instance"
+   ]
+  }
+ ],
+ "mutants_generated": 14
+}

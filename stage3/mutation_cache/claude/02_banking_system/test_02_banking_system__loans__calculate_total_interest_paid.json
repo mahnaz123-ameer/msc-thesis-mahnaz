@@ -1,0 +1,115 @@
+{
+ "key": "2536d1a9233333f17fb8ca02fc2ac23291a07eb7",
+ "module": "claude/02_banking_system/test_02_banking_system__loans__calculate_total_interest_paid.py",
+ "target": "02_banking_system__loans__calculate_total_interest_paid",
+ "target_file": "research_projects/02_banking_system/loans.py",
+ "function": "calculate_total_interest_paid",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_typical_interest_paid": "passed",
+  "test_zero_interest_when_total_equals_principal": "passed",
+  "test_negative_when_total_less_than_principal": "passed",
+  "test_float_values_rounded": "passed",
+  "test_single_month": "passed",
+  "test_uses_total_repayment_helper": "passed",
+  "test_passes_args_to_helper": "passed",
+  "test_returns_none_when_helper_returns_none": "passed",
+  "test_zero_tenure_returns_none": "passed",
+  "test_negative_emi_returns_none": "passed",
+  "test_none_principal_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 76,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_typical_interest_paid",
+    "test_zero_interest_when_total_equals_principal",
+    "test_negative_when_total_less_than_principal",
+    "test_float_values_rounded",
+    "test_single_month",
+    "test_uses_total_repayment_helper",
+    "test_returns_none_when_helper_returns_none",
+    "test_zero_tenure_returns_none",
+    "test_negative_emi_returns_none",
+    "test_none_principal_raises_type_error"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 76,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": [
+    "test_typical_interest_paid",
+    "test_zero_interest_when_total_equals_principal",
+    "test_negative_when_total_less_than_principal",
+    "test_float_values_rounded",
+    "test_single_month",
+    "test_uses_total_repayment_helper",
+    "test_returns_none_when_helper_returns_none",
+    "test_zero_tenure_returns_none",
+    "test_negative_emi_returns_none",
+    "test_none_principal_raises_type_error"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 78,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_typical_interest_paid",
+    "test_zero_interest_when_total_equals_principal",
+    "test_negative_when_total_less_than_principal",
+    "test_float_values_rounded",
+    "test_single_month",
+    "test_uses_total_repayment_helper",
+    "test_none_principal_raises_type_error"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "AOR",
+   "line": 78,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_typical_interest_paid",
+    "test_zero_interest_when_total_equals_principal",
+    "test_negative_when_total_less_than_principal",
+    "test_float_values_rounded",
+    "test_single_month",
+    "test_uses_total_repayment_helper"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 78,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_uses_total_repayment_helper"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 78,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_float_values_rounded",
+    "test_uses_total_repayment_helper"
+   ]
+  }
+ ],
+ "mutants_generated": 6
+}

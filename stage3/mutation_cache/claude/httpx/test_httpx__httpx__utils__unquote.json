@@ -1,0 +1,396 @@
+{
+ "key": "f197235b0eda9bc6f61c786e1063567d2a7b9af6",
+ "module": "claude/httpx/test_httpx__httpx__utils__unquote.py",
+ "target": "httpx__httpx._utils__unquote",
+ "target_file": "research_projects/httpx/httpx/_utils.py",
+ "function": "unquote",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_unquote_double_quoted_string": "passed",
+  "test_unquote_unquoted_string_unchanged": "passed",
+  "test_unquote_quoted_with_spaces": "passed",
+  "test_unquote_empty_quotes": "passed",
+  "test_unquote_single_double_quote_char": "passed",
+  "test_unquote_only_removes_one_layer": "passed",
+  "test_unquote_inner_quotes_preserved": "passed",
+  "test_unquote_leading_quote_only_unchanged": "passed",
+  "test_unquote_trailing_quote_only_unchanged": "passed",
+  "test_unquote_single_quotes_unchanged": "passed",
+  "test_unquote_mixed_quotes_unchanged": "passed",
+  "test_unquote_whitespace_outside_quotes_unchanged": "passed",
+  "test_unquote_single_character": "passed",
+  "test_unquote_typical_header_param": "passed",
+  "test_unquote_unicode": "passed",
+  "test_unquote_returns_same_object_when_not_quoted": "passed",
+  "test_unquote_empty_string_raises_index_error": "passed",
+  "test_unquote_none_raises_type_error": "passed",
+  "test_unquote_int_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 92,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_unquote_double_quoted_string",
+    "test_unquote_unquoted_string_unchanged",
+    "test_unquote_quoted_with_spaces",
+    "test_unquote_empty_quotes",
+    "test_unquote_single_double_quote_char",
+    "test_unquote_only_removes_one_layer",
+    "test_unquote_inner_quotes_preserved",
+    "test_unquote_leading_quote_only_unchanged",
+    "test_unquote_trailing_quote_only_unchanged",
+    "test_unquote_single_quotes_unchanged",
+    "test_unquote_mixed_quotes_unchanged",
+    "test_unquote_whitespace_outside_quotes_unchanged",
+    "test_unquote_single_character",
+    "test_unquote_typical_header_param",
+    "test_unquote_unicode",
+    "test_unquote_returns_same_object_when_not_quoted",
+    "test_unquote_empty_string_raises_index_error",
+    "test_unquote_none_raises_type_error",
+    "test_unquote_int_raises_type_error"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "COI",
+   "line": 92,
+   "desc": "negate IfExp condition",
+   "status": "ok",
+   "killed_by": [
+    "test_unquote_double_quoted_string",
+    "test_unquote_unquoted_string_unchanged",
+    "test_unquote_quoted_with_spaces",
+    "test_unquote_empty_quotes",
+    "test_unquote_single_double_quote_char",
+    "test_unquote_only_removes_one_layer",
+    "test_unquote_inner_quotes_preserved",
+    "test_unquote_leading_quote_only_unchanged",
+    "test_unquote_trailing_quote_only_unchanged",
+    "test_unquote_single_quotes_unchanged",
+    "test_unquote_mixed_quotes_unchanged",
+    "test_unquote_whitespace_outside_quotes_unchanged",
+    "test_unquote_single_character",
+    "test_unquote_typical_header_param",
+    "test_unquote_unicode",
+    "test_unquote_returns_same_object_when_not_quoted"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 92,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_unquote_double_quoted_string",
+    "test_unquote_quoted_with_spaces",
+    "test_unquote_empty_quotes",
+    "test_unquote_single_double_quote_char",
+    "test_unquote_only_removes_one_layer",
+    "test_unquote_inner_quotes_preserved",
+    "test_unquote_typical_header_param",
+    "test_unquote_unicode"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 92,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 92,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_unquote_double_quoted_string",
+    "test_unquote_quoted_with_spaces",
+    "test_unquote_empty_quotes",
+    "test_unquote_single_double_quote_char",
+    "test_unquote_only_removes_one_layer",
+    "test_unquote_inner_quotes_preserved",
+    "test_unquote_trailing_quote_only_unchanged",
+    "test_unquote_typical_header_param",
+    "test_unquote_unicode"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 92,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_unquote_trailing_quote_only_unchanged"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 92,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_unquote_double_quoted_string",
+    "test_unquote_quoted_with_spaces",
+    "test_unquote_empty_quotes",
+    "test_unquote_single_double_quote_char",
+    "test_unquote_only_removes_one_layer",
+    "test_unquote_inner_quotes_preserved",
+    "test_unquote_trailing_quote_only_unchanged",
+    "test_unquote_typical_header_param",
+    "test_unquote_unicode"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 92,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_unquote_double_quoted_string",
+    "test_unquote_quoted_with_spaces",
+    "test_unquote_empty_quotes",
+    "test_unquote_single_double_quote_char",
+    "test_unquote_only_removes_one_layer",
+    "test_unquote_inner_quotes_preserved",
+    "test_unquote_whitespace_outside_quotes_unchanged",
+    "test_unquote_typical_header_param",
+    "test_unquote_unicode"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 92,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_unquote_whitespace_outside_quotes_unchanged"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 92,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_unquote_double_quoted_string",
+    "test_unquote_quoted_with_spaces",
+    "test_unquote_empty_quotes",
+    "test_unquote_single_double_quote_char",
+    "test_unquote_only_removes_one_layer",
+    "test_unquote_inner_quotes_preserved",
+    "test_unquote_single_quotes_unchanged",
+    "test_unquote_single_character",
+    "test_unquote_typical_header_param",
+    "test_unquote_unicode"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 92,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_unquote_single_quotes_unchanged",
+    "test_unquote_single_character"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 92,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_unquote_double_quoted_string",
+    "test_unquote_quoted_with_spaces",
+    "test_unquote_empty_quotes",
+    "test_unquote_single_double_quote_char",
+    "test_unquote_only_removes_one_layer",
+    "test_unquote_inner_quotes_preserved",
+    "test_unquote_single_quotes_unchanged",
+    "test_unquote_whitespace_outside_quotes_unchanged",
+    "test_unquote_single_character",
+    "test_unquote_typical_header_param",
+    "test_unquote_unicode"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 92,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_unquote_double_quoted_string",
+    "test_unquote_quoted_with_spaces",
+    "test_unquote_single_double_quote_char",
+    "test_unquote_inner_quotes_preserved",
+    "test_unquote_single_character",
+    "test_unquote_typical_header_param",
+    "test_unquote_unicode"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 92,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_unquote_trailing_quote_only_unchanged"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "UOD",
+   "line": 92,
+   "desc": "remove USub",
+   "status": "ok",
+   "killed_by": [
+    "test_unquote_double_quoted_string",
+    "test_unquote_quoted_with_spaces",
+    "test_unquote_single_double_quote_char",
+    "test_unquote_inner_quotes_preserved",
+    "test_unquote_single_character",
+    "test_unquote_typical_header_param",
+    "test_unquote_unicode"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 92,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_unquote_double_quoted_string",
+    "test_unquote_quoted_with_spaces",
+    "test_unquote_single_double_quote_char",
+    "test_unquote_single_character",
+    "test_unquote_typical_header_param",
+    "test_unquote_unicode"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 92,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_unquote_leading_quote_only_unchanged",
+    "test_unquote_mixed_quotes_unchanged"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 92,
+   "desc": "'\"' -> 'XX\"XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_unquote_double_quoted_string",
+    "test_unquote_quoted_with_spaces",
+    "test_unquote_empty_quotes",
+    "test_unquote_single_double_quote_char",
+    "test_unquote_only_removes_one_layer",
+    "test_unquote_inner_quotes_preserved",
+    "test_unquote_typical_header_param",
+    "test_unquote_unicode"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 92,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_unquote_double_quoted_string",
+    "test_unquote_quoted_with_spaces",
+    "test_unquote_only_removes_one_layer",
+    "test_unquote_inner_quotes_preserved",
+    "test_unquote_typical_header_param",
+    "test_unquote_unicode"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 92,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_unquote_double_quoted_string",
+    "test_unquote_quoted_with_spaces",
+    "test_unquote_empty_quotes",
+    "test_unquote_only_removes_one_layer",
+    "test_unquote_inner_quotes_preserved",
+    "test_unquote_typical_header_param",
+    "test_unquote_unicode"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "UOD",
+   "line": 92,
+   "desc": "remove USub",
+   "status": "ok",
+   "killed_by": [
+    "test_unquote_double_quoted_string",
+    "test_unquote_quoted_with_spaces",
+    "test_unquote_only_removes_one_layer",
+    "test_unquote_inner_quotes_preserved",
+    "test_unquote_typical_header_param",
+    "test_unquote_unicode"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 92,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_unquote_double_quoted_string",
+    "test_unquote_quoted_with_spaces",
+    "test_unquote_only_removes_one_layer",
+    "test_unquote_inner_quotes_preserved",
+    "test_unquote_typical_header_param",
+    "test_unquote_unicode"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 92,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_unquote_double_quoted_string",
+    "test_unquote_quoted_with_spaces",
+    "test_unquote_only_removes_one_layer",
+    "test_unquote_inner_quotes_preserved",
+    "test_unquote_typical_header_param",
+    "test_unquote_unicode"
+   ]
+  }
+ ],
+ "mutants_generated": 23
+}

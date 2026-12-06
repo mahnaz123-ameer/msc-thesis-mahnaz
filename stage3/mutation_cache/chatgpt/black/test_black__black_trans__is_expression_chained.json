@@ -1,0 +1,364 @@
+{
+ "key": "fe7b3e37a04a882bc3df530da640123f1c060332",
+ "module": "chatgpt/black/test_black__black_trans__is_expression_chained.py",
+ "target": "black__black.trans__is_expression_chained",
+ "target_file": "research_projects/black/src/black/trans.py",
+ "function": "is_expression_chained",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_is_expression_chained_01_normal_example": "passed",
+  "test_is_expression_chained_02_list_of_numbers_chained_leaves": "passed",
+  "test_is_expression_chained_03_list_of_texts_chained_leaves": "passed",
+  "test_is_expression_chained_04_none_input_chained_leaves": "passed",
+  "test_is_expression_chained_05_single_element_chained_leaves": "passed",
+  "test_is_expression_chained_06_duplicate_elements_chained_leaves": "passed",
+  "test_is_expression_chained_additional_07_edge_collection_chained_leav": "passed",
+  "test_is_expression_chained_additional_08_edge_collection_chained_leav": "passed",
+  "test_is_expression_chained_additional_09_edge_collection_chained_leav": "passed",
+  "test_is_expression_chained_additional_10_edge_collection_chained_leav": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 202,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_is_expression_chained_01_normal_example",
+    "test_is_expression_chained_02_list_of_numbers_chained_leaves",
+    "test_is_expression_chained_03_list_of_texts_chained_leaves",
+    "test_is_expression_chained_05_single_element_chained_leaves",
+    "test_is_expression_chained_06_duplicate_elements_chained_leaves",
+    "test_is_expression_chained_additional_07_edge_collection_chained_leav",
+    "test_is_expression_chained_additional_08_edge_collection_chained_leav",
+    "test_is_expression_chained_additional_09_edge_collection_chained_leav",
+    "test_is_expression_chained_additional_10_edge_collection_chained_leav"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 202,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_is_expression_chained_03_list_of_texts_chained_leaves",
+    "test_is_expression_chained_06_duplicate_elements_chained_leaves",
+    "test_is_expression_chained_additional_09_edge_collection_chained_leav"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 202,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_is_expression_chained_01_normal_example",
+    "test_is_expression_chained_02_list_of_numbers_chained_leaves",
+    "test_is_expression_chained_05_single_element_chained_leaves",
+    "test_is_expression_chained_additional_07_edge_collection_chained_leav",
+    "test_is_expression_chained_additional_08_edge_collection_chained_leav",
+    "test_is_expression_chained_additional_10_edge_collection_chained_leav"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 202,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_is_expression_chained_01_normal_example",
+    "test_is_expression_chained_02_list_of_numbers_chained_leaves",
+    "test_is_expression_chained_03_list_of_texts_chained_leaves",
+    "test_is_expression_chained_05_single_element_chained_leaves",
+    "test_is_expression_chained_06_duplicate_elements_chained_leaves",
+    "test_is_expression_chained_additional_07_edge_collection_chained_leav",
+    "test_is_expression_chained_additional_08_edge_collection_chained_leav",
+    "test_is_expression_chained_additional_09_edge_collection_chained_leav",
+    "test_is_expression_chained_additional_10_edge_collection_chained_leav"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 202,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_is_expression_chained_01_normal_example",
+    "test_is_expression_chained_03_list_of_texts_chained_leaves",
+    "test_is_expression_chained_05_single_element_chained_leaves",
+    "test_is_expression_chained_06_duplicate_elements_chained_leaves",
+    "test_is_expression_chained_additional_07_edge_collection_chained_leav",
+    "test_is_expression_chained_additional_08_edge_collection_chained_leav",
+    "test_is_expression_chained_additional_09_edge_collection_chained_leav",
+    "test_is_expression_chained_additional_10_edge_collection_chained_leav"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 202,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_is_expression_chained_02_list_of_numbers_chained_leaves"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 202,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_is_expression_chained_03_list_of_texts_chained_leaves",
+    "test_is_expression_chained_06_duplicate_elements_chained_leaves",
+    "test_is_expression_chained_additional_09_edge_collection_chained_leav"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 202,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_is_expression_chained_05_single_element_chained_leaves",
+    "test_is_expression_chained_additional_07_edge_collection_chained_leav",
+    "test_is_expression_chained_additional_08_edge_collection_chained_leav",
+    "test_is_expression_chained_additional_10_edge_collection_chained_leav"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "RVR",
+   "line": 203,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_is_expression_chained_01_normal_example",
+    "test_is_expression_chained_05_single_element_chained_leaves",
+    "test_is_expression_chained_additional_07_edge_collection_chained_leav",
+    "test_is_expression_chained_additional_08_edge_collection_chained_leav",
+    "test_is_expression_chained_additional_10_edge_collection_chained_leav"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 203,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_is_expression_chained_01_normal_example",
+    "test_is_expression_chained_05_single_element_chained_leaves"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "UOD",
+   "line": 205,
+   "desc": "remove USub",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 205,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 205,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "UOD",
+   "line": 206,
+   "desc": "remove USub",
+   "status": "ok",
+   "killed_by": [
+    "test_is_expression_chained_03_list_of_texts_chained_leaves",
+    "test_is_expression_chained_06_duplicate_elements_chained_leaves",
+    "test_is_expression_chained_additional_09_edge_collection_chained_leav"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 206,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_is_expression_chained_03_list_of_texts_chained_leaves",
+    "test_is_expression_chained_06_duplicate_elements_chained_leaves",
+    "test_is_expression_chained_additional_09_edge_collection_chained_leav"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 206,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "COI",
+   "line": 208,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 208,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 208,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 208,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 208,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 208,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m022",
+   "op": "RVR",
+   "line": 209,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m023",
+   "op": "ROR",
+   "line": 209,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m024",
+   "op": "COI",
+   "line": 210,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m025",
+   "op": "ROR",
+   "line": 210,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m026",
+   "op": "RVR",
+   "line": 211,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m027",
+   "op": "ROR",
+   "line": 211,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m028",
+   "op": "COI",
+   "line": 212,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m029",
+   "op": "ROR",
+   "line": 212,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m030",
+   "op": "RVR",
+   "line": 213,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m031",
+   "op": "ROR",
+   "line": 213,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m032",
+   "op": "RVR",
+   "line": 215,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m033",
+   "op": "CRP",
+   "line": 215,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 34
+}

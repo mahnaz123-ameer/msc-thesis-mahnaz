@@ -1,0 +1,321 @@
+{
+ "key": "b165f14ea9e0104f3e10c7e6a8e8aa7b6e84677c",
+ "module": "claude/httpx/test_httpx__httpx__urlparse__quote.py",
+ "target": "httpx__httpx._urlparse__quote",
+ "target_file": "research_projects/httpx/httpx/_urlparse.py",
+ "function": "quote",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_empty": "passed",
+  "test_plain_unreserved": "passed",
+  "test_space_escaped": "passed",
+  "test_existing_escape_preserved": "passed",
+  "test_only_escape_sequence": "passed",
+  "test_lowercase_escape_preserved": "passed",
+  "test_mixed_existing_and_new": "passed",
+  "test_multiple_escape_sequences": "passed",
+  "test_bare_percent_escaped": "passed",
+  "test_invalid_escape_escaped": "passed",
+  "test_incomplete_escape_escaped": "passed",
+  "test_safe_characters_kept": "passed",
+  "test_unicode": "passed",
+  "test_unicode_around_escape": "passed",
+  "test_leading_and_trailing_text": "passed",
+  "test_idempotent": "passed",
+  "test_query_like_string": "passed",
+  "test_none_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 509,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_plain_unreserved",
+    "test_space_escaped",
+    "test_existing_escape_preserved",
+    "test_mixed_existing_and_new",
+    "test_bare_percent_escaped",
+    "test_invalid_escape_escaped",
+    "test_incomplete_escape_escaped",
+    "test_safe_characters_kept",
+    "test_unicode",
+    "test_unicode_around_escape",
+    "test_leading_and_trailing_text",
+    "test_query_like_string"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 509,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_plain_unreserved",
+    "test_space_escaped",
+    "test_existing_escape_preserved",
+    "test_mixed_existing_and_new",
+    "test_bare_percent_escaped",
+    "test_invalid_escape_escaped",
+    "test_incomplete_escape_escaped",
+    "test_safe_characters_kept",
+    "test_unicode",
+    "test_unicode_around_escape",
+    "test_leading_and_trailing_text",
+    "test_query_like_string"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 512,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_existing_escape_preserved",
+    "test_only_escape_sequence",
+    "test_lowercase_escape_preserved",
+    "test_mixed_existing_and_new",
+    "test_multiple_escape_sequences",
+    "test_unicode_around_escape",
+    "test_leading_and_trailing_text",
+    "test_idempotent"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 512,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_existing_escape_preserved",
+    "test_only_escape_sequence",
+    "test_lowercase_escape_preserved",
+    "test_mixed_existing_and_new",
+    "test_multiple_escape_sequences",
+    "test_unicode_around_escape",
+    "test_leading_and_trailing_text",
+    "test_idempotent"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "COI",
+   "line": 514,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_existing_escape_preserved",
+    "test_mixed_existing_and_new",
+    "test_unicode_around_escape",
+    "test_leading_and_trailing_text",
+    "test_idempotent"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 514,
+   "desc": "NotEq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_existing_escape_preserved",
+    "test_mixed_existing_and_new",
+    "test_unicode_around_escape",
+    "test_leading_and_trailing_text",
+    "test_idempotent"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 514,
+   "desc": "NotEq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_existing_escape_preserved",
+    "test_mixed_existing_and_new",
+    "test_unicode_around_escape",
+    "test_leading_and_trailing_text",
+    "test_idempotent"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 514,
+   "desc": "NotEq -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 514,
+   "desc": "NotEq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 514,
+   "desc": "NotEq -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_existing_escape_preserved",
+    "test_mixed_existing_and_new",
+    "test_unicode_around_escape",
+    "test_leading_and_trailing_text",
+    "test_idempotent"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "COI",
+   "line": 523,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_plain_unreserved",
+    "test_space_escaped",
+    "test_existing_escape_preserved",
+    "test_mixed_existing_and_new",
+    "test_bare_percent_escaped",
+    "test_invalid_escape_escaped",
+    "test_incomplete_escape_escaped",
+    "test_safe_characters_kept",
+    "test_unicode",
+    "test_unicode_around_escape",
+    "test_leading_and_trailing_text",
+    "test_query_like_string"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 523,
+   "desc": "NotEq -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 523,
+   "desc": "NotEq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 523,
+   "desc": "NotEq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_plain_unreserved",
+    "test_space_escaped",
+    "test_existing_escape_preserved",
+    "test_mixed_existing_and_new",
+    "test_bare_percent_escaped",
+    "test_invalid_escape_escaped",
+    "test_incomplete_escape_escaped",
+    "test_safe_characters_kept",
+    "test_unicode",
+    "test_unicode_around_escape",
+    "test_leading_and_trailing_text",
+    "test_query_like_string"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 523,
+   "desc": "NotEq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_plain_unreserved",
+    "test_space_escaped",
+    "test_existing_escape_preserved",
+    "test_mixed_existing_and_new",
+    "test_bare_percent_escaped",
+    "test_invalid_escape_escaped",
+    "test_incomplete_escape_escaped",
+    "test_safe_characters_kept",
+    "test_unicode",
+    "test_unicode_around_escape",
+    "test_leading_and_trailing_text",
+    "test_query_like_string"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 523,
+   "desc": "NotEq -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_plain_unreserved",
+    "test_space_escaped",
+    "test_existing_escape_preserved",
+    "test_mixed_existing_and_new",
+    "test_bare_percent_escaped",
+    "test_invalid_escape_escaped",
+    "test_incomplete_escape_escaped",
+    "test_safe_characters_kept",
+    "test_unicode",
+    "test_unicode_around_escape",
+    "test_leading_and_trailing_text",
+    "test_query_like_string"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "RVR",
+   "line": 527,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_empty",
+    "test_plain_unreserved",
+    "test_space_escaped",
+    "test_existing_escape_preserved",
+    "test_only_escape_sequence",
+    "test_lowercase_escape_preserved",
+    "test_mixed_existing_and_new",
+    "test_multiple_escape_sequences",
+    "test_bare_percent_escaped",
+    "test_invalid_escape_escaped",
+    "test_incomplete_escape_escaped",
+    "test_safe_characters_kept",
+    "test_unicode",
+    "test_unicode_around_escape",
+    "test_leading_and_trailing_text",
+    "test_idempotent",
+    "test_query_like_string"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 527,
+   "desc": "'' -> 'XXXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_existing_escape_preserved",
+    "test_mixed_existing_and_new",
+    "test_multiple_escape_sequences",
+    "test_unicode_around_escape",
+    "test_leading_and_trailing_text",
+    "test_idempotent"
+   ]
+  }
+ ],
+ "mutants_generated": 18
+}

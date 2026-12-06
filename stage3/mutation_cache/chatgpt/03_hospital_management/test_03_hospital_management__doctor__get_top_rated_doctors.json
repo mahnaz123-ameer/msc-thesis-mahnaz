@@ -1,0 +1,113 @@
+{
+ "key": "2efb1f36882194410d42f437ad7532038ff697e7",
+ "module": "chatgpt/03_hospital_management/test_03_hospital_management__doctor__get_top_rated_doctors.py",
+ "target": "03_hospital_management__doctor__get_top_rated_doctors",
+ "target_file": "research_projects/03_hospital_management/doctor.py",
+ "function": "get_top_rated_doctors",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_get_top_rated_doctors_01_normal_example": "passed",
+  "test_get_top_rated_doctors_02_empty_doctors": "passed",
+  "test_get_top_rated_doctors_03_none_input_doctors": "passed",
+  "test_get_top_rated_doctors_04_unmatched_key_doctors": "passed",
+  "test_get_top_rated_doctors_05_zero_top_n": "passed",
+  "test_get_top_rated_doctors_06_one_top_n": "passed",
+  "test_get_top_rated_doctors_07_top_n": "passed",
+  "test_get_top_rated_doctors_08_top_n": "passed",
+  "test_get_top_rated_doctors_09_negative_top_n": "passed",
+  "test_get_top_rated_doctors_10_lower_boundary_top_n": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 68,
+   "desc": "5 -> 6",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 68,
+   "desc": "5 -> 4",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "LCR",
+   "line": 71,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 71,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_get_top_rated_doctors_01_normal_example",
+    "test_get_top_rated_doctors_05_zero_top_n",
+    "test_get_top_rated_doctors_06_one_top_n",
+    "test_get_top_rated_doctors_07_top_n",
+    "test_get_top_rated_doctors_08_top_n",
+    "test_get_top_rated_doctors_09_negative_top_n",
+    "test_get_top_rated_doctors_10_lower_boundary_top_n"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 71,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 71,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 71,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 71,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "RVR",
+   "line": 72,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_top_rated_doctors_01_normal_example",
+    "test_get_top_rated_doctors_02_empty_doctors",
+    "test_get_top_rated_doctors_05_zero_top_n",
+    "test_get_top_rated_doctors_06_one_top_n",
+    "test_get_top_rated_doctors_07_top_n",
+    "test_get_top_rated_doctors_08_top_n",
+    "test_get_top_rated_doctors_09_negative_top_n",
+    "test_get_top_rated_doctors_10_lower_boundary_top_n"
+   ]
+  }
+ ],
+ "mutants_generated": 9
+}

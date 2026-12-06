@@ -1,0 +1,71 @@
+{
+ "key": "fcf9c55b6b592f218c330592ed38194bffbf70a6",
+ "module": "chatgpt/01_university_management/test_01_university_management__courses__get_student_courses.py",
+ "target": "01_university_management__courses__get_student_courses",
+ "target_file": "research_projects/01_university_management/courses.py",
+ "function": "get_student_courses",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_get_student_courses_01_normal_example": "passed",
+  "test_get_student_courses_02_empty_courses": "passed",
+  "test_get_student_courses_03_none_input_courses": "passed",
+  "test_get_student_courses_04_unmatched_key_courses": "passed",
+  "test_get_student_courses_05_empty_string_student_id": "passed",
+  "test_get_student_courses_06_missing_value_student_id": "passed",
+  "test_get_student_courses_07_none_input_student_id": "passed",
+  "test_get_student_courses_08_alternate_value_student_id": "passed",
+  "test_get_student_courses_09_combined_boundary_inputs": "passed",
+  "test_get_student_courses_10_combined_boundary_inputs": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 66,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_student_courses_01_normal_example",
+    "test_get_student_courses_02_empty_courses",
+    "test_get_student_courses_03_none_input_courses",
+    "test_get_student_courses_04_unmatched_key_courses",
+    "test_get_student_courses_05_empty_string_student_id",
+    "test_get_student_courses_06_missing_value_student_id",
+    "test_get_student_courses_07_none_input_student_id",
+    "test_get_student_courses_08_alternate_value_student_id",
+    "test_get_student_courses_09_combined_boundary_inputs",
+    "test_get_student_courses_10_combined_boundary_inputs"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 66,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_get_student_courses_01_normal_example",
+    "test_get_student_courses_05_empty_string_student_id",
+    "test_get_student_courses_06_missing_value_student_id",
+    "test_get_student_courses_07_none_input_student_id",
+    "test_get_student_courses_08_alternate_value_student_id"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 66,
+   "desc": "'enrolled' -> 'XXenrolledXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_get_student_courses_01_normal_example",
+    "test_get_student_courses_05_empty_string_student_id",
+    "test_get_student_courses_06_missing_value_student_id",
+    "test_get_student_courses_07_none_input_student_id",
+    "test_get_student_courses_08_alternate_value_student_id"
+   ]
+  }
+ ],
+ "mutants_generated": 3
+}

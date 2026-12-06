@@ -1,0 +1,56 @@
+{
+ "key": "2fb7dc74512bc61b2453e6d9a3d198b63620a923",
+ "module": "gemini/black/test_black__black_strings__str_width.py",
+ "target": "black__black.strings__str_width",
+ "target_file": "research_projects/black/src/black/strings.py",
+ "function": "str_width",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_str_width_ascii_normal": "passed",
+  "test_str_width_ascii_empty": "passed",
+  "test_str_width_ascii_whitespace": "passed",
+  "test_str_width_non_ascii_unicode": "passed",
+  "test_str_width_east_asian_wide": "passed",
+  "test_str_width_mixed": "passed",
+  "test_str_width_invalid_inputs": "failed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 479,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_str_width_east_asian_wide",
+    "test_str_width_mixed"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "RVR",
+   "line": 481,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_str_width_ascii_normal",
+    "test_str_width_ascii_empty",
+    "test_str_width_ascii_whitespace"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 482,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_str_width_non_ascii_unicode",
+    "test_str_width_east_asian_wide",
+    "test_str_width_mixed"
+   ]
+  }
+ ],
+ "mutants_generated": 3
+}

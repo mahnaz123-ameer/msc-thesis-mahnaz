@@ -1,0 +1,154 @@
+{
+ "key": "4be32a12b5dd28a45584532cea329e80be412790",
+ "module": "claude/05_ride_sharing/test_05_ride_sharing__rider__deactivate_rider.py",
+ "target": "05_ride_sharing__rider__deactivate_rider",
+ "target_file": "research_projects/05_ride_sharing/rider.py",
+ "function": "deactivate_rider",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_deactivate_existing_rider_returns_success": "passed",
+  "test_deactivate_sets_active_false": "passed",
+  "test_deactivate_keeps_other_fields": "passed",
+  "test_deactivate_does_not_affect_other_riders": "passed",
+  "test_deactivate_already_inactive_rider": "passed",
+  "test_deactivate_rider_without_active_key": "passed",
+  "test_deactivate_unknown_rider_returns_failure": "passed",
+  "test_deactivate_unknown_rider_does_not_modify": "passed",
+  "test_deactivate_empty_riders": "passed",
+  "test_deactivate_none_id": "passed",
+  "test_deactivate_none_riders_raises_type_error": "passed",
+  "test_deactivate_unhashable_id_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 124,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_existing_rider_returns_success",
+    "test_deactivate_sets_active_false",
+    "test_deactivate_already_inactive_rider",
+    "test_deactivate_rider_without_active_key",
+    "test_deactivate_unknown_rider_returns_failure",
+    "test_deactivate_unknown_rider_does_not_modify",
+    "test_deactivate_empty_riders",
+    "test_deactivate_none_id"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 124,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_existing_rider_returns_success",
+    "test_deactivate_sets_active_false",
+    "test_deactivate_already_inactive_rider",
+    "test_deactivate_rider_without_active_key",
+    "test_deactivate_unknown_rider_returns_failure",
+    "test_deactivate_unknown_rider_does_not_modify",
+    "test_deactivate_empty_riders",
+    "test_deactivate_none_id"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 125,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_unknown_rider_returns_failure",
+    "test_deactivate_empty_riders",
+    "test_deactivate_none_id"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 125,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_unknown_rider_returns_failure",
+    "test_deactivate_empty_riders",
+    "test_deactivate_none_id"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 125,
+   "desc": "'Rider not found' -> 'XXRider not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_unknown_rider_returns_failure",
+    "test_deactivate_empty_riders",
+    "test_deactivate_none_id"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 126,
+   "desc": "'active' -> 'XXactiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_sets_active_false",
+    "test_deactivate_rider_without_active_key"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 126,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_sets_active_false",
+    "test_deactivate_already_inactive_rider",
+    "test_deactivate_rider_without_active_key"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 127,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_existing_rider_returns_success",
+    "test_deactivate_already_inactive_rider",
+    "test_deactivate_rider_without_active_key"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 127,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_existing_rider_returns_success",
+    "test_deactivate_already_inactive_rider",
+    "test_deactivate_rider_without_active_key"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 127,
+   "desc": "'Rider deactivated' -> 'XXRider deactivatedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_existing_rider_returns_success",
+    "test_deactivate_already_inactive_rider"
+   ]
+  }
+ ],
+ "mutants_generated": 10
+}

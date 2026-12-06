@@ -1,0 +1,117 @@
+{
+ "key": "3afbf3694e4fcdbd44064aa9e9401f1769d03c5a",
+ "module": "chatgpt/01_university_management/test_01_university_management__staff__calculate_workload.py",
+ "target": "01_university_management__staff__calculate_workload",
+ "target_file": "research_projects/01_university_management/staff.py",
+ "function": "calculate_workload",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_calculate_workload_01_normal_example": "passed",
+  "test_calculate_workload_02_list_of_numbers_courses_assigned": "passed",
+  "test_calculate_workload_03_list_of_texts_courses_assigned": "passed",
+  "test_calculate_workload_04_none_input_courses_assigned": "passed",
+  "test_calculate_workload_05_single_element_courses_assigned": "passed",
+  "test_calculate_workload_06_duplicate_elements_courses_assigned": "passed",
+  "test_calculate_workload_07_empty_credit_hours_per_course": "passed",
+  "test_calculate_workload_08_none_input_credit_hours_per_course": "passed",
+  "test_calculate_workload_09_unmatched_key_credit_hours_per_cours": "passed",
+  "test_calculate_workload_10_combined_boundary_inputs": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "UOD",
+   "line": 86,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_workload_04_none_input_courses_assigned",
+    "test_calculate_workload_10_combined_boundary_inputs"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "RVR",
+   "line": 87,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_workload_01_normal_example",
+    "test_calculate_workload_04_none_input_courses_assigned",
+    "test_calculate_workload_07_empty_credit_hours_per_course",
+    "test_calculate_workload_08_none_input_credit_hours_per_course",
+    "test_calculate_workload_09_unmatched_key_credit_hours_per_cours"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 87,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_workload_01_normal_example",
+    "test_calculate_workload_04_none_input_courses_assigned",
+    "test_calculate_workload_07_empty_credit_hours_per_course",
+    "test_calculate_workload_08_none_input_credit_hours_per_course",
+    "test_calculate_workload_09_unmatched_key_credit_hours_per_cours"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 87,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_workload_01_normal_example",
+    "test_calculate_workload_04_none_input_courses_assigned",
+    "test_calculate_workload_07_empty_credit_hours_per_course",
+    "test_calculate_workload_08_none_input_credit_hours_per_course",
+    "test_calculate_workload_09_unmatched_key_credit_hours_per_cours"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 88,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_workload_02_list_of_numbers_courses_assigned",
+    "test_calculate_workload_03_list_of_texts_courses_assigned",
+    "test_calculate_workload_05_single_element_courses_assigned",
+    "test_calculate_workload_06_duplicate_elements_courses_assigned",
+    "test_calculate_workload_10_combined_boundary_inputs"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 88,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_workload_02_list_of_numbers_courses_assigned",
+    "test_calculate_workload_03_list_of_texts_courses_assigned",
+    "test_calculate_workload_05_single_element_courses_assigned",
+    "test_calculate_workload_06_duplicate_elements_courses_assigned"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 88,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_workload_02_list_of_numbers_courses_assigned",
+    "test_calculate_workload_03_list_of_texts_courses_assigned",
+    "test_calculate_workload_05_single_element_courses_assigned",
+    "test_calculate_workload_06_duplicate_elements_courses_assigned"
+   ]
+  }
+ ],
+ "mutants_generated": 7
+}

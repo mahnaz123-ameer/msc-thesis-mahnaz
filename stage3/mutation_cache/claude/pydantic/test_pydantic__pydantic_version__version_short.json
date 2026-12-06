@@ -1,0 +1,91 @@
+{
+ "key": "a097f75dcc66e2a3f29e7f236ba7039365128d41",
+ "module": "claude/pydantic/test_pydantic__pydantic_version__version_short.py",
+ "target": "pydantic__pydantic.version__version_short",
+ "target_file": "research_projects/pydantic/pydantic/version.py",
+ "function": "version_short",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_returns_string": "passed",
+  "test_matches_major_minor_pattern": "passed",
+  "test_is_prefix_of_full_version": "passed",
+  "test_three_part_version": "passed",
+  "test_prerelease_version": "passed",
+  "test_two_part_version_unchanged": "passed",
+  "test_single_part_version": "passed",
+  "test_empty_version": "passed",
+  "test_arguments_raise_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 30,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_string",
+    "test_matches_major_minor_pattern",
+    "test_is_prefix_of_full_version",
+    "test_three_part_version",
+    "test_prerelease_version",
+    "test_two_part_version_unchanged",
+    "test_single_part_version",
+    "test_empty_version"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 30,
+   "desc": "'.' -> 'XX.XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_matches_major_minor_pattern",
+    "test_is_prefix_of_full_version",
+    "test_three_part_version",
+    "test_prerelease_version",
+    "test_two_part_version_unchanged"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 30,
+   "desc": "'.' -> 'XX.XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_matches_major_minor_pattern",
+    "test_three_part_version",
+    "test_prerelease_version"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 30,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_matches_major_minor_pattern",
+    "test_three_part_version",
+    "test_prerelease_version"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 30,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_matches_major_minor_pattern",
+    "test_three_part_version",
+    "test_prerelease_version",
+    "test_two_part_version_unchanged"
+   ]
+  }
+ ],
+ "mutants_generated": 5
+}

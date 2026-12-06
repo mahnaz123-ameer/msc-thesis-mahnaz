@@ -1,0 +1,173 @@
+{
+ "key": "8078eec0a69bda1ec332df65ac90b924946a0cb5",
+ "module": "claude/01_university_management/test_01_university_management__grades__calculate_pass_rate.py",
+ "target": "01_university_management__grades__calculate_pass_rate",
+ "target_file": "research_projects/01_university_management/grades.py",
+ "function": "calculate_pass_rate",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_all_passed": "passed",
+  "test_none_passed": "passed",
+  "test_half_passed": "passed",
+  "test_rate_rounded_to_two_decimals": "passed",
+  "test_boundary_mark_forty_counts_as_pass": "passed",
+  "test_single_passing_mark": "passed",
+  "test_single_failing_mark": "passed",
+  "test_empty_list_returns_zero": "passed",
+  "test_none_returns_zero": "passed",
+  "test_result_within_range": "passed",
+  "test_does_not_modify_input": "passed",
+  "test_non_numeric_marks_raise": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "UOD",
+   "line": 117,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_all_passed",
+    "test_half_passed",
+    "test_rate_rounded_to_two_decimals",
+    "test_boundary_mark_forty_counts_as_pass",
+    "test_single_passing_mark",
+    "test_empty_list_returns_zero",
+    "test_none_returns_zero",
+    "test_result_within_range",
+    "test_non_numeric_marks_raise"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "RVR",
+   "line": 118,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_list_returns_zero",
+    "test_none_returns_zero"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 118,
+   "desc": "0.0 -> 1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_list_returns_zero",
+    "test_none_returns_zero"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 118,
+   "desc": "0.0 -> -1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_list_returns_zero",
+    "test_none_returns_zero"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 120,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_all_passed",
+    "test_none_passed",
+    "test_half_passed",
+    "test_rate_rounded_to_two_decimals",
+    "test_boundary_mark_forty_counts_as_pass",
+    "test_single_passing_mark",
+    "test_single_failing_mark",
+    "test_result_within_range"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "AOR",
+   "line": 120,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_all_passed",
+    "test_half_passed",
+    "test_rate_rounded_to_two_decimals",
+    "test_boundary_mark_forty_counts_as_pass",
+    "test_single_passing_mark",
+    "test_result_within_range"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "AOR",
+   "line": 120,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_all_passed",
+    "test_half_passed",
+    "test_rate_rounded_to_two_decimals",
+    "test_boundary_mark_forty_counts_as_pass",
+    "test_result_within_range"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 120,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_all_passed",
+    "test_half_passed",
+    "test_rate_rounded_to_two_decimals",
+    "test_boundary_mark_forty_counts_as_pass",
+    "test_single_passing_mark",
+    "test_result_within_range"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 120,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_all_passed",
+    "test_half_passed",
+    "test_rate_rounded_to_two_decimals",
+    "test_boundary_mark_forty_counts_as_pass",
+    "test_single_passing_mark",
+    "test_result_within_range"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 120,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_rate_rounded_to_two_decimals"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 120,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_rate_rounded_to_two_decimals"
+   ]
+  }
+ ],
+ "mutants_generated": 11
+}

@@ -1,0 +1,219 @@
+{
+ "key": "aca13e2a5587f1ae805bf2c6c421f7c1a0e0c3e5",
+ "module": "claude/click/test_click__click__compat__should_strip_ansi.py",
+ "target": "click__click._compat__should_strip_ansi",
+ "target_file": "research_projects/click/src/click/_compat.py",
+ "function": "should_strip_ansi",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_color_true_never_strips": "passed",
+  "test_color_false_always_strips": "passed",
+  "test_color_true_with_none_stream": "passed",
+  "test_color_false_with_none_stream": "passed",
+  "test_non_tty_stream_strips": "passed",
+  "test_stringio_strips": "passed",
+  "test_tty_stream_does_not_strip": "passed",
+  "test_stream_with_color_attribute_returns_false": "passed",
+  "test_stream_with_color_attribute_false_value_still_false": "passed",
+  "test_color_overrides_color_attribute": "passed",
+  "test_none_stream_uses_stdin_tty": "passed",
+  "test_none_stream_uses_stdin_non_tty": "passed",
+  "test_stream_without_isatty_strips": "passed",
+  "test_returns_bool": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 505,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_color_true_never_strips",
+    "test_color_false_always_strips",
+    "test_color_true_with_none_stream",
+    "test_tty_stream_does_not_strip",
+    "test_stream_with_color_attribute_returns_false",
+    "test_stream_with_color_attribute_false_value_still_false",
+    "test_color_overrides_color_attribute",
+    "test_none_stream_uses_stdin_tty"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 505,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": [
+    "test_color_true_never_strips",
+    "test_color_false_always_strips",
+    "test_color_true_with_none_stream",
+    "test_tty_stream_does_not_strip",
+    "test_stream_with_color_attribute_returns_false",
+    "test_stream_with_color_attribute_false_value_still_false",
+    "test_color_overrides_color_attribute",
+    "test_none_stream_uses_stdin_tty"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 506,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_tty_stream_does_not_strip",
+    "test_stream_with_color_attribute_returns_false",
+    "test_stream_with_color_attribute_false_value_still_false",
+    "test_none_stream_uses_stdin_tty"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 506,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": [
+    "test_tty_stream_does_not_strip",
+    "test_stream_with_color_attribute_returns_false",
+    "test_stream_with_color_attribute_false_value_still_false",
+    "test_none_stream_uses_stdin_tty"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "COI",
+   "line": 508,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_non_tty_stream_strips",
+    "test_stringio_strips",
+    "test_stream_with_color_attribute_returns_false",
+    "test_stream_with_color_attribute_false_value_still_false",
+    "test_stream_without_isatty_strips"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 508,
+   "desc": "'color' -> 'XXcolorXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_stream_with_color_attribute_returns_false",
+    "test_stream_with_color_attribute_false_value_still_false"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "RVR",
+   "line": 511,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_stream_with_color_attribute_returns_false",
+    "test_stream_with_color_attribute_false_value_still_false"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 511,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_stream_with_color_attribute_returns_false",
+    "test_stream_with_color_attribute_false_value_still_false"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "RVR",
+   "line": 512,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_non_tty_stream_strips",
+    "test_stringio_strips",
+    "test_tty_stream_does_not_strip",
+    "test_none_stream_uses_stdin_tty",
+    "test_none_stream_uses_stdin_non_tty",
+    "test_stream_without_isatty_strips",
+    "test_returns_bool"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "LCR",
+   "line": 512,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_tty_stream_does_not_strip",
+    "test_none_stream_uses_stdin_tty"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "UOD",
+   "line": 512,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_non_tty_stream_strips",
+    "test_stringio_strips",
+    "test_tty_stream_does_not_strip",
+    "test_none_stream_uses_stdin_tty",
+    "test_none_stream_uses_stdin_non_tty",
+    "test_stream_without_isatty_strips"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "UOD",
+   "line": 512,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_non_tty_stream_strips",
+    "test_stringio_strips",
+    "test_none_stream_uses_stdin_non_tty",
+    "test_stream_without_isatty_strips"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "RVR",
+   "line": 513,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_color_true_never_strips",
+    "test_color_false_always_strips",
+    "test_color_true_with_none_stream",
+    "test_color_false_with_none_stream",
+    "test_color_overrides_color_attribute",
+    "test_returns_bool"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "UOD",
+   "line": 513,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_color_true_never_strips",
+    "test_color_false_always_strips",
+    "test_color_true_with_none_stream",
+    "test_color_false_with_none_stream",
+    "test_color_overrides_color_attribute"
+   ]
+  }
+ ],
+ "mutants_generated": 14
+}

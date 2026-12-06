@@ -1,0 +1,141 @@
+{
+ "key": "1c5656b6ce91fdd175faecf5be1443c4f6b71d9e",
+ "module": "gemini/03_hospital_management/test_03_hospital_management__doctor__get_doctors_by_specialization.py",
+ "target": "03_hospital_management__doctor__get_doctors_by_specialization",
+ "target_file": "research_projects/03_hospital_management/doctor.py",
+ "function": "get_doctors_by_specialization",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_matching_active_doctors": "passed",
+  "test_case_insensitive_matching": "passed",
+  "test_no_matching_specialization": "passed",
+  "test_all_matching_inactive": "passed",
+  "test_empty_doctors": "passed",
+  "test_empty_specialization_string": "passed",
+  "test_invalid_doctors_none_raises": "passed",
+  "test_invalid_specialization_none_raises": "passed",
+  "test_missing_specialization_key_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 64,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_matching_active_doctors",
+    "test_case_insensitive_matching",
+    "test_no_matching_specialization",
+    "test_all_matching_inactive",
+    "test_empty_doctors",
+    "test_empty_specialization_string",
+    "test_invalid_doctors_none_raises",
+    "test_invalid_specialization_none_raises",
+    "test_missing_specialization_key_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 65,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_matching_active_doctors",
+    "test_no_matching_specialization",
+    "test_all_matching_inactive",
+    "test_empty_specialization_string"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 65,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_matching_active_doctors",
+    "test_case_insensitive_matching",
+    "test_no_matching_specialization",
+    "test_empty_specialization_string"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 65,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_no_matching_specialization"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 65,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_matching_active_doctors",
+    "test_case_insensitive_matching",
+    "test_empty_specialization_string"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 65,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_matching_active_doctors",
+    "test_empty_specialization_string"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 65,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_matching_active_doctors",
+    "test_case_insensitive_matching",
+    "test_no_matching_specialization",
+    "test_empty_specialization_string"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 65,
+   "desc": "'specialization' -> 'XXspecializationXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_matching_active_doctors",
+    "test_case_insensitive_matching",
+    "test_no_matching_specialization",
+    "test_all_matching_inactive",
+    "test_empty_specialization_string",
+    "test_invalid_specialization_none_raises"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 65,
+   "desc": "'active' -> 'XXactiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_matching_active_doctors",
+    "test_case_insensitive_matching",
+    "test_all_matching_inactive",
+    "test_empty_specialization_string"
+   ]
+  }
+ ],
+ "mutants_generated": 9
+}

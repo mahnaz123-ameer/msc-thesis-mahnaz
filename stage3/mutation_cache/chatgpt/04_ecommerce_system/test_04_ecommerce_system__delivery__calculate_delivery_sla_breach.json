@@ -1,0 +1,207 @@
+{
+ "key": "af216cac792ff8f054d361abad2cef0df16550c1",
+ "module": "chatgpt/04_ecommerce_system/test_04_ecommerce_system__delivery__calculate_delivery_sla_breach.py",
+ "target": "04_ecommerce_system__delivery__calculate_delivery_sla_breach",
+ "target_file": "research_projects/04_ecommerce_system/delivery.py",
+ "function": "calculate_delivery_sla_breach",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_calculate_delivery_sla_breach_01_normal_example": "passed",
+  "test_calculate_delivery_sla_breach_02_empty_deliveries": "passed",
+  "test_calculate_delivery_sla_breach_03_none_input_deliveries": "passed",
+  "test_calculate_delivery_sla_breach_04_unmatched_key_deliveries": "passed",
+  "test_calculate_delivery_sla_breach_05_zero_today": "passed",
+  "test_calculate_delivery_sla_breach_06_one_today": "passed",
+  "test_calculate_delivery_sla_breach_07_today": "passed",
+  "test_calculate_delivery_sla_breach_08_negative_today": "passed",
+  "test_calculate_delivery_sla_breach_09_lower_boundary_today": "passed",
+  "test_calculate_delivery_sla_breach_10_upper_boundary_today": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 120,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_delivery_sla_breach_01_normal_example",
+    "test_calculate_delivery_sla_breach_05_zero_today",
+    "test_calculate_delivery_sla_breach_06_one_today",
+    "test_calculate_delivery_sla_breach_07_today",
+    "test_calculate_delivery_sla_breach_08_negative_today",
+    "test_calculate_delivery_sla_breach_09_lower_boundary_today",
+    "test_calculate_delivery_sla_breach_10_upper_boundary_today"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 120,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_delivery_sla_breach_01_normal_example",
+    "test_calculate_delivery_sla_breach_05_zero_today",
+    "test_calculate_delivery_sla_breach_06_one_today",
+    "test_calculate_delivery_sla_breach_08_negative_today",
+    "test_calculate_delivery_sla_breach_09_lower_boundary_today"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 120,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_delivery_sla_breach_07_today",
+    "test_calculate_delivery_sla_breach_10_upper_boundary_today"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 120,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_delivery_sla_breach_01_normal_example",
+    "test_calculate_delivery_sla_breach_05_zero_today",
+    "test_calculate_delivery_sla_breach_06_one_today",
+    "test_calculate_delivery_sla_breach_07_today",
+    "test_calculate_delivery_sla_breach_08_negative_today",
+    "test_calculate_delivery_sla_breach_09_lower_boundary_today",
+    "test_calculate_delivery_sla_breach_10_upper_boundary_today"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 120,
+   "desc": "'delivered' -> 'XXdeliveredXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 120,
+   "desc": "'returned' -> 'XXreturnedXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 120,
+   "desc": "'expected_date' -> 'XXexpected_dateXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_delivery_sla_breach_07_today",
+    "test_calculate_delivery_sla_breach_10_upper_boundary_today"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 120,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_delivery_sla_breach_01_normal_example"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 120,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_delivery_sla_breach_05_zero_today",
+    "test_calculate_delivery_sla_breach_06_one_today",
+    "test_calculate_delivery_sla_breach_07_today",
+    "test_calculate_delivery_sla_breach_08_negative_today",
+    "test_calculate_delivery_sla_breach_09_lower_boundary_today",
+    "test_calculate_delivery_sla_breach_10_upper_boundary_today"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 120,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_delivery_sla_breach_01_normal_example",
+    "test_calculate_delivery_sla_breach_05_zero_today",
+    "test_calculate_delivery_sla_breach_06_one_today",
+    "test_calculate_delivery_sla_breach_07_today",
+    "test_calculate_delivery_sla_breach_08_negative_today",
+    "test_calculate_delivery_sla_breach_09_lower_boundary_today",
+    "test_calculate_delivery_sla_breach_10_upper_boundary_today"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 120,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_delivery_sla_breach_01_normal_example",
+    "test_calculate_delivery_sla_breach_07_today",
+    "test_calculate_delivery_sla_breach_10_upper_boundary_today"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 120,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_delivery_sla_breach_05_zero_today",
+    "test_calculate_delivery_sla_breach_06_one_today",
+    "test_calculate_delivery_sla_breach_08_negative_today",
+    "test_calculate_delivery_sla_breach_09_lower_boundary_today"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 120,
+   "desc": "'expected_date' -> 'XXexpected_dateXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_delivery_sla_breach_01_normal_example",
+    "test_calculate_delivery_sla_breach_05_zero_today",
+    "test_calculate_delivery_sla_breach_06_one_today",
+    "test_calculate_delivery_sla_breach_07_today",
+    "test_calculate_delivery_sla_breach_08_negative_today",
+    "test_calculate_delivery_sla_breach_09_lower_boundary_today",
+    "test_calculate_delivery_sla_breach_10_upper_boundary_today"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "RVR",
+   "line": 122,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_delivery_sla_breach_01_normal_example",
+    "test_calculate_delivery_sla_breach_02_empty_deliveries",
+    "test_calculate_delivery_sla_breach_05_zero_today",
+    "test_calculate_delivery_sla_breach_06_one_today",
+    "test_calculate_delivery_sla_breach_07_today",
+    "test_calculate_delivery_sla_breach_08_negative_today",
+    "test_calculate_delivery_sla_breach_09_lower_boundary_today",
+    "test_calculate_delivery_sla_breach_10_upper_boundary_today"
+   ]
+  }
+ ],
+ "mutants_generated": 14
+}

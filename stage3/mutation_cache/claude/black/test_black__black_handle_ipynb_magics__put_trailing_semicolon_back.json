@@ -1,0 +1,183 @@
+{
+ "key": "b2865f94992e9bb2aefbd9bf33f36d872a613c39",
+ "module": "claude/black/test_black__black_handle_ipynb_magics__put_trailing_semicolon_back.py",
+ "target": "black__black.handle_ipynb_magics__put_trailing_semicolon_back",
+ "target_file": "research_projects/black/src/black/handle_ipynb_magics.py",
+ "function": "put_trailing_semicolon_back",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_no_semicolon_returns_src_unchanged": "passed",
+  "test_no_semicolon_any_src": "passed",
+  "test_simple_expression": "passed",
+  "test_without_trailing_newline": "passed",
+  "test_call_expression": "passed",
+  "test_comment_after_code": "passed",
+  "test_multiple_lines_only_last_gets_semicolon": "passed",
+  "test_trailing_blank_lines": "passed",
+  "test_multiline_call": "passed",
+  "test_string_last_token": "passed",
+  "test_returns_str": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "UOD",
+   "line": 130,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_no_semicolon_returns_src_unchanged",
+    "test_no_semicolon_any_src",
+    "test_simple_expression",
+    "test_without_trailing_newline",
+    "test_call_expression",
+    "test_comment_after_code",
+    "test_multiple_lines_only_last_gets_semicolon",
+    "test_trailing_blank_lines",
+    "test_multiline_call",
+    "test_string_last_token"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "RVR",
+   "line": 131,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_no_semicolon_returns_src_unchanged",
+    "test_no_semicolon_any_src"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 136,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_simple_expression",
+    "test_call_expression",
+    "test_comment_after_code",
+    "test_multiple_lines_only_last_gets_semicolon",
+    "test_trailing_blank_lines",
+    "test_multiline_call",
+    "test_string_last_token"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 136,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_simple_expression",
+    "test_call_expression",
+    "test_comment_after_code",
+    "test_multiple_lines_only_last_gets_semicolon",
+    "test_trailing_blank_lines",
+    "test_multiline_call",
+    "test_string_last_token"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "BCR",
+   "line": 137,
+   "desc": "Continue -> Break",
+   "status": "ok",
+   "killed_by": [
+    "test_simple_expression",
+    "test_without_trailing_newline",
+    "test_call_expression",
+    "test_comment_after_code",
+    "test_multiple_lines_only_last_gets_semicolon",
+    "test_trailing_blank_lines",
+    "test_multiline_call",
+    "test_string_last_token"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "AOR",
+   "line": 138,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_simple_expression",
+    "test_without_trailing_newline",
+    "test_call_expression",
+    "test_comment_after_code",
+    "test_multiple_lines_only_last_gets_semicolon",
+    "test_trailing_blank_lines",
+    "test_multiline_call",
+    "test_string_last_token",
+    "test_returns_str"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 138,
+   "desc": "';' -> 'XX;XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_simple_expression",
+    "test_without_trailing_newline",
+    "test_call_expression",
+    "test_comment_after_code",
+    "test_multiple_lines_only_last_gets_semicolon",
+    "test_trailing_blank_lines",
+    "test_multiline_call",
+    "test_string_last_token"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "BCR",
+   "line": 139,
+   "desc": "Break -> Continue",
+   "status": "ok",
+   "killed_by": [
+    "test_simple_expression",
+    "test_without_trailing_newline",
+    "test_call_expression",
+    "test_comment_after_code",
+    "test_multiple_lines_only_last_gets_semicolon",
+    "test_trailing_blank_lines",
+    "test_multiline_call",
+    "test_string_last_token",
+    "test_returns_str"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 142,
+   "desc": "'INTERNAL ERROR: Was not able to reinstate trailing semicolon. Please report a b",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "RVR",
+   "line": 145,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_simple_expression",
+    "test_without_trailing_newline",
+    "test_call_expression",
+    "test_comment_after_code",
+    "test_multiple_lines_only_last_gets_semicolon",
+    "test_trailing_blank_lines",
+    "test_multiline_call",
+    "test_string_last_token",
+    "test_returns_str"
+   ]
+  }
+ ],
+ "mutants_generated": 10
+}

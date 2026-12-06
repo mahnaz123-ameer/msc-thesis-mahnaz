@@ -1,0 +1,768 @@
+{
+ "key": "41b4348179b65db66d3e64ffa9f677c6fa1ed37c",
+ "module": "claude/02_banking_system/test_02_banking_system__mobile_banking__mobile_recharge.py",
+ "target": "02_banking_system__mobile_banking__mobile_recharge",
+ "target_file": "research_projects/02_banking_system/mobile_banking.py",
+ "function": "mobile_recharge",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_successful_recharge": "passed",
+  "test_minimum_amount_ok": "passed",
+  "test_maximum_amount_ok": "passed",
+  "test_exact_balance_ok": "passed",
+  "test_integer_phone_number_with_11_digits": "passed",
+  "test_wallet_not_found": "passed",
+  "test_below_minimum": "passed",
+  "test_above_maximum": "passed",
+  "test_negative_amount": "passed",
+  "test_insufficient_balance": "passed",
+  "test_short_phone_number": "passed",
+  "test_long_phone_number": "passed",
+  "test_empty_phone_number": "passed",
+  "test_balance_checked_before_phone": "passed",
+  "test_none_amount_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 87,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_recharge",
+    "test_minimum_amount_ok",
+    "test_maximum_amount_ok",
+    "test_exact_balance_ok",
+    "test_integer_phone_number_with_11_digits",
+    "test_wallet_not_found",
+    "test_below_minimum",
+    "test_above_maximum",
+    "test_negative_amount",
+    "test_insufficient_balance",
+    "test_short_phone_number",
+    "test_long_phone_number",
+    "test_empty_phone_number",
+    "test_balance_checked_before_phone",
+    "test_none_amount_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 87,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_recharge",
+    "test_minimum_amount_ok",
+    "test_maximum_amount_ok",
+    "test_exact_balance_ok",
+    "test_integer_phone_number_with_11_digits",
+    "test_wallet_not_found",
+    "test_below_minimum",
+    "test_above_maximum",
+    "test_negative_amount",
+    "test_insufficient_balance",
+    "test_short_phone_number",
+    "test_long_phone_number",
+    "test_empty_phone_number",
+    "test_balance_checked_before_phone",
+    "test_none_amount_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 88,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_wallet_not_found"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 88,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_wallet_not_found"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 88,
+   "desc": "'Wallet not found' -> 'XXWallet not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_wallet_not_found"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 89,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_recharge",
+    "test_minimum_amount_ok",
+    "test_maximum_amount_ok",
+    "test_exact_balance_ok",
+    "test_integer_phone_number_with_11_digits",
+    "test_below_minimum",
+    "test_above_maximum",
+    "test_negative_amount",
+    "test_insufficient_balance",
+    "test_short_phone_number",
+    "test_long_phone_number",
+    "test_empty_phone_number",
+    "test_balance_checked_before_phone"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 89,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_minimum_amount_ok"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 89,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_recharge",
+    "test_maximum_amount_ok",
+    "test_exact_balance_ok",
+    "test_integer_phone_number_with_11_digits",
+    "test_below_minimum",
+    "test_above_maximum",
+    "test_negative_amount",
+    "test_insufficient_balance",
+    "test_short_phone_number",
+    "test_long_phone_number",
+    "test_empty_phone_number",
+    "test_balance_checked_before_phone"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 89,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_recharge",
+    "test_minimum_amount_ok",
+    "test_maximum_amount_ok",
+    "test_exact_balance_ok",
+    "test_integer_phone_number_with_11_digits",
+    "test_below_minimum",
+    "test_above_maximum",
+    "test_negative_amount",
+    "test_insufficient_balance",
+    "test_short_phone_number",
+    "test_long_phone_number",
+    "test_empty_phone_number",
+    "test_balance_checked_before_phone"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 89,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_minimum_amount_ok",
+    "test_below_minimum",
+    "test_negative_amount"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 89,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_recharge",
+    "test_maximum_amount_ok",
+    "test_exact_balance_ok",
+    "test_integer_phone_number_with_11_digits",
+    "test_above_maximum",
+    "test_insufficient_balance",
+    "test_short_phone_number",
+    "test_long_phone_number",
+    "test_empty_phone_number",
+    "test_balance_checked_before_phone",
+    "test_none_amount_raises"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 89,
+   "desc": "10 -> 11",
+   "status": "ok",
+   "killed_by": [
+    "test_minimum_amount_ok"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 89,
+   "desc": "10 -> 9",
+   "status": "ok",
+   "killed_by": [
+    "test_below_minimum"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "RVR",
+   "line": 90,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_below_minimum",
+    "test_negative_amount"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 90,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_below_minimum",
+    "test_negative_amount"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 90,
+   "desc": "'Minimum recharge amount is 10' -> 'XXMinimum recharge amount is 10XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_below_minimum",
+    "test_negative_amount"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "COI",
+   "line": 91,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_recharge",
+    "test_minimum_amount_ok",
+    "test_maximum_amount_ok",
+    "test_exact_balance_ok",
+    "test_integer_phone_number_with_11_digits",
+    "test_above_maximum",
+    "test_insufficient_balance",
+    "test_short_phone_number",
+    "test_long_phone_number",
+    "test_empty_phone_number",
+    "test_balance_checked_before_phone"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 91,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_recharge",
+    "test_minimum_amount_ok",
+    "test_exact_balance_ok",
+    "test_integer_phone_number_with_11_digits",
+    "test_above_maximum",
+    "test_insufficient_balance",
+    "test_short_phone_number",
+    "test_long_phone_number",
+    "test_empty_phone_number",
+    "test_balance_checked_before_phone"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 91,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_recharge",
+    "test_minimum_amount_ok",
+    "test_maximum_amount_ok",
+    "test_exact_balance_ok",
+    "test_integer_phone_number_with_11_digits",
+    "test_above_maximum",
+    "test_insufficient_balance",
+    "test_short_phone_number",
+    "test_long_phone_number",
+    "test_empty_phone_number",
+    "test_balance_checked_before_phone"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 91,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_maximum_amount_ok"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 91,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_maximum_amount_ok",
+    "test_above_maximum"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 91,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_recharge",
+    "test_minimum_amount_ok",
+    "test_exact_balance_ok",
+    "test_integer_phone_number_with_11_digits",
+    "test_insufficient_balance",
+    "test_short_phone_number",
+    "test_long_phone_number",
+    "test_empty_phone_number",
+    "test_balance_checked_before_phone"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 91,
+   "desc": "1000 -> 1001",
+   "status": "ok",
+   "killed_by": [
+    "test_above_maximum"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 91,
+   "desc": "1000 -> 999",
+   "status": "ok",
+   "killed_by": [
+    "test_maximum_amount_ok"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "RVR",
+   "line": 92,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_above_maximum"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 92,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_above_maximum"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 92,
+   "desc": "'Maximum recharge amount is 1000' -> 'XXMaximum recharge amount is 1000XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_above_maximum"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "COI",
+   "line": 93,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_recharge",
+    "test_minimum_amount_ok",
+    "test_maximum_amount_ok",
+    "test_exact_balance_ok",
+    "test_integer_phone_number_with_11_digits",
+    "test_insufficient_balance",
+    "test_short_phone_number",
+    "test_long_phone_number",
+    "test_empty_phone_number",
+    "test_balance_checked_before_phone"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "ROR",
+   "line": 93,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_exact_balance_ok"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "ROR",
+   "line": 93,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_recharge",
+    "test_minimum_amount_ok",
+    "test_maximum_amount_ok",
+    "test_integer_phone_number_with_11_digits",
+    "test_insufficient_balance",
+    "test_short_phone_number",
+    "test_long_phone_number",
+    "test_empty_phone_number",
+    "test_balance_checked_before_phone"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "ROR",
+   "line": 93,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_recharge",
+    "test_minimum_amount_ok",
+    "test_maximum_amount_ok",
+    "test_exact_balance_ok",
+    "test_integer_phone_number_with_11_digits",
+    "test_insufficient_balance",
+    "test_short_phone_number",
+    "test_long_phone_number",
+    "test_empty_phone_number",
+    "test_balance_checked_before_phone"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "ROR",
+   "line": 93,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_exact_balance_ok",
+    "test_insufficient_balance",
+    "test_balance_checked_before_phone"
+   ]
+  },
+  {
+   "id": "m032",
+   "op": "ROR",
+   "line": 93,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_recharge",
+    "test_minimum_amount_ok",
+    "test_maximum_amount_ok",
+    "test_integer_phone_number_with_11_digits",
+    "test_short_phone_number",
+    "test_long_phone_number",
+    "test_empty_phone_number"
+   ]
+  },
+  {
+   "id": "m033",
+   "op": "CRP",
+   "line": 93,
+   "desc": "'balance' -> 'XXbalanceXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_recharge",
+    "test_minimum_amount_ok",
+    "test_maximum_amount_ok",
+    "test_exact_balance_ok",
+    "test_integer_phone_number_with_11_digits",
+    "test_insufficient_balance",
+    "test_short_phone_number",
+    "test_long_phone_number",
+    "test_empty_phone_number",
+    "test_balance_checked_before_phone"
+   ]
+  },
+  {
+   "id": "m034",
+   "op": "RVR",
+   "line": 94,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_insufficient_balance",
+    "test_balance_checked_before_phone"
+   ]
+  },
+  {
+   "id": "m035",
+   "op": "CRP",
+   "line": 94,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_insufficient_balance",
+    "test_balance_checked_before_phone"
+   ]
+  },
+  {
+   "id": "m036",
+   "op": "CRP",
+   "line": 94,
+   "desc": "'Insufficient balance' -> 'XXInsufficient balanceXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_insufficient_balance",
+    "test_balance_checked_before_phone"
+   ]
+  },
+  {
+   "id": "m037",
+   "op": "COI",
+   "line": 95,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_recharge",
+    "test_minimum_amount_ok",
+    "test_maximum_amount_ok",
+    "test_exact_balance_ok",
+    "test_integer_phone_number_with_11_digits",
+    "test_short_phone_number",
+    "test_long_phone_number",
+    "test_empty_phone_number"
+   ]
+  },
+  {
+   "id": "m038",
+   "op": "ROR",
+   "line": 95,
+   "desc": "NotEq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_long_phone_number"
+   ]
+  },
+  {
+   "id": "m039",
+   "op": "ROR",
+   "line": 95,
+   "desc": "NotEq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_recharge",
+    "test_minimum_amount_ok",
+    "test_maximum_amount_ok",
+    "test_exact_balance_ok",
+    "test_integer_phone_number_with_11_digits",
+    "test_long_phone_number"
+   ]
+  },
+  {
+   "id": "m040",
+   "op": "ROR",
+   "line": 95,
+   "desc": "NotEq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_short_phone_number",
+    "test_empty_phone_number"
+   ]
+  },
+  {
+   "id": "m041",
+   "op": "ROR",
+   "line": 95,
+   "desc": "NotEq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_recharge",
+    "test_minimum_amount_ok",
+    "test_maximum_amount_ok",
+    "test_exact_balance_ok",
+    "test_integer_phone_number_with_11_digits",
+    "test_short_phone_number",
+    "test_empty_phone_number"
+   ]
+  },
+  {
+   "id": "m042",
+   "op": "ROR",
+   "line": 95,
+   "desc": "NotEq -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_recharge",
+    "test_minimum_amount_ok",
+    "test_maximum_amount_ok",
+    "test_exact_balance_ok",
+    "test_integer_phone_number_with_11_digits",
+    "test_short_phone_number",
+    "test_long_phone_number",
+    "test_empty_phone_number"
+   ]
+  },
+  {
+   "id": "m043",
+   "op": "CRP",
+   "line": 95,
+   "desc": "11 -> 12",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_recharge",
+    "test_minimum_amount_ok",
+    "test_maximum_amount_ok",
+    "test_exact_balance_ok",
+    "test_integer_phone_number_with_11_digits",
+    "test_long_phone_number"
+   ]
+  },
+  {
+   "id": "m044",
+   "op": "CRP",
+   "line": 95,
+   "desc": "11 -> 10",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_recharge",
+    "test_minimum_amount_ok",
+    "test_maximum_amount_ok",
+    "test_exact_balance_ok",
+    "test_integer_phone_number_with_11_digits",
+    "test_short_phone_number"
+   ]
+  },
+  {
+   "id": "m045",
+   "op": "RVR",
+   "line": 96,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_short_phone_number",
+    "test_long_phone_number",
+    "test_empty_phone_number"
+   ]
+  },
+  {
+   "id": "m046",
+   "op": "CRP",
+   "line": 96,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_short_phone_number",
+    "test_long_phone_number",
+    "test_empty_phone_number"
+   ]
+  },
+  {
+   "id": "m047",
+   "op": "CRP",
+   "line": 96,
+   "desc": "'Invalid phone number' -> 'XXInvalid phone numberXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_short_phone_number",
+    "test_long_phone_number",
+    "test_empty_phone_number"
+   ]
+  },
+  {
+   "id": "m048",
+   "op": "ASR",
+   "line": 97,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_recharge",
+    "test_minimum_amount_ok",
+    "test_maximum_amount_ok",
+    "test_exact_balance_ok"
+   ]
+  },
+  {
+   "id": "m049",
+   "op": "CRP",
+   "line": 97,
+   "desc": "'balance' -> 'XXbalanceXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_recharge",
+    "test_minimum_amount_ok",
+    "test_maximum_amount_ok",
+    "test_exact_balance_ok",
+    "test_integer_phone_number_with_11_digits"
+   ]
+  },
+  {
+   "id": "m050",
+   "op": "RVR",
+   "line": 98,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_recharge",
+    "test_minimum_amount_ok",
+    "test_maximum_amount_ok",
+    "test_exact_balance_ok",
+    "test_integer_phone_number_with_11_digits"
+   ]
+  },
+  {
+   "id": "m051",
+   "op": "CRP",
+   "line": 98,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_recharge",
+    "test_minimum_amount_ok",
+    "test_maximum_amount_ok",
+    "test_exact_balance_ok",
+    "test_integer_phone_number_with_11_digits"
+   ]
+  }
+ ],
+ "mutants_generated": 52
+}

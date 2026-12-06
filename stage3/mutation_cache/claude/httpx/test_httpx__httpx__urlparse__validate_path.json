@@ -1,0 +1,224 @@
+{
+ "key": "a48df1f06f0595685941265f8e1d55c049186b71",
+ "module": "claude/httpx/test_httpx__httpx__urlparse__validate_path.py",
+ "target": "httpx__httpx._urlparse__validate_path",
+ "target_file": "research_projects/httpx/httpx/_urlparse.py",
+ "function": "validate_path",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_authority_empty_path_ok[0]": "passed",
+  "test_authority_empty_path_ok[1]": "passed",
+  "test_authority_slash_path_ok": "passed",
+  "test_authority_double_slash_path_ok": "passed",
+  "test_authority_path_without_slash_raises": "passed",
+  "test_authority_without_scheme_path_without_slash_raises": "passed",
+  "test_relative_normal_path_ok": "passed",
+  "test_relative_empty_path_ok": "passed",
+  "test_relative_double_slash_raises": "passed",
+  "test_relative_colon_raises": "passed",
+  "test_relative_colon_later_ok": "passed",
+  "test_scheme_without_authority_allows_double_slash": "passed",
+  "test_scheme_without_authority_allows_colon": "passed",
+  "test_scheme_without_authority_allows_relative": "passed",
+  "test_invalid_url_is_value_error_subclass_or_exception": "passed",
+  "test_none_path_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 429,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_authority_path_without_slash_raises",
+    "test_authority_without_scheme_path_without_slash_raises",
+    "test_relative_normal_path_ok",
+    "test_relative_colon_raises",
+    "test_relative_colon_later_ok",
+    "test_scheme_without_authority_allows_colon",
+    "test_scheme_without_authority_allows_relative",
+    "test_invalid_url_is_value_error_subclass_or_exception"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "COI",
+   "line": 432,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_authority_empty_path_ok[0]",
+    "test_authority_empty_path_ok[1]",
+    "test_authority_slash_path_ok",
+    "test_authority_double_slash_path_ok",
+    "test_authority_path_without_slash_raises",
+    "test_authority_without_scheme_path_without_slash_raises",
+    "test_invalid_url_is_value_error_subclass_or_exception"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "LCR",
+   "line": 432,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_authority_empty_path_ok[0]",
+    "test_authority_empty_path_ok[1]",
+    "test_authority_slash_path_ok",
+    "test_authority_double_slash_path_ok"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "UOD",
+   "line": 432,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_authority_slash_path_ok",
+    "test_authority_double_slash_path_ok",
+    "test_authority_path_without_slash_raises",
+    "test_authority_without_scheme_path_without_slash_raises",
+    "test_invalid_url_is_value_error_subclass_or_exception"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 432,
+   "desc": "'/' -> 'XX/XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_authority_slash_path_ok",
+    "test_authority_double_slash_path_ok"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 433,
+   "desc": "\"For absolute URLs, path must be empty or begin with '/'\" -> \"XXFor absolute URL",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "COI",
+   "line": 435,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_authority_double_slash_path_ok",
+    "test_relative_double_slash_raises",
+    "test_relative_colon_raises",
+    "test_scheme_without_authority_allows_double_slash",
+    "test_scheme_without_authority_allows_colon",
+    "test_none_path_raises_type_error"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "LCR",
+   "line": 435,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_scheme_without_authority_allows_double_slash",
+    "test_scheme_without_authority_allows_colon"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "UOD",
+   "line": 435,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_relative_double_slash_raises",
+    "test_relative_colon_raises",
+    "test_scheme_without_authority_allows_double_slash",
+    "test_scheme_without_authority_allows_colon",
+    "test_none_path_raises_type_error"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "UOD",
+   "line": 435,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_relative_double_slash_raises",
+    "test_relative_colon_raises",
+    "test_none_path_raises_type_error"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "COI",
+   "line": 438,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_relative_normal_path_ok",
+    "test_relative_empty_path_ok",
+    "test_relative_double_slash_raises",
+    "test_relative_colon_raises",
+    "test_relative_colon_later_ok"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 438,
+   "desc": "'//' -> 'XX//XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_relative_double_slash_raises"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 439,
+   "desc": "\"Relative URLs cannot have a path starting with '//'\" -> \"XXRelative URLs cannot",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "COI",
+   "line": 443,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_relative_normal_path_ok",
+    "test_relative_empty_path_ok",
+    "test_relative_colon_raises",
+    "test_relative_colon_later_ok"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 443,
+   "desc": "':' -> 'XX:XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_relative_colon_raises"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 444,
+   "desc": "\"Relative URLs cannot have a path starting with ':'\" -> \"XXRelative URLs cannot ",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 16
+}

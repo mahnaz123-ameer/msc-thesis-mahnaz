@@ -1,0 +1,211 @@
+{
+ "key": "f6e8f3f22ab14209f9ebb0e9cdf50fa718ec8890",
+ "module": "claude/03_hospital_management/test_03_hospital_management__medicine__is_stock_low.py",
+ "target": "03_hospital_management__medicine__is_stock_low",
+ "target_file": "research_projects/03_hospital_management/medicine.py",
+ "function": "is_stock_low",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_stock_above_reorder_level_is_not_low": "passed",
+  "test_stock_below_reorder_level_is_low": "passed",
+  "test_stock_equal_to_reorder_level_is_low": "passed",
+  "test_zero_stock_zero_reorder_level_is_low": "passed",
+  "test_one_above_reorder_level_is_not_low": "passed",
+  "test_zero_stock_is_low": "passed",
+  "test_unknown_medicine_returns_false": "passed",
+  "test_empty_inventory_returns_false": "passed",
+  "test_none_id_returns_false": "passed",
+  "test_float_values": "passed",
+  "test_does_not_modify_inventory": "passed",
+  "test_missing_reorder_level_raises_key_error": "passed",
+  "test_none_stock_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 51,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_stock_below_reorder_level_is_low",
+    "test_stock_equal_to_reorder_level_is_low",
+    "test_zero_stock_zero_reorder_level_is_low",
+    "test_zero_stock_is_low",
+    "test_unknown_medicine_returns_false",
+    "test_empty_inventory_returns_false",
+    "test_none_id_returns_false",
+    "test_float_values",
+    "test_missing_reorder_level_raises_key_error",
+    "test_none_stock_raises_type_error"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 51,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_stock_below_reorder_level_is_low",
+    "test_stock_equal_to_reorder_level_is_low",
+    "test_zero_stock_zero_reorder_level_is_low",
+    "test_zero_stock_is_low",
+    "test_unknown_medicine_returns_false",
+    "test_empty_inventory_returns_false",
+    "test_none_id_returns_false",
+    "test_float_values",
+    "test_missing_reorder_level_raises_key_error",
+    "test_none_stock_raises_type_error"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 52,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_medicine_returns_false",
+    "test_empty_inventory_returns_false",
+    "test_none_id_returns_false"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 52,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_medicine_returns_false",
+    "test_empty_inventory_returns_false",
+    "test_none_id_returns_false"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 53,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_stock_above_reorder_level_is_not_low",
+    "test_stock_below_reorder_level_is_low",
+    "test_stock_equal_to_reorder_level_is_low",
+    "test_zero_stock_zero_reorder_level_is_low",
+    "test_one_above_reorder_level_is_not_low",
+    "test_zero_stock_is_low",
+    "test_float_values",
+    "test_missing_reorder_level_raises_key_error",
+    "test_none_stock_raises_type_error"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 53,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_stock_equal_to_reorder_level_is_low",
+    "test_zero_stock_zero_reorder_level_is_low"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 53,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_stock_above_reorder_level_is_not_low",
+    "test_stock_below_reorder_level_is_low",
+    "test_stock_equal_to_reorder_level_is_low",
+    "test_zero_stock_zero_reorder_level_is_low",
+    "test_one_above_reorder_level_is_not_low",
+    "test_zero_stock_is_low",
+    "test_float_values"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 53,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_stock_above_reorder_level_is_not_low",
+    "test_stock_below_reorder_level_is_low",
+    "test_one_above_reorder_level_is_not_low",
+    "test_zero_stock_is_low",
+    "test_float_values"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 53,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_stock_below_reorder_level_is_low",
+    "test_zero_stock_is_low",
+    "test_float_values",
+    "test_none_stock_raises_type_error"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 53,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_stock_above_reorder_level_is_not_low",
+    "test_stock_equal_to_reorder_level_is_low",
+    "test_zero_stock_zero_reorder_level_is_low",
+    "test_one_above_reorder_level_is_not_low",
+    "test_none_stock_raises_type_error"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 53,
+   "desc": "'stock' -> 'XXstockXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_stock_above_reorder_level_is_not_low",
+    "test_stock_below_reorder_level_is_low",
+    "test_stock_equal_to_reorder_level_is_low",
+    "test_zero_stock_zero_reorder_level_is_low",
+    "test_one_above_reorder_level_is_not_low",
+    "test_zero_stock_is_low",
+    "test_float_values",
+    "test_does_not_modify_inventory",
+    "test_none_stock_raises_type_error"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 53,
+   "desc": "'reorder_level' -> 'XXreorder_levelXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_stock_above_reorder_level_is_not_low",
+    "test_stock_below_reorder_level_is_low",
+    "test_stock_equal_to_reorder_level_is_low",
+    "test_zero_stock_zero_reorder_level_is_low",
+    "test_one_above_reorder_level_is_not_low",
+    "test_zero_stock_is_low",
+    "test_float_values",
+    "test_does_not_modify_inventory",
+    "test_none_stock_raises_type_error"
+   ]
+  }
+ ],
+ "mutants_generated": 12
+}

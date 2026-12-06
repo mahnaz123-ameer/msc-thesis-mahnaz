@@ -1,0 +1,308 @@
+{
+ "key": "d13ebf7047627156fe85052bb379257ad038fa69",
+ "module": "chatgpt/01_university_management/test_01_university_management__fees__calculate_hostel_fee.py",
+ "target": "01_university_management__fees__calculate_hostel_fee",
+ "target_file": "research_projects/01_university_management/fees.py",
+ "function": "calculate_hostel_fee",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_calculate_hostel_fee_01_normal_example": "passed",
+  "test_calculate_hostel_fee_02_zero_months": "passed",
+  "test_calculate_hostel_fee_03_one_months": "passed",
+  "test_calculate_hostel_fee_04_months": "passed",
+  "test_calculate_hostel_fee_05_months": "passed",
+  "test_calculate_hostel_fee_06_negative_months": "passed",
+  "test_calculate_hostel_fee_07_lower_boundary_months": "passed",
+  "test_calculate_hostel_fee_08_upper_boundary_months": "passed",
+  "test_calculate_hostel_fee_09_room_type": "passed",
+  "test_calculate_hostel_fee_10_empty_string_room_type": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 79,
+   "desc": "'single' -> 'XXsingleXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_hostel_fee_01_normal_example",
+    "test_calculate_hostel_fee_02_zero_months",
+    "test_calculate_hostel_fee_03_one_months",
+    "test_calculate_hostel_fee_04_months",
+    "test_calculate_hostel_fee_05_months",
+    "test_calculate_hostel_fee_07_lower_boundary_months",
+    "test_calculate_hostel_fee_08_upper_boundary_months"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 81,
+   "desc": "'single' -> 'XXsingleXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_hostel_fee_01_normal_example",
+    "test_calculate_hostel_fee_02_zero_months",
+    "test_calculate_hostel_fee_03_one_months",
+    "test_calculate_hostel_fee_04_months",
+    "test_calculate_hostel_fee_05_months",
+    "test_calculate_hostel_fee_07_lower_boundary_months",
+    "test_calculate_hostel_fee_08_upper_boundary_months"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 81,
+   "desc": "'double' -> 'XXdoubleXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 81,
+   "desc": "'dormitory' -> 'XXdormitoryXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 81,
+   "desc": "8000 -> 8001",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_hostel_fee_01_normal_example",
+    "test_calculate_hostel_fee_03_one_months",
+    "test_calculate_hostel_fee_04_months",
+    "test_calculate_hostel_fee_05_months",
+    "test_calculate_hostel_fee_07_lower_boundary_months",
+    "test_calculate_hostel_fee_08_upper_boundary_months"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 81,
+   "desc": "8000 -> 7999",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_hostel_fee_01_normal_example",
+    "test_calculate_hostel_fee_03_one_months",
+    "test_calculate_hostel_fee_04_months",
+    "test_calculate_hostel_fee_05_months",
+    "test_calculate_hostel_fee_07_lower_boundary_months",
+    "test_calculate_hostel_fee_08_upper_boundary_months"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 81,
+   "desc": "5000 -> 5001",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 81,
+   "desc": "5000 -> 4999",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 81,
+   "desc": "3000 -> 3001",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 81,
+   "desc": "3000 -> 2999",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "COI",
+   "line": 82,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_hostel_fee_01_normal_example",
+    "test_calculate_hostel_fee_02_zero_months",
+    "test_calculate_hostel_fee_03_one_months",
+    "test_calculate_hostel_fee_04_months",
+    "test_calculate_hostel_fee_05_months",
+    "test_calculate_hostel_fee_06_negative_months",
+    "test_calculate_hostel_fee_07_lower_boundary_months",
+    "test_calculate_hostel_fee_08_upper_boundary_months"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 82,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_hostel_fee_02_zero_months"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 82,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_hostel_fee_01_normal_example",
+    "test_calculate_hostel_fee_03_one_months",
+    "test_calculate_hostel_fee_04_months",
+    "test_calculate_hostel_fee_05_months",
+    "test_calculate_hostel_fee_06_negative_months",
+    "test_calculate_hostel_fee_07_lower_boundary_months",
+    "test_calculate_hostel_fee_08_upper_boundary_months"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 82,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_hostel_fee_01_normal_example",
+    "test_calculate_hostel_fee_02_zero_months",
+    "test_calculate_hostel_fee_03_one_months",
+    "test_calculate_hostel_fee_04_months",
+    "test_calculate_hostel_fee_05_months",
+    "test_calculate_hostel_fee_06_negative_months",
+    "test_calculate_hostel_fee_07_lower_boundary_months",
+    "test_calculate_hostel_fee_08_upper_boundary_months"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 82,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_hostel_fee_02_zero_months",
+    "test_calculate_hostel_fee_06_negative_months"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 82,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_hostel_fee_01_normal_example",
+    "test_calculate_hostel_fee_03_one_months",
+    "test_calculate_hostel_fee_04_months",
+    "test_calculate_hostel_fee_05_months",
+    "test_calculate_hostel_fee_07_lower_boundary_months",
+    "test_calculate_hostel_fee_08_upper_boundary_months"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 82,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_hostel_fee_02_zero_months"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 82,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_hostel_fee_06_negative_months"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "COI",
+   "line": 84,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_hostel_fee_01_normal_example",
+    "test_calculate_hostel_fee_02_zero_months",
+    "test_calculate_hostel_fee_03_one_months",
+    "test_calculate_hostel_fee_04_months",
+    "test_calculate_hostel_fee_05_months",
+    "test_calculate_hostel_fee_07_lower_boundary_months",
+    "test_calculate_hostel_fee_08_upper_boundary_months",
+    "test_calculate_hostel_fee_09_room_type",
+    "test_calculate_hostel_fee_10_empty_string_room_type"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 84,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_hostel_fee_01_normal_example",
+    "test_calculate_hostel_fee_02_zero_months",
+    "test_calculate_hostel_fee_03_one_months",
+    "test_calculate_hostel_fee_04_months",
+    "test_calculate_hostel_fee_05_months",
+    "test_calculate_hostel_fee_07_lower_boundary_months",
+    "test_calculate_hostel_fee_08_upper_boundary_months",
+    "test_calculate_hostel_fee_09_room_type",
+    "test_calculate_hostel_fee_10_empty_string_room_type"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "RVR",
+   "line": 86,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_hostel_fee_01_normal_example",
+    "test_calculate_hostel_fee_02_zero_months",
+    "test_calculate_hostel_fee_03_one_months",
+    "test_calculate_hostel_fee_04_months",
+    "test_calculate_hostel_fee_05_months",
+    "test_calculate_hostel_fee_07_lower_boundary_months",
+    "test_calculate_hostel_fee_08_upper_boundary_months"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "AOR",
+   "line": 86,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_hostel_fee_01_normal_example",
+    "test_calculate_hostel_fee_02_zero_months",
+    "test_calculate_hostel_fee_03_one_months",
+    "test_calculate_hostel_fee_04_months",
+    "test_calculate_hostel_fee_05_months",
+    "test_calculate_hostel_fee_07_lower_boundary_months",
+    "test_calculate_hostel_fee_08_upper_boundary_months"
+   ]
+  }
+ ],
+ "mutants_generated": 22
+}

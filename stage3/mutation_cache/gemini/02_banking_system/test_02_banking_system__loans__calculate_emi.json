@@ -1,0 +1,579 @@
+{
+ "key": "580a3d75059fefb813d452bb89af88e90df665bb",
+ "module": "gemini/02_banking_system/test_02_banking_system__loans__calculate_emi.py",
+ "target": "02_banking_system__loans__calculate_emi",
+ "target_file": "research_projects/02_banking_system/loans.py",
+ "function": "calculate_emi",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_calculate_emi_normal_case": "passed",
+  "test_calculate_emi_zero_interest": "passed",
+  "test_calculate_emi_zero_interest_rounding": "passed",
+  "test_calculate_emi_zero_principal": "passed",
+  "test_calculate_emi_negative_principal": "passed",
+  "test_calculate_emi_zero_tenure": "passed",
+  "test_calculate_emi_negative_tenure": "passed",
+  "test_calculate_emi_float_tenure_or_values": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 56,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_emi_normal_case",
+    "test_calculate_emi_zero_interest",
+    "test_calculate_emi_zero_interest_rounding",
+    "test_calculate_emi_zero_principal",
+    "test_calculate_emi_negative_principal",
+    "test_calculate_emi_zero_tenure",
+    "test_calculate_emi_negative_tenure",
+    "test_calculate_emi_float_tenure_or_values"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 56,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_emi_zero_principal",
+    "test_calculate_emi_negative_principal",
+    "test_calculate_emi_zero_tenure",
+    "test_calculate_emi_negative_tenure"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 56,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_emi_zero_principal"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 56,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_emi_normal_case",
+    "test_calculate_emi_zero_interest",
+    "test_calculate_emi_zero_interest_rounding",
+    "test_calculate_emi_zero_principal",
+    "test_calculate_emi_negative_principal",
+    "test_calculate_emi_float_tenure_or_values"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 56,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_emi_normal_case",
+    "test_calculate_emi_zero_interest",
+    "test_calculate_emi_zero_interest_rounding",
+    "test_calculate_emi_negative_principal",
+    "test_calculate_emi_float_tenure_or_values"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 56,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_emi_negative_principal"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 56,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_emi_normal_case",
+    "test_calculate_emi_zero_interest",
+    "test_calculate_emi_zero_interest_rounding",
+    "test_calculate_emi_zero_principal",
+    "test_calculate_emi_float_tenure_or_values"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 56,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 56,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_emi_zero_principal"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 56,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_emi_zero_tenure"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 56,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_emi_normal_case",
+    "test_calculate_emi_zero_interest",
+    "test_calculate_emi_zero_interest_rounding",
+    "test_calculate_emi_zero_tenure",
+    "test_calculate_emi_negative_tenure",
+    "test_calculate_emi_float_tenure_or_values"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 56,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_emi_normal_case",
+    "test_calculate_emi_zero_interest",
+    "test_calculate_emi_zero_interest_rounding",
+    "test_calculate_emi_negative_tenure",
+    "test_calculate_emi_float_tenure_or_values"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 56,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_emi_negative_tenure"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 56,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_emi_normal_case",
+    "test_calculate_emi_zero_interest",
+    "test_calculate_emi_zero_interest_rounding",
+    "test_calculate_emi_zero_tenure",
+    "test_calculate_emi_float_tenure_or_values"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 56,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 56,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_emi_zero_tenure"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "COI",
+   "line": 58,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_emi_normal_case",
+    "test_calculate_emi_zero_interest",
+    "test_calculate_emi_zero_interest_rounding"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 58,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_emi_zero_interest",
+    "test_calculate_emi_zero_interest_rounding"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 58,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 58,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_emi_normal_case",
+    "test_calculate_emi_zero_interest",
+    "test_calculate_emi_zero_interest_rounding"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 58,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_emi_normal_case"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 58,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_emi_normal_case",
+    "test_calculate_emi_zero_interest",
+    "test_calculate_emi_zero_interest_rounding"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 58,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_emi_zero_interest",
+    "test_calculate_emi_zero_interest_rounding"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 58,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_emi_zero_interest",
+    "test_calculate_emi_zero_interest_rounding"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "RVR",
+   "line": 59,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_emi_zero_interest",
+    "test_calculate_emi_zero_interest_rounding"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "AOR",
+   "line": 59,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_emi_zero_interest",
+    "test_calculate_emi_zero_interest_rounding"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 59,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_emi_zero_interest_rounding"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 59,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_emi_zero_interest_rounding"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "AOR",
+   "line": 60,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_emi_normal_case"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "AOR",
+   "line": 60,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_emi_normal_case"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "CRP",
+   "line": 60,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_emi_normal_case"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "CRP",
+   "line": 60,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_emi_normal_case"
+   ]
+  },
+  {
+   "id": "m032",
+   "op": "CRP",
+   "line": 60,
+   "desc": "12 -> 13",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_emi_normal_case"
+   ]
+  },
+  {
+   "id": "m033",
+   "op": "CRP",
+   "line": 60,
+   "desc": "12 -> 11",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_emi_normal_case"
+   ]
+  },
+  {
+   "id": "m034",
+   "op": "AOR",
+   "line": 61,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_emi_normal_case"
+   ]
+  },
+  {
+   "id": "m035",
+   "op": "AOR",
+   "line": 61,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_emi_normal_case"
+   ]
+  },
+  {
+   "id": "m036",
+   "op": "AOR",
+   "line": 61,
+   "desc": "Pow -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_emi_normal_case"
+   ]
+  },
+  {
+   "id": "m037",
+   "op": "AOR",
+   "line": 61,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_emi_normal_case"
+   ]
+  },
+  {
+   "id": "m038",
+   "op": "CRP",
+   "line": 61,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_emi_normal_case"
+   ]
+  },
+  {
+   "id": "m039",
+   "op": "CRP",
+   "line": 61,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_emi_normal_case",
+    "test_calculate_emi_float_tenure_or_values"
+   ]
+  },
+  {
+   "id": "m040",
+   "op": "ASR",
+   "line": 62,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_emi_normal_case"
+   ]
+  },
+  {
+   "id": "m041",
+   "op": "AOR",
+   "line": 62,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_emi_normal_case"
+   ]
+  },
+  {
+   "id": "m042",
+   "op": "AOR",
+   "line": 62,
+   "desc": "Pow -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_emi_normal_case"
+   ]
+  },
+  {
+   "id": "m043",
+   "op": "AOR",
+   "line": 62,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_emi_normal_case",
+    "test_calculate_emi_float_tenure_or_values"
+   ]
+  },
+  {
+   "id": "m044",
+   "op": "CRP",
+   "line": 62,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_emi_normal_case",
+    "test_calculate_emi_float_tenure_or_values"
+   ]
+  },
+  {
+   "id": "m045",
+   "op": "CRP",
+   "line": 62,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_emi_normal_case",
+    "test_calculate_emi_float_tenure_or_values"
+   ]
+  },
+  {
+   "id": "m046",
+   "op": "CRP",
+   "line": 62,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_emi_normal_case",
+    "test_calculate_emi_float_tenure_or_values"
+   ]
+  },
+  {
+   "id": "m047",
+   "op": "CRP",
+   "line": 62,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_emi_normal_case"
+   ]
+  },
+  {
+   "id": "m048",
+   "op": "RVR",
+   "line": 63,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_emi_normal_case",
+    "test_calculate_emi_float_tenure_or_values"
+   ]
+  },
+  {
+   "id": "m049",
+   "op": "CRP",
+   "line": 63,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_emi_normal_case"
+   ]
+  },
+  {
+   "id": "m050",
+   "op": "CRP",
+   "line": 63,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_emi_normal_case"
+   ]
+  }
+ ],
+ "mutants_generated": 51
+}

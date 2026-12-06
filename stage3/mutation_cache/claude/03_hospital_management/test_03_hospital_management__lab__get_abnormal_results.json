@@ -1,0 +1,128 @@
+{
+ "key": "3232cc4e27af9e4054226df0c257907f1218dbf9",
+ "module": "claude/03_hospital_management/test_03_hospital_management__lab__get_abnormal_results.py",
+ "target": "03_hospital_management__lab__get_abnormal_results",
+ "target_file": "research_projects/03_hospital_management/lab.py",
+ "function": "get_abnormal_results",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_returns_only_abnormal": "passed",
+  "test_missing_is_normal_key_excluded": "passed",
+  "test_none_is_normal_excluded": "passed",
+  "test_falsy_but_not_false_excluded": "passed",
+  "test_all_normal_returns_empty": "passed",
+  "test_no_results_returns_empty": "passed",
+  "test_order_not_found_returns_empty": "passed",
+  "test_empty_orders_returns_empty": "passed",
+  "test_does_not_mutate_input": "passed",
+  "test_order_missing_results_key_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 54,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_only_abnormal",
+    "test_order_not_found_returns_empty",
+    "test_empty_orders_returns_empty",
+    "test_order_missing_results_key_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 54,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_only_abnormal",
+    "test_order_not_found_returns_empty",
+    "test_empty_orders_returns_empty",
+    "test_order_missing_results_key_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 55,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_order_not_found_returns_empty",
+    "test_empty_orders_returns_empty"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "RVR",
+   "line": 56,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_only_abnormal",
+    "test_missing_is_normal_key_excluded",
+    "test_none_is_normal_excluded",
+    "test_falsy_but_not_false_excluded",
+    "test_all_normal_returns_empty",
+    "test_no_results_returns_empty",
+    "test_order_missing_results_key_raises"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 56,
+   "desc": "'results' -> 'XXresultsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_only_abnormal",
+    "test_missing_is_normal_key_excluded",
+    "test_none_is_normal_excluded",
+    "test_falsy_but_not_false_excluded",
+    "test_all_normal_returns_empty",
+    "test_no_results_returns_empty",
+    "test_does_not_mutate_input"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 57,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_only_abnormal",
+    "test_missing_is_normal_key_excluded",
+    "test_none_is_normal_excluded",
+    "test_falsy_but_not_false_excluded",
+    "test_all_normal_returns_empty"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 57,
+   "desc": "'is_normal' -> 'XXis_normalXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_only_abnormal"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 57,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_only_abnormal",
+    "test_all_normal_returns_empty"
+   ]
+  }
+ ],
+ "mutants_generated": 8
+}

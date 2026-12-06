@@ -1,0 +1,356 @@
+{
+ "key": "3f7eeb7a33bb870a5d7dd5697e54a19865953ad2",
+ "module": "gemini/01_university_management/test_01_university_management__attendance__get_overall_attendance.py",
+ "target": "01_university_management__attendance__get_overall_attendance",
+ "target_file": "research_projects/01_university_management/attendance.py",
+ "function": "get_overall_attendance",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_student_not_in_records": "passed",
+  "test_single_course_normal_attendance": "passed",
+  "test_multiple_courses_normal_attendance": "passed",
+  "test_zero_total_classes": "passed",
+  "test_empty_courses_record": "passed",
+  "test_rounding_attendance": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 110,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_student_not_in_records",
+    "test_single_course_normal_attendance",
+    "test_multiple_courses_normal_attendance",
+    "test_rounding_attendance"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 110,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_student_not_in_records",
+    "test_single_course_normal_attendance",
+    "test_multiple_courses_normal_attendance",
+    "test_rounding_attendance"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 111,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_student_not_in_records"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 111,
+   "desc": "0.0 -> 1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_student_not_in_records"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 111,
+   "desc": "0.0 -> -1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_student_not_in_records"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 112,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_single_course_normal_attendance",
+    "test_multiple_courses_normal_attendance",
+    "test_rounding_attendance"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 112,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_single_course_normal_attendance",
+    "test_multiple_courses_normal_attendance",
+    "test_rounding_attendance"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 113,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_single_course_normal_attendance",
+    "test_multiple_courses_normal_attendance",
+    "test_rounding_attendance"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 113,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_single_course_normal_attendance",
+    "test_multiple_courses_normal_attendance",
+    "test_rounding_attendance"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ASR",
+   "line": 115,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_single_course_normal_attendance",
+    "test_multiple_courses_normal_attendance",
+    "test_rounding_attendance"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ASR",
+   "line": 116,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_single_course_normal_attendance",
+    "test_multiple_courses_normal_attendance",
+    "test_rounding_attendance"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "COI",
+   "line": 117,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_single_course_normal_attendance",
+    "test_multiple_courses_normal_attendance",
+    "test_zero_total_classes",
+    "test_empty_courses_record",
+    "test_rounding_attendance"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 117,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_total_classes",
+    "test_empty_courses_record"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 117,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 117,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_single_course_normal_attendance",
+    "test_multiple_courses_normal_attendance",
+    "test_zero_total_classes",
+    "test_empty_courses_record",
+    "test_rounding_attendance"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 117,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_single_course_normal_attendance",
+    "test_multiple_courses_normal_attendance",
+    "test_rounding_attendance"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "ROR",
+   "line": 117,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_single_course_normal_attendance",
+    "test_multiple_courses_normal_attendance",
+    "test_zero_total_classes",
+    "test_empty_courses_record",
+    "test_rounding_attendance"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 117,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_total_classes",
+    "test_empty_courses_record"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 117,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_total_classes",
+    "test_empty_courses_record"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "RVR",
+   "line": 118,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_total_classes",
+    "test_empty_courses_record"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 118,
+   "desc": "0.0 -> 1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_total_classes",
+    "test_empty_courses_record"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 118,
+   "desc": "0.0 -> -1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_total_classes",
+    "test_empty_courses_record"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "RVR",
+   "line": 119,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_single_course_normal_attendance",
+    "test_multiple_courses_normal_attendance",
+    "test_rounding_attendance"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "AOR",
+   "line": 119,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_single_course_normal_attendance",
+    "test_multiple_courses_normal_attendance",
+    "test_rounding_attendance"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "AOR",
+   "line": 119,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_single_course_normal_attendance",
+    "test_multiple_courses_normal_attendance",
+    "test_rounding_attendance"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 119,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_single_course_normal_attendance",
+    "test_multiple_courses_normal_attendance",
+    "test_rounding_attendance"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 119,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_single_course_normal_attendance",
+    "test_multiple_courses_normal_attendance",
+    "test_rounding_attendance"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 119,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_rounding_attendance"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 119,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_rounding_attendance"
+   ]
+  }
+ ],
+ "mutants_generated": 29
+}

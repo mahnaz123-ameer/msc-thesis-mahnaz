@@ -1,0 +1,446 @@
+{
+ "key": "a4442c3b031648f34991e7f68616201ca877870c",
+ "module": "claude/05_ride_sharing/test_05_ride_sharing__rider__deduct_wallet.py",
+ "target": "05_ride_sharing__rider__deduct_wallet",
+ "target_file": "research_projects/05_ride_sharing/rider.py",
+ "function": "deduct_wallet",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_deduct_success": "passed",
+  "test_deduct_entire_balance": "passed",
+  "test_deduct_float_amount": "passed",
+  "test_insufficient_balance": "passed",
+  "test_zero_balance_insufficient": "passed",
+  "test_rider_not_found": "passed",
+  "test_zero_amount_invalid": "passed",
+  "test_negative_amount_invalid": "passed",
+  "test_check_order_not_found_first": "passed",
+  "test_check_order_invalid_before_insufficient": "passed",
+  "test_successive_deductions": "passed",
+  "test_string_amount_raises": "passed",
+  "test_missing_wallet_key_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 34,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_deduct_success",
+    "test_deduct_entire_balance",
+    "test_deduct_float_amount",
+    "test_insufficient_balance",
+    "test_zero_balance_insufficient",
+    "test_rider_not_found",
+    "test_zero_amount_invalid",
+    "test_negative_amount_invalid",
+    "test_check_order_not_found_first",
+    "test_check_order_invalid_before_insufficient",
+    "test_successive_deductions",
+    "test_string_amount_raises",
+    "test_missing_wallet_key_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 34,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_deduct_success",
+    "test_deduct_entire_balance",
+    "test_deduct_float_amount",
+    "test_insufficient_balance",
+    "test_zero_balance_insufficient",
+    "test_rider_not_found",
+    "test_zero_amount_invalid",
+    "test_negative_amount_invalid",
+    "test_check_order_not_found_first",
+    "test_check_order_invalid_before_insufficient",
+    "test_successive_deductions",
+    "test_string_amount_raises",
+    "test_missing_wallet_key_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 35,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_rider_not_found",
+    "test_check_order_not_found_first"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 35,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_rider_not_found",
+    "test_check_order_not_found_first"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 35,
+   "desc": "'Rider not found' -> 'XXRider not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_rider_not_found",
+    "test_check_order_not_found_first"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 36,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_deduct_success",
+    "test_deduct_entire_balance",
+    "test_deduct_float_amount",
+    "test_insufficient_balance",
+    "test_zero_balance_insufficient",
+    "test_zero_amount_invalid",
+    "test_negative_amount_invalid",
+    "test_check_order_invalid_before_insufficient",
+    "test_successive_deductions",
+    "test_missing_wallet_key_raises"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 36,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_amount_invalid",
+    "test_check_order_invalid_before_insufficient"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 36,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_deduct_success",
+    "test_deduct_entire_balance",
+    "test_deduct_float_amount",
+    "test_insufficient_balance",
+    "test_zero_balance_insufficient",
+    "test_zero_amount_invalid",
+    "test_negative_amount_invalid",
+    "test_check_order_invalid_before_insufficient",
+    "test_successive_deductions",
+    "test_missing_wallet_key_raises"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 36,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_deduct_success",
+    "test_deduct_entire_balance",
+    "test_deduct_float_amount",
+    "test_insufficient_balance",
+    "test_zero_balance_insufficient",
+    "test_negative_amount_invalid",
+    "test_successive_deductions",
+    "test_missing_wallet_key_raises"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 36,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_amount_invalid"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 36,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_deduct_success",
+    "test_deduct_entire_balance",
+    "test_deduct_float_amount",
+    "test_insufficient_balance",
+    "test_zero_balance_insufficient",
+    "test_zero_amount_invalid",
+    "test_check_order_invalid_before_insufficient",
+    "test_successive_deductions",
+    "test_string_amount_raises",
+    "test_missing_wallet_key_raises"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 36,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_deduct_float_amount",
+    "test_zero_balance_insufficient"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 36,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_amount_invalid",
+    "test_check_order_invalid_before_insufficient"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "RVR",
+   "line": 37,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_amount_invalid",
+    "test_negative_amount_invalid",
+    "test_check_order_invalid_before_insufficient"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 37,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_amount_invalid",
+    "test_negative_amount_invalid",
+    "test_check_order_invalid_before_insufficient"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 37,
+   "desc": "'Invalid amount' -> 'XXInvalid amountXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_amount_invalid",
+    "test_negative_amount_invalid",
+    "test_check_order_invalid_before_insufficient"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "COI",
+   "line": 38,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_deduct_success",
+    "test_deduct_entire_balance",
+    "test_deduct_float_amount",
+    "test_insufficient_balance",
+    "test_zero_balance_insufficient",
+    "test_successive_deductions"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 38,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_deduct_entire_balance"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 38,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_deduct_success",
+    "test_deduct_float_amount",
+    "test_insufficient_balance",
+    "test_zero_balance_insufficient",
+    "test_successive_deductions"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 38,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_deduct_success",
+    "test_deduct_entire_balance",
+    "test_deduct_float_amount",
+    "test_insufficient_balance",
+    "test_zero_balance_insufficient",
+    "test_successive_deductions"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 38,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_deduct_entire_balance",
+    "test_insufficient_balance",
+    "test_zero_balance_insufficient",
+    "test_successive_deductions"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 38,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_deduct_success",
+    "test_deduct_float_amount",
+    "test_successive_deductions"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 38,
+   "desc": "'wallet_balance' -> 'XXwallet_balanceXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_deduct_success",
+    "test_deduct_entire_balance",
+    "test_deduct_float_amount",
+    "test_insufficient_balance",
+    "test_zero_balance_insufficient",
+    "test_successive_deductions"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "RVR",
+   "line": 39,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_insufficient_balance",
+    "test_zero_balance_insufficient",
+    "test_successive_deductions"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 39,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_insufficient_balance",
+    "test_zero_balance_insufficient",
+    "test_successive_deductions"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 39,
+   "desc": "'Insufficient wallet balance' -> 'XXInsufficient wallet balanceXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_insufficient_balance",
+    "test_zero_balance_insufficient",
+    "test_successive_deductions"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "ASR",
+   "line": 40,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_deduct_success",
+    "test_deduct_entire_balance",
+    "test_deduct_float_amount",
+    "test_successive_deductions"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 40,
+   "desc": "'wallet_balance' -> 'XXwallet_balanceXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_deduct_success",
+    "test_deduct_entire_balance",
+    "test_deduct_float_amount",
+    "test_successive_deductions"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "RVR",
+   "line": 41,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_deduct_success",
+    "test_deduct_entire_balance"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "CRP",
+   "line": 41,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_deduct_success",
+    "test_deduct_entire_balance"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "CRP",
+   "line": 41,
+   "desc": "'Payment deducted' -> 'XXPayment deductedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_deduct_success",
+    "test_deduct_entire_balance"
+   ]
+  }
+ ],
+ "mutants_generated": 31
+}

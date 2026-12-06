@@ -1,0 +1,422 @@
+{
+ "key": "2ed63df80a9d9e5bf36624eb6a65dbfbe1de058e",
+ "module": "gemini/04_ecommerce_system/test_04_ecommerce_system__product__calculate_discount_percentage.py",
+ "target": "04_ecommerce_system__product__calculate_discount_percentage",
+ "target_file": "research_projects/04_ecommerce_system/product.py",
+ "function": "calculate_discount_percentage",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_standard_integer_discount": "passed",
+  "test_standard_float_discount": "passed",
+  "test_repeating_decimal_rounding": "passed",
+  "test_small_percentage_discount": "passed",
+  "test_no_discount_equal_prices": "passed",
+  "test_full_discount_zero_current_price": "passed",
+  "test_current_price_greater_than_original_price": "passed",
+  "test_zero_original_price_returns_none": "passed",
+  "test_both_prices_zero_returns_none": "passed",
+  "test_negative_original_price_returns_none": "passed",
+  "test_negative_current_price_with_positive_original": "passed",
+  "test_very_small_positive_prices": "passed",
+  "test_very_large_prices": "passed",
+  "test_none_original_price_raises_type_error": "passed",
+  "test_none_current_price_with_positive_original_raises_type_error": "passed",
+  "test_none_current_price_with_non_positive_original_returns_none": "passed",
+  "test_string_inputs_raise_type_error": "passed",
+  "test_non_numeric_collection_inputs_raise_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 119,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_integer_discount",
+    "test_standard_float_discount",
+    "test_repeating_decimal_rounding",
+    "test_small_percentage_discount",
+    "test_no_discount_equal_prices",
+    "test_full_discount_zero_current_price",
+    "test_current_price_greater_than_original_price",
+    "test_zero_original_price_returns_none",
+    "test_both_prices_zero_returns_none",
+    "test_negative_original_price_returns_none",
+    "test_negative_current_price_with_positive_original",
+    "test_very_small_positive_prices",
+    "test_very_large_prices",
+    "test_none_current_price_with_positive_original_raises_type_error",
+    "test_none_current_price_with_non_positive_original_returns_none",
+    "test_string_inputs_raise_type_error",
+    "test_non_numeric_collection_inputs_raise_type_error"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 119,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_original_price_returns_none",
+    "test_both_prices_zero_returns_none",
+    "test_none_current_price_with_non_positive_original_returns_none"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 119,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_integer_discount",
+    "test_standard_float_discount",
+    "test_repeating_decimal_rounding",
+    "test_small_percentage_discount",
+    "test_no_discount_equal_prices",
+    "test_full_discount_zero_current_price",
+    "test_current_price_greater_than_original_price",
+    "test_zero_original_price_returns_none",
+    "test_both_prices_zero_returns_none",
+    "test_negative_original_price_returns_none",
+    "test_negative_current_price_with_positive_original",
+    "test_very_small_positive_prices",
+    "test_very_large_prices",
+    "test_none_current_price_with_positive_original_raises_type_error",
+    "test_none_current_price_with_non_positive_original_returns_none",
+    "test_string_inputs_raise_type_error",
+    "test_non_numeric_collection_inputs_raise_type_error"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 119,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_integer_discount",
+    "test_standard_float_discount",
+    "test_repeating_decimal_rounding",
+    "test_small_percentage_discount",
+    "test_no_discount_equal_prices",
+    "test_full_discount_zero_current_price",
+    "test_current_price_greater_than_original_price",
+    "test_negative_original_price_returns_none",
+    "test_negative_current_price_with_positive_original",
+    "test_very_small_positive_prices",
+    "test_very_large_prices",
+    "test_none_current_price_with_positive_original_raises_type_error",
+    "test_string_inputs_raise_type_error",
+    "test_non_numeric_collection_inputs_raise_type_error"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 119,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_original_price_returns_none"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 119,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_integer_discount",
+    "test_standard_float_discount",
+    "test_repeating_decimal_rounding",
+    "test_small_percentage_discount",
+    "test_no_discount_equal_prices",
+    "test_full_discount_zero_current_price",
+    "test_current_price_greater_than_original_price",
+    "test_zero_original_price_returns_none",
+    "test_both_prices_zero_returns_none",
+    "test_negative_current_price_with_positive_original",
+    "test_very_small_positive_prices",
+    "test_very_large_prices",
+    "test_none_original_price_raises_type_error",
+    "test_none_current_price_with_positive_original_raises_type_error",
+    "test_none_current_price_with_non_positive_original_returns_none",
+    "test_string_inputs_raise_type_error",
+    "test_non_numeric_collection_inputs_raise_type_error"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 119,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_very_small_positive_prices"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 119,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_original_price_returns_none",
+    "test_both_prices_zero_returns_none",
+    "test_none_current_price_with_non_positive_original_returns_none"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "COI",
+   "line": 121,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_integer_discount",
+    "test_standard_float_discount",
+    "test_repeating_decimal_rounding",
+    "test_small_percentage_discount",
+    "test_full_discount_zero_current_price",
+    "test_current_price_greater_than_original_price",
+    "test_negative_current_price_with_positive_original",
+    "test_very_small_positive_prices",
+    "test_very_large_prices"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 121,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_integer_discount",
+    "test_standard_float_discount",
+    "test_repeating_decimal_rounding",
+    "test_small_percentage_discount",
+    "test_full_discount_zero_current_price",
+    "test_current_price_greater_than_original_price",
+    "test_negative_current_price_with_positive_original",
+    "test_very_small_positive_prices",
+    "test_very_large_prices"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 121,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_integer_discount",
+    "test_standard_float_discount",
+    "test_repeating_decimal_rounding",
+    "test_small_percentage_discount",
+    "test_full_discount_zero_current_price",
+    "test_current_price_greater_than_original_price",
+    "test_negative_current_price_with_positive_original",
+    "test_very_small_positive_prices",
+    "test_very_large_prices"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 121,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 121,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_current_price_greater_than_original_price"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 121,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_integer_discount",
+    "test_standard_float_discount",
+    "test_repeating_decimal_rounding",
+    "test_small_percentage_discount",
+    "test_full_discount_zero_current_price",
+    "test_negative_current_price_with_positive_original",
+    "test_very_small_positive_prices",
+    "test_very_large_prices",
+    "test_none_current_price_with_positive_original_raises_type_error",
+    "test_string_inputs_raise_type_error",
+    "test_non_numeric_collection_inputs_raise_type_error"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "RVR",
+   "line": 122,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_current_price_greater_than_original_price"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 122,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_current_price_greater_than_original_price"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 122,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_current_price_greater_than_original_price"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "RVR",
+   "line": 123,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_integer_discount",
+    "test_standard_float_discount",
+    "test_repeating_decimal_rounding",
+    "test_small_percentage_discount",
+    "test_no_discount_equal_prices",
+    "test_full_discount_zero_current_price",
+    "test_negative_current_price_with_positive_original",
+    "test_very_small_positive_prices",
+    "test_very_large_prices"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "AOR",
+   "line": 123,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_integer_discount",
+    "test_standard_float_discount",
+    "test_repeating_decimal_rounding",
+    "test_small_percentage_discount",
+    "test_full_discount_zero_current_price",
+    "test_negative_current_price_with_positive_original",
+    "test_very_small_positive_prices",
+    "test_very_large_prices"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "AOR",
+   "line": 123,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_integer_discount",
+    "test_standard_float_discount",
+    "test_repeating_decimal_rounding",
+    "test_small_percentage_discount",
+    "test_full_discount_zero_current_price",
+    "test_negative_current_price_with_positive_original",
+    "test_very_small_positive_prices",
+    "test_very_large_prices"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "AOR",
+   "line": 123,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_integer_discount",
+    "test_standard_float_discount",
+    "test_repeating_decimal_rounding",
+    "test_small_percentage_discount",
+    "test_no_discount_equal_prices",
+    "test_negative_current_price_with_positive_original",
+    "test_very_small_positive_prices",
+    "test_very_large_prices"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 123,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_integer_discount",
+    "test_standard_float_discount",
+    "test_repeating_decimal_rounding",
+    "test_full_discount_zero_current_price",
+    "test_negative_current_price_with_positive_original",
+    "test_very_small_positive_prices",
+    "test_very_large_prices"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 123,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_integer_discount",
+    "test_standard_float_discount",
+    "test_repeating_decimal_rounding",
+    "test_full_discount_zero_current_price",
+    "test_negative_current_price_with_positive_original",
+    "test_very_small_positive_prices",
+    "test_very_large_prices"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 123,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_float_discount",
+    "test_repeating_decimal_rounding"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 123,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_float_discount",
+    "test_repeating_decimal_rounding"
+   ]
+  }
+ ],
+ "mutants_generated": 25
+}

@@ -1,0 +1,49 @@
+{
+ "key": "cc022f74e99ed068d168ae4ed669125907912e3c",
+ "module": "chatgpt/httpx/test_httpx__httpx__urlparse__PERCENT.py",
+ "target": "httpx__httpx._urlparse__PERCENT",
+ "target_file": "research_projects/httpx/httpx/_urlparse.py",
+ "function": "PERCENT",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_PERCENT_case_1": "passed",
+  "test_PERCENT_case_2": "passed",
+  "test_PERCENT_case_3": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 479,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_PERCENT_case_1",
+    "test_PERCENT_case_2",
+    "test_PERCENT_case_3"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 479,
+   "desc": "'' -> 'XXXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 479,
+   "desc": "'utf-8' -> 'XXutf-8XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_PERCENT_case_1",
+    "test_PERCENT_case_2",
+    "test_PERCENT_case_3"
+   ]
+  }
+ ],
+ "mutants_generated": 3
+}

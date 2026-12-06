@@ -1,0 +1,275 @@
+{
+ "key": "961d338eb310bbdf98f8598f7887872205a48713",
+ "module": "claude/03_hospital_management/test_03_hospital_management__ward__release_bed.py",
+ "target": "03_hospital_management__ward__release_bed",
+ "target_file": "research_projects/03_hospital_management/ward.py",
+ "function": "release_bed",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_release_success": "passed",
+  "test_release_all": "passed",
+  "test_ward_not_found": "passed",
+  "test_patient_not_in_ward": "passed",
+  "test_empty_ward": "passed",
+  "test_double_release": "passed",
+  "test_patient_in_other_ward": "passed",
+  "test_duplicate_entry_removes_one": "passed",
+  "test_empty_wards": "passed",
+  "test_missing_patients_key_raises": "passed",
+  "test_none_wards_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 38,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_release_success",
+    "test_release_all",
+    "test_ward_not_found",
+    "test_patient_not_in_ward",
+    "test_empty_ward",
+    "test_double_release",
+    "test_duplicate_entry_removes_one",
+    "test_empty_wards",
+    "test_missing_patients_key_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 38,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_release_success",
+    "test_release_all",
+    "test_ward_not_found",
+    "test_patient_not_in_ward",
+    "test_empty_ward",
+    "test_double_release",
+    "test_duplicate_entry_removes_one",
+    "test_empty_wards",
+    "test_missing_patients_key_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 39,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_ward_not_found",
+    "test_empty_wards"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 39,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_ward_not_found",
+    "test_empty_wards"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 39,
+   "desc": "'Ward not found' -> 'XXWard not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_ward_not_found",
+    "test_empty_wards"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 40,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_release_success",
+    "test_release_all",
+    "test_patient_not_in_ward",
+    "test_empty_ward",
+    "test_double_release",
+    "test_patient_in_other_ward",
+    "test_duplicate_entry_removes_one"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 40,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_release_success",
+    "test_release_all",
+    "test_patient_not_in_ward",
+    "test_empty_ward",
+    "test_double_release",
+    "test_patient_in_other_ward",
+    "test_duplicate_entry_removes_one"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 40,
+   "desc": "'patients' -> 'XXpatientsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_release_success",
+    "test_release_all",
+    "test_patient_not_in_ward",
+    "test_empty_ward",
+    "test_double_release",
+    "test_patient_in_other_ward",
+    "test_duplicate_entry_removes_one"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "RVR",
+   "line": 41,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_patient_not_in_ward",
+    "test_empty_ward",
+    "test_double_release",
+    "test_patient_in_other_ward"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 41,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_patient_not_in_ward",
+    "test_empty_ward",
+    "test_double_release",
+    "test_patient_in_other_ward"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 41,
+   "desc": "'Patient not in this ward' -> 'XXPatient not in this wardXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_patient_not_in_ward",
+    "test_empty_ward",
+    "test_double_release"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 42,
+   "desc": "'patients' -> 'XXpatientsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_release_success",
+    "test_release_all",
+    "test_double_release",
+    "test_duplicate_entry_removes_one"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ASR",
+   "line": 43,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_release_success",
+    "test_release_all",
+    "test_double_release",
+    "test_duplicate_entry_removes_one"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 43,
+   "desc": "'occupied_beds' -> 'XXoccupied_bedsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_release_success",
+    "test_release_all",
+    "test_double_release",
+    "test_duplicate_entry_removes_one"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 43,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_release_success",
+    "test_release_all",
+    "test_double_release",
+    "test_duplicate_entry_removes_one"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 43,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_release_success",
+    "test_release_all",
+    "test_double_release",
+    "test_duplicate_entry_removes_one"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "RVR",
+   "line": 44,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_release_success"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 44,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_release_success"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 44,
+   "desc": "'Bed released' -> 'XXBed releasedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_release_success"
+   ]
+  }
+ ],
+ "mutants_generated": 19
+}

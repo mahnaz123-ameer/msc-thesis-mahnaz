@@ -1,0 +1,52 @@
+{
+ "key": "7c355ddf6b55ead815fe65d49657c6e45147db77",
+ "module": "gemini/fastapi/test_fastapi__fastapi_utils__get_path_param_names.py",
+ "target": "fastapi__fastapi.utils__get_path_param_names",
+ "target_file": "research_projects/fastapi/fastapi/utils.py",
+ "function": "get_path_param_names",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_get_path_param_names_single": "passed",
+  "test_get_path_param_names_multiple": "passed",
+  "test_get_path_param_names_none": "passed",
+  "test_get_path_param_names_duplicates": "passed",
+  "test_get_path_param_names_empty_braces": "passed",
+  "test_get_path_param_names_nested_or_malformed": "passed",
+  "test_get_path_param_names_adjacent": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 44,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_path_param_names_single",
+    "test_get_path_param_names_multiple",
+    "test_get_path_param_names_none",
+    "test_get_path_param_names_duplicates",
+    "test_get_path_param_names_empty_braces",
+    "test_get_path_param_names_nested_or_malformed",
+    "test_get_path_param_names_adjacent"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 44,
+   "desc": "'{(.*?)}' -> 'XX{(.*?)}XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_get_path_param_names_single",
+    "test_get_path_param_names_multiple",
+    "test_get_path_param_names_duplicates",
+    "test_get_path_param_names_empty_braces",
+    "test_get_path_param_names_nested_or_malformed",
+    "test_get_path_param_names_adjacent"
+   ]
+  }
+ ],
+ "mutants_generated": 2
+}

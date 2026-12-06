@@ -1,0 +1,57 @@
+{
+ "key": "71e849598767b4e94e15a58f3f10f721ddb1d818",
+ "module": "chatgpt/pydantic/test_pydantic__pydantic_alias_generators__to_pascal.py",
+ "target": "pydantic__pydantic.alias_generators__to_pascal",
+ "target_file": "research_projects/pydantic/pydantic/alias_generators.py",
+ "function": "to_pascal",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_to_pascal_case_1": "passed",
+  "test_to_pascal_case_2": "passed",
+  "test_to_pascal_case_3": "passed",
+  "test_to_pascal_case_4": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 22,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_to_pascal_case_1",
+    "test_to_pascal_case_2",
+    "test_to_pascal_case_3",
+    "test_to_pascal_case_4"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 22,
+   "desc": "'([0-9A-Za-z])_(?=[0-9A-Z])' -> 'XX([0-9A-Za-z])_(?=[0-9A-Z])XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 22,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_to_pascal_case_1"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 22,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 4
+}

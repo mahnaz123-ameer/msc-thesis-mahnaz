@@ -1,0 +1,345 @@
+{
+ "key": "eddab029a8c9d59c09923ee34489cb139e759a65",
+ "module": "chatgpt/02_banking_system/test_02_banking_system__mobile_banking__transfer_to_bank.py",
+ "target": "02_banking_system__mobile_banking__transfer_to_bank",
+ "target_file": "research_projects/02_banking_system/mobile_banking.py",
+ "function": "transfer_to_bank",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_transfer_to_bank_01_normal_example": "passed",
+  "test_transfer_to_bank_02_empty_wallets": "passed",
+  "test_transfer_to_bank_03_none_input_wallets": "passed",
+  "test_transfer_to_bank_04_unmatched_key_wallets": "passed",
+  "test_transfer_to_bank_05_empty_string_wallet_id": "passed",
+  "test_transfer_to_bank_06_missing_value_wallet_id": "passed",
+  "test_transfer_to_bank_07_none_input_wallet_id": "passed",
+  "test_transfer_to_bank_08_alternate_value_wallet_id": "passed",
+  "test_transfer_to_bank_09_empty_string_bank_account_id": "passed",
+  "test_transfer_to_bank_10_missing_value_bank_account_id": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 132,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_transfer_to_bank_02_empty_wallets",
+    "test_transfer_to_bank_04_unmatched_key_wallets",
+    "test_transfer_to_bank_05_empty_string_wallet_id",
+    "test_transfer_to_bank_06_missing_value_wallet_id",
+    "test_transfer_to_bank_07_none_input_wallet_id",
+    "test_transfer_to_bank_08_alternate_value_wallet_id"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 132,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_transfer_to_bank_02_empty_wallets",
+    "test_transfer_to_bank_04_unmatched_key_wallets",
+    "test_transfer_to_bank_05_empty_string_wallet_id",
+    "test_transfer_to_bank_06_missing_value_wallet_id",
+    "test_transfer_to_bank_07_none_input_wallet_id",
+    "test_transfer_to_bank_08_alternate_value_wallet_id"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 133,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_transfer_to_bank_02_empty_wallets",
+    "test_transfer_to_bank_04_unmatched_key_wallets",
+    "test_transfer_to_bank_05_empty_string_wallet_id",
+    "test_transfer_to_bank_06_missing_value_wallet_id",
+    "test_transfer_to_bank_07_none_input_wallet_id",
+    "test_transfer_to_bank_08_alternate_value_wallet_id"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 133,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 133,
+   "desc": "'Wallet not found' -> 'XXWallet not foundXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 134,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 134,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 134,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 134,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 134,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 134,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 134,
+   "desc": "50 -> 51",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 134,
+   "desc": "50 -> 49",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "RVR",
+   "line": 135,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 135,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 135,
+   "desc": "'Minimum transfer is 50' -> 'XXMinimum transfer is 50XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "AOR",
+   "line": 136,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 136,
+   "desc": "0.015 -> 1.015",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 136,
+   "desc": "0.015 -> -0.985",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 136,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 136,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m021",
+   "op": "AOR",
+   "line": 137,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m022",
+   "op": "COI",
+   "line": 138,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m023",
+   "op": "ROR",
+   "line": 138,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m024",
+   "op": "ROR",
+   "line": 138,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m025",
+   "op": "ROR",
+   "line": 138,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m026",
+   "op": "ROR",
+   "line": 138,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m027",
+   "op": "ROR",
+   "line": 138,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 138,
+   "desc": "'balance' -> 'XXbalanceXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_transfer_to_bank_01_normal_example",
+    "test_transfer_to_bank_09_empty_string_bank_account_id",
+    "test_transfer_to_bank_10_missing_value_bank_account_id"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "RVR",
+   "line": 139,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m030",
+   "op": "CRP",
+   "line": 139,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m031",
+   "op": "CRP",
+   "line": 139,
+   "desc": "'Insufficient balance' -> 'XXInsufficient balanceXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m032",
+   "op": "ASR",
+   "line": 140,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m033",
+   "op": "CRP",
+   "line": 140,
+   "desc": "'balance' -> 'XXbalanceXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_transfer_to_bank_01_normal_example",
+    "test_transfer_to_bank_09_empty_string_bank_account_id",
+    "test_transfer_to_bank_10_missing_value_bank_account_id"
+   ]
+  },
+  {
+   "id": "m034",
+   "op": "RVR",
+   "line": 141,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_transfer_to_bank_01_normal_example",
+    "test_transfer_to_bank_09_empty_string_bank_account_id",
+    "test_transfer_to_bank_10_missing_value_bank_account_id"
+   ]
+  },
+  {
+   "id": "m035",
+   "op": "CRP",
+   "line": 141,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 36
+}

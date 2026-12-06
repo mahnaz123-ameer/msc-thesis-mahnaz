@@ -1,0 +1,397 @@
+{
+ "key": "e1e4829bed47f39dc81055f5d1bf1b7558718956",
+ "module": "gemini/04_ecommerce_system/test_04_ecommerce_system__order__request_return.py",
+ "target": "04_ecommerce_system__order__request_return",
+ "target_file": "research_projects/04_ecommerce_system/order.py",
+ "function": "request_return",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_request_return_success": "passed",
+  "test_request_return_preserves_other_orders": "passed",
+  "test_request_return_order_not_found": "passed",
+  "test_request_return_empty_orders": "passed",
+  "test_request_return_non_delivered_status[0]": "passed",
+  "test_request_return_non_delivered_status[1]": "passed",
+  "test_request_return_non_delivered_status[2]": "passed",
+  "test_request_return_non_delivered_status[3]": "passed",
+  "test_request_return_non_delivered_status[4]": "passed",
+  "test_request_return_non_delivered_status[5]": "passed",
+  "test_request_return_non_delivered_status[6]": "passed",
+  "test_request_return_status_is_case_sensitive": "passed",
+  "test_request_return_duplicate_request_fails": "passed",
+  "test_request_return_empty_and_none_reason": "passed",
+  "test_request_return_numeric_and_zero_order_id": "passed",
+  "test_request_return_none_order_id_not_found": "passed",
+  "test_request_return_missing_status_key_raises_key_error": "passed",
+  "test_request_return_invalid_orders_container_raises_type_error": "passed",
+  "test_request_return_unhashable_order_id_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 51,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_request_return_success",
+    "test_request_return_preserves_other_orders",
+    "test_request_return_order_not_found",
+    "test_request_return_empty_orders",
+    "test_request_return_non_delivered_status[0]",
+    "test_request_return_non_delivered_status[1]",
+    "test_request_return_non_delivered_status[2]",
+    "test_request_return_non_delivered_status[3]",
+    "test_request_return_non_delivered_status[4]",
+    "test_request_return_non_delivered_status[5]",
+    "test_request_return_non_delivered_status[6]",
+    "test_request_return_status_is_case_sensitive",
+    "test_request_return_duplicate_request_fails",
+    "test_request_return_empty_and_none_reason",
+    "test_request_return_numeric_and_zero_order_id",
+    "test_request_return_none_order_id_not_found",
+    "test_request_return_missing_status_key_raises_key_error"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 51,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_request_return_success",
+    "test_request_return_preserves_other_orders",
+    "test_request_return_order_not_found",
+    "test_request_return_empty_orders",
+    "test_request_return_non_delivered_status[0]",
+    "test_request_return_non_delivered_status[1]",
+    "test_request_return_non_delivered_status[2]",
+    "test_request_return_non_delivered_status[3]",
+    "test_request_return_non_delivered_status[4]",
+    "test_request_return_non_delivered_status[5]",
+    "test_request_return_non_delivered_status[6]",
+    "test_request_return_status_is_case_sensitive",
+    "test_request_return_duplicate_request_fails",
+    "test_request_return_empty_and_none_reason",
+    "test_request_return_numeric_and_zero_order_id",
+    "test_request_return_none_order_id_not_found",
+    "test_request_return_missing_status_key_raises_key_error"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 52,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_request_return_order_not_found",
+    "test_request_return_empty_orders",
+    "test_request_return_none_order_id_not_found"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 52,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_request_return_order_not_found",
+    "test_request_return_empty_orders",
+    "test_request_return_none_order_id_not_found"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 52,
+   "desc": "'Order not found' -> 'XXOrder not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_request_return_order_not_found",
+    "test_request_return_empty_orders",
+    "test_request_return_none_order_id_not_found"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 53,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_request_return_success",
+    "test_request_return_preserves_other_orders",
+    "test_request_return_non_delivered_status[0]",
+    "test_request_return_non_delivered_status[1]",
+    "test_request_return_non_delivered_status[2]",
+    "test_request_return_non_delivered_status[3]",
+    "test_request_return_non_delivered_status[4]",
+    "test_request_return_non_delivered_status[5]",
+    "test_request_return_non_delivered_status[6]",
+    "test_request_return_status_is_case_sensitive",
+    "test_request_return_duplicate_request_fails",
+    "test_request_return_empty_and_none_reason",
+    "test_request_return_numeric_and_zero_order_id"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 53,
+   "desc": "NotEq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_request_return_non_delivered_status[0]",
+    "test_request_return_non_delivered_status[1]",
+    "test_request_return_non_delivered_status[2]",
+    "test_request_return_non_delivered_status[4]",
+    "test_request_return_non_delivered_status[5]",
+    "test_request_return_duplicate_request_fails"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 53,
+   "desc": "NotEq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_request_return_success",
+    "test_request_return_preserves_other_orders",
+    "test_request_return_non_delivered_status[0]",
+    "test_request_return_non_delivered_status[1]",
+    "test_request_return_non_delivered_status[2]",
+    "test_request_return_non_delivered_status[4]",
+    "test_request_return_non_delivered_status[5]",
+    "test_request_return_duplicate_request_fails",
+    "test_request_return_empty_and_none_reason",
+    "test_request_return_numeric_and_zero_order_id"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 53,
+   "desc": "NotEq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_request_return_non_delivered_status[3]",
+    "test_request_return_non_delivered_status[6]",
+    "test_request_return_status_is_case_sensitive"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 53,
+   "desc": "NotEq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_request_return_success",
+    "test_request_return_preserves_other_orders",
+    "test_request_return_non_delivered_status[3]",
+    "test_request_return_non_delivered_status[6]",
+    "test_request_return_status_is_case_sensitive",
+    "test_request_return_duplicate_request_fails",
+    "test_request_return_empty_and_none_reason",
+    "test_request_return_numeric_and_zero_order_id"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 53,
+   "desc": "NotEq -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_request_return_success",
+    "test_request_return_preserves_other_orders",
+    "test_request_return_non_delivered_status[0]",
+    "test_request_return_non_delivered_status[1]",
+    "test_request_return_non_delivered_status[2]",
+    "test_request_return_non_delivered_status[3]",
+    "test_request_return_non_delivered_status[4]",
+    "test_request_return_non_delivered_status[5]",
+    "test_request_return_non_delivered_status[6]",
+    "test_request_return_status_is_case_sensitive",
+    "test_request_return_duplicate_request_fails",
+    "test_request_return_empty_and_none_reason",
+    "test_request_return_numeric_and_zero_order_id"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 53,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_request_return_success",
+    "test_request_return_preserves_other_orders",
+    "test_request_return_non_delivered_status[0]",
+    "test_request_return_non_delivered_status[1]",
+    "test_request_return_non_delivered_status[2]",
+    "test_request_return_non_delivered_status[3]",
+    "test_request_return_non_delivered_status[4]",
+    "test_request_return_non_delivered_status[5]",
+    "test_request_return_non_delivered_status[6]",
+    "test_request_return_status_is_case_sensitive",
+    "test_request_return_duplicate_request_fails",
+    "test_request_return_empty_and_none_reason",
+    "test_request_return_numeric_and_zero_order_id"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 53,
+   "desc": "'delivered' -> 'XXdeliveredXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_request_return_success",
+    "test_request_return_preserves_other_orders",
+    "test_request_return_duplicate_request_fails",
+    "test_request_return_empty_and_none_reason",
+    "test_request_return_numeric_and_zero_order_id"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "RVR",
+   "line": 54,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_request_return_non_delivered_status[0]",
+    "test_request_return_non_delivered_status[1]",
+    "test_request_return_non_delivered_status[2]",
+    "test_request_return_non_delivered_status[3]",
+    "test_request_return_non_delivered_status[4]",
+    "test_request_return_non_delivered_status[5]",
+    "test_request_return_non_delivered_status[6]",
+    "test_request_return_status_is_case_sensitive",
+    "test_request_return_duplicate_request_fails"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 54,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_request_return_non_delivered_status[0]",
+    "test_request_return_non_delivered_status[1]",
+    "test_request_return_non_delivered_status[2]",
+    "test_request_return_non_delivered_status[3]",
+    "test_request_return_non_delivered_status[4]",
+    "test_request_return_non_delivered_status[5]",
+    "test_request_return_non_delivered_status[6]",
+    "test_request_return_status_is_case_sensitive",
+    "test_request_return_duplicate_request_fails"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 54,
+   "desc": "'Can only return delivered orders' -> 'XXCan only return delivered ordersXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_request_return_non_delivered_status[0]",
+    "test_request_return_non_delivered_status[1]",
+    "test_request_return_non_delivered_status[2]",
+    "test_request_return_non_delivered_status[3]",
+    "test_request_return_non_delivered_status[4]",
+    "test_request_return_non_delivered_status[5]",
+    "test_request_return_non_delivered_status[6]",
+    "test_request_return_status_is_case_sensitive",
+    "test_request_return_duplicate_request_fails"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 55,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_request_return_success",
+    "test_request_return_duplicate_request_fails",
+    "test_request_return_numeric_and_zero_order_id"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 55,
+   "desc": "'return_requested' -> 'XXreturn_requestedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_request_return_success",
+    "test_request_return_duplicate_request_fails",
+    "test_request_return_numeric_and_zero_order_id"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 56,
+   "desc": "'return_reason' -> 'XXreturn_reasonXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_request_return_success",
+    "test_request_return_duplicate_request_fails",
+    "test_request_return_empty_and_none_reason",
+    "test_request_return_numeric_and_zero_order_id"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "RVR",
+   "line": 57,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_request_return_success",
+    "test_request_return_preserves_other_orders",
+    "test_request_return_duplicate_request_fails",
+    "test_request_return_empty_and_none_reason",
+    "test_request_return_numeric_and_zero_order_id"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 57,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_request_return_success",
+    "test_request_return_preserves_other_orders",
+    "test_request_return_duplicate_request_fails",
+    "test_request_return_empty_and_none_reason",
+    "test_request_return_numeric_and_zero_order_id"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 57,
+   "desc": "'Return requested' -> 'XXReturn requestedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_request_return_success",
+    "test_request_return_preserves_other_orders",
+    "test_request_return_duplicate_request_fails",
+    "test_request_return_empty_and_none_reason",
+    "test_request_return_numeric_and_zero_order_id"
+   ]
+  }
+ ],
+ "mutants_generated": 22
+}

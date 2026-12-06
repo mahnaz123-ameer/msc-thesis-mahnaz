@@ -1,0 +1,145 @@
+{
+ "key": "b629387a56bdc93f76962966baa7e71b2bf6e819",
+ "module": "claude/03_hospital_management/test_03_hospital_management__appointment__get_todays_appointments.py",
+ "target": "03_hospital_management__appointment__get_todays_appointments",
+ "target_file": "research_projects/03_hospital_management/appointment.py",
+ "function": "get_todays_appointments",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_returns_appointments_for_today": "passed",
+  "test_includes_any_status": "passed",
+  "test_single_match": "passed",
+  "test_no_appointments_today": "passed",
+  "test_empty_appointments": "passed",
+  "test_date_format_must_match_exactly": "passed",
+  "test_works_with_date_objects": "passed",
+  "test_string_vs_date_object_do_not_match": "passed",
+  "test_values_are_same_objects": "passed",
+  "test_none_today_returns_empty": "passed",
+  "test_missing_date_key_raises": "passed",
+  "test_none_appointments_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 144,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_appointments_for_today",
+    "test_includes_any_status",
+    "test_single_match",
+    "test_no_appointments_today",
+    "test_empty_appointments",
+    "test_date_format_must_match_exactly",
+    "test_works_with_date_objects",
+    "test_string_vs_date_object_do_not_match",
+    "test_values_are_same_objects",
+    "test_none_today_returns_empty",
+    "test_missing_date_key_raises",
+    "test_none_appointments_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 144,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_appointments_for_today",
+    "test_includes_any_status",
+    "test_single_match",
+    "test_no_appointments_today",
+    "test_works_with_date_objects",
+    "test_string_vs_date_object_do_not_match",
+    "test_values_are_same_objects",
+    "test_none_today_returns_empty"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 144,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_appointments_for_today",
+    "test_no_appointments_today",
+    "test_string_vs_date_object_do_not_match",
+    "test_none_today_returns_empty"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 144,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_appointments_for_today",
+    "test_includes_any_status",
+    "test_single_match",
+    "test_date_format_must_match_exactly",
+    "test_works_with_date_objects",
+    "test_string_vs_date_object_do_not_match",
+    "test_values_are_same_objects",
+    "test_none_today_returns_empty"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 144,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_appointments_for_today",
+    "test_single_match",
+    "test_date_format_must_match_exactly",
+    "test_works_with_date_objects",
+    "test_string_vs_date_object_do_not_match",
+    "test_none_today_returns_empty"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 144,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_appointments_for_today",
+    "test_includes_any_status",
+    "test_single_match",
+    "test_no_appointments_today",
+    "test_date_format_must_match_exactly",
+    "test_works_with_date_objects",
+    "test_string_vs_date_object_do_not_match",
+    "test_values_are_same_objects",
+    "test_none_today_returns_empty"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 144,
+   "desc": "'date' -> 'XXdateXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_appointments_for_today",
+    "test_includes_any_status",
+    "test_single_match",
+    "test_no_appointments_today",
+    "test_date_format_must_match_exactly",
+    "test_works_with_date_objects",
+    "test_string_vs_date_object_do_not_match",
+    "test_values_are_same_objects",
+    "test_none_today_returns_empty"
+   ]
+  }
+ ],
+ "mutants_generated": 7
+}

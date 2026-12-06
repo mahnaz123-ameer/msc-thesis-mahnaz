@@ -1,0 +1,128 @@
+{
+ "key": "1fb1399c9b9aaedfad7d60ca099f57e2370bb276",
+ "module": "gemini/03_hospital_management/test_03_hospital_management__appointment__add_appointment_notes.py",
+ "target": "03_hospital_management__appointment__add_appointment_notes",
+ "target_file": "research_projects/03_hospital_management/appointment.py",
+ "function": "add_appointment_notes",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_add_appointment_notes_success": "passed",
+  "test_add_appointment_notes_overwrite": "passed",
+  "test_add_appointment_notes_not_found": "passed",
+  "test_add_appointment_notes_empty_dictionary": "passed",
+  "test_add_appointment_notes_empty_string_notes": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 130,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_add_appointment_notes_success",
+    "test_add_appointment_notes_overwrite",
+    "test_add_appointment_notes_not_found",
+    "test_add_appointment_notes_empty_dictionary",
+    "test_add_appointment_notes_empty_string_notes"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 130,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_add_appointment_notes_success",
+    "test_add_appointment_notes_overwrite",
+    "test_add_appointment_notes_not_found",
+    "test_add_appointment_notes_empty_dictionary",
+    "test_add_appointment_notes_empty_string_notes"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 131,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_add_appointment_notes_not_found",
+    "test_add_appointment_notes_empty_dictionary"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 131,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_add_appointment_notes_not_found",
+    "test_add_appointment_notes_empty_dictionary"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 131,
+   "desc": "'Appointment not found' -> 'XXAppointment not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_add_appointment_notes_not_found",
+    "test_add_appointment_notes_empty_dictionary"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 132,
+   "desc": "'notes' -> 'XXnotesXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_add_appointment_notes_success",
+    "test_add_appointment_notes_overwrite",
+    "test_add_appointment_notes_empty_string_notes"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "RVR",
+   "line": 133,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_add_appointment_notes_success",
+    "test_add_appointment_notes_overwrite",
+    "test_add_appointment_notes_empty_string_notes"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 133,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_add_appointment_notes_success",
+    "test_add_appointment_notes_overwrite",
+    "test_add_appointment_notes_empty_string_notes"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 133,
+   "desc": "'Notes added' -> 'XXNotes addedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_add_appointment_notes_success",
+    "test_add_appointment_notes_overwrite",
+    "test_add_appointment_notes_empty_string_notes"
+   ]
+  }
+ ],
+ "mutants_generated": 9
+}

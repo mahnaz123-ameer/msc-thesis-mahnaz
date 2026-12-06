@@ -1,0 +1,172 @@
+{
+ "key": "4a98e5d59cc8b65c9ae8b84bd4d589a197bb4469",
+ "module": "chatgpt/03_hospital_management/test_03_hospital_management__lab__mark_order_complete.py",
+ "target": "03_hospital_management__lab__mark_order_complete",
+ "target_file": "research_projects/03_hospital_management/lab.py",
+ "function": "mark_order_complete",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_mark_order_complete_01_normal_example": "passed",
+  "test_mark_order_complete_02_empty_lab_orders": "passed",
+  "test_mark_order_complete_03_none_input_lab_orders": "passed",
+  "test_mark_order_complete_04_unmatched_key_lab_orders": "passed",
+  "test_mark_order_complete_05_empty_string_order_id": "passed",
+  "test_mark_order_complete_06_missing_value_order_id": "passed",
+  "test_mark_order_complete_07_none_input_order_id": "passed",
+  "test_mark_order_complete_08_alternate_value_order_id": "passed",
+  "test_mark_order_complete_09_combined_boundary_inputs": "passed",
+  "test_mark_order_complete_10_combined_boundary_inputs": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 44,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_mark_order_complete_02_empty_lab_orders",
+    "test_mark_order_complete_04_unmatched_key_lab_orders",
+    "test_mark_order_complete_05_empty_string_order_id",
+    "test_mark_order_complete_06_missing_value_order_id",
+    "test_mark_order_complete_07_none_input_order_id",
+    "test_mark_order_complete_08_alternate_value_order_id",
+    "test_mark_order_complete_09_combined_boundary_inputs"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 44,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_mark_order_complete_02_empty_lab_orders",
+    "test_mark_order_complete_04_unmatched_key_lab_orders",
+    "test_mark_order_complete_05_empty_string_order_id",
+    "test_mark_order_complete_06_missing_value_order_id",
+    "test_mark_order_complete_07_none_input_order_id",
+    "test_mark_order_complete_08_alternate_value_order_id",
+    "test_mark_order_complete_09_combined_boundary_inputs"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 45,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_mark_order_complete_02_empty_lab_orders",
+    "test_mark_order_complete_04_unmatched_key_lab_orders",
+    "test_mark_order_complete_05_empty_string_order_id",
+    "test_mark_order_complete_06_missing_value_order_id",
+    "test_mark_order_complete_07_none_input_order_id",
+    "test_mark_order_complete_08_alternate_value_order_id",
+    "test_mark_order_complete_09_combined_boundary_inputs"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 45,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 45,
+   "desc": "'Order not found' -> 'XXOrder not foundXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "UOD",
+   "line": 46,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 46,
+   "desc": "'results' -> 'XXresultsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_mark_order_complete_01_normal_example"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 47,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_mark_order_complete_01_normal_example"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 47,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 47,
+   "desc": "'No results recorded yet' -> 'XXNo results recorded yetXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 48,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 48,
+   "desc": "'completed' -> 'XXcompletedXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "RVR",
+   "line": 49,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 49,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 49,
+   "desc": "'Order marked complete' -> 'XXOrder marked completeXX'",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 15
+}

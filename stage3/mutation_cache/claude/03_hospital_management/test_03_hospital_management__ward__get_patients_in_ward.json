@@ -1,0 +1,102 @@
+{
+ "key": "28ef0fa399b4bcaf834117633a95d53081aefb4a",
+ "module": "claude/03_hospital_management/test_03_hospital_management__ward__get_patients_in_ward.py",
+ "target": "03_hospital_management__ward__get_patients_in_ward",
+ "target_file": "research_projects/03_hospital_management/ward.py",
+ "function": "get_patients_in_ward",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_get_patients_in_ward_with_patients": "passed",
+  "test_get_patients_in_empty_ward": "passed",
+  "test_returns_same_list_object": "passed",
+  "test_order_is_preserved": "passed",
+  "test_unknown_ward_returns_empty_list": "passed",
+  "test_empty_wards_returns_empty_list": "passed",
+  "test_unknown_ward_returns_new_list_each_time": "passed",
+  "test_none_ward_id_returns_empty_list": "passed",
+  "test_case_sensitive_ward_id": "passed",
+  "test_missing_patients_key_raises_key_error": "passed",
+  "test_unhashable_ward_id_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 87,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_get_patients_in_ward_with_patients",
+    "test_returns_same_list_object",
+    "test_order_is_preserved",
+    "test_unknown_ward_returns_empty_list",
+    "test_empty_wards_returns_empty_list",
+    "test_unknown_ward_returns_new_list_each_time",
+    "test_none_ward_id_returns_empty_list",
+    "test_case_sensitive_ward_id",
+    "test_missing_patients_key_raises_key_error"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 87,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_get_patients_in_ward_with_patients",
+    "test_returns_same_list_object",
+    "test_order_is_preserved",
+    "test_unknown_ward_returns_empty_list",
+    "test_empty_wards_returns_empty_list",
+    "test_unknown_ward_returns_new_list_each_time",
+    "test_none_ward_id_returns_empty_list",
+    "test_case_sensitive_ward_id",
+    "test_missing_patients_key_raises_key_error"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 88,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_ward_returns_empty_list",
+    "test_empty_wards_returns_empty_list",
+    "test_unknown_ward_returns_new_list_each_time",
+    "test_none_ward_id_returns_empty_list",
+    "test_case_sensitive_ward_id"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "RVR",
+   "line": 89,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_patients_in_ward_with_patients",
+    "test_get_patients_in_empty_ward",
+    "test_returns_same_list_object",
+    "test_order_is_preserved",
+    "test_missing_patients_key_raises_key_error"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 89,
+   "desc": "'patients' -> 'XXpatientsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_get_patients_in_ward_with_patients",
+    "test_get_patients_in_empty_ward",
+    "test_returns_same_list_object",
+    "test_order_is_preserved"
+   ]
+  }
+ ],
+ "mutants_generated": 5
+}

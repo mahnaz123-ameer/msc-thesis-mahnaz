@@ -1,0 +1,264 @@
+{
+ "key": "ec86e09c3211ef17916302674ef3bf6d7108cfc9",
+ "module": "chatgpt/03_hospital_management/test_03_hospital_management__ward__transfer_patient.py",
+ "target": "03_hospital_management__ward__transfer_patient",
+ "target_file": "research_projects/03_hospital_management/ward.py",
+ "function": "transfer_patient",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_transfer_patient_01_normal_example": "passed",
+  "test_transfer_patient_02_empty_wards": "passed",
+  "test_transfer_patient_03_none_input_wards": "passed",
+  "test_transfer_patient_04_unmatched_key_wards": "passed",
+  "test_transfer_patient_05_empty_string_from_ward_id": "passed",
+  "test_transfer_patient_06_missing_value_from_ward_id": "passed",
+  "test_transfer_patient_07_none_input_from_ward_id": "passed",
+  "test_transfer_patient_08_alternate_value_from_ward_id": "passed",
+  "test_transfer_patient_09_empty_string_to_ward_id": "passed",
+  "test_transfer_patient_10_missing_value_to_ward_id": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 49,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_transfer_patient_01_normal_example",
+    "test_transfer_patient_02_empty_wards",
+    "test_transfer_patient_04_unmatched_key_wards",
+    "test_transfer_patient_05_empty_string_from_ward_id",
+    "test_transfer_patient_06_missing_value_from_ward_id",
+    "test_transfer_patient_07_none_input_from_ward_id",
+    "test_transfer_patient_08_alternate_value_from_ward_id",
+    "test_transfer_patient_09_empty_string_to_ward_id",
+    "test_transfer_patient_10_missing_value_to_ward_id"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 49,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_transfer_patient_01_normal_example",
+    "test_transfer_patient_05_empty_string_from_ward_id",
+    "test_transfer_patient_06_missing_value_from_ward_id",
+    "test_transfer_patient_07_none_input_from_ward_id",
+    "test_transfer_patient_08_alternate_value_from_ward_id"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 49,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_transfer_patient_01_normal_example",
+    "test_transfer_patient_05_empty_string_from_ward_id",
+    "test_transfer_patient_06_missing_value_from_ward_id",
+    "test_transfer_patient_07_none_input_from_ward_id",
+    "test_transfer_patient_08_alternate_value_from_ward_id"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 49,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 50,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_transfer_patient_01_normal_example",
+    "test_transfer_patient_02_empty_wards",
+    "test_transfer_patient_04_unmatched_key_wards",
+    "test_transfer_patient_05_empty_string_from_ward_id",
+    "test_transfer_patient_06_missing_value_from_ward_id",
+    "test_transfer_patient_07_none_input_from_ward_id",
+    "test_transfer_patient_08_alternate_value_from_ward_id",
+    "test_transfer_patient_09_empty_string_to_ward_id",
+    "test_transfer_patient_10_missing_value_to_ward_id"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 50,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 50,
+   "desc": "'Ward not found' -> 'XXWard not foundXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "COI",
+   "line": 51,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 51,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 51,
+   "desc": "'patients' -> 'XXpatientsXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "RVR",
+   "line": 52,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 52,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 52,
+   "desc": "'Patient not in source ward' -> 'XXPatient not in source wardXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "COI",
+   "line": 53,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 53,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 53,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "ROR",
+   "line": 53,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 53,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 53,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 53,
+   "desc": "'occupied_beds' -> 'XXoccupied_bedsXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 53,
+   "desc": "'total_beds' -> 'XXtotal_bedsXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m021",
+   "op": "RVR",
+   "line": 54,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 54,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 54,
+   "desc": "'No beds available in target ward' -> 'XXNo beds available in target wardXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m024",
+   "op": "RVR",
+   "line": 57,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 57,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 26
+}

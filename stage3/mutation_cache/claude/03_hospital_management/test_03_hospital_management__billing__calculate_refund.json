@@ -1,0 +1,304 @@
+{
+ "key": "5cadc1349d80f033718d50f96576665445619b49",
+ "module": "claude/03_hospital_management/test_03_hospital_management__billing__calculate_refund.py",
+ "target": "03_hospital_management__billing__calculate_refund",
+ "target_file": "research_projects/03_hospital_management/billing.py",
+ "function": "calculate_refund",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_refund_when_advance_exceeds_services": "passed",
+  "test_no_refund_when_equal": "passed",
+  "test_no_refund_when_services_exceed_advance": "passed",
+  "test_zero_services_full_refund": "passed",
+  "test_zero_advance": "passed",
+  "test_float_values_rounded": "passed",
+  "test_negative_advance_returns_none": "passed",
+  "test_negative_services_returns_none": "passed",
+  "test_both_zero": "passed",
+  "test_string_input_raises_type_error": "passed",
+  "test_none_input_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 101,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_refund_when_advance_exceeds_services",
+    "test_no_refund_when_equal",
+    "test_no_refund_when_services_exceed_advance",
+    "test_zero_services_full_refund",
+    "test_zero_advance",
+    "test_float_values_rounded",
+    "test_negative_advance_returns_none",
+    "test_negative_services_returns_none",
+    "test_both_zero"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 101,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_advance_returns_none",
+    "test_negative_services_returns_none"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 101,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_advance",
+    "test_both_zero"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 101,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_refund_when_advance_exceeds_services",
+    "test_no_refund_when_equal",
+    "test_no_refund_when_services_exceed_advance",
+    "test_zero_services_full_refund",
+    "test_float_values_rounded",
+    "test_negative_advance_returns_none"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 101,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_refund_when_advance_exceeds_services",
+    "test_no_refund_when_equal",
+    "test_no_refund_when_services_exceed_advance",
+    "test_zero_services_full_refund",
+    "test_zero_advance",
+    "test_float_values_rounded",
+    "test_negative_advance_returns_none",
+    "test_both_zero"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 101,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_advance",
+    "test_negative_advance_returns_none",
+    "test_both_zero"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 101,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_refund_when_advance_exceeds_services",
+    "test_no_refund_when_equal",
+    "test_no_refund_when_services_exceed_advance",
+    "test_zero_services_full_refund",
+    "test_float_values_rounded",
+    "test_string_input_raises_type_error",
+    "test_none_input_raises_type_error"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 101,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_advance",
+    "test_both_zero"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 101,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 101,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_services_full_refund",
+    "test_both_zero"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 101,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_refund_when_advance_exceeds_services",
+    "test_no_refund_when_equal",
+    "test_no_refund_when_services_exceed_advance",
+    "test_zero_advance",
+    "test_float_values_rounded",
+    "test_negative_services_returns_none"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 101,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_refund_when_advance_exceeds_services",
+    "test_no_refund_when_equal",
+    "test_no_refund_when_services_exceed_advance",
+    "test_zero_services_full_refund",
+    "test_zero_advance",
+    "test_float_values_rounded",
+    "test_negative_services_returns_none",
+    "test_both_zero"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 101,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_services_full_refund",
+    "test_negative_services_returns_none",
+    "test_both_zero"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 101,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_refund_when_advance_exceeds_services",
+    "test_no_refund_when_equal",
+    "test_no_refund_when_services_exceed_advance",
+    "test_zero_advance",
+    "test_float_values_rounded"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 101,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_services_full_refund",
+    "test_both_zero"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 101,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "RVR",
+   "line": 103,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_refund_when_advance_exceeds_services",
+    "test_no_refund_when_equal",
+    "test_no_refund_when_services_exceed_advance",
+    "test_zero_services_full_refund",
+    "test_zero_advance",
+    "test_float_values_rounded",
+    "test_both_zero"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 103,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_no_refund_when_equal",
+    "test_no_refund_when_services_exceed_advance",
+    "test_zero_advance",
+    "test_both_zero"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 103,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_no_refund_when_services_exceed_advance",
+    "test_zero_advance"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "AOR",
+   "line": 103,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_refund_when_advance_exceeds_services",
+    "test_no_refund_when_equal",
+    "test_no_refund_when_services_exceed_advance",
+    "test_zero_advance",
+    "test_float_values_rounded"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 103,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 103,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_float_values_rounded"
+   ]
+  }
+ ],
+ "mutants_generated": 22
+}

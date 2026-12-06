@@ -1,0 +1,85 @@
+{
+ "key": "153d4351c95a1e7fa468ae00a930e5ae3349588f",
+ "module": "chatgpt/flask/test_flask__flask_helpers__redirect.py",
+ "target": "flask__flask.helpers__redirect",
+ "target_file": "research_projects/flask/src/flask/helpers.py",
+ "function": "redirect",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_redirect_case_1": "passed",
+  "test_redirect_case_2": "passed",
+  "test_redirect_case_3": "passed",
+  "test_redirect_case_4": "passed",
+  "test_redirect_case_5": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 255,
+   "desc": "303 -> 304",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 255,
+   "desc": "303 -> 302",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 275,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_redirect_case_1",
+    "test_redirect_case_2",
+    "test_redirect_case_3",
+    "test_redirect_case_4",
+    "test_redirect_case_5"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 275,
+   "desc": "IsNot -> Is",
+   "status": "ok",
+   "killed_by": [
+    "test_redirect_case_1",
+    "test_redirect_case_2",
+    "test_redirect_case_3",
+    "test_redirect_case_4",
+    "test_redirect_case_5"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 276,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "RVR",
+   "line": 278,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_redirect_case_1",
+    "test_redirect_case_2",
+    "test_redirect_case_3",
+    "test_redirect_case_4",
+    "test_redirect_case_5"
+   ]
+  }
+ ],
+ "mutants_generated": 6
+}

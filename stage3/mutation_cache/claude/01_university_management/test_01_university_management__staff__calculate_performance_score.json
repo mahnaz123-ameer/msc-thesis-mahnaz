@@ -1,0 +1,350 @@
+{
+ "key": "3b8bd91be79ff99f73f19b5b5a6ee0399b0972b3",
+ "module": "claude/01_university_management/test_01_university_management__staff__calculate_performance_score.py",
+ "target": "01_university_management__staff__calculate_performance_score",
+ "target_file": "research_projects/01_university_management/staff.py",
+ "function": "calculate_performance_score",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_average_of_valid_ratings": "passed",
+  "test_single_rating": "passed",
+  "test_rounded_to_two_decimals": "passed",
+  "test_boundaries_included": "passed",
+  "test_invalid_ratings_ignored": "passed",
+  "test_negative_ratings_ignored": "passed",
+  "test_empty_list_returns_zero": "passed",
+  "test_none_returns_zero": "passed",
+  "test_all_invalid_returns_none": "passed",
+  "test_float_ratings": "passed",
+  "test_tuple_input": "passed",
+  "test_string_rating_raises": "passed",
+  "test_none_rating_in_list_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "UOD",
+   "line": 103,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_average_of_valid_ratings",
+    "test_single_rating",
+    "test_rounded_to_two_decimals",
+    "test_boundaries_included",
+    "test_invalid_ratings_ignored",
+    "test_negative_ratings_ignored",
+    "test_empty_list_returns_zero",
+    "test_none_returns_zero",
+    "test_all_invalid_returns_none",
+    "test_float_ratings",
+    "test_tuple_input",
+    "test_string_rating_raises",
+    "test_none_rating_in_list_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "RVR",
+   "line": 104,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_list_returns_zero",
+    "test_none_returns_zero"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 104,
+   "desc": "0.0 -> 1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_list_returns_zero",
+    "test_none_returns_zero"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 104,
+   "desc": "0.0 -> -1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_list_returns_zero",
+    "test_none_returns_zero"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 105,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_boundaries_included"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 105,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_average_of_valid_ratings",
+    "test_single_rating",
+    "test_rounded_to_two_decimals",
+    "test_boundaries_included",
+    "test_invalid_ratings_ignored",
+    "test_negative_ratings_ignored",
+    "test_all_invalid_returns_none",
+    "test_float_ratings",
+    "test_tuple_input"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 105,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_average_of_valid_ratings",
+    "test_single_rating",
+    "test_rounded_to_two_decimals",
+    "test_boundaries_included",
+    "test_invalid_ratings_ignored",
+    "test_negative_ratings_ignored",
+    "test_all_invalid_returns_none",
+    "test_float_ratings",
+    "test_tuple_input"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 105,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_average_of_valid_ratings",
+    "test_single_rating",
+    "test_rounded_to_two_decimals",
+    "test_boundaries_included",
+    "test_invalid_ratings_ignored",
+    "test_negative_ratings_ignored",
+    "test_float_ratings",
+    "test_tuple_input",
+    "test_string_rating_raises",
+    "test_none_rating_in_list_raises"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 105,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_boundaries_included",
+    "test_invalid_ratings_ignored",
+    "test_negative_ratings_ignored",
+    "test_all_invalid_returns_none"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 105,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_average_of_valid_ratings",
+    "test_boundaries_included"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 105,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_average_of_valid_ratings",
+    "test_single_rating",
+    "test_rounded_to_two_decimals",
+    "test_boundaries_included",
+    "test_invalid_ratings_ignored",
+    "test_negative_ratings_ignored",
+    "test_all_invalid_returns_none",
+    "test_float_ratings",
+    "test_tuple_input"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 105,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_average_of_valid_ratings",
+    "test_single_rating",
+    "test_rounded_to_two_decimals",
+    "test_boundaries_included",
+    "test_invalid_ratings_ignored",
+    "test_negative_ratings_ignored",
+    "test_all_invalid_returns_none",
+    "test_float_ratings",
+    "test_tuple_input"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 105,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_average_of_valid_ratings",
+    "test_single_rating",
+    "test_rounded_to_two_decimals",
+    "test_boundaries_included",
+    "test_invalid_ratings_ignored",
+    "test_negative_ratings_ignored",
+    "test_float_ratings",
+    "test_tuple_input"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 105,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_average_of_valid_ratings",
+    "test_boundaries_included",
+    "test_invalid_ratings_ignored",
+    "test_all_invalid_returns_none"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 105,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_boundaries_included"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 105,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_ratings_ignored",
+    "test_all_invalid_returns_none"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 105,
+   "desc": "10 -> 11",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_ratings_ignored",
+    "test_all_invalid_returns_none"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 105,
+   "desc": "10 -> 9",
+   "status": "ok",
+   "killed_by": [
+    "test_average_of_valid_ratings",
+    "test_boundaries_included"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "UOD",
+   "line": 106,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_average_of_valid_ratings",
+    "test_single_rating",
+    "test_rounded_to_two_decimals",
+    "test_boundaries_included",
+    "test_invalid_ratings_ignored",
+    "test_negative_ratings_ignored",
+    "test_all_invalid_returns_none",
+    "test_float_ratings",
+    "test_tuple_input"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "RVR",
+   "line": 108,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_average_of_valid_ratings",
+    "test_single_rating",
+    "test_rounded_to_two_decimals",
+    "test_boundaries_included",
+    "test_invalid_ratings_ignored",
+    "test_negative_ratings_ignored",
+    "test_float_ratings",
+    "test_tuple_input"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "AOR",
+   "line": 108,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_average_of_valid_ratings",
+    "test_rounded_to_two_decimals",
+    "test_boundaries_included",
+    "test_invalid_ratings_ignored",
+    "test_float_ratings",
+    "test_tuple_input"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 108,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_rounded_to_two_decimals"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 108,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_rounded_to_two_decimals"
+   ]
+  }
+ ],
+ "mutants_generated": 23
+}

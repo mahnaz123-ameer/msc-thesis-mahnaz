@@ -1,0 +1,92 @@
+{
+ "key": "afb171cf770b69795b8c66c17cd36ee31b33f7f0",
+ "module": "chatgpt/black/test_black__black_files__infer_target_version.py",
+ "target": "black__black.files__infer_target_version",
+ "target_file": "research_projects/black/src/black/files.py",
+ "function": "infer_target_version",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_infer_target_version_01_normal_example": "passed",
+  "test_infer_target_version_02_pyproject_toml": "passed",
+  "test_infer_target_version_03_none_input_pyproject_toml": "passed",
+  "test_infer_target_version_04_unmatched_key_pyproject_toml": "passed",
+  "test_infer_target_version_additional_05_alternate_mapping_pyproject_": "passed",
+  "test_infer_target_version_additional_06_alternate_mapping_pyproject_": "passed",
+  "test_infer_target_version_additional_07_alternate_mapping_pyproject_": "passed",
+  "test_infer_target_version_additional_08_alternate_mapping_pyproject_": "passed",
+  "test_infer_target_version_additional_09_alternate_mapping_pyproject_": "passed",
+  "test_infer_target_version_additional_10_alternate_mapping_pyproject_": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 163,
+   "desc": "'project' -> 'XXprojectXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 164,
+   "desc": "'requires-python' -> 'XXrequires-pythonXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 165,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_infer_target_version_01_normal_example",
+    "test_infer_target_version_02_pyproject_toml",
+    "test_infer_target_version_04_unmatched_key_pyproject_toml",
+    "test_infer_target_version_additional_05_alternate_mapping_pyproject_",
+    "test_infer_target_version_additional_06_alternate_mapping_pyproject_",
+    "test_infer_target_version_additional_07_alternate_mapping_pyproject_",
+    "test_infer_target_version_additional_08_alternate_mapping_pyproject_",
+    "test_infer_target_version_additional_09_alternate_mapping_pyproject_",
+    "test_infer_target_version_additional_10_alternate_mapping_pyproject_"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 165,
+   "desc": "IsNot -> Is",
+   "status": "ok",
+   "killed_by": [
+    "test_infer_target_version_01_normal_example",
+    "test_infer_target_version_02_pyproject_toml",
+    "test_infer_target_version_04_unmatched_key_pyproject_toml",
+    "test_infer_target_version_additional_05_alternate_mapping_pyproject_",
+    "test_infer_target_version_additional_06_alternate_mapping_pyproject_",
+    "test_infer_target_version_additional_07_alternate_mapping_pyproject_",
+    "test_infer_target_version_additional_08_alternate_mapping_pyproject_",
+    "test_infer_target_version_additional_09_alternate_mapping_pyproject_",
+    "test_infer_target_version_additional_10_alternate_mapping_pyproject_"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 167,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "RVR",
+   "line": 171,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 6
+}

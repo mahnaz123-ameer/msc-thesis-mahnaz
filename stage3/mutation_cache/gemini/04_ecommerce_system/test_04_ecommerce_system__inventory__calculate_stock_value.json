@@ -1,0 +1,69 @@
+{
+ "key": "947021067f26144efea156fc45a877b5c886e384",
+ "module": "gemini/04_ecommerce_system/test_04_ecommerce_system__inventory__calculate_stock_value.py",
+ "target": "04_ecommerce_system__inventory__calculate_stock_value",
+ "target_file": "research_projects/04_ecommerce_system/inventory.py",
+ "function": "calculate_stock_value",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_calculate_stock_value_normal": "passed",
+  "test_calculate_stock_value_rounding": "passed",
+  "test_calculate_stock_value_zero_stock": "passed",
+  "test_calculate_stock_value_zero_cost": "passed",
+  "test_calculate_stock_value_negative_stock": "passed",
+  "test_calculate_stock_value_negative_cost": "passed",
+  "test_calculate_stock_value_invalid_types": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 82,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_stock_value_normal",
+    "test_calculate_stock_value_rounding",
+    "test_calculate_stock_value_zero_stock",
+    "test_calculate_stock_value_zero_cost",
+    "test_calculate_stock_value_negative_stock",
+    "test_calculate_stock_value_negative_cost",
+    "test_calculate_stock_value_invalid_types"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "AOR",
+   "line": 82,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_stock_value_normal",
+    "test_calculate_stock_value_rounding",
+    "test_calculate_stock_value_zero_cost",
+    "test_calculate_stock_value_negative_stock",
+    "test_calculate_stock_value_negative_cost"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 82,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_stock_value_rounding"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 82,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 4
+}

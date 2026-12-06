@@ -1,0 +1,161 @@
+{
+ "key": "54a1b6ff24a50141e99cd44db1e1a377d0e45cd2",
+ "module": "gemini/black/test_black__black_numerics__format_scientific_notation.py",
+ "target": "black__black.numerics__format_scientific_notation",
+ "target_file": "research_projects/black/src/black/numerics.py",
+ "function": "format_scientific_notation",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_format_scientific_notation_basic": "passed",
+  "test_format_scientific_notation_plus_sign_stripped": "passed",
+  "test_format_scientific_notation_minus_sign_preserved": "passed",
+  "test_format_scientific_notation_formats_mantissa_dot": "passed",
+  "test_format_scientific_notation_integer_mantissa": "passed",
+  "test_format_scientific_notation_missing_e_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 18,
+   "desc": "'e' -> 'XXeXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_format_scientific_notation_basic",
+    "test_format_scientific_notation_plus_sign_stripped",
+    "test_format_scientific_notation_minus_sign_preserved",
+    "test_format_scientific_notation_formats_mantissa_dot",
+    "test_format_scientific_notation_integer_mantissa"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 19,
+   "desc": "'' -> 'XXXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_format_scientific_notation_basic",
+    "test_format_scientific_notation_plus_sign_stripped",
+    "test_format_scientific_notation_formats_mantissa_dot",
+    "test_format_scientific_notation_integer_mantissa"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 20,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_format_scientific_notation_basic",
+    "test_format_scientific_notation_plus_sign_stripped",
+    "test_format_scientific_notation_formats_mantissa_dot",
+    "test_format_scientific_notation_integer_mantissa"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 20,
+   "desc": "'-' -> 'XX-XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 21,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_format_scientific_notation_minus_sign_preserved",
+    "test_format_scientific_notation_formats_mantissa_dot"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 21,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_format_scientific_notation_minus_sign_preserved",
+    "test_format_scientific_notation_formats_mantissa_dot"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 22,
+   "desc": "'-' -> 'XX-XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_format_scientific_notation_minus_sign_preserved",
+    "test_format_scientific_notation_formats_mantissa_dot"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "COI",
+   "line": 23,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_format_scientific_notation_basic",
+    "test_format_scientific_notation_plus_sign_stripped",
+    "test_format_scientific_notation_formats_mantissa_dot",
+    "test_format_scientific_notation_integer_mantissa"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 23,
+   "desc": "'+' -> 'XX+XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_format_scientific_notation_plus_sign_stripped",
+    "test_format_scientific_notation_formats_mantissa_dot"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 24,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_format_scientific_notation_plus_sign_stripped",
+    "test_format_scientific_notation_formats_mantissa_dot"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 24,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_format_scientific_notation_plus_sign_stripped",
+    "test_format_scientific_notation_formats_mantissa_dot"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "RVR",
+   "line": 26,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_format_scientific_notation_basic",
+    "test_format_scientific_notation_plus_sign_stripped",
+    "test_format_scientific_notation_minus_sign_preserved",
+    "test_format_scientific_notation_formats_mantissa_dot",
+    "test_format_scientific_notation_integer_mantissa"
+   ]
+  }
+ ],
+ "mutants_generated": 12
+}

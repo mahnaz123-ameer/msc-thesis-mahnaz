@@ -1,0 +1,172 @@
+{
+ "key": "6e69919b96dad45c7ef0a42cb709d939973b8fc7",
+ "module": "claude/04_ecommerce_system/test_04_ecommerce_system__payment__apply_wallet_balance.py",
+ "target": "04_ecommerce_system__payment__apply_wallet_balance",
+ "target_file": "research_projects/04_ecommerce_system/payment.py",
+ "function": "apply_wallet_balance",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_wallet_covers_full_amount": "passed",
+  "test_wallet_partially_covers_amount": "passed",
+  "test_wallet_exact_amount": "passed",
+  "test_wallet_zero_balance": "passed",
+  "test_zero_amount": "passed",
+  "test_unknown_user_pays_full_amount": "passed",
+  "test_empty_wallets": "passed",
+  "test_float_amounts_rounded": "passed",
+  "test_repeated_use_depletes_wallet": "passed",
+  "test_none_amount_raises": "passed",
+  "test_string_amount_raises": "passed",
+  "test_none_wallets_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 144,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_wallet_covers_full_amount",
+    "test_wallet_partially_covers_amount",
+    "test_wallet_exact_amount",
+    "test_unknown_user_pays_full_amount",
+    "test_empty_wallets",
+    "test_float_amounts_rounded",
+    "test_repeated_use_depletes_wallet",
+    "test_none_amount_raises",
+    "test_string_amount_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 144,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_wallet_covers_full_amount",
+    "test_wallet_partially_covers_amount",
+    "test_wallet_exact_amount",
+    "test_unknown_user_pays_full_amount",
+    "test_empty_wallets",
+    "test_float_amounts_rounded",
+    "test_repeated_use_depletes_wallet",
+    "test_none_amount_raises",
+    "test_string_amount_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 145,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_user_pays_full_amount",
+    "test_empty_wallets"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 145,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_user_pays_full_amount",
+    "test_empty_wallets"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 145,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_user_pays_full_amount",
+    "test_empty_wallets"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ASR",
+   "line": 148,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_wallet_covers_full_amount",
+    "test_wallet_partially_covers_amount",
+    "test_wallet_exact_amount",
+    "test_repeated_use_depletes_wallet"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "AOR",
+   "line": 149,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_wallet_covers_full_amount",
+    "test_wallet_partially_covers_amount",
+    "test_wallet_exact_amount",
+    "test_float_amounts_rounded",
+    "test_repeated_use_depletes_wallet"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 149,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 149,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_float_amounts_rounded"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "RVR",
+   "line": 150,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_wallet_covers_full_amount",
+    "test_wallet_partially_covers_amount",
+    "test_wallet_exact_amount",
+    "test_wallet_zero_balance",
+    "test_zero_amount",
+    "test_float_amounts_rounded",
+    "test_repeated_use_depletes_wallet"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 150,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 150,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 12
+}

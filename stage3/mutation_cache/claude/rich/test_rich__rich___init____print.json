@@ -1,0 +1,124 @@
+{
+ "key": "22e389857106713b61fe3d5a8f2c679ea068d8da",
+ "module": "claude/rich/test_rich__rich___init____print.py",
+ "target": "rich__rich.__init____print",
+ "target_file": "research_projects/rich/rich/__init__.py",
+ "function": "print",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_prints_single_object_to_file": "passed",
+  "test_multiple_objects_default_separator": "passed",
+  "test_custom_separator": "passed",
+  "test_custom_end": "passed",
+  "test_empty_end": "passed",
+  "test_no_objects_prints_newline": "passed",
+  "test_markup_is_rendered_not_printed_literally": "passed",
+  "test_non_string_objects": "passed",
+  "test_flush_argument_has_no_effect": "passed",
+  "test_returns_none": "passed",
+  "test_uses_global_console_when_no_file": "passed",
+  "test_writes_to_stdout_by_default": "passed",
+  "test_invalid_file_object_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 55,
+   "desc": "' ' -> 'XX XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_multiple_objects_default_separator",
+    "test_non_string_objects"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 56,
+   "desc": "'\\n' -> 'XX\\nXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_prints_single_object_to_file",
+    "test_multiple_objects_default_separator",
+    "test_custom_separator",
+    "test_no_objects_prints_newline",
+    "test_markup_is_rendered_not_printed_literally",
+    "test_non_string_objects",
+    "test_flush_argument_has_no_effect",
+    "test_uses_global_console_when_no_file"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 58,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m003",
+   "op": "COI",
+   "line": 73,
+   "desc": "negate IfExp condition",
+   "status": "ok",
+   "killed_by": [
+    "test_prints_single_object_to_file",
+    "test_multiple_objects_default_separator",
+    "test_custom_separator",
+    "test_custom_end",
+    "test_empty_end",
+    "test_no_objects_prints_newline",
+    "test_markup_is_rendered_not_printed_literally",
+    "test_non_string_objects",
+    "test_flush_argument_has_no_effect",
+    "test_uses_global_console_when_no_file",
+    "test_invalid_file_object_raises"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 73,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": [
+    "test_prints_single_object_to_file",
+    "test_multiple_objects_default_separator",
+    "test_custom_separator",
+    "test_custom_end",
+    "test_empty_end",
+    "test_no_objects_prints_newline",
+    "test_markup_is_rendered_not_printed_literally",
+    "test_non_string_objects",
+    "test_flush_argument_has_no_effect",
+    "test_uses_global_console_when_no_file",
+    "test_invalid_file_object_raises"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "RVR",
+   "line": 74,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_prints_single_object_to_file",
+    "test_multiple_objects_default_separator",
+    "test_custom_separator",
+    "test_custom_end",
+    "test_empty_end",
+    "test_no_objects_prints_newline",
+    "test_markup_is_rendered_not_printed_literally",
+    "test_non_string_objects",
+    "test_flush_argument_has_no_effect",
+    "test_uses_global_console_when_no_file",
+    "test_writes_to_stdout_by_default",
+    "test_invalid_file_object_raises"
+   ]
+  }
+ ],
+ "mutants_generated": 6
+}

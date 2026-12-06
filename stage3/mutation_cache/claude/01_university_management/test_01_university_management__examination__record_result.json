@@ -1,0 +1,419 @@
+{
+ "key": "2b179b3cdd02412e3011dced7131006434eb5640",
+ "module": "claude/01_university_management/test_01_university_management__examination__record_result.py",
+ "target": "01_university_management__examination__record_result",
+ "target_file": "research_projects/01_university_management/examination.py",
+ "function": "record_result",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_record_valid_result": "passed",
+  "test_exam_not_found": "passed",
+  "test_marks_zero_allowed": "passed",
+  "test_marks_hundred_allowed": "passed",
+  "test_negative_marks_rejected": "passed",
+  "test_marks_above_hundred_rejected": "passed",
+  "test_float_marks_accepted": "passed",
+  "test_float_just_over_hundred_rejected": "passed",
+  "test_overwrite_existing_result": "passed",
+  "test_multiple_students": "passed",
+  "test_exam_check_before_marks_check": "passed",
+  "test_empty_exams": "passed",
+  "test_string_marks_raises_type_error": "passed",
+  "test_none_marks_raises_type_error": "passed",
+  "test_missing_results_key_raises_keyerror": "passed",
+  "test_none_exams_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 33,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_record_valid_result",
+    "test_exam_not_found",
+    "test_marks_zero_allowed",
+    "test_marks_hundred_allowed",
+    "test_negative_marks_rejected",
+    "test_marks_above_hundred_rejected",
+    "test_float_marks_accepted",
+    "test_overwrite_existing_result",
+    "test_multiple_students",
+    "test_exam_check_before_marks_check",
+    "test_empty_exams",
+    "test_string_marks_raises_type_error",
+    "test_none_marks_raises_type_error",
+    "test_missing_results_key_raises_keyerror"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 33,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_record_valid_result",
+    "test_exam_not_found",
+    "test_marks_zero_allowed",
+    "test_marks_hundred_allowed",
+    "test_negative_marks_rejected",
+    "test_marks_above_hundred_rejected",
+    "test_float_marks_accepted",
+    "test_overwrite_existing_result",
+    "test_multiple_students",
+    "test_exam_check_before_marks_check",
+    "test_empty_exams",
+    "test_string_marks_raises_type_error",
+    "test_none_marks_raises_type_error",
+    "test_missing_results_key_raises_keyerror"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 34,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_exam_not_found",
+    "test_exam_check_before_marks_check",
+    "test_empty_exams"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 34,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_exam_not_found",
+    "test_exam_check_before_marks_check",
+    "test_empty_exams"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 34,
+   "desc": "'Exam not found' -> 'XXExam not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_exam_not_found",
+    "test_exam_check_before_marks_check",
+    "test_empty_exams"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 35,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_record_valid_result",
+    "test_marks_zero_allowed",
+    "test_marks_hundred_allowed",
+    "test_negative_marks_rejected",
+    "test_marks_above_hundred_rejected",
+    "test_float_marks_accepted",
+    "test_float_just_over_hundred_rejected",
+    "test_overwrite_existing_result",
+    "test_multiple_students",
+    "test_missing_results_key_raises_keyerror"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "LCR",
+   "line": 35,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_marks_rejected",
+    "test_marks_above_hundred_rejected",
+    "test_float_just_over_hundred_rejected"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 35,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_marks_zero_allowed"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 35,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_record_valid_result",
+    "test_marks_hundred_allowed",
+    "test_negative_marks_rejected",
+    "test_float_marks_accepted",
+    "test_overwrite_existing_result",
+    "test_multiple_students",
+    "test_missing_results_key_raises_keyerror"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 35,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_record_valid_result",
+    "test_marks_zero_allowed",
+    "test_marks_hundred_allowed",
+    "test_negative_marks_rejected",
+    "test_float_marks_accepted",
+    "test_overwrite_existing_result",
+    "test_multiple_students",
+    "test_missing_results_key_raises_keyerror"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 35,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_marks_zero_allowed",
+    "test_negative_marks_rejected"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 35,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_record_valid_result",
+    "test_marks_hundred_allowed",
+    "test_float_marks_accepted",
+    "test_overwrite_existing_result",
+    "test_multiple_students",
+    "test_string_marks_raises_type_error",
+    "test_none_marks_raises_type_error",
+    "test_missing_results_key_raises_keyerror"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 35,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_marks_zero_allowed"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 35,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_marks_rejected"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 35,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_record_valid_result",
+    "test_marks_zero_allowed",
+    "test_marks_above_hundred_rejected",
+    "test_float_marks_accepted",
+    "test_float_just_over_hundred_rejected",
+    "test_overwrite_existing_result",
+    "test_multiple_students",
+    "test_missing_results_key_raises_keyerror"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 35,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_record_valid_result",
+    "test_marks_zero_allowed",
+    "test_marks_hundred_allowed",
+    "test_marks_above_hundred_rejected",
+    "test_float_marks_accepted",
+    "test_float_just_over_hundred_rejected",
+    "test_overwrite_existing_result",
+    "test_multiple_students",
+    "test_missing_results_key_raises_keyerror"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "ROR",
+   "line": 35,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_marks_hundred_allowed"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 35,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_marks_hundred_allowed",
+    "test_marks_above_hundred_rejected",
+    "test_float_just_over_hundred_rejected"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 35,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_record_valid_result",
+    "test_marks_zero_allowed",
+    "test_float_marks_accepted",
+    "test_overwrite_existing_result",
+    "test_multiple_students",
+    "test_missing_results_key_raises_keyerror"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 35,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_marks_above_hundred_rejected",
+    "test_float_just_over_hundred_rejected"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 35,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_marks_hundred_allowed"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "RVR",
+   "line": 36,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_marks_rejected",
+    "test_marks_above_hundred_rejected",
+    "test_float_just_over_hundred_rejected"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 36,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_marks_rejected",
+    "test_marks_above_hundred_rejected",
+    "test_float_just_over_hundred_rejected"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 36,
+   "desc": "'Marks must be between 0 and 100' -> 'XXMarks must be between 0 and 100XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_marks_rejected",
+    "test_marks_above_hundred_rejected"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 37,
+   "desc": "'results' -> 'XXresultsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_record_valid_result",
+    "test_marks_zero_allowed",
+    "test_marks_hundred_allowed",
+    "test_float_marks_accepted",
+    "test_overwrite_existing_result",
+    "test_multiple_students"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "RVR",
+   "line": 38,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_record_valid_result",
+    "test_marks_zero_allowed",
+    "test_marks_hundred_allowed",
+    "test_float_marks_accepted",
+    "test_overwrite_existing_result"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 38,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_record_valid_result",
+    "test_marks_zero_allowed",
+    "test_marks_hundred_allowed",
+    "test_float_marks_accepted",
+    "test_overwrite_existing_result"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 38,
+   "desc": "'Result recorded' -> 'XXResult recordedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_record_valid_result",
+    "test_marks_zero_allowed",
+    "test_marks_hundred_allowed",
+    "test_float_marks_accepted",
+    "test_overwrite_existing_result"
+   ]
+  }
+ ],
+ "mutants_generated": 28
+}

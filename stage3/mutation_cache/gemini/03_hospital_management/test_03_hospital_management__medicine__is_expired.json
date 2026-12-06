@@ -1,0 +1,143 @@
+{
+ "key": "9d68e445e152cad1ca308f125815038b81690380",
+ "module": "gemini/03_hospital_management/test_03_hospital_management__medicine__is_expired.py",
+ "target": "03_hospital_management__medicine__is_expired",
+ "target_file": "research_projects/03_hospital_management/medicine.py",
+ "function": "is_expired",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_medicine_expired": "passed",
+  "test_medicine_not_expired": "passed",
+  "test_medicine_expires_today": "passed",
+  "test_medicine_not_in_inventory": "passed",
+  "test_empty_inventory": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 64,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_medicine_expired",
+    "test_medicine_not_in_inventory",
+    "test_empty_inventory"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 64,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_medicine_expired",
+    "test_medicine_not_in_inventory",
+    "test_empty_inventory"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 65,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_medicine_not_in_inventory",
+    "test_empty_inventory"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 65,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_medicine_not_in_inventory",
+    "test_empty_inventory"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 66,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_medicine_expired",
+    "test_medicine_not_expired",
+    "test_medicine_expires_today"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 66,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_medicine_expires_today"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 66,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_medicine_expired",
+    "test_medicine_not_expired"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 66,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_medicine_expired",
+    "test_medicine_not_expired",
+    "test_medicine_expires_today"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 66,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_medicine_expired",
+    "test_medicine_expires_today"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 66,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_medicine_not_expired"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 66,
+   "desc": "'expiry_date' -> 'XXexpiry_dateXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_medicine_expired",
+    "test_medicine_not_expired",
+    "test_medicine_expires_today"
+   ]
+  }
+ ],
+ "mutants_generated": 11
+}

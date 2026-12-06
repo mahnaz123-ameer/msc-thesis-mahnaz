@@ -1,0 +1,98 @@
+{
+ "key": "5d674150dfe976789bc1301fb0d4cdbbfc51dff5",
+ "module": "claude/pydantic/test_pydantic__pydantic_alias_generators__to_pascal.py",
+ "target": "pydantic__pydantic.alias_generators__to_pascal",
+ "target_file": "research_projects/pydantic/pydantic/alias_generators.py",
+ "function": "to_pascal",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_simple_snake_case": "passed",
+  "test_single_word": "passed",
+  "test_multiple_words": "passed",
+  "test_single_letters": "passed",
+  "test_trailing_digit": "passed",
+  "test_digit_followed_by_letter": "passed",
+  "test_mixed_case_input_is_normalised": "passed",
+  "test_already_pascal_case": "passed",
+  "test_empty_string": "passed",
+  "test_leading_underscore_is_kept": "passed",
+  "test_trailing_underscore_is_kept": "passed",
+  "test_double_underscore_is_kept": "passed",
+  "test_non_string_raises_attribute_error[0]": "passed",
+  "test_non_string_raises_attribute_error[1]": "passed",
+  "test_non_string_raises_attribute_error[2]": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 22,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_simple_snake_case",
+    "test_single_word",
+    "test_multiple_words",
+    "test_single_letters",
+    "test_trailing_digit",
+    "test_digit_followed_by_letter",
+    "test_mixed_case_input_is_normalised",
+    "test_already_pascal_case",
+    "test_empty_string",
+    "test_leading_underscore_is_kept",
+    "test_trailing_underscore_is_kept",
+    "test_double_underscore_is_kept"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 22,
+   "desc": "'([0-9A-Za-z])_(?=[0-9A-Z])' -> 'XX([0-9A-Za-z])_(?=[0-9A-Z])XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_simple_snake_case",
+    "test_multiple_words",
+    "test_single_letters",
+    "test_trailing_digit",
+    "test_digit_followed_by_letter",
+    "test_mixed_case_input_is_normalised",
+    "test_already_pascal_case"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 22,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_simple_snake_case",
+    "test_multiple_words",
+    "test_single_letters",
+    "test_trailing_digit",
+    "test_digit_followed_by_letter",
+    "test_mixed_case_input_is_normalised",
+    "test_already_pascal_case"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 22,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_simple_snake_case",
+    "test_multiple_words",
+    "test_single_letters",
+    "test_trailing_digit",
+    "test_digit_followed_by_letter",
+    "test_mixed_case_input_is_normalised",
+    "test_already_pascal_case"
+   ]
+  }
+ ],
+ "mutants_generated": 4
+}

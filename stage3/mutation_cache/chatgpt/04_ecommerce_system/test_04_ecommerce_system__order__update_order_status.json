@@ -1,0 +1,309 @@
+{
+ "key": "7879747d036d0a243824d44f5e292e8fcac2a0fd",
+ "module": "chatgpt/04_ecommerce_system/test_04_ecommerce_system__order__update_order_status.py",
+ "target": "04_ecommerce_system__order__update_order_status",
+ "target_file": "research_projects/04_ecommerce_system/order.py",
+ "function": "update_order_status",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_update_order_status_01_normal_example": "passed",
+  "test_update_order_status_02_empty_orders": "passed",
+  "test_update_order_status_03_none_input_orders": "passed",
+  "test_update_order_status_04_unmatched_key_orders": "passed",
+  "test_update_order_status_05_empty_string_order_id": "passed",
+  "test_update_order_status_06_missing_value_order_id": "passed",
+  "test_update_order_status_07_none_input_order_id": "passed",
+  "test_update_order_status_08_alternate_value_order_id": "passed",
+  "test_update_order_status_09_allowed_value_new_status": "passed",
+  "test_update_order_status_10_allowed_value_new_status": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 38,
+   "desc": "'placed' -> 'XXplacedXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 38,
+   "desc": "'confirmed' -> 'XXconfirmedXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 38,
+   "desc": "'packed' -> 'XXpackedXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 38,
+   "desc": "'shipped' -> 'XXshippedXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 38,
+   "desc": "'out_for_delivery' -> 'XXout_for_deliveryXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 38,
+   "desc": "'delivered' -> 'XXdeliveredXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 38,
+   "desc": "'cancelled' -> 'XXcancelledXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 38,
+   "desc": "'returned' -> 'XXreturnedXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "COI",
+   "line": 39,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_update_order_status_02_empty_orders",
+    "test_update_order_status_04_unmatched_key_orders",
+    "test_update_order_status_05_empty_string_order_id",
+    "test_update_order_status_06_missing_value_order_id",
+    "test_update_order_status_07_none_input_order_id",
+    "test_update_order_status_08_alternate_value_order_id"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 39,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_update_order_status_02_empty_orders",
+    "test_update_order_status_04_unmatched_key_orders",
+    "test_update_order_status_05_empty_string_order_id",
+    "test_update_order_status_06_missing_value_order_id",
+    "test_update_order_status_07_none_input_order_id",
+    "test_update_order_status_08_alternate_value_order_id"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "RVR",
+   "line": 40,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_update_order_status_02_empty_orders",
+    "test_update_order_status_04_unmatched_key_orders",
+    "test_update_order_status_05_empty_string_order_id",
+    "test_update_order_status_06_missing_value_order_id",
+    "test_update_order_status_07_none_input_order_id",
+    "test_update_order_status_08_alternate_value_order_id"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 40,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 40,
+   "desc": "'Order not found' -> 'XXOrder not foundXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "COI",
+   "line": 41,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 41,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m015",
+   "op": "RVR",
+   "line": 42,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 42,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 42,
+   "desc": "'Invalid status' -> 'XXInvalid statusXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m018",
+   "op": "COI",
+   "line": 43,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 43,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 43,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 43,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m022",
+   "op": "ROR",
+   "line": 43,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m023",
+   "op": "ROR",
+   "line": 43,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 43,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_update_order_status_01_normal_example",
+    "test_update_order_status_09_allowed_value_new_status",
+    "test_update_order_status_10_allowed_value_new_status"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 43,
+   "desc": "'cancelled' -> 'XXcancelledXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m026",
+   "op": "RVR",
+   "line": 44,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 44,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 44,
+   "desc": "'Cannot update cancelled order' -> 'XXCannot update cancelled orderXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m029",
+   "op": "CRP",
+   "line": 45,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m030",
+   "op": "RVR",
+   "line": 46,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_update_order_status_01_normal_example",
+    "test_update_order_status_09_allowed_value_new_status",
+    "test_update_order_status_10_allowed_value_new_status"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "CRP",
+   "line": 46,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 32
+}

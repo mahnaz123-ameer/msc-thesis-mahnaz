@@ -1,0 +1,769 @@
+{
+ "key": "ce8440f91d27872a0964bdcaa9cbb78e064954e7",
+ "module": "claude/rich/test_rich__rich__ratio__ratio_resolve.py",
+ "target": "rich__rich._ratio__ratio_resolve",
+ "target_file": "research_projects/rich/rich/_ratio.py",
+ "function": "ratio_resolve",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_empty_edges_returns_empty_list": "passed",
+  "test_single_flexible_edge_receives_total": "passed",
+  "test_equal_ratios_split_evenly": "passed",
+  "test_proportional_split": "passed",
+  "test_rounding_remainder_is_carried_forward": "passed",
+  "test_flexible_results_are_integers": "passed",
+  "test_fixed_and_flexible_edges": "passed",
+  "test_all_fixed_sizes_are_returned_unchanged": "passed",
+  "test_zero_size_is_treated_as_flexible": "passed",
+  "test_minimum_size_is_enforced": "passed",
+  "test_portion_equal_to_minimum_uses_minimum": "passed",
+  "test_impossible_minimums_exceed_total": "passed",
+  "test_fixed_size_exceeding_total_gives_flexible_minimum": "passed",
+  "test_zero_total_gives_minimum_sizes": "passed",
+  "test_no_remaining_space_replaces_zero_minimum_with_one": "passed",
+  "test_negative_total_gives_minimum_size": "passed",
+  "test_total_smaller_than_number_of_edges": "passed",
+  "test_zero_ratio_edge_receives_minimum_size": "passed",
+  "test_zero_ratio_and_zero_minimum_receives_nothing": "passed",
+  "test_large_total_sums_exactly": "passed",
+  "test_tuple_of_edges_is_accepted": "passed",
+  "test_edges_are_not_mutated": "passed",
+  "test_none_edges_raises_type_error": "passed",
+  "test_object_without_edge_attributes_raises_attribute_error": "passed",
+  "test_none_total_raises_type_error": "passed",
+  "test_float_total_raises_type_error": "passed",
+  "test_string_ratio_raises_type_error": "passed",
+  "test_none_minimum_size_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "LCR",
+   "line": 31,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_fixed_and_flexible_edges",
+    "test_all_fixed_sizes_are_returned_unchanged",
+    "test_zero_size_is_treated_as_flexible",
+    "test_fixed_size_exceeding_total_gives_flexible_minimum"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "COI",
+   "line": 36,
+   "desc": "negate While condition",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_edges_returns_empty_list",
+    "test_single_flexible_edge_receives_total",
+    "test_equal_ratios_split_evenly",
+    "test_proportional_split",
+    "test_rounding_remainder_is_carried_forward",
+    "test_flexible_results_are_integers",
+    "test_fixed_and_flexible_edges",
+    "test_all_fixed_sizes_are_returned_unchanged",
+    "test_zero_size_is_treated_as_flexible",
+    "test_minimum_size_is_enforced",
+    "test_portion_equal_to_minimum_uses_minimum",
+    "test_impossible_minimums_exceed_total",
+    "test_fixed_size_exceeding_total_gives_flexible_minimum",
+    "test_zero_total_gives_minimum_sizes",
+    "test_no_remaining_space_replaces_zero_minimum_with_one",
+    "test_negative_total_gives_minimum_size",
+    "test_total_smaller_than_number_of_edges",
+    "test_zero_ratio_edge_receives_minimum_size",
+    "test_zero_ratio_and_zero_minimum_receives_nothing",
+    "test_large_total_sums_exactly",
+    "test_tuple_of_edges_is_accepted",
+    "test_none_total_raises_type_error",
+    "test_float_total_raises_type_error",
+    "test_string_ratio_raises_type_error",
+    "test_none_minimum_size_raises_type_error"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 36,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_edges_returns_empty_list",
+    "test_single_flexible_edge_receives_total",
+    "test_equal_ratios_split_evenly",
+    "test_proportional_split",
+    "test_rounding_remainder_is_carried_forward",
+    "test_flexible_results_are_integers",
+    "test_fixed_and_flexible_edges",
+    "test_all_fixed_sizes_are_returned_unchanged",
+    "test_zero_size_is_treated_as_flexible",
+    "test_minimum_size_is_enforced",
+    "test_portion_equal_to_minimum_uses_minimum",
+    "test_impossible_minimums_exceed_total",
+    "test_fixed_size_exceeding_total_gives_flexible_minimum",
+    "test_zero_total_gives_minimum_sizes",
+    "test_no_remaining_space_replaces_zero_minimum_with_one",
+    "test_negative_total_gives_minimum_size",
+    "test_total_smaller_than_number_of_edges",
+    "test_zero_ratio_edge_receives_minimum_size",
+    "test_zero_ratio_and_zero_minimum_receives_nothing",
+    "test_large_total_sums_exactly",
+    "test_tuple_of_edges_is_accepted",
+    "test_none_total_raises_type_error",
+    "test_float_total_raises_type_error",
+    "test_string_ratio_raises_type_error",
+    "test_none_minimum_size_raises_type_error"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 41,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": [
+    "test_single_flexible_edge_receives_total",
+    "test_equal_ratios_split_evenly",
+    "test_proportional_split",
+    "test_rounding_remainder_is_carried_forward",
+    "test_flexible_results_are_integers",
+    "test_fixed_and_flexible_edges",
+    "test_zero_size_is_treated_as_flexible",
+    "test_minimum_size_is_enforced",
+    "test_portion_equal_to_minimum_uses_minimum",
+    "test_impossible_minimums_exceed_total",
+    "test_total_smaller_than_number_of_edges",
+    "test_zero_ratio_edge_receives_minimum_size",
+    "test_zero_ratio_and_zero_minimum_receives_nothing",
+    "test_large_total_sums_exactly",
+    "test_tuple_of_edges_is_accepted",
+    "test_edges_are_not_mutated",
+    "test_string_ratio_raises_type_error",
+    "test_none_minimum_size_raises_type_error"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "AOR",
+   "line": 44,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_fixed_and_flexible_edges",
+    "test_minimum_size_is_enforced",
+    "test_portion_equal_to_minimum_uses_minimum",
+    "test_impossible_minimums_exceed_total",
+    "test_fixed_size_exceeding_total_gives_flexible_minimum",
+    "test_total_smaller_than_number_of_edges",
+    "test_zero_ratio_edge_receives_minimum_size"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "LCR",
+   "line": 44,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_single_flexible_edge_receives_total",
+    "test_equal_ratios_split_evenly",
+    "test_proportional_split",
+    "test_rounding_remainder_is_carried_forward",
+    "test_flexible_results_are_integers",
+    "test_fixed_and_flexible_edges",
+    "test_zero_size_is_treated_as_flexible",
+    "test_minimum_size_is_enforced",
+    "test_portion_equal_to_minimum_uses_minimum",
+    "test_impossible_minimums_exceed_total",
+    "test_fixed_size_exceeding_total_gives_flexible_minimum",
+    "test_zero_total_gives_minimum_sizes",
+    "test_no_remaining_space_replaces_zero_minimum_with_one",
+    "test_negative_total_gives_minimum_size",
+    "test_total_smaller_than_number_of_edges",
+    "test_zero_ratio_edge_receives_minimum_size",
+    "test_zero_ratio_and_zero_minimum_receives_nothing",
+    "test_large_total_sums_exactly",
+    "test_tuple_of_edges_is_accepted",
+    "test_edges_are_not_mutated"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 44,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_single_flexible_edge_receives_total",
+    "test_equal_ratios_split_evenly",
+    "test_proportional_split",
+    "test_rounding_remainder_is_carried_forward",
+    "test_flexible_results_are_integers",
+    "test_fixed_and_flexible_edges",
+    "test_zero_size_is_treated_as_flexible",
+    "test_minimum_size_is_enforced",
+    "test_portion_equal_to_minimum_uses_minimum",
+    "test_zero_ratio_edge_receives_minimum_size",
+    "test_zero_ratio_and_zero_minimum_receives_nothing",
+    "test_large_total_sums_exactly",
+    "test_tuple_of_edges_is_accepted"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 44,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_single_flexible_edge_receives_total",
+    "test_equal_ratios_split_evenly",
+    "test_proportional_split",
+    "test_rounding_remainder_is_carried_forward",
+    "test_flexible_results_are_integers",
+    "test_fixed_and_flexible_edges",
+    "test_zero_size_is_treated_as_flexible",
+    "test_minimum_size_is_enforced",
+    "test_portion_equal_to_minimum_uses_minimum",
+    "test_total_smaller_than_number_of_edges",
+    "test_zero_ratio_edge_receives_minimum_size",
+    "test_zero_ratio_and_zero_minimum_receives_nothing",
+    "test_large_total_sums_exactly",
+    "test_tuple_of_edges_is_accepted"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "COI",
+   "line": 45,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_single_flexible_edge_receives_total",
+    "test_equal_ratios_split_evenly",
+    "test_proportional_split",
+    "test_rounding_remainder_is_carried_forward",
+    "test_flexible_results_are_integers",
+    "test_fixed_and_flexible_edges",
+    "test_zero_size_is_treated_as_flexible",
+    "test_minimum_size_is_enforced",
+    "test_portion_equal_to_minimum_uses_minimum",
+    "test_no_remaining_space_replaces_zero_minimum_with_one",
+    "test_zero_ratio_edge_receives_minimum_size",
+    "test_zero_ratio_and_zero_minimum_receives_nothing",
+    "test_large_total_sums_exactly",
+    "test_tuple_of_edges_is_accepted",
+    "test_float_total_raises_type_error",
+    "test_string_ratio_raises_type_error",
+    "test_none_minimum_size_raises_type_error"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 45,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_no_remaining_space_replaces_zero_minimum_with_one"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 45,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_single_flexible_edge_receives_total",
+    "test_equal_ratios_split_evenly",
+    "test_proportional_split",
+    "test_rounding_remainder_is_carried_forward",
+    "test_flexible_results_are_integers",
+    "test_fixed_and_flexible_edges",
+    "test_zero_size_is_treated_as_flexible",
+    "test_minimum_size_is_enforced",
+    "test_portion_equal_to_minimum_uses_minimum",
+    "test_no_remaining_space_replaces_zero_minimum_with_one",
+    "test_zero_ratio_edge_receives_minimum_size",
+    "test_zero_ratio_and_zero_minimum_receives_nothing",
+    "test_large_total_sums_exactly",
+    "test_tuple_of_edges_is_accepted",
+    "test_float_total_raises_type_error",
+    "test_string_ratio_raises_type_error",
+    "test_none_minimum_size_raises_type_error"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 45,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_single_flexible_edge_receives_total",
+    "test_equal_ratios_split_evenly",
+    "test_proportional_split",
+    "test_rounding_remainder_is_carried_forward",
+    "test_flexible_results_are_integers",
+    "test_fixed_and_flexible_edges",
+    "test_zero_size_is_treated_as_flexible",
+    "test_minimum_size_is_enforced",
+    "test_portion_equal_to_minimum_uses_minimum",
+    "test_zero_ratio_edge_receives_minimum_size",
+    "test_zero_ratio_and_zero_minimum_receives_nothing",
+    "test_large_total_sums_exactly",
+    "test_tuple_of_edges_is_accepted",
+    "test_float_total_raises_type_error",
+    "test_string_ratio_raises_type_error",
+    "test_none_minimum_size_raises_type_error"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 45,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 45,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_single_flexible_edge_receives_total",
+    "test_equal_ratios_split_evenly",
+    "test_proportional_split",
+    "test_rounding_remainder_is_carried_forward",
+    "test_flexible_results_are_integers",
+    "test_fixed_and_flexible_edges",
+    "test_zero_size_is_treated_as_flexible",
+    "test_minimum_size_is_enforced",
+    "test_portion_equal_to_minimum_uses_minimum",
+    "test_no_remaining_space_replaces_zero_minimum_with_one",
+    "test_zero_ratio_edge_receives_minimum_size",
+    "test_zero_ratio_and_zero_minimum_receives_nothing",
+    "test_large_total_sums_exactly",
+    "test_tuple_of_edges_is_accepted",
+    "test_float_total_raises_type_error",
+    "test_string_ratio_raises_type_error",
+    "test_none_minimum_size_raises_type_error"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 45,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 45,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_no_remaining_space_replaces_zero_minimum_with_one"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "RVR",
+   "line": 47,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_fixed_size_exceeding_total_gives_flexible_minimum",
+    "test_zero_total_gives_minimum_sizes",
+    "test_no_remaining_space_replaces_zero_minimum_with_one",
+    "test_negative_total_gives_minimum_size",
+    "test_total_smaller_than_number_of_edges"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "COI",
+   "line": 48,
+   "desc": "negate IfExp condition",
+   "status": "ok",
+   "killed_by": [
+    "test_fixed_size_exceeding_total_gives_flexible_minimum",
+    "test_zero_total_gives_minimum_sizes",
+    "test_no_remaining_space_replaces_zero_minimum_with_one",
+    "test_negative_total_gives_minimum_size",
+    "test_total_smaller_than_number_of_edges"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 48,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": [
+    "test_fixed_size_exceeding_total_gives_flexible_minimum",
+    "test_zero_total_gives_minimum_sizes",
+    "test_no_remaining_space_replaces_zero_minimum_with_one",
+    "test_negative_total_gives_minimum_size",
+    "test_total_smaller_than_number_of_edges"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "LCR",
+   "line": 48,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_fixed_size_exceeding_total_gives_flexible_minimum",
+    "test_zero_total_gives_minimum_sizes",
+    "test_no_remaining_space_replaces_zero_minimum_with_one"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 48,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_no_remaining_space_replaces_zero_minimum_with_one"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 48,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_no_remaining_space_replaces_zero_minimum_with_one"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "LCR",
+   "line": 53,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_proportional_split",
+    "test_large_total_sums_exactly"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 53,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 53,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m025",
+   "op": "COI",
+   "line": 58,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_single_flexible_edge_receives_total",
+    "test_equal_ratios_split_evenly",
+    "test_proportional_split",
+    "test_rounding_remainder_is_carried_forward",
+    "test_flexible_results_are_integers",
+    "test_fixed_and_flexible_edges",
+    "test_zero_size_is_treated_as_flexible",
+    "test_minimum_size_is_enforced",
+    "test_portion_equal_to_minimum_uses_minimum",
+    "test_impossible_minimums_exceed_total",
+    "test_total_smaller_than_number_of_edges",
+    "test_zero_ratio_edge_receives_minimum_size",
+    "test_zero_ratio_and_zero_minimum_receives_nothing",
+    "test_large_total_sums_exactly",
+    "test_tuple_of_edges_is_accepted"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "ROR",
+   "line": 58,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_ratio_and_zero_minimum_receives_nothing"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "ROR",
+   "line": 58,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_single_flexible_edge_receives_total",
+    "test_equal_ratios_split_evenly",
+    "test_proportional_split",
+    "test_rounding_remainder_is_carried_forward",
+    "test_flexible_results_are_integers",
+    "test_fixed_and_flexible_edges",
+    "test_zero_size_is_treated_as_flexible",
+    "test_minimum_size_is_enforced",
+    "test_portion_equal_to_minimum_uses_minimum",
+    "test_impossible_minimums_exceed_total",
+    "test_total_smaller_than_number_of_edges",
+    "test_zero_ratio_edge_receives_minimum_size",
+    "test_zero_ratio_and_zero_minimum_receives_nothing",
+    "test_large_total_sums_exactly",
+    "test_tuple_of_edges_is_accepted"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "ROR",
+   "line": 58,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_single_flexible_edge_receives_total",
+    "test_equal_ratios_split_evenly",
+    "test_proportional_split",
+    "test_rounding_remainder_is_carried_forward",
+    "test_flexible_results_are_integers",
+    "test_fixed_and_flexible_edges",
+    "test_zero_size_is_treated_as_flexible",
+    "test_minimum_size_is_enforced",
+    "test_portion_equal_to_minimum_uses_minimum",
+    "test_impossible_minimums_exceed_total",
+    "test_total_smaller_than_number_of_edges",
+    "test_zero_ratio_edge_receives_minimum_size",
+    "test_zero_ratio_and_zero_minimum_receives_nothing",
+    "test_large_total_sums_exactly",
+    "test_tuple_of_edges_is_accepted"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "ROR",
+   "line": 58,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_minimum_size_is_enforced",
+    "test_impossible_minimums_exceed_total",
+    "test_total_smaller_than_number_of_edges",
+    "test_zero_ratio_edge_receives_minimum_size",
+    "test_none_minimum_size_raises_type_error"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "ROR",
+   "line": 58,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_single_flexible_edge_receives_total",
+    "test_equal_ratios_split_evenly",
+    "test_proportional_split",
+    "test_rounding_remainder_is_carried_forward",
+    "test_flexible_results_are_integers",
+    "test_fixed_and_flexible_edges",
+    "test_zero_size_is_treated_as_flexible",
+    "test_minimum_size_is_enforced",
+    "test_portion_equal_to_minimum_uses_minimum",
+    "test_zero_ratio_edge_receives_minimum_size",
+    "test_zero_ratio_and_zero_minimum_receives_nothing",
+    "test_large_total_sums_exactly",
+    "test_tuple_of_edges_is_accepted",
+    "test_none_minimum_size_raises_type_error"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "AOR",
+   "line": 58,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_ratio_edge_receives_minimum_size",
+    "test_zero_ratio_and_zero_minimum_receives_nothing"
+   ]
+  },
+  {
+   "id": "m032",
+   "op": "BCR",
+   "line": 61,
+   "desc": "Break -> Continue",
+   "status": "ok",
+   "killed_by": [
+    "test_minimum_size_is_enforced",
+    "test_impossible_minimums_exceed_total",
+    "test_total_smaller_than_number_of_edges",
+    "test_zero_ratio_edge_receives_minimum_size",
+    "test_zero_ratio_and_zero_minimum_receives_nothing"
+   ]
+  },
+  {
+   "id": "m033",
+   "op": "CRP",
+   "line": 66,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_single_flexible_edge_receives_total",
+    "test_equal_ratios_split_evenly",
+    "test_proportional_split",
+    "test_rounding_remainder_is_carried_forward",
+    "test_flexible_results_are_integers",
+    "test_fixed_and_flexible_edges",
+    "test_zero_size_is_treated_as_flexible",
+    "test_minimum_size_is_enforced",
+    "test_portion_equal_to_minimum_uses_minimum",
+    "test_zero_ratio_edge_receives_minimum_size",
+    "test_zero_ratio_and_zero_minimum_receives_nothing",
+    "test_large_total_sums_exactly",
+    "test_tuple_of_edges_is_accepted"
+   ]
+  },
+  {
+   "id": "m034",
+   "op": "CRP",
+   "line": 66,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_single_flexible_edge_receives_total",
+    "test_equal_ratios_split_evenly",
+    "test_proportional_split",
+    "test_rounding_remainder_is_carried_forward",
+    "test_flexible_results_are_integers",
+    "test_fixed_and_flexible_edges",
+    "test_zero_size_is_treated_as_flexible",
+    "test_minimum_size_is_enforced",
+    "test_portion_equal_to_minimum_uses_minimum",
+    "test_zero_ratio_edge_receives_minimum_size",
+    "test_zero_ratio_and_zero_minimum_receives_nothing",
+    "test_large_total_sums_exactly",
+    "test_tuple_of_edges_is_accepted"
+   ]
+  },
+  {
+   "id": "m035",
+   "op": "AOR",
+   "line": 68,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_rounding_remainder_is_carried_forward",
+    "test_flexible_results_are_integers",
+    "test_large_total_sums_exactly"
+   ]
+  },
+  {
+   "id": "m036",
+   "op": "AOR",
+   "line": 68,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_proportional_split",
+    "test_large_total_sums_exactly"
+   ]
+  },
+  {
+   "id": "m037",
+   "op": "CRP",
+   "line": 68,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_single_flexible_edge_receives_total",
+    "test_equal_ratios_split_evenly",
+    "test_proportional_split",
+    "test_rounding_remainder_is_carried_forward",
+    "test_flexible_results_are_integers",
+    "test_fixed_and_flexible_edges",
+    "test_zero_size_is_treated_as_flexible",
+    "test_minimum_size_is_enforced",
+    "test_portion_equal_to_minimum_uses_minimum",
+    "test_zero_ratio_edge_receives_minimum_size",
+    "test_zero_ratio_and_zero_minimum_receives_nothing",
+    "test_large_total_sums_exactly",
+    "test_tuple_of_edges_is_accepted"
+   ]
+  },
+  {
+   "id": "m038",
+   "op": "CRP",
+   "line": 68,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_single_flexible_edge_receives_total",
+    "test_equal_ratios_split_evenly",
+    "test_proportional_split",
+    "test_rounding_remainder_is_carried_forward",
+    "test_flexible_results_are_integers",
+    "test_fixed_and_flexible_edges",
+    "test_zero_size_is_treated_as_flexible",
+    "test_minimum_size_is_enforced",
+    "test_portion_equal_to_minimum_uses_minimum",
+    "test_zero_ratio_edge_receives_minimum_size",
+    "test_zero_ratio_and_zero_minimum_receives_nothing",
+    "test_large_total_sums_exactly",
+    "test_tuple_of_edges_is_accepted",
+    "test_edges_are_not_mutated"
+   ]
+  },
+  {
+   "id": "m039",
+   "op": "BCR",
+   "line": 70,
+   "desc": "Break -> Continue",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m040",
+   "op": "RVR",
+   "line": 72,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_edges_returns_empty_list",
+    "test_single_flexible_edge_receives_total",
+    "test_equal_ratios_split_evenly",
+    "test_proportional_split",
+    "test_rounding_remainder_is_carried_forward",
+    "test_flexible_results_are_integers",
+    "test_fixed_and_flexible_edges",
+    "test_all_fixed_sizes_are_returned_unchanged",
+    "test_zero_size_is_treated_as_flexible",
+    "test_minimum_size_is_enforced",
+    "test_portion_equal_to_minimum_uses_minimum",
+    "test_impossible_minimums_exceed_total",
+    "test_zero_ratio_edge_receives_minimum_size",
+    "test_zero_ratio_and_zero_minimum_receives_nothing",
+    "test_large_total_sums_exactly",
+    "test_tuple_of_edges_is_accepted"
+   ]
+  }
+ ],
+ "mutants_generated": 41
+}

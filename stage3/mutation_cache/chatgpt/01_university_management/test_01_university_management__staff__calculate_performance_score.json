@@ -1,0 +1,286 @@
+{
+ "key": "c64b00fc409493c6b2f2db6ddeb8ae1a1e38fd45",
+ "module": "chatgpt/01_university_management/test_01_university_management__staff__calculate_performance_score.py",
+ "target": "01_university_management__staff__calculate_performance_score",
+ "target_file": "research_projects/01_university_management/staff.py",
+ "function": "calculate_performance_score",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_calculate_performance_score_01_normal_example": "passed",
+  "test_calculate_performance_score_02_empty_ratings": "passed",
+  "test_calculate_performance_score_03_none_input_ratings": "passed",
+  "test_calculate_performance_score_04_single_element_ratings": "passed",
+  "test_calculate_performance_score_05_duplicate_elements_ratings": "passed",
+  "test_calculate_performance_score_additional_06_edge_collection_ratings": "passed",
+  "test_calculate_performance_score_additional_07_edge_collection_ratings": "passed",
+  "test_calculate_performance_score_additional_08_edge_collection_ratings": "passed",
+  "test_calculate_performance_score_additional_09_edge_collection_ratings": "passed",
+  "test_calculate_performance_score_additional_10_edge_collection_ratings": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "UOD",
+   "line": 103,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_performance_score_01_normal_example",
+    "test_calculate_performance_score_02_empty_ratings",
+    "test_calculate_performance_score_03_none_input_ratings",
+    "test_calculate_performance_score_04_single_element_ratings",
+    "test_calculate_performance_score_05_duplicate_elements_ratings",
+    "test_calculate_performance_score_additional_07_edge_collection_ratings",
+    "test_calculate_performance_score_additional_08_edge_collection_ratings",
+    "test_calculate_performance_score_additional_09_edge_collection_ratings",
+    "test_calculate_performance_score_additional_10_edge_collection_ratings"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "RVR",
+   "line": 104,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_performance_score_02_empty_ratings",
+    "test_calculate_performance_score_03_none_input_ratings"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 104,
+   "desc": "0.0 -> 1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_performance_score_02_empty_ratings",
+    "test_calculate_performance_score_03_none_input_ratings"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 104,
+   "desc": "0.0 -> -1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_performance_score_02_empty_ratings",
+    "test_calculate_performance_score_03_none_input_ratings"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 105,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_performance_score_04_single_element_ratings",
+    "test_calculate_performance_score_05_duplicate_elements_ratings"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 105,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_performance_score_01_normal_example",
+    "test_calculate_performance_score_04_single_element_ratings",
+    "test_calculate_performance_score_05_duplicate_elements_ratings",
+    "test_calculate_performance_score_additional_06_edge_collection_ratings",
+    "test_calculate_performance_score_additional_09_edge_collection_ratings"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 105,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_performance_score_01_normal_example",
+    "test_calculate_performance_score_additional_06_edge_collection_ratings",
+    "test_calculate_performance_score_additional_09_edge_collection_ratings"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 105,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_performance_score_01_normal_example",
+    "test_calculate_performance_score_additional_06_edge_collection_ratings",
+    "test_calculate_performance_score_additional_07_edge_collection_ratings",
+    "test_calculate_performance_score_additional_08_edge_collection_ratings",
+    "test_calculate_performance_score_additional_10_edge_collection_ratings"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 105,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_performance_score_04_single_element_ratings",
+    "test_calculate_performance_score_05_duplicate_elements_ratings",
+    "test_calculate_performance_score_additional_09_edge_collection_ratings"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 105,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 105,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_performance_score_01_normal_example",
+    "test_calculate_performance_score_04_single_element_ratings",
+    "test_calculate_performance_score_05_duplicate_elements_ratings",
+    "test_calculate_performance_score_additional_06_edge_collection_ratings"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 105,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_performance_score_01_normal_example",
+    "test_calculate_performance_score_04_single_element_ratings",
+    "test_calculate_performance_score_05_duplicate_elements_ratings",
+    "test_calculate_performance_score_additional_06_edge_collection_ratings"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 105,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_performance_score_01_normal_example",
+    "test_calculate_performance_score_04_single_element_ratings",
+    "test_calculate_performance_score_05_duplicate_elements_ratings",
+    "test_calculate_performance_score_additional_06_edge_collection_ratings"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 105,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 105,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_performance_score_04_single_element_ratings",
+    "test_calculate_performance_score_05_duplicate_elements_ratings"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 105,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_performance_score_additional_09_edge_collection_ratings"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 105,
+   "desc": "10 -> 11",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 105,
+   "desc": "10 -> 9",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m018",
+   "op": "UOD",
+   "line": 106,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_performance_score_01_normal_example",
+    "test_calculate_performance_score_04_single_element_ratings",
+    "test_calculate_performance_score_05_duplicate_elements_ratings",
+    "test_calculate_performance_score_additional_06_edge_collection_ratings",
+    "test_calculate_performance_score_additional_09_edge_collection_ratings"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "RVR",
+   "line": 108,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_performance_score_01_normal_example",
+    "test_calculate_performance_score_04_single_element_ratings",
+    "test_calculate_performance_score_05_duplicate_elements_ratings",
+    "test_calculate_performance_score_additional_06_edge_collection_ratings"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "AOR",
+   "line": 108,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_performance_score_01_normal_example",
+    "test_calculate_performance_score_04_single_element_ratings",
+    "test_calculate_performance_score_05_duplicate_elements_ratings",
+    "test_calculate_performance_score_additional_06_edge_collection_ratings"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 108,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 108,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 23
+}

@@ -1,0 +1,286 @@
+{
+ "key": "03474d7c84ceb1130418b0917c621f0bb4883d02",
+ "module": "gemini/04_ecommerce_system/test_04_ecommerce_system__order__calculate_refund_amount.py",
+ "target": "04_ecommerce_system__order__calculate_refund_amount",
+ "target_file": "research_projects/04_ecommerce_system/order.py",
+ "function": "calculate_refund_amount",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_order_not_found": "passed",
+  "test_default_full_refund": "passed",
+  "test_explicit_full_refund": "passed",
+  "test_partial_refund": "passed",
+  "test_no_shipping_refund": "passed",
+  "test_unknown_refund_policy_defaults_to_full": "passed",
+  "test_rounding_precision": "passed",
+  "test_zero_total_order": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 60,
+   "desc": "'full' -> 'XXfullXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "COI",
+   "line": 62,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_order_not_found",
+    "test_default_full_refund",
+    "test_explicit_full_refund",
+    "test_partial_refund",
+    "test_no_shipping_refund",
+    "test_unknown_refund_policy_defaults_to_full",
+    "test_rounding_precision",
+    "test_zero_total_order"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 62,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_order_not_found",
+    "test_default_full_refund",
+    "test_explicit_full_refund",
+    "test_partial_refund",
+    "test_no_shipping_refund",
+    "test_unknown_refund_policy_defaults_to_full",
+    "test_rounding_precision",
+    "test_zero_total_order"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 64,
+   "desc": "'total' -> 'XXtotalXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_default_full_refund",
+    "test_explicit_full_refund",
+    "test_partial_refund",
+    "test_no_shipping_refund",
+    "test_unknown_refund_policy_defaults_to_full",
+    "test_rounding_precision",
+    "test_zero_total_order"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 65,
+   "desc": "'full' -> 'XXfullXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 65,
+   "desc": "'partial' -> 'XXpartialXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_partial_refund",
+    "test_rounding_precision"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 65,
+   "desc": "'no_shipping' -> 'XXno_shippingXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_no_shipping_refund"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 65,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_default_full_refund",
+    "test_explicit_full_refund"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 65,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_default_full_refund",
+    "test_explicit_full_refund"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 65,
+   "desc": "80 -> 81",
+   "status": "ok",
+   "killed_by": [
+    "test_partial_refund",
+    "test_rounding_precision"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 65,
+   "desc": "80 -> 79",
+   "status": "ok",
+   "killed_by": [
+    "test_partial_refund",
+    "test_rounding_precision"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 65,
+   "desc": "90 -> 91",
+   "status": "ok",
+   "killed_by": [
+    "test_no_shipping_refund"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 65,
+   "desc": "90 -> 89",
+   "status": "ok",
+   "killed_by": [
+    "test_no_shipping_refund"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 66,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_refund_policy_defaults_to_full"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 66,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_refund_policy_defaults_to_full"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "RVR",
+   "line": 67,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_default_full_refund",
+    "test_explicit_full_refund",
+    "test_partial_refund",
+    "test_no_shipping_refund",
+    "test_unknown_refund_policy_defaults_to_full",
+    "test_rounding_precision",
+    "test_zero_total_order"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "AOR",
+   "line": 67,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_partial_refund",
+    "test_no_shipping_refund",
+    "test_rounding_precision"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "AOR",
+   "line": 67,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_default_full_refund",
+    "test_explicit_full_refund",
+    "test_partial_refund",
+    "test_no_shipping_refund",
+    "test_unknown_refund_policy_defaults_to_full",
+    "test_rounding_precision"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 67,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_default_full_refund",
+    "test_explicit_full_refund",
+    "test_partial_refund",
+    "test_no_shipping_refund",
+    "test_unknown_refund_policy_defaults_to_full",
+    "test_rounding_precision"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 67,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_default_full_refund",
+    "test_explicit_full_refund",
+    "test_partial_refund",
+    "test_no_shipping_refund",
+    "test_unknown_refund_policy_defaults_to_full",
+    "test_rounding_precision"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 67,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_rounding_precision"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 67,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_rounding_precision"
+   ]
+  }
+ ],
+ "mutants_generated": 22
+}

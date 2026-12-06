@@ -1,0 +1,217 @@
+{
+ "key": "0fec691406c4c438edda2964fe1eaf2305942c71",
+ "module": "gemini/02_banking_system/test_02_banking_system__loans__calculate_loan_to_value_ratio.py",
+ "target": "02_banking_system__loans__calculate_loan_to_value_ratio",
+ "target_file": "research_projects/02_banking_system/loans.py",
+ "function": "calculate_loan_to_value_ratio",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_calculate_loan_to_value_ratio_normal": "passed",
+  "test_calculate_loan_to_value_ratio_decimal_rounding": "passed",
+  "test_calculate_loan_to_value_ratio_zero_loan": "passed",
+  "test_calculate_loan_to_value_ratio_full_ltv": "passed",
+  "test_calculate_loan_to_value_ratio_high_ltv": "passed",
+  "test_calculate_loan_to_value_ratio_zero_asset": "passed",
+  "test_calculate_loan_to_value_ratio_negative_asset": "passed",
+  "test_calculate_loan_to_value_ratio_negative_loan": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 143,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_loan_to_value_ratio_normal",
+    "test_calculate_loan_to_value_ratio_decimal_rounding",
+    "test_calculate_loan_to_value_ratio_zero_loan",
+    "test_calculate_loan_to_value_ratio_full_ltv",
+    "test_calculate_loan_to_value_ratio_high_ltv",
+    "test_calculate_loan_to_value_ratio_zero_asset",
+    "test_calculate_loan_to_value_ratio_negative_asset",
+    "test_calculate_loan_to_value_ratio_negative_loan"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 143,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_loan_to_value_ratio_zero_asset"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 143,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_loan_to_value_ratio_normal",
+    "test_calculate_loan_to_value_ratio_decimal_rounding",
+    "test_calculate_loan_to_value_ratio_zero_loan",
+    "test_calculate_loan_to_value_ratio_full_ltv",
+    "test_calculate_loan_to_value_ratio_high_ltv",
+    "test_calculate_loan_to_value_ratio_zero_asset",
+    "test_calculate_loan_to_value_ratio_negative_asset",
+    "test_calculate_loan_to_value_ratio_negative_loan"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 143,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_loan_to_value_ratio_normal",
+    "test_calculate_loan_to_value_ratio_decimal_rounding",
+    "test_calculate_loan_to_value_ratio_zero_loan",
+    "test_calculate_loan_to_value_ratio_full_ltv",
+    "test_calculate_loan_to_value_ratio_high_ltv",
+    "test_calculate_loan_to_value_ratio_negative_asset",
+    "test_calculate_loan_to_value_ratio_negative_loan"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 143,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_loan_to_value_ratio_negative_asset"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 143,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_loan_to_value_ratio_normal",
+    "test_calculate_loan_to_value_ratio_decimal_rounding",
+    "test_calculate_loan_to_value_ratio_zero_loan",
+    "test_calculate_loan_to_value_ratio_full_ltv",
+    "test_calculate_loan_to_value_ratio_high_ltv",
+    "test_calculate_loan_to_value_ratio_zero_asset",
+    "test_calculate_loan_to_value_ratio_negative_loan"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 143,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 143,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_loan_to_value_ratio_zero_asset"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "RVR",
+   "line": 145,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_loan_to_value_ratio_normal",
+    "test_calculate_loan_to_value_ratio_decimal_rounding",
+    "test_calculate_loan_to_value_ratio_zero_loan",
+    "test_calculate_loan_to_value_ratio_full_ltv",
+    "test_calculate_loan_to_value_ratio_high_ltv",
+    "test_calculate_loan_to_value_ratio_negative_loan"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "AOR",
+   "line": 145,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_loan_to_value_ratio_normal",
+    "test_calculate_loan_to_value_ratio_decimal_rounding",
+    "test_calculate_loan_to_value_ratio_full_ltv",
+    "test_calculate_loan_to_value_ratio_high_ltv",
+    "test_calculate_loan_to_value_ratio_negative_loan"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "AOR",
+   "line": 145,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_loan_to_value_ratio_normal",
+    "test_calculate_loan_to_value_ratio_decimal_rounding",
+    "test_calculate_loan_to_value_ratio_full_ltv",
+    "test_calculate_loan_to_value_ratio_high_ltv",
+    "test_calculate_loan_to_value_ratio_negative_loan"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 145,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_loan_to_value_ratio_normal",
+    "test_calculate_loan_to_value_ratio_decimal_rounding",
+    "test_calculate_loan_to_value_ratio_full_ltv",
+    "test_calculate_loan_to_value_ratio_high_ltv",
+    "test_calculate_loan_to_value_ratio_negative_loan"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 145,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_loan_to_value_ratio_normal",
+    "test_calculate_loan_to_value_ratio_decimal_rounding",
+    "test_calculate_loan_to_value_ratio_full_ltv",
+    "test_calculate_loan_to_value_ratio_high_ltv",
+    "test_calculate_loan_to_value_ratio_negative_loan"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 145,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_loan_to_value_ratio_decimal_rounding"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 145,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_loan_to_value_ratio_decimal_rounding"
+   ]
+  }
+ ],
+ "mutants_generated": 15
+}

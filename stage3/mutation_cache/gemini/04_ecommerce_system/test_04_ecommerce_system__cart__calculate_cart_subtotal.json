@@ -1,0 +1,86 @@
+{
+ "key": "1f9c88f5ff8fa53a32f28d8cbdee1000a097cb1e",
+ "module": "gemini/04_ecommerce_system/test_04_ecommerce_system__cart__calculate_cart_subtotal.py",
+ "target": "04_ecommerce_system__cart__calculate_cart_subtotal",
+ "target_file": "research_projects/04_ecommerce_system/cart.py",
+ "function": "calculate_cart_subtotal",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_calculate_cart_subtotal_normal": "passed",
+  "test_calculate_cart_subtotal_floating_point_rounding": "passed",
+  "test_calculate_cart_subtotal_empty_cart": "passed",
+  "test_calculate_cart_subtotal_user_not_found": "passed",
+  "test_calculate_cart_subtotal_invalid_items_structure": "passed",
+  "test_calculate_cart_subtotal_invalid_types": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 56,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_cart_subtotal_normal",
+    "test_calculate_cart_subtotal_floating_point_rounding",
+    "test_calculate_cart_subtotal_empty_cart",
+    "test_calculate_cart_subtotal_user_not_found",
+    "test_calculate_cart_subtotal_invalid_items_structure",
+    "test_calculate_cart_subtotal_invalid_types"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "AOR",
+   "line": 56,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_cart_subtotal_normal",
+    "test_calculate_cart_subtotal_floating_point_rounding"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 56,
+   "desc": "'price' -> 'XXpriceXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_cart_subtotal_normal",
+    "test_calculate_cart_subtotal_floating_point_rounding",
+    "test_calculate_cart_subtotal_invalid_types"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 56,
+   "desc": "'quantity' -> 'XXquantityXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_cart_subtotal_normal",
+    "test_calculate_cart_subtotal_floating_point_rounding",
+    "test_calculate_cart_subtotal_invalid_types"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 56,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 56,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 6
+}

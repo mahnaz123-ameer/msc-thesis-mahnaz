@@ -1,0 +1,112 @@
+{
+ "key": "49db19544f5ccdd16e2dbc87c681183cc080565a",
+ "module": "claude/04_ecommerce_system/test_04_ecommerce_system__promotions__get_referral_earnings.py",
+ "target": "04_ecommerce_system__promotions__get_referral_earnings",
+ "target_file": "research_projects/04_ecommerce_system/promotions.py",
+ "function": "get_referral_earnings",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_earnings_existing_user": "passed",
+  "test_earnings_float_bonus": "passed",
+  "test_earnings_zero_bonus": "passed",
+  "test_earnings_missing_user": "passed",
+  "test_earnings_empty_referrals": "passed",
+  "test_earnings_ignores_other_fields": "passed",
+  "test_earnings_missing_bonus_key_raises": "passed",
+  "test_earnings_none_referrals_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 112,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_earnings_existing_user",
+    "test_earnings_float_bonus",
+    "test_earnings_missing_user",
+    "test_earnings_empty_referrals",
+    "test_earnings_ignores_other_fields",
+    "test_earnings_missing_bonus_key_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 112,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_earnings_existing_user",
+    "test_earnings_float_bonus",
+    "test_earnings_missing_user",
+    "test_earnings_empty_referrals",
+    "test_earnings_ignores_other_fields",
+    "test_earnings_missing_bonus_key_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 113,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_earnings_missing_user",
+    "test_earnings_empty_referrals"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 113,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_earnings_missing_user",
+    "test_earnings_empty_referrals"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 113,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_earnings_missing_user",
+    "test_earnings_empty_referrals"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "RVR",
+   "line": 114,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_earnings_existing_user",
+    "test_earnings_float_bonus",
+    "test_earnings_zero_bonus",
+    "test_earnings_ignores_other_fields",
+    "test_earnings_missing_bonus_key_raises"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 114,
+   "desc": "'bonus' -> 'XXbonusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_earnings_existing_user",
+    "test_earnings_float_bonus",
+    "test_earnings_zero_bonus",
+    "test_earnings_ignores_other_fields"
+   ]
+  }
+ ],
+ "mutants_generated": 7
+}

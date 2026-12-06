@@ -1,0 +1,2167 @@
+{
+ "key": "0278219e1887dc7a720a8dd0f655189b7fb94306",
+ "module": "claude/black/test_black__blib2to3_pgen2_tokenize__tokenize.py",
+ "target": "black__blib2to3.pgen2.tokenize__tokenize",
+ "target_file": "research_projects/black/src/blib2to3/pgen2/tokenize.py",
+ "function": "tokenize",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_simple_assignment": "passed",
+  "test_token_positions_and_source_line": "passed",
+  "test_multiline_positions": "passed",
+  "test_empty_source": "passed",
+  "test_ends_with_endmarker": "passed",
+  "test_no_empty_newline_without_trailing_newline": "passed",
+  "test_trailing_newline_yields_newline_token": "passed",
+  "test_whitespace_is_not_yielded": "passed",
+  "test_comment": "passed",
+  "test_string_literal": "passed",
+  "test_multiline_string": "passed",
+  "test_non_ascii_identifier": "passed",
+  "test_indent_and_dedent": "passed",
+  "test_newline_inside_brackets_is_not_statement_end": "passed",
+  "test_async_and_await_token_types[0]": "passed",
+  "test_async_and_await_token_types[1]": "passed",
+  "test_async_prefix_is_ordinary_name": "passed",
+  "test_ellipsis_is_split_into_three_dots": "passed",
+  "test_lazy_is_keyword_before_import_at_statement_start[0]": "passed",
+  "test_lazy_is_keyword_before_import_at_statement_start[1]": "passed",
+  "test_lazy_is_keyword_before_import_at_statement_start[2]": "failed",
+  "test_lazy_is_keyword_before_import_at_statement_start[3]": "failed",
+  "test_lazy_is_keyword_before_import_at_statement_start[4]": "passed",
+  "test_lazy_is_keyword_before_import_at_statement_start[5]": "passed",
+  "test_lazy_is_keyword_before_import_at_statement_start[6]": "passed",
+  "test_lazy_is_keyword_before_import_at_statement_start[7]": "passed",
+  "test_lazy_is_name_in_other_contexts[0]": "passed",
+  "test_lazy_is_name_in_other_contexts[1]": "passed",
+  "test_lazy_is_name_in_other_contexts[2]": "passed",
+  "test_lazy_is_name_in_other_contexts[3]": "passed",
+  "test_lazy_is_name_in_other_contexts[4]": "passed",
+  "test_lazy_is_name_in_other_contexts[5]": "passed",
+  "test_lazy_is_name_in_other_contexts[6]": "passed",
+  "test_lazy_is_name_in_other_contexts[7]": "passed",
+  "test_lazy_is_name_in_other_contexts[8]": "passed",
+  "test_lazy_is_name_in_other_contexts[9]": "passed",
+  "test_repeated_lazy_only_first_is_considered": "passed",
+  "test_stashed_lazy_keeps_order_and_position": "passed",
+  "test_explicit_none_grammar": "passed",
+  "test_returns_lazy_iterator": "passed",
+  "test_unterminated_triple_quoted_string": "passed",
+  "test_unclosed_bracket": "passed",
+  "test_unterminated_single_quoted_string": "passed",
+  "test_inconsistent_dedent": "failed",
+  "test_non_string_without_split_raises_attribute_error[0]": "passed",
+  "test_non_string_without_split_raises_attribute_error[1]": "passed",
+  "test_non_string_without_split_raises_attribute_error[2]": "passed",
+  "test_bytes_input_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 155,
+   "desc": "'\\n' -> 'XX\\nXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_token_positions_and_source_line",
+    "test_multiline_positions",
+    "test_multiline_string",
+    "test_indent_and_dedent",
+    "test_newline_inside_brackets_is_not_statement_end",
+    "test_async_and_await_token_types[0]",
+    "test_async_and_await_token_types[1]",
+    "test_ellipsis_is_split_into_three_dots",
+    "test_lazy_is_keyword_before_import_at_statement_start[4]",
+    "test_lazy_is_keyword_before_import_at_statement_start[5]",
+    "test_lazy_is_keyword_before_import_at_statement_start[6]",
+    "test_lazy_is_keyword_before_import_at_statement_start[7]",
+    "test_lazy_is_name_in_other_contexts[9]",
+    "test_stashed_lazy_keeps_order_and_position"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ASR",
+   "line": 156,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_simple_assignment",
+    "test_token_positions_and_source_line",
+    "test_multiline_positions",
+    "test_empty_source",
+    "test_ends_with_endmarker",
+    "test_no_empty_newline_without_trailing_newline",
+    "test_trailing_newline_yields_newline_token",
+    "test_whitespace_is_not_yielded",
+    "test_comment",
+    "test_string_literal",
+    "test_multiline_string",
+    "test_non_ascii_identifier",
+    "test_indent_and_dedent",
+    "test_newline_inside_brackets_is_not_statement_end",
+    "test_async_and_await_token_types[0]",
+    "test_async_and_await_token_types[1]",
+    "test_async_prefix_is_ordinary_name",
+    "test_ellipsis_is_split_into_three_dots",
+    "test_lazy_is_keyword_before_import_at_statement_start[0]",
+    "test_lazy_is_keyword_before_import_at_statement_start[1]",
+    "test_lazy_is_keyword_before_import_at_statement_start[4]",
+    "test_lazy_is_keyword_before_import_at_statement_start[5]",
+    "test_lazy_is_keyword_before_import_at_statement_start[6]",
+    "test_lazy_is_keyword_before_import_at_statement_start[7]",
+    "test_lazy_is_name_in_other_contexts[0]",
+    "test_lazy_is_name_in_other_contexts[1]",
+    "test_lazy_is_name_in_other_contexts[2]",
+    "test_lazy_is_name_in_other_contexts[3]",
+    "test_lazy_is_name_in_other_contexts[4]",
+    "test_lazy_is_name_in_other_contexts[5]",
+    "test_lazy_is_name_in_other_contexts[6]",
+    "test_lazy_is_name_in_other_contexts[7]",
+    "test_lazy_is_name_in_other_contexts[8]",
+    "test_lazy_is_name_in_other_contexts[9]",
+    "test_repeated_lazy_only_first_is_considered",
+    "test_stashed_lazy_keeps_order_and_position",
+    "test_explicit_none_grammar",
+    "test_returns_lazy_iterator",
+    "test_unterminated_triple_quoted_string",
+    "test_unclosed_bracket",
+    "test_unterminated_single_quoted_string"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 156,
+   "desc": "'' -> 'XXXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 157,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 157,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 157,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 157,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 161,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_lazy_is_keyword_before_import_at_statement_start[0]",
+    "test_lazy_is_keyword_before_import_at_statement_start[1]",
+    "test_lazy_is_keyword_before_import_at_statement_start[6]",
+    "test_lazy_is_keyword_before_import_at_statement_start[7]"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "COI",
+   "line": 165,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_simple_assignment",
+    "test_token_positions_and_source_line",
+    "test_multiline_positions",
+    "test_empty_source",
+    "test_ends_with_endmarker",
+    "test_no_empty_newline_without_trailing_newline",
+    "test_trailing_newline_yields_newline_token",
+    "test_whitespace_is_not_yielded",
+    "test_comment",
+    "test_string_literal",
+    "test_multiline_string",
+    "test_non_ascii_identifier",
+    "test_indent_and_dedent",
+    "test_newline_inside_brackets_is_not_statement_end",
+    "test_async_and_await_token_types[0]",
+    "test_async_and_await_token_types[1]",
+    "test_async_prefix_is_ordinary_name",
+    "test_ellipsis_is_split_into_three_dots",
+    "test_lazy_is_keyword_before_import_at_statement_start[0]",
+    "test_lazy_is_keyword_before_import_at_statement_start[1]",
+    "test_lazy_is_keyword_before_import_at_statement_start[4]",
+    "test_lazy_is_keyword_before_import_at_statement_start[5]",
+    "test_lazy_is_keyword_before_import_at_statement_start[6]",
+    "test_lazy_is_keyword_before_import_at_statement_start[7]",
+    "test_lazy_is_name_in_other_contexts[0]",
+    "test_lazy_is_name_in_other_contexts[1]",
+    "test_lazy_is_name_in_other_contexts[2]",
+    "test_lazy_is_name_in_other_contexts[3]",
+    "test_lazy_is_name_in_other_contexts[4]",
+    "test_lazy_is_name_in_other_contexts[5]",
+    "test_lazy_is_name_in_other_contexts[6]",
+    "test_lazy_is_name_in_other_contexts[7]",
+    "test_lazy_is_name_in_other_contexts[8]",
+    "test_lazy_is_name_in_other_contexts[9]",
+    "test_repeated_lazy_only_first_is_considered",
+    "test_stashed_lazy_keeps_order_and_position",
+    "test_explicit_none_grammar"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 165,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": [
+    "test_simple_assignment",
+    "test_token_positions_and_source_line",
+    "test_multiline_positions",
+    "test_empty_source",
+    "test_ends_with_endmarker",
+    "test_no_empty_newline_without_trailing_newline",
+    "test_trailing_newline_yields_newline_token",
+    "test_whitespace_is_not_yielded",
+    "test_comment",
+    "test_string_literal",
+    "test_multiline_string",
+    "test_non_ascii_identifier",
+    "test_indent_and_dedent",
+    "test_newline_inside_brackets_is_not_statement_end",
+    "test_async_and_await_token_types[0]",
+    "test_async_and_await_token_types[1]",
+    "test_async_prefix_is_ordinary_name",
+    "test_ellipsis_is_split_into_three_dots",
+    "test_lazy_is_keyword_before_import_at_statement_start[0]",
+    "test_lazy_is_keyword_before_import_at_statement_start[1]",
+    "test_lazy_is_keyword_before_import_at_statement_start[4]",
+    "test_lazy_is_keyword_before_import_at_statement_start[5]",
+    "test_lazy_is_keyword_before_import_at_statement_start[6]",
+    "test_lazy_is_keyword_before_import_at_statement_start[7]",
+    "test_lazy_is_name_in_other_contexts[0]",
+    "test_lazy_is_name_in_other_contexts[1]",
+    "test_lazy_is_name_in_other_contexts[2]",
+    "test_lazy_is_name_in_other_contexts[3]",
+    "test_lazy_is_name_in_other_contexts[4]",
+    "test_lazy_is_name_in_other_contexts[5]",
+    "test_lazy_is_name_in_other_contexts[6]",
+    "test_lazy_is_name_in_other_contexts[7]",
+    "test_lazy_is_name_in_other_contexts[8]",
+    "test_lazy_is_name_in_other_contexts[9]",
+    "test_repeated_lazy_only_first_is_considered",
+    "test_stashed_lazy_keeps_order_and_position",
+    "test_explicit_none_grammar"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "COI",
+   "line": 170,
+   "desc": "negate IfExp condition",
+   "status": "ok",
+   "killed_by": [
+    "test_lazy_is_keyword_before_import_at_statement_start[0]",
+    "test_lazy_is_keyword_before_import_at_statement_start[1]",
+    "test_lazy_is_keyword_before_import_at_statement_start[4]",
+    "test_lazy_is_keyword_before_import_at_statement_start[5]",
+    "test_lazy_is_keyword_before_import_at_statement_start[6]",
+    "test_lazy_is_keyword_before_import_at_statement_start[7]",
+    "test_lazy_is_name_in_other_contexts[0]",
+    "test_lazy_is_name_in_other_contexts[1]",
+    "test_lazy_is_name_in_other_contexts[2]",
+    "test_lazy_is_name_in_other_contexts[3]",
+    "test_lazy_is_name_in_other_contexts[4]",
+    "test_lazy_is_name_in_other_contexts[9]",
+    "test_repeated_lazy_only_first_is_considered",
+    "test_stashed_lazy_keeps_order_and_position"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "COI",
+   "line": 183,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_simple_assignment",
+    "test_token_positions_and_source_line",
+    "test_multiline_positions",
+    "test_empty_source",
+    "test_ends_with_endmarker",
+    "test_no_empty_newline_without_trailing_newline",
+    "test_trailing_newline_yields_newline_token",
+    "test_whitespace_is_not_yielded",
+    "test_comment",
+    "test_string_literal",
+    "test_multiline_string",
+    "test_non_ascii_identifier",
+    "test_indent_and_dedent",
+    "test_newline_inside_brackets_is_not_statement_end",
+    "test_async_and_await_token_types[0]",
+    "test_async_and_await_token_types[1]",
+    "test_async_prefix_is_ordinary_name",
+    "test_ellipsis_is_split_into_three_dots",
+    "test_lazy_is_keyword_before_import_at_statement_start[0]",
+    "test_lazy_is_keyword_before_import_at_statement_start[1]",
+    "test_lazy_is_keyword_before_import_at_statement_start[4]",
+    "test_lazy_is_keyword_before_import_at_statement_start[5]",
+    "test_lazy_is_keyword_before_import_at_statement_start[6]",
+    "test_lazy_is_keyword_before_import_at_statement_start[7]",
+    "test_lazy_is_name_in_other_contexts[0]",
+    "test_lazy_is_name_in_other_contexts[1]",
+    "test_lazy_is_name_in_other_contexts[2]",
+    "test_lazy_is_name_in_other_contexts[3]",
+    "test_lazy_is_name_in_other_contexts[4]",
+    "test_lazy_is_name_in_other_contexts[5]",
+    "test_lazy_is_name_in_other_contexts[6]",
+    "test_lazy_is_name_in_other_contexts[7]",
+    "test_lazy_is_name_in_other_contexts[8]",
+    "test_lazy_is_name_in_other_contexts[9]",
+    "test_repeated_lazy_only_first_is_considered",
+    "test_stashed_lazy_keeps_order_and_position",
+    "test_returns_lazy_iterator",
+    "test_unterminated_triple_quoted_string",
+    "test_unclosed_bracket",
+    "test_unterminated_single_quoted_string"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 183,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_simple_assignment",
+    "test_token_positions_and_source_line",
+    "test_no_empty_newline_without_trailing_newline",
+    "test_whitespace_is_not_yielded",
+    "test_comment",
+    "test_string_literal",
+    "test_multiline_string",
+    "test_indent_and_dedent",
+    "test_newline_inside_brackets_is_not_statement_end",
+    "test_async_and_await_token_types[0]",
+    "test_async_and_await_token_types[1]",
+    "test_ellipsis_is_split_into_three_dots",
+    "test_lazy_is_keyword_before_import_at_statement_start[0]",
+    "test_lazy_is_keyword_before_import_at_statement_start[1]",
+    "test_lazy_is_keyword_before_import_at_statement_start[4]",
+    "test_lazy_is_keyword_before_import_at_statement_start[5]",
+    "test_lazy_is_keyword_before_import_at_statement_start[6]",
+    "test_lazy_is_keyword_before_import_at_statement_start[7]",
+    "test_lazy_is_name_in_other_contexts[2]",
+    "test_lazy_is_name_in_other_contexts[5]",
+    "test_lazy_is_name_in_other_contexts[6]",
+    "test_lazy_is_name_in_other_contexts[7]",
+    "test_lazy_is_name_in_other_contexts[8]",
+    "test_lazy_is_name_in_other_contexts[9]",
+    "test_repeated_lazy_only_first_is_considered",
+    "test_stashed_lazy_keeps_order_and_position",
+    "test_unterminated_triple_quoted_string",
+    "test_unclosed_bracket",
+    "test_unterminated_single_quoted_string"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 183,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 183,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_simple_assignment",
+    "test_token_positions_and_source_line",
+    "test_multiline_positions",
+    "test_empty_source",
+    "test_ends_with_endmarker",
+    "test_no_empty_newline_without_trailing_newline",
+    "test_trailing_newline_yields_newline_token",
+    "test_whitespace_is_not_yielded",
+    "test_comment",
+    "test_string_literal",
+    "test_multiline_string",
+    "test_non_ascii_identifier",
+    "test_indent_and_dedent",
+    "test_newline_inside_brackets_is_not_statement_end",
+    "test_async_and_await_token_types[0]",
+    "test_async_and_await_token_types[1]",
+    "test_async_prefix_is_ordinary_name",
+    "test_ellipsis_is_split_into_three_dots",
+    "test_lazy_is_keyword_before_import_at_statement_start[0]",
+    "test_lazy_is_keyword_before_import_at_statement_start[1]",
+    "test_lazy_is_keyword_before_import_at_statement_start[4]",
+    "test_lazy_is_keyword_before_import_at_statement_start[5]",
+    "test_lazy_is_keyword_before_import_at_statement_start[6]",
+    "test_lazy_is_keyword_before_import_at_statement_start[7]",
+    "test_lazy_is_name_in_other_contexts[0]",
+    "test_lazy_is_name_in_other_contexts[1]",
+    "test_lazy_is_name_in_other_contexts[2]",
+    "test_lazy_is_name_in_other_contexts[3]",
+    "test_lazy_is_name_in_other_contexts[4]",
+    "test_lazy_is_name_in_other_contexts[5]",
+    "test_lazy_is_name_in_other_contexts[6]",
+    "test_lazy_is_name_in_other_contexts[7]",
+    "test_lazy_is_name_in_other_contexts[8]",
+    "test_lazy_is_name_in_other_contexts[9]",
+    "test_repeated_lazy_only_first_is_considered",
+    "test_stashed_lazy_keeps_order_and_position",
+    "test_returns_lazy_iterator",
+    "test_unterminated_triple_quoted_string",
+    "test_unclosed_bracket",
+    "test_unterminated_single_quoted_string"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 183,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_simple_assignment",
+    "test_token_positions_and_source_line",
+    "test_multiline_positions",
+    "test_empty_source",
+    "test_ends_with_endmarker",
+    "test_no_empty_newline_without_trailing_newline",
+    "test_trailing_newline_yields_newline_token",
+    "test_whitespace_is_not_yielded",
+    "test_comment",
+    "test_string_literal",
+    "test_multiline_string",
+    "test_non_ascii_identifier",
+    "test_indent_and_dedent",
+    "test_newline_inside_brackets_is_not_statement_end",
+    "test_async_and_await_token_types[0]",
+    "test_async_and_await_token_types[1]",
+    "test_async_prefix_is_ordinary_name",
+    "test_ellipsis_is_split_into_three_dots",
+    "test_lazy_is_keyword_before_import_at_statement_start[0]",
+    "test_lazy_is_keyword_before_import_at_statement_start[1]",
+    "test_lazy_is_keyword_before_import_at_statement_start[4]",
+    "test_lazy_is_keyword_before_import_at_statement_start[5]",
+    "test_lazy_is_keyword_before_import_at_statement_start[6]",
+    "test_lazy_is_keyword_before_import_at_statement_start[7]",
+    "test_lazy_is_name_in_other_contexts[0]",
+    "test_lazy_is_name_in_other_contexts[1]",
+    "test_lazy_is_name_in_other_contexts[2]",
+    "test_lazy_is_name_in_other_contexts[3]",
+    "test_lazy_is_name_in_other_contexts[4]",
+    "test_lazy_is_name_in_other_contexts[5]",
+    "test_lazy_is_name_in_other_contexts[6]",
+    "test_lazy_is_name_in_other_contexts[7]",
+    "test_lazy_is_name_in_other_contexts[8]",
+    "test_lazy_is_name_in_other_contexts[9]",
+    "test_repeated_lazy_only_first_is_considered",
+    "test_stashed_lazy_keeps_order_and_position",
+    "test_returns_lazy_iterator"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "ROR",
+   "line": 183,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_simple_assignment",
+    "test_token_positions_and_source_line",
+    "test_multiline_positions",
+    "test_empty_source",
+    "test_ends_with_endmarker",
+    "test_no_empty_newline_without_trailing_newline",
+    "test_trailing_newline_yields_newline_token",
+    "test_whitespace_is_not_yielded",
+    "test_comment",
+    "test_string_literal",
+    "test_multiline_string",
+    "test_non_ascii_identifier",
+    "test_indent_and_dedent",
+    "test_newline_inside_brackets_is_not_statement_end",
+    "test_async_and_await_token_types[0]",
+    "test_async_and_await_token_types[1]",
+    "test_async_prefix_is_ordinary_name",
+    "test_ellipsis_is_split_into_three_dots",
+    "test_lazy_is_keyword_before_import_at_statement_start[0]",
+    "test_lazy_is_keyword_before_import_at_statement_start[1]",
+    "test_lazy_is_keyword_before_import_at_statement_start[4]",
+    "test_lazy_is_keyword_before_import_at_statement_start[5]",
+    "test_lazy_is_keyword_before_import_at_statement_start[6]",
+    "test_lazy_is_keyword_before_import_at_statement_start[7]",
+    "test_lazy_is_name_in_other_contexts[0]",
+    "test_lazy_is_name_in_other_contexts[1]",
+    "test_lazy_is_name_in_other_contexts[2]",
+    "test_lazy_is_name_in_other_contexts[3]",
+    "test_lazy_is_name_in_other_contexts[4]",
+    "test_lazy_is_name_in_other_contexts[5]",
+    "test_lazy_is_name_in_other_contexts[6]",
+    "test_lazy_is_name_in_other_contexts[7]",
+    "test_lazy_is_name_in_other_contexts[8]",
+    "test_lazy_is_name_in_other_contexts[9]",
+    "test_repeated_lazy_only_first_is_considered",
+    "test_stashed_lazy_keeps_order_and_position",
+    "test_returns_lazy_iterator",
+    "test_unterminated_triple_quoted_string",
+    "test_unclosed_bracket",
+    "test_unterminated_single_quoted_string"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "BCR",
+   "line": 184,
+   "desc": "Continue -> Break",
+   "status": "ok",
+   "killed_by": [
+    "test_simple_assignment",
+    "test_token_positions_and_source_line",
+    "test_no_empty_newline_without_trailing_newline",
+    "test_whitespace_is_not_yielded",
+    "test_comment",
+    "test_string_literal",
+    "test_multiline_string",
+    "test_indent_and_dedent",
+    "test_newline_inside_brackets_is_not_statement_end",
+    "test_ellipsis_is_split_into_three_dots",
+    "test_lazy_is_keyword_before_import_at_statement_start[0]",
+    "test_lazy_is_keyword_before_import_at_statement_start[1]",
+    "test_lazy_is_keyword_before_import_at_statement_start[4]",
+    "test_lazy_is_keyword_before_import_at_statement_start[5]",
+    "test_lazy_is_keyword_before_import_at_statement_start[6]",
+    "test_lazy_is_keyword_before_import_at_statement_start[7]",
+    "test_lazy_is_name_in_other_contexts[5]",
+    "test_lazy_is_name_in_other_contexts[6]",
+    "test_lazy_is_name_in_other_contexts[7]",
+    "test_lazy_is_name_in_other_contexts[8]",
+    "test_repeated_lazy_only_first_is_considered",
+    "test_stashed_lazy_keeps_order_and_position",
+    "test_unterminated_triple_quoted_string",
+    "test_unclosed_bracket",
+    "test_unterminated_single_quoted_string"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "COI",
+   "line": 188,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_simple_assignment",
+    "test_token_positions_and_source_line",
+    "test_multiline_positions",
+    "test_empty_source",
+    "test_ends_with_endmarker",
+    "test_no_empty_newline_without_trailing_newline",
+    "test_trailing_newline_yields_newline_token",
+    "test_whitespace_is_not_yielded",
+    "test_comment",
+    "test_string_literal",
+    "test_multiline_string",
+    "test_non_ascii_identifier",
+    "test_indent_and_dedent",
+    "test_newline_inside_brackets_is_not_statement_end",
+    "test_async_and_await_token_types[0]",
+    "test_async_and_await_token_types[1]",
+    "test_async_prefix_is_ordinary_name",
+    "test_ellipsis_is_split_into_three_dots",
+    "test_lazy_is_keyword_before_import_at_statement_start[0]",
+    "test_lazy_is_keyword_before_import_at_statement_start[1]",
+    "test_lazy_is_keyword_before_import_at_statement_start[4]",
+    "test_lazy_is_keyword_before_import_at_statement_start[5]",
+    "test_lazy_is_keyword_before_import_at_statement_start[6]",
+    "test_lazy_is_keyword_before_import_at_statement_start[7]",
+    "test_lazy_is_name_in_other_contexts[0]",
+    "test_lazy_is_name_in_other_contexts[1]",
+    "test_lazy_is_name_in_other_contexts[2]",
+    "test_lazy_is_name_in_other_contexts[3]",
+    "test_lazy_is_name_in_other_contexts[4]",
+    "test_lazy_is_name_in_other_contexts[5]",
+    "test_lazy_is_name_in_other_contexts[6]",
+    "test_lazy_is_name_in_other_contexts[7]",
+    "test_lazy_is_name_in_other_contexts[8]",
+    "test_lazy_is_name_in_other_contexts[9]",
+    "test_repeated_lazy_only_first_is_considered",
+    "test_stashed_lazy_keeps_order_and_position",
+    "test_returns_lazy_iterator"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "LCR",
+   "line": 188,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_source",
+    "test_ends_with_endmarker",
+    "test_no_empty_newline_without_trailing_newline",
+    "test_trailing_newline_yields_newline_token",
+    "test_indent_and_dedent",
+    "test_newline_inside_brackets_is_not_statement_end",
+    "test_lazy_is_keyword_before_import_at_statement_start[5]",
+    "test_lazy_is_name_in_other_contexts[9]"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 188,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_no_empty_newline_without_trailing_newline",
+    "test_indent_and_dedent"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 188,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_indent_and_dedent"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "ROR",
+   "line": 188,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_source",
+    "test_ends_with_endmarker",
+    "test_no_empty_newline_without_trailing_newline"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "ROR",
+   "line": 188,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_source",
+    "test_ends_with_endmarker",
+    "test_no_empty_newline_without_trailing_newline"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "ROR",
+   "line": 188,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_source",
+    "test_ends_with_endmarker",
+    "test_no_empty_newline_without_trailing_newline",
+    "test_indent_and_dedent"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "ROR",
+   "line": 188,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_no_empty_newline_without_trailing_newline"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "ROR",
+   "line": 188,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m027",
+   "op": "ROR",
+   "line": 188,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_no_empty_newline_without_trailing_newline",
+    "test_trailing_newline_yields_newline_token",
+    "test_newline_inside_brackets_is_not_statement_end",
+    "test_lazy_is_keyword_before_import_at_statement_start[5]",
+    "test_lazy_is_name_in_other_contexts[9]"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "ROR",
+   "line": 188,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_trailing_newline_yields_newline_token",
+    "test_newline_inside_brackets_is_not_statement_end",
+    "test_lazy_is_keyword_before_import_at_statement_start[5]",
+    "test_lazy_is_name_in_other_contexts[9]"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "ROR",
+   "line": 188,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_no_empty_newline_without_trailing_newline",
+    "test_trailing_newline_yields_newline_token",
+    "test_newline_inside_brackets_is_not_statement_end",
+    "test_lazy_is_keyword_before_import_at_statement_start[5]",
+    "test_lazy_is_name_in_other_contexts[9]"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "CRP",
+   "line": 188,
+   "desc": "'' -> 'XXXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_no_empty_newline_without_trailing_newline"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "BCR",
+   "line": 192,
+   "desc": "Continue -> Break",
+   "status": "ok",
+   "killed_by": [
+    "test_no_empty_newline_without_trailing_newline"
+   ]
+  },
+  {
+   "id": "m032",
+   "op": "AOR",
+   "line": 194,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_simple_assignment",
+    "test_token_positions_and_source_line",
+    "test_multiline_positions",
+    "test_empty_source",
+    "test_ends_with_endmarker",
+    "test_no_empty_newline_without_trailing_newline",
+    "test_trailing_newline_yields_newline_token",
+    "test_whitespace_is_not_yielded",
+    "test_comment",
+    "test_string_literal",
+    "test_multiline_string",
+    "test_non_ascii_identifier",
+    "test_indent_and_dedent",
+    "test_newline_inside_brackets_is_not_statement_end",
+    "test_async_and_await_token_types[0]",
+    "test_async_and_await_token_types[1]",
+    "test_async_prefix_is_ordinary_name",
+    "test_ellipsis_is_split_into_three_dots",
+    "test_lazy_is_keyword_before_import_at_statement_start[0]",
+    "test_lazy_is_keyword_before_import_at_statement_start[1]",
+    "test_lazy_is_keyword_before_import_at_statement_start[4]",
+    "test_lazy_is_keyword_before_import_at_statement_start[5]",
+    "test_lazy_is_keyword_before_import_at_statement_start[6]",
+    "test_lazy_is_keyword_before_import_at_statement_start[7]",
+    "test_lazy_is_name_in_other_contexts[0]",
+    "test_lazy_is_name_in_other_contexts[1]",
+    "test_lazy_is_name_in_other_contexts[2]",
+    "test_lazy_is_name_in_other_contexts[3]",
+    "test_lazy_is_name_in_other_contexts[4]",
+    "test_lazy_is_name_in_other_contexts[5]",
+    "test_lazy_is_name_in_other_contexts[6]",
+    "test_lazy_is_name_in_other_contexts[7]",
+    "test_lazy_is_name_in_other_contexts[8]",
+    "test_lazy_is_name_in_other_contexts[9]",
+    "test_repeated_lazy_only_first_is_considered",
+    "test_stashed_lazy_keeps_order_and_position",
+    "test_explicit_none_grammar"
+   ]
+  },
+  {
+   "id": "m033",
+   "op": "CRP",
+   "line": 194,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_token_positions_and_source_line",
+    "test_multiline_positions",
+    "test_multiline_string",
+    "test_async_and_await_token_types[0]",
+    "test_async_and_await_token_types[1]",
+    "test_ellipsis_is_split_into_three_dots",
+    "test_stashed_lazy_keeps_order_and_position"
+   ]
+  },
+  {
+   "id": "m034",
+   "op": "CRP",
+   "line": 194,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_token_positions_and_source_line",
+    "test_multiline_positions",
+    "test_no_empty_newline_without_trailing_newline",
+    "test_multiline_string",
+    "test_async_and_await_token_types[0]",
+    "test_async_and_await_token_types[1]",
+    "test_ellipsis_is_split_into_three_dots",
+    "test_lazy_is_name_in_other_contexts[0]",
+    "test_stashed_lazy_keeps_order_and_position"
+   ]
+  },
+  {
+   "id": "m035",
+   "op": "COI",
+   "line": 196,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_lazy_is_keyword_before_import_at_statement_start[0]",
+    "test_lazy_is_keyword_before_import_at_statement_start[1]",
+    "test_lazy_is_keyword_before_import_at_statement_start[4]",
+    "test_lazy_is_keyword_before_import_at_statement_start[5]",
+    "test_lazy_is_keyword_before_import_at_statement_start[6]",
+    "test_lazy_is_keyword_before_import_at_statement_start[7]",
+    "test_lazy_is_name_in_other_contexts[0]",
+    "test_lazy_is_name_in_other_contexts[1]",
+    "test_lazy_is_name_in_other_contexts[2]",
+    "test_lazy_is_name_in_other_contexts[3]",
+    "test_lazy_is_name_in_other_contexts[4]",
+    "test_lazy_is_name_in_other_contexts[9]",
+    "test_repeated_lazy_only_first_is_considered",
+    "test_stashed_lazy_keeps_order_and_position"
+   ]
+  },
+  {
+   "id": "m036",
+   "op": "LCR",
+   "line": 196,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_lazy_is_keyword_before_import_at_statement_start[0]",
+    "test_lazy_is_keyword_before_import_at_statement_start[1]",
+    "test_lazy_is_keyword_before_import_at_statement_start[4]",
+    "test_lazy_is_keyword_before_import_at_statement_start[5]",
+    "test_lazy_is_keyword_before_import_at_statement_start[6]",
+    "test_lazy_is_keyword_before_import_at_statement_start[7]"
+   ]
+  },
+  {
+   "id": "m037",
+   "op": "ROR",
+   "line": 196,
+   "desc": "IsNot -> Is",
+   "status": "ok",
+   "killed_by": [
+    "test_lazy_is_name_in_other_contexts[0]",
+    "test_lazy_is_name_in_other_contexts[1]",
+    "test_lazy_is_name_in_other_contexts[2]",
+    "test_lazy_is_name_in_other_contexts[3]",
+    "test_lazy_is_name_in_other_contexts[4]",
+    "test_lazy_is_name_in_other_contexts[9]",
+    "test_repeated_lazy_only_first_is_considered",
+    "test_stashed_lazy_keeps_order_and_position"
+   ]
+  },
+  {
+   "id": "m038",
+   "op": "UOD",
+   "line": 196,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_lazy_is_keyword_before_import_at_statement_start[0]",
+    "test_lazy_is_keyword_before_import_at_statement_start[1]",
+    "test_lazy_is_keyword_before_import_at_statement_start[4]",
+    "test_lazy_is_keyword_before_import_at_statement_start[5]",
+    "test_lazy_is_keyword_before_import_at_statement_start[6]",
+    "test_lazy_is_keyword_before_import_at_statement_start[7]",
+    "test_lazy_is_name_in_other_contexts[0]",
+    "test_lazy_is_name_in_other_contexts[1]",
+    "test_lazy_is_name_in_other_contexts[2]",
+    "test_lazy_is_name_in_other_contexts[3]",
+    "test_lazy_is_name_in_other_contexts[4]",
+    "test_lazy_is_name_in_other_contexts[9]",
+    "test_repeated_lazy_only_first_is_considered",
+    "test_stashed_lazy_keeps_order_and_position"
+   ]
+  },
+  {
+   "id": "m039",
+   "op": "LCR",
+   "line": 197,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_repeated_lazy_only_first_is_considered"
+   ]
+  },
+  {
+   "id": "m040",
+   "op": "ROR",
+   "line": 197,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_lazy_is_keyword_before_import_at_statement_start[0]",
+    "test_lazy_is_keyword_before_import_at_statement_start[1]",
+    "test_lazy_is_keyword_before_import_at_statement_start[4]",
+    "test_lazy_is_keyword_before_import_at_statement_start[5]",
+    "test_lazy_is_keyword_before_import_at_statement_start[6]",
+    "test_lazy_is_keyword_before_import_at_statement_start[7]"
+   ]
+  },
+  {
+   "id": "m041",
+   "op": "ROR",
+   "line": 197,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m042",
+   "op": "ROR",
+   "line": 197,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_lazy_is_keyword_before_import_at_statement_start[0]",
+    "test_lazy_is_keyword_before_import_at_statement_start[1]",
+    "test_lazy_is_keyword_before_import_at_statement_start[4]",
+    "test_lazy_is_keyword_before_import_at_statement_start[5]",
+    "test_lazy_is_keyword_before_import_at_statement_start[6]",
+    "test_lazy_is_keyword_before_import_at_statement_start[7]"
+   ]
+  },
+  {
+   "id": "m043",
+   "op": "ROR",
+   "line": 197,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m044",
+   "op": "ROR",
+   "line": 197,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_lazy_is_keyword_before_import_at_statement_start[0]",
+    "test_lazy_is_keyword_before_import_at_statement_start[1]",
+    "test_lazy_is_keyword_before_import_at_statement_start[4]",
+    "test_lazy_is_keyword_before_import_at_statement_start[5]",
+    "test_lazy_is_keyword_before_import_at_statement_start[6]",
+    "test_lazy_is_keyword_before_import_at_statement_start[7]"
+   ]
+  },
+  {
+   "id": "m045",
+   "op": "ROR",
+   "line": 197,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_lazy_is_keyword_before_import_at_statement_start[0]",
+    "test_lazy_is_keyword_before_import_at_statement_start[1]",
+    "test_lazy_is_keyword_before_import_at_statement_start[4]",
+    "test_lazy_is_keyword_before_import_at_statement_start[5]",
+    "test_lazy_is_keyword_before_import_at_statement_start[6]",
+    "test_lazy_is_keyword_before_import_at_statement_start[7]",
+    "test_repeated_lazy_only_first_is_considered"
+   ]
+  },
+  {
+   "id": "m046",
+   "op": "CRP",
+   "line": 197,
+   "desc": "'import' -> 'XXimportXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_lazy_is_keyword_before_import_at_statement_start[0]",
+    "test_lazy_is_keyword_before_import_at_statement_start[4]",
+    "test_lazy_is_keyword_before_import_at_statement_start[5]",
+    "test_lazy_is_keyword_before_import_at_statement_start[6]",
+    "test_lazy_is_keyword_before_import_at_statement_start[7]"
+   ]
+  },
+  {
+   "id": "m047",
+   "op": "CRP",
+   "line": 197,
+   "desc": "'from' -> 'XXfromXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_lazy_is_keyword_before_import_at_statement_start[1]"
+   ]
+  },
+  {
+   "id": "m048",
+   "op": "CRP",
+   "line": 199,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_lazy_is_name_in_other_contexts[0]",
+    "test_lazy_is_name_in_other_contexts[1]",
+    "test_lazy_is_name_in_other_contexts[2]",
+    "test_lazy_is_name_in_other_contexts[3]",
+    "test_lazy_is_name_in_other_contexts[4]",
+    "test_lazy_is_name_in_other_contexts[9]",
+    "test_repeated_lazy_only_first_is_considered",
+    "test_stashed_lazy_keeps_order_and_position"
+   ]
+  },
+  {
+   "id": "m049",
+   "op": "COI",
+   "line": 201,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_simple_assignment",
+    "test_token_positions_and_source_line",
+    "test_empty_source",
+    "test_ends_with_endmarker",
+    "test_no_empty_newline_without_trailing_newline",
+    "test_trailing_newline_yields_newline_token",
+    "test_whitespace_is_not_yielded",
+    "test_comment",
+    "test_string_literal",
+    "test_multiline_string",
+    "test_non_ascii_identifier",
+    "test_indent_and_dedent",
+    "test_newline_inside_brackets_is_not_statement_end",
+    "test_async_and_await_token_types[0]",
+    "test_async_and_await_token_types[1]",
+    "test_async_prefix_is_ordinary_name",
+    "test_ellipsis_is_split_into_three_dots",
+    "test_lazy_is_keyword_before_import_at_statement_start[0]",
+    "test_lazy_is_keyword_before_import_at_statement_start[1]",
+    "test_lazy_is_keyword_before_import_at_statement_start[4]",
+    "test_lazy_is_keyword_before_import_at_statement_start[5]",
+    "test_lazy_is_keyword_before_import_at_statement_start[6]",
+    "test_lazy_is_keyword_before_import_at_statement_start[7]",
+    "test_lazy_is_name_in_other_contexts[7]",
+    "test_lazy_is_name_in_other_contexts[8]",
+    "test_repeated_lazy_only_first_is_considered"
+   ]
+  },
+  {
+   "id": "m050",
+   "op": "LCR",
+   "line": 202,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_simple_assignment",
+    "test_empty_source",
+    "test_ends_with_endmarker",
+    "test_whitespace_is_not_yielded",
+    "test_non_ascii_identifier",
+    "test_indent_and_dedent",
+    "test_async_and_await_token_types[0]",
+    "test_async_and_await_token_types[1]",
+    "test_async_prefix_is_ordinary_name",
+    "test_lazy_is_keyword_before_import_at_statement_start[0]",
+    "test_lazy_is_keyword_before_import_at_statement_start[1]",
+    "test_lazy_is_keyword_before_import_at_statement_start[4]",
+    "test_lazy_is_keyword_before_import_at_statement_start[5]",
+    "test_lazy_is_keyword_before_import_at_statement_start[6]",
+    "test_lazy_is_keyword_before_import_at_statement_start[7]",
+    "test_lazy_is_name_in_other_contexts[7]",
+    "test_lazy_is_name_in_other_contexts[8]",
+    "test_repeated_lazy_only_first_is_considered"
+   ]
+  },
+  {
+   "id": "m051",
+   "op": "ROR",
+   "line": 202,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_lazy_is_keyword_before_import_at_statement_start[0]",
+    "test_lazy_is_keyword_before_import_at_statement_start[1]",
+    "test_lazy_is_keyword_before_import_at_statement_start[4]",
+    "test_lazy_is_keyword_before_import_at_statement_start[5]",
+    "test_lazy_is_keyword_before_import_at_statement_start[6]",
+    "test_lazy_is_keyword_before_import_at_statement_start[7]"
+   ]
+  },
+  {
+   "id": "m052",
+   "op": "ROR",
+   "line": 202,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m053",
+   "op": "ROR",
+   "line": 202,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_lazy_is_keyword_before_import_at_statement_start[0]",
+    "test_lazy_is_keyword_before_import_at_statement_start[1]",
+    "test_lazy_is_keyword_before_import_at_statement_start[4]",
+    "test_lazy_is_keyword_before_import_at_statement_start[5]",
+    "test_lazy_is_keyword_before_import_at_statement_start[6]",
+    "test_lazy_is_keyword_before_import_at_statement_start[7]"
+   ]
+  },
+  {
+   "id": "m054",
+   "op": "ROR",
+   "line": 202,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m055",
+   "op": "ROR",
+   "line": 202,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_lazy_is_keyword_before_import_at_statement_start[0]",
+    "test_lazy_is_keyword_before_import_at_statement_start[1]",
+    "test_lazy_is_keyword_before_import_at_statement_start[4]",
+    "test_lazy_is_keyword_before_import_at_statement_start[5]",
+    "test_lazy_is_keyword_before_import_at_statement_start[6]",
+    "test_lazy_is_keyword_before_import_at_statement_start[7]"
+   ]
+  },
+  {
+   "id": "m056",
+   "op": "ROR",
+   "line": 203,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_async_and_await_token_types[0]",
+    "test_async_and_await_token_types[1]",
+    "test_lazy_is_keyword_before_import_at_statement_start[0]",
+    "test_lazy_is_keyword_before_import_at_statement_start[1]",
+    "test_lazy_is_keyword_before_import_at_statement_start[4]",
+    "test_lazy_is_keyword_before_import_at_statement_start[5]",
+    "test_lazy_is_keyword_before_import_at_statement_start[6]",
+    "test_lazy_is_keyword_before_import_at_statement_start[7]"
+   ]
+  },
+  {
+   "id": "m057",
+   "op": "ROR",
+   "line": 203,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_async_and_await_token_types[0]",
+    "test_async_and_await_token_types[1]"
+   ]
+  },
+  {
+   "id": "m058",
+   "op": "ROR",
+   "line": 203,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_lazy_is_keyword_before_import_at_statement_start[0]",
+    "test_lazy_is_keyword_before_import_at_statement_start[1]",
+    "test_lazy_is_keyword_before_import_at_statement_start[4]",
+    "test_lazy_is_keyword_before_import_at_statement_start[5]",
+    "test_lazy_is_keyword_before_import_at_statement_start[6]",
+    "test_lazy_is_keyword_before_import_at_statement_start[7]"
+   ]
+  },
+  {
+   "id": "m059",
+   "op": "ROR",
+   "line": 203,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m060",
+   "op": "ROR",
+   "line": 203,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_async_and_await_token_types[0]",
+    "test_async_and_await_token_types[1]",
+    "test_lazy_is_keyword_before_import_at_statement_start[0]",
+    "test_lazy_is_keyword_before_import_at_statement_start[1]",
+    "test_lazy_is_keyword_before_import_at_statement_start[4]",
+    "test_lazy_is_keyword_before_import_at_statement_start[5]",
+    "test_lazy_is_keyword_before_import_at_statement_start[6]",
+    "test_lazy_is_keyword_before_import_at_statement_start[7]"
+   ]
+  },
+  {
+   "id": "m061",
+   "op": "CRP",
+   "line": 203,
+   "desc": "'lazy' -> 'XXlazyXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_lazy_is_keyword_before_import_at_statement_start[0]",
+    "test_lazy_is_keyword_before_import_at_statement_start[1]",
+    "test_lazy_is_keyword_before_import_at_statement_start[4]",
+    "test_lazy_is_keyword_before_import_at_statement_start[5]",
+    "test_lazy_is_keyword_before_import_at_statement_start[6]",
+    "test_lazy_is_keyword_before_import_at_statement_start[7]"
+   ]
+  },
+  {
+   "id": "m062",
+   "op": "CRP",
+   "line": 208,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_repeated_lazy_only_first_is_considered"
+   ]
+  },
+  {
+   "id": "m063",
+   "op": "BCR",
+   "line": 209,
+   "desc": "Continue -> Break",
+   "status": "ok",
+   "killed_by": [
+    "test_lazy_is_keyword_before_import_at_statement_start[0]",
+    "test_lazy_is_keyword_before_import_at_statement_start[1]",
+    "test_lazy_is_keyword_before_import_at_statement_start[4]",
+    "test_lazy_is_keyword_before_import_at_statement_start[5]",
+    "test_lazy_is_keyword_before_import_at_statement_start[6]",
+    "test_lazy_is_keyword_before_import_at_statement_start[7]",
+    "test_repeated_lazy_only_first_is_considered",
+    "test_stashed_lazy_keeps_order_and_position"
+   ]
+  },
+  {
+   "id": "m064",
+   "op": "COI",
+   "line": 211,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_lazy_is_keyword_before_import_at_statement_start[0]",
+    "test_lazy_is_keyword_before_import_at_statement_start[1]",
+    "test_lazy_is_keyword_before_import_at_statement_start[4]",
+    "test_lazy_is_keyword_before_import_at_statement_start[5]",
+    "test_lazy_is_keyword_before_import_at_statement_start[6]",
+    "test_lazy_is_keyword_before_import_at_statement_start[7]"
+   ]
+  },
+  {
+   "id": "m065",
+   "op": "ROR",
+   "line": 211,
+   "desc": "IsNot -> Is",
+   "status": "ok",
+   "killed_by": [
+    "test_lazy_is_keyword_before_import_at_statement_start[0]",
+    "test_lazy_is_keyword_before_import_at_statement_start[1]",
+    "test_lazy_is_keyword_before_import_at_statement_start[4]",
+    "test_lazy_is_keyword_before_import_at_statement_start[5]",
+    "test_lazy_is_keyword_before_import_at_statement_start[6]",
+    "test_lazy_is_keyword_before_import_at_statement_start[7]"
+   ]
+  },
+  {
+   "id": "m066",
+   "op": "CRP",
+   "line": 212,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_lazy_is_keyword_before_import_at_statement_start[0]",
+    "test_lazy_is_keyword_before_import_at_statement_start[1]",
+    "test_lazy_is_keyword_before_import_at_statement_start[4]",
+    "test_lazy_is_keyword_before_import_at_statement_start[5]",
+    "test_lazy_is_keyword_before_import_at_statement_start[6]",
+    "test_lazy_is_keyword_before_import_at_statement_start[7]"
+   ]
+  },
+  {
+   "id": "m067",
+   "op": "COI",
+   "line": 214,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_simple_assignment",
+    "test_token_positions_and_source_line",
+    "test_multiline_positions",
+    "test_empty_source",
+    "test_ends_with_endmarker",
+    "test_no_empty_newline_without_trailing_newline",
+    "test_trailing_newline_yields_newline_token",
+    "test_whitespace_is_not_yielded",
+    "test_comment",
+    "test_string_literal",
+    "test_multiline_string",
+    "test_non_ascii_identifier",
+    "test_indent_and_dedent",
+    "test_newline_inside_brackets_is_not_statement_end",
+    "test_async_and_await_token_types[0]",
+    "test_async_and_await_token_types[1]",
+    "test_async_prefix_is_ordinary_name",
+    "test_ellipsis_is_split_into_three_dots",
+    "test_lazy_is_name_in_other_contexts[5]",
+    "test_lazy_is_name_in_other_contexts[6]",
+    "test_lazy_is_name_in_other_contexts[7]",
+    "test_lazy_is_name_in_other_contexts[8]",
+    "test_repeated_lazy_only_first_is_considered"
+   ]
+  },
+  {
+   "id": "m068",
+   "op": "LCR",
+   "line": 214,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_simple_assignment",
+    "test_token_positions_and_source_line",
+    "test_multiline_positions",
+    "test_non_ascii_identifier",
+    "test_async_prefix_is_ordinary_name",
+    "test_lazy_is_name_in_other_contexts[5]",
+    "test_lazy_is_name_in_other_contexts[6]",
+    "test_lazy_is_name_in_other_contexts[7]",
+    "test_lazy_is_name_in_other_contexts[8]",
+    "test_repeated_lazy_only_first_is_considered"
+   ]
+  },
+  {
+   "id": "m069",
+   "op": "ROR",
+   "line": 214,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_async_and_await_token_types[0]",
+    "test_async_and_await_token_types[1]"
+   ]
+  },
+  {
+   "id": "m070",
+   "op": "ROR",
+   "line": 214,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m071",
+   "op": "ROR",
+   "line": 214,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_async_and_await_token_types[0]",
+    "test_async_and_await_token_types[1]"
+   ]
+  },
+  {
+   "id": "m072",
+   "op": "ROR",
+   "line": 214,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m073",
+   "op": "ROR",
+   "line": 214,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_async_and_await_token_types[0]",
+    "test_async_and_await_token_types[1]"
+   ]
+  },
+  {
+   "id": "m074",
+   "op": "ROR",
+   "line": 214,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_simple_assignment",
+    "test_token_positions_and_source_line",
+    "test_multiline_positions",
+    "test_non_ascii_identifier",
+    "test_async_and_await_token_types[0]",
+    "test_async_and_await_token_types[1]",
+    "test_async_prefix_is_ordinary_name",
+    "test_lazy_is_name_in_other_contexts[5]",
+    "test_lazy_is_name_in_other_contexts[6]",
+    "test_lazy_is_name_in_other_contexts[7]",
+    "test_lazy_is_name_in_other_contexts[8]",
+    "test_repeated_lazy_only_first_is_considered"
+   ]
+  },
+  {
+   "id": "m075",
+   "op": "CRP",
+   "line": 214,
+   "desc": "'async' -> 'XXasyncXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_async_and_await_token_types[0]"
+   ]
+  },
+  {
+   "id": "m076",
+   "op": "CRP",
+   "line": 214,
+   "desc": "'await' -> 'XXawaitXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_async_and_await_token_types[1]"
+   ]
+  },
+  {
+   "id": "m077",
+   "op": "COI",
+   "line": 217,
+   "desc": "negate IfExp condition",
+   "status": "ok",
+   "killed_by": [
+    "test_async_and_await_token_types[0]",
+    "test_async_and_await_token_types[1]"
+   ]
+  },
+  {
+   "id": "m078",
+   "op": "ROR",
+   "line": 217,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_async_and_await_token_types[0]"
+   ]
+  },
+  {
+   "id": "m079",
+   "op": "ROR",
+   "line": 217,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m080",
+   "op": "ROR",
+   "line": 217,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_async_and_await_token_types[0]",
+    "test_async_and_await_token_types[1]"
+   ]
+  },
+  {
+   "id": "m081",
+   "op": "ROR",
+   "line": 217,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_async_and_await_token_types[1]"
+   ]
+  },
+  {
+   "id": "m082",
+   "op": "ROR",
+   "line": 217,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_async_and_await_token_types[0]",
+    "test_async_and_await_token_types[1]"
+   ]
+  },
+  {
+   "id": "m083",
+   "op": "CRP",
+   "line": 217,
+   "desc": "'async' -> 'XXasyncXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_async_and_await_token_types[0]"
+   ]
+  },
+  {
+   "id": "m084",
+   "op": "COI",
+   "line": 223,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_simple_assignment",
+    "test_token_positions_and_source_line",
+    "test_multiline_positions",
+    "test_empty_source",
+    "test_ends_with_endmarker",
+    "test_no_empty_newline_without_trailing_newline",
+    "test_trailing_newline_yields_newline_token",
+    "test_whitespace_is_not_yielded",
+    "test_comment",
+    "test_string_literal",
+    "test_multiline_string",
+    "test_non_ascii_identifier",
+    "test_indent_and_dedent",
+    "test_newline_inside_brackets_is_not_statement_end",
+    "test_async_and_await_token_types[0]",
+    "test_async_and_await_token_types[1]",
+    "test_async_prefix_is_ordinary_name",
+    "test_ellipsis_is_split_into_three_dots",
+    "test_lazy_is_keyword_before_import_at_statement_start[0]",
+    "test_lazy_is_keyword_before_import_at_statement_start[1]",
+    "test_lazy_is_keyword_before_import_at_statement_start[4]",
+    "test_lazy_is_keyword_before_import_at_statement_start[5]",
+    "test_lazy_is_keyword_before_import_at_statement_start[6]",
+    "test_lazy_is_keyword_before_import_at_statement_start[7]",
+    "test_lazy_is_name_in_other_contexts[0]",
+    "test_lazy_is_name_in_other_contexts[1]",
+    "test_lazy_is_name_in_other_contexts[2]",
+    "test_lazy_is_name_in_other_contexts[3]",
+    "test_lazy_is_name_in_other_contexts[4]",
+    "test_lazy_is_name_in_other_contexts[5]",
+    "test_lazy_is_name_in_other_contexts[6]",
+    "test_lazy_is_name_in_other_contexts[7]",
+    "test_lazy_is_name_in_other_contexts[8]",
+    "test_lazy_is_name_in_other_contexts[9]",
+    "test_repeated_lazy_only_first_is_considered",
+    "test_stashed_lazy_keeps_order_and_position",
+    "test_explicit_none_grammar",
+    "test_returns_lazy_iterator",
+    "test_unterminated_triple_quoted_string",
+    "test_unclosed_bracket",
+    "test_unterminated_single_quoted_string"
+   ]
+  },
+  {
+   "id": "m085",
+   "op": "LCR",
+   "line": 223,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_simple_assignment",
+    "test_token_positions_and_source_line",
+    "test_no_empty_newline_without_trailing_newline",
+    "test_whitespace_is_not_yielded",
+    "test_string_literal",
+    "test_multiline_string",
+    "test_indent_and_dedent",
+    "test_newline_inside_brackets_is_not_statement_end",
+    "test_ellipsis_is_split_into_three_dots",
+    "test_lazy_is_keyword_before_import_at_statement_start[4]",
+    "test_lazy_is_name_in_other_contexts[2]",
+    "test_lazy_is_name_in_other_contexts[4]",
+    "test_lazy_is_name_in_other_contexts[5]",
+    "test_stashed_lazy_keeps_order_and_position",
+    "test_unterminated_triple_quoted_string",
+    "test_unclosed_bracket",
+    "test_unterminated_single_quoted_string"
+   ]
+  },
+  {
+   "id": "m086",
+   "op": "ROR",
+   "line": 223,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_ellipsis_is_split_into_three_dots"
+   ]
+  },
+  {
+   "id": "m087",
+   "op": "ROR",
+   "line": 223,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m088",
+   "op": "ROR",
+   "line": 223,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_ellipsis_is_split_into_three_dots"
+   ]
+  },
+  {
+   "id": "m089",
+   "op": "ROR",
+   "line": 223,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m090",
+   "op": "ROR",
+   "line": 223,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_ellipsis_is_split_into_three_dots"
+   ]
+  },
+  {
+   "id": "m091",
+   "op": "ROR",
+   "line": 223,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_whitespace_is_not_yielded",
+    "test_newline_inside_brackets_is_not_statement_end",
+    "test_ellipsis_is_split_into_three_dots",
+    "test_lazy_is_name_in_other_contexts[4]",
+    "test_unclosed_bracket"
+   ]
+  },
+  {
+   "id": "m092",
+   "op": "ROR",
+   "line": 223,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_whitespace_is_not_yielded",
+    "test_newline_inside_brackets_is_not_statement_end",
+    "test_lazy_is_name_in_other_contexts[4]",
+    "test_unclosed_bracket"
+   ]
+  },
+  {
+   "id": "m093",
+   "op": "ROR",
+   "line": 223,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_simple_assignment",
+    "test_token_positions_and_source_line",
+    "test_no_empty_newline_without_trailing_newline",
+    "test_string_literal",
+    "test_multiline_string",
+    "test_indent_and_dedent",
+    "test_ellipsis_is_split_into_three_dots",
+    "test_lazy_is_keyword_before_import_at_statement_start[4]",
+    "test_lazy_is_name_in_other_contexts[2]",
+    "test_lazy_is_name_in_other_contexts[5]",
+    "test_stashed_lazy_keeps_order_and_position",
+    "test_unterminated_triple_quoted_string",
+    "test_unclosed_bracket",
+    "test_unterminated_single_quoted_string"
+   ]
+  },
+  {
+   "id": "m094",
+   "op": "ROR",
+   "line": 223,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_simple_assignment",
+    "test_token_positions_and_source_line",
+    "test_no_empty_newline_without_trailing_newline",
+    "test_string_literal",
+    "test_multiline_string",
+    "test_indent_and_dedent",
+    "test_ellipsis_is_split_into_three_dots",
+    "test_lazy_is_keyword_before_import_at_statement_start[4]",
+    "test_lazy_is_name_in_other_contexts[2]",
+    "test_lazy_is_name_in_other_contexts[5]",
+    "test_stashed_lazy_keeps_order_and_position",
+    "test_unterminated_triple_quoted_string",
+    "test_unclosed_bracket",
+    "test_unterminated_single_quoted_string"
+   ]
+  },
+  {
+   "id": "m095",
+   "op": "ROR",
+   "line": 223,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_simple_assignment",
+    "test_token_positions_and_source_line",
+    "test_no_empty_newline_without_trailing_newline",
+    "test_whitespace_is_not_yielded",
+    "test_string_literal",
+    "test_multiline_string",
+    "test_indent_and_dedent",
+    "test_newline_inside_brackets_is_not_statement_end",
+    "test_ellipsis_is_split_into_three_dots",
+    "test_lazy_is_keyword_before_import_at_statement_start[4]",
+    "test_lazy_is_name_in_other_contexts[2]",
+    "test_lazy_is_name_in_other_contexts[4]",
+    "test_lazy_is_name_in_other_contexts[5]",
+    "test_stashed_lazy_keeps_order_and_position",
+    "test_unterminated_triple_quoted_string",
+    "test_unclosed_bracket",
+    "test_unterminated_single_quoted_string"
+   ]
+  },
+  {
+   "id": "m096",
+   "op": "CRP",
+   "line": 223,
+   "desc": "'...' -> 'XX...XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_ellipsis_is_split_into_three_dots"
+   ]
+  },
+  {
+   "id": "m097",
+   "op": "ROR",
+   "line": 225,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_ellipsis_is_split_into_three_dots"
+   ]
+  },
+  {
+   "id": "m098",
+   "op": "ROR",
+   "line": 225,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m099",
+   "op": "ROR",
+   "line": 225,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_ellipsis_is_split_into_three_dots"
+   ]
+  },
+  {
+   "id": "m100",
+   "op": "ROR",
+   "line": 225,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m101",
+   "op": "ROR",
+   "line": 225,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_ellipsis_is_split_into_three_dots"
+   ]
+  },
+  {
+   "id": "m102",
+   "op": "ROR",
+   "line": 226,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_ellipsis_is_split_into_three_dots"
+   ]
+  },
+  {
+   "id": "m103",
+   "op": "ROR",
+   "line": 226,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m104",
+   "op": "ROR",
+   "line": 226,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_ellipsis_is_split_into_three_dots"
+   ]
+  },
+  {
+   "id": "m105",
+   "op": "ROR",
+   "line": 226,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m106",
+   "op": "ROR",
+   "line": 226,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_ellipsis_is_split_into_three_dots"
+   ]
+  },
+  {
+   "id": "m107",
+   "op": "AOR",
+   "line": 226,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_ellipsis_is_split_into_three_dots"
+   ]
+  },
+  {
+   "id": "m108",
+   "op": "CRP",
+   "line": 226,
+   "desc": "3 -> 4",
+   "status": "ok",
+   "killed_by": [
+    "test_ellipsis_is_split_into_three_dots"
+   ]
+  },
+  {
+   "id": "m109",
+   "op": "CRP",
+   "line": 226,
+   "desc": "3 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_ellipsis_is_split_into_three_dots"
+   ]
+  },
+  {
+   "id": "m110",
+   "op": "CRP",
+   "line": 228,
+   "desc": "'.' -> 'XX.XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_ellipsis_is_split_into_three_dots"
+   ]
+  },
+  {
+   "id": "m111",
+   "op": "AOR",
+   "line": 229,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_ellipsis_is_split_into_three_dots"
+   ]
+  },
+  {
+   "id": "m112",
+   "op": "CRP",
+   "line": 229,
+   "desc": "3 -> 4",
+   "status": "ok",
+   "killed_by": [
+    "test_ellipsis_is_split_into_three_dots"
+   ]
+  },
+  {
+   "id": "m113",
+   "op": "CRP",
+   "line": 229,
+   "desc": "3 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_ellipsis_is_split_into_three_dots"
+   ]
+  },
+  {
+   "id": "m114",
+   "op": "AOR",
+   "line": 230,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_ellipsis_is_split_into_three_dots"
+   ]
+  },
+  {
+   "id": "m115",
+   "op": "CRP",
+   "line": 230,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_ellipsis_is_split_into_three_dots"
+   ]
+  },
+  {
+   "id": "m116",
+   "op": "CRP",
+   "line": 230,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_ellipsis_is_split_into_three_dots"
+   ]
+  },
+  {
+   "id": "m117",
+   "op": "COI",
+   "line": 240,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_simple_assignment",
+    "test_token_positions_and_source_line",
+    "test_multiline_positions",
+    "test_empty_source",
+    "test_ends_with_endmarker",
+    "test_no_empty_newline_without_trailing_newline",
+    "test_trailing_newline_yields_newline_token",
+    "test_whitespace_is_not_yielded",
+    "test_comment",
+    "test_string_literal",
+    "test_multiline_string",
+    "test_non_ascii_identifier",
+    "test_indent_and_dedent",
+    "test_newline_inside_brackets_is_not_statement_end",
+    "test_async_and_await_token_types[0]",
+    "test_async_and_await_token_types[1]",
+    "test_async_prefix_is_ordinary_name",
+    "test_ellipsis_is_split_into_three_dots",
+    "test_lazy_is_keyword_before_import_at_statement_start[0]",
+    "test_lazy_is_keyword_before_import_at_statement_start[1]",
+    "test_lazy_is_keyword_before_import_at_statement_start[4]",
+    "test_lazy_is_keyword_before_import_at_statement_start[5]",
+    "test_lazy_is_keyword_before_import_at_statement_start[6]",
+    "test_lazy_is_keyword_before_import_at_statement_start[7]",
+    "test_lazy_is_name_in_other_contexts[0]",
+    "test_lazy_is_name_in_other_contexts[1]",
+    "test_lazy_is_name_in_other_contexts[2]",
+    "test_lazy_is_name_in_other_contexts[3]",
+    "test_lazy_is_name_in_other_contexts[4]",
+    "test_lazy_is_name_in_other_contexts[5]",
+    "test_lazy_is_name_in_other_contexts[6]",
+    "test_lazy_is_name_in_other_contexts[7]",
+    "test_lazy_is_name_in_other_contexts[8]",
+    "test_lazy_is_name_in_other_contexts[9]",
+    "test_repeated_lazy_only_first_is_considered",
+    "test_stashed_lazy_keeps_order_and_position",
+    "test_explicit_none_grammar",
+    "test_returns_lazy_iterator",
+    "test_unterminated_triple_quoted_string",
+    "test_unclosed_bracket",
+    "test_unterminated_single_quoted_string"
+   ]
+  },
+  {
+   "id": "m118",
+   "op": "ROR",
+   "line": 240,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": [
+    "test_simple_assignment",
+    "test_token_positions_and_source_line",
+    "test_multiline_positions",
+    "test_empty_source",
+    "test_ends_with_endmarker",
+    "test_no_empty_newline_without_trailing_newline",
+    "test_trailing_newline_yields_newline_token",
+    "test_whitespace_is_not_yielded",
+    "test_comment",
+    "test_string_literal",
+    "test_multiline_string",
+    "test_non_ascii_identifier",
+    "test_indent_and_dedent",
+    "test_newline_inside_brackets_is_not_statement_end",
+    "test_async_and_await_token_types[0]",
+    "test_async_and_await_token_types[1]",
+    "test_async_prefix_is_ordinary_name",
+    "test_ellipsis_is_split_into_three_dots",
+    "test_lazy_is_keyword_before_import_at_statement_start[0]",
+    "test_lazy_is_keyword_before_import_at_statement_start[1]",
+    "test_lazy_is_keyword_before_import_at_statement_start[4]",
+    "test_lazy_is_keyword_before_import_at_statement_start[5]",
+    "test_lazy_is_keyword_before_import_at_statement_start[6]",
+    "test_lazy_is_keyword_before_import_at_statement_start[7]",
+    "test_lazy_is_name_in_other_contexts[0]",
+    "test_lazy_is_name_in_other_contexts[1]",
+    "test_lazy_is_name_in_other_contexts[2]",
+    "test_lazy_is_name_in_other_contexts[3]",
+    "test_lazy_is_name_in_other_contexts[4]",
+    "test_lazy_is_name_in_other_contexts[5]",
+    "test_lazy_is_name_in_other_contexts[6]",
+    "test_lazy_is_name_in_other_contexts[7]",
+    "test_lazy_is_name_in_other_contexts[8]",
+    "test_lazy_is_name_in_other_contexts[9]",
+    "test_repeated_lazy_only_first_is_considered",
+    "test_stashed_lazy_keeps_order_and_position",
+    "test_explicit_none_grammar",
+    "test_returns_lazy_iterator",
+    "test_unterminated_triple_quoted_string",
+    "test_unclosed_bracket",
+    "test_unterminated_single_quoted_string"
+   ]
+  },
+  {
+   "id": "m119",
+   "op": "COI",
+   "line": 251,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_lazy_is_keyword_before_import_at_statement_start[4]",
+    "test_lazy_is_keyword_before_import_at_statement_start[5]",
+    "test_lazy_is_name_in_other_contexts[7]",
+    "test_lazy_is_name_in_other_contexts[8]"
+   ]
+  },
+  {
+   "id": "m120",
+   "op": "ROR",
+   "line": 251,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_lazy_is_keyword_before_import_at_statement_start[4]",
+    "test_lazy_is_keyword_before_import_at_statement_start[5]",
+    "test_lazy_is_name_in_other_contexts[7]",
+    "test_lazy_is_name_in_other_contexts[8]"
+   ]
+  },
+  {
+   "id": "m121",
+   "op": "CRP",
+   "line": 258,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_lazy_is_keyword_before_import_at_statement_start[4]",
+    "test_lazy_is_keyword_before_import_at_statement_start[5]"
+   ]
+  },
+  {
+   "id": "m122",
+   "op": "COI",
+   "line": 259,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_lazy_is_keyword_before_import_at_statement_start[6]",
+    "test_lazy_is_keyword_before_import_at_statement_start[7]",
+    "test_lazy_is_name_in_other_contexts[7]",
+    "test_lazy_is_name_in_other_contexts[8]"
+   ]
+  },
+  {
+   "id": "m123",
+   "op": "ROR",
+   "line": 259,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_lazy_is_keyword_before_import_at_statement_start[6]",
+    "test_lazy_is_keyword_before_import_at_statement_start[7]",
+    "test_lazy_is_name_in_other_contexts[7]",
+    "test_lazy_is_name_in_other_contexts[8]"
+   ]
+  },
+  {
+   "id": "m124",
+   "op": "CRP",
+   "line": 260,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_lazy_is_name_in_other_contexts[7]",
+    "test_lazy_is_name_in_other_contexts[8]"
+   ]
+  },
+  {
+   "id": "m125",
+   "op": "CRP",
+   "line": 262,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m126",
+   "op": "CRP",
+   "line": 265,
+   "desc": "'Unexpected EOF in multi-line statement' -> 'XXUnexpected EOF in multi-line stat",
+   "status": "ok",
+   "killed_by": [
+    "test_unterminated_triple_quoted_string"
+   ]
+  }
+ ],
+ "mutants_generated": 127
+}

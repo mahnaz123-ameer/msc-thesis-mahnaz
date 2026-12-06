@@ -1,0 +1,124 @@
+{
+ "key": "a34a9361a1c37e2b0b913c480186f9fc95b2cbc1",
+ "module": "claude/01_university_management/test_01_university_management__staff__calculate_workload.py",
+ "target": "01_university_management__staff__calculate_workload",
+ "target_file": "research_projects/01_university_management/staff.py",
+ "function": "calculate_workload",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_total_workload": "passed",
+  "test_single_course": "passed",
+  "test_all_courses": "passed",
+  "test_unknown_course_counts_zero": "passed",
+  "test_only_unknown_courses": "passed",
+  "test_duplicate_courses_counted_twice": "passed",
+  "test_empty_courses_returns_zero": "passed",
+  "test_none_courses_returns_zero": "passed",
+  "test_empty_courses_with_none_credits": "passed",
+  "test_empty_credit_map": "passed",
+  "test_float_credit_hours": "passed",
+  "test_none_credit_map_raises": "passed",
+  "test_list_credit_map_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "UOD",
+   "line": 86,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_total_workload",
+    "test_single_course",
+    "test_all_courses",
+    "test_unknown_course_counts_zero",
+    "test_duplicate_courses_counted_twice",
+    "test_none_courses_returns_zero",
+    "test_float_credit_hours",
+    "test_none_credit_map_raises",
+    "test_list_credit_map_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "RVR",
+   "line": 87,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_courses_returns_zero",
+    "test_none_courses_returns_zero",
+    "test_empty_courses_with_none_credits"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 87,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_courses_returns_zero",
+    "test_none_courses_returns_zero",
+    "test_empty_courses_with_none_credits"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 87,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_courses_returns_zero",
+    "test_none_courses_returns_zero",
+    "test_empty_courses_with_none_credits"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 88,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_total_workload",
+    "test_single_course",
+    "test_all_courses",
+    "test_unknown_course_counts_zero",
+    "test_only_unknown_courses",
+    "test_duplicate_courses_counted_twice",
+    "test_empty_credit_map",
+    "test_float_credit_hours",
+    "test_none_credit_map_raises",
+    "test_list_credit_map_raises"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 88,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_course_counts_zero",
+    "test_only_unknown_courses",
+    "test_empty_credit_map"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 88,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_course_counts_zero",
+    "test_only_unknown_courses",
+    "test_empty_credit_map"
+   ]
+  }
+ ],
+ "mutants_generated": 7
+}

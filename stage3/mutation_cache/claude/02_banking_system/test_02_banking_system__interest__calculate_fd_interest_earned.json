@@ -1,0 +1,130 @@
+{
+ "key": "e6d76b6573ba8ee40883bf0924a61cbae2260934",
+ "module": "claude/02_banking_system/test_02_banking_system__interest__calculate_fd_interest_earned.py",
+ "target": "02_banking_system__interest__calculate_fd_interest_earned",
+ "target_file": "research_projects/02_banking_system/interest.py",
+ "function": "calculate_fd_interest_earned",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_positive_rate_earns_positive_interest": "passed",
+  "test_quarterly_compounding_value": "passed",
+  "test_compound_interest_exceeds_simple_interest": "passed",
+  "test_longer_tenure_earns_more": "passed",
+  "test_higher_rate_earns_more": "passed",
+  "test_result_rounded_to_two_decimals": "passed",
+  "test_uses_maturity_minus_principal": "passed",
+  "test_passes_arguments_to_maturity_function": "passed",
+  "test_default_compounding_is_quarterly": "passed",
+  "test_maturity_equal_to_principal_gives_zero": "passed",
+  "test_returns_none_when_maturity_is_none": "passed",
+  "test_zero_principal_returns_none_or_zero": "passed",
+  "test_negative_principal_returns_none": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 26,
+   "desc": "'quarterly' -> 'XXquarterlyXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_default_compounding_is_quarterly"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "COI",
+   "line": 29,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_positive_rate_earns_positive_interest",
+    "test_quarterly_compounding_value",
+    "test_compound_interest_exceeds_simple_interest",
+    "test_longer_tenure_earns_more",
+    "test_higher_rate_earns_more",
+    "test_result_rounded_to_two_decimals",
+    "test_uses_maturity_minus_principal",
+    "test_default_compounding_is_quarterly",
+    "test_maturity_equal_to_principal_gives_zero",
+    "test_returns_none_when_maturity_is_none",
+    "test_zero_principal_returns_none_or_zero",
+    "test_negative_principal_returns_none"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 29,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": [
+    "test_positive_rate_earns_positive_interest",
+    "test_quarterly_compounding_value",
+    "test_compound_interest_exceeds_simple_interest",
+    "test_longer_tenure_earns_more",
+    "test_higher_rate_earns_more",
+    "test_result_rounded_to_two_decimals",
+    "test_uses_maturity_minus_principal",
+    "test_default_compounding_is_quarterly",
+    "test_maturity_equal_to_principal_gives_zero",
+    "test_returns_none_when_maturity_is_none",
+    "test_zero_principal_returns_none_or_zero",
+    "test_negative_principal_returns_none"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "RVR",
+   "line": 31,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_positive_rate_earns_positive_interest",
+    "test_quarterly_compounding_value",
+    "test_compound_interest_exceeds_simple_interest",
+    "test_longer_tenure_earns_more",
+    "test_higher_rate_earns_more",
+    "test_result_rounded_to_two_decimals",
+    "test_uses_maturity_minus_principal",
+    "test_default_compounding_is_quarterly",
+    "test_maturity_equal_to_principal_gives_zero"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "AOR",
+   "line": 31,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_quarterly_compounding_value",
+    "test_uses_maturity_minus_principal",
+    "test_default_compounding_is_quarterly",
+    "test_maturity_equal_to_principal_gives_zero"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 31,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_uses_maturity_minus_principal"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 31,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_uses_maturity_minus_principal"
+   ]
+  }
+ ],
+ "mutants_generated": 7
+}

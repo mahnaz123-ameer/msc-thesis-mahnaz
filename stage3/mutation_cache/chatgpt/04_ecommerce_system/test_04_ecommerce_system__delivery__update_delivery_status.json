@@ -1,0 +1,217 @@
+{
+ "key": "ccaf94b9d33a9b2b06f61c664fba119ab37ebfb0",
+ "module": "chatgpt/04_ecommerce_system/test_04_ecommerce_system__delivery__update_delivery_status.py",
+ "target": "04_ecommerce_system__delivery__update_delivery_status",
+ "target_file": "research_projects/04_ecommerce_system/delivery.py",
+ "function": "update_delivery_status",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_update_delivery_status_01_normal_example": "passed",
+  "test_update_delivery_status_02_empty_deliveries": "passed",
+  "test_update_delivery_status_03_none_input_deliveries": "passed",
+  "test_update_delivery_status_04_unmatched_key_deliveries": "passed",
+  "test_update_delivery_status_05_empty_string_delivery_id": "passed",
+  "test_update_delivery_status_06_missing_value_delivery_id": "passed",
+  "test_update_delivery_status_07_none_input_delivery_id": "passed",
+  "test_update_delivery_status_08_alternate_value_delivery_id": "passed",
+  "test_update_delivery_status_09_allowed_value_new_status": "passed",
+  "test_update_delivery_status_10_allowed_value_new_status": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 39,
+   "desc": "'' -> 'XXXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 41,
+   "desc": "'dispatched' -> 'XXdispatchedXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 41,
+   "desc": "'in_transit' -> 'XXin_transitXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 41,
+   "desc": "'out_for_delivery' -> 'XXout_for_deliveryXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 41,
+   "desc": "'delivered' -> 'XXdeliveredXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 41,
+   "desc": "'failed' -> 'XXfailedXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 41,
+   "desc": "'returned' -> 'XXreturnedXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "COI",
+   "line": 42,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_update_delivery_status_02_empty_deliveries",
+    "test_update_delivery_status_04_unmatched_key_deliveries",
+    "test_update_delivery_status_05_empty_string_delivery_id",
+    "test_update_delivery_status_06_missing_value_delivery_id",
+    "test_update_delivery_status_07_none_input_delivery_id",
+    "test_update_delivery_status_08_alternate_value_delivery_id"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 42,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_update_delivery_status_02_empty_deliveries",
+    "test_update_delivery_status_04_unmatched_key_deliveries",
+    "test_update_delivery_status_05_empty_string_delivery_id",
+    "test_update_delivery_status_06_missing_value_delivery_id",
+    "test_update_delivery_status_07_none_input_delivery_id",
+    "test_update_delivery_status_08_alternate_value_delivery_id"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "RVR",
+   "line": 43,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_update_delivery_status_02_empty_deliveries",
+    "test_update_delivery_status_04_unmatched_key_deliveries",
+    "test_update_delivery_status_05_empty_string_delivery_id",
+    "test_update_delivery_status_06_missing_value_delivery_id",
+    "test_update_delivery_status_07_none_input_delivery_id",
+    "test_update_delivery_status_08_alternate_value_delivery_id"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 43,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 43,
+   "desc": "'Delivery not found' -> 'XXDelivery not foundXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "COI",
+   "line": 44,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 44,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m014",
+   "op": "RVR",
+   "line": 45,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 45,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 45,
+   "desc": "'Invalid status' -> 'XXInvalid statusXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 46,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 47,
+   "desc": "'current_location' -> 'XXcurrent_locationXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m019",
+   "op": "RVR",
+   "line": 48,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_update_delivery_status_01_normal_example",
+    "test_update_delivery_status_09_allowed_value_new_status",
+    "test_update_delivery_status_10_allowed_value_new_status"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 48,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 21
+}

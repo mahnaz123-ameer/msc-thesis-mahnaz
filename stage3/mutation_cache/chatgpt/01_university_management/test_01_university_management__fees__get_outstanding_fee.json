@@ -1,0 +1,312 @@
+{
+ "key": "1759c01c96a8ab7a028b65ca23d70dba2ab0e905",
+ "module": "chatgpt/01_university_management/test_01_university_management__fees__get_outstanding_fee.py",
+ "target": "01_university_management__fees__get_outstanding_fee",
+ "target_file": "research_projects/01_university_management/fees.py",
+ "function": "get_outstanding_fee",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_get_outstanding_fee_01_normal_example": "passed",
+  "test_get_outstanding_fee_02_zero_total_fee": "passed",
+  "test_get_outstanding_fee_03_one_total_fee": "passed",
+  "test_get_outstanding_fee_04_total_fee": "passed",
+  "test_get_outstanding_fee_05_total_fee": "passed",
+  "test_get_outstanding_fee_06_negative_total_fee": "passed",
+  "test_get_outstanding_fee_07_lower_boundary_total_fee": "passed",
+  "test_get_outstanding_fee_08_upper_boundary_total_fee": "passed",
+  "test_get_outstanding_fee_09_zero_amount_paid": "passed",
+  "test_get_outstanding_fee_10_one_amount_paid": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 66,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_get_outstanding_fee_01_normal_example",
+    "test_get_outstanding_fee_02_zero_total_fee",
+    "test_get_outstanding_fee_03_one_total_fee",
+    "test_get_outstanding_fee_04_total_fee",
+    "test_get_outstanding_fee_05_total_fee",
+    "test_get_outstanding_fee_06_negative_total_fee",
+    "test_get_outstanding_fee_07_lower_boundary_total_fee",
+    "test_get_outstanding_fee_08_upper_boundary_total_fee",
+    "test_get_outstanding_fee_09_zero_amount_paid",
+    "test_get_outstanding_fee_10_one_amount_paid"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 66,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_get_outstanding_fee_06_negative_total_fee"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 66,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_get_outstanding_fee_02_zero_total_fee"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 66,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_get_outstanding_fee_01_normal_example",
+    "test_get_outstanding_fee_03_one_total_fee",
+    "test_get_outstanding_fee_04_total_fee",
+    "test_get_outstanding_fee_05_total_fee",
+    "test_get_outstanding_fee_06_negative_total_fee",
+    "test_get_outstanding_fee_07_lower_boundary_total_fee",
+    "test_get_outstanding_fee_08_upper_boundary_total_fee",
+    "test_get_outstanding_fee_09_zero_amount_paid",
+    "test_get_outstanding_fee_10_one_amount_paid"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 66,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_get_outstanding_fee_01_normal_example",
+    "test_get_outstanding_fee_02_zero_total_fee",
+    "test_get_outstanding_fee_03_one_total_fee",
+    "test_get_outstanding_fee_04_total_fee",
+    "test_get_outstanding_fee_05_total_fee",
+    "test_get_outstanding_fee_06_negative_total_fee",
+    "test_get_outstanding_fee_07_lower_boundary_total_fee",
+    "test_get_outstanding_fee_08_upper_boundary_total_fee",
+    "test_get_outstanding_fee_09_zero_amount_paid",
+    "test_get_outstanding_fee_10_one_amount_paid"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 66,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_get_outstanding_fee_02_zero_total_fee",
+    "test_get_outstanding_fee_06_negative_total_fee"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 66,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_get_outstanding_fee_01_normal_example",
+    "test_get_outstanding_fee_03_one_total_fee",
+    "test_get_outstanding_fee_04_total_fee",
+    "test_get_outstanding_fee_05_total_fee",
+    "test_get_outstanding_fee_07_lower_boundary_total_fee",
+    "test_get_outstanding_fee_08_upper_boundary_total_fee",
+    "test_get_outstanding_fee_09_zero_amount_paid",
+    "test_get_outstanding_fee_10_one_amount_paid"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 66,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_get_outstanding_fee_02_zero_total_fee"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 66,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_get_outstanding_fee_06_negative_total_fee"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 66,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_get_outstanding_fee_09_zero_amount_paid"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 66,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_get_outstanding_fee_01_normal_example",
+    "test_get_outstanding_fee_02_zero_total_fee",
+    "test_get_outstanding_fee_03_one_total_fee",
+    "test_get_outstanding_fee_04_total_fee",
+    "test_get_outstanding_fee_05_total_fee",
+    "test_get_outstanding_fee_07_lower_boundary_total_fee",
+    "test_get_outstanding_fee_08_upper_boundary_total_fee",
+    "test_get_outstanding_fee_10_one_amount_paid"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 66,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_get_outstanding_fee_01_normal_example",
+    "test_get_outstanding_fee_02_zero_total_fee",
+    "test_get_outstanding_fee_03_one_total_fee",
+    "test_get_outstanding_fee_04_total_fee",
+    "test_get_outstanding_fee_05_total_fee",
+    "test_get_outstanding_fee_07_lower_boundary_total_fee",
+    "test_get_outstanding_fee_08_upper_boundary_total_fee",
+    "test_get_outstanding_fee_09_zero_amount_paid",
+    "test_get_outstanding_fee_10_one_amount_paid"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 66,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_get_outstanding_fee_09_zero_amount_paid"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 66,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_get_outstanding_fee_01_normal_example",
+    "test_get_outstanding_fee_02_zero_total_fee",
+    "test_get_outstanding_fee_03_one_total_fee",
+    "test_get_outstanding_fee_04_total_fee",
+    "test_get_outstanding_fee_05_total_fee",
+    "test_get_outstanding_fee_07_lower_boundary_total_fee",
+    "test_get_outstanding_fee_08_upper_boundary_total_fee",
+    "test_get_outstanding_fee_10_one_amount_paid"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 66,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_get_outstanding_fee_09_zero_amount_paid"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 66,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "RVR",
+   "line": 68,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_outstanding_fee_01_normal_example",
+    "test_get_outstanding_fee_02_zero_total_fee",
+    "test_get_outstanding_fee_03_one_total_fee",
+    "test_get_outstanding_fee_04_total_fee",
+    "test_get_outstanding_fee_05_total_fee",
+    "test_get_outstanding_fee_07_lower_boundary_total_fee",
+    "test_get_outstanding_fee_08_upper_boundary_total_fee",
+    "test_get_outstanding_fee_09_zero_amount_paid",
+    "test_get_outstanding_fee_10_one_amount_paid"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 68,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_get_outstanding_fee_02_zero_total_fee",
+    "test_get_outstanding_fee_03_one_total_fee",
+    "test_get_outstanding_fee_04_total_fee"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 68,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_get_outstanding_fee_02_zero_total_fee",
+    "test_get_outstanding_fee_03_one_total_fee"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "AOR",
+   "line": 68,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_get_outstanding_fee_01_normal_example",
+    "test_get_outstanding_fee_02_zero_total_fee",
+    "test_get_outstanding_fee_03_one_total_fee",
+    "test_get_outstanding_fee_04_total_fee",
+    "test_get_outstanding_fee_05_total_fee",
+    "test_get_outstanding_fee_07_lower_boundary_total_fee",
+    "test_get_outstanding_fee_08_upper_boundary_total_fee",
+    "test_get_outstanding_fee_10_one_amount_paid"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 68,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 68,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 22
+}

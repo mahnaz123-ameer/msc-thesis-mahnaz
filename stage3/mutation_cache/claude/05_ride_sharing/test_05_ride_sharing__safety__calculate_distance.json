@@ -1,0 +1,296 @@
+{
+ "key": "f5f2b8b783c560f257fd4045e0da8eb5b7ab9859",
+ "module": "claude/05_ride_sharing/test_05_ride_sharing__safety__calculate_distance.py",
+ "target": "05_ride_sharing__safety__calculate_distance",
+ "target_file": "research_projects/05_ride_sharing/safety.py",
+ "function": "calculate_distance",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_three_four_five": "passed",
+  "test_same_point_zero": "passed",
+  "test_symmetric": "passed",
+  "test_negative_coordinates": "passed",
+  "test_rounded_to_four_decimals": "passed",
+  "test_small_distance": "passed",
+  "test_lists_accepted": "passed",
+  "test_none_point1_returns_none": "passed",
+  "test_none_point2_returns_none": "passed",
+  "test_empty_tuple_returns_none": "passed",
+  "test_wrong_length_raises": "passed",
+  "test_single_value_point_raises": "passed",
+  "test_non_numeric_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 43,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_three_four_five",
+    "test_same_point_zero",
+    "test_negative_coordinates",
+    "test_rounded_to_four_decimals",
+    "test_small_distance",
+    "test_lists_accepted",
+    "test_none_point1_returns_none",
+    "test_none_point2_returns_none",
+    "test_empty_tuple_returns_none",
+    "test_wrong_length_raises",
+    "test_single_value_point_raises",
+    "test_non_numeric_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 43,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_none_point1_returns_none",
+    "test_none_point2_returns_none",
+    "test_empty_tuple_returns_none"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "UOD",
+   "line": 43,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_three_four_five",
+    "test_same_point_zero",
+    "test_negative_coordinates",
+    "test_rounded_to_four_decimals",
+    "test_small_distance",
+    "test_lists_accepted",
+    "test_none_point1_returns_none",
+    "test_empty_tuple_returns_none",
+    "test_wrong_length_raises",
+    "test_single_value_point_raises",
+    "test_non_numeric_raises"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "UOD",
+   "line": 43,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_three_four_five",
+    "test_same_point_zero",
+    "test_negative_coordinates",
+    "test_rounded_to_four_decimals",
+    "test_small_distance",
+    "test_lists_accepted",
+    "test_none_point2_returns_none",
+    "test_empty_tuple_returns_none",
+    "test_wrong_length_raises",
+    "test_single_value_point_raises",
+    "test_non_numeric_raises"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 47,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_three_four_five",
+    "test_same_point_zero",
+    "test_negative_coordinates",
+    "test_rounded_to_four_decimals",
+    "test_small_distance",
+    "test_lists_accepted",
+    "test_non_numeric_raises"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "AOR",
+   "line": 47,
+   "desc": "Pow -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_three_four_five",
+    "test_negative_coordinates",
+    "test_rounded_to_four_decimals",
+    "test_small_distance"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "AOR",
+   "line": 47,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_three_four_five",
+    "test_symmetric",
+    "test_negative_coordinates",
+    "test_rounded_to_four_decimals",
+    "test_lists_accepted"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "AOR",
+   "line": 47,
+   "desc": "Pow -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_three_four_five",
+    "test_symmetric",
+    "test_negative_coordinates",
+    "test_rounded_to_four_decimals",
+    "test_small_distance"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "AOR",
+   "line": 47,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_same_point_zero",
+    "test_negative_coordinates",
+    "test_small_distance"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 47,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_three_four_five",
+    "test_symmetric",
+    "test_negative_coordinates",
+    "test_small_distance"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 47,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_three_four_five",
+    "test_symmetric",
+    "test_negative_coordinates",
+    "test_small_distance"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "AOR",
+   "line": 47,
+   "desc": "Pow -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_three_four_five",
+    "test_symmetric",
+    "test_negative_coordinates",
+    "test_rounded_to_four_decimals"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "AOR",
+   "line": 47,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_same_point_zero",
+    "test_negative_coordinates",
+    "test_small_distance"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 47,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_three_four_five",
+    "test_symmetric",
+    "test_negative_coordinates",
+    "test_lists_accepted"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 47,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_three_four_five",
+    "test_symmetric",
+    "test_negative_coordinates",
+    "test_lists_accepted"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 47,
+   "desc": "0.5 -> 1.5",
+   "status": "ok",
+   "killed_by": [
+    "test_three_four_five",
+    "test_negative_coordinates",
+    "test_rounded_to_four_decimals",
+    "test_small_distance",
+    "test_lists_accepted"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 47,
+   "desc": "0.5 -> -0.5",
+   "status": "ok",
+   "killed_by": [
+    "test_three_four_five",
+    "test_same_point_zero",
+    "test_negative_coordinates",
+    "test_rounded_to_four_decimals",
+    "test_small_distance",
+    "test_lists_accepted"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 47,
+   "desc": "4 -> 5",
+   "status": "ok",
+   "killed_by": [
+    "test_rounded_to_four_decimals"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 47,
+   "desc": "4 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_rounded_to_four_decimals",
+    "test_small_distance"
+   ]
+  }
+ ],
+ "mutants_generated": 19
+}

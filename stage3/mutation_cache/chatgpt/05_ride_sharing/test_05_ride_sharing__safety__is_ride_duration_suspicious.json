@@ -1,0 +1,346 @@
+{
+ "key": "83fb87fd497835db4f070f1bc179d059ebe95a1d",
+ "module": "chatgpt/05_ride_sharing/test_05_ride_sharing__safety__is_ride_duration_suspicious.py",
+ "target": "05_ride_sharing__safety__is_ride_duration_suspicious",
+ "target_file": "research_projects/05_ride_sharing/safety.py",
+ "function": "is_ride_duration_suspicious",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_is_ride_duration_suspicious_01_normal_example": "passed",
+  "test_is_ride_duration_suspicious_02_zero_duration_mins": "passed",
+  "test_is_ride_duration_suspicious_03_one_duration_mins": "passed",
+  "test_is_ride_duration_suspicious_04_duration_mins": "passed",
+  "test_is_ride_duration_suspicious_05_negative_duration_mins": "passed",
+  "test_is_ride_duration_suspicious_06_lower_boundary_duration_mins": "passed",
+  "test_is_ride_duration_suspicious_07_upper_boundary_duration_mins": "passed",
+  "test_is_ride_duration_suspicious_08_zero_distance_km": "passed",
+  "test_is_ride_duration_suspicious_09_one_distance_km": "passed",
+  "test_is_ride_duration_suspicious_10_distance_km": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 116,
+   "desc": "80 -> 81",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 116,
+   "desc": "80 -> 79",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 118,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_is_ride_duration_suspicious_02_zero_duration_mins",
+    "test_is_ride_duration_suspicious_03_one_duration_mins",
+    "test_is_ride_duration_suspicious_06_lower_boundary_duration_mins"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "LCR",
+   "line": 118,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_is_ride_duration_suspicious_02_zero_duration_mins"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 118,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_is_ride_duration_suspicious_02_zero_duration_mins"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 118,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_is_ride_duration_suspicious_02_zero_duration_mins",
+    "test_is_ride_duration_suspicious_03_one_duration_mins",
+    "test_is_ride_duration_suspicious_06_lower_boundary_duration_mins"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 118,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_is_ride_duration_suspicious_03_one_duration_mins",
+    "test_is_ride_duration_suspicious_06_lower_boundary_duration_mins"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 118,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 118,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_is_ride_duration_suspicious_02_zero_duration_mins",
+    "test_is_ride_duration_suspicious_03_one_duration_mins",
+    "test_is_ride_duration_suspicious_06_lower_boundary_duration_mins"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 118,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_is_ride_duration_suspicious_03_one_duration_mins"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 118,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_is_ride_duration_suspicious_02_zero_duration_mins"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 118,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 118,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_is_ride_duration_suspicious_03_one_duration_mins",
+    "test_is_ride_duration_suspicious_06_lower_boundary_duration_mins"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 118,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_is_ride_duration_suspicious_03_one_duration_mins",
+    "test_is_ride_duration_suspicious_06_lower_boundary_duration_mins"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 118,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 118,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_is_ride_duration_suspicious_03_one_duration_mins",
+    "test_is_ride_duration_suspicious_06_lower_boundary_duration_mins"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 118,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 118,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m018",
+   "op": "RVR",
+   "line": 119,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_is_ride_duration_suspicious_02_zero_duration_mins",
+    "test_is_ride_duration_suspicious_05_negative_duration_mins",
+    "test_is_ride_duration_suspicious_08_zero_distance_km"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 119,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_is_ride_duration_suspicious_02_zero_duration_mins",
+    "test_is_ride_duration_suspicious_05_negative_duration_mins",
+    "test_is_ride_duration_suspicious_08_zero_distance_km"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "AOR",
+   "line": 120,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_is_ride_duration_suspicious_03_one_duration_mins",
+    "test_is_ride_duration_suspicious_06_lower_boundary_duration_mins"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "AOR",
+   "line": 120,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_is_ride_duration_suspicious_01_normal_example",
+    "test_is_ride_duration_suspicious_04_duration_mins",
+    "test_is_ride_duration_suspicious_07_upper_boundary_duration_mins",
+    "test_is_ride_duration_suspicious_09_one_distance_km",
+    "test_is_ride_duration_suspicious_10_distance_km"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 120,
+   "desc": "60 -> 61",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 120,
+   "desc": "60 -> 59",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m024",
+   "op": "RVR",
+   "line": 121,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_is_ride_duration_suspicious_01_normal_example",
+    "test_is_ride_duration_suspicious_03_one_duration_mins",
+    "test_is_ride_duration_suspicious_04_duration_mins",
+    "test_is_ride_duration_suspicious_06_lower_boundary_duration_mins",
+    "test_is_ride_duration_suspicious_07_upper_boundary_duration_mins",
+    "test_is_ride_duration_suspicious_09_one_distance_km",
+    "test_is_ride_duration_suspicious_10_distance_km"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "ROR",
+   "line": 121,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_is_ride_duration_suspicious_01_normal_example",
+    "test_is_ride_duration_suspicious_03_one_duration_mins",
+    "test_is_ride_duration_suspicious_04_duration_mins",
+    "test_is_ride_duration_suspicious_06_lower_boundary_duration_mins",
+    "test_is_ride_duration_suspicious_07_upper_boundary_duration_mins",
+    "test_is_ride_duration_suspicious_09_one_distance_km",
+    "test_is_ride_duration_suspicious_10_distance_km"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "ROR",
+   "line": 121,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_is_ride_duration_suspicious_01_normal_example",
+    "test_is_ride_duration_suspicious_03_one_duration_mins",
+    "test_is_ride_duration_suspicious_04_duration_mins",
+    "test_is_ride_duration_suspicious_06_lower_boundary_duration_mins",
+    "test_is_ride_duration_suspicious_07_upper_boundary_duration_mins",
+    "test_is_ride_duration_suspicious_09_one_distance_km",
+    "test_is_ride_duration_suspicious_10_distance_km"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "ROR",
+   "line": 121,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m028",
+   "op": "ROR",
+   "line": 121,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_is_ride_duration_suspicious_03_one_duration_mins",
+    "test_is_ride_duration_suspicious_06_lower_boundary_duration_mins"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "ROR",
+   "line": 121,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_is_ride_duration_suspicious_01_normal_example",
+    "test_is_ride_duration_suspicious_04_duration_mins",
+    "test_is_ride_duration_suspicious_07_upper_boundary_duration_mins",
+    "test_is_ride_duration_suspicious_09_one_distance_km",
+    "test_is_ride_duration_suspicious_10_distance_km"
+   ]
+  }
+ ],
+ "mutants_generated": 30
+}

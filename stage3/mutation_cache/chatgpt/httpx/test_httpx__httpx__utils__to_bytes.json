@@ -1,0 +1,53 @@
+{
+ "key": "6b1af24baaf44dedbada9cbcdf9a04b9011ab60c",
+ "module": "chatgpt/httpx/test_httpx__httpx__utils__to_bytes.py",
+ "target": "httpx__httpx._utils__to_bytes",
+ "target_file": "research_projects/httpx/httpx/_utils.py",
+ "function": "to_bytes",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_to_bytes_case_1": "passed",
+  "test_to_bytes_case_2": "passed",
+  "test_to_bytes_case_3": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 79,
+   "desc": "'utf-8' -> 'XXutf-8XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_to_bytes_case_1",
+    "test_to_bytes_case_2",
+    "test_to_bytes_case_3"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "RVR",
+   "line": 80,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_to_bytes_case_1",
+    "test_to_bytes_case_2",
+    "test_to_bytes_case_3"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 80,
+   "desc": "negate IfExp condition",
+   "status": "ok",
+   "killed_by": [
+    "test_to_bytes_case_1",
+    "test_to_bytes_case_2",
+    "test_to_bytes_case_3"
+   ]
+  }
+ ],
+ "mutants_generated": 3
+}

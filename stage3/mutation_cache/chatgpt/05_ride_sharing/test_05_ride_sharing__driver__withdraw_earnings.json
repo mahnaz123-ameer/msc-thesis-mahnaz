@@ -1,0 +1,296 @@
+{
+ "key": "bab4273fa7899b40eee6f446ddc5bde07d9c95e8",
+ "module": "chatgpt/05_ride_sharing/test_05_ride_sharing__driver__withdraw_earnings.py",
+ "target": "05_ride_sharing__driver__withdraw_earnings",
+ "target_file": "research_projects/05_ride_sharing/driver.py",
+ "function": "withdraw_earnings",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_withdraw_earnings_01_normal_example": "passed",
+  "test_withdraw_earnings_02_empty_drivers": "passed",
+  "test_withdraw_earnings_03_none_input_drivers": "passed",
+  "test_withdraw_earnings_04_unmatched_key_drivers": "passed",
+  "test_withdraw_earnings_05_empty_string_driver_id": "passed",
+  "test_withdraw_earnings_06_missing_value_driver_id": "passed",
+  "test_withdraw_earnings_07_none_input_driver_id": "passed",
+  "test_withdraw_earnings_08_alternate_value_driver_id": "passed",
+  "test_withdraw_earnings_09_zero_amount": "passed",
+  "test_withdraw_earnings_10_one_amount": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 65,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_withdraw_earnings_02_empty_drivers",
+    "test_withdraw_earnings_04_unmatched_key_drivers",
+    "test_withdraw_earnings_05_empty_string_driver_id",
+    "test_withdraw_earnings_06_missing_value_driver_id",
+    "test_withdraw_earnings_07_none_input_driver_id",
+    "test_withdraw_earnings_08_alternate_value_driver_id"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 65,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_withdraw_earnings_02_empty_drivers",
+    "test_withdraw_earnings_04_unmatched_key_drivers",
+    "test_withdraw_earnings_05_empty_string_driver_id",
+    "test_withdraw_earnings_06_missing_value_driver_id",
+    "test_withdraw_earnings_07_none_input_driver_id",
+    "test_withdraw_earnings_08_alternate_value_driver_id"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 66,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_withdraw_earnings_02_empty_drivers",
+    "test_withdraw_earnings_04_unmatched_key_drivers",
+    "test_withdraw_earnings_05_empty_string_driver_id",
+    "test_withdraw_earnings_06_missing_value_driver_id",
+    "test_withdraw_earnings_07_none_input_driver_id",
+    "test_withdraw_earnings_08_alternate_value_driver_id"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 66,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 66,
+   "desc": "'Driver not found' -> 'XXDriver not foundXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 67,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 67,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 67,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 67,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 67,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 67,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 67,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 67,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "RVR",
+   "line": 68,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_withdraw_earnings_09_zero_amount"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 68,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 68,
+   "desc": "'Invalid amount' -> 'XXInvalid amountXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "COI",
+   "line": 69,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 69,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 69,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 69,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 69,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 69,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 69,
+   "desc": "'balance' -> 'XXbalanceXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_withdraw_earnings_01_normal_example",
+    "test_withdraw_earnings_10_one_amount"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "RVR",
+   "line": 70,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 70,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 70,
+   "desc": "'Insufficient balance' -> 'XXInsufficient balanceXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m026",
+   "op": "ASR",
+   "line": 71,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 71,
+   "desc": "'balance' -> 'XXbalanceXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_withdraw_earnings_01_normal_example",
+    "test_withdraw_earnings_10_one_amount"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "RVR",
+   "line": 72,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_withdraw_earnings_01_normal_example",
+    "test_withdraw_earnings_10_one_amount"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "CRP",
+   "line": 72,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 30
+}

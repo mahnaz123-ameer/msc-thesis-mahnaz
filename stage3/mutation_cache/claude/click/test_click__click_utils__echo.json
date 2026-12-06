@@ -1,0 +1,327 @@
+{
+ "key": "abef8cbb3c88d2a7f0867561a8b9217cd5d129d8",
+ "module": "claude/click/test_click__click_utils__echo.py",
+ "target": "click__click.utils__echo",
+ "target_file": "research_projects/click/src/click/utils.py",
+ "function": "echo",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_echo_string_to_stringio": "passed",
+  "test_echo_no_newline": "passed",
+  "test_echo_none_message_prints_newline": "passed",
+  "test_echo_none_no_newline_writes_nothing": "passed",
+  "test_echo_empty_string_no_newline": "passed",
+  "test_echo_non_string_converted": "passed",
+  "test_echo_bytes_to_binary_stream": "passed",
+  "test_echo_bytearray_to_binary_stream": "passed",
+  "test_echo_bytes_to_text_wrapper_writes_to_buffer": "passed",
+  "test_echo_strips_ansi_for_non_tty": "passed",
+  "test_echo_color_true_keeps_ansi": "passed",
+  "test_echo_color_false_strips_ansi": "passed",
+  "test_echo_to_stdout": "passed",
+  "test_echo_err_to_stderr": "passed",
+  "test_echo_unicode": "passed",
+  "test_echo_flushes_file": "passed",
+  "test_echo_empty_flushes_without_write": "passed",
+  "test_echo_no_stdout_returns_silently": "passed",
+  "test_echo_invalid_file_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 239,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_echo_string_to_stringio",
+    "test_echo_none_message_prints_newline",
+    "test_echo_non_string_converted",
+    "test_echo_bytes_to_binary_stream",
+    "test_echo_bytes_to_text_wrapper_writes_to_buffer",
+    "test_echo_strips_ansi_for_non_tty",
+    "test_echo_color_true_keeps_ansi",
+    "test_echo_color_false_strips_ansi",
+    "test_echo_to_stdout",
+    "test_echo_err_to_stderr",
+    "test_echo_unicode"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 240,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_echo_to_stdout"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 283,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_echo_string_to_stringio",
+    "test_echo_no_newline",
+    "test_echo_none_message_prints_newline",
+    "test_echo_non_string_converted",
+    "test_echo_bytes_to_binary_stream",
+    "test_echo_bytearray_to_binary_stream",
+    "test_echo_bytes_to_text_wrapper_writes_to_buffer",
+    "test_echo_strips_ansi_for_non_tty",
+    "test_echo_color_true_keeps_ansi",
+    "test_echo_color_false_strips_ansi",
+    "test_echo_to_stdout",
+    "test_echo_err_to_stderr",
+    "test_echo_unicode",
+    "test_echo_flushes_file",
+    "test_echo_empty_flushes_without_write",
+    "test_echo_no_stdout_returns_silently",
+    "test_echo_invalid_file_raises"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 283,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": [
+    "test_echo_string_to_stringio",
+    "test_echo_no_newline",
+    "test_echo_none_message_prints_newline",
+    "test_echo_non_string_converted",
+    "test_echo_bytes_to_binary_stream",
+    "test_echo_bytearray_to_binary_stream",
+    "test_echo_bytes_to_text_wrapper_writes_to_buffer",
+    "test_echo_strips_ansi_for_non_tty",
+    "test_echo_color_true_keeps_ansi",
+    "test_echo_color_false_strips_ansi",
+    "test_echo_to_stdout",
+    "test_echo_err_to_stderr",
+    "test_echo_unicode",
+    "test_echo_flushes_file",
+    "test_echo_empty_flushes_without_write",
+    "test_echo_no_stdout_returns_silently",
+    "test_echo_invalid_file_raises"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "COI",
+   "line": 284,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_echo_to_stdout",
+    "test_echo_err_to_stderr"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 291,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_echo_to_stdout",
+    "test_echo_err_to_stderr",
+    "test_echo_no_stdout_returns_silently"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 291,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": [
+    "test_echo_to_stdout",
+    "test_echo_err_to_stderr",
+    "test_echo_no_stdout_returns_silently"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 298,
+   "desc": "'' -> 'XXXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_echo_none_message_prints_newline",
+    "test_echo_none_no_newline_writes_nothing"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "COI",
+   "line": 302,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_echo_string_to_stringio",
+    "test_echo_no_newline",
+    "test_echo_none_message_prints_newline",
+    "test_echo_none_no_newline_writes_nothing",
+    "test_echo_empty_string_no_newline",
+    "test_echo_non_string_converted",
+    "test_echo_bytes_to_binary_stream",
+    "test_echo_bytearray_to_binary_stream",
+    "test_echo_bytes_to_text_wrapper_writes_to_buffer",
+    "test_echo_strips_ansi_for_non_tty",
+    "test_echo_color_true_keeps_ansi",
+    "test_echo_color_false_strips_ansi",
+    "test_echo_to_stdout",
+    "test_echo_err_to_stderr",
+    "test_echo_unicode",
+    "test_echo_empty_flushes_without_write"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "COI",
+   "line": 303,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_echo_string_to_stringio",
+    "test_echo_none_message_prints_newline",
+    "test_echo_non_string_converted",
+    "test_echo_bytes_to_binary_stream",
+    "test_echo_bytes_to_text_wrapper_writes_to_buffer",
+    "test_echo_strips_ansi_for_non_tty",
+    "test_echo_color_true_keeps_ansi",
+    "test_echo_color_false_strips_ansi",
+    "test_echo_to_stdout",
+    "test_echo_err_to_stderr",
+    "test_echo_unicode",
+    "test_echo_flushes_file",
+    "test_echo_invalid_file_raises"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ASR",
+   "line": 304,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_echo_string_to_stringio",
+    "test_echo_none_message_prints_newline",
+    "test_echo_non_string_converted",
+    "test_echo_strips_ansi_for_non_tty",
+    "test_echo_color_true_keeps_ansi",
+    "test_echo_color_false_strips_ansi",
+    "test_echo_to_stdout",
+    "test_echo_err_to_stderr",
+    "test_echo_unicode",
+    "test_echo_flushes_file",
+    "test_echo_invalid_file_raises"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 304,
+   "desc": "'\\n' -> 'XX\\nXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_echo_string_to_stringio",
+    "test_echo_none_message_prints_newline",
+    "test_echo_non_string_converted",
+    "test_echo_strips_ansi_for_non_tty",
+    "test_echo_color_true_keeps_ansi",
+    "test_echo_color_false_strips_ansi",
+    "test_echo_to_stdout",
+    "test_echo_err_to_stderr",
+    "test_echo_unicode"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ASR",
+   "line": 306,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_echo_bytes_to_binary_stream",
+    "test_echo_bytes_to_text_wrapper_writes_to_buffer"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "UOD",
+   "line": 308,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_echo_string_to_stringio",
+    "test_echo_no_newline",
+    "test_echo_none_message_prints_newline",
+    "test_echo_non_string_converted",
+    "test_echo_bytes_to_binary_stream",
+    "test_echo_bytearray_to_binary_stream",
+    "test_echo_bytes_to_text_wrapper_writes_to_buffer",
+    "test_echo_strips_ansi_for_non_tty",
+    "test_echo_color_true_keeps_ansi",
+    "test_echo_color_false_strips_ansi",
+    "test_echo_to_stdout",
+    "test_echo_err_to_stderr",
+    "test_echo_unicode"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "COI",
+   "line": 316,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_echo_bytes_to_binary_stream",
+    "test_echo_bytearray_to_binary_stream",
+    "test_echo_bytes_to_text_wrapper_writes_to_buffer",
+    "test_echo_strips_ansi_for_non_tty",
+    "test_echo_color_false_strips_ansi",
+    "test_echo_to_stdout",
+    "test_echo_err_to_stderr"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "COI",
+   "line": 318,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_echo_bytes_to_text_wrapper_writes_to_buffer"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "ROR",
+   "line": 318,
+   "desc": "IsNot -> Is",
+   "status": "ok",
+   "killed_by": [
+    "test_echo_bytes_to_text_wrapper_writes_to_buffer"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "COI",
+   "line": 326,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_echo_strips_ansi_for_non_tty",
+    "test_echo_color_true_keeps_ansi",
+    "test_echo_color_false_strips_ansi"
+   ]
+  }
+ ],
+ "mutants_generated": 18
+}

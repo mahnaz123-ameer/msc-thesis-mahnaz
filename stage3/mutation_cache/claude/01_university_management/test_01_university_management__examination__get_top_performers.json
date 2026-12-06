@@ -1,0 +1,142 @@
+{
+ "key": "099b717cfa1b193755fd51a9d7e4e7b268af008c",
+ "module": "claude/01_university_management/test_01_university_management__examination__get_top_performers.py",
+ "target": "01_university_management__examination__get_top_performers",
+ "target_file": "research_projects/01_university_management/examination.py",
+ "function": "get_top_performers",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_default_top_five": "passed",
+  "test_custom_top_n": "passed",
+  "test_top_one": "passed",
+  "test_fewer_results_than_top_n": "passed",
+  "test_top_n_zero_returns_empty": "passed",
+  "test_results_sorted_descending": "passed",
+  "test_ties_keep_original_order": "passed",
+  "test_negative_top_n_slices_from_end": "passed",
+  "test_no_results_returns_empty_list": "passed",
+  "test_unknown_exam_returns_empty_list": "passed",
+  "test_does_not_modify_results": "passed",
+  "test_invalid_top_n_type_raises": "passed",
+  "test_none_exams_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 142,
+   "desc": "5 -> 6",
+   "status": "ok",
+   "killed_by": [
+    "test_default_top_five"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 142,
+   "desc": "5 -> 4",
+   "status": "ok",
+   "killed_by": [
+    "test_default_top_five"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "UOD",
+   "line": 145,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_default_top_five",
+    "test_custom_top_n",
+    "test_top_one",
+    "test_fewer_results_than_top_n",
+    "test_results_sorted_descending",
+    "test_ties_keep_original_order",
+    "test_negative_top_n_slices_from_end",
+    "test_invalid_top_n_type_raises"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "RVR",
+   "line": 146,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_no_results_returns_empty_list",
+    "test_unknown_exam_returns_empty_list"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 147,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_default_top_five",
+    "test_custom_top_n",
+    "test_top_one",
+    "test_fewer_results_than_top_n",
+    "test_top_n_zero_returns_empty",
+    "test_results_sorted_descending",
+    "test_ties_keep_original_order",
+    "test_negative_top_n_slices_from_end",
+    "test_does_not_modify_results",
+    "test_invalid_top_n_type_raises"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 147,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_default_top_five",
+    "test_custom_top_n",
+    "test_top_one",
+    "test_results_sorted_descending",
+    "test_ties_keep_original_order"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 147,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_default_top_five",
+    "test_custom_top_n",
+    "test_top_one",
+    "test_fewer_results_than_top_n",
+    "test_results_sorted_descending",
+    "test_ties_keep_original_order",
+    "test_negative_top_n_slices_from_end"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 148,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_default_top_five",
+    "test_custom_top_n",
+    "test_top_one",
+    "test_fewer_results_than_top_n",
+    "test_top_n_zero_returns_empty",
+    "test_results_sorted_descending",
+    "test_ties_keep_original_order",
+    "test_negative_top_n_slices_from_end",
+    "test_invalid_top_n_type_raises"
+   ]
+  }
+ ],
+ "mutants_generated": 8
+}

@@ -1,0 +1,51 @@
+{
+ "key": "db3d267de043d220265264fb9b61ca44336532a8",
+ "module": "gemini/fastapi/test_fastapi__fastapi__body_limit__get_body_size_limit.py",
+ "target": "fastapi__fastapi._body_limit__get_body_size_limit",
+ "target_file": "research_projects/fastapi/fastapi/_body_limit.py",
+ "function": "get_body_size_limit",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_get_body_size_limit_returns_first_non_none": "passed",
+  "test_get_body_size_limit_zero_is_not_skipped": "passed",
+  "test_get_body_size_limit_all_none": "passed",
+  "test_get_body_size_limit_no_args": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 34,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_get_body_size_limit_returns_first_non_none",
+    "test_get_body_size_limit_zero_is_not_skipped"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 34,
+   "desc": "IsNot -> Is",
+   "status": "ok",
+   "killed_by": [
+    "test_get_body_size_limit_returns_first_non_none",
+    "test_get_body_size_limit_zero_is_not_skipped"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 35,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_body_size_limit_returns_first_non_none",
+    "test_get_body_size_limit_zero_is_not_skipped"
+   ]
+  }
+ ],
+ "mutants_generated": 3
+}

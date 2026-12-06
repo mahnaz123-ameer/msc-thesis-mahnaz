@@ -1,0 +1,218 @@
+{
+ "key": "d7c5e2cd06659d1da40be2f0ae3971403a774b22",
+ "module": "gemini/04_ecommerce_system/test_04_ecommerce_system__delivery__calculate_cod_charge.py",
+ "target": "04_ecommerce_system__delivery__calculate_cod_charge",
+ "target_file": "research_projects/04_ecommerce_system/delivery.py",
+ "function": "calculate_cod_charge",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_calculate_cod_charge_normal": "passed",
+  "test_calculate_cod_charge_custom_percent": "passed",
+  "test_calculate_cod_charge_rounding": "passed",
+  "test_calculate_cod_charge_zero_order_total": "passed",
+  "test_calculate_cod_charge_negative_order_total": "passed",
+  "test_calculate_cod_charge_zero_percent": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 63,
+   "desc": "1.5 -> 2.5",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_cod_charge_normal"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 63,
+   "desc": "1.5 -> 0.5",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_cod_charge_normal"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 65,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_cod_charge_normal",
+    "test_calculate_cod_charge_custom_percent",
+    "test_calculate_cod_charge_rounding",
+    "test_calculate_cod_charge_zero_order_total",
+    "test_calculate_cod_charge_negative_order_total",
+    "test_calculate_cod_charge_zero_percent"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 65,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_cod_charge_zero_order_total"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 65,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_cod_charge_normal",
+    "test_calculate_cod_charge_custom_percent",
+    "test_calculate_cod_charge_rounding",
+    "test_calculate_cod_charge_zero_order_total",
+    "test_calculate_cod_charge_negative_order_total",
+    "test_calculate_cod_charge_zero_percent"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 65,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_cod_charge_normal",
+    "test_calculate_cod_charge_custom_percent",
+    "test_calculate_cod_charge_rounding",
+    "test_calculate_cod_charge_negative_order_total",
+    "test_calculate_cod_charge_zero_percent"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 65,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_cod_charge_negative_order_total"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 65,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_cod_charge_normal",
+    "test_calculate_cod_charge_custom_percent",
+    "test_calculate_cod_charge_rounding",
+    "test_calculate_cod_charge_zero_order_total",
+    "test_calculate_cod_charge_zero_percent"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 65,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 65,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_cod_charge_zero_order_total"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "RVR",
+   "line": 67,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_cod_charge_normal",
+    "test_calculate_cod_charge_custom_percent",
+    "test_calculate_cod_charge_rounding",
+    "test_calculate_cod_charge_zero_percent"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "AOR",
+   "line": 67,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_cod_charge_normal",
+    "test_calculate_cod_charge_custom_percent",
+    "test_calculate_cod_charge_rounding",
+    "test_calculate_cod_charge_zero_percent"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "AOR",
+   "line": 67,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_cod_charge_normal",
+    "test_calculate_cod_charge_custom_percent",
+    "test_calculate_cod_charge_rounding"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 67,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_cod_charge_normal",
+    "test_calculate_cod_charge_custom_percent",
+    "test_calculate_cod_charge_rounding"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 67,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_cod_charge_normal",
+    "test_calculate_cod_charge_custom_percent",
+    "test_calculate_cod_charge_rounding"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 67,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_cod_charge_rounding"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 67,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_cod_charge_rounding"
+   ]
+  }
+ ],
+ "mutants_generated": 17
+}

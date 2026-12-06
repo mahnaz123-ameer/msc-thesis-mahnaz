@@ -1,0 +1,156 @@
+{
+ "key": "78d2b22052b81e94c11f8021c7a1889f561ff67b",
+ "module": "gemini/rich/test_rich__rich_filesize__decimal.py",
+ "target": "rich__rich.filesize__decimal",
+ "target_file": "research_projects/rich/rich/filesize.py",
+ "function": "decimal",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_decimal_bytes": "failed",
+  "test_decimal_kilobytes": "failed",
+  "test_decimal_larger_units": "passed",
+  "test_decimal_precision": "failed",
+  "test_decimal_separator": "failed",
+  "test_decimal_negative_sizes": "failed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 55,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_decimal_larger_units"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 55,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_decimal_larger_units"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 56,
+   "desc": "' ' -> 'XX XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_decimal_larger_units"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "RVR",
+   "line": 82,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_decimal_larger_units"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 84,
+   "desc": "'kB' -> 'XXkBXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 84,
+   "desc": "'MB' -> 'XXMBXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_decimal_larger_units"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 84,
+   "desc": "'GB' -> 'XXGBXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_decimal_larger_units"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 84,
+   "desc": "'TB' -> 'XXTBXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_decimal_larger_units"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 84,
+   "desc": "'PB' -> 'XXPBXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_decimal_larger_units"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 84,
+   "desc": "'EB' -> 'XXEBXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_decimal_larger_units"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 84,
+   "desc": "'ZB' -> 'XXZBXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_decimal_larger_units"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 84,
+   "desc": "'YB' -> 'XXYBXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_decimal_larger_units"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 85,
+   "desc": "1000 -> 1001",
+   "status": "ok",
+   "killed_by": [
+    "test_decimal_larger_units"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 85,
+   "desc": "1000 -> 999",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 14
+}

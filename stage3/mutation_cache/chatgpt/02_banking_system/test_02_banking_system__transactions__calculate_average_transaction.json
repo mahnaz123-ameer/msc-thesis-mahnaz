@@ -1,0 +1,135 @@
+{
+ "key": "02047e1b94edbdbe5fc8d1c48f532230ab2d7528",
+ "module": "chatgpt/02_banking_system/test_02_banking_system__transactions__calculate_average_transaction.py",
+ "target": "02_banking_system__transactions__calculate_average_transaction",
+ "target_file": "research_projects/02_banking_system/transactions.py",
+ "function": "calculate_average_transaction",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_calculate_average_transaction_01_normal_example": "passed",
+  "test_calculate_average_transaction_02_empty_history": "passed",
+  "test_calculate_average_transaction_03_none_input_history": "passed",
+  "test_calculate_average_transaction_04_unmatched_key_history": "passed",
+  "test_calculate_average_transaction_05_empty_string_account_id": "passed",
+  "test_calculate_average_transaction_06_missing_value_account_id": "passed",
+  "test_calculate_average_transaction_07_none_input_account_id": "passed",
+  "test_calculate_average_transaction_08_alternate_value_account_id": "passed",
+  "test_calculate_average_transaction_09_combined_boundary_inputs": "passed",
+  "test_calculate_average_transaction_10_combined_boundary_inputs": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "UOD",
+   "line": 66,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_average_transaction_01_normal_example",
+    "test_calculate_average_transaction_02_empty_history",
+    "test_calculate_average_transaction_04_unmatched_key_history",
+    "test_calculate_average_transaction_05_empty_string_account_id",
+    "test_calculate_average_transaction_06_missing_value_account_id",
+    "test_calculate_average_transaction_07_none_input_account_id",
+    "test_calculate_average_transaction_08_alternate_value_account_id",
+    "test_calculate_average_transaction_09_combined_boundary_inputs"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "RVR",
+   "line": 67,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_average_transaction_02_empty_history",
+    "test_calculate_average_transaction_04_unmatched_key_history",
+    "test_calculate_average_transaction_05_empty_string_account_id",
+    "test_calculate_average_transaction_06_missing_value_account_id",
+    "test_calculate_average_transaction_07_none_input_account_id",
+    "test_calculate_average_transaction_08_alternate_value_account_id",
+    "test_calculate_average_transaction_09_combined_boundary_inputs"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 67,
+   "desc": "0.0 -> 1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_average_transaction_02_empty_history",
+    "test_calculate_average_transaction_04_unmatched_key_history",
+    "test_calculate_average_transaction_05_empty_string_account_id",
+    "test_calculate_average_transaction_06_missing_value_account_id",
+    "test_calculate_average_transaction_07_none_input_account_id",
+    "test_calculate_average_transaction_08_alternate_value_account_id",
+    "test_calculate_average_transaction_09_combined_boundary_inputs"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 67,
+   "desc": "0.0 -> -1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_average_transaction_02_empty_history",
+    "test_calculate_average_transaction_04_unmatched_key_history",
+    "test_calculate_average_transaction_05_empty_string_account_id",
+    "test_calculate_average_transaction_06_missing_value_account_id",
+    "test_calculate_average_transaction_07_none_input_account_id",
+    "test_calculate_average_transaction_08_alternate_value_account_id",
+    "test_calculate_average_transaction_09_combined_boundary_inputs"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 68,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_average_transaction_01_normal_example"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "AOR",
+   "line": 68,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_average_transaction_01_normal_example"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 68,
+   "desc": "'amount' -> 'XXamountXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_average_transaction_01_normal_example"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 68,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 68,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 9
+}

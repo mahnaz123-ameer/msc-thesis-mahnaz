@@ -1,0 +1,294 @@
+{
+ "key": "a886f843f09d8238ba8534b7c13d4dbb7811de24",
+ "module": "claude/03_hospital_management/test_03_hospital_management__medicine__dispense_medicine.py",
+ "target": "03_hospital_management__medicine__dispense_medicine",
+ "target_file": "research_projects/03_hospital_management/medicine.py",
+ "function": "dispense_medicine",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_dispense_success": "passed",
+  "test_dispense_exact_stock": "passed",
+  "test_dispense_multiple_times": "passed",
+  "test_dispense_zero_quantity": "passed",
+  "test_dispense_insufficient_stock": "passed",
+  "test_dispense_from_empty_stock": "passed",
+  "test_dispense_medicine_not_found": "passed",
+  "test_dispense_empty_inventory": "passed",
+  "test_dispense_negative_quantity_increases_stock": "passed",
+  "test_dispense_string_quantity_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 34,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_dispense_success",
+    "test_dispense_exact_stock",
+    "test_dispense_multiple_times",
+    "test_dispense_zero_quantity",
+    "test_dispense_insufficient_stock",
+    "test_dispense_from_empty_stock",
+    "test_dispense_medicine_not_found",
+    "test_dispense_empty_inventory",
+    "test_dispense_negative_quantity_increases_stock",
+    "test_dispense_string_quantity_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 34,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_dispense_success",
+    "test_dispense_exact_stock",
+    "test_dispense_multiple_times",
+    "test_dispense_zero_quantity",
+    "test_dispense_insufficient_stock",
+    "test_dispense_from_empty_stock",
+    "test_dispense_medicine_not_found",
+    "test_dispense_empty_inventory",
+    "test_dispense_negative_quantity_increases_stock",
+    "test_dispense_string_quantity_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 35,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_dispense_medicine_not_found",
+    "test_dispense_empty_inventory"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 35,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_dispense_medicine_not_found",
+    "test_dispense_empty_inventory"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 35,
+   "desc": "'Medicine not found' -> 'XXMedicine not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_dispense_medicine_not_found",
+    "test_dispense_empty_inventory"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 36,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_dispense_success",
+    "test_dispense_exact_stock",
+    "test_dispense_multiple_times",
+    "test_dispense_zero_quantity",
+    "test_dispense_insufficient_stock",
+    "test_dispense_from_empty_stock",
+    "test_dispense_negative_quantity_increases_stock"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 36,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_dispense_exact_stock"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 36,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_dispense_success",
+    "test_dispense_multiple_times",
+    "test_dispense_zero_quantity",
+    "test_dispense_insufficient_stock",
+    "test_dispense_from_empty_stock",
+    "test_dispense_negative_quantity_increases_stock"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 36,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_dispense_success",
+    "test_dispense_exact_stock",
+    "test_dispense_multiple_times",
+    "test_dispense_zero_quantity",
+    "test_dispense_insufficient_stock",
+    "test_dispense_from_empty_stock",
+    "test_dispense_negative_quantity_increases_stock"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 36,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_dispense_exact_stock",
+    "test_dispense_insufficient_stock",
+    "test_dispense_from_empty_stock"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 36,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_dispense_success",
+    "test_dispense_multiple_times",
+    "test_dispense_zero_quantity",
+    "test_dispense_negative_quantity_increases_stock",
+    "test_dispense_string_quantity_raises"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 36,
+   "desc": "'stock' -> 'XXstockXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_dispense_success",
+    "test_dispense_exact_stock",
+    "test_dispense_multiple_times",
+    "test_dispense_zero_quantity",
+    "test_dispense_insufficient_stock",
+    "test_dispense_from_empty_stock",
+    "test_dispense_negative_quantity_increases_stock",
+    "test_dispense_string_quantity_raises"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "RVR",
+   "line": 37,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_dispense_insufficient_stock",
+    "test_dispense_from_empty_stock"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 37,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_dispense_insufficient_stock",
+    "test_dispense_from_empty_stock"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 37,
+   "desc": "'Insufficient stock' -> 'XXInsufficient stockXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_dispense_insufficient_stock",
+    "test_dispense_from_empty_stock"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ASR",
+   "line": 38,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_dispense_success",
+    "test_dispense_exact_stock",
+    "test_dispense_multiple_times",
+    "test_dispense_negative_quantity_increases_stock"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 38,
+   "desc": "'stock' -> 'XXstockXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_dispense_success",
+    "test_dispense_exact_stock",
+    "test_dispense_multiple_times",
+    "test_dispense_zero_quantity",
+    "test_dispense_negative_quantity_increases_stock"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "RVR",
+   "line": 39,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_dispense_success",
+    "test_dispense_exact_stock",
+    "test_dispense_zero_quantity",
+    "test_dispense_negative_quantity_increases_stock"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 39,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_dispense_success",
+    "test_dispense_exact_stock",
+    "test_dispense_zero_quantity",
+    "test_dispense_negative_quantity_increases_stock"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 39,
+   "desc": "'Medicine dispensed' -> 'XXMedicine dispensedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_dispense_success",
+    "test_dispense_exact_stock",
+    "test_dispense_zero_quantity",
+    "test_dispense_negative_quantity_increases_stock"
+   ]
+  }
+ ],
+ "mutants_generated": 20
+}

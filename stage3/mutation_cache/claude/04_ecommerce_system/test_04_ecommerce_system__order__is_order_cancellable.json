@@ -1,0 +1,164 @@
+{
+ "key": "24dda5bf144707da28c8d00e83ef459d1f9a69ea",
+ "module": "claude/04_ecommerce_system/test_04_ecommerce_system__order__is_order_cancellable.py",
+ "target": "04_ecommerce_system__order__is_order_cancellable",
+ "target_file": "research_projects/04_ecommerce_system/order.py",
+ "function": "is_order_cancellable",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_cancellable_statuses[0]": "passed",
+  "test_cancellable_statuses[1]": "passed",
+  "test_cancellable_statuses[2]": "passed",
+  "test_non_cancellable_statuses[0]": "passed",
+  "test_non_cancellable_statuses[1]": "passed",
+  "test_non_cancellable_statuses[2]": "passed",
+  "test_missing_order_not_cancellable": "passed",
+  "test_empty_orders_not_cancellable": "passed",
+  "test_status_case_sensitive": "passed",
+  "test_empty_status_is_cancellable": "passed",
+  "test_missing_status_raises": "passed",
+  "test_none_orders_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 94,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_cancellable_statuses[0]",
+    "test_cancellable_statuses[1]",
+    "test_cancellable_statuses[2]",
+    "test_missing_order_not_cancellable",
+    "test_empty_orders_not_cancellable",
+    "test_status_case_sensitive",
+    "test_empty_status_is_cancellable",
+    "test_missing_status_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 94,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_cancellable_statuses[0]",
+    "test_cancellable_statuses[1]",
+    "test_cancellable_statuses[2]",
+    "test_missing_order_not_cancellable",
+    "test_empty_orders_not_cancellable",
+    "test_status_case_sensitive",
+    "test_empty_status_is_cancellable",
+    "test_missing_status_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 95,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_missing_order_not_cancellable",
+    "test_empty_orders_not_cancellable"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 95,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_missing_order_not_cancellable",
+    "test_empty_orders_not_cancellable"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 96,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_cancellable_statuses[0]",
+    "test_cancellable_statuses[1]",
+    "test_cancellable_statuses[2]",
+    "test_non_cancellable_statuses[0]",
+    "test_non_cancellable_statuses[1]",
+    "test_non_cancellable_statuses[2]",
+    "test_status_case_sensitive",
+    "test_empty_status_is_cancellable",
+    "test_missing_status_raises"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 96,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_cancellable_statuses[0]",
+    "test_cancellable_statuses[1]",
+    "test_cancellable_statuses[2]",
+    "test_non_cancellable_statuses[0]",
+    "test_non_cancellable_statuses[1]",
+    "test_non_cancellable_statuses[2]",
+    "test_status_case_sensitive",
+    "test_empty_status_is_cancellable"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 96,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_cancellable_statuses[0]",
+    "test_cancellable_statuses[1]",
+    "test_cancellable_statuses[2]",
+    "test_non_cancellable_statuses[0]",
+    "test_non_cancellable_statuses[1]",
+    "test_non_cancellable_statuses[2]",
+    "test_status_case_sensitive",
+    "test_empty_status_is_cancellable"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 96,
+   "desc": "'shipped' -> 'XXshippedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_non_cancellable_statuses[0]"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 96,
+   "desc": "'delivered' -> 'XXdeliveredXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_non_cancellable_statuses[1]"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 96,
+   "desc": "'cancelled' -> 'XXcancelledXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_non_cancellable_statuses[2]"
+   ]
+  }
+ ],
+ "mutants_generated": 10
+}

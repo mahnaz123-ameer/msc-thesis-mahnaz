@@ -1,0 +1,137 @@
+{
+ "key": "d393e3a053d80064e8d5a826ed4d5a0f40a76764",
+ "module": "gemini/04_ecommerce_system/test_04_ecommerce_system__promotions__deactivate_voucher.py",
+ "target": "04_ecommerce_system__promotions__deactivate_voucher",
+ "target_file": "research_projects/04_ecommerce_system/promotions.py",
+ "function": "deactivate_voucher",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_deactivate_voucher_success": "passed",
+  "test_deactivate_voucher_already_inactive": "passed",
+  "test_deactivate_voucher_not_found": "passed",
+  "test_deactivate_voucher_empty_dict": "passed",
+  "test_deactivate_voucher_none_code": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 46,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_voucher_success",
+    "test_deactivate_voucher_already_inactive",
+    "test_deactivate_voucher_not_found",
+    "test_deactivate_voucher_empty_dict",
+    "test_deactivate_voucher_none_code"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 46,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_voucher_success",
+    "test_deactivate_voucher_already_inactive",
+    "test_deactivate_voucher_not_found",
+    "test_deactivate_voucher_empty_dict",
+    "test_deactivate_voucher_none_code"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 47,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_voucher_not_found",
+    "test_deactivate_voucher_empty_dict",
+    "test_deactivate_voucher_none_code"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 47,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_voucher_not_found",
+    "test_deactivate_voucher_empty_dict",
+    "test_deactivate_voucher_none_code"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 47,
+   "desc": "'Voucher not found' -> 'XXVoucher not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_voucher_not_found",
+    "test_deactivate_voucher_empty_dict",
+    "test_deactivate_voucher_none_code"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 48,
+   "desc": "'active' -> 'XXactiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_voucher_success"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 48,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_voucher_success",
+    "test_deactivate_voucher_already_inactive"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 49,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_voucher_success",
+    "test_deactivate_voucher_already_inactive"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 49,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_voucher_success",
+    "test_deactivate_voucher_already_inactive"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 49,
+   "desc": "'Voucher deactivated' -> 'XXVoucher deactivatedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_voucher_success",
+    "test_deactivate_voucher_already_inactive"
+   ]
+  }
+ ],
+ "mutants_generated": 10
+}

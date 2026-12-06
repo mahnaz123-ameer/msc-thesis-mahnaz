@@ -1,0 +1,120 @@
+{
+ "key": "cc5ff9790035215c075fa88d940038c703a19d54",
+ "module": "chatgpt/01_university_management/test_01_university_management__grades__calculate_rank.py",
+ "target": "01_university_management__grades__calculate_rank",
+ "target_file": "research_projects/01_university_management/grades.py",
+ "function": "calculate_rank",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_calculate_rank_01_normal_example": "passed",
+  "test_calculate_rank_02_list_of_numbers_marks_list": "passed",
+  "test_calculate_rank_03_list_of_texts_marks_list": "passed",
+  "test_calculate_rank_04_none_input_marks_list": "passed",
+  "test_calculate_rank_05_single_element_marks_list": "passed",
+  "test_calculate_rank_06_duplicate_elements_marks_list": "passed",
+  "test_calculate_rank_07_zero_student_marks": "passed",
+  "test_calculate_rank_08_one_student_marks": "passed",
+  "test_calculate_rank_09_student_marks": "passed",
+  "test_calculate_rank_10_student_marks": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 136,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_rank_01_normal_example",
+    "test_calculate_rank_02_list_of_numbers_marks_list",
+    "test_calculate_rank_03_list_of_texts_marks_list",
+    "test_calculate_rank_04_none_input_marks_list",
+    "test_calculate_rank_05_single_element_marks_list",
+    "test_calculate_rank_06_duplicate_elements_marks_list",
+    "test_calculate_rank_07_zero_student_marks",
+    "test_calculate_rank_08_one_student_marks",
+    "test_calculate_rank_09_student_marks",
+    "test_calculate_rank_10_student_marks"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 136,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_rank_02_list_of_numbers_marks_list",
+    "test_calculate_rank_03_list_of_texts_marks_list",
+    "test_calculate_rank_04_none_input_marks_list",
+    "test_calculate_rank_05_single_element_marks_list",
+    "test_calculate_rank_06_duplicate_elements_marks_list"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "UOD",
+   "line": 136,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_rank_04_none_input_marks_list"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 136,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_rank_02_list_of_numbers_marks_list",
+    "test_calculate_rank_03_list_of_texts_marks_list",
+    "test_calculate_rank_05_single_element_marks_list",
+    "test_calculate_rank_06_duplicate_elements_marks_list"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 138,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "RVR",
+   "line": 139,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "AOR",
+   "line": 139,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 139,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 139,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 9
+}

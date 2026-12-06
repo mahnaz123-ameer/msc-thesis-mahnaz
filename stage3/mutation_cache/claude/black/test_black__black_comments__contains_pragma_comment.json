@@ -1,0 +1,162 @@
+{
+ "key": "b8d66e15df43be783e96c825ed7610bc95784099",
+ "module": "claude/black/test_black__black_comments__contains_pragma_comment.py",
+ "target": "black__black.comments__contains_pragma_comment",
+ "target_file": "research_projects/black/src/black/comments.py",
+ "function": "contains_pragma_comment",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_empty_list_false": "passed",
+  "test_pragma_detected[0]": "passed",
+  "test_pragma_detected[1]": "passed",
+  "test_pragma_detected[2]": "passed",
+  "test_pragma_detected[3]": "passed",
+  "test_pragma_detected[4]": "passed",
+  "test_non_pragma_not_detected[0]": "passed",
+  "test_non_pragma_not_detected[1]": "passed",
+  "test_non_pragma_not_detected[2]": "passed",
+  "test_non_pragma_not_detected[3]": "passed",
+  "test_non_pragma_not_detected[4]": "passed",
+  "test_non_pragma_not_detected[5]": "passed",
+  "test_non_pragma_not_detected[6]": "passed",
+  "test_pragma_among_others": "passed",
+  "test_all_regular_comments": "passed",
+  "test_noqa_prefix_matches_longer": "passed",
+  "test_accepts_any_object_with_value": "passed",
+  "test_object_without_value_raises": "passed",
+  "test_none_list_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 1222,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_pragma_detected[0]",
+    "test_pragma_detected[1]",
+    "test_pragma_detected[2]",
+    "test_pragma_detected[3]",
+    "test_pragma_detected[4]",
+    "test_non_pragma_not_detected[0]",
+    "test_non_pragma_not_detected[1]",
+    "test_non_pragma_not_detected[2]",
+    "test_non_pragma_not_detected[3]",
+    "test_non_pragma_not_detected[4]",
+    "test_non_pragma_not_detected[5]",
+    "test_non_pragma_not_detected[6]",
+    "test_all_regular_comments",
+    "test_noqa_prefix_matches_longer",
+    "test_accepts_any_object_with_value"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 1222,
+   "desc": "'# type:' -> 'XX# type:XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_pragma_detected[0]",
+    "test_pragma_detected[1]"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 1222,
+   "desc": "'# noqa' -> 'XX# noqaXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_pragma_detected[2]",
+    "test_pragma_detected[3]",
+    "test_pragma_among_others",
+    "test_noqa_prefix_matches_longer"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 1222,
+   "desc": "'# pylint:' -> 'XX# pylint:XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_pragma_detected[4]",
+    "test_accepts_any_object_with_value"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 1223,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_pragma_detected[0]",
+    "test_pragma_detected[1]",
+    "test_pragma_detected[2]",
+    "test_pragma_detected[3]",
+    "test_pragma_detected[4]",
+    "test_pragma_among_others",
+    "test_noqa_prefix_matches_longer",
+    "test_accepts_any_object_with_value"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 1223,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_pragma_detected[0]",
+    "test_pragma_detected[1]",
+    "test_pragma_detected[2]",
+    "test_pragma_detected[3]",
+    "test_pragma_detected[4]",
+    "test_pragma_among_others",
+    "test_noqa_prefix_matches_longer",
+    "test_accepts_any_object_with_value"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "RVR",
+   "line": 1225,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_list_false",
+    "test_non_pragma_not_detected[0]",
+    "test_non_pragma_not_detected[1]",
+    "test_non_pragma_not_detected[2]",
+    "test_non_pragma_not_detected[3]",
+    "test_non_pragma_not_detected[4]",
+    "test_non_pragma_not_detected[5]",
+    "test_non_pragma_not_detected[6]",
+    "test_all_regular_comments"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 1225,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_list_false",
+    "test_non_pragma_not_detected[0]",
+    "test_non_pragma_not_detected[1]",
+    "test_non_pragma_not_detected[2]",
+    "test_non_pragma_not_detected[3]",
+    "test_non_pragma_not_detected[4]",
+    "test_non_pragma_not_detected[5]",
+    "test_non_pragma_not_detected[6]",
+    "test_all_regular_comments"
+   ]
+  }
+ ],
+ "mutants_generated": 8
+}

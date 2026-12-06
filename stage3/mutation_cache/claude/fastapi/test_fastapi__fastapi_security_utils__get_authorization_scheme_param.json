@@ -1,0 +1,120 @@
+{
+ "key": "5a1627ca342ece9c760ee1b88f89088ede9f5e51",
+ "module": "claude/fastapi/test_fastapi__fastapi_security_utils__get_authorization_scheme_param.py",
+ "target": "fastapi__fastapi.security.utils__get_authorization_scheme_param",
+ "target_file": "research_projects/fastapi/fastapi/security/utils.py",
+ "function": "get_authorization_scheme_param",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_bearer_token": "passed",
+  "test_basic_credentials": "passed",
+  "test_none_returns_empty_strings": "passed",
+  "test_empty_string_returns_empty_strings": "passed",
+  "test_scheme_only": "passed",
+  "test_scheme_with_trailing_space": "passed",
+  "test_param_whitespace_is_stripped": "passed",
+  "test_param_with_internal_spaces_kept": "passed",
+  "test_case_preserved": "passed",
+  "test_leading_space_gives_empty_scheme": "passed",
+  "test_whitespace_only": "passed",
+  "test_tab_separator_not_split": "passed",
+  "test_returns_tuple_of_two_strings": "passed",
+  "test_bytes_input_raises": "passed",
+  "test_int_input_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "UOD",
+   "line": 4,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_bearer_token",
+    "test_basic_credentials",
+    "test_none_returns_empty_strings",
+    "test_scheme_only",
+    "test_scheme_with_trailing_space",
+    "test_param_whitespace_is_stripped",
+    "test_param_with_internal_spaces_kept",
+    "test_case_preserved",
+    "test_leading_space_gives_empty_scheme",
+    "test_tab_separator_not_split",
+    "test_bytes_input_raises",
+    "test_int_input_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "RVR",
+   "line": 5,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_none_returns_empty_strings",
+    "test_empty_string_returns_empty_strings"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 5,
+   "desc": "'' -> 'XXXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_none_returns_empty_strings",
+    "test_empty_string_returns_empty_strings"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 5,
+   "desc": "'' -> 'XXXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_none_returns_empty_strings",
+    "test_empty_string_returns_empty_strings"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 6,
+   "desc": "' ' -> 'XX XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_bearer_token",
+    "test_basic_credentials",
+    "test_scheme_with_trailing_space",
+    "test_param_whitespace_is_stripped",
+    "test_param_with_internal_spaces_kept",
+    "test_case_preserved",
+    "test_leading_space_gives_empty_scheme",
+    "test_whitespace_only"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "RVR",
+   "line": 7,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_bearer_token",
+    "test_basic_credentials",
+    "test_scheme_only",
+    "test_scheme_with_trailing_space",
+    "test_param_whitespace_is_stripped",
+    "test_param_with_internal_spaces_kept",
+    "test_case_preserved",
+    "test_leading_space_gives_empty_scheme",
+    "test_whitespace_only",
+    "test_tab_separator_not_split",
+    "test_returns_tuple_of_two_strings"
+   ]
+  }
+ ],
+ "mutants_generated": 6
+}

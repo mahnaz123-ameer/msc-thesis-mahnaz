@@ -1,0 +1,63 @@
+{
+ "key": "d654aa8bef50f42d07571520e97a9c95301bb0f9",
+ "module": "gemini/black/test_black__black_handle_ipynb_magics__replace_cell_magics.py",
+ "target": "black__black.handle_ipynb_magics__replace_cell_magics",
+ "target_file": "research_projects/black/src/black/handle_ipynb_magics.py",
+ "function": "replace_cell_magics",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_no_cell_magic": "passed",
+  "test_with_cell_magic": "failed",
+  "test_multiple_statements_no_magic": "passed",
+  "test_invalid_syntax": "passed",
+  "test_empty_string": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 260,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_no_cell_magic",
+    "test_multiple_statements_no_magic",
+    "test_empty_string"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 260,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": [
+    "test_no_cell_magic",
+    "test_multiple_statements_no_magic",
+    "test_empty_string"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 261,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_no_cell_magic",
+    "test_multiple_statements_no_magic",
+    "test_empty_string"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "RVR",
+   "line": 265,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 4
+}

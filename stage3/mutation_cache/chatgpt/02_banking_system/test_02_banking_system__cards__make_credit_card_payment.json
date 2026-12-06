@@ -1,0 +1,337 @@
+{
+ "key": "ceff26a4c2d7064b9b8bd72f57fc136e2db72b78",
+ "module": "chatgpt/02_banking_system/test_02_banking_system__cards__make_credit_card_payment.py",
+ "target": "02_banking_system__cards__make_credit_card_payment",
+ "target_file": "research_projects/02_banking_system/cards.py",
+ "function": "make_credit_card_payment",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_make_credit_card_payment_01_normal_example": "passed",
+  "test_make_credit_card_payment_02_empty_cards": "passed",
+  "test_make_credit_card_payment_03_none_input_cards": "passed",
+  "test_make_credit_card_payment_04_unmatched_key_cards": "passed",
+  "test_make_credit_card_payment_05_empty_string_card_id": "passed",
+  "test_make_credit_card_payment_06_missing_value_card_id": "passed",
+  "test_make_credit_card_payment_07_none_input_card_id": "passed",
+  "test_make_credit_card_payment_08_alternate_value_card_id": "passed",
+  "test_make_credit_card_payment_09_zero_amount": "passed",
+  "test_make_credit_card_payment_10_one_amount": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 69,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_make_credit_card_payment_02_empty_cards",
+    "test_make_credit_card_payment_04_unmatched_key_cards",
+    "test_make_credit_card_payment_05_empty_string_card_id",
+    "test_make_credit_card_payment_06_missing_value_card_id",
+    "test_make_credit_card_payment_07_none_input_card_id",
+    "test_make_credit_card_payment_08_alternate_value_card_id"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 69,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_make_credit_card_payment_02_empty_cards",
+    "test_make_credit_card_payment_04_unmatched_key_cards",
+    "test_make_credit_card_payment_05_empty_string_card_id",
+    "test_make_credit_card_payment_06_missing_value_card_id",
+    "test_make_credit_card_payment_07_none_input_card_id",
+    "test_make_credit_card_payment_08_alternate_value_card_id"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 70,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_make_credit_card_payment_02_empty_cards",
+    "test_make_credit_card_payment_04_unmatched_key_cards",
+    "test_make_credit_card_payment_05_empty_string_card_id",
+    "test_make_credit_card_payment_06_missing_value_card_id",
+    "test_make_credit_card_payment_07_none_input_card_id",
+    "test_make_credit_card_payment_08_alternate_value_card_id"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 70,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 70,
+   "desc": "'Card not found' -> 'XXCard not foundXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 71,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 71,
+   "desc": "NotEq -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 71,
+   "desc": "NotEq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 71,
+   "desc": "NotEq -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 71,
+   "desc": "NotEq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 71,
+   "desc": "NotEq -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 71,
+   "desc": "'type' -> 'XXtypeXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_make_credit_card_payment_01_normal_example",
+    "test_make_credit_card_payment_09_zero_amount",
+    "test_make_credit_card_payment_10_one_amount"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 71,
+   "desc": "'credit' -> 'XXcreditXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "RVR",
+   "line": 72,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 72,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 72,
+   "desc": "'Not a credit card' -> 'XXNot a credit cardXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "COI",
+   "line": 73,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 73,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 73,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 73,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 73,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 73,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 73,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 73,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m024",
+   "op": "RVR",
+   "line": 74,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_make_credit_card_payment_09_zero_amount"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 74,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 74,
+   "desc": "'Invalid amount' -> 'XXInvalid amountXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 75,
+   "desc": "'outstanding' -> 'XXoutstandingXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 75,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m029",
+   "op": "CRP",
+   "line": 75,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m030",
+   "op": "AOR",
+   "line": 75,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m031",
+   "op": "CRP",
+   "line": 75,
+   "desc": "'outstanding' -> 'XXoutstandingXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_make_credit_card_payment_01_normal_example",
+    "test_make_credit_card_payment_10_one_amount"
+   ]
+  },
+  {
+   "id": "m032",
+   "op": "RVR",
+   "line": 76,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_make_credit_card_payment_01_normal_example",
+    "test_make_credit_card_payment_10_one_amount"
+   ]
+  },
+  {
+   "id": "m033",
+   "op": "CRP",
+   "line": 76,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m034",
+   "op": "CRP",
+   "line": 76,
+   "desc": "'Payment processed' -> 'XXPayment processedXX'",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 35
+}

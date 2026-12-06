@@ -1,0 +1,219 @@
+{
+ "key": "97ef5b028a6b03327441fa7c350486a9682f2b1e",
+ "module": "claude/black/test_black__black_numerics__format_float_or_int_string.py",
+ "target": "black__black.numerics__format_float_or_int_string",
+ "target_file": "research_projects/black/src/black/numerics.py",
+ "function": "format_float_or_int_string",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_no_dot_returned_unchanged[0]": "passed",
+  "test_no_dot_returned_unchanged[1]": "passed",
+  "test_no_dot_returned_unchanged[2]": "passed",
+  "test_no_dot_returned_unchanged[3]": "passed",
+  "test_no_dot_returned_unchanged[4]": "passed",
+  "test_no_dot_returned_unchanged[5]": "passed",
+  "test_normal_float": "passed",
+  "test_trailing_dot_gets_zero": "passed",
+  "test_leading_dot_gets_zero": "passed",
+  "test_only_dot": "passed",
+  "test_already_normalized": "passed",
+  "test_underscores_preserved": "passed",
+  "test_large_number_trailing_dot": "passed",
+  "test_long_fraction_leading_dot": "passed",
+  "test_multiple_dots_raises": "passed",
+  "test_non_string_raises": "passed",
+  "test_returns_str": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 38,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_no_dot_returned_unchanged[0]",
+    "test_no_dot_returned_unchanged[1]",
+    "test_no_dot_returned_unchanged[2]",
+    "test_no_dot_returned_unchanged[3]",
+    "test_no_dot_returned_unchanged[4]",
+    "test_no_dot_returned_unchanged[5]",
+    "test_trailing_dot_gets_zero",
+    "test_leading_dot_gets_zero",
+    "test_only_dot",
+    "test_large_number_trailing_dot",
+    "test_long_fraction_leading_dot",
+    "test_multiple_dots_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 38,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_no_dot_returned_unchanged[0]",
+    "test_no_dot_returned_unchanged[1]",
+    "test_no_dot_returned_unchanged[2]",
+    "test_no_dot_returned_unchanged[3]",
+    "test_no_dot_returned_unchanged[4]",
+    "test_no_dot_returned_unchanged[5]",
+    "test_trailing_dot_gets_zero",
+    "test_leading_dot_gets_zero",
+    "test_only_dot",
+    "test_large_number_trailing_dot",
+    "test_long_fraction_leading_dot",
+    "test_multiple_dots_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 38,
+   "desc": "'.' -> 'XX.XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_trailing_dot_gets_zero",
+    "test_leading_dot_gets_zero",
+    "test_only_dot",
+    "test_large_number_trailing_dot",
+    "test_long_fraction_leading_dot",
+    "test_multiple_dots_raises"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "RVR",
+   "line": 39,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_no_dot_returned_unchanged[0]",
+    "test_no_dot_returned_unchanged[1]",
+    "test_no_dot_returned_unchanged[2]",
+    "test_no_dot_returned_unchanged[3]",
+    "test_no_dot_returned_unchanged[4]",
+    "test_no_dot_returned_unchanged[5]"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 41,
+   "desc": "'.' -> 'XX.XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_float",
+    "test_trailing_dot_gets_zero",
+    "test_leading_dot_gets_zero",
+    "test_only_dot",
+    "test_already_normalized",
+    "test_underscores_preserved",
+    "test_large_number_trailing_dot",
+    "test_long_fraction_leading_dot",
+    "test_returns_str"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "RVR",
+   "line": 42,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_float",
+    "test_trailing_dot_gets_zero",
+    "test_leading_dot_gets_zero",
+    "test_only_dot",
+    "test_already_normalized",
+    "test_underscores_preserved",
+    "test_large_number_trailing_dot",
+    "test_long_fraction_leading_dot",
+    "test_returns_str"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "LCR",
+   "line": 42,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_float",
+    "test_trailing_dot_gets_zero",
+    "test_leading_dot_gets_zero",
+    "test_only_dot",
+    "test_underscores_preserved",
+    "test_large_number_trailing_dot",
+    "test_long_fraction_leading_dot"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 42,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_leading_dot_gets_zero",
+    "test_only_dot",
+    "test_long_fraction_leading_dot"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 42,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_leading_dot_gets_zero",
+    "test_only_dot",
+    "test_long_fraction_leading_dot"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "LCR",
+   "line": 42,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_float",
+    "test_trailing_dot_gets_zero",
+    "test_leading_dot_gets_zero",
+    "test_only_dot",
+    "test_underscores_preserved",
+    "test_large_number_trailing_dot",
+    "test_long_fraction_leading_dot"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 42,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_trailing_dot_gets_zero",
+    "test_only_dot",
+    "test_large_number_trailing_dot"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 42,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_trailing_dot_gets_zero",
+    "test_only_dot",
+    "test_large_number_trailing_dot"
+   ]
+  }
+ ],
+ "mutants_generated": 12
+}

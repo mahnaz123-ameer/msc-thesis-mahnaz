@@ -1,0 +1,56 @@
+{
+ "key": "79861ff8f9863d2eedbd3838ae17fe4ce9d4d0c6",
+ "module": "claude/01_university_management/test_01_university_management__courses__calculate_total_credit_hours.py",
+ "target": "01_university_management__courses__calculate_total_credit_hours",
+ "target_file": "research_projects/01_university_management/courses.py",
+ "function": "calculate_total_credit_hours",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_student_enrolled_in_multiple_courses": "passed",
+  "test_another_student_enrolled_in_multiple_courses": "passed",
+  "test_student_enrolled_in_single_course": "passed",
+  "test_student_not_enrolled_anywhere_returns_zero": "passed",
+  "test_empty_courses_returns_zero": "passed",
+  "test_zero_credit_course_counts_as_zero": "passed",
+  "test_result_is_integer_for_integer_credits": "passed",
+  "test_does_not_modify_courses": "passed",
+  "test_none_student_id_returns_zero": "passed",
+  "test_none_courses_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 95,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_student_enrolled_in_multiple_courses",
+    "test_another_student_enrolled_in_multiple_courses",
+    "test_student_enrolled_in_single_course",
+    "test_student_not_enrolled_anywhere_returns_zero",
+    "test_empty_courses_returns_zero",
+    "test_zero_credit_course_counts_as_zero",
+    "test_result_is_integer_for_integer_credits",
+    "test_none_student_id_returns_zero"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 95,
+   "desc": "'credits' -> 'XXcreditsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_student_enrolled_in_multiple_courses",
+    "test_another_student_enrolled_in_multiple_courses",
+    "test_student_enrolled_in_single_course",
+    "test_zero_credit_course_counts_as_zero",
+    "test_result_is_integer_for_integer_credits",
+    "test_does_not_modify_courses"
+   ]
+  }
+ ],
+ "mutants_generated": 2
+}

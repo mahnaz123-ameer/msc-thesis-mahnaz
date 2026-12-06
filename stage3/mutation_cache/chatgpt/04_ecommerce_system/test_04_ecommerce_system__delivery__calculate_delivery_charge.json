@@ -1,0 +1,781 @@
+{
+ "key": "a9c5cfbe50f37a43b1b473422b8b80d3005073ec",
+ "module": "chatgpt/04_ecommerce_system/test_04_ecommerce_system__delivery__calculate_delivery_charge.py",
+ "target": "04_ecommerce_system__delivery__calculate_delivery_charge",
+ "target_file": "research_projects/04_ecommerce_system/delivery.py",
+ "function": "calculate_delivery_charge",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_calculate_delivery_charge_01_normal_example": "passed",
+  "test_calculate_delivery_charge_02_zero_weight_kg": "passed",
+  "test_calculate_delivery_charge_03_one_weight_kg": "passed",
+  "test_calculate_delivery_charge_04_weight_kg": "passed",
+  "test_calculate_delivery_charge_05_negative_weight_kg": "passed",
+  "test_calculate_delivery_charge_06_lower_boundary_weight_kg": "passed",
+  "test_calculate_delivery_charge_07_upper_boundary_weight_kg": "passed",
+  "test_calculate_delivery_charge_08_empty_string_zone": "passed",
+  "test_calculate_delivery_charge_09_missing_value_zone": "passed",
+  "test_calculate_delivery_charge_10_none_input_zone": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 7,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 7,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 9,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_delivery_charge_01_normal_example",
+    "test_calculate_delivery_charge_02_zero_weight_kg",
+    "test_calculate_delivery_charge_03_one_weight_kg",
+    "test_calculate_delivery_charge_04_weight_kg",
+    "test_calculate_delivery_charge_05_negative_weight_kg",
+    "test_calculate_delivery_charge_06_lower_boundary_weight_kg",
+    "test_calculate_delivery_charge_07_upper_boundary_weight_kg",
+    "test_calculate_delivery_charge_08_empty_string_zone",
+    "test_calculate_delivery_charge_09_missing_value_zone",
+    "test_calculate_delivery_charge_10_none_input_zone"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 9,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_delivery_charge_02_zero_weight_kg"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 9,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_delivery_charge_01_normal_example",
+    "test_calculate_delivery_charge_03_one_weight_kg",
+    "test_calculate_delivery_charge_04_weight_kg",
+    "test_calculate_delivery_charge_05_negative_weight_kg",
+    "test_calculate_delivery_charge_06_lower_boundary_weight_kg",
+    "test_calculate_delivery_charge_07_upper_boundary_weight_kg",
+    "test_calculate_delivery_charge_08_empty_string_zone",
+    "test_calculate_delivery_charge_09_missing_value_zone",
+    "test_calculate_delivery_charge_10_none_input_zone"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 9,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_delivery_charge_01_normal_example",
+    "test_calculate_delivery_charge_02_zero_weight_kg",
+    "test_calculate_delivery_charge_03_one_weight_kg",
+    "test_calculate_delivery_charge_04_weight_kg",
+    "test_calculate_delivery_charge_05_negative_weight_kg",
+    "test_calculate_delivery_charge_06_lower_boundary_weight_kg",
+    "test_calculate_delivery_charge_07_upper_boundary_weight_kg",
+    "test_calculate_delivery_charge_08_empty_string_zone",
+    "test_calculate_delivery_charge_09_missing_value_zone",
+    "test_calculate_delivery_charge_10_none_input_zone"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 9,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_delivery_charge_02_zero_weight_kg",
+    "test_calculate_delivery_charge_05_negative_weight_kg"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 9,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_delivery_charge_01_normal_example",
+    "test_calculate_delivery_charge_03_one_weight_kg",
+    "test_calculate_delivery_charge_04_weight_kg",
+    "test_calculate_delivery_charge_06_lower_boundary_weight_kg",
+    "test_calculate_delivery_charge_07_upper_boundary_weight_kg",
+    "test_calculate_delivery_charge_08_empty_string_zone",
+    "test_calculate_delivery_charge_09_missing_value_zone",
+    "test_calculate_delivery_charge_10_none_input_zone"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 9,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_delivery_charge_02_zero_weight_kg"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 9,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_delivery_charge_05_negative_weight_kg"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 11,
+   "desc": "'dhaka' -> 'XXdhakaXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 11,
+   "desc": "'chittagong' -> 'XXchittagongXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 11,
+   "desc": "'sylhet' -> 'XXsylhetXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 11,
+   "desc": "'international' -> 'XXinternationalXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 11,
+   "desc": "500 -> 501",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 11,
+   "desc": "500 -> 499",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 11,
+   "desc": "800 -> 801",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 11,
+   "desc": "800 -> 799",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 11,
+   "desc": "1000 -> 1001",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 11,
+   "desc": "1000 -> 999",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 11,
+   "desc": "5000 -> 5001",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 11,
+   "desc": "5000 -> 4999",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m022",
+   "op": "COI",
+   "line": 12,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_delivery_charge_01_normal_example",
+    "test_calculate_delivery_charge_02_zero_weight_kg",
+    "test_calculate_delivery_charge_03_one_weight_kg",
+    "test_calculate_delivery_charge_04_weight_kg",
+    "test_calculate_delivery_charge_06_lower_boundary_weight_kg",
+    "test_calculate_delivery_charge_07_upper_boundary_weight_kg",
+    "test_calculate_delivery_charge_08_empty_string_zone",
+    "test_calculate_delivery_charge_09_missing_value_zone",
+    "test_calculate_delivery_charge_10_none_input_zone"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "ROR",
+   "line": 12,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_delivery_charge_01_normal_example",
+    "test_calculate_delivery_charge_02_zero_weight_kg",
+    "test_calculate_delivery_charge_03_one_weight_kg",
+    "test_calculate_delivery_charge_04_weight_kg",
+    "test_calculate_delivery_charge_06_lower_boundary_weight_kg",
+    "test_calculate_delivery_charge_07_upper_boundary_weight_kg",
+    "test_calculate_delivery_charge_08_empty_string_zone",
+    "test_calculate_delivery_charge_09_missing_value_zone",
+    "test_calculate_delivery_charge_10_none_input_zone"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "ROR",
+   "line": 12,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_delivery_charge_01_normal_example",
+    "test_calculate_delivery_charge_02_zero_weight_kg",
+    "test_calculate_delivery_charge_03_one_weight_kg",
+    "test_calculate_delivery_charge_04_weight_kg",
+    "test_calculate_delivery_charge_06_lower_boundary_weight_kg",
+    "test_calculate_delivery_charge_07_upper_boundary_weight_kg",
+    "test_calculate_delivery_charge_08_empty_string_zone",
+    "test_calculate_delivery_charge_09_missing_value_zone",
+    "test_calculate_delivery_charge_10_none_input_zone"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "ROR",
+   "line": 12,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m026",
+   "op": "ROR",
+   "line": 12,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m027",
+   "op": "ROR",
+   "line": 12,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_delivery_charge_01_normal_example",
+    "test_calculate_delivery_charge_02_zero_weight_kg",
+    "test_calculate_delivery_charge_03_one_weight_kg",
+    "test_calculate_delivery_charge_04_weight_kg",
+    "test_calculate_delivery_charge_06_lower_boundary_weight_kg",
+    "test_calculate_delivery_charge_07_upper_boundary_weight_kg",
+    "test_calculate_delivery_charge_08_empty_string_zone",
+    "test_calculate_delivery_charge_09_missing_value_zone",
+    "test_calculate_delivery_charge_10_none_input_zone"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 12,
+   "desc": "1000 -> 1001",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m029",
+   "op": "CRP",
+   "line": 12,
+   "desc": "1000 -> 999",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m030",
+   "op": "RVR",
+   "line": 13,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m031",
+   "op": "CRP",
+   "line": 13,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m032",
+   "op": "CRP",
+   "line": 13,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m033",
+   "op": "CRP",
+   "line": 14,
+   "desc": "'dhaka' -> 'XXdhakaXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m034",
+   "op": "CRP",
+   "line": 14,
+   "desc": "'chittagong' -> 'XXchittagongXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m035",
+   "op": "CRP",
+   "line": 14,
+   "desc": "'sylhet' -> 'XXsylhetXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m036",
+   "op": "CRP",
+   "line": 14,
+   "desc": "'other' -> 'XXotherXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m037",
+   "op": "CRP",
+   "line": 14,
+   "desc": "'international' -> 'XXinternationalXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m038",
+   "op": "CRP",
+   "line": 14,
+   "desc": "60 -> 61",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m039",
+   "op": "CRP",
+   "line": 14,
+   "desc": "60 -> 59",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m040",
+   "op": "CRP",
+   "line": 14,
+   "desc": "120 -> 121",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m041",
+   "op": "CRP",
+   "line": 14,
+   "desc": "120 -> 119",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m042",
+   "op": "CRP",
+   "line": 14,
+   "desc": "150 -> 151",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m043",
+   "op": "CRP",
+   "line": 14,
+   "desc": "150 -> 149",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m044",
+   "op": "CRP",
+   "line": 14,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m045",
+   "op": "CRP",
+   "line": 14,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m046",
+   "op": "CRP",
+   "line": 14,
+   "desc": "1500 -> 1501",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m047",
+   "op": "CRP",
+   "line": 14,
+   "desc": "1500 -> 1499",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m048",
+   "op": "CRP",
+   "line": 15,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_delivery_charge_01_normal_example",
+    "test_calculate_delivery_charge_02_zero_weight_kg",
+    "test_calculate_delivery_charge_03_one_weight_kg",
+    "test_calculate_delivery_charge_04_weight_kg",
+    "test_calculate_delivery_charge_06_lower_boundary_weight_kg",
+    "test_calculate_delivery_charge_07_upper_boundary_weight_kg",
+    "test_calculate_delivery_charge_08_empty_string_zone",
+    "test_calculate_delivery_charge_09_missing_value_zone",
+    "test_calculate_delivery_charge_10_none_input_zone"
+   ]
+  },
+  {
+   "id": "m049",
+   "op": "CRP",
+   "line": 15,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_delivery_charge_01_normal_example",
+    "test_calculate_delivery_charge_02_zero_weight_kg",
+    "test_calculate_delivery_charge_03_one_weight_kg",
+    "test_calculate_delivery_charge_04_weight_kg",
+    "test_calculate_delivery_charge_06_lower_boundary_weight_kg",
+    "test_calculate_delivery_charge_07_upper_boundary_weight_kg",
+    "test_calculate_delivery_charge_08_empty_string_zone",
+    "test_calculate_delivery_charge_09_missing_value_zone",
+    "test_calculate_delivery_charge_10_none_input_zone"
+   ]
+  },
+  {
+   "id": "m050",
+   "op": "COI",
+   "line": 16,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_delivery_charge_01_normal_example",
+    "test_calculate_delivery_charge_02_zero_weight_kg",
+    "test_calculate_delivery_charge_04_weight_kg",
+    "test_calculate_delivery_charge_06_lower_boundary_weight_kg",
+    "test_calculate_delivery_charge_07_upper_boundary_weight_kg",
+    "test_calculate_delivery_charge_08_empty_string_zone",
+    "test_calculate_delivery_charge_09_missing_value_zone",
+    "test_calculate_delivery_charge_10_none_input_zone"
+   ]
+  },
+  {
+   "id": "m051",
+   "op": "ROR",
+   "line": 16,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_delivery_charge_01_normal_example",
+    "test_calculate_delivery_charge_02_zero_weight_kg",
+    "test_calculate_delivery_charge_04_weight_kg",
+    "test_calculate_delivery_charge_06_lower_boundary_weight_kg",
+    "test_calculate_delivery_charge_07_upper_boundary_weight_kg",
+    "test_calculate_delivery_charge_08_empty_string_zone",
+    "test_calculate_delivery_charge_09_missing_value_zone",
+    "test_calculate_delivery_charge_10_none_input_zone"
+   ]
+  },
+  {
+   "id": "m052",
+   "op": "ROR",
+   "line": 16,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_delivery_charge_01_normal_example",
+    "test_calculate_delivery_charge_02_zero_weight_kg",
+    "test_calculate_delivery_charge_04_weight_kg",
+    "test_calculate_delivery_charge_06_lower_boundary_weight_kg",
+    "test_calculate_delivery_charge_07_upper_boundary_weight_kg",
+    "test_calculate_delivery_charge_08_empty_string_zone",
+    "test_calculate_delivery_charge_09_missing_value_zone",
+    "test_calculate_delivery_charge_10_none_input_zone"
+   ]
+  },
+  {
+   "id": "m053",
+   "op": "ROR",
+   "line": 16,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m054",
+   "op": "ROR",
+   "line": 16,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_delivery_charge_01_normal_example",
+    "test_calculate_delivery_charge_04_weight_kg",
+    "test_calculate_delivery_charge_06_lower_boundary_weight_kg",
+    "test_calculate_delivery_charge_07_upper_boundary_weight_kg",
+    "test_calculate_delivery_charge_08_empty_string_zone",
+    "test_calculate_delivery_charge_09_missing_value_zone",
+    "test_calculate_delivery_charge_10_none_input_zone"
+   ]
+  },
+  {
+   "id": "m055",
+   "op": "ROR",
+   "line": 16,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_delivery_charge_02_zero_weight_kg"
+   ]
+  },
+  {
+   "id": "m056",
+   "op": "CRP",
+   "line": 16,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m057",
+   "op": "CRP",
+   "line": 16,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m058",
+   "op": "ASR",
+   "line": 17,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_delivery_charge_01_normal_example",
+    "test_calculate_delivery_charge_04_weight_kg",
+    "test_calculate_delivery_charge_06_lower_boundary_weight_kg",
+    "test_calculate_delivery_charge_07_upper_boundary_weight_kg",
+    "test_calculate_delivery_charge_08_empty_string_zone",
+    "test_calculate_delivery_charge_09_missing_value_zone",
+    "test_calculate_delivery_charge_10_none_input_zone"
+   ]
+  },
+  {
+   "id": "m059",
+   "op": "AOR",
+   "line": 17,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_delivery_charge_01_normal_example",
+    "test_calculate_delivery_charge_04_weight_kg",
+    "test_calculate_delivery_charge_06_lower_boundary_weight_kg",
+    "test_calculate_delivery_charge_07_upper_boundary_weight_kg",
+    "test_calculate_delivery_charge_08_empty_string_zone",
+    "test_calculate_delivery_charge_09_missing_value_zone",
+    "test_calculate_delivery_charge_10_none_input_zone"
+   ]
+  },
+  {
+   "id": "m060",
+   "op": "AOR",
+   "line": 17,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_delivery_charge_01_normal_example",
+    "test_calculate_delivery_charge_04_weight_kg",
+    "test_calculate_delivery_charge_06_lower_boundary_weight_kg",
+    "test_calculate_delivery_charge_07_upper_boundary_weight_kg",
+    "test_calculate_delivery_charge_08_empty_string_zone",
+    "test_calculate_delivery_charge_09_missing_value_zone",
+    "test_calculate_delivery_charge_10_none_input_zone"
+   ]
+  },
+  {
+   "id": "m061",
+   "op": "CRP",
+   "line": 17,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_delivery_charge_01_normal_example",
+    "test_calculate_delivery_charge_04_weight_kg",
+    "test_calculate_delivery_charge_06_lower_boundary_weight_kg",
+    "test_calculate_delivery_charge_07_upper_boundary_weight_kg",
+    "test_calculate_delivery_charge_08_empty_string_zone",
+    "test_calculate_delivery_charge_09_missing_value_zone",
+    "test_calculate_delivery_charge_10_none_input_zone"
+   ]
+  },
+  {
+   "id": "m062",
+   "op": "CRP",
+   "line": 17,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_delivery_charge_01_normal_example",
+    "test_calculate_delivery_charge_04_weight_kg",
+    "test_calculate_delivery_charge_06_lower_boundary_weight_kg",
+    "test_calculate_delivery_charge_07_upper_boundary_weight_kg",
+    "test_calculate_delivery_charge_08_empty_string_zone",
+    "test_calculate_delivery_charge_09_missing_value_zone",
+    "test_calculate_delivery_charge_10_none_input_zone"
+   ]
+  },
+  {
+   "id": "m063",
+   "op": "CRP",
+   "line": 17,
+   "desc": "30 -> 31",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_delivery_charge_01_normal_example",
+    "test_calculate_delivery_charge_04_weight_kg",
+    "test_calculate_delivery_charge_06_lower_boundary_weight_kg",
+    "test_calculate_delivery_charge_07_upper_boundary_weight_kg",
+    "test_calculate_delivery_charge_08_empty_string_zone",
+    "test_calculate_delivery_charge_09_missing_value_zone",
+    "test_calculate_delivery_charge_10_none_input_zone"
+   ]
+  },
+  {
+   "id": "m064",
+   "op": "CRP",
+   "line": 17,
+   "desc": "30 -> 29",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_delivery_charge_01_normal_example",
+    "test_calculate_delivery_charge_04_weight_kg",
+    "test_calculate_delivery_charge_06_lower_boundary_weight_kg",
+    "test_calculate_delivery_charge_07_upper_boundary_weight_kg",
+    "test_calculate_delivery_charge_08_empty_string_zone",
+    "test_calculate_delivery_charge_09_missing_value_zone",
+    "test_calculate_delivery_charge_10_none_input_zone"
+   ]
+  },
+  {
+   "id": "m065",
+   "op": "RVR",
+   "line": 18,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_delivery_charge_01_normal_example",
+    "test_calculate_delivery_charge_02_zero_weight_kg",
+    "test_calculate_delivery_charge_03_one_weight_kg",
+    "test_calculate_delivery_charge_04_weight_kg",
+    "test_calculate_delivery_charge_06_lower_boundary_weight_kg",
+    "test_calculate_delivery_charge_07_upper_boundary_weight_kg",
+    "test_calculate_delivery_charge_08_empty_string_zone",
+    "test_calculate_delivery_charge_09_missing_value_zone",
+    "test_calculate_delivery_charge_10_none_input_zone"
+   ]
+  },
+  {
+   "id": "m066",
+   "op": "CRP",
+   "line": 18,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m067",
+   "op": "CRP",
+   "line": 18,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 68
+}

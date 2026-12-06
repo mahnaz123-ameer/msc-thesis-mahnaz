@@ -1,0 +1,390 @@
+{
+ "key": "b5c015781d9712deeb524068ff142526554600e3",
+ "module": "claude/01_university_management/test_01_university_management__student__update_student_year.py",
+ "target": "01_university_management__student__update_student_year",
+ "target_file": "research_projects/01_university_management/student.py",
+ "function": "update_student_year",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_update_valid_year": "passed",
+  "test_boundary_years_accepted[0]": "passed",
+  "test_boundary_years_accepted[1]": "passed",
+  "test_out_of_range_rejected[0]": "passed",
+  "test_out_of_range_rejected[1]": "passed",
+  "test_out_of_range_rejected[2]": "passed",
+  "test_out_of_range_rejected[3]": "passed",
+  "test_other_students_unchanged": "passed",
+  "test_unknown_student": "passed",
+  "test_unknown_student_checked_before_year": "passed",
+  "test_float_year_in_range_is_stored_as_is": "passed",
+  "test_none_year_raises": "passed",
+  "test_string_year_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 71,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_update_valid_year",
+    "test_boundary_years_accepted[0]",
+    "test_boundary_years_accepted[1]",
+    "test_out_of_range_rejected[0]",
+    "test_out_of_range_rejected[1]",
+    "test_out_of_range_rejected[2]",
+    "test_out_of_range_rejected[3]",
+    "test_unknown_student",
+    "test_unknown_student_checked_before_year",
+    "test_float_year_in_range_is_stored_as_is",
+    "test_none_year_raises",
+    "test_string_year_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 71,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_update_valid_year",
+    "test_boundary_years_accepted[0]",
+    "test_boundary_years_accepted[1]",
+    "test_out_of_range_rejected[0]",
+    "test_out_of_range_rejected[1]",
+    "test_out_of_range_rejected[2]",
+    "test_out_of_range_rejected[3]",
+    "test_unknown_student",
+    "test_unknown_student_checked_before_year",
+    "test_float_year_in_range_is_stored_as_is",
+    "test_none_year_raises",
+    "test_string_year_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 72,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_student",
+    "test_unknown_student_checked_before_year"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 72,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_student",
+    "test_unknown_student_checked_before_year"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 72,
+   "desc": "'Student not found' -> 'XXStudent not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_student",
+    "test_unknown_student_checked_before_year"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 73,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_update_valid_year",
+    "test_boundary_years_accepted[0]",
+    "test_boundary_years_accepted[1]",
+    "test_out_of_range_rejected[0]",
+    "test_out_of_range_rejected[1]",
+    "test_out_of_range_rejected[2]",
+    "test_out_of_range_rejected[3]",
+    "test_float_year_in_range_is_stored_as_is"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "LCR",
+   "line": 73,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_out_of_range_rejected[0]",
+    "test_out_of_range_rejected[1]",
+    "test_out_of_range_rejected[2]",
+    "test_out_of_range_rejected[3]"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 73,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_boundary_years_accepted[0]"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 73,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_update_valid_year",
+    "test_boundary_years_accepted[1]",
+    "test_out_of_range_rejected[0]",
+    "test_out_of_range_rejected[2]",
+    "test_float_year_in_range_is_stored_as_is"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 73,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_update_valid_year",
+    "test_boundary_years_accepted[0]",
+    "test_boundary_years_accepted[1]",
+    "test_out_of_range_rejected[0]",
+    "test_out_of_range_rejected[2]",
+    "test_float_year_in_range_is_stored_as_is"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 73,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_boundary_years_accepted[0]",
+    "test_out_of_range_rejected[0]",
+    "test_out_of_range_rejected[2]"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 73,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_update_valid_year",
+    "test_boundary_years_accepted[1]",
+    "test_float_year_in_range_is_stored_as_is",
+    "test_none_year_raises",
+    "test_string_year_raises"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 73,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_boundary_years_accepted[0]"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 73,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_out_of_range_rejected[0]"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 73,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_update_valid_year",
+    "test_boundary_years_accepted[0]",
+    "test_out_of_range_rejected[1]",
+    "test_out_of_range_rejected[3]",
+    "test_float_year_in_range_is_stored_as_is"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 73,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_update_valid_year",
+    "test_boundary_years_accepted[0]",
+    "test_boundary_years_accepted[1]",
+    "test_out_of_range_rejected[1]",
+    "test_out_of_range_rejected[3]",
+    "test_float_year_in_range_is_stored_as_is"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "ROR",
+   "line": 73,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_boundary_years_accepted[1]"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 73,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_boundary_years_accepted[1]",
+    "test_out_of_range_rejected[1]",
+    "test_out_of_range_rejected[3]"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 73,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_update_valid_year",
+    "test_boundary_years_accepted[0]",
+    "test_float_year_in_range_is_stored_as_is"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 73,
+   "desc": "6 -> 7",
+   "status": "ok",
+   "killed_by": [
+    "test_out_of_range_rejected[1]"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 73,
+   "desc": "6 -> 5",
+   "status": "ok",
+   "killed_by": [
+    "test_boundary_years_accepted[1]"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "RVR",
+   "line": 74,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_out_of_range_rejected[0]",
+    "test_out_of_range_rejected[1]",
+    "test_out_of_range_rejected[2]",
+    "test_out_of_range_rejected[3]"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 74,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_out_of_range_rejected[0]",
+    "test_out_of_range_rejected[1]",
+    "test_out_of_range_rejected[2]",
+    "test_out_of_range_rejected[3]"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 74,
+   "desc": "'Invalid year' -> 'XXInvalid yearXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_out_of_range_rejected[0]",
+    "test_out_of_range_rejected[1]",
+    "test_out_of_range_rejected[2]",
+    "test_out_of_range_rejected[3]"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 75,
+   "desc": "'year' -> 'XXyearXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_update_valid_year",
+    "test_boundary_years_accepted[1]",
+    "test_float_year_in_range_is_stored_as_is"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "RVR",
+   "line": 76,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_update_valid_year",
+    "test_boundary_years_accepted[0]",
+    "test_boundary_years_accepted[1]",
+    "test_float_year_in_range_is_stored_as_is"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 76,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_update_valid_year",
+    "test_boundary_years_accepted[0]",
+    "test_boundary_years_accepted[1]",
+    "test_float_year_in_range_is_stored_as_is"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 76,
+   "desc": "'Year updated' -> 'XXYear updatedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_update_valid_year",
+    "test_boundary_years_accepted[0]",
+    "test_boundary_years_accepted[1]",
+    "test_float_year_in_range_is_stored_as_is"
+   ]
+  }
+ ],
+ "mutants_generated": 28
+}

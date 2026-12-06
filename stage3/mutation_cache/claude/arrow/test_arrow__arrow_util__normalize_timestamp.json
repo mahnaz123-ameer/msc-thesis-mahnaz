@@ -1,0 +1,361 @@
+{
+ "key": "77ab30fbffe123978f27919eaa94222902d4b77c",
+ "module": "claude/arrow/test_arrow__arrow_util__normalize_timestamp.py",
+ "target": "arrow__arrow.util__normalize_timestamp",
+ "target_file": "research_projects/arrow/arrow/util.py",
+ "function": "normalize_timestamp",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_seconds_unchanged": "passed",
+  "test_float_seconds_unchanged": "passed",
+  "test_zero_unchanged": "passed",
+  "test_negative_unchanged": "passed",
+  "test_milliseconds_converted": "passed",
+  "test_milliseconds_with_fraction": "passed",
+  "test_microseconds_converted": "passed",
+  "test_microseconds_with_fraction": "passed",
+  "test_ms_and_us_agree": "passed",
+  "test_too_large_raises": "passed",
+  "test_too_large_int_raises": "passed",
+  "test_string_raises_type_error": "passed",
+  "test_none_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 72,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_seconds_unchanged",
+    "test_float_seconds_unchanged",
+    "test_negative_unchanged",
+    "test_milliseconds_converted",
+    "test_milliseconds_with_fraction",
+    "test_microseconds_converted",
+    "test_microseconds_with_fraction",
+    "test_ms_and_us_agree",
+    "test_too_large_raises",
+    "test_too_large_int_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 72,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_seconds_unchanged",
+    "test_float_seconds_unchanged",
+    "test_negative_unchanged",
+    "test_milliseconds_converted",
+    "test_milliseconds_with_fraction",
+    "test_microseconds_converted",
+    "test_microseconds_with_fraction",
+    "test_ms_and_us_agree",
+    "test_too_large_raises",
+    "test_too_large_int_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 72,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_seconds_unchanged",
+    "test_float_seconds_unchanged",
+    "test_negative_unchanged",
+    "test_milliseconds_converted",
+    "test_milliseconds_with_fraction",
+    "test_microseconds_converted",
+    "test_microseconds_with_fraction",
+    "test_ms_and_us_agree",
+    "test_too_large_raises",
+    "test_too_large_int_raises"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 72,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 72,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_milliseconds_converted",
+    "test_milliseconds_with_fraction",
+    "test_microseconds_converted",
+    "test_microseconds_with_fraction",
+    "test_ms_and_us_agree",
+    "test_too_large_raises",
+    "test_too_large_int_raises",
+    "test_string_raises_type_error",
+    "test_none_raises_type_error"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 72,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_seconds_unchanged",
+    "test_float_seconds_unchanged",
+    "test_negative_unchanged"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "COI",
+   "line": 73,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_milliseconds_converted",
+    "test_milliseconds_with_fraction",
+    "test_microseconds_converted",
+    "test_microseconds_with_fraction",
+    "test_ms_and_us_agree",
+    "test_too_large_raises",
+    "test_too_large_int_raises"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 73,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 73,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_milliseconds_converted",
+    "test_milliseconds_with_fraction",
+    "test_microseconds_converted",
+    "test_microseconds_with_fraction",
+    "test_ms_and_us_agree",
+    "test_too_large_raises",
+    "test_too_large_int_raises"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 73,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_milliseconds_converted",
+    "test_milliseconds_with_fraction",
+    "test_microseconds_converted",
+    "test_microseconds_with_fraction",
+    "test_ms_and_us_agree",
+    "test_too_large_raises",
+    "test_too_large_int_raises"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 73,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_milliseconds_converted",
+    "test_milliseconds_with_fraction",
+    "test_ms_and_us_agree"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 73,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_microseconds_converted",
+    "test_microseconds_with_fraction",
+    "test_ms_and_us_agree",
+    "test_too_large_raises",
+    "test_too_large_int_raises"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ASR",
+   "line": 74,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_milliseconds_converted",
+    "test_milliseconds_with_fraction",
+    "test_ms_and_us_agree"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 74,
+   "desc": "1000 -> 1001",
+   "status": "ok",
+   "killed_by": [
+    "test_milliseconds_converted",
+    "test_milliseconds_with_fraction",
+    "test_ms_and_us_agree"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 74,
+   "desc": "1000 -> 999",
+   "status": "ok",
+   "killed_by": [
+    "test_milliseconds_converted",
+    "test_milliseconds_with_fraction",
+    "test_ms_and_us_agree"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "COI",
+   "line": 75,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_microseconds_converted",
+    "test_microseconds_with_fraction",
+    "test_ms_and_us_agree",
+    "test_too_large_raises",
+    "test_too_large_int_raises"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "ROR",
+   "line": 75,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 75,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_microseconds_converted",
+    "test_microseconds_with_fraction",
+    "test_ms_and_us_agree",
+    "test_too_large_raises",
+    "test_too_large_int_raises"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 75,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_microseconds_converted",
+    "test_microseconds_with_fraction",
+    "test_ms_and_us_agree",
+    "test_too_large_raises",
+    "test_too_large_int_raises"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 75,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_microseconds_converted",
+    "test_microseconds_with_fraction",
+    "test_ms_and_us_agree"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 75,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_too_large_raises",
+    "test_too_large_int_raises"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "ASR",
+   "line": 76,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_microseconds_converted",
+    "test_microseconds_with_fraction",
+    "test_ms_and_us_agree"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 76,
+   "desc": "1000000 -> 1000001",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 76,
+   "desc": "1000000 -> 999999",
+   "status": "ok",
+   "killed_by": [
+    "test_microseconds_converted",
+    "test_microseconds_with_fraction"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "RVR",
+   "line": 79,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_seconds_unchanged",
+    "test_float_seconds_unchanged",
+    "test_zero_unchanged",
+    "test_negative_unchanged",
+    "test_milliseconds_converted",
+    "test_milliseconds_with_fraction",
+    "test_microseconds_converted",
+    "test_microseconds_with_fraction"
+   ]
+  }
+ ],
+ "mutants_generated": 25
+}

@@ -1,0 +1,247 @@
+{
+ "key": "dfab46b8230cf6774e6c393b3829701d61b29196",
+ "module": "claude/02_banking_system/test_02_banking_system__loans__calculate_loan_to_value_ratio.py",
+ "target": "02_banking_system__loans__calculate_loan_to_value_ratio",
+ "target_file": "research_projects/02_banking_system/loans.py",
+ "function": "calculate_loan_to_value_ratio",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_typical_ltv": "passed",
+  "test_full_value_loan": "passed",
+  "test_loan_exceeds_asset_value": "passed",
+  "test_zero_loan_amount": "passed",
+  "test_rounding_two_decimals": "passed",
+  "test_rounding_up": "passed",
+  "test_float_inputs": "passed",
+  "test_negative_loan_amount": "passed",
+  "test_zero_asset_value_returns_none": "passed",
+  "test_negative_asset_value_returns_none": "passed",
+  "test_none_asset_value_raises_type_error": "passed",
+  "test_string_loan_amount_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 143,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_typical_ltv",
+    "test_full_value_loan",
+    "test_loan_exceeds_asset_value",
+    "test_zero_loan_amount",
+    "test_rounding_two_decimals",
+    "test_rounding_up",
+    "test_float_inputs",
+    "test_negative_loan_amount",
+    "test_zero_asset_value_returns_none",
+    "test_negative_asset_value_returns_none",
+    "test_string_loan_amount_raises_type_error"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 143,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_asset_value_returns_none"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 143,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_typical_ltv",
+    "test_full_value_loan",
+    "test_loan_exceeds_asset_value",
+    "test_zero_loan_amount",
+    "test_rounding_two_decimals",
+    "test_rounding_up",
+    "test_float_inputs",
+    "test_negative_loan_amount",
+    "test_zero_asset_value_returns_none",
+    "test_negative_asset_value_returns_none",
+    "test_string_loan_amount_raises_type_error"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 143,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_typical_ltv",
+    "test_full_value_loan",
+    "test_loan_exceeds_asset_value",
+    "test_zero_loan_amount",
+    "test_rounding_two_decimals",
+    "test_rounding_up",
+    "test_float_inputs",
+    "test_negative_loan_amount",
+    "test_negative_asset_value_returns_none",
+    "test_string_loan_amount_raises_type_error"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 143,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_asset_value_returns_none"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 143,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_typical_ltv",
+    "test_full_value_loan",
+    "test_loan_exceeds_asset_value",
+    "test_zero_loan_amount",
+    "test_rounding_two_decimals",
+    "test_rounding_up",
+    "test_float_inputs",
+    "test_negative_loan_amount",
+    "test_zero_asset_value_returns_none",
+    "test_none_asset_value_raises_type_error",
+    "test_string_loan_amount_raises_type_error"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 143,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 143,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_asset_value_returns_none"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "RVR",
+   "line": 145,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_typical_ltv",
+    "test_full_value_loan",
+    "test_loan_exceeds_asset_value",
+    "test_zero_loan_amount",
+    "test_rounding_two_decimals",
+    "test_rounding_up",
+    "test_float_inputs",
+    "test_negative_loan_amount",
+    "test_string_loan_amount_raises_type_error"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "AOR",
+   "line": 145,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_typical_ltv",
+    "test_full_value_loan",
+    "test_loan_exceeds_asset_value",
+    "test_rounding_two_decimals",
+    "test_rounding_up",
+    "test_float_inputs",
+    "test_negative_loan_amount"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "AOR",
+   "line": 145,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_typical_ltv",
+    "test_full_value_loan",
+    "test_loan_exceeds_asset_value",
+    "test_rounding_two_decimals",
+    "test_rounding_up",
+    "test_float_inputs",
+    "test_negative_loan_amount"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 145,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_typical_ltv",
+    "test_full_value_loan",
+    "test_loan_exceeds_asset_value",
+    "test_rounding_two_decimals",
+    "test_rounding_up",
+    "test_float_inputs",
+    "test_negative_loan_amount"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 145,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_typical_ltv",
+    "test_full_value_loan",
+    "test_loan_exceeds_asset_value",
+    "test_rounding_two_decimals",
+    "test_rounding_up",
+    "test_float_inputs",
+    "test_negative_loan_amount"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 145,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_rounding_two_decimals",
+    "test_rounding_up"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 145,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_rounding_two_decimals",
+    "test_rounding_up"
+   ]
+  }
+ ],
+ "mutants_generated": 15
+}

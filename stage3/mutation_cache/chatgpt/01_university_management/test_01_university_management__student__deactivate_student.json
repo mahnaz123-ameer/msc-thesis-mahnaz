@@ -1,0 +1,172 @@
+{
+ "key": "96dcf59a4ab429c14d4b2a57c8391fcbfea8a217",
+ "module": "chatgpt/01_university_management/test_01_university_management__student__deactivate_student.py",
+ "target": "01_university_management__student__deactivate_student",
+ "target_file": "research_projects/01_university_management/student.py",
+ "function": "deactivate_student",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_deactivate_student_01_normal_example": "passed",
+  "test_deactivate_student_02_empty_students": "passed",
+  "test_deactivate_student_03_none_input_students": "passed",
+  "test_deactivate_student_04_unmatched_key_students": "passed",
+  "test_deactivate_student_05_empty_string_student_id": "passed",
+  "test_deactivate_student_06_missing_value_student_id": "passed",
+  "test_deactivate_student_07_none_input_student_id": "passed",
+  "test_deactivate_student_08_alternate_value_student_id": "passed",
+  "test_deactivate_student_09_combined_boundary_inputs": "passed",
+  "test_deactivate_student_10_combined_boundary_inputs": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 41,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_student_02_empty_students",
+    "test_deactivate_student_04_unmatched_key_students",
+    "test_deactivate_student_05_empty_string_student_id",
+    "test_deactivate_student_06_missing_value_student_id",
+    "test_deactivate_student_07_none_input_student_id",
+    "test_deactivate_student_08_alternate_value_student_id",
+    "test_deactivate_student_09_combined_boundary_inputs"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 41,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_student_02_empty_students",
+    "test_deactivate_student_04_unmatched_key_students",
+    "test_deactivate_student_05_empty_string_student_id",
+    "test_deactivate_student_06_missing_value_student_id",
+    "test_deactivate_student_07_none_input_student_id",
+    "test_deactivate_student_08_alternate_value_student_id",
+    "test_deactivate_student_09_combined_boundary_inputs"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 42,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_student_02_empty_students",
+    "test_deactivate_student_04_unmatched_key_students",
+    "test_deactivate_student_05_empty_string_student_id",
+    "test_deactivate_student_06_missing_value_student_id",
+    "test_deactivate_student_07_none_input_student_id",
+    "test_deactivate_student_08_alternate_value_student_id",
+    "test_deactivate_student_09_combined_boundary_inputs"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 42,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 42,
+   "desc": "'Student not found' -> 'XXStudent not foundXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "UOD",
+   "line": 43,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 43,
+   "desc": "'active' -> 'XXactiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_student_01_normal_example"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 44,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 44,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 44,
+   "desc": "'Student already inactive' -> 'XXStudent already inactiveXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 45,
+   "desc": "'active' -> 'XXactiveXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 45,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "RVR",
+   "line": 46,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_student_01_normal_example"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 46,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 46,
+   "desc": "'Student deactivated' -> 'XXStudent deactivatedXX'",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 15
+}

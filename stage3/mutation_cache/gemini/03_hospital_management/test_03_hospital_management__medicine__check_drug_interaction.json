@@ -1,0 +1,56 @@
+{
+ "key": "4c52a311de5ae4b4bb5112be2dd57ed08a143b7a",
+ "module": "gemini/03_hospital_management/test_03_hospital_management__medicine__check_drug_interaction.py",
+ "target": "03_hospital_management__medicine__check_drug_interaction",
+ "target_file": "research_projects/03_hospital_management/medicine.py",
+ "function": "check_drug_interaction",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_interaction_exists": "passed",
+  "test_interaction_exists_reversed_order": "passed",
+  "test_no_interaction": "passed",
+  "test_empty_database": "passed",
+  "test_same_drug_comparison": "passed",
+  "test_same_drug_no_self_interaction": "passed",
+  "test_case_sensitivity": "passed",
+  "test_invalid_database_type": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 106,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_interaction_exists",
+    "test_interaction_exists_reversed_order",
+    "test_no_interaction",
+    "test_empty_database",
+    "test_same_drug_comparison",
+    "test_same_drug_no_self_interaction",
+    "test_case_sensitivity",
+    "test_invalid_database_type"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 106,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_interaction_exists",
+    "test_interaction_exists_reversed_order",
+    "test_no_interaction",
+    "test_empty_database",
+    "test_same_drug_comparison",
+    "test_same_drug_no_self_interaction",
+    "test_case_sensitivity",
+    "test_invalid_database_type"
+   ]
+  }
+ ],
+ "mutants_generated": 2
+}

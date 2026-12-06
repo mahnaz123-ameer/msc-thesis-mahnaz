@@ -1,0 +1,240 @@
+{
+ "key": "645f5692da9008da1608d664139d5a88bdd4f607",
+ "module": "gemini/05_ride_sharing/test_05_ride_sharing__driver__go_online.py",
+ "target": "05_ride_sharing__driver__go_online",
+ "target_file": "research_projects/05_ride_sharing/driver.py",
+ "function": "go_online",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_go_online_normal": "passed",
+  "test_go_online_already_online": "passed",
+  "test_go_online_not_found": "passed",
+  "test_go_online_not_verified": "passed",
+  "test_go_online_inactive": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 33,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_go_online_normal",
+    "test_go_online_already_online",
+    "test_go_online_not_found",
+    "test_go_online_not_verified",
+    "test_go_online_inactive"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 33,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_go_online_normal",
+    "test_go_online_already_online",
+    "test_go_online_not_found",
+    "test_go_online_not_verified",
+    "test_go_online_inactive"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 34,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_go_online_not_found"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 34,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_go_online_not_found"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 34,
+   "desc": "'Driver not found' -> 'XXDriver not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_go_online_not_found"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "UOD",
+   "line": 35,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_go_online_normal",
+    "test_go_online_already_online",
+    "test_go_online_not_verified",
+    "test_go_online_inactive"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 35,
+   "desc": "'verified' -> 'XXverifiedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_go_online_normal",
+    "test_go_online_already_online",
+    "test_go_online_not_verified",
+    "test_go_online_inactive"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 36,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_go_online_not_verified"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 36,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_go_online_not_verified"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 36,
+   "desc": "'Driver not verified' -> 'XXDriver not verifiedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_go_online_not_verified"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "UOD",
+   "line": 37,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_go_online_normal",
+    "test_go_online_already_online",
+    "test_go_online_inactive"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 37,
+   "desc": "'active' -> 'XXactiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_go_online_normal",
+    "test_go_online_already_online",
+    "test_go_online_inactive"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "RVR",
+   "line": 38,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_go_online_inactive"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 38,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_go_online_inactive"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 38,
+   "desc": "'Driver account is inactive' -> 'XXDriver account is inactiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_go_online_inactive"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 39,
+   "desc": "'online' -> 'XXonlineXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_go_online_normal"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 39,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_go_online_normal"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "RVR",
+   "line": 40,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_go_online_normal",
+    "test_go_online_already_online"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 40,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_go_online_normal",
+    "test_go_online_already_online"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 40,
+   "desc": "'Driver is now online' -> 'XXDriver is now onlineXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_go_online_normal",
+    "test_go_online_already_online"
+   ]
+  }
+ ],
+ "mutants_generated": 20
+}

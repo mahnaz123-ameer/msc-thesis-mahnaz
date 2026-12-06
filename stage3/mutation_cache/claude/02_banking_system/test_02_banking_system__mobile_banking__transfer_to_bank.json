@@ -1,0 +1,486 @@
+{
+ "key": "2c74192546ba3163cc8197d092d44c705a3cc4c2",
+ "module": "claude/02_banking_system/test_02_banking_system__mobile_banking__transfer_to_bank.py",
+ "target": "02_banking_system__mobile_banking__transfer_to_bank",
+ "target_file": "research_projects/02_banking_system/mobile_banking.py",
+ "function": "transfer_to_bank",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_successful_transfer": "passed",
+  "test_minimum_transfer": "passed",
+  "test_fee_rounded_to_two_decimals": "passed",
+  "test_exact_balance_for_total": "passed",
+  "test_insufficient_due_to_fee": "passed",
+  "test_below_minimum": "passed",
+  "test_zero_amount": "passed",
+  "test_negative_amount": "passed",
+  "test_wallet_not_found": "passed",
+  "test_empty_wallets": "passed",
+  "test_none_amount_raises": "passed",
+  "test_string_amount_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 132,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_transfer",
+    "test_minimum_transfer",
+    "test_fee_rounded_to_two_decimals",
+    "test_exact_balance_for_total",
+    "test_insufficient_due_to_fee",
+    "test_below_minimum",
+    "test_zero_amount",
+    "test_negative_amount",
+    "test_wallet_not_found",
+    "test_empty_wallets",
+    "test_none_amount_raises",
+    "test_string_amount_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 132,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_transfer",
+    "test_minimum_transfer",
+    "test_fee_rounded_to_two_decimals",
+    "test_exact_balance_for_total",
+    "test_insufficient_due_to_fee",
+    "test_below_minimum",
+    "test_zero_amount",
+    "test_negative_amount",
+    "test_wallet_not_found",
+    "test_empty_wallets",
+    "test_none_amount_raises",
+    "test_string_amount_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 133,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_wallet_not_found",
+    "test_empty_wallets"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 133,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_wallet_not_found",
+    "test_empty_wallets"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 133,
+   "desc": "'Wallet not found' -> 'XXWallet not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_wallet_not_found",
+    "test_empty_wallets"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 134,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_transfer",
+    "test_minimum_transfer",
+    "test_fee_rounded_to_two_decimals",
+    "test_exact_balance_for_total",
+    "test_insufficient_due_to_fee",
+    "test_below_minimum",
+    "test_zero_amount",
+    "test_negative_amount"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 134,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_minimum_transfer"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 134,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_transfer",
+    "test_fee_rounded_to_two_decimals",
+    "test_exact_balance_for_total",
+    "test_insufficient_due_to_fee",
+    "test_below_minimum",
+    "test_zero_amount",
+    "test_negative_amount"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 134,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_transfer",
+    "test_minimum_transfer",
+    "test_fee_rounded_to_two_decimals",
+    "test_exact_balance_for_total",
+    "test_insufficient_due_to_fee",
+    "test_below_minimum",
+    "test_zero_amount",
+    "test_negative_amount"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 134,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_minimum_transfer",
+    "test_below_minimum",
+    "test_zero_amount",
+    "test_negative_amount"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 134,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_transfer",
+    "test_fee_rounded_to_two_decimals",
+    "test_exact_balance_for_total",
+    "test_insufficient_due_to_fee",
+    "test_none_amount_raises",
+    "test_string_amount_raises"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 134,
+   "desc": "50 -> 51",
+   "status": "ok",
+   "killed_by": [
+    "test_minimum_transfer"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 134,
+   "desc": "50 -> 49",
+   "status": "ok",
+   "killed_by": [
+    "test_below_minimum"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "RVR",
+   "line": 135,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_below_minimum",
+    "test_zero_amount",
+    "test_negative_amount"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 135,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_below_minimum",
+    "test_zero_amount",
+    "test_negative_amount"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 135,
+   "desc": "'Minimum transfer is 50' -> 'XXMinimum transfer is 50XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_below_minimum",
+    "test_zero_amount",
+    "test_negative_amount"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "AOR",
+   "line": 136,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_transfer",
+    "test_minimum_transfer",
+    "test_fee_rounded_to_two_decimals",
+    "test_exact_balance_for_total"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 136,
+   "desc": "0.015 -> 1.015",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_transfer",
+    "test_minimum_transfer",
+    "test_fee_rounded_to_two_decimals",
+    "test_exact_balance_for_total"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 136,
+   "desc": "0.015 -> -0.985",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_transfer",
+    "test_minimum_transfer",
+    "test_fee_rounded_to_two_decimals",
+    "test_exact_balance_for_total",
+    "test_insufficient_due_to_fee"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 136,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_fee_rounded_to_two_decimals"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 136,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_minimum_transfer"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "AOR",
+   "line": 137,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_transfer",
+    "test_minimum_transfer",
+    "test_exact_balance_for_total",
+    "test_insufficient_due_to_fee"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "COI",
+   "line": 138,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_transfer",
+    "test_minimum_transfer",
+    "test_fee_rounded_to_two_decimals",
+    "test_exact_balance_for_total",
+    "test_insufficient_due_to_fee"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "ROR",
+   "line": 138,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_exact_balance_for_total"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "ROR",
+   "line": 138,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_transfer",
+    "test_minimum_transfer",
+    "test_fee_rounded_to_two_decimals",
+    "test_insufficient_due_to_fee"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "ROR",
+   "line": 138,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_transfer",
+    "test_minimum_transfer",
+    "test_fee_rounded_to_two_decimals",
+    "test_exact_balance_for_total",
+    "test_insufficient_due_to_fee"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "ROR",
+   "line": 138,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_exact_balance_for_total",
+    "test_insufficient_due_to_fee"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "ROR",
+   "line": 138,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_transfer",
+    "test_minimum_transfer",
+    "test_fee_rounded_to_two_decimals"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 138,
+   "desc": "'balance' -> 'XXbalanceXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_transfer",
+    "test_minimum_transfer",
+    "test_fee_rounded_to_two_decimals",
+    "test_exact_balance_for_total",
+    "test_insufficient_due_to_fee"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "RVR",
+   "line": 139,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_insufficient_due_to_fee"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "CRP",
+   "line": 139,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_insufficient_due_to_fee"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "CRP",
+   "line": 139,
+   "desc": "'Insufficient balance' -> 'XXInsufficient balanceXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_insufficient_due_to_fee"
+   ]
+  },
+  {
+   "id": "m032",
+   "op": "ASR",
+   "line": 140,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_transfer",
+    "test_minimum_transfer",
+    "test_exact_balance_for_total"
+   ]
+  },
+  {
+   "id": "m033",
+   "op": "CRP",
+   "line": 140,
+   "desc": "'balance' -> 'XXbalanceXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_transfer",
+    "test_minimum_transfer",
+    "test_fee_rounded_to_two_decimals",
+    "test_exact_balance_for_total"
+   ]
+  },
+  {
+   "id": "m034",
+   "op": "RVR",
+   "line": 141,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_transfer",
+    "test_minimum_transfer",
+    "test_fee_rounded_to_two_decimals",
+    "test_exact_balance_for_total"
+   ]
+  },
+  {
+   "id": "m035",
+   "op": "CRP",
+   "line": 141,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_transfer",
+    "test_minimum_transfer",
+    "test_exact_balance_for_total"
+   ]
+  }
+ ],
+ "mutants_generated": 36
+}

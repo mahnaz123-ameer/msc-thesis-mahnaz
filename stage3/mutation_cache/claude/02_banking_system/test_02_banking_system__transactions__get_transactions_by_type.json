@@ -1,0 +1,137 @@
+{
+ "key": "ab29e205199bdfc8471ddb98a54dcd4967c203ed",
+ "module": "claude/02_banking_system/test_02_banking_system__transactions__get_transactions_by_type.py",
+ "target": "02_banking_system__transactions__get_transactions_by_type",
+ "target_file": "research_projects/02_banking_system/transactions.py",
+ "function": "get_transactions_by_type",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_filter_deposits": "passed",
+  "test_filter_single_match": "passed",
+  "test_no_match_returns_empty": "passed",
+  "test_case_sensitive": "passed",
+  "test_unknown_account": "passed",
+  "test_empty_history": "passed",
+  "test_other_account_not_included": "passed",
+  "test_returns_new_list_with_same_objects": "passed",
+  "test_order_preserved": "passed",
+  "test_none_type_matches_nothing": "passed",
+  "test_missing_type_key_raises": "passed",
+  "test_none_history_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 55,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_filter_deposits",
+    "test_filter_single_match",
+    "test_no_match_returns_empty",
+    "test_case_sensitive",
+    "test_unknown_account",
+    "test_empty_history",
+    "test_other_account_not_included",
+    "test_returns_new_list_with_same_objects",
+    "test_order_preserved",
+    "test_none_type_matches_nothing",
+    "test_missing_type_key_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 55,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_filter_deposits",
+    "test_filter_single_match",
+    "test_other_account_not_included",
+    "test_returns_new_list_with_same_objects",
+    "test_order_preserved",
+    "test_none_type_matches_nothing"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 55,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_filter_single_match",
+    "test_none_type_matches_nothing"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 55,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_filter_deposits",
+    "test_filter_single_match",
+    "test_no_match_returns_empty",
+    "test_case_sensitive",
+    "test_other_account_not_included",
+    "test_returns_new_list_with_same_objects",
+    "test_order_preserved",
+    "test_none_type_matches_nothing"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 55,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_filter_deposits",
+    "test_no_match_returns_empty",
+    "test_case_sensitive",
+    "test_order_preserved",
+    "test_none_type_matches_nothing"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 55,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_filter_deposits",
+    "test_filter_single_match",
+    "test_no_match_returns_empty",
+    "test_case_sensitive",
+    "test_other_account_not_included",
+    "test_returns_new_list_with_same_objects",
+    "test_order_preserved",
+    "test_none_type_matches_nothing"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 55,
+   "desc": "'type' -> 'XXtypeXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_filter_deposits",
+    "test_filter_single_match",
+    "test_no_match_returns_empty",
+    "test_case_sensitive",
+    "test_other_account_not_included",
+    "test_returns_new_list_with_same_objects",
+    "test_order_preserved",
+    "test_none_type_matches_nothing"
+   ]
+  }
+ ],
+ "mutants_generated": 7
+}

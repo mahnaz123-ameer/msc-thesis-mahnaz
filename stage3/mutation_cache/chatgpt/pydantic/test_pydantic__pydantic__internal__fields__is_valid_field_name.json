@@ -1,0 +1,45 @@
+{
+ "key": "a9561ad535b51c8788cb3e5939521ea28cf6e691",
+ "module": "chatgpt/pydantic/test_pydantic__pydantic__internal__fields__is_valid_field_name.py",
+ "target": "pydantic__pydantic._internal._fields__is_valid_field_name",
+ "target_file": "research_projects/pydantic/pydantic/_internal/_fields.py",
+ "function": "is_valid_field_name",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_is_valid_field_name_case_1": "passed",
+  "test_is_valid_field_name_case_2": "passed",
+  "test_is_valid_field_name_case_3": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 796,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_is_valid_field_name_case_1",
+    "test_is_valid_field_name_case_2",
+    "test_is_valid_field_name_case_3"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "UOD",
+   "line": 796,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 796,
+   "desc": "'_' -> 'XX_XX'",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 3
+}

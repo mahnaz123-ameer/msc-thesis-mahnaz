@@ -1,0 +1,607 @@
+{
+ "key": "fe1d1b4ab2392d6c9149e2838ef4bed399398ea6",
+ "module": "claude/rich/test_rich__rich__unicode_data___init____load.py",
+ "target": "rich__rich._unicode_data.__init____load",
+ "target_file": "research_projects/rich/rich/_unicode_data/__init__.py",
+ "function": "load",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_latest_returns_cell_table": "passed",
+  "test_default_argument_matches_latest": "passed",
+  "test_auto_without_environment_variable_uses_latest": "passed",
+  "test_auto_uses_environment_variable": "passed",
+  "test_auto_accepts_short_environment_version": "passed",
+  "test_auto_with_invalid_environment_variable_uses_latest": "passed",
+  "test_auto_with_empty_environment_variable_uses_latest": "passed",
+  "test_auto_with_latest_in_environment_uses_latest": "passed",
+  "test_explicit_version_ignores_environment_variable": "passed",
+  "test_exact_version_is_loaded": "passed",
+  "test_major_only_version_is_padded": "passed",
+  "test_major_minor_version_is_padded": "passed",
+  "test_extra_version_components_are_ignored": "passed",
+  "test_unknown_patch_version_uses_previous_version": "passed",
+  "test_version_older_than_all_uses_earliest": "passed",
+  "test_zero_version_uses_earliest": "passed",
+  "test_version_newer_than_all_uses_latest": "passed",
+  "test_invalid_version_string_uses_latest": "passed",
+  "test_empty_version_string_uses_latest": "passed",
+  "test_malformed_dotted_version_uses_latest": "passed",
+  "test_repeated_call_returns_cached_object": "passed",
+  "test_widths_are_valid_ordered_ranges": "passed",
+  "test_none_version_raises_error": "passed",
+  "test_integer_version_raises_error": "passed",
+  "test_unhashable_version_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 53,
+   "desc": "'auto' -> 'XXautoXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "COI",
+   "line": 60,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_auto_uses_environment_variable",
+    "test_auto_accepts_short_environment_version",
+    "test_explicit_version_ignores_environment_variable",
+    "test_exact_version_is_loaded",
+    "test_major_only_version_is_padded",
+    "test_major_minor_version_is_padded",
+    "test_extra_version_components_are_ignored",
+    "test_unknown_patch_version_uses_previous_version",
+    "test_version_older_than_all_uses_earliest",
+    "test_zero_version_uses_earliest",
+    "test_none_version_raises_error",
+    "test_integer_version_raises_error"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 60,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_auto_uses_environment_variable",
+    "test_auto_accepts_short_environment_version",
+    "test_explicit_version_ignores_environment_variable",
+    "test_exact_version_is_loaded",
+    "test_major_only_version_is_padded",
+    "test_major_minor_version_is_padded",
+    "test_extra_version_components_are_ignored",
+    "test_unknown_patch_version_uses_previous_version",
+    "test_version_older_than_all_uses_earliest",
+    "test_zero_version_uses_earliest"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 60,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_explicit_version_ignores_environment_variable",
+    "test_exact_version_is_loaded",
+    "test_major_only_version_is_padded",
+    "test_major_minor_version_is_padded",
+    "test_extra_version_components_are_ignored",
+    "test_unknown_patch_version_uses_previous_version",
+    "test_version_older_than_all_uses_earliest",
+    "test_zero_version_uses_earliest"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 60,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_auto_uses_environment_variable",
+    "test_auto_accepts_short_environment_version"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 60,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 60,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_auto_uses_environment_variable",
+    "test_auto_accepts_short_environment_version",
+    "test_explicit_version_ignores_environment_variable",
+    "test_exact_version_is_loaded",
+    "test_major_only_version_is_padded",
+    "test_major_minor_version_is_padded",
+    "test_extra_version_components_are_ignored",
+    "test_unknown_patch_version_uses_previous_version",
+    "test_version_older_than_all_uses_earliest",
+    "test_zero_version_uses_earliest",
+    "test_none_version_raises_error",
+    "test_integer_version_raises_error"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 60,
+   "desc": "'auto' -> 'XXautoXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_auto_uses_environment_variable",
+    "test_auto_accepts_short_environment_version"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 61,
+   "desc": "'UNICODE_VERSION' -> 'XXUNICODE_VERSIONXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_auto_uses_environment_variable",
+    "test_auto_accepts_short_environment_version"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 61,
+   "desc": "'latest' -> 'XXlatestXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 67,
+   "desc": "'latest' -> 'XXlatestXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "COI",
+   "line": 69,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_auto_uses_environment_variable",
+    "test_auto_accepts_short_environment_version",
+    "test_explicit_version_ignores_environment_variable",
+    "test_exact_version_is_loaded",
+    "test_major_only_version_is_padded",
+    "test_major_minor_version_is_padded",
+    "test_extra_version_components_are_ignored",
+    "test_unknown_patch_version_uses_previous_version",
+    "test_version_older_than_all_uses_earliest",
+    "test_zero_version_uses_earliest",
+    "test_none_version_raises_error",
+    "test_integer_version_raises_error"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 69,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_auto_uses_environment_variable",
+    "test_auto_accepts_short_environment_version",
+    "test_explicit_version_ignores_environment_variable",
+    "test_exact_version_is_loaded",
+    "test_major_only_version_is_padded",
+    "test_major_minor_version_is_padded",
+    "test_extra_version_components_are_ignored",
+    "test_unknown_patch_version_uses_previous_version",
+    "test_version_older_than_all_uses_earliest",
+    "test_zero_version_uses_earliest"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 69,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_auto_uses_environment_variable",
+    "test_auto_accepts_short_environment_version",
+    "test_explicit_version_ignores_environment_variable",
+    "test_exact_version_is_loaded",
+    "test_major_only_version_is_padded",
+    "test_major_minor_version_is_padded",
+    "test_extra_version_components_are_ignored",
+    "test_unknown_patch_version_uses_previous_version",
+    "test_version_older_than_all_uses_earliest",
+    "test_zero_version_uses_earliest"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 69,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 69,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "ROR",
+   "line": 69,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_auto_uses_environment_variable",
+    "test_auto_accepts_short_environment_version",
+    "test_explicit_version_ignores_environment_variable",
+    "test_exact_version_is_loaded",
+    "test_major_only_version_is_padded",
+    "test_major_minor_version_is_padded",
+    "test_extra_version_components_are_ignored",
+    "test_unknown_patch_version_uses_previous_version",
+    "test_version_older_than_all_uses_earliest",
+    "test_zero_version_uses_earliest",
+    "test_none_version_raises_error",
+    "test_integer_version_raises_error"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 69,
+   "desc": "'latest' -> 'XXlatestXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m018",
+   "op": "UOD",
+   "line": 70,
+   "desc": "remove USub",
+   "status": "ok",
+   "killed_by": [
+    "test_version_newer_than_all_uses_latest",
+    "test_invalid_version_string_uses_latest",
+    "test_empty_version_string_uses_latest",
+    "test_malformed_dotted_version_uses_latest"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 70,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_version_newer_than_all_uses_latest",
+    "test_invalid_version_string_uses_latest",
+    "test_empty_version_string_uses_latest",
+    "test_malformed_dotted_version_uses_latest"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 70,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_version_newer_than_all_uses_latest",
+    "test_invalid_version_string_uses_latest",
+    "test_empty_version_string_uses_latest",
+    "test_malformed_dotted_version_uses_latest"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "UOD",
+   "line": 75,
+   "desc": "remove USub",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_version_string_uses_latest",
+    "test_empty_version_string_uses_latest",
+    "test_malformed_dotted_version_uses_latest"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 75,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_version_string_uses_latest",
+    "test_empty_version_string_uses_latest",
+    "test_malformed_dotted_version_uses_latest"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 75,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_version_string_uses_latest",
+    "test_empty_version_string_uses_latest",
+    "test_malformed_dotted_version_uses_latest"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "COI",
+   "line": 78,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_auto_uses_environment_variable",
+    "test_auto_accepts_short_environment_version",
+    "test_exact_version_is_loaded",
+    "test_major_only_version_is_padded",
+    "test_major_minor_version_is_padded",
+    "test_extra_version_components_are_ignored",
+    "test_unknown_patch_version_uses_previous_version",
+    "test_version_older_than_all_uses_earliest",
+    "test_zero_version_uses_earliest",
+    "test_version_newer_than_all_uses_latest",
+    "test_invalid_version_string_uses_latest",
+    "test_empty_version_string_uses_latest",
+    "test_malformed_dotted_version_uses_latest"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "ROR",
+   "line": 78,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_auto_uses_environment_variable",
+    "test_auto_accepts_short_environment_version",
+    "test_exact_version_is_loaded",
+    "test_major_only_version_is_padded",
+    "test_major_minor_version_is_padded",
+    "test_extra_version_components_are_ignored",
+    "test_unknown_patch_version_uses_previous_version",
+    "test_version_older_than_all_uses_earliest",
+    "test_zero_version_uses_earliest",
+    "test_version_newer_than_all_uses_latest",
+    "test_invalid_version_string_uses_latest",
+    "test_empty_version_string_uses_latest",
+    "test_malformed_dotted_version_uses_latest"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 80,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_version_older_than_all_uses_earliest",
+    "test_zero_version_uses_earliest"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 80,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_version_older_than_all_uses_earliest",
+    "test_zero_version_uses_earliest"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "AOR",
+   "line": 80,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_patch_version_uses_previous_version",
+    "test_version_older_than_all_uses_earliest",
+    "test_zero_version_uses_earliest",
+    "test_version_newer_than_all_uses_latest"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "CRP",
+   "line": 80,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_patch_version_uses_previous_version",
+    "test_version_newer_than_all_uses_latest"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "CRP",
+   "line": 80,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_patch_version_uses_previous_version",
+    "test_version_newer_than_all_uses_latest"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "CRP",
+   "line": 82,
+   "desc": "'.' -> 'XX.XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_latest_returns_cell_table",
+    "test_default_argument_matches_latest",
+    "test_auto_without_environment_variable_uses_latest",
+    "test_auto_uses_environment_variable",
+    "test_auto_accepts_short_environment_version",
+    "test_auto_with_invalid_environment_variable_uses_latest",
+    "test_auto_with_empty_environment_variable_uses_latest",
+    "test_auto_with_latest_in_environment_uses_latest",
+    "test_explicit_version_ignores_environment_variable",
+    "test_exact_version_is_loaded",
+    "test_major_only_version_is_padded",
+    "test_major_minor_version_is_padded",
+    "test_extra_version_components_are_ignored",
+    "test_unknown_patch_version_uses_previous_version",
+    "test_version_older_than_all_uses_earliest",
+    "test_zero_version_uses_earliest",
+    "test_version_newer_than_all_uses_latest",
+    "test_invalid_version_string_uses_latest",
+    "test_empty_version_string_uses_latest",
+    "test_malformed_dotted_version_uses_latest",
+    "test_repeated_call_returns_cached_object",
+    "test_widths_are_valid_ordered_ranges"
+   ]
+  },
+  {
+   "id": "m032",
+   "op": "CRP",
+   "line": 82,
+   "desc": "'-' -> 'XX-XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_latest_returns_cell_table",
+    "test_default_argument_matches_latest",
+    "test_auto_without_environment_variable_uses_latest",
+    "test_auto_uses_environment_variable",
+    "test_auto_accepts_short_environment_version",
+    "test_auto_with_invalid_environment_variable_uses_latest",
+    "test_auto_with_empty_environment_variable_uses_latest",
+    "test_auto_with_latest_in_environment_uses_latest",
+    "test_explicit_version_ignores_environment_variable",
+    "test_exact_version_is_loaded",
+    "test_major_only_version_is_padded",
+    "test_major_minor_version_is_padded",
+    "test_extra_version_components_are_ignored",
+    "test_unknown_patch_version_uses_previous_version",
+    "test_version_older_than_all_uses_earliest",
+    "test_zero_version_uses_earliest",
+    "test_version_newer_than_all_uses_latest",
+    "test_invalid_version_string_uses_latest",
+    "test_empty_version_string_uses_latest",
+    "test_malformed_dotted_version_uses_latest",
+    "test_repeated_call_returns_cached_object",
+    "test_widths_are_valid_ordered_ranges"
+   ]
+  },
+  {
+   "id": "m033",
+   "op": "CRP",
+   "line": 84,
+   "desc": "'rich._unicode_data' -> 'XXrich._unicode_dataXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_latest_returns_cell_table",
+    "test_default_argument_matches_latest",
+    "test_auto_without_environment_variable_uses_latest",
+    "test_auto_uses_environment_variable",
+    "test_auto_accepts_short_environment_version",
+    "test_auto_with_invalid_environment_variable_uses_latest",
+    "test_auto_with_empty_environment_variable_uses_latest",
+    "test_auto_with_latest_in_environment_uses_latest",
+    "test_explicit_version_ignores_environment_variable",
+    "test_exact_version_is_loaded",
+    "test_major_only_version_is_padded",
+    "test_major_minor_version_is_padded",
+    "test_extra_version_components_are_ignored",
+    "test_unknown_patch_version_uses_previous_version",
+    "test_version_older_than_all_uses_earliest",
+    "test_zero_version_uses_earliest",
+    "test_version_newer_than_all_uses_latest",
+    "test_invalid_version_string_uses_latest",
+    "test_empty_version_string_uses_latest",
+    "test_malformed_dotted_version_uses_latest",
+    "test_repeated_call_returns_cached_object",
+    "test_widths_are_valid_ordered_ranges"
+   ]
+  },
+  {
+   "id": "m034",
+   "op": "COI",
+   "line": 85,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_latest_returns_cell_table",
+    "test_default_argument_matches_latest",
+    "test_auto_without_environment_variable_uses_latest",
+    "test_auto_uses_environment_variable",
+    "test_auto_accepts_short_environment_version",
+    "test_auto_with_invalid_environment_variable_uses_latest",
+    "test_auto_with_empty_environment_variable_uses_latest",
+    "test_auto_with_latest_in_environment_uses_latest",
+    "test_explicit_version_ignores_environment_variable",
+    "test_exact_version_is_loaded",
+    "test_major_only_version_is_padded",
+    "test_major_minor_version_is_padded",
+    "test_extra_version_components_are_ignored",
+    "test_unknown_patch_version_uses_previous_version",
+    "test_version_older_than_all_uses_earliest",
+    "test_zero_version_uses_earliest",
+    "test_version_newer_than_all_uses_latest",
+    "test_invalid_version_string_uses_latest",
+    "test_empty_version_string_uses_latest",
+    "test_malformed_dotted_version_uses_latest",
+    "test_repeated_call_returns_cached_object",
+    "test_widths_are_valid_ordered_ranges"
+   ]
+  },
+  {
+   "id": "m035",
+   "op": "RVR",
+   "line": 87,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_latest_returns_cell_table",
+    "test_auto_uses_environment_variable",
+    "test_auto_accepts_short_environment_version",
+    "test_explicit_version_ignores_environment_variable",
+    "test_exact_version_is_loaded",
+    "test_major_only_version_is_padded",
+    "test_major_minor_version_is_padded",
+    "test_extra_version_components_are_ignored",
+    "test_unknown_patch_version_uses_previous_version",
+    "test_version_older_than_all_uses_earliest",
+    "test_zero_version_uses_earliest",
+    "test_widths_are_valid_ordered_ranges"
+   ]
+  }
+ ],
+ "mutants_generated": 36
+}

@@ -1,0 +1,476 @@
+{
+ "key": "5b3af18671e8631c0145b95c44583a96914a6d8f",
+ "module": "chatgpt/03_hospital_management/test_03_hospital_management__billing__apply_insurance.py",
+ "target": "03_hospital_management__billing__apply_insurance",
+ "target_file": "research_projects/03_hospital_management/billing.py",
+ "function": "apply_insurance",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_apply_insurance_01_normal_example": "passed",
+  "test_apply_insurance_02_zero_total_bill": "passed",
+  "test_apply_insurance_03_one_total_bill": "passed",
+  "test_apply_insurance_04_total_bill": "passed",
+  "test_apply_insurance_05_negative_total_bill": "passed",
+  "test_apply_insurance_06_lower_boundary_total_bill": "passed",
+  "test_apply_insurance_07_upper_boundary_total_bill": "passed",
+  "test_apply_insurance_08_zero_insurance_coverage_percent": "passed",
+  "test_apply_insurance_09_one_insurance_coverage_percent": "passed",
+  "test_apply_insurance_10_insurance_coverage_percent": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 62,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_insurance_01_normal_example",
+    "test_apply_insurance_02_zero_total_bill",
+    "test_apply_insurance_03_one_total_bill",
+    "test_apply_insurance_04_total_bill",
+    "test_apply_insurance_05_negative_total_bill",
+    "test_apply_insurance_06_lower_boundary_total_bill",
+    "test_apply_insurance_07_upper_boundary_total_bill",
+    "test_apply_insurance_08_zero_insurance_coverage_percent",
+    "test_apply_insurance_09_one_insurance_coverage_percent",
+    "test_apply_insurance_10_insurance_coverage_percent"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 62,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_insurance_05_negative_total_bill"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 62,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_insurance_02_zero_total_bill"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 62,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_insurance_01_normal_example",
+    "test_apply_insurance_03_one_total_bill",
+    "test_apply_insurance_04_total_bill",
+    "test_apply_insurance_05_negative_total_bill",
+    "test_apply_insurance_06_lower_boundary_total_bill",
+    "test_apply_insurance_07_upper_boundary_total_bill",
+    "test_apply_insurance_08_zero_insurance_coverage_percent",
+    "test_apply_insurance_09_one_insurance_coverage_percent",
+    "test_apply_insurance_10_insurance_coverage_percent"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 62,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_insurance_01_normal_example",
+    "test_apply_insurance_02_zero_total_bill",
+    "test_apply_insurance_03_one_total_bill",
+    "test_apply_insurance_04_total_bill",
+    "test_apply_insurance_05_negative_total_bill",
+    "test_apply_insurance_06_lower_boundary_total_bill",
+    "test_apply_insurance_07_upper_boundary_total_bill",
+    "test_apply_insurance_08_zero_insurance_coverage_percent",
+    "test_apply_insurance_09_one_insurance_coverage_percent",
+    "test_apply_insurance_10_insurance_coverage_percent"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 62,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_insurance_02_zero_total_bill",
+    "test_apply_insurance_05_negative_total_bill"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 62,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_insurance_01_normal_example",
+    "test_apply_insurance_03_one_total_bill",
+    "test_apply_insurance_04_total_bill",
+    "test_apply_insurance_06_lower_boundary_total_bill",
+    "test_apply_insurance_07_upper_boundary_total_bill",
+    "test_apply_insurance_08_zero_insurance_coverage_percent",
+    "test_apply_insurance_09_one_insurance_coverage_percent",
+    "test_apply_insurance_10_insurance_coverage_percent"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 62,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_insurance_02_zero_total_bill"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 62,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_insurance_05_negative_total_bill"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 62,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_insurance_08_zero_insurance_coverage_percent"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 62,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_insurance_01_normal_example",
+    "test_apply_insurance_02_zero_total_bill",
+    "test_apply_insurance_03_one_total_bill",
+    "test_apply_insurance_04_total_bill",
+    "test_apply_insurance_06_lower_boundary_total_bill",
+    "test_apply_insurance_07_upper_boundary_total_bill",
+    "test_apply_insurance_09_one_insurance_coverage_percent",
+    "test_apply_insurance_10_insurance_coverage_percent"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 62,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_insurance_01_normal_example",
+    "test_apply_insurance_02_zero_total_bill",
+    "test_apply_insurance_03_one_total_bill",
+    "test_apply_insurance_04_total_bill",
+    "test_apply_insurance_06_lower_boundary_total_bill",
+    "test_apply_insurance_07_upper_boundary_total_bill",
+    "test_apply_insurance_08_zero_insurance_coverage_percent",
+    "test_apply_insurance_09_one_insurance_coverage_percent",
+    "test_apply_insurance_10_insurance_coverage_percent"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 62,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_insurance_08_zero_insurance_coverage_percent"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 62,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_insurance_01_normal_example",
+    "test_apply_insurance_02_zero_total_bill",
+    "test_apply_insurance_03_one_total_bill",
+    "test_apply_insurance_04_total_bill",
+    "test_apply_insurance_06_lower_boundary_total_bill",
+    "test_apply_insurance_07_upper_boundary_total_bill",
+    "test_apply_insurance_09_one_insurance_coverage_percent",
+    "test_apply_insurance_10_insurance_coverage_percent"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 62,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_insurance_08_zero_insurance_coverage_percent"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 62,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "ROR",
+   "line": 62,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_insurance_01_normal_example",
+    "test_apply_insurance_02_zero_total_bill",
+    "test_apply_insurance_03_one_total_bill",
+    "test_apply_insurance_04_total_bill",
+    "test_apply_insurance_06_lower_boundary_total_bill",
+    "test_apply_insurance_07_upper_boundary_total_bill",
+    "test_apply_insurance_08_zero_insurance_coverage_percent",
+    "test_apply_insurance_09_one_insurance_coverage_percent"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 62,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_insurance_01_normal_example",
+    "test_apply_insurance_02_zero_total_bill",
+    "test_apply_insurance_03_one_total_bill",
+    "test_apply_insurance_04_total_bill",
+    "test_apply_insurance_06_lower_boundary_total_bill",
+    "test_apply_insurance_07_upper_boundary_total_bill",
+    "test_apply_insurance_08_zero_insurance_coverage_percent",
+    "test_apply_insurance_09_one_insurance_coverage_percent",
+    "test_apply_insurance_10_insurance_coverage_percent"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 62,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_insurance_10_insurance_coverage_percent"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 62,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_insurance_10_insurance_coverage_percent"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 62,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_insurance_01_normal_example",
+    "test_apply_insurance_02_zero_total_bill",
+    "test_apply_insurance_03_one_total_bill",
+    "test_apply_insurance_04_total_bill",
+    "test_apply_insurance_06_lower_boundary_total_bill",
+    "test_apply_insurance_07_upper_boundary_total_bill",
+    "test_apply_insurance_08_zero_insurance_coverage_percent",
+    "test_apply_insurance_09_one_insurance_coverage_percent"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 62,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 62,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_insurance_10_insurance_coverage_percent"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "AOR",
+   "line": 64,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_insurance_01_normal_example",
+    "test_apply_insurance_03_one_total_bill",
+    "test_apply_insurance_04_total_bill",
+    "test_apply_insurance_06_lower_boundary_total_bill",
+    "test_apply_insurance_07_upper_boundary_total_bill",
+    "test_apply_insurance_08_zero_insurance_coverage_percent",
+    "test_apply_insurance_09_one_insurance_coverage_percent"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "AOR",
+   "line": 64,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_insurance_01_normal_example",
+    "test_apply_insurance_02_zero_total_bill",
+    "test_apply_insurance_03_one_total_bill",
+    "test_apply_insurance_04_total_bill",
+    "test_apply_insurance_06_lower_boundary_total_bill",
+    "test_apply_insurance_07_upper_boundary_total_bill",
+    "test_apply_insurance_08_zero_insurance_coverage_percent",
+    "test_apply_insurance_09_one_insurance_coverage_percent",
+    "test_apply_insurance_10_insurance_coverage_percent"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 64,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_insurance_01_normal_example",
+    "test_apply_insurance_04_total_bill",
+    "test_apply_insurance_06_lower_boundary_total_bill",
+    "test_apply_insurance_07_upper_boundary_total_bill",
+    "test_apply_insurance_10_insurance_coverage_percent"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 64,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_insurance_01_normal_example",
+    "test_apply_insurance_04_total_bill",
+    "test_apply_insurance_06_lower_boundary_total_bill",
+    "test_apply_insurance_07_upper_boundary_total_bill",
+    "test_apply_insurance_10_insurance_coverage_percent"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "COI",
+   "line": 65,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_insurance_01_normal_example",
+    "test_apply_insurance_02_zero_total_bill",
+    "test_apply_insurance_03_one_total_bill",
+    "test_apply_insurance_04_total_bill",
+    "test_apply_insurance_06_lower_boundary_total_bill",
+    "test_apply_insurance_07_upper_boundary_total_bill",
+    "test_apply_insurance_08_zero_insurance_coverage_percent",
+    "test_apply_insurance_09_one_insurance_coverage_percent",
+    "test_apply_insurance_10_insurance_coverage_percent"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "ROR",
+   "line": 65,
+   "desc": "IsNot -> Is",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_insurance_01_normal_example",
+    "test_apply_insurance_02_zero_total_bill",
+    "test_apply_insurance_03_one_total_bill",
+    "test_apply_insurance_04_total_bill",
+    "test_apply_insurance_06_lower_boundary_total_bill",
+    "test_apply_insurance_07_upper_boundary_total_bill",
+    "test_apply_insurance_08_zero_insurance_coverage_percent",
+    "test_apply_insurance_09_one_insurance_coverage_percent",
+    "test_apply_insurance_10_insurance_coverage_percent"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "RVR",
+   "line": 67,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_insurance_01_normal_example",
+    "test_apply_insurance_02_zero_total_bill",
+    "test_apply_insurance_03_one_total_bill",
+    "test_apply_insurance_04_total_bill",
+    "test_apply_insurance_06_lower_boundary_total_bill",
+    "test_apply_insurance_07_upper_boundary_total_bill",
+    "test_apply_insurance_08_zero_insurance_coverage_percent",
+    "test_apply_insurance_09_one_insurance_coverage_percent",
+    "test_apply_insurance_10_insurance_coverage_percent"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "AOR",
+   "line": 67,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_insurance_01_normal_example",
+    "test_apply_insurance_03_one_total_bill",
+    "test_apply_insurance_04_total_bill",
+    "test_apply_insurance_06_lower_boundary_total_bill",
+    "test_apply_insurance_07_upper_boundary_total_bill",
+    "test_apply_insurance_09_one_insurance_coverage_percent",
+    "test_apply_insurance_10_insurance_coverage_percent"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "CRP",
+   "line": 67,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m032",
+   "op": "CRP",
+   "line": 67,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 33
+}

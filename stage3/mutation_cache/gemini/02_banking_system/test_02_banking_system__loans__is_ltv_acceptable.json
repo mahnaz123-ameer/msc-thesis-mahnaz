@@ -1,0 +1,241 @@
+{
+ "key": "6fd1b2bf5f20bb7e6f17be824d95f4625dad7171",
+ "module": "gemini/02_banking_system/test_02_banking_system__loans__is_ltv_acceptable.py",
+ "target": "02_banking_system__loans__is_ltv_acceptable",
+ "target_file": "research_projects/02_banking_system/loans.py",
+ "function": "is_ltv_acceptable",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_home_loan_normal_cases": "passed",
+  "test_home_loan_edge_cases": "passed",
+  "test_car_loan_normal_cases": "passed",
+  "test_car_loan_edge_cases": "passed",
+  "test_personal_loan_normal_cases": "passed",
+  "test_personal_loan_edge_cases": "passed",
+  "test_default_loan_type": "passed",
+  "test_unknown_loan_type": "passed",
+  "test_invalid_types_raises_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 148,
+   "desc": "'home' -> 'XXhomeXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 150,
+   "desc": "'home' -> 'XXhomeXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 150,
+   "desc": "'car' -> 'XXcarXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_car_loan_normal_cases"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 150,
+   "desc": "'personal' -> 'XXpersonalXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_personal_loan_normal_cases"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 150,
+   "desc": "80 -> 81",
+   "status": "ok",
+   "killed_by": [
+    "test_home_loan_edge_cases",
+    "test_default_loan_type"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 150,
+   "desc": "80 -> 79",
+   "status": "ok",
+   "killed_by": [
+    "test_home_loan_normal_cases",
+    "test_default_loan_type"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 150,
+   "desc": "85 -> 86",
+   "status": "ok",
+   "killed_by": [
+    "test_car_loan_edge_cases"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 150,
+   "desc": "85 -> 84",
+   "status": "ok",
+   "killed_by": [
+    "test_car_loan_normal_cases"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 150,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_personal_loan_edge_cases"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 150,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_personal_loan_normal_cases"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 151,
+   "desc": "80 -> 81",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_loan_type"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 151,
+   "desc": "80 -> 79",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_loan_type"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "RVR",
+   "line": 152,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_home_loan_normal_cases",
+    "test_home_loan_edge_cases",
+    "test_car_loan_normal_cases",
+    "test_car_loan_edge_cases",
+    "test_personal_loan_normal_cases",
+    "test_personal_loan_edge_cases",
+    "test_default_loan_type",
+    "test_unknown_loan_type",
+    "test_invalid_types_raises_error"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 152,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_home_loan_normal_cases",
+    "test_car_loan_normal_cases",
+    "test_personal_loan_normal_cases",
+    "test_default_loan_type",
+    "test_unknown_loan_type"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 152,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_home_loan_normal_cases",
+    "test_home_loan_edge_cases",
+    "test_car_loan_normal_cases",
+    "test_car_loan_edge_cases",
+    "test_personal_loan_normal_cases",
+    "test_personal_loan_edge_cases",
+    "test_default_loan_type",
+    "test_unknown_loan_type"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 152,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_home_loan_normal_cases",
+    "test_home_loan_edge_cases",
+    "test_car_loan_normal_cases",
+    "test_car_loan_edge_cases",
+    "test_personal_loan_normal_cases",
+    "test_personal_loan_edge_cases",
+    "test_default_loan_type",
+    "test_unknown_loan_type"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "ROR",
+   "line": 152,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_home_loan_normal_cases",
+    "test_home_loan_edge_cases",
+    "test_car_loan_normal_cases",
+    "test_personal_loan_normal_cases",
+    "test_default_loan_type",
+    "test_unknown_loan_type",
+    "test_invalid_types_raises_error"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 152,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_home_loan_normal_cases",
+    "test_home_loan_edge_cases",
+    "test_car_loan_normal_cases",
+    "test_car_loan_edge_cases",
+    "test_personal_loan_normal_cases",
+    "test_personal_loan_edge_cases",
+    "test_default_loan_type",
+    "test_unknown_loan_type",
+    "test_invalid_types_raises_error"
+   ]
+  }
+ ],
+ "mutants_generated": 18
+}

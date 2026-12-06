@@ -1,0 +1,91 @@
+{
+ "key": "e78990f1670cd65d677477ab61ab36f9dca6bc41",
+ "module": "gemini/05_ride_sharing/test_05_ride_sharing__rider__is_rider_active.py",
+ "target": "05_ride_sharing__rider__is_rider_active",
+ "target_file": "research_projects/05_ride_sharing/rider.py",
+ "function": "is_rider_active",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_rider_active_true": "passed",
+  "test_rider_active_false": "passed",
+  "test_rider_not_found": "passed",
+  "test_empty_riders_dictionary": "passed",
+  "test_invalid_rider_id_type": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 132,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_rider_active_true",
+    "test_rider_not_found",
+    "test_empty_riders_dictionary",
+    "test_invalid_rider_id_type"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 132,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_rider_active_true",
+    "test_rider_not_found",
+    "test_empty_riders_dictionary",
+    "test_invalid_rider_id_type"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 133,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_rider_not_found",
+    "test_empty_riders_dictionary",
+    "test_invalid_rider_id_type"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 133,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_rider_not_found",
+    "test_empty_riders_dictionary",
+    "test_invalid_rider_id_type"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 134,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_rider_active_true",
+    "test_rider_active_false"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 134,
+   "desc": "'active' -> 'XXactiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_rider_active_true",
+    "test_rider_active_false"
+   ]
+  }
+ ],
+ "mutants_generated": 6
+}

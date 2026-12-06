@@ -1,0 +1,328 @@
+{
+ "key": "7293d3e47346eb7b2786e31778a7833e3c6af466",
+ "module": "chatgpt/requests/test_requests__requests_utils__iter_slices.py",
+ "target": "requests__requests.utils__iter_slices",
+ "target_file": "research_projects/requests/src/requests/utils.py",
+ "function": "iter_slices",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_slices_default_length": "passed",
+  "test_slices_length_two": "passed",
+  "test_slices_remainder": "passed",
+  "test_slices_longer_than_input": "passed",
+  "test_slices_empty_string": "passed",
+  "test_slices_one_character": "passed",
+  "test_slices_bytes": "passed",
+  "test_slices_none_length": "passed",
+  "test_slices_zero_length_raises": "passed",
+  "test_slices_negative_length_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 625,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_slices_default_length",
+    "test_slices_length_two",
+    "test_slices_remainder",
+    "test_slices_longer_than_input",
+    "test_slices_one_character",
+    "test_slices_bytes",
+    "test_slices_none_length",
+    "test_slices_zero_length_raises",
+    "test_slices_negative_length_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 625,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_slices_default_length",
+    "test_slices_length_two",
+    "test_slices_remainder",
+    "test_slices_longer_than_input",
+    "test_slices_empty_string",
+    "test_slices_one_character",
+    "test_slices_bytes",
+    "test_slices_none_length",
+    "test_slices_zero_length_raises",
+    "test_slices_negative_length_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 626,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_slices_default_length",
+    "test_slices_length_two",
+    "test_slices_remainder",
+    "test_slices_one_character",
+    "test_slices_bytes",
+    "test_slices_none_length",
+    "test_slices_zero_length_raises",
+    "test_slices_negative_length_raises"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "LCR",
+   "line": 626,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_slices_default_length",
+    "test_slices_none_length",
+    "test_slices_zero_length_raises",
+    "test_slices_negative_length_raises"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 626,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": [
+    "test_slices_default_length",
+    "test_slices_length_two",
+    "test_slices_remainder",
+    "test_slices_one_character",
+    "test_slices_bytes",
+    "test_slices_none_length"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 626,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_slices_zero_length_raises"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 626,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_slices_length_two",
+    "test_slices_remainder",
+    "test_slices_one_character",
+    "test_slices_bytes",
+    "test_slices_zero_length_raises",
+    "test_slices_negative_length_raises"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 626,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_slices_length_two",
+    "test_slices_remainder",
+    "test_slices_one_character",
+    "test_slices_bytes",
+    "test_slices_negative_length_raises"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 626,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_slices_negative_length_raises"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 626,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_slices_length_two",
+    "test_slices_remainder",
+    "test_slices_one_character",
+    "test_slices_bytes",
+    "test_slices_zero_length_raises"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 626,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_slices_one_character"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 626,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_slices_zero_length_raises"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "COI",
+   "line": 628,
+   "desc": "negate While condition",
+   "status": "ok",
+   "killed_by": [
+    "test_slices_default_length",
+    "test_slices_length_two",
+    "test_slices_remainder",
+    "test_slices_longer_than_input",
+    "test_slices_empty_string",
+    "test_slices_one_character",
+    "test_slices_bytes",
+    "test_slices_none_length",
+    "test_slices_zero_length_raises",
+    "test_slices_negative_length_raises"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 628,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_slices_default_length",
+    "test_slices_length_two",
+    "test_slices_empty_string",
+    "test_slices_one_character",
+    "test_slices_bytes",
+    "test_slices_none_length",
+    "test_slices_zero_length_raises",
+    "test_slices_negative_length_raises"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 628,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_slices_default_length",
+    "test_slices_length_two",
+    "test_slices_remainder",
+    "test_slices_longer_than_input",
+    "test_slices_one_character",
+    "test_slices_bytes",
+    "test_slices_none_length",
+    "test_slices_zero_length_raises",
+    "test_slices_negative_length_raises"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 628,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_slices_default_length",
+    "test_slices_length_two",
+    "test_slices_remainder",
+    "test_slices_longer_than_input",
+    "test_slices_empty_string",
+    "test_slices_one_character",
+    "test_slices_bytes",
+    "test_slices_none_length",
+    "test_slices_zero_length_raises",
+    "test_slices_negative_length_raises"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "ROR",
+   "line": 628,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_slices_default_length",
+    "test_slices_length_two",
+    "test_slices_remainder",
+    "test_slices_longer_than_input",
+    "test_slices_empty_string",
+    "test_slices_one_character",
+    "test_slices_bytes",
+    "test_slices_none_length",
+    "test_slices_zero_length_raises",
+    "test_slices_negative_length_raises"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 628,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_slices_remainder",
+    "test_slices_longer_than_input"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "AOR",
+   "line": 629,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_slices_default_length",
+    "test_slices_length_two",
+    "test_slices_remainder",
+    "test_slices_longer_than_input",
+    "test_slices_one_character",
+    "test_slices_bytes",
+    "test_slices_none_length",
+    "test_slices_zero_length_raises",
+    "test_slices_negative_length_raises"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "ASR",
+   "line": 630,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_slices_default_length",
+    "test_slices_length_two",
+    "test_slices_remainder",
+    "test_slices_longer_than_input",
+    "test_slices_one_character",
+    "test_slices_bytes",
+    "test_slices_none_length",
+    "test_slices_zero_length_raises",
+    "test_slices_negative_length_raises"
+   ]
+  }
+ ],
+ "mutants_generated": 20
+}

@@ -1,0 +1,191 @@
+{
+ "key": "adfc378910f64420163bbe2b4f1c78cc62af01af",
+ "module": "claude/03_hospital_management/test_03_hospital_management__doctor__increment_patients_seen.py",
+ "target": "03_hospital_management__doctor__increment_patients_seen",
+ "target_file": "research_projects/03_hospital_management/doctor.py",
+ "function": "increment_patients_seen",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_increment_returns_success": "passed",
+  "test_increment_from_zero": "passed",
+  "test_increment_from_existing_count": "passed",
+  "test_increment_multiple_times": "passed",
+  "test_increment_does_not_affect_other_doctors": "passed",
+  "test_increment_inactive_doctor_still_increments": "passed",
+  "test_increment_unknown_doctor": "passed",
+  "test_increment_unknown_doctor_does_not_modify": "passed",
+  "test_increment_empty_doctors": "passed",
+  "test_increment_none_doctor_id": "passed",
+  "test_increment_missing_patients_seen_key_raises_key_error": "passed",
+  "test_increment_non_numeric_count_raises_type_error": "passed",
+  "test_increment_unhashable_id_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 84,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_increment_returns_success",
+    "test_increment_from_zero",
+    "test_increment_from_existing_count",
+    "test_increment_multiple_times",
+    "test_increment_inactive_doctor_still_increments",
+    "test_increment_unknown_doctor",
+    "test_increment_unknown_doctor_does_not_modify",
+    "test_increment_empty_doctors",
+    "test_increment_none_doctor_id",
+    "test_increment_missing_patients_seen_key_raises_key_error",
+    "test_increment_non_numeric_count_raises_type_error"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 84,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_increment_returns_success",
+    "test_increment_from_zero",
+    "test_increment_from_existing_count",
+    "test_increment_multiple_times",
+    "test_increment_inactive_doctor_still_increments",
+    "test_increment_unknown_doctor",
+    "test_increment_unknown_doctor_does_not_modify",
+    "test_increment_empty_doctors",
+    "test_increment_none_doctor_id",
+    "test_increment_missing_patients_seen_key_raises_key_error",
+    "test_increment_non_numeric_count_raises_type_error"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 85,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_increment_unknown_doctor",
+    "test_increment_empty_doctors",
+    "test_increment_none_doctor_id"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 85,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_increment_unknown_doctor",
+    "test_increment_empty_doctors",
+    "test_increment_none_doctor_id"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 85,
+   "desc": "'Doctor not found' -> 'XXDoctor not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_increment_unknown_doctor",
+    "test_increment_empty_doctors",
+    "test_increment_none_doctor_id"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ASR",
+   "line": 86,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_increment_from_zero",
+    "test_increment_from_existing_count",
+    "test_increment_multiple_times",
+    "test_increment_inactive_doctor_still_increments"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 86,
+   "desc": "'patients_seen' -> 'XXpatients_seenXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_increment_returns_success",
+    "test_increment_from_zero",
+    "test_increment_from_existing_count",
+    "test_increment_multiple_times",
+    "test_increment_does_not_affect_other_doctors",
+    "test_increment_inactive_doctor_still_increments",
+    "test_increment_non_numeric_count_raises_type_error"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 86,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_increment_from_zero",
+    "test_increment_from_existing_count",
+    "test_increment_multiple_times",
+    "test_increment_inactive_doctor_still_increments"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 86,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_increment_from_zero",
+    "test_increment_from_existing_count",
+    "test_increment_multiple_times",
+    "test_increment_inactive_doctor_still_increments"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "RVR",
+   "line": 87,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_increment_returns_success",
+    "test_increment_inactive_doctor_still_increments"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 87,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_increment_returns_success",
+    "test_increment_inactive_doctor_still_increments"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 87,
+   "desc": "'Patient count updated' -> 'XXPatient count updatedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_increment_returns_success",
+    "test_increment_inactive_doctor_still_increments"
+   ]
+  }
+ ],
+ "mutants_generated": 12
+}

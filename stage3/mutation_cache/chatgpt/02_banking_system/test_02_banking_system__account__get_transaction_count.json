@@ -1,0 +1,90 @@
+{
+ "key": "759bd2bd686e5ab0e29a75fde9089f13bbd2187b",
+ "module": "chatgpt/02_banking_system/test_02_banking_system__account__get_transaction_count.py",
+ "target": "02_banking_system__account__get_transaction_count",
+ "target_file": "research_projects/02_banking_system/account.py",
+ "function": "get_transaction_count",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_get_transaction_count_case_1": "passed",
+  "test_get_transaction_count_case_2": "passed",
+  "test_get_transaction_count_case_3": "passed",
+  "test_get_transaction_count_case_4": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 147,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_get_transaction_count_case_2",
+    "test_get_transaction_count_case_3",
+    "test_get_transaction_count_case_4"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 147,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_get_transaction_count_case_2",
+    "test_get_transaction_count_case_3",
+    "test_get_transaction_count_case_4"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 148,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_transaction_count_case_2",
+    "test_get_transaction_count_case_3",
+    "test_get_transaction_count_case_4"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 148,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 148,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "RVR",
+   "line": 149,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_transaction_count_case_1"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 149,
+   "desc": "'transactions' -> 'XXtransactionsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_get_transaction_count_case_1"
+   ]
+  }
+ ],
+ "mutants_generated": 7
+}

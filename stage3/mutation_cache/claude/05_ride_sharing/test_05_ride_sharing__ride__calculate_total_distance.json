@@ -1,0 +1,293 @@
+{
+ "key": "9820580fd1112345ca496985b5927cd850a32a5a",
+ "module": "claude/05_ride_sharing/test_05_ride_sharing__ride__calculate_total_distance.py",
+ "target": "05_ride_sharing__ride__calculate_total_distance",
+ "target_file": "research_projects/05_ride_sharing/ride.py",
+ "function": "calculate_total_distance",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_sums_completed_distance_for_driver": "passed",
+  "test_other_driver_distance": "passed",
+  "test_unknown_driver_returns_zero": "passed",
+  "test_empty_rides_returns_zero": "passed",
+  "test_only_non_completed_rides_returns_zero": "passed",
+  "test_rounds_to_two_decimals": "passed",
+  "test_float_accumulation_rounded": "passed",
+  "test_integer_distances": "passed",
+  "test_missing_distance_key_raises": "passed",
+  "test_missing_status_key_raises": "passed",
+  "test_none_rides_raises": "passed",
+  "test_string_distance_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 104,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_sums_completed_distance_for_driver",
+    "test_other_driver_distance",
+    "test_unknown_driver_returns_zero",
+    "test_empty_rides_returns_zero",
+    "test_only_non_completed_rides_returns_zero",
+    "test_rounds_to_two_decimals",
+    "test_float_accumulation_rounded",
+    "test_integer_distances",
+    "test_missing_distance_key_raises",
+    "test_missing_status_key_raises",
+    "test_none_rides_raises",
+    "test_string_distance_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 104,
+   "desc": "'distance_km' -> 'XXdistance_kmXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_sums_completed_distance_for_driver",
+    "test_other_driver_distance",
+    "test_rounds_to_two_decimals",
+    "test_float_accumulation_rounded",
+    "test_integer_distances",
+    "test_string_distance_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "LCR",
+   "line": 105,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_sums_completed_distance_for_driver",
+    "test_other_driver_distance",
+    "test_unknown_driver_returns_zero",
+    "test_only_non_completed_rides_returns_zero",
+    "test_missing_status_key_raises"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 105,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_sums_completed_distance_for_driver",
+    "test_other_driver_distance",
+    "test_unknown_driver_returns_zero",
+    "test_rounds_to_two_decimals",
+    "test_float_accumulation_rounded",
+    "test_integer_distances",
+    "test_missing_distance_key_raises",
+    "test_missing_status_key_raises",
+    "test_string_distance_raises"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 105,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_other_driver_distance",
+    "test_unknown_driver_returns_zero"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 105,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_sums_completed_distance_for_driver",
+    "test_other_driver_distance",
+    "test_rounds_to_two_decimals",
+    "test_float_accumulation_rounded",
+    "test_integer_distances",
+    "test_missing_distance_key_raises",
+    "test_missing_status_key_raises",
+    "test_string_distance_raises"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 105,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_sums_completed_distance_for_driver"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 105,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_sums_completed_distance_for_driver",
+    "test_other_driver_distance",
+    "test_unknown_driver_returns_zero",
+    "test_rounds_to_two_decimals",
+    "test_float_accumulation_rounded",
+    "test_integer_distances",
+    "test_missing_distance_key_raises",
+    "test_missing_status_key_raises",
+    "test_string_distance_raises"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 105,
+   "desc": "'driver_id' -> 'XXdriver_idXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_sums_completed_distance_for_driver",
+    "test_other_driver_distance",
+    "test_unknown_driver_returns_zero",
+    "test_only_non_completed_rides_returns_zero",
+    "test_rounds_to_two_decimals",
+    "test_float_accumulation_rounded",
+    "test_integer_distances",
+    "test_string_distance_raises"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 105,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_sums_completed_distance_for_driver",
+    "test_other_driver_distance",
+    "test_only_non_completed_rides_returns_zero",
+    "test_rounds_to_two_decimals",
+    "test_float_accumulation_rounded",
+    "test_integer_distances",
+    "test_missing_distance_key_raises",
+    "test_string_distance_raises"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 105,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_sums_completed_distance_for_driver",
+    "test_only_non_completed_rides_returns_zero"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 105,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_sums_completed_distance_for_driver",
+    "test_other_driver_distance",
+    "test_only_non_completed_rides_returns_zero",
+    "test_rounds_to_two_decimals",
+    "test_float_accumulation_rounded",
+    "test_integer_distances",
+    "test_missing_distance_key_raises",
+    "test_string_distance_raises"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 105,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_sums_completed_distance_for_driver",
+    "test_only_non_completed_rides_returns_zero"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 105,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_sums_completed_distance_for_driver",
+    "test_other_driver_distance",
+    "test_only_non_completed_rides_returns_zero",
+    "test_rounds_to_two_decimals",
+    "test_float_accumulation_rounded",
+    "test_integer_distances",
+    "test_missing_distance_key_raises",
+    "test_string_distance_raises"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 105,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_sums_completed_distance_for_driver",
+    "test_other_driver_distance",
+    "test_only_non_completed_rides_returns_zero",
+    "test_rounds_to_two_decimals",
+    "test_float_accumulation_rounded",
+    "test_integer_distances",
+    "test_string_distance_raises"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 105,
+   "desc": "'completed' -> 'XXcompletedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_sums_completed_distance_for_driver",
+    "test_other_driver_distance",
+    "test_rounds_to_two_decimals",
+    "test_float_accumulation_rounded",
+    "test_integer_distances",
+    "test_missing_distance_key_raises",
+    "test_string_distance_raises"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 105,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_rounds_to_two_decimals"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 105,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_sums_completed_distance_for_driver",
+    "test_rounds_to_two_decimals"
+   ]
+  }
+ ],
+ "mutants_generated": 18
+}

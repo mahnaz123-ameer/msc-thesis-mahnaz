@@ -1,0 +1,204 @@
+{
+ "key": "312ee1789ec234c34dfc35ce6aa5e6a809772340",
+ "module": "claude/01_university_management/test_01_university_management__fees__calculate_late_fine.py",
+ "target": "01_university_management__fees__calculate_late_fine",
+ "target_file": "research_projects/01_university_management/fees.py",
+ "function": "calculate_late_fine",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_default_fine_per_day": "passed",
+  "test_one_day_late": "passed",
+  "test_zero_days_late": "passed",
+  "test_custom_fine_per_day": "passed",
+  "test_zero_fine_per_day": "passed",
+  "test_large_number_of_days": "passed",
+  "test_float_fine_per_day": "passed",
+  "test_negative_days_returns_none": "passed",
+  "test_various_negative_days_return_none[0]": "passed",
+  "test_various_negative_days_return_none[1]": "passed",
+  "test_various_negative_days_return_none[2]": "passed",
+  "test_none_days_raises": "passed",
+  "test_string_days_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 40,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_default_fine_per_day",
+    "test_one_day_late",
+    "test_large_number_of_days"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 40,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_default_fine_per_day",
+    "test_one_day_late",
+    "test_large_number_of_days"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 42,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_default_fine_per_day",
+    "test_one_day_late",
+    "test_zero_days_late",
+    "test_custom_fine_per_day",
+    "test_zero_fine_per_day",
+    "test_large_number_of_days",
+    "test_float_fine_per_day",
+    "test_negative_days_returns_none",
+    "test_various_negative_days_return_none[0]",
+    "test_various_negative_days_return_none[1]",
+    "test_various_negative_days_return_none[2]"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 42,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_days_late"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 42,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_default_fine_per_day",
+    "test_one_day_late",
+    "test_custom_fine_per_day",
+    "test_zero_fine_per_day",
+    "test_large_number_of_days",
+    "test_float_fine_per_day",
+    "test_negative_days_returns_none",
+    "test_various_negative_days_return_none[0]",
+    "test_various_negative_days_return_none[1]",
+    "test_various_negative_days_return_none[2]"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 42,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_default_fine_per_day",
+    "test_one_day_late",
+    "test_zero_days_late",
+    "test_custom_fine_per_day",
+    "test_zero_fine_per_day",
+    "test_large_number_of_days",
+    "test_float_fine_per_day",
+    "test_negative_days_returns_none",
+    "test_various_negative_days_return_none[0]",
+    "test_various_negative_days_return_none[1]",
+    "test_various_negative_days_return_none[2]"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 42,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_days_late",
+    "test_negative_days_returns_none",
+    "test_various_negative_days_return_none[0]",
+    "test_various_negative_days_return_none[1]",
+    "test_various_negative_days_return_none[2]",
+    "test_string_days_raises"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 42,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_default_fine_per_day",
+    "test_one_day_late",
+    "test_custom_fine_per_day",
+    "test_zero_fine_per_day",
+    "test_large_number_of_days",
+    "test_float_fine_per_day",
+    "test_none_days_raises",
+    "test_string_days_raises"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 42,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_days_late"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 42,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_days_returns_none",
+    "test_various_negative_days_return_none[0]"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "RVR",
+   "line": 44,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_default_fine_per_day",
+    "test_one_day_late",
+    "test_zero_days_late",
+    "test_custom_fine_per_day",
+    "test_zero_fine_per_day",
+    "test_large_number_of_days",
+    "test_float_fine_per_day"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "AOR",
+   "line": 44,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_default_fine_per_day",
+    "test_one_day_late",
+    "test_custom_fine_per_day",
+    "test_zero_fine_per_day",
+    "test_large_number_of_days",
+    "test_float_fine_per_day"
+   ]
+  }
+ ],
+ "mutants_generated": 12
+}

@@ -1,0 +1,220 @@
+{
+ "key": "e35e626676c33bce3ae2c224c3be562796669862",
+ "module": "gemini/01_university_management/test_01_university_management__courses__is_course_full.py",
+ "target": "01_university_management__courses__is_course_full",
+ "target_file": "research_projects/01_university_management/courses.py",
+ "function": "is_course_full",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_course_not_full": "passed",
+  "test_course_exactly_full": "passed",
+  "test_course_over_capacity": "passed",
+  "test_course_not_found": "passed",
+  "test_empty_courses_dict": "passed",
+  "test_zero_capacity_empty_enrolled": "passed",
+  "test_zero_capacity_with_enrolled": "passed",
+  "test_enrolled_as_set": "passed",
+  "test_integer_course_id": "passed",
+  "test_missing_enrolled_key_raises_key_error": "passed",
+  "test_missing_max_students_key_raises_key_error": "passed",
+  "test_invalid_enrolled_type_raises_type_error": "passed",
+  "test_incompatible_max_students_type_raises_type_error": "passed",
+  "test_course_entry_not_subscriptable_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 78,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_course_exactly_full",
+    "test_course_over_capacity",
+    "test_course_not_found",
+    "test_empty_courses_dict",
+    "test_zero_capacity_empty_enrolled",
+    "test_zero_capacity_with_enrolled",
+    "test_enrolled_as_set",
+    "test_integer_course_id",
+    "test_missing_enrolled_key_raises_key_error",
+    "test_missing_max_students_key_raises_key_error",
+    "test_invalid_enrolled_type_raises_type_error",
+    "test_incompatible_max_students_type_raises_type_error",
+    "test_course_entry_not_subscriptable_raises_type_error"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 78,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_course_exactly_full",
+    "test_course_over_capacity",
+    "test_course_not_found",
+    "test_empty_courses_dict",
+    "test_zero_capacity_empty_enrolled",
+    "test_zero_capacity_with_enrolled",
+    "test_enrolled_as_set",
+    "test_integer_course_id",
+    "test_missing_enrolled_key_raises_key_error",
+    "test_missing_max_students_key_raises_key_error",
+    "test_invalid_enrolled_type_raises_type_error",
+    "test_incompatible_max_students_type_raises_type_error",
+    "test_course_entry_not_subscriptable_raises_type_error"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 79,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_course_not_found",
+    "test_empty_courses_dict",
+    "test_integer_course_id"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 79,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_course_not_found",
+    "test_empty_courses_dict",
+    "test_integer_course_id"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 81,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_course_not_full",
+    "test_course_exactly_full",
+    "test_course_over_capacity",
+    "test_zero_capacity_empty_enrolled",
+    "test_zero_capacity_with_enrolled",
+    "test_enrolled_as_set",
+    "test_integer_course_id",
+    "test_missing_enrolled_key_raises_key_error",
+    "test_missing_max_students_key_raises_key_error",
+    "test_invalid_enrolled_type_raises_type_error",
+    "test_incompatible_max_students_type_raises_type_error",
+    "test_course_entry_not_subscriptable_raises_type_error"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 81,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_course_not_full",
+    "test_course_exactly_full",
+    "test_course_over_capacity",
+    "test_zero_capacity_empty_enrolled",
+    "test_zero_capacity_with_enrolled",
+    "test_enrolled_as_set",
+    "test_integer_course_id"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 81,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_course_not_full",
+    "test_course_over_capacity",
+    "test_zero_capacity_with_enrolled",
+    "test_integer_course_id"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 81,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_course_exactly_full",
+    "test_zero_capacity_empty_enrolled",
+    "test_enrolled_as_set"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 81,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_course_over_capacity",
+    "test_zero_capacity_with_enrolled",
+    "test_incompatible_max_students_type_raises_type_error"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 81,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_course_not_full",
+    "test_course_exactly_full",
+    "test_zero_capacity_empty_enrolled",
+    "test_enrolled_as_set",
+    "test_integer_course_id",
+    "test_incompatible_max_students_type_raises_type_error"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 81,
+   "desc": "'enrolled' -> 'XXenrolledXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_course_not_full",
+    "test_course_exactly_full",
+    "test_course_over_capacity",
+    "test_zero_capacity_empty_enrolled",
+    "test_zero_capacity_with_enrolled",
+    "test_enrolled_as_set",
+    "test_integer_course_id",
+    "test_invalid_enrolled_type_raises_type_error",
+    "test_incompatible_max_students_type_raises_type_error"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 81,
+   "desc": "'max_students' -> 'XXmax_studentsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_course_not_full",
+    "test_course_exactly_full",
+    "test_course_over_capacity",
+    "test_zero_capacity_empty_enrolled",
+    "test_zero_capacity_with_enrolled",
+    "test_enrolled_as_set",
+    "test_integer_course_id",
+    "test_incompatible_max_students_type_raises_type_error"
+   ]
+  }
+ ],
+ "mutants_generated": 12
+}

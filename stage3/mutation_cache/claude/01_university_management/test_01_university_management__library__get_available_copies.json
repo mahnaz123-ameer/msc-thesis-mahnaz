@@ -1,0 +1,147 @@
+{
+ "key": "ac5e0177e86d7f13d297be1f17b7493caec02a61",
+ "module": "claude/01_university_management/test_01_university_management__library__get_available_copies.py",
+ "target": "01_university_management__library__get_available_copies",
+ "target_file": "research_projects/01_university_management/library.py",
+ "function": "get_available_copies",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_some_copies_available": "passed",
+  "test_all_copies_borrowed": "passed",
+  "test_no_copies_borrowed": "passed",
+  "test_zero_copies_book": "passed",
+  "test_over_borrowed_returns_negative": "passed",
+  "test_unknown_book_returns_zero": "passed",
+  "test_empty_catalog_returns_zero": "passed",
+  "test_none_book_id_returns_zero": "passed",
+  "test_missing_borrowed_key_raises": "passed",
+  "test_none_catalog_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 78,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_some_copies_available",
+    "test_no_copies_borrowed",
+    "test_over_borrowed_returns_negative",
+    "test_unknown_book_returns_zero",
+    "test_empty_catalog_returns_zero",
+    "test_none_book_id_returns_zero",
+    "test_missing_borrowed_key_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 78,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_some_copies_available",
+    "test_no_copies_borrowed",
+    "test_over_borrowed_returns_negative",
+    "test_unknown_book_returns_zero",
+    "test_empty_catalog_returns_zero",
+    "test_none_book_id_returns_zero",
+    "test_missing_borrowed_key_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 79,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_book_returns_zero",
+    "test_empty_catalog_returns_zero",
+    "test_none_book_id_returns_zero"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 79,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_book_returns_zero",
+    "test_empty_catalog_returns_zero",
+    "test_none_book_id_returns_zero"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 79,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_book_returns_zero",
+    "test_empty_catalog_returns_zero",
+    "test_none_book_id_returns_zero"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "RVR",
+   "line": 80,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_some_copies_available",
+    "test_all_copies_borrowed",
+    "test_no_copies_borrowed",
+    "test_zero_copies_book",
+    "test_over_borrowed_returns_negative",
+    "test_missing_borrowed_key_raises"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "AOR",
+   "line": 80,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_some_copies_available",
+    "test_all_copies_borrowed",
+    "test_over_borrowed_returns_negative"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 80,
+   "desc": "'copies' -> 'XXcopiesXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_some_copies_available",
+    "test_all_copies_borrowed",
+    "test_no_copies_borrowed",
+    "test_zero_copies_book",
+    "test_over_borrowed_returns_negative"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 80,
+   "desc": "'borrowed' -> 'XXborrowedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_some_copies_available",
+    "test_all_copies_borrowed",
+    "test_no_copies_borrowed",
+    "test_zero_copies_book",
+    "test_over_borrowed_returns_negative"
+   ]
+  }
+ ],
+ "mutants_generated": 9
+}

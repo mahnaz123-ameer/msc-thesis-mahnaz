@@ -1,0 +1,1120 @@
+{
+ "key": "6203857ea941c390f38e8cacc1b4a1158df5be0f",
+ "module": "claude/black/test_black__black_ranges__adjusted_lines.py",
+ "target": "black__black.ranges__adjusted_lines",
+ "target_file": "research_projects/black/src/black/ranges.py",
+ "function": "adjusted_lines",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_identical_sources_keep_single_range": "passed",
+  "test_identical_sources_keep_multiple_ranges": "passed",
+  "test_whole_file_range": "passed",
+  "test_single_line_range": "passed",
+  "test_empty_lines_collection": "passed",
+  "test_returns_list_of_tuples": "passed",
+  "test_lines_inserted_before_range_shift_it_down": "passed",
+  "test_lines_deleted_before_range_shift_it_up": "passed",
+  "test_lines_inserted_after_range_do_not_shift_it": "passed",
+  "test_lines_deleted_after_range_do_not_shift_it": "passed",
+  "test_insertion_between_two_ranges_shifts_only_second": "passed",
+  "test_range_inside_changed_block_expands_to_block": "passed",
+  "test_range_touching_start_of_changed_block_expands": "passed",
+  "test_docstring_example_function_signature": "passed",
+  "test_unchanged_line_after_reformatted_block_is_shifted": "passed",
+  "test_range_spanning_unchanged_and_changed_lines": "passed",
+  "test_fully_deleted_block_range_is_dropped": "passed",
+  "test_single_range_with_equal_length_change_inside": "passed",
+  "test_ranges_are_returned_sorted": "passed",
+  "test_overlapping_ranges_both_kept": "passed",
+  "test_duplicate_ranges_kept": "passed",
+  "test_equal_length_edits_inside_ranges_keep_ranges": "passed",
+  "test_repeated_text_does_not_move_ranges": "passed",
+  "test_fast_path_not_used_when_edit_outside_ranges": "passed",
+  "test_fast_path_not_used_when_lengths_differ": "passed",
+  "test_fast_path_returns_sorted_copy": "passed",
+  "test_fast_path_accepts_set_input": "passed",
+  "test_range_beyond_end_is_dropped": "passed",
+  "test_range_ending_beyond_end_is_dropped": "passed",
+  "test_invalid_range_dropped_valid_one_kept": "passed",
+  "test_zero_line_number_is_dropped": "passed",
+  "test_negative_line_numbers_are_dropped": "passed",
+  "test_reversed_range_is_dropped": "passed",
+  "test_reversed_range_dropped_among_valid_ones": "passed",
+  "test_empty_sources_drop_all_ranges": "passed",
+  "test_source_without_trailing_newline": "passed",
+  "test_tuple_of_ranges_input": "passed",
+  "test_input_list_not_modified": "passed",
+  "test_none_lines_raises_type_error": "passed",
+  "test_malformed_range_raises": "passed",
+  "test_none_source_raises": "passed",
+  "test_string_line_numbers_raise_type_error": "passed",
+  "test_missing_arguments_raise_type_error": "passed",
+  "test_adjusted_lines_table[0]": "passed",
+  "test_adjusted_lines_table[1]": "passed",
+  "test_adjusted_lines_table[2]": "passed",
+  "test_adjusted_lines_table[3]": "passed",
+  "test_adjusted_lines_table[4]": "passed",
+  "test_adjusted_lines_table[5]": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 124,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_repeated_text_does_not_move_ranges"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 124,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_repeated_text_does_not_move_ranges"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 124,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_repeated_text_does_not_move_ranges"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 124,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 124,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_repeated_text_does_not_move_ranges"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 124,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 124,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_repeated_text_does_not_move_ranges"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 124,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 125,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_repeated_text_does_not_move_ranges"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 126,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_repeated_text_does_not_move_ranges"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "COI",
+   "line": 127,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_repeated_text_does_not_move_ranges",
+    "test_fast_path_not_used_when_lengths_differ",
+    "test_invalid_range_dropped_valid_one_kept",
+    "test_reversed_range_dropped_among_valid_ones"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "LCR",
+   "line": 127,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_fast_path_not_used_when_lengths_differ",
+    "test_invalid_range_dropped_valid_one_kept",
+    "test_reversed_range_dropped_among_valid_ones"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 127,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_repeated_text_does_not_move_ranges",
+    "test_fast_path_not_used_when_lengths_differ"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 127,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_fast_path_not_used_when_lengths_differ"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 127,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_repeated_text_does_not_move_ranges"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 127,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "ROR",
+   "line": 127,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_repeated_text_does_not_move_ranges",
+    "test_fast_path_not_used_when_lengths_differ"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 128,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_repeated_text_does_not_move_ranges"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 128,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_repeated_text_does_not_move_ranges"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 128,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_repeated_text_does_not_move_ranges"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 128,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_repeated_text_does_not_move_ranges"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 128,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_repeated_text_does_not_move_ranges"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "ROR",
+   "line": 128,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_repeated_text_does_not_move_ranges"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "ROR",
+   "line": 128,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_repeated_text_does_not_move_ranges"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "ROR",
+   "line": 128,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_reversed_range_dropped_among_valid_ones"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "ROR",
+   "line": 128,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m026",
+   "op": "ROR",
+   "line": 128,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_repeated_text_does_not_move_ranges"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "ROR",
+   "line": 128,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_repeated_text_does_not_move_ranges"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "ROR",
+   "line": 128,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_repeated_text_does_not_move_ranges"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "ROR",
+   "line": 128,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_repeated_text_does_not_move_ranges"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "ROR",
+   "line": 128,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_repeated_text_does_not_move_ranges"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "ROR",
+   "line": 128,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_repeated_text_does_not_move_ranges",
+    "test_invalid_range_dropped_valid_one_kept"
+   ]
+  },
+  {
+   "id": "m032",
+   "op": "CRP",
+   "line": 128,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_repeated_text_does_not_move_ranges"
+   ]
+  },
+  {
+   "id": "m033",
+   "op": "CRP",
+   "line": 128,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m034",
+   "op": "AOR",
+   "line": 131,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_repeated_text_does_not_move_ranges"
+   ]
+  },
+  {
+   "id": "m035",
+   "op": "CRP",
+   "line": 131,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m036",
+   "op": "CRP",
+   "line": 131,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_repeated_text_does_not_move_ranges"
+   ]
+  },
+  {
+   "id": "m037",
+   "op": "COI",
+   "line": 135,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_repeated_text_does_not_move_ranges"
+   ]
+  },
+  {
+   "id": "m038",
+   "op": "LCR",
+   "line": 136,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_repeated_text_does_not_move_ranges"
+   ]
+  },
+  {
+   "id": "m039",
+   "op": "ROR",
+   "line": 136,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_repeated_text_does_not_move_ranges"
+   ]
+  },
+  {
+   "id": "m040",
+   "op": "ROR",
+   "line": 136,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_repeated_text_does_not_move_ranges"
+   ]
+  },
+  {
+   "id": "m041",
+   "op": "ROR",
+   "line": 136,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m042",
+   "op": "ROR",
+   "line": 136,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_repeated_text_does_not_move_ranges"
+   ]
+  },
+  {
+   "id": "m043",
+   "op": "ROR",
+   "line": 136,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m044",
+   "op": "ROR",
+   "line": 136,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_repeated_text_does_not_move_ranges"
+   ]
+  },
+  {
+   "id": "m045",
+   "op": "CRP",
+   "line": 138,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m046",
+   "op": "RVR",
+   "line": 141,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_identical_sources_keep_multiple_ranges",
+    "test_overlapping_ranges_both_kept",
+    "test_duplicate_ranges_kept",
+    "test_equal_length_edits_inside_ranges_keep_ranges",
+    "test_repeated_text_does_not_move_ranges",
+    "test_fast_path_returns_sorted_copy",
+    "test_fast_path_accepts_set_input"
+   ]
+  },
+  {
+   "id": "m047",
+   "op": "CRP",
+   "line": 148,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_identical_sources_keep_single_range",
+    "test_whole_file_range",
+    "test_single_line_range",
+    "test_lines_inserted_after_range_do_not_shift_it",
+    "test_lines_deleted_after_range_do_not_shift_it",
+    "test_insertion_between_two_ranges_shifts_only_second",
+    "test_docstring_example_function_signature",
+    "test_range_spanning_unchanged_and_changed_lines",
+    "test_fast_path_not_used_when_edit_outside_ranges",
+    "test_fast_path_not_used_when_lengths_differ",
+    "test_invalid_range_dropped_valid_one_kept",
+    "test_reversed_range_dropped_among_valid_ones",
+    "test_source_without_trailing_newline",
+    "test_tuple_of_ranges_input",
+    "test_adjusted_lines_table[0]",
+    "test_adjusted_lines_table[4]"
+   ]
+  },
+  {
+   "id": "m048",
+   "op": "CRP",
+   "line": 148,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_sources_drop_all_ranges"
+   ]
+  },
+  {
+   "id": "m049",
+   "op": "COI",
+   "line": 161,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_identical_sources_keep_single_range",
+    "test_whole_file_range",
+    "test_single_line_range",
+    "test_lines_inserted_before_range_shift_it_down",
+    "test_lines_deleted_before_range_shift_it_up",
+    "test_lines_inserted_after_range_do_not_shift_it",
+    "test_lines_deleted_after_range_do_not_shift_it",
+    "test_insertion_between_two_ranges_shifts_only_second",
+    "test_range_inside_changed_block_expands_to_block",
+    "test_range_touching_start_of_changed_block_expands",
+    "test_docstring_example_function_signature",
+    "test_unchanged_line_after_reformatted_block_is_shifted",
+    "test_range_spanning_unchanged_and_changed_lines",
+    "test_single_range_with_equal_length_change_inside",
+    "test_ranges_are_returned_sorted",
+    "test_fast_path_not_used_when_edit_outside_ranges",
+    "test_fast_path_not_used_when_lengths_differ",
+    "test_range_beyond_end_is_dropped",
+    "test_range_ending_beyond_end_is_dropped",
+    "test_invalid_range_dropped_valid_one_kept",
+    "test_zero_line_number_is_dropped",
+    "test_negative_line_numbers_are_dropped",
+    "test_reversed_range_dropped_among_valid_ones",
+    "test_empty_sources_drop_all_ranges",
+    "test_source_without_trailing_newline",
+    "test_tuple_of_ranges_input",
+    "test_adjusted_lines_table[0]",
+    "test_adjusted_lines_table[1]",
+    "test_adjusted_lines_table[2]",
+    "test_adjusted_lines_table[3]",
+    "test_adjusted_lines_table[4]",
+    "test_adjusted_lines_table[5]"
+   ]
+  },
+  {
+   "id": "m050",
+   "op": "LCR",
+   "line": 161,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_range_ending_beyond_end_is_dropped"
+   ]
+  },
+  {
+   "id": "m051",
+   "op": "ROR",
+   "line": 161,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_identical_sources_keep_single_range",
+    "test_whole_file_range",
+    "test_single_line_range",
+    "test_lines_inserted_before_range_shift_it_down",
+    "test_lines_deleted_before_range_shift_it_up",
+    "test_lines_inserted_after_range_do_not_shift_it",
+    "test_lines_deleted_after_range_do_not_shift_it",
+    "test_insertion_between_two_ranges_shifts_only_second",
+    "test_range_inside_changed_block_expands_to_block",
+    "test_range_touching_start_of_changed_block_expands",
+    "test_docstring_example_function_signature",
+    "test_unchanged_line_after_reformatted_block_is_shifted",
+    "test_range_spanning_unchanged_and_changed_lines",
+    "test_single_range_with_equal_length_change_inside",
+    "test_ranges_are_returned_sorted",
+    "test_fast_path_not_used_when_edit_outside_ranges",
+    "test_fast_path_not_used_when_lengths_differ",
+    "test_invalid_range_dropped_valid_one_kept",
+    "test_reversed_range_dropped_among_valid_ones",
+    "test_source_without_trailing_newline",
+    "test_tuple_of_ranges_input",
+    "test_adjusted_lines_table[0]",
+    "test_adjusted_lines_table[1]",
+    "test_adjusted_lines_table[2]",
+    "test_adjusted_lines_table[3]",
+    "test_adjusted_lines_table[4]"
+   ]
+  },
+  {
+   "id": "m052",
+   "op": "ROR",
+   "line": 161,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_identical_sources_keep_single_range",
+    "test_whole_file_range",
+    "test_single_line_range",
+    "test_lines_inserted_before_range_shift_it_down",
+    "test_lines_deleted_before_range_shift_it_up",
+    "test_lines_inserted_after_range_do_not_shift_it",
+    "test_lines_deleted_after_range_do_not_shift_it",
+    "test_insertion_between_two_ranges_shifts_only_second",
+    "test_range_inside_changed_block_expands_to_block",
+    "test_range_touching_start_of_changed_block_expands",
+    "test_docstring_example_function_signature",
+    "test_unchanged_line_after_reformatted_block_is_shifted",
+    "test_range_spanning_unchanged_and_changed_lines",
+    "test_single_range_with_equal_length_change_inside",
+    "test_ranges_are_returned_sorted",
+    "test_fast_path_not_used_when_edit_outside_ranges",
+    "test_fast_path_not_used_when_lengths_differ",
+    "test_invalid_range_dropped_valid_one_kept",
+    "test_reversed_range_dropped_among_valid_ones",
+    "test_source_without_trailing_newline",
+    "test_tuple_of_ranges_input",
+    "test_adjusted_lines_table[0]",
+    "test_adjusted_lines_table[1]",
+    "test_adjusted_lines_table[2]",
+    "test_adjusted_lines_table[3]",
+    "test_adjusted_lines_table[4]"
+   ]
+  },
+  {
+   "id": "m053",
+   "op": "ROR",
+   "line": 161,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m054",
+   "op": "ROR",
+   "line": 161,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m055",
+   "op": "ROR",
+   "line": 161,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_identical_sources_keep_single_range",
+    "test_whole_file_range",
+    "test_single_line_range",
+    "test_lines_inserted_before_range_shift_it_down",
+    "test_lines_deleted_before_range_shift_it_up",
+    "test_lines_inserted_after_range_do_not_shift_it",
+    "test_lines_deleted_after_range_do_not_shift_it",
+    "test_insertion_between_two_ranges_shifts_only_second",
+    "test_range_inside_changed_block_expands_to_block",
+    "test_range_touching_start_of_changed_block_expands",
+    "test_docstring_example_function_signature",
+    "test_unchanged_line_after_reformatted_block_is_shifted",
+    "test_range_spanning_unchanged_and_changed_lines",
+    "test_single_range_with_equal_length_change_inside",
+    "test_ranges_are_returned_sorted",
+    "test_fast_path_not_used_when_edit_outside_ranges",
+    "test_fast_path_not_used_when_lengths_differ",
+    "test_invalid_range_dropped_valid_one_kept",
+    "test_reversed_range_dropped_among_valid_ones",
+    "test_source_without_trailing_newline",
+    "test_tuple_of_ranges_input",
+    "test_adjusted_lines_table[0]",
+    "test_adjusted_lines_table[1]",
+    "test_adjusted_lines_table[2]",
+    "test_adjusted_lines_table[3]",
+    "test_adjusted_lines_table[4]"
+   ]
+  },
+  {
+   "id": "m056",
+   "op": "ROR",
+   "line": 161,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_identical_sources_keep_single_range",
+    "test_whole_file_range",
+    "test_single_line_range",
+    "test_lines_inserted_before_range_shift_it_down",
+    "test_lines_deleted_before_range_shift_it_up",
+    "test_lines_inserted_after_range_do_not_shift_it",
+    "test_lines_deleted_after_range_do_not_shift_it",
+    "test_insertion_between_two_ranges_shifts_only_second",
+    "test_range_inside_changed_block_expands_to_block",
+    "test_range_touching_start_of_changed_block_expands",
+    "test_docstring_example_function_signature",
+    "test_unchanged_line_after_reformatted_block_is_shifted",
+    "test_range_spanning_unchanged_and_changed_lines",
+    "test_single_range_with_equal_length_change_inside",
+    "test_ranges_are_returned_sorted",
+    "test_fast_path_not_used_when_edit_outside_ranges",
+    "test_fast_path_not_used_when_lengths_differ",
+    "test_range_ending_beyond_end_is_dropped",
+    "test_invalid_range_dropped_valid_one_kept",
+    "test_reversed_range_dropped_among_valid_ones",
+    "test_source_without_trailing_newline",
+    "test_tuple_of_ranges_input",
+    "test_adjusted_lines_table[0]",
+    "test_adjusted_lines_table[1]",
+    "test_adjusted_lines_table[2]",
+    "test_adjusted_lines_table[3]",
+    "test_adjusted_lines_table[4]"
+   ]
+  },
+  {
+   "id": "m057",
+   "op": "ROR",
+   "line": 161,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_identical_sources_keep_single_range",
+    "test_whole_file_range",
+    "test_single_line_range",
+    "test_lines_inserted_before_range_shift_it_down",
+    "test_lines_deleted_before_range_shift_it_up",
+    "test_lines_inserted_after_range_do_not_shift_it",
+    "test_lines_deleted_after_range_do_not_shift_it",
+    "test_insertion_between_two_ranges_shifts_only_second",
+    "test_range_inside_changed_block_expands_to_block",
+    "test_range_touching_start_of_changed_block_expands",
+    "test_docstring_example_function_signature",
+    "test_unchanged_line_after_reformatted_block_is_shifted",
+    "test_range_spanning_unchanged_and_changed_lines",
+    "test_single_range_with_equal_length_change_inside",
+    "test_ranges_are_returned_sorted",
+    "test_fast_path_not_used_when_edit_outside_ranges",
+    "test_fast_path_not_used_when_lengths_differ",
+    "test_invalid_range_dropped_valid_one_kept",
+    "test_reversed_range_dropped_among_valid_ones",
+    "test_source_without_trailing_newline",
+    "test_tuple_of_ranges_input",
+    "test_adjusted_lines_table[0]",
+    "test_adjusted_lines_table[1]",
+    "test_adjusted_lines_table[2]",
+    "test_adjusted_lines_table[3]",
+    "test_adjusted_lines_table[4]"
+   ]
+  },
+  {
+   "id": "m058",
+   "op": "ROR",
+   "line": 161,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_range_ending_beyond_end_is_dropped"
+   ]
+  },
+  {
+   "id": "m059",
+   "op": "ROR",
+   "line": 161,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m060",
+   "op": "ROR",
+   "line": 161,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_identical_sources_keep_single_range",
+    "test_whole_file_range",
+    "test_single_line_range",
+    "test_lines_inserted_before_range_shift_it_down",
+    "test_lines_deleted_before_range_shift_it_up",
+    "test_lines_inserted_after_range_do_not_shift_it",
+    "test_lines_deleted_after_range_do_not_shift_it",
+    "test_insertion_between_two_ranges_shifts_only_second",
+    "test_range_inside_changed_block_expands_to_block",
+    "test_range_touching_start_of_changed_block_expands",
+    "test_docstring_example_function_signature",
+    "test_unchanged_line_after_reformatted_block_is_shifted",
+    "test_range_spanning_unchanged_and_changed_lines",
+    "test_single_range_with_equal_length_change_inside",
+    "test_ranges_are_returned_sorted",
+    "test_fast_path_not_used_when_edit_outside_ranges",
+    "test_fast_path_not_used_when_lengths_differ",
+    "test_range_ending_beyond_end_is_dropped",
+    "test_invalid_range_dropped_valid_one_kept",
+    "test_reversed_range_dropped_among_valid_ones",
+    "test_source_without_trailing_newline",
+    "test_tuple_of_ranges_input",
+    "test_adjusted_lines_table[0]",
+    "test_adjusted_lines_table[1]",
+    "test_adjusted_lines_table[2]",
+    "test_adjusted_lines_table[3]",
+    "test_adjusted_lines_table[4]"
+   ]
+  },
+  {
+   "id": "m061",
+   "op": "BCR",
+   "line": 165,
+   "desc": "Continue -> Break",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m062",
+   "op": "COI",
+   "line": 168,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_identical_sources_keep_single_range",
+    "test_single_line_range",
+    "test_lines_inserted_before_range_shift_it_down",
+    "test_lines_deleted_before_range_shift_it_up",
+    "test_insertion_between_two_ranges_shifts_only_second",
+    "test_docstring_example_function_signature",
+    "test_range_spanning_unchanged_and_changed_lines",
+    "test_ranges_are_returned_sorted",
+    "test_fast_path_not_used_when_edit_outside_ranges",
+    "test_fast_path_not_used_when_lengths_differ",
+    "test_reversed_range_is_dropped",
+    "test_reversed_range_dropped_among_valid_ones",
+    "test_source_without_trailing_newline",
+    "test_tuple_of_ranges_input",
+    "test_adjusted_lines_table[2]"
+   ]
+  },
+  {
+   "id": "m063",
+   "op": "AOR",
+   "line": 173,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_identical_sources_keep_single_range",
+    "test_whole_file_range",
+    "test_single_line_range",
+    "test_lines_inserted_before_range_shift_it_down",
+    "test_lines_deleted_before_range_shift_it_up",
+    "test_lines_inserted_after_range_do_not_shift_it",
+    "test_lines_deleted_after_range_do_not_shift_it",
+    "test_insertion_between_two_ranges_shifts_only_second",
+    "test_unchanged_line_after_reformatted_block_is_shifted",
+    "test_range_spanning_unchanged_and_changed_lines",
+    "test_ranges_are_returned_sorted",
+    "test_fast_path_not_used_when_edit_outside_ranges",
+    "test_fast_path_not_used_when_lengths_differ",
+    "test_invalid_range_dropped_valid_one_kept",
+    "test_reversed_range_is_dropped",
+    "test_reversed_range_dropped_among_valid_ones",
+    "test_source_without_trailing_newline",
+    "test_tuple_of_ranges_input",
+    "test_adjusted_lines_table[0]",
+    "test_adjusted_lines_table[1]",
+    "test_adjusted_lines_table[2]",
+    "test_adjusted_lines_table[4]"
+   ]
+  },
+  {
+   "id": "m064",
+   "op": "AOR",
+   "line": 173,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_identical_sources_keep_single_range",
+    "test_whole_file_range",
+    "test_single_line_range",
+    "test_lines_inserted_before_range_shift_it_down",
+    "test_lines_deleted_before_range_shift_it_up",
+    "test_lines_inserted_after_range_do_not_shift_it",
+    "test_lines_deleted_after_range_do_not_shift_it",
+    "test_insertion_between_two_ranges_shifts_only_second",
+    "test_unchanged_line_after_reformatted_block_is_shifted",
+    "test_range_spanning_unchanged_and_changed_lines",
+    "test_ranges_are_returned_sorted",
+    "test_fast_path_not_used_when_edit_outside_ranges",
+    "test_fast_path_not_used_when_lengths_differ",
+    "test_invalid_range_dropped_valid_one_kept",
+    "test_reversed_range_dropped_among_valid_ones",
+    "test_source_without_trailing_newline",
+    "test_tuple_of_ranges_input",
+    "test_adjusted_lines_table[0]",
+    "test_adjusted_lines_table[1]",
+    "test_adjusted_lines_table[2]",
+    "test_adjusted_lines_table[4]"
+   ]
+  },
+  {
+   "id": "m065",
+   "op": "COI",
+   "line": 175,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_identical_sources_keep_single_range",
+    "test_single_line_range",
+    "test_lines_inserted_before_range_shift_it_down",
+    "test_lines_inserted_after_range_do_not_shift_it",
+    "test_insertion_between_two_ranges_shifts_only_second",
+    "test_range_inside_changed_block_expands_to_block",
+    "test_range_touching_start_of_changed_block_expands",
+    "test_docstring_example_function_signature",
+    "test_range_spanning_unchanged_and_changed_lines",
+    "test_fully_deleted_block_range_is_dropped",
+    "test_ranges_are_returned_sorted",
+    "test_invalid_range_dropped_valid_one_kept",
+    "test_reversed_range_is_dropped",
+    "test_reversed_range_dropped_among_valid_ones",
+    "test_tuple_of_ranges_input",
+    "test_adjusted_lines_table[0]",
+    "test_adjusted_lines_table[1]",
+    "test_adjusted_lines_table[3]"
+   ]
+  },
+  {
+   "id": "m066",
+   "op": "AOR",
+   "line": 179,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_identical_sources_keep_single_range",
+    "test_whole_file_range",
+    "test_single_line_range",
+    "test_lines_inserted_before_range_shift_it_down",
+    "test_lines_deleted_before_range_shift_it_up",
+    "test_lines_inserted_after_range_do_not_shift_it",
+    "test_lines_deleted_after_range_do_not_shift_it",
+    "test_insertion_between_two_ranges_shifts_only_second",
+    "test_unchanged_line_after_reformatted_block_is_shifted",
+    "test_ranges_are_returned_sorted",
+    "test_fast_path_not_used_when_edit_outside_ranges",
+    "test_fast_path_not_used_when_lengths_differ",
+    "test_invalid_range_dropped_valid_one_kept",
+    "test_reversed_range_dropped_among_valid_ones",
+    "test_source_without_trailing_newline",
+    "test_tuple_of_ranges_input",
+    "test_adjusted_lines_table[0]",
+    "test_adjusted_lines_table[1]",
+    "test_adjusted_lines_table[2]",
+    "test_adjusted_lines_table[4]"
+   ]
+  },
+  {
+   "id": "m067",
+   "op": "AOR",
+   "line": 179,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_identical_sources_keep_single_range",
+    "test_whole_file_range",
+    "test_single_line_range",
+    "test_lines_inserted_before_range_shift_it_down",
+    "test_lines_deleted_before_range_shift_it_up",
+    "test_lines_inserted_after_range_do_not_shift_it",
+    "test_lines_deleted_after_range_do_not_shift_it",
+    "test_insertion_between_two_ranges_shifts_only_second",
+    "test_unchanged_line_after_reformatted_block_is_shifted",
+    "test_ranges_are_returned_sorted",
+    "test_fast_path_not_used_when_edit_outside_ranges",
+    "test_fast_path_not_used_when_lengths_differ",
+    "test_invalid_range_dropped_valid_one_kept",
+    "test_reversed_range_is_dropped",
+    "test_reversed_range_dropped_among_valid_ones",
+    "test_source_without_trailing_newline",
+    "test_tuple_of_ranges_input",
+    "test_adjusted_lines_table[0]",
+    "test_adjusted_lines_table[1]",
+    "test_adjusted_lines_table[2]",
+    "test_adjusted_lines_table[4]"
+   ]
+  },
+  {
+   "id": "m068",
+   "op": "COI",
+   "line": 181,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_identical_sources_keep_single_range",
+    "test_whole_file_range",
+    "test_single_line_range",
+    "test_lines_inserted_before_range_shift_it_down",
+    "test_lines_deleted_before_range_shift_it_up",
+    "test_lines_inserted_after_range_do_not_shift_it",
+    "test_lines_deleted_after_range_do_not_shift_it",
+    "test_insertion_between_two_ranges_shifts_only_second",
+    "test_range_inside_changed_block_expands_to_block",
+    "test_range_touching_start_of_changed_block_expands",
+    "test_docstring_example_function_signature",
+    "test_unchanged_line_after_reformatted_block_is_shifted",
+    "test_range_spanning_unchanged_and_changed_lines",
+    "test_fully_deleted_block_range_is_dropped",
+    "test_single_range_with_equal_length_change_inside",
+    "test_ranges_are_returned_sorted",
+    "test_fast_path_not_used_when_edit_outside_ranges",
+    "test_fast_path_not_used_when_lengths_differ",
+    "test_invalid_range_dropped_valid_one_kept",
+    "test_reversed_range_is_dropped",
+    "test_reversed_range_dropped_among_valid_ones",
+    "test_source_without_trailing_newline",
+    "test_tuple_of_ranges_input",
+    "test_adjusted_lines_table[0]",
+    "test_adjusted_lines_table[1]",
+    "test_adjusted_lines_table[2]",
+    "test_adjusted_lines_table[3]",
+    "test_adjusted_lines_table[4]"
+   ]
+  },
+  {
+   "id": "m069",
+   "op": "RVR",
+   "line": 183,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_identical_sources_keep_single_range",
+    "test_whole_file_range",
+    "test_single_line_range",
+    "test_empty_lines_collection",
+    "test_returns_list_of_tuples",
+    "test_lines_inserted_before_range_shift_it_down",
+    "test_lines_deleted_before_range_shift_it_up",
+    "test_lines_inserted_after_range_do_not_shift_it",
+    "test_lines_deleted_after_range_do_not_shift_it",
+    "test_insertion_between_two_ranges_shifts_only_second",
+    "test_range_inside_changed_block_expands_to_block",
+    "test_range_touching_start_of_changed_block_expands",
+    "test_docstring_example_function_signature",
+    "test_unchanged_line_after_reformatted_block_is_shifted",
+    "test_range_spanning_unchanged_and_changed_lines",
+    "test_fully_deleted_block_range_is_dropped",
+    "test_single_range_with_equal_length_change_inside",
+    "test_ranges_are_returned_sorted",
+    "test_fast_path_not_used_when_edit_outside_ranges",
+    "test_fast_path_not_used_when_lengths_differ",
+    "test_range_beyond_end_is_dropped",
+    "test_range_ending_beyond_end_is_dropped",
+    "test_invalid_range_dropped_valid_one_kept",
+    "test_zero_line_number_is_dropped",
+    "test_negative_line_numbers_are_dropped",
+    "test_reversed_range_is_dropped",
+    "test_reversed_range_dropped_among_valid_ones",
+    "test_empty_sources_drop_all_ranges",
+    "test_source_without_trailing_newline",
+    "test_tuple_of_ranges_input",
+    "test_adjusted_lines_table[0]",
+    "test_adjusted_lines_table[1]",
+    "test_adjusted_lines_table[2]",
+    "test_adjusted_lines_table[3]",
+    "test_adjusted_lines_table[4]",
+    "test_adjusted_lines_table[5]"
+   ]
+  }
+ ],
+ "mutants_generated": 70
+}

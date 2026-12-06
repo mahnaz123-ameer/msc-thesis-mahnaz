@@ -1,0 +1,202 @@
+{
+ "key": "391ef2da7a0d3f43c43541b7366060feba53a8d5",
+ "module": "claude/rich/test_rich__rich_filesize__pick_unit_and_suffix.py",
+ "target": "rich__rich.filesize__pick_unit_and_suffix",
+ "target_file": "research_projects/rich/rich/filesize.py",
+ "function": "pick_unit_and_suffix",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_zero_size": "passed",
+  "test_small_size": "passed",
+  "test_just_below_kilo": "passed",
+  "test_exact_kilo": "passed",
+  "test_kilo_range": "passed",
+  "test_mega": "passed",
+  "test_giga": "passed",
+  "test_larger_than_largest_suffix": "passed",
+  "test_binary_base": "passed",
+  "test_single_suffix": "passed",
+  "test_negative_size": "passed",
+  "test_empty_suffixes_raises": "passed",
+  "test_non_numeric_size_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "AOR",
+   "line": 46,
+   "desc": "Pow -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_size",
+    "test_small_size",
+    "test_just_below_kilo",
+    "test_mega",
+    "test_giga",
+    "test_larger_than_largest_suffix",
+    "test_binary_base",
+    "test_single_suffix",
+    "test_negative_size"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "COI",
+   "line": 47,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_size",
+    "test_small_size",
+    "test_just_below_kilo",
+    "test_exact_kilo",
+    "test_kilo_range",
+    "test_mega",
+    "test_giga",
+    "test_larger_than_largest_suffix",
+    "test_binary_base",
+    "test_negative_size"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 47,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_exact_kilo",
+    "test_binary_base"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 47,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_size",
+    "test_small_size",
+    "test_just_below_kilo",
+    "test_exact_kilo",
+    "test_kilo_range",
+    "test_mega",
+    "test_giga",
+    "test_larger_than_largest_suffix",
+    "test_binary_base",
+    "test_negative_size"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 47,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_size",
+    "test_small_size",
+    "test_just_below_kilo",
+    "test_exact_kilo",
+    "test_kilo_range",
+    "test_mega",
+    "test_giga",
+    "test_larger_than_largest_suffix",
+    "test_binary_base",
+    "test_negative_size"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 47,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_size",
+    "test_small_size",
+    "test_just_below_kilo",
+    "test_exact_kilo",
+    "test_kilo_range",
+    "test_mega",
+    "test_giga",
+    "test_binary_base",
+    "test_negative_size",
+    "test_non_numeric_size_raises"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 47,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_kilo_range",
+    "test_mega",
+    "test_giga",
+    "test_larger_than_largest_suffix",
+    "test_binary_base",
+    "test_non_numeric_size_raises"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "AOR",
+   "line": 47,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_small_size",
+    "test_just_below_kilo",
+    "test_exact_kilo",
+    "test_kilo_range",
+    "test_mega",
+    "test_giga",
+    "test_binary_base"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "BCR",
+   "line": 48,
+   "desc": "Break -> Continue",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_size",
+    "test_small_size",
+    "test_just_below_kilo",
+    "test_exact_kilo",
+    "test_kilo_range",
+    "test_mega",
+    "test_giga",
+    "test_binary_base",
+    "test_negative_size"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "RVR",
+   "line": 49,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_size",
+    "test_small_size",
+    "test_just_below_kilo",
+    "test_exact_kilo",
+    "test_kilo_range",
+    "test_mega",
+    "test_giga",
+    "test_larger_than_largest_suffix",
+    "test_binary_base",
+    "test_single_suffix",
+    "test_negative_size",
+    "test_empty_suffixes_raises"
+   ]
+  }
+ ],
+ "mutants_generated": 10
+}

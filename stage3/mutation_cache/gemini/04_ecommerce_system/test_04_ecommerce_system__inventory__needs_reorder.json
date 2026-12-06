@@ -1,0 +1,102 @@
+{
+ "key": "0dcaacb9fc617b2e876226afcd576c3928988797",
+ "module": "gemini/04_ecommerce_system/test_04_ecommerce_system__inventory__needs_reorder.py",
+ "target": "04_ecommerce_system__inventory__needs_reorder",
+ "target_file": "research_projects/04_ecommerce_system/inventory.py",
+ "function": "needs_reorder",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_needs_reorder_below_point": "passed",
+  "test_needs_reorder_at_point": "passed",
+  "test_does_not_need_reorder_above_point": "passed",
+  "test_edge_case_zero_stock_and_zero_point": "passed",
+  "test_edge_case_zero_stock_positive_point": "passed",
+  "test_edge_case_negative_stock": "passed",
+  "test_invalid_input_types": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 76,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_needs_reorder_below_point",
+    "test_needs_reorder_at_point",
+    "test_does_not_need_reorder_above_point",
+    "test_edge_case_zero_stock_and_zero_point",
+    "test_edge_case_zero_stock_positive_point",
+    "test_edge_case_negative_stock",
+    "test_invalid_input_types"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 76,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_needs_reorder_at_point",
+    "test_edge_case_zero_stock_and_zero_point"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 76,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_needs_reorder_below_point",
+    "test_needs_reorder_at_point",
+    "test_does_not_need_reorder_above_point",
+    "test_edge_case_zero_stock_and_zero_point",
+    "test_edge_case_zero_stock_positive_point",
+    "test_edge_case_negative_stock"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 76,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_needs_reorder_below_point",
+    "test_does_not_need_reorder_above_point",
+    "test_edge_case_zero_stock_positive_point",
+    "test_edge_case_negative_stock"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 76,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_needs_reorder_below_point",
+    "test_edge_case_zero_stock_positive_point",
+    "test_edge_case_negative_stock",
+    "test_invalid_input_types"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 76,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_needs_reorder_at_point",
+    "test_does_not_need_reorder_above_point",
+    "test_edge_case_zero_stock_and_zero_point",
+    "test_invalid_input_types"
+   ]
+  }
+ ],
+ "mutants_generated": 6
+}

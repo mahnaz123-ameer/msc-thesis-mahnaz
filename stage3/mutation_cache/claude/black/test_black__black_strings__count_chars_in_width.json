@@ -1,0 +1,223 @@
+{
+ "key": "2ec0108ff33c2e969fae54c8fdc9f4b3ec1c43e3",
+ "module": "claude/black/test_black__black_strings__count_chars_in_width.py",
+ "target": "black__black.strings__count_chars_in_width",
+ "target_file": "research_projects/black/src/black/strings.py",
+ "function": "count_chars_in_width",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_ascii_fits_fully": "passed",
+  "test_ascii_exact_fit": "passed",
+  "test_ascii_truncated": "passed",
+  "test_empty_string": "passed",
+  "test_zero_width": "passed",
+  "test_negative_width": "passed",
+  "test_wide_chars_count_double": "passed",
+  "test_wide_char_does_not_fit_partially": "passed",
+  "test_wide_char_width_one": "passed",
+  "test_mixed_ascii_and_wide": "passed",
+  "test_fullwidth_letters": "passed",
+  "test_combining_char_zero_width": "failed",
+  "test_large_width": "passed",
+  "test_non_string_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 490,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_ascii_exact_fit",
+    "test_ascii_truncated",
+    "test_wide_chars_count_double",
+    "test_mixed_ascii_and_wide",
+    "test_fullwidth_letters"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 490,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_ascii_truncated",
+    "test_zero_width",
+    "test_wide_char_does_not_fit_partially",
+    "test_wide_char_width_one",
+    "test_mixed_ascii_and_wide"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 493,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_ascii_fits_fully",
+    "test_ascii_exact_fit",
+    "test_ascii_truncated",
+    "test_zero_width",
+    "test_negative_width",
+    "test_wide_chars_count_double",
+    "test_wide_char_does_not_fit_partially",
+    "test_wide_char_width_one",
+    "test_mixed_ascii_and_wide",
+    "test_fullwidth_letters",
+    "test_large_width"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 493,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_ascii_fits_fully",
+    "test_ascii_exact_fit",
+    "test_ascii_truncated",
+    "test_zero_width",
+    "test_negative_width",
+    "test_wide_chars_count_double",
+    "test_wide_char_does_not_fit_partially",
+    "test_wide_char_width_one",
+    "test_mixed_ascii_and_wide",
+    "test_fullwidth_letters",
+    "test_large_width"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 493,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_ascii_fits_fully",
+    "test_ascii_exact_fit",
+    "test_ascii_truncated",
+    "test_zero_width",
+    "test_negative_width",
+    "test_wide_chars_count_double",
+    "test_wide_char_does_not_fit_partially",
+    "test_wide_char_width_one",
+    "test_mixed_ascii_and_wide",
+    "test_fullwidth_letters",
+    "test_large_width"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 493,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_ascii_exact_fit",
+    "test_ascii_truncated",
+    "test_wide_chars_count_double",
+    "test_mixed_ascii_and_wide",
+    "test_fullwidth_letters"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 493,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_ascii_exact_fit",
+    "test_ascii_truncated",
+    "test_zero_width",
+    "test_negative_width",
+    "test_wide_chars_count_double",
+    "test_wide_char_does_not_fit_partially",
+    "test_wide_char_width_one",
+    "test_mixed_ascii_and_wide",
+    "test_fullwidth_letters"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 493,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_ascii_fits_fully",
+    "test_ascii_exact_fit",
+    "test_ascii_truncated",
+    "test_wide_chars_count_double",
+    "test_wide_char_does_not_fit_partially",
+    "test_mixed_ascii_and_wide",
+    "test_large_width"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "AOR",
+   "line": 493,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_ascii_truncated",
+    "test_wide_chars_count_double",
+    "test_wide_char_does_not_fit_partially",
+    "test_mixed_ascii_and_wide",
+    "test_fullwidth_letters"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "RVR",
+   "line": 494,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_ascii_truncated",
+    "test_zero_width",
+    "test_negative_width",
+    "test_wide_chars_count_double",
+    "test_wide_char_does_not_fit_partially",
+    "test_wide_char_width_one",
+    "test_mixed_ascii_and_wide",
+    "test_fullwidth_letters"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ASR",
+   "line": 495,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_ascii_truncated",
+    "test_wide_chars_count_double",
+    "test_wide_char_does_not_fit_partially",
+    "test_mixed_ascii_and_wide",
+    "test_fullwidth_letters"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "RVR",
+   "line": 496,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_ascii_fits_fully",
+    "test_ascii_exact_fit",
+    "test_empty_string",
+    "test_mixed_ascii_and_wide",
+    "test_large_width"
+   ]
+  }
+ ],
+ "mutants_generated": 12
+}

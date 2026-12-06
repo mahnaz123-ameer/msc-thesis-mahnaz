@@ -1,0 +1,84 @@
+{
+ "key": "01f2d428ea5ef109a94bd2ac6e129b2fdddd3f2f",
+ "module": "chatgpt/03_hospital_management/test_03_hospital_management__doctor__is_doctor_active.py",
+ "target": "03_hospital_management__doctor__is_doctor_active",
+ "target_file": "research_projects/03_hospital_management/doctor.py",
+ "function": "is_doctor_active",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_is_doctor_active_case_1": "passed",
+  "test_is_doctor_active_case_2": "passed",
+  "test_is_doctor_active_case_3": "passed",
+  "test_is_doctor_active_case_4": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 108,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_is_doctor_active_case_1",
+    "test_is_doctor_active_case_2",
+    "test_is_doctor_active_case_3",
+    "test_is_doctor_active_case_4"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 108,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_is_doctor_active_case_1",
+    "test_is_doctor_active_case_2",
+    "test_is_doctor_active_case_3",
+    "test_is_doctor_active_case_4"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 109,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_is_doctor_active_case_2",
+    "test_is_doctor_active_case_3",
+    "test_is_doctor_active_case_4"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 109,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 110,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_is_doctor_active_case_1"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 110,
+   "desc": "'active' -> 'XXactiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_is_doctor_active_case_1"
+   ]
+  }
+ ],
+ "mutants_generated": 6
+}

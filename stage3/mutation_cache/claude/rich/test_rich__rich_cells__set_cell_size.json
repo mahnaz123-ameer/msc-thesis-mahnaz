@@ -1,0 +1,629 @@
+{
+ "key": "05dd3cae0e5f25171820b9d5519687666ad8f557",
+ "module": "claude/rich/test_rich__rich_cells__set_cell_size.py",
+ "target": "rich__rich.cells__set_cell_size",
+ "target_file": "research_projects/rich/rich/cells.py",
+ "function": "set_cell_size",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_pad_ascii": "passed",
+  "test_crop_ascii": "passed",
+  "test_exact_ascii": "passed",
+  "test_zero_total_ascii": "passed",
+  "test_empty_text_padding": "passed",
+  "test_wide_exact": "passed",
+  "test_wide_pad": "passed",
+  "test_wide_crop_even": "passed",
+  "test_wide_crop_odd_pads_with_space": "passed",
+  "test_wide_total_zero": "passed",
+  "test_wide_negative_total": "passed",
+  "test_result_has_requested_cell_length[0]": "passed",
+  "test_result_has_requested_cell_length[1]": "passed",
+  "test_result_has_requested_cell_length[2]": "passed",
+  "test_result_has_requested_cell_length[3]": "passed",
+  "test_result_has_requested_cell_length[4]": "passed",
+  "test_result_has_requested_cell_length[5]": "passed",
+  "test_result_has_requested_cell_length[6]": "passed",
+  "test_result_has_requested_cell_length[7]": "passed",
+  "test_result_has_requested_cell_length[8]": "passed",
+  "test_result_has_requested_cell_length[9]": "passed",
+  "test_non_string_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 299,
+   "desc": "'auto' -> 'XXautoXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "COI",
+   "line": 310,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_wide_exact",
+    "test_wide_pad",
+    "test_wide_crop_even",
+    "test_wide_crop_odd_pads_with_space",
+    "test_result_has_requested_cell_length[2]",
+    "test_result_has_requested_cell_length[3]",
+    "test_result_has_requested_cell_length[4]",
+    "test_result_has_requested_cell_length[5]",
+    "test_result_has_requested_cell_length[6]",
+    "test_result_has_requested_cell_length[7]",
+    "test_result_has_requested_cell_length[8]",
+    "test_result_has_requested_cell_length[9]"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 312,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_pad_ascii",
+    "test_crop_ascii",
+    "test_zero_total_ascii",
+    "test_empty_text_padding"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 312,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 312,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_pad_ascii",
+    "test_crop_ascii",
+    "test_zero_total_ascii",
+    "test_empty_text_padding"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 312,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_pad_ascii",
+    "test_crop_ascii",
+    "test_zero_total_ascii",
+    "test_empty_text_padding"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 312,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_pad_ascii",
+    "test_empty_text_padding"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 312,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_crop_ascii",
+    "test_zero_total_ascii"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "RVR",
+   "line": 313,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_pad_ascii",
+    "test_empty_text_padding"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "AOR",
+   "line": 313,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_pad_ascii",
+    "test_empty_text_padding"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "AOR",
+   "line": 313,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_pad_ascii",
+    "test_empty_text_padding"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 313,
+   "desc": "' ' -> 'XX XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_pad_ascii",
+    "test_empty_text_padding"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "AOR",
+   "line": 313,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_pad_ascii"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "RVR",
+   "line": 314,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_crop_ascii",
+    "test_exact_ascii",
+    "test_zero_total_ascii"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "COI",
+   "line": 315,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_wide_exact",
+    "test_wide_pad",
+    "test_wide_crop_even",
+    "test_wide_crop_odd_pads_with_space",
+    "test_result_has_requested_cell_length[1]",
+    "test_result_has_requested_cell_length[2]",
+    "test_result_has_requested_cell_length[3]",
+    "test_result_has_requested_cell_length[4]",
+    "test_result_has_requested_cell_length[5]",
+    "test_result_has_requested_cell_length[6]",
+    "test_result_has_requested_cell_length[7]",
+    "test_result_has_requested_cell_length[8]",
+    "test_result_has_requested_cell_length[9]"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 315,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "ROR",
+   "line": 315,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_wide_exact",
+    "test_wide_pad",
+    "test_wide_crop_even",
+    "test_wide_crop_odd_pads_with_space",
+    "test_result_has_requested_cell_length[1]",
+    "test_result_has_requested_cell_length[2]",
+    "test_result_has_requested_cell_length[3]",
+    "test_result_has_requested_cell_length[4]",
+    "test_result_has_requested_cell_length[5]",
+    "test_result_has_requested_cell_length[6]",
+    "test_result_has_requested_cell_length[7]",
+    "test_result_has_requested_cell_length[8]",
+    "test_result_has_requested_cell_length[9]"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 315,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_wide_exact",
+    "test_wide_pad",
+    "test_wide_crop_even",
+    "test_wide_crop_odd_pads_with_space",
+    "test_result_has_requested_cell_length[1]",
+    "test_result_has_requested_cell_length[2]",
+    "test_result_has_requested_cell_length[3]",
+    "test_result_has_requested_cell_length[4]",
+    "test_result_has_requested_cell_length[5]",
+    "test_result_has_requested_cell_length[6]",
+    "test_result_has_requested_cell_length[7]",
+    "test_result_has_requested_cell_length[8]",
+    "test_result_has_requested_cell_length[9]"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 315,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 315,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_wide_exact",
+    "test_wide_pad",
+    "test_wide_crop_even",
+    "test_wide_crop_odd_pads_with_space",
+    "test_result_has_requested_cell_length[1]",
+    "test_result_has_requested_cell_length[2]",
+    "test_result_has_requested_cell_length[3]",
+    "test_result_has_requested_cell_length[4]",
+    "test_result_has_requested_cell_length[5]",
+    "test_result_has_requested_cell_length[6]",
+    "test_result_has_requested_cell_length[7]",
+    "test_result_has_requested_cell_length[8]",
+    "test_result_has_requested_cell_length[9]"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 315,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_result_has_requested_cell_length[1]"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 315,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m022",
+   "op": "RVR",
+   "line": 316,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_wide_total_zero",
+    "test_wide_negative_total",
+    "test_result_has_requested_cell_length[0]"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 316,
+   "desc": "'' -> 'XXXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_wide_total_zero",
+    "test_wide_negative_total",
+    "test_result_has_requested_cell_length[0]"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "COI",
+   "line": 318,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_wide_pad",
+    "test_wide_crop_even",
+    "test_wide_crop_odd_pads_with_space",
+    "test_result_has_requested_cell_length[1]",
+    "test_result_has_requested_cell_length[2]",
+    "test_result_has_requested_cell_length[3]",
+    "test_result_has_requested_cell_length[4]",
+    "test_result_has_requested_cell_length[5]",
+    "test_result_has_requested_cell_length[6]",
+    "test_result_has_requested_cell_length[8]",
+    "test_result_has_requested_cell_length[9]"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "ROR",
+   "line": 318,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_wide_pad",
+    "test_result_has_requested_cell_length[8]",
+    "test_result_has_requested_cell_length[9]"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "ROR",
+   "line": 318,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_wide_pad",
+    "test_result_has_requested_cell_length[8]",
+    "test_result_has_requested_cell_length[9]"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "ROR",
+   "line": 318,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_wide_crop_even",
+    "test_wide_crop_odd_pads_with_space",
+    "test_result_has_requested_cell_length[1]",
+    "test_result_has_requested_cell_length[2]",
+    "test_result_has_requested_cell_length[3]",
+    "test_result_has_requested_cell_length[4]",
+    "test_result_has_requested_cell_length[5]",
+    "test_result_has_requested_cell_length[6]"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "ROR",
+   "line": 318,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_wide_crop_even",
+    "test_wide_crop_odd_pads_with_space",
+    "test_result_has_requested_cell_length[1]",
+    "test_result_has_requested_cell_length[2]",
+    "test_result_has_requested_cell_length[3]",
+    "test_result_has_requested_cell_length[4]",
+    "test_result_has_requested_cell_length[5]",
+    "test_result_has_requested_cell_length[6]"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "ROR",
+   "line": 318,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_wide_pad",
+    "test_wide_crop_even",
+    "test_wide_crop_odd_pads_with_space",
+    "test_result_has_requested_cell_length[1]",
+    "test_result_has_requested_cell_length[2]",
+    "test_result_has_requested_cell_length[3]",
+    "test_result_has_requested_cell_length[4]",
+    "test_result_has_requested_cell_length[5]",
+    "test_result_has_requested_cell_length[6]",
+    "test_result_has_requested_cell_length[8]",
+    "test_result_has_requested_cell_length[9]"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "RVR",
+   "line": 319,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_wide_exact",
+    "test_result_has_requested_cell_length[7]"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "COI",
+   "line": 320,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_wide_pad",
+    "test_wide_crop_even",
+    "test_wide_crop_odd_pads_with_space",
+    "test_result_has_requested_cell_length[1]",
+    "test_result_has_requested_cell_length[2]",
+    "test_result_has_requested_cell_length[3]",
+    "test_result_has_requested_cell_length[4]",
+    "test_result_has_requested_cell_length[5]",
+    "test_result_has_requested_cell_length[6]",
+    "test_result_has_requested_cell_length[8]",
+    "test_result_has_requested_cell_length[9]"
+   ]
+  },
+  {
+   "id": "m032",
+   "op": "ROR",
+   "line": 320,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m033",
+   "op": "ROR",
+   "line": 320,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_wide_pad",
+    "test_wide_crop_even",
+    "test_wide_crop_odd_pads_with_space",
+    "test_result_has_requested_cell_length[1]",
+    "test_result_has_requested_cell_length[2]",
+    "test_result_has_requested_cell_length[3]",
+    "test_result_has_requested_cell_length[4]",
+    "test_result_has_requested_cell_length[5]",
+    "test_result_has_requested_cell_length[6]",
+    "test_result_has_requested_cell_length[8]",
+    "test_result_has_requested_cell_length[9]"
+   ]
+  },
+  {
+   "id": "m034",
+   "op": "ROR",
+   "line": 320,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_wide_pad",
+    "test_wide_crop_even",
+    "test_wide_crop_odd_pads_with_space",
+    "test_result_has_requested_cell_length[1]",
+    "test_result_has_requested_cell_length[2]",
+    "test_result_has_requested_cell_length[3]",
+    "test_result_has_requested_cell_length[4]",
+    "test_result_has_requested_cell_length[5]",
+    "test_result_has_requested_cell_length[6]",
+    "test_result_has_requested_cell_length[8]",
+    "test_result_has_requested_cell_length[9]"
+   ]
+  },
+  {
+   "id": "m035",
+   "op": "ROR",
+   "line": 320,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_wide_pad",
+    "test_result_has_requested_cell_length[8]",
+    "test_result_has_requested_cell_length[9]"
+   ]
+  },
+  {
+   "id": "m036",
+   "op": "ROR",
+   "line": 320,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_wide_crop_even",
+    "test_wide_crop_odd_pads_with_space",
+    "test_result_has_requested_cell_length[1]",
+    "test_result_has_requested_cell_length[2]",
+    "test_result_has_requested_cell_length[3]",
+    "test_result_has_requested_cell_length[4]",
+    "test_result_has_requested_cell_length[5]",
+    "test_result_has_requested_cell_length[6]"
+   ]
+  },
+  {
+   "id": "m037",
+   "op": "RVR",
+   "line": 321,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_wide_pad",
+    "test_result_has_requested_cell_length[8]",
+    "test_result_has_requested_cell_length[9]"
+   ]
+  },
+  {
+   "id": "m038",
+   "op": "AOR",
+   "line": 321,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_wide_pad",
+    "test_result_has_requested_cell_length[8]",
+    "test_result_has_requested_cell_length[9]"
+   ]
+  },
+  {
+   "id": "m039",
+   "op": "AOR",
+   "line": 321,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_wide_pad",
+    "test_result_has_requested_cell_length[8]",
+    "test_result_has_requested_cell_length[9]"
+   ]
+  },
+  {
+   "id": "m040",
+   "op": "CRP",
+   "line": 321,
+   "desc": "' ' -> 'XX XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_wide_pad",
+    "test_result_has_requested_cell_length[8]",
+    "test_result_has_requested_cell_length[9]"
+   ]
+  },
+  {
+   "id": "m041",
+   "op": "AOR",
+   "line": 321,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_wide_pad",
+    "test_result_has_requested_cell_length[8]",
+    "test_result_has_requested_cell_length[9]"
+   ]
+  },
+  {
+   "id": "m042",
+   "op": "RVR",
+   "line": 323,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_wide_crop_even",
+    "test_wide_crop_odd_pads_with_space",
+    "test_result_has_requested_cell_length[1]",
+    "test_result_has_requested_cell_length[2]",
+    "test_result_has_requested_cell_length[3]",
+    "test_result_has_requested_cell_length[4]",
+    "test_result_has_requested_cell_length[5]",
+    "test_result_has_requested_cell_length[6]"
+   ]
+  }
+ ],
+ "mutants_generated": 43
+}

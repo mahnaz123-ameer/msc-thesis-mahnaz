@@ -1,0 +1,195 @@
+{
+ "key": "2b644a339aaf998b75f7ceaed3dadd8e50fa610f",
+ "module": "claude/01_university_management/test_01_university_management__attendance__get_present_count.py",
+ "target": "01_university_management__attendance__get_present_count",
+ "target_file": "research_projects/01_university_management/attendance.py",
+ "function": "get_present_count",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_counts_present_and_late": "passed",
+  "test_empty_course": "passed",
+  "test_all_absent": "passed",
+  "test_only_late": "passed",
+  "test_unknown_status_ignored": "passed",
+  "test_case_sensitive": "passed",
+  "test_unknown_student": "passed",
+  "test_unknown_course": "passed",
+  "test_empty_records": "passed",
+  "test_returns_int": "passed",
+  "test_none_records_raises": "passed",
+  "test_course_value_list_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 66,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_counts_present_and_late",
+    "test_only_late",
+    "test_unknown_status_ignored",
+    "test_unknown_student",
+    "test_unknown_course",
+    "test_empty_records",
+    "test_course_value_list_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 66,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_student",
+    "test_unknown_course",
+    "test_empty_records"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 66,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_counts_present_and_late",
+    "test_only_late",
+    "test_unknown_status_ignored",
+    "test_unknown_student",
+    "test_empty_records",
+    "test_course_value_list_raises"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 66,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_counts_present_and_late",
+    "test_only_late",
+    "test_unknown_status_ignored",
+    "test_unknown_course",
+    "test_course_value_list_raises"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 67,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_student",
+    "test_unknown_course",
+    "test_empty_records"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 67,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_student",
+    "test_unknown_course",
+    "test_empty_records"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 67,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_student",
+    "test_unknown_course",
+    "test_empty_records"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 68,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_counts_present_and_late",
+    "test_empty_course",
+    "test_all_absent",
+    "test_only_late",
+    "test_unknown_status_ignored",
+    "test_case_sensitive",
+    "test_returns_int",
+    "test_course_value_list_raises"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 68,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_counts_present_and_late",
+    "test_only_late",
+    "test_unknown_status_ignored"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 68,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_counts_present_and_late",
+    "test_only_late",
+    "test_unknown_status_ignored"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 68,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_counts_present_and_late",
+    "test_all_absent",
+    "test_only_late",
+    "test_case_sensitive"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 68,
+   "desc": "'present' -> 'XXpresentXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_counts_present_and_late",
+    "test_unknown_status_ignored"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 68,
+   "desc": "'late' -> 'XXlateXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_counts_present_and_late",
+    "test_only_late"
+   ]
+  }
+ ],
+ "mutants_generated": 13
+}

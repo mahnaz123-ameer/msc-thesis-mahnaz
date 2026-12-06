@@ -1,0 +1,69 @@
+{
+ "key": "4d5aca457d9506d7678003aeb90c0bd6cec638da",
+ "module": "chatgpt/black/test_black__black_strings__has_triple_quotes.py",
+ "target": "black__black.strings__has_triple_quotes",
+ "target_file": "research_projects/black/src/black/strings.py",
+ "function": "has_triple_quotes",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_has_triple_quotes_case_1": "passed",
+  "test_has_triple_quotes_case_2": "passed",
+  "test_has_triple_quotes_case_3": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 52,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_has_triple_quotes_case_1",
+    "test_has_triple_quotes_case_2",
+    "test_has_triple_quotes_case_3"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 52,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 52,
+   "desc": "3 -> 4",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 52,
+   "desc": "3 -> 2",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 52,
+   "desc": "'\"\"\"' -> 'XX\"\"\"XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 52,
+   "desc": "\"'''\" -> \"XX'''XX\"",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 6
+}

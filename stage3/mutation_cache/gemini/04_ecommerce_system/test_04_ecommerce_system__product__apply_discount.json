@@ -1,0 +1,670 @@
+{
+ "key": "4bc599eced965e859b67140ccdeb0433204d50b6",
+ "module": "gemini/04_ecommerce_system/test_04_ecommerce_system__product__apply_discount.py",
+ "target": "04_ecommerce_system__product__apply_discount",
+ "target_file": "research_projects/04_ecommerce_system/product.py",
+ "function": "apply_discount",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_apply_discount_normal": "passed",
+  "test_apply_discount_float_percentage": "passed",
+  "test_apply_discount_rounding_two_decimals": "passed",
+  "test_apply_discount_reapplies_from_original_price": "passed",
+  "test_apply_discount_does_not_affect_other_products": "passed",
+  "test_apply_discount_zero_percent_boundary": "passed",
+  "test_apply_discount_ninety_percent_boundary": "passed",
+  "test_apply_discount_zero_original_price": "passed",
+  "test_apply_discount_small_price_rounds_to_zero": "passed",
+  "test_apply_discount_integer_product_id": "passed",
+  "test_apply_discount_product_not_found": "passed",
+  "test_apply_discount_empty_products_dict": "passed",
+  "test_apply_discount_negative_discount": "passed",
+  "test_apply_discount_slightly_below_zero": "passed",
+  "test_apply_discount_above_ninety": "passed",
+  "test_apply_discount_hundred_percent": "passed",
+  "test_apply_discount_infinite_discount": "passed",
+  "test_apply_discount_non_numeric_discount_raises_type_error": "passed",
+  "test_apply_discount_none_discount_raises_type_error": "passed",
+  "test_apply_discount_none_products_raises_type_error": "passed",
+  "test_apply_discount_missing_original_price_key_raises_key_error": "passed",
+  "test_apply_discount_non_numeric_original_price_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 43,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_discount_normal",
+    "test_apply_discount_float_percentage",
+    "test_apply_discount_rounding_two_decimals",
+    "test_apply_discount_reapplies_from_original_price",
+    "test_apply_discount_does_not_affect_other_products",
+    "test_apply_discount_zero_percent_boundary",
+    "test_apply_discount_ninety_percent_boundary",
+    "test_apply_discount_zero_original_price",
+    "test_apply_discount_small_price_rounds_to_zero",
+    "test_apply_discount_integer_product_id",
+    "test_apply_discount_product_not_found",
+    "test_apply_discount_empty_products_dict",
+    "test_apply_discount_negative_discount",
+    "test_apply_discount_slightly_below_zero",
+    "test_apply_discount_above_ninety",
+    "test_apply_discount_hundred_percent",
+    "test_apply_discount_infinite_discount",
+    "test_apply_discount_non_numeric_discount_raises_type_error",
+    "test_apply_discount_none_discount_raises_type_error",
+    "test_apply_discount_missing_original_price_key_raises_key_error",
+    "test_apply_discount_non_numeric_original_price_raises_type_error"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 43,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_discount_normal",
+    "test_apply_discount_float_percentage",
+    "test_apply_discount_rounding_two_decimals",
+    "test_apply_discount_reapplies_from_original_price",
+    "test_apply_discount_does_not_affect_other_products",
+    "test_apply_discount_zero_percent_boundary",
+    "test_apply_discount_ninety_percent_boundary",
+    "test_apply_discount_zero_original_price",
+    "test_apply_discount_small_price_rounds_to_zero",
+    "test_apply_discount_integer_product_id",
+    "test_apply_discount_product_not_found",
+    "test_apply_discount_empty_products_dict",
+    "test_apply_discount_negative_discount",
+    "test_apply_discount_slightly_below_zero",
+    "test_apply_discount_above_ninety",
+    "test_apply_discount_hundred_percent",
+    "test_apply_discount_infinite_discount",
+    "test_apply_discount_non_numeric_discount_raises_type_error",
+    "test_apply_discount_none_discount_raises_type_error",
+    "test_apply_discount_missing_original_price_key_raises_key_error",
+    "test_apply_discount_non_numeric_original_price_raises_type_error"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 44,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_discount_product_not_found",
+    "test_apply_discount_empty_products_dict"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 44,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_discount_product_not_found",
+    "test_apply_discount_empty_products_dict"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 44,
+   "desc": "'Product not found' -> 'XXProduct not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_discount_product_not_found",
+    "test_apply_discount_empty_products_dict"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 45,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_discount_normal",
+    "test_apply_discount_float_percentage",
+    "test_apply_discount_rounding_two_decimals",
+    "test_apply_discount_reapplies_from_original_price",
+    "test_apply_discount_does_not_affect_other_products",
+    "test_apply_discount_zero_percent_boundary",
+    "test_apply_discount_ninety_percent_boundary",
+    "test_apply_discount_zero_original_price",
+    "test_apply_discount_small_price_rounds_to_zero",
+    "test_apply_discount_integer_product_id",
+    "test_apply_discount_negative_discount",
+    "test_apply_discount_slightly_below_zero",
+    "test_apply_discount_above_ninety",
+    "test_apply_discount_hundred_percent",
+    "test_apply_discount_infinite_discount",
+    "test_apply_discount_missing_original_price_key_raises_key_error",
+    "test_apply_discount_non_numeric_original_price_raises_type_error"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "LCR",
+   "line": 45,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_discount_negative_discount",
+    "test_apply_discount_slightly_below_zero",
+    "test_apply_discount_above_ninety",
+    "test_apply_discount_hundred_percent",
+    "test_apply_discount_infinite_discount"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 45,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_discount_zero_percent_boundary"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 45,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_discount_normal",
+    "test_apply_discount_float_percentage",
+    "test_apply_discount_rounding_two_decimals",
+    "test_apply_discount_reapplies_from_original_price",
+    "test_apply_discount_does_not_affect_other_products",
+    "test_apply_discount_ninety_percent_boundary",
+    "test_apply_discount_zero_original_price",
+    "test_apply_discount_small_price_rounds_to_zero",
+    "test_apply_discount_integer_product_id",
+    "test_apply_discount_negative_discount",
+    "test_apply_discount_slightly_below_zero",
+    "test_apply_discount_missing_original_price_key_raises_key_error",
+    "test_apply_discount_non_numeric_original_price_raises_type_error"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 45,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_discount_normal",
+    "test_apply_discount_float_percentage",
+    "test_apply_discount_rounding_two_decimals",
+    "test_apply_discount_reapplies_from_original_price",
+    "test_apply_discount_does_not_affect_other_products",
+    "test_apply_discount_zero_percent_boundary",
+    "test_apply_discount_ninety_percent_boundary",
+    "test_apply_discount_zero_original_price",
+    "test_apply_discount_small_price_rounds_to_zero",
+    "test_apply_discount_integer_product_id",
+    "test_apply_discount_negative_discount",
+    "test_apply_discount_slightly_below_zero",
+    "test_apply_discount_missing_original_price_key_raises_key_error",
+    "test_apply_discount_non_numeric_original_price_raises_type_error"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 45,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_discount_zero_percent_boundary",
+    "test_apply_discount_negative_discount",
+    "test_apply_discount_slightly_below_zero"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 45,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_discount_normal",
+    "test_apply_discount_float_percentage",
+    "test_apply_discount_rounding_two_decimals",
+    "test_apply_discount_reapplies_from_original_price",
+    "test_apply_discount_does_not_affect_other_products",
+    "test_apply_discount_ninety_percent_boundary",
+    "test_apply_discount_zero_original_price",
+    "test_apply_discount_small_price_rounds_to_zero",
+    "test_apply_discount_integer_product_id",
+    "test_apply_discount_non_numeric_discount_raises_type_error",
+    "test_apply_discount_none_discount_raises_type_error",
+    "test_apply_discount_missing_original_price_key_raises_key_error",
+    "test_apply_discount_non_numeric_original_price_raises_type_error"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 45,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_discount_zero_percent_boundary"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 45,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_discount_negative_discount",
+    "test_apply_discount_slightly_below_zero"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 45,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_discount_normal",
+    "test_apply_discount_float_percentage",
+    "test_apply_discount_rounding_two_decimals",
+    "test_apply_discount_reapplies_from_original_price",
+    "test_apply_discount_does_not_affect_other_products",
+    "test_apply_discount_zero_percent_boundary",
+    "test_apply_discount_zero_original_price",
+    "test_apply_discount_integer_product_id",
+    "test_apply_discount_above_ninety",
+    "test_apply_discount_hundred_percent",
+    "test_apply_discount_infinite_discount",
+    "test_apply_discount_missing_original_price_key_raises_key_error",
+    "test_apply_discount_non_numeric_original_price_raises_type_error"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 45,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_discount_normal",
+    "test_apply_discount_float_percentage",
+    "test_apply_discount_rounding_two_decimals",
+    "test_apply_discount_reapplies_from_original_price",
+    "test_apply_discount_does_not_affect_other_products",
+    "test_apply_discount_zero_percent_boundary",
+    "test_apply_discount_ninety_percent_boundary",
+    "test_apply_discount_zero_original_price",
+    "test_apply_discount_small_price_rounds_to_zero",
+    "test_apply_discount_integer_product_id",
+    "test_apply_discount_above_ninety",
+    "test_apply_discount_hundred_percent",
+    "test_apply_discount_infinite_discount",
+    "test_apply_discount_missing_original_price_key_raises_key_error",
+    "test_apply_discount_non_numeric_original_price_raises_type_error"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "ROR",
+   "line": 45,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_discount_ninety_percent_boundary",
+    "test_apply_discount_small_price_rounds_to_zero"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 45,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_discount_ninety_percent_boundary",
+    "test_apply_discount_small_price_rounds_to_zero",
+    "test_apply_discount_above_ninety",
+    "test_apply_discount_hundred_percent",
+    "test_apply_discount_infinite_discount"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 45,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_discount_normal",
+    "test_apply_discount_float_percentage",
+    "test_apply_discount_rounding_two_decimals",
+    "test_apply_discount_reapplies_from_original_price",
+    "test_apply_discount_does_not_affect_other_products",
+    "test_apply_discount_zero_percent_boundary",
+    "test_apply_discount_zero_original_price",
+    "test_apply_discount_integer_product_id",
+    "test_apply_discount_missing_original_price_key_raises_key_error",
+    "test_apply_discount_non_numeric_original_price_raises_type_error"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 45,
+   "desc": "90 -> 91",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_discount_above_ninety"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 45,
+   "desc": "90 -> 89",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_discount_ninety_percent_boundary",
+    "test_apply_discount_small_price_rounds_to_zero"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "RVR",
+   "line": 46,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_discount_negative_discount",
+    "test_apply_discount_slightly_below_zero",
+    "test_apply_discount_above_ninety",
+    "test_apply_discount_hundred_percent",
+    "test_apply_discount_infinite_discount"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 46,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_discount_negative_discount",
+    "test_apply_discount_slightly_below_zero",
+    "test_apply_discount_above_ninety",
+    "test_apply_discount_hundred_percent",
+    "test_apply_discount_infinite_discount"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 46,
+   "desc": "'Discount must be between 0 and 90%' -> 'XXDiscount must be between 0 and 90%XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_discount_negative_discount",
+    "test_apply_discount_slightly_below_zero",
+    "test_apply_discount_above_ninety",
+    "test_apply_discount_hundred_percent",
+    "test_apply_discount_infinite_discount"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 47,
+   "desc": "'original_price' -> 'XXoriginal_priceXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_discount_normal",
+    "test_apply_discount_float_percentage",
+    "test_apply_discount_rounding_two_decimals",
+    "test_apply_discount_reapplies_from_original_price",
+    "test_apply_discount_does_not_affect_other_products",
+    "test_apply_discount_zero_percent_boundary",
+    "test_apply_discount_ninety_percent_boundary",
+    "test_apply_discount_zero_original_price",
+    "test_apply_discount_small_price_rounds_to_zero",
+    "test_apply_discount_integer_product_id",
+    "test_apply_discount_non_numeric_original_price_raises_type_error"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "AOR",
+   "line": 48,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_discount_normal",
+    "test_apply_discount_float_percentage",
+    "test_apply_discount_rounding_two_decimals",
+    "test_apply_discount_reapplies_from_original_price",
+    "test_apply_discount_does_not_affect_other_products",
+    "test_apply_discount_ninety_percent_boundary",
+    "test_apply_discount_small_price_rounds_to_zero",
+    "test_apply_discount_integer_product_id"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "AOR",
+   "line": 48,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_discount_normal",
+    "test_apply_discount_float_percentage",
+    "test_apply_discount_rounding_two_decimals",
+    "test_apply_discount_reapplies_from_original_price",
+    "test_apply_discount_does_not_affect_other_products",
+    "test_apply_discount_ninety_percent_boundary",
+    "test_apply_discount_small_price_rounds_to_zero",
+    "test_apply_discount_integer_product_id"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 48,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_discount_normal",
+    "test_apply_discount_float_percentage",
+    "test_apply_discount_rounding_two_decimals",
+    "test_apply_discount_reapplies_from_original_price",
+    "test_apply_discount_does_not_affect_other_products",
+    "test_apply_discount_zero_percent_boundary",
+    "test_apply_discount_ninety_percent_boundary",
+    "test_apply_discount_small_price_rounds_to_zero",
+    "test_apply_discount_integer_product_id"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 48,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_discount_normal",
+    "test_apply_discount_float_percentage",
+    "test_apply_discount_rounding_two_decimals",
+    "test_apply_discount_reapplies_from_original_price",
+    "test_apply_discount_does_not_affect_other_products",
+    "test_apply_discount_zero_percent_boundary",
+    "test_apply_discount_ninety_percent_boundary",
+    "test_apply_discount_zero_original_price",
+    "test_apply_discount_small_price_rounds_to_zero",
+    "test_apply_discount_integer_product_id"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "AOR",
+   "line": 48,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_discount_normal",
+    "test_apply_discount_float_percentage",
+    "test_apply_discount_rounding_two_decimals",
+    "test_apply_discount_reapplies_from_original_price",
+    "test_apply_discount_does_not_affect_other_products",
+    "test_apply_discount_ninety_percent_boundary",
+    "test_apply_discount_zero_original_price",
+    "test_apply_discount_small_price_rounds_to_zero",
+    "test_apply_discount_integer_product_id"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "CRP",
+   "line": 48,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_discount_normal",
+    "test_apply_discount_float_percentage",
+    "test_apply_discount_rounding_two_decimals",
+    "test_apply_discount_reapplies_from_original_price",
+    "test_apply_discount_does_not_affect_other_products",
+    "test_apply_discount_ninety_percent_boundary",
+    "test_apply_discount_integer_product_id"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "CRP",
+   "line": 48,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_discount_normal",
+    "test_apply_discount_float_percentage",
+    "test_apply_discount_rounding_two_decimals",
+    "test_apply_discount_reapplies_from_original_price",
+    "test_apply_discount_does_not_affect_other_products",
+    "test_apply_discount_ninety_percent_boundary",
+    "test_apply_discount_integer_product_id"
+   ]
+  },
+  {
+   "id": "m032",
+   "op": "CRP",
+   "line": 49,
+   "desc": "'price' -> 'XXpriceXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_discount_normal",
+    "test_apply_discount_float_percentage",
+    "test_apply_discount_rounding_two_decimals",
+    "test_apply_discount_reapplies_from_original_price",
+    "test_apply_discount_does_not_affect_other_products",
+    "test_apply_discount_zero_percent_boundary",
+    "test_apply_discount_ninety_percent_boundary",
+    "test_apply_discount_small_price_rounds_to_zero",
+    "test_apply_discount_integer_product_id"
+   ]
+  },
+  {
+   "id": "m033",
+   "op": "CRP",
+   "line": 49,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_discount_rounding_two_decimals",
+    "test_apply_discount_small_price_rounds_to_zero"
+   ]
+  },
+  {
+   "id": "m034",
+   "op": "CRP",
+   "line": 49,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_discount_rounding_two_decimals",
+    "test_apply_discount_zero_percent_boundary"
+   ]
+  },
+  {
+   "id": "m035",
+   "op": "RVR",
+   "line": 50,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_discount_normal",
+    "test_apply_discount_float_percentage",
+    "test_apply_discount_rounding_two_decimals",
+    "test_apply_discount_reapplies_from_original_price",
+    "test_apply_discount_does_not_affect_other_products",
+    "test_apply_discount_zero_percent_boundary",
+    "test_apply_discount_ninety_percent_boundary",
+    "test_apply_discount_zero_original_price",
+    "test_apply_discount_small_price_rounds_to_zero",
+    "test_apply_discount_integer_product_id"
+   ]
+  },
+  {
+   "id": "m036",
+   "op": "CRP",
+   "line": 50,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_discount_normal",
+    "test_apply_discount_float_percentage",
+    "test_apply_discount_rounding_two_decimals",
+    "test_apply_discount_reapplies_from_original_price",
+    "test_apply_discount_does_not_affect_other_products",
+    "test_apply_discount_zero_percent_boundary",
+    "test_apply_discount_ninety_percent_boundary",
+    "test_apply_discount_zero_original_price",
+    "test_apply_discount_small_price_rounds_to_zero",
+    "test_apply_discount_integer_product_id"
+   ]
+  },
+  {
+   "id": "m037",
+   "op": "CRP",
+   "line": 50,
+   "desc": "'price' -> 'XXpriceXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_discount_normal",
+    "test_apply_discount_float_percentage",
+    "test_apply_discount_rounding_two_decimals",
+    "test_apply_discount_reapplies_from_original_price",
+    "test_apply_discount_does_not_affect_other_products",
+    "test_apply_discount_zero_percent_boundary",
+    "test_apply_discount_ninety_percent_boundary",
+    "test_apply_discount_zero_original_price",
+    "test_apply_discount_small_price_rounds_to_zero",
+    "test_apply_discount_integer_product_id"
+   ]
+  }
+ ],
+ "mutants_generated": 38
+}

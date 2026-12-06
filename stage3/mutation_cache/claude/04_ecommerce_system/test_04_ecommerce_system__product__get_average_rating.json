@@ -1,0 +1,157 @@
+{
+ "key": "795049d3d10ad6164a4658ca76672b12b11ff821",
+ "module": "claude/04_ecommerce_system/test_04_ecommerce_system__product__get_average_rating.py",
+ "target": "04_ecommerce_system__product__get_average_rating",
+ "target_file": "research_projects/04_ecommerce_system/product.py",
+ "function": "get_average_rating",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_average": "passed",
+  "test_rounded_average": "passed",
+  "test_single_rating": "passed",
+  "test_no_ratings_returns_zero_float": "passed",
+  "test_product_not_found_returns_none": "passed",
+  "test_does_not_modify_ratings": "passed",
+  "test_missing_ratings_key_raises": "passed",
+  "test_non_numeric_ratings_raise": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 65,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_average",
+    "test_rounded_average",
+    "test_single_rating",
+    "test_no_ratings_returns_zero_float",
+    "test_product_not_found_returns_none",
+    "test_missing_ratings_key_raises",
+    "test_non_numeric_ratings_raise"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 65,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_average",
+    "test_rounded_average",
+    "test_single_rating",
+    "test_no_ratings_returns_zero_float",
+    "test_product_not_found_returns_none",
+    "test_missing_ratings_key_raises",
+    "test_non_numeric_ratings_raise"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 67,
+   "desc": "'ratings' -> 'XXratingsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_average",
+    "test_rounded_average",
+    "test_single_rating",
+    "test_no_ratings_returns_zero_float",
+    "test_does_not_modify_ratings",
+    "test_non_numeric_ratings_raise"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "UOD",
+   "line": 68,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_average",
+    "test_rounded_average",
+    "test_single_rating",
+    "test_no_ratings_returns_zero_float",
+    "test_non_numeric_ratings_raise"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 69,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_no_ratings_returns_zero_float"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 69,
+   "desc": "0.0 -> 1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_no_ratings_returns_zero_float"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 69,
+   "desc": "0.0 -> -1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_no_ratings_returns_zero_float"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 70,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_average",
+    "test_rounded_average",
+    "test_single_rating",
+    "test_non_numeric_ratings_raise"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "AOR",
+   "line": 70,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_average",
+    "test_rounded_average"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 70,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_rounded_average"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 70,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_rounded_average"
+   ]
+  }
+ ],
+ "mutants_generated": 11
+}

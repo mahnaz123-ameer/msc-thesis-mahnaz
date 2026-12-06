@@ -1,0 +1,335 @@
+{
+ "key": "3beb3f9b90638a7bef2062343d0ab49c47d02aee",
+ "module": "chatgpt/01_university_management/test_01_university_management__staff__calculate_overtime_pay.py",
+ "target": "01_university_management__staff__calculate_overtime_pay",
+ "target_file": "research_projects/01_university_management/staff.py",
+ "function": "calculate_overtime_pay",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_calculate_overtime_pay_01_normal_example": "passed",
+  "test_calculate_overtime_pay_02_zero_hourly_rate": "passed",
+  "test_calculate_overtime_pay_03_one_hourly_rate": "passed",
+  "test_calculate_overtime_pay_04_hourly_rate": "passed",
+  "test_calculate_overtime_pay_05_hourly_rate": "passed",
+  "test_calculate_overtime_pay_06_negative_hourly_rate": "passed",
+  "test_calculate_overtime_pay_07_lower_boundary_hourly_rate": "passed",
+  "test_calculate_overtime_pay_08_upper_boundary_hourly_rate": "passed",
+  "test_calculate_overtime_pay_09_zero_overtime_hours": "passed",
+  "test_calculate_overtime_pay_10_one_overtime_hours": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 70,
+   "desc": "1.5 -> 2.5",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_overtime_pay_01_normal_example",
+    "test_calculate_overtime_pay_03_one_hourly_rate",
+    "test_calculate_overtime_pay_04_hourly_rate",
+    "test_calculate_overtime_pay_05_hourly_rate",
+    "test_calculate_overtime_pay_07_lower_boundary_hourly_rate",
+    "test_calculate_overtime_pay_08_upper_boundary_hourly_rate",
+    "test_calculate_overtime_pay_10_one_overtime_hours"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 70,
+   "desc": "1.5 -> 0.5",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_overtime_pay_01_normal_example",
+    "test_calculate_overtime_pay_03_one_hourly_rate",
+    "test_calculate_overtime_pay_04_hourly_rate",
+    "test_calculate_overtime_pay_05_hourly_rate",
+    "test_calculate_overtime_pay_07_lower_boundary_hourly_rate",
+    "test_calculate_overtime_pay_08_upper_boundary_hourly_rate",
+    "test_calculate_overtime_pay_10_one_overtime_hours"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 72,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_overtime_pay_01_normal_example",
+    "test_calculate_overtime_pay_02_zero_hourly_rate",
+    "test_calculate_overtime_pay_03_one_hourly_rate",
+    "test_calculate_overtime_pay_04_hourly_rate",
+    "test_calculate_overtime_pay_05_hourly_rate",
+    "test_calculate_overtime_pay_06_negative_hourly_rate",
+    "test_calculate_overtime_pay_07_lower_boundary_hourly_rate",
+    "test_calculate_overtime_pay_08_upper_boundary_hourly_rate",
+    "test_calculate_overtime_pay_09_zero_overtime_hours",
+    "test_calculate_overtime_pay_10_one_overtime_hours"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "LCR",
+   "line": 72,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_overtime_pay_02_zero_hourly_rate",
+    "test_calculate_overtime_pay_06_negative_hourly_rate"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 72,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_overtime_pay_02_zero_hourly_rate"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 72,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_overtime_pay_01_normal_example",
+    "test_calculate_overtime_pay_02_zero_hourly_rate",
+    "test_calculate_overtime_pay_03_one_hourly_rate",
+    "test_calculate_overtime_pay_04_hourly_rate",
+    "test_calculate_overtime_pay_05_hourly_rate",
+    "test_calculate_overtime_pay_06_negative_hourly_rate",
+    "test_calculate_overtime_pay_07_lower_boundary_hourly_rate",
+    "test_calculate_overtime_pay_08_upper_boundary_hourly_rate",
+    "test_calculate_overtime_pay_09_zero_overtime_hours",
+    "test_calculate_overtime_pay_10_one_overtime_hours"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 72,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_overtime_pay_01_normal_example",
+    "test_calculate_overtime_pay_03_one_hourly_rate",
+    "test_calculate_overtime_pay_04_hourly_rate",
+    "test_calculate_overtime_pay_05_hourly_rate",
+    "test_calculate_overtime_pay_06_negative_hourly_rate",
+    "test_calculate_overtime_pay_07_lower_boundary_hourly_rate",
+    "test_calculate_overtime_pay_08_upper_boundary_hourly_rate",
+    "test_calculate_overtime_pay_09_zero_overtime_hours",
+    "test_calculate_overtime_pay_10_one_overtime_hours"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 72,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_overtime_pay_06_negative_hourly_rate"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 72,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_overtime_pay_01_normal_example",
+    "test_calculate_overtime_pay_02_zero_hourly_rate",
+    "test_calculate_overtime_pay_03_one_hourly_rate",
+    "test_calculate_overtime_pay_04_hourly_rate",
+    "test_calculate_overtime_pay_05_hourly_rate",
+    "test_calculate_overtime_pay_07_lower_boundary_hourly_rate",
+    "test_calculate_overtime_pay_08_upper_boundary_hourly_rate",
+    "test_calculate_overtime_pay_09_zero_overtime_hours",
+    "test_calculate_overtime_pay_10_one_overtime_hours"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 72,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_overtime_pay_03_one_hourly_rate"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 72,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_overtime_pay_02_zero_hourly_rate"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 72,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_overtime_pay_09_zero_overtime_hours"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 72,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_overtime_pay_01_normal_example",
+    "test_calculate_overtime_pay_03_one_hourly_rate",
+    "test_calculate_overtime_pay_04_hourly_rate",
+    "test_calculate_overtime_pay_05_hourly_rate",
+    "test_calculate_overtime_pay_07_lower_boundary_hourly_rate",
+    "test_calculate_overtime_pay_08_upper_boundary_hourly_rate",
+    "test_calculate_overtime_pay_10_one_overtime_hours"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 72,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_overtime_pay_01_normal_example",
+    "test_calculate_overtime_pay_03_one_hourly_rate",
+    "test_calculate_overtime_pay_04_hourly_rate",
+    "test_calculate_overtime_pay_05_hourly_rate",
+    "test_calculate_overtime_pay_07_lower_boundary_hourly_rate",
+    "test_calculate_overtime_pay_08_upper_boundary_hourly_rate",
+    "test_calculate_overtime_pay_09_zero_overtime_hours",
+    "test_calculate_overtime_pay_10_one_overtime_hours"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 72,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_overtime_pay_09_zero_overtime_hours"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 72,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_overtime_pay_01_normal_example",
+    "test_calculate_overtime_pay_03_one_hourly_rate",
+    "test_calculate_overtime_pay_04_hourly_rate",
+    "test_calculate_overtime_pay_05_hourly_rate",
+    "test_calculate_overtime_pay_07_lower_boundary_hourly_rate",
+    "test_calculate_overtime_pay_08_upper_boundary_hourly_rate",
+    "test_calculate_overtime_pay_10_one_overtime_hours"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 72,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_overtime_pay_09_zero_overtime_hours"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 72,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m018",
+   "op": "RVR",
+   "line": 74,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_overtime_pay_01_normal_example",
+    "test_calculate_overtime_pay_03_one_hourly_rate",
+    "test_calculate_overtime_pay_04_hourly_rate",
+    "test_calculate_overtime_pay_05_hourly_rate",
+    "test_calculate_overtime_pay_07_lower_boundary_hourly_rate",
+    "test_calculate_overtime_pay_08_upper_boundary_hourly_rate",
+    "test_calculate_overtime_pay_09_zero_overtime_hours",
+    "test_calculate_overtime_pay_10_one_overtime_hours"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "AOR",
+   "line": 74,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_overtime_pay_01_normal_example",
+    "test_calculate_overtime_pay_03_one_hourly_rate",
+    "test_calculate_overtime_pay_04_hourly_rate",
+    "test_calculate_overtime_pay_05_hourly_rate",
+    "test_calculate_overtime_pay_07_lower_boundary_hourly_rate",
+    "test_calculate_overtime_pay_08_upper_boundary_hourly_rate",
+    "test_calculate_overtime_pay_10_one_overtime_hours"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "AOR",
+   "line": 74,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_overtime_pay_01_normal_example",
+    "test_calculate_overtime_pay_03_one_hourly_rate",
+    "test_calculate_overtime_pay_04_hourly_rate",
+    "test_calculate_overtime_pay_05_hourly_rate",
+    "test_calculate_overtime_pay_07_lower_boundary_hourly_rate",
+    "test_calculate_overtime_pay_08_upper_boundary_hourly_rate",
+    "test_calculate_overtime_pay_09_zero_overtime_hours"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 74,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 74,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_overtime_pay_10_one_overtime_hours"
+   ]
+  }
+ ],
+ "mutants_generated": 23
+}

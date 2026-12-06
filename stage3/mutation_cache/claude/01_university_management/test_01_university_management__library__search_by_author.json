@@ -1,0 +1,82 @@
+{
+ "key": "482bc2bd08f35ff14877551cb911e7945bf8b6f9",
+ "module": "claude/01_university_management/test_01_university_management__library__search_by_author.py",
+ "target": "01_university_management__library__search_by_author",
+ "target_file": "research_projects/01_university_management/library.py",
+ "function": "search_by_author",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_exact_author_match": "passed",
+  "test_partial_match_returns_multiple": "passed",
+  "test_case_insensitive": "passed",
+  "test_no_match_returns_empty": "passed",
+  "test_empty_string_matches_all": "passed",
+  "test_empty_catalog": "passed",
+  "test_returns_same_info_objects": "passed",
+  "test_does_not_modify_catalog": "passed",
+  "test_returns_dict_type": "passed",
+  "test_whitespace_in_query": "passed",
+  "test_none_author_raises": "passed",
+  "test_integer_author_raises": "passed",
+  "test_missing_author_key_raises": "passed",
+  "test_none_catalog_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 113,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_exact_author_match",
+    "test_partial_match_returns_multiple",
+    "test_case_insensitive",
+    "test_no_match_returns_empty",
+    "test_empty_string_matches_all",
+    "test_empty_catalog",
+    "test_returns_same_info_objects",
+    "test_returns_dict_type",
+    "test_whitespace_in_query",
+    "test_missing_author_key_raises",
+    "test_none_catalog_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 114,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_exact_author_match",
+    "test_partial_match_returns_multiple",
+    "test_case_insensitive",
+    "test_no_match_returns_empty",
+    "test_empty_string_matches_all",
+    "test_returns_same_info_objects",
+    "test_whitespace_in_query"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 114,
+   "desc": "'author' -> 'XXauthorXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_exact_author_match",
+    "test_partial_match_returns_multiple",
+    "test_case_insensitive",
+    "test_no_match_returns_empty",
+    "test_empty_string_matches_all",
+    "test_returns_same_info_objects",
+    "test_does_not_modify_catalog",
+    "test_returns_dict_type",
+    "test_whitespace_in_query"
+   ]
+  }
+ ],
+ "mutants_generated": 3
+}

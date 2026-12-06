@@ -1,0 +1,113 @@
+{
+ "key": "fefeee85f2a9b9aa984cc645037229898930a3a8",
+ "module": "chatgpt/05_ride_sharing/test_05_ride_sharing__rider__search_rider.py",
+ "target": "05_ride_sharing__rider__search_rider",
+ "target_file": "research_projects/05_ride_sharing/rider.py",
+ "function": "search_rider",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_search_rider_01_normal_example": "passed",
+  "test_search_rider_02_empty_riders": "passed",
+  "test_search_rider_03_none_input_riders": "passed",
+  "test_search_rider_04_unmatched_key_riders": "passed",
+  "test_search_rider_05_empty_string_phone": "passed",
+  "test_search_rider_06_missing_value_phone": "passed",
+  "test_search_rider_07_none_input_phone": "passed",
+  "test_search_rider_08_alternate_value_phone": "passed",
+  "test_search_rider_09_combined_boundary_inputs": "passed",
+  "test_search_rider_10_combined_boundary_inputs": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 153,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_search_rider_01_normal_example",
+    "test_search_rider_03_none_input_riders",
+    "test_search_rider_04_unmatched_key_riders",
+    "test_search_rider_10_combined_boundary_inputs"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 153,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_search_rider_01_normal_example",
+    "test_search_rider_06_missing_value_phone",
+    "test_search_rider_07_none_input_phone",
+    "test_search_rider_08_alternate_value_phone"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 153,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_search_rider_06_missing_value_phone",
+    "test_search_rider_07_none_input_phone",
+    "test_search_rider_08_alternate_value_phone"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 153,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_search_rider_01_normal_example",
+    "test_search_rider_05_empty_string_phone",
+    "test_search_rider_07_none_input_phone"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 153,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_search_rider_05_empty_string_phone",
+    "test_search_rider_07_none_input_phone"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 153,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_search_rider_01_normal_example",
+    "test_search_rider_05_empty_string_phone",
+    "test_search_rider_06_missing_value_phone",
+    "test_search_rider_07_none_input_phone",
+    "test_search_rider_08_alternate_value_phone"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 153,
+   "desc": "'phone' -> 'XXphoneXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_search_rider_01_normal_example",
+    "test_search_rider_05_empty_string_phone",
+    "test_search_rider_06_missing_value_phone",
+    "test_search_rider_07_none_input_phone",
+    "test_search_rider_08_alternate_value_phone"
+   ]
+  }
+ ],
+ "mutants_generated": 7
+}

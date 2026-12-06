@@ -1,0 +1,103 @@
+{
+ "key": "01716ae2e4135035c7e2e7786719c75bd26f21b9",
+ "module": "claude/fastapi/test_fastapi__fastapi_utils__generate_operation_id_for_path.py",
+ "target": "fastapi__fastapi.utils__generate_operation_id_for_path",
+ "target_file": "research_projects/fastapi/fastapi/utils.py",
+ "function": "generate_operation_id_for_path",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_emits_deprecation_warning": "passed",
+  "test_basic_operation_id": "passed",
+  "test_path_params_replaced": "passed",
+  "test_method_lowercased": "passed",
+  "test_already_lowercase_method": "passed",
+  "test_non_word_chars_in_name_replaced": "passed",
+  "test_dots_and_dashes_replaced": "passed",
+  "test_empty_name_and_path": "passed",
+  "test_empty_method": "passed",
+  "test_unicode_word_characters_kept": "passed",
+  "test_returns_string": "passed",
+  "test_arguments_are_keyword_only": "passed",
+  "test_missing_argument_raises": "passed",
+  "test_non_string_method_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 84,
+   "desc": "'fastapi.utils.generate_operation_id_for_path() was deprecated, it is not used i",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 87,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 87,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 90,
+   "desc": "'\\\\W' -> 'XX\\\\WXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_operation_id",
+    "test_path_params_replaced",
+    "test_already_lowercase_method",
+    "test_non_word_chars_in_name_replaced",
+    "test_dots_and_dashes_replaced",
+    "test_empty_method",
+    "test_unicode_word_characters_kept"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 90,
+   "desc": "'_' -> 'XX_XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_operation_id",
+    "test_path_params_replaced",
+    "test_already_lowercase_method",
+    "test_non_word_chars_in_name_replaced",
+    "test_dots_and_dashes_replaced",
+    "test_empty_method",
+    "test_unicode_word_characters_kept"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "RVR",
+   "line": 92,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_operation_id",
+    "test_path_params_replaced",
+    "test_method_lowercased",
+    "test_already_lowercase_method",
+    "test_non_word_chars_in_name_replaced",
+    "test_dots_and_dashes_replaced",
+    "test_empty_name_and_path",
+    "test_empty_method",
+    "test_unicode_word_characters_kept",
+    "test_returns_string"
+   ]
+  }
+ ],
+ "mutants_generated": 6
+}

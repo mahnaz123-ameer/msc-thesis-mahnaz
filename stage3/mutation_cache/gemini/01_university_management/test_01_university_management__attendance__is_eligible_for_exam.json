@@ -1,0 +1,145 @@
+{
+ "key": "53ec76a5d6aec050bbbedd2242e156b10e1584b2",
+ "module": "gemini/01_university_management/test_01_university_management__attendance__is_eligible_for_exam.py",
+ "target": "01_university_management__attendance__is_eligible_for_exam",
+ "target_file": "research_projects/01_university_management/attendance.py",
+ "function": "is_eligible_for_exam",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_eligible_when_above_default_threshold": "passed",
+  "test_not_eligible_when_below_default_threshold": "passed",
+  "test_eligible_when_exact_default_threshold": "passed",
+  "test_eligible_with_custom_threshold": "passed",
+  "test_not_eligible_with_custom_threshold": "passed",
+  "test_boundary_just_below_threshold": "passed",
+  "test_boundary_just_above_threshold": "passed",
+  "test_zero_attendance_zero_threshold": "passed",
+  "test_perfect_attendance_full_threshold": "passed",
+  "test_argument_propagation": "passed",
+  "test_propagates_calculator_exception": "passed",
+  "test_type_error_when_min_percent_incompatible": "passed",
+  "test_type_error_when_calculated_percentage_is_none": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 51,
+   "desc": "75 -> 76",
+   "status": "ok",
+   "killed_by": [
+    "test_eligible_when_exact_default_threshold"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 51,
+   "desc": "75 -> 74",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 54,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_eligible_when_above_default_threshold",
+    "test_not_eligible_when_below_default_threshold",
+    "test_eligible_when_exact_default_threshold",
+    "test_eligible_with_custom_threshold",
+    "test_not_eligible_with_custom_threshold",
+    "test_boundary_just_below_threshold",
+    "test_boundary_just_above_threshold",
+    "test_zero_attendance_zero_threshold",
+    "test_perfect_attendance_full_threshold",
+    "test_argument_propagation",
+    "test_type_error_when_min_percent_incompatible",
+    "test_type_error_when_calculated_percentage_is_none"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 54,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_eligible_when_above_default_threshold",
+    "test_not_eligible_when_below_default_threshold",
+    "test_eligible_when_exact_default_threshold",
+    "test_eligible_with_custom_threshold",
+    "test_not_eligible_with_custom_threshold",
+    "test_boundary_just_below_threshold",
+    "test_boundary_just_above_threshold",
+    "test_zero_attendance_zero_threshold",
+    "test_perfect_attendance_full_threshold",
+    "test_argument_propagation"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 54,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_eligible_when_above_default_threshold",
+    "test_not_eligible_when_below_default_threshold",
+    "test_eligible_with_custom_threshold",
+    "test_not_eligible_with_custom_threshold",
+    "test_boundary_just_below_threshold",
+    "test_boundary_just_above_threshold",
+    "test_argument_propagation"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 54,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_eligible_when_exact_default_threshold",
+    "test_zero_attendance_zero_threshold",
+    "test_perfect_attendance_full_threshold"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 54,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_eligible_when_above_default_threshold",
+    "test_eligible_with_custom_threshold",
+    "test_boundary_just_above_threshold",
+    "test_argument_propagation",
+    "test_type_error_when_min_percent_incompatible",
+    "test_type_error_when_calculated_percentage_is_none"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 54,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_not_eligible_when_below_default_threshold",
+    "test_eligible_when_exact_default_threshold",
+    "test_not_eligible_with_custom_threshold",
+    "test_boundary_just_below_threshold",
+    "test_zero_attendance_zero_threshold",
+    "test_perfect_attendance_full_threshold",
+    "test_type_error_when_min_percent_incompatible",
+    "test_type_error_when_calculated_percentage_is_none"
+   ]
+  }
+ ],
+ "mutants_generated": 8
+}

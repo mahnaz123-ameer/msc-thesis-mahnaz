@@ -1,0 +1,318 @@
+{
+ "key": "dc3e24f1f4c5498b6128a1da5d28ed16957408a0",
+ "module": "claude/04_ecommerce_system/test_04_ecommerce_system__order__get_top_customers.py",
+ "target": "04_ecommerce_system__order__get_top_customers",
+ "target_file": "research_projects/04_ecommerce_system/order.py",
+ "function": "get_top_customers",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_aggregates_and_sorts_by_spend": "passed",
+  "test_only_delivered_orders_count": "passed",
+  "test_top_n_limits_results": "passed",
+  "test_default_top_n_is_ten": "passed",
+  "test_top_n_larger_than_customers": "passed",
+  "test_top_n_zero_returns_empty": "passed",
+  "test_empty_orders": "passed",
+  "test_no_delivered_orders": "passed",
+  "test_float_totals": "passed",
+  "test_missing_user_id_on_delivered_raises": "passed",
+  "test_missing_status_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 112,
+   "desc": "10 -> 11",
+   "status": "ok",
+   "killed_by": [
+    "test_default_top_n_is_ten"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 112,
+   "desc": "10 -> 9",
+   "status": "ok",
+   "killed_by": [
+    "test_default_top_n_is_ten"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 116,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_aggregates_and_sorts_by_spend",
+    "test_only_delivered_orders_count",
+    "test_top_n_limits_results",
+    "test_default_top_n_is_ten",
+    "test_top_n_larger_than_customers",
+    "test_no_delivered_orders",
+    "test_float_totals",
+    "test_missing_user_id_on_delivered_raises"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 116,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_aggregates_and_sorts_by_spend",
+    "test_only_delivered_orders_count",
+    "test_top_n_limits_results",
+    "test_default_top_n_is_ten",
+    "test_top_n_larger_than_customers",
+    "test_float_totals",
+    "test_missing_user_id_on_delivered_raises"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 116,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_only_delivered_orders_count"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 116,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_aggregates_and_sorts_by_spend",
+    "test_only_delivered_orders_count",
+    "test_top_n_limits_results",
+    "test_default_top_n_is_ten",
+    "test_top_n_larger_than_customers",
+    "test_no_delivered_orders",
+    "test_float_totals",
+    "test_missing_user_id_on_delivered_raises"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 116,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_only_delivered_orders_count",
+    "test_no_delivered_orders"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 116,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_aggregates_and_sorts_by_spend",
+    "test_only_delivered_orders_count",
+    "test_top_n_limits_results",
+    "test_default_top_n_is_ten",
+    "test_top_n_larger_than_customers",
+    "test_no_delivered_orders",
+    "test_float_totals",
+    "test_missing_user_id_on_delivered_raises"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 116,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_aggregates_and_sorts_by_spend",
+    "test_only_delivered_orders_count",
+    "test_top_n_limits_results",
+    "test_default_top_n_is_ten",
+    "test_top_n_larger_than_customers",
+    "test_top_n_zero_returns_empty",
+    "test_no_delivered_orders",
+    "test_float_totals"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 116,
+   "desc": "'delivered' -> 'XXdeliveredXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_aggregates_and_sorts_by_spend",
+    "test_only_delivered_orders_count",
+    "test_top_n_limits_results",
+    "test_default_top_n_is_ten",
+    "test_top_n_larger_than_customers",
+    "test_float_totals",
+    "test_missing_user_id_on_delivered_raises"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 117,
+   "desc": "'user_id' -> 'XXuser_idXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_aggregates_and_sorts_by_spend",
+    "test_only_delivered_orders_count",
+    "test_top_n_limits_results",
+    "test_default_top_n_is_ten",
+    "test_top_n_larger_than_customers",
+    "test_top_n_zero_returns_empty",
+    "test_float_totals"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "AOR",
+   "line": 117,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_aggregates_and_sorts_by_spend",
+    "test_only_delivered_orders_count",
+    "test_top_n_limits_results",
+    "test_default_top_n_is_ten",
+    "test_top_n_larger_than_customers",
+    "test_float_totals"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 117,
+   "desc": "'user_id' -> 'XXuser_idXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_aggregates_and_sorts_by_spend",
+    "test_only_delivered_orders_count",
+    "test_top_n_limits_results",
+    "test_default_top_n_is_ten",
+    "test_top_n_larger_than_customers",
+    "test_top_n_zero_returns_empty",
+    "test_float_totals"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 117,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_aggregates_and_sorts_by_spend",
+    "test_only_delivered_orders_count",
+    "test_top_n_limits_results",
+    "test_default_top_n_is_ten",
+    "test_top_n_larger_than_customers",
+    "test_float_totals"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 117,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_aggregates_and_sorts_by_spend",
+    "test_only_delivered_orders_count",
+    "test_top_n_limits_results",
+    "test_default_top_n_is_ten",
+    "test_top_n_larger_than_customers",
+    "test_float_totals"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 117,
+   "desc": "'total' -> 'XXtotalXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_aggregates_and_sorts_by_spend",
+    "test_only_delivered_orders_count",
+    "test_top_n_limits_results",
+    "test_default_top_n_is_ten",
+    "test_top_n_larger_than_customers",
+    "test_top_n_zero_returns_empty",
+    "test_float_totals"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "RVR",
+   "line": 118,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_aggregates_and_sorts_by_spend",
+    "test_only_delivered_orders_count",
+    "test_top_n_limits_results",
+    "test_default_top_n_is_ten",
+    "test_top_n_larger_than_customers",
+    "test_top_n_zero_returns_empty",
+    "test_empty_orders",
+    "test_no_delivered_orders",
+    "test_float_totals"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 118,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_aggregates_and_sorts_by_spend",
+    "test_only_delivered_orders_count",
+    "test_top_n_limits_results",
+    "test_default_top_n_is_ten",
+    "test_top_n_larger_than_customers",
+    "test_top_n_zero_returns_empty",
+    "test_float_totals"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 118,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_aggregates_and_sorts_by_spend",
+    "test_only_delivered_orders_count",
+    "test_default_top_n_is_ten"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 118,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_aggregates_and_sorts_by_spend",
+    "test_only_delivered_orders_count",
+    "test_top_n_limits_results",
+    "test_default_top_n_is_ten"
+   ]
+  }
+ ],
+ "mutants_generated": 20
+}

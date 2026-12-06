@@ -1,0 +1,76 @@
+{
+ "key": "43e6de0f5b72868343083a784b6f9b1ae3e1fd92",
+ "module": "chatgpt/01_university_management/test_01_university_management__courses__get_enrolled_students.py",
+ "target": "01_university_management__courses__get_enrolled_students",
+ "target_file": "research_projects/01_university_management/courses.py",
+ "function": "get_enrolled_students",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_get_enrolled_students_case_1": "passed",
+  "test_get_enrolled_students_case_2": "passed",
+  "test_get_enrolled_students_case_3": "passed",
+  "test_get_enrolled_students_case_4": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 59,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_get_enrolled_students_case_1",
+    "test_get_enrolled_students_case_2",
+    "test_get_enrolled_students_case_3",
+    "test_get_enrolled_students_case_4"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 59,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_get_enrolled_students_case_1",
+    "test_get_enrolled_students_case_2",
+    "test_get_enrolled_students_case_3",
+    "test_get_enrolled_students_case_4"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 60,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_enrolled_students_case_2",
+    "test_get_enrolled_students_case_3",
+    "test_get_enrolled_students_case_4"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "RVR",
+   "line": 61,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_enrolled_students_case_1"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 61,
+   "desc": "'enrolled' -> 'XXenrolledXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_get_enrolled_students_case_1"
+   ]
+  }
+ ],
+ "mutants_generated": 5
+}

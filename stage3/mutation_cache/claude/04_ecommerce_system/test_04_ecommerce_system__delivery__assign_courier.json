@@ -1,0 +1,223 @@
+{
+ "key": "fd9530def341bfad66c0216e6d1452cb6cff8b09",
+ "module": "claude/04_ecommerce_system/test_04_ecommerce_system__delivery__assign_courier.py",
+ "target": "04_ecommerce_system__delivery__assign_courier",
+ "target_file": "research_projects/04_ecommerce_system/delivery.py",
+ "function": "assign_courier",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_assigns_least_loaded": "passed",
+  "test_inactive_courier_skipped": "passed",
+  "test_single_eligible_courier": "passed",
+  "test_no_courier_for_zone": "passed",
+  "test_only_inactive_couriers_for_zone": "passed",
+  "test_empty_couriers": "passed",
+  "test_load_balancing_over_multiple_orders": "passed",
+  "test_tie_picks_first_in_order": "passed",
+  "test_only_chosen_load_changes": "passed",
+  "test_zone_case_sensitive": "passed",
+  "test_zones_as_string_substring_match": "passed",
+  "test_missing_active_key_raises": "passed",
+  "test_none_couriers_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "LCR",
+   "line": 31,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_assigns_least_loaded",
+    "test_inactive_courier_skipped",
+    "test_single_eligible_courier",
+    "test_no_courier_for_zone",
+    "test_only_inactive_couriers_for_zone",
+    "test_zone_case_sensitive"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 31,
+   "desc": "'active' -> 'XXactiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_assigns_least_loaded",
+    "test_inactive_courier_skipped",
+    "test_single_eligible_courier",
+    "test_no_courier_for_zone",
+    "test_only_inactive_couriers_for_zone",
+    "test_load_balancing_over_multiple_orders",
+    "test_tie_picks_first_in_order",
+    "test_only_chosen_load_changes",
+    "test_zone_case_sensitive",
+    "test_zones_as_string_substring_match"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 31,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_assigns_least_loaded",
+    "test_inactive_courier_skipped",
+    "test_single_eligible_courier",
+    "test_no_courier_for_zone",
+    "test_load_balancing_over_multiple_orders",
+    "test_tie_picks_first_in_order",
+    "test_only_chosen_load_changes",
+    "test_zone_case_sensitive",
+    "test_zones_as_string_substring_match"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 31,
+   "desc": "'zones' -> 'XXzonesXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_assigns_least_loaded",
+    "test_inactive_courier_skipped",
+    "test_single_eligible_courier",
+    "test_no_courier_for_zone",
+    "test_load_balancing_over_multiple_orders",
+    "test_tie_picks_first_in_order",
+    "test_only_chosen_load_changes",
+    "test_zone_case_sensitive",
+    "test_zones_as_string_substring_match"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "UOD",
+   "line": 32,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_assigns_least_loaded",
+    "test_inactive_courier_skipped",
+    "test_single_eligible_courier",
+    "test_no_courier_for_zone",
+    "test_only_inactive_couriers_for_zone",
+    "test_empty_couriers",
+    "test_load_balancing_over_multiple_orders",
+    "test_tie_picks_first_in_order",
+    "test_zone_case_sensitive",
+    "test_zones_as_string_substring_match"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "RVR",
+   "line": 33,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_no_courier_for_zone",
+    "test_only_inactive_couriers_for_zone",
+    "test_empty_couriers",
+    "test_zone_case_sensitive"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 33,
+   "desc": "'No courier available for this zone' -> 'XXNo courier available for this zoneXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_no_courier_for_zone",
+    "test_only_inactive_couriers_for_zone",
+    "test_empty_couriers"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 34,
+   "desc": "'current_load' -> 'XXcurrent_loadXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_assigns_least_loaded",
+    "test_inactive_courier_skipped",
+    "test_single_eligible_courier",
+    "test_load_balancing_over_multiple_orders",
+    "test_tie_picks_first_in_order",
+    "test_only_chosen_load_changes",
+    "test_zones_as_string_substring_match"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ASR",
+   "line": 35,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_assigns_least_loaded",
+    "test_single_eligible_courier",
+    "test_load_balancing_over_multiple_orders"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 35,
+   "desc": "'current_load' -> 'XXcurrent_loadXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_assigns_least_loaded",
+    "test_inactive_courier_skipped",
+    "test_single_eligible_courier",
+    "test_load_balancing_over_multiple_orders",
+    "test_tie_picks_first_in_order",
+    "test_only_chosen_load_changes",
+    "test_zones_as_string_substring_match"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 35,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_assigns_least_loaded",
+    "test_single_eligible_courier",
+    "test_load_balancing_over_multiple_orders"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 35,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_assigns_least_loaded",
+    "test_single_eligible_courier",
+    "test_load_balancing_over_multiple_orders"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "RVR",
+   "line": 36,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_assigns_least_loaded",
+    "test_inactive_courier_skipped",
+    "test_single_eligible_courier",
+    "test_tie_picks_first_in_order",
+    "test_zones_as_string_substring_match"
+   ]
+  }
+ ],
+ "mutants_generated": 13
+}

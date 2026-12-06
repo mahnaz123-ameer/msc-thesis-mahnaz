@@ -1,0 +1,200 @@
+{
+ "key": "fef2ec7744db24c4a51b2830777317813a9039b8",
+ "module": "claude/05_ride_sharing/test_05_ride_sharing__driver__suspend_driver.py",
+ "target": "05_ride_sharing__driver__suspend_driver",
+ "target_file": "research_projects/05_ride_sharing/driver.py",
+ "function": "suspend_driver",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_suspend_existing_driver_returns_success": "passed",
+  "test_suspend_sets_active_and_online_false": "passed",
+  "test_suspend_stores_reason": "passed",
+  "test_suspend_keeps_other_fields": "passed",
+  "test_suspend_does_not_affect_other_drivers": "passed",
+  "test_suspend_twice_overwrites_reason": "passed",
+  "test_suspend_with_empty_reason": "passed",
+  "test_suspend_with_none_reason": "passed",
+  "test_suspend_already_inactive_driver": "passed",
+  "test_suspend_driver_with_minimal_record": "passed",
+  "test_suspend_unknown_driver_returns_failure": "passed",
+  "test_suspend_unknown_driver_does_not_modify": "passed",
+  "test_suspend_empty_drivers": "passed",
+  "test_suspend_none_drivers_raises_type_error": "passed",
+  "test_suspend_unhashable_id_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 123,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_suspend_existing_driver_returns_success",
+    "test_suspend_sets_active_and_online_false",
+    "test_suspend_stores_reason",
+    "test_suspend_twice_overwrites_reason",
+    "test_suspend_with_empty_reason",
+    "test_suspend_with_none_reason",
+    "test_suspend_already_inactive_driver",
+    "test_suspend_driver_with_minimal_record",
+    "test_suspend_unknown_driver_returns_failure",
+    "test_suspend_unknown_driver_does_not_modify",
+    "test_suspend_empty_drivers"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 123,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_suspend_existing_driver_returns_success",
+    "test_suspend_sets_active_and_online_false",
+    "test_suspend_stores_reason",
+    "test_suspend_twice_overwrites_reason",
+    "test_suspend_with_empty_reason",
+    "test_suspend_with_none_reason",
+    "test_suspend_already_inactive_driver",
+    "test_suspend_driver_with_minimal_record",
+    "test_suspend_unknown_driver_returns_failure",
+    "test_suspend_unknown_driver_does_not_modify",
+    "test_suspend_empty_drivers"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 124,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_suspend_unknown_driver_returns_failure",
+    "test_suspend_empty_drivers"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 124,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_suspend_unknown_driver_returns_failure",
+    "test_suspend_empty_drivers"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 124,
+   "desc": "'Driver not found' -> 'XXDriver not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_suspend_unknown_driver_returns_failure",
+    "test_suspend_empty_drivers"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 125,
+   "desc": "'active' -> 'XXactiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_suspend_sets_active_and_online_false",
+    "test_suspend_driver_with_minimal_record"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 125,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_suspend_sets_active_and_online_false",
+    "test_suspend_driver_with_minimal_record"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 126,
+   "desc": "'online' -> 'XXonlineXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_suspend_sets_active_and_online_false",
+    "test_suspend_driver_with_minimal_record"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 126,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_suspend_sets_active_and_online_false",
+    "test_suspend_driver_with_minimal_record"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 127,
+   "desc": "'suspension_reason' -> 'XXsuspension_reasonXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_suspend_stores_reason",
+    "test_suspend_twice_overwrites_reason",
+    "test_suspend_with_empty_reason",
+    "test_suspend_with_none_reason",
+    "test_suspend_driver_with_minimal_record"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "RVR",
+   "line": 128,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_suspend_existing_driver_returns_success",
+    "test_suspend_twice_overwrites_reason",
+    "test_suspend_with_empty_reason",
+    "test_suspend_with_none_reason",
+    "test_suspend_already_inactive_driver"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 128,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_suspend_existing_driver_returns_success",
+    "test_suspend_twice_overwrites_reason",
+    "test_suspend_with_empty_reason",
+    "test_suspend_with_none_reason",
+    "test_suspend_already_inactive_driver"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 128,
+   "desc": "'Driver suspended' -> 'XXDriver suspendedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_suspend_existing_driver_returns_success",
+    "test_suspend_twice_overwrites_reason",
+    "test_suspend_already_inactive_driver"
+   ]
+  }
+ ],
+ "mutants_generated": 13
+}

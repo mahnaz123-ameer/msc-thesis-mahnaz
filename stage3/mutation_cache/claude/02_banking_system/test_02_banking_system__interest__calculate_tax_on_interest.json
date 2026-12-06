@@ -1,0 +1,344 @@
+{
+ "key": "a108b74c2720c3c91971fcf0bc97bd5200086b00",
+ "module": "claude/02_banking_system/test_02_banking_system__interest__calculate_tax_on_interest.py",
+ "target": "02_banking_system__interest__calculate_tax_on_interest",
+ "target_file": "research_projects/02_banking_system/interest.py",
+ "function": "calculate_tax_on_interest",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_default_rate": "passed",
+  "test_custom_rate": "passed",
+  "test_rounding": "passed",
+  "test_zero_interest": "passed",
+  "test_zero_tax_rate": "passed",
+  "test_full_tax_rate": "passed",
+  "test_rate_above_100_allowed": "passed",
+  "test_negative_interest_returns_none": "passed",
+  "test_negative_rate_returns_none": "passed",
+  "test_none_interest_raises": "passed",
+  "test_string_interest_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 75,
+   "desc": "10 -> 11",
+   "status": "ok",
+   "killed_by": [
+    "test_default_rate"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 75,
+   "desc": "10 -> 9",
+   "status": "ok",
+   "killed_by": [
+    "test_default_rate"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 77,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_default_rate",
+    "test_custom_rate",
+    "test_rounding",
+    "test_zero_interest",
+    "test_zero_tax_rate",
+    "test_full_tax_rate",
+    "test_rate_above_100_allowed",
+    "test_negative_interest_returns_none",
+    "test_negative_rate_returns_none"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "LCR",
+   "line": 77,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_interest_returns_none",
+    "test_negative_rate_returns_none"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 77,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_interest"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 77,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_default_rate",
+    "test_custom_rate",
+    "test_rounding",
+    "test_zero_tax_rate",
+    "test_full_tax_rate",
+    "test_rate_above_100_allowed",
+    "test_negative_interest_returns_none"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 77,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_default_rate",
+    "test_custom_rate",
+    "test_rounding",
+    "test_zero_interest",
+    "test_zero_tax_rate",
+    "test_full_tax_rate",
+    "test_rate_above_100_allowed",
+    "test_negative_interest_returns_none"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 77,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_interest",
+    "test_negative_interest_returns_none"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 77,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_default_rate",
+    "test_custom_rate",
+    "test_rounding",
+    "test_zero_tax_rate",
+    "test_full_tax_rate",
+    "test_rate_above_100_allowed",
+    "test_none_interest_raises",
+    "test_string_interest_raises"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 77,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_interest"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 77,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_interest_returns_none"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 77,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_tax_rate"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 77,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_default_rate",
+    "test_custom_rate",
+    "test_rounding",
+    "test_zero_interest",
+    "test_full_tax_rate",
+    "test_rate_above_100_allowed",
+    "test_negative_rate_returns_none"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 77,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_default_rate",
+    "test_custom_rate",
+    "test_rounding",
+    "test_zero_interest",
+    "test_zero_tax_rate",
+    "test_full_tax_rate",
+    "test_rate_above_100_allowed",
+    "test_negative_rate_returns_none"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 77,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_tax_rate",
+    "test_negative_rate_returns_none"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 77,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_default_rate",
+    "test_custom_rate",
+    "test_rounding",
+    "test_zero_interest",
+    "test_full_tax_rate",
+    "test_rate_above_100_allowed"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 77,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_tax_rate"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 77,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m018",
+   "op": "RVR",
+   "line": 79,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_default_rate",
+    "test_custom_rate",
+    "test_rounding",
+    "test_zero_interest",
+    "test_zero_tax_rate",
+    "test_full_tax_rate",
+    "test_rate_above_100_allowed"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "AOR",
+   "line": 79,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_default_rate",
+    "test_custom_rate",
+    "test_rounding",
+    "test_zero_tax_rate",
+    "test_rate_above_100_allowed"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "AOR",
+   "line": 79,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_default_rate",
+    "test_custom_rate",
+    "test_rounding",
+    "test_full_tax_rate",
+    "test_rate_above_100_allowed"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 79,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_default_rate",
+    "test_custom_rate",
+    "test_rounding",
+    "test_full_tax_rate",
+    "test_rate_above_100_allowed"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 79,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_default_rate",
+    "test_custom_rate",
+    "test_rounding",
+    "test_full_tax_rate",
+    "test_rate_above_100_allowed"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 79,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_rounding"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 79,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_rounding"
+   ]
+  }
+ ],
+ "mutants_generated": 25
+}

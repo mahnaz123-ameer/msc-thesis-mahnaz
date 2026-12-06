@@ -1,0 +1,203 @@
+{
+ "key": "7330799158f9fb6759e15e354dc61653c5edd1b3",
+ "module": "chatgpt/04_ecommerce_system/test_04_ecommerce_system__payment__get_total_revenue_by_method.py",
+ "target": "04_ecommerce_system__payment__get_total_revenue_by_method",
+ "target_file": "research_projects/04_ecommerce_system/payment.py",
+ "function": "get_total_revenue_by_method",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_get_total_revenue_by_method_01_normal_example": "passed",
+  "test_get_total_revenue_by_method_02_empty_payments": "passed",
+  "test_get_total_revenue_by_method_03_none_input_payments": "passed",
+  "test_get_total_revenue_by_method_04_unmatched_key_payments": "passed",
+  "test_get_total_revenue_by_method_05_empty_string_method": "passed",
+  "test_get_total_revenue_by_method_06_missing_value_method": "passed",
+  "test_get_total_revenue_by_method_07_none_input_method": "passed",
+  "test_get_total_revenue_by_method_08_alternate_value_method": "passed",
+  "test_get_total_revenue_by_method_09_combined_boundary_inputs": "passed",
+  "test_get_total_revenue_by_method_10_combined_boundary_inputs": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 115,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_total_revenue_by_method_01_normal_example",
+    "test_get_total_revenue_by_method_02_empty_payments",
+    "test_get_total_revenue_by_method_03_none_input_payments",
+    "test_get_total_revenue_by_method_04_unmatched_key_payments",
+    "test_get_total_revenue_by_method_05_empty_string_method",
+    "test_get_total_revenue_by_method_06_missing_value_method",
+    "test_get_total_revenue_by_method_07_none_input_method",
+    "test_get_total_revenue_by_method_08_alternate_value_method",
+    "test_get_total_revenue_by_method_09_combined_boundary_inputs",
+    "test_get_total_revenue_by_method_10_combined_boundary_inputs"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 115,
+   "desc": "'amount' -> 'XXamountXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "LCR",
+   "line": 116,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_get_total_revenue_by_method_01_normal_example"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 116,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_get_total_revenue_by_method_07_none_input_method"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 116,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_get_total_revenue_by_method_07_none_input_method"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 116,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_get_total_revenue_by_method_07_none_input_method"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 116,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_get_total_revenue_by_method_07_none_input_method"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 116,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 116,
+   "desc": "'method' -> 'XXmethodXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_get_total_revenue_by_method_01_normal_example",
+    "test_get_total_revenue_by_method_05_empty_string_method",
+    "test_get_total_revenue_by_method_06_missing_value_method",
+    "test_get_total_revenue_by_method_07_none_input_method",
+    "test_get_total_revenue_by_method_08_alternate_value_method"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 116,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_get_total_revenue_by_method_01_normal_example"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 116,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_get_total_revenue_by_method_01_normal_example"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 116,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 116,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 116,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_get_total_revenue_by_method_01_normal_example"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 116,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_get_total_revenue_by_method_01_normal_example"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 116,
+   "desc": "'completed' -> 'XXcompletedXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 116,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 116,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 18
+}

@@ -1,0 +1,667 @@
+{
+ "key": "7f85927037db0e125e0cc2ea8fd9ef15414e70a4",
+ "module": "gemini/02_banking_system/test_02_banking_system__mobile_banking__send_money.py",
+ "target": "02_banking_system__mobile_banking__send_money",
+ "target_file": "research_projects/02_banking_system/mobile_banking.py",
+ "function": "send_money",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_send_money_success_updates_balances_and_message": "passed",
+  "test_send_money_at_exact_limit_with_zero_fee": "passed",
+  "test_send_money_wallet_not_found": "passed",
+  "test_send_money_insufficient_balance_for_amount": "passed",
+  "test_send_money_zero_and_negative_amount_edge_case": "passed",
+  "test_send_money_exceeds_transaction_limit": "passed",
+  "test_send_money_insufficient_balance_including_fee": "passed",
+  "test_send_money_invalid_types_raise_expected_exceptions": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 9,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_success_updates_balances_and_message",
+    "test_send_money_at_exact_limit_with_zero_fee",
+    "test_send_money_wallet_not_found",
+    "test_send_money_insufficient_balance_for_amount",
+    "test_send_money_zero_and_negative_amount_edge_case",
+    "test_send_money_exceeds_transaction_limit",
+    "test_send_money_insufficient_balance_including_fee",
+    "test_send_money_invalid_types_raise_expected_exceptions"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 9,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_wallet_not_found"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 9,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_success_updates_balances_and_message",
+    "test_send_money_at_exact_limit_with_zero_fee",
+    "test_send_money_wallet_not_found",
+    "test_send_money_insufficient_balance_for_amount",
+    "test_send_money_zero_and_negative_amount_edge_case",
+    "test_send_money_exceeds_transaction_limit",
+    "test_send_money_insufficient_balance_including_fee",
+    "test_send_money_invalid_types_raise_expected_exceptions"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 9,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_success_updates_balances_and_message",
+    "test_send_money_at_exact_limit_with_zero_fee",
+    "test_send_money_wallet_not_found",
+    "test_send_money_insufficient_balance_for_amount",
+    "test_send_money_zero_and_negative_amount_edge_case",
+    "test_send_money_exceeds_transaction_limit",
+    "test_send_money_insufficient_balance_including_fee",
+    "test_send_money_invalid_types_raise_expected_exceptions"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 10,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_wallet_not_found"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 10,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_wallet_not_found"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 10,
+   "desc": "'Wallet not found' -> 'XXWallet not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_wallet_not_found"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "COI",
+   "line": 11,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_success_updates_balances_and_message",
+    "test_send_money_at_exact_limit_with_zero_fee",
+    "test_send_money_insufficient_balance_for_amount",
+    "test_send_money_zero_and_negative_amount_edge_case",
+    "test_send_money_exceeds_transaction_limit",
+    "test_send_money_insufficient_balance_including_fee"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 11,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_at_exact_limit_with_zero_fee"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 11,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_success_updates_balances_and_message",
+    "test_send_money_insufficient_balance_for_amount",
+    "test_send_money_zero_and_negative_amount_edge_case",
+    "test_send_money_exceeds_transaction_limit",
+    "test_send_money_insufficient_balance_including_fee"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 11,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_success_updates_balances_and_message",
+    "test_send_money_at_exact_limit_with_zero_fee",
+    "test_send_money_insufficient_balance_for_amount",
+    "test_send_money_zero_and_negative_amount_edge_case",
+    "test_send_money_exceeds_transaction_limit",
+    "test_send_money_insufficient_balance_including_fee"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 11,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_at_exact_limit_with_zero_fee",
+    "test_send_money_insufficient_balance_for_amount"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 11,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_success_updates_balances_and_message",
+    "test_send_money_zero_and_negative_amount_edge_case",
+    "test_send_money_exceeds_transaction_limit",
+    "test_send_money_insufficient_balance_including_fee",
+    "test_send_money_invalid_types_raise_expected_exceptions"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 11,
+   "desc": "'balance' -> 'XXbalanceXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_success_updates_balances_and_message",
+    "test_send_money_at_exact_limit_with_zero_fee",
+    "test_send_money_insufficient_balance_for_amount",
+    "test_send_money_zero_and_negative_amount_edge_case",
+    "test_send_money_exceeds_transaction_limit",
+    "test_send_money_insufficient_balance_including_fee",
+    "test_send_money_invalid_types_raise_expected_exceptions"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "RVR",
+   "line": 12,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_insufficient_balance_for_amount"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 12,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_insufficient_balance_for_amount"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 12,
+   "desc": "'Insufficient balance' -> 'XXInsufficient balanceXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_insufficient_balance_for_amount"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "COI",
+   "line": 13,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_success_updates_balances_and_message",
+    "test_send_money_at_exact_limit_with_zero_fee",
+    "test_send_money_zero_and_negative_amount_edge_case",
+    "test_send_money_exceeds_transaction_limit",
+    "test_send_money_insufficient_balance_including_fee"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 13,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_zero_and_negative_amount_edge_case"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 13,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_success_updates_balances_and_message",
+    "test_send_money_at_exact_limit_with_zero_fee",
+    "test_send_money_zero_and_negative_amount_edge_case",
+    "test_send_money_exceeds_transaction_limit",
+    "test_send_money_insufficient_balance_including_fee"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 13,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_success_updates_balances_and_message",
+    "test_send_money_at_exact_limit_with_zero_fee",
+    "test_send_money_zero_and_negative_amount_edge_case",
+    "test_send_money_exceeds_transaction_limit",
+    "test_send_money_insufficient_balance_including_fee"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 13,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_zero_and_negative_amount_edge_case"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "ROR",
+   "line": 13,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_success_updates_balances_and_message",
+    "test_send_money_at_exact_limit_with_zero_fee",
+    "test_send_money_zero_and_negative_amount_edge_case",
+    "test_send_money_exceeds_transaction_limit",
+    "test_send_money_insufficient_balance_including_fee"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 13,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 13,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_zero_and_negative_amount_edge_case"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "RVR",
+   "line": 14,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_zero_and_negative_amount_edge_case"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 14,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_zero_and_negative_amount_edge_case"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 14,
+   "desc": "'Amount must be positive' -> 'XXAmount must be positiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_zero_and_negative_amount_edge_case"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "COI",
+   "line": 15,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_success_updates_balances_and_message",
+    "test_send_money_at_exact_limit_with_zero_fee",
+    "test_send_money_exceeds_transaction_limit",
+    "test_send_money_insufficient_balance_including_fee"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "ROR",
+   "line": 15,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_success_updates_balances_and_message",
+    "test_send_money_exceeds_transaction_limit",
+    "test_send_money_insufficient_balance_including_fee"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "ROR",
+   "line": 15,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_success_updates_balances_and_message",
+    "test_send_money_at_exact_limit_with_zero_fee",
+    "test_send_money_exceeds_transaction_limit",
+    "test_send_money_insufficient_balance_including_fee"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "ROR",
+   "line": 15,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_at_exact_limit_with_zero_fee"
+   ]
+  },
+  {
+   "id": "m032",
+   "op": "ROR",
+   "line": 15,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_at_exact_limit_with_zero_fee",
+    "test_send_money_exceeds_transaction_limit"
+   ]
+  },
+  {
+   "id": "m033",
+   "op": "ROR",
+   "line": 15,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_success_updates_balances_and_message",
+    "test_send_money_insufficient_balance_including_fee"
+   ]
+  },
+  {
+   "id": "m034",
+   "op": "CRP",
+   "line": 15,
+   "desc": "25000 -> 25001",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_exceeds_transaction_limit"
+   ]
+  },
+  {
+   "id": "m035",
+   "op": "CRP",
+   "line": 15,
+   "desc": "25000 -> 24999",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_at_exact_limit_with_zero_fee"
+   ]
+  },
+  {
+   "id": "m036",
+   "op": "RVR",
+   "line": 16,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_exceeds_transaction_limit"
+   ]
+  },
+  {
+   "id": "m037",
+   "op": "CRP",
+   "line": 16,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_exceeds_transaction_limit"
+   ]
+  },
+  {
+   "id": "m038",
+   "op": "CRP",
+   "line": 16,
+   "desc": "'Exceeds single transaction limit of 25,000' -> 'XXExceeds single transaction li",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_exceeds_transaction_limit"
+   ]
+  },
+  {
+   "id": "m039",
+   "op": "AOR",
+   "line": 18,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_success_updates_balances_and_message",
+    "test_send_money_insufficient_balance_including_fee"
+   ]
+  },
+  {
+   "id": "m040",
+   "op": "COI",
+   "line": 19,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_success_updates_balances_and_message",
+    "test_send_money_at_exact_limit_with_zero_fee",
+    "test_send_money_insufficient_balance_including_fee"
+   ]
+  },
+  {
+   "id": "m041",
+   "op": "ROR",
+   "line": 19,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_at_exact_limit_with_zero_fee"
+   ]
+  },
+  {
+   "id": "m042",
+   "op": "ROR",
+   "line": 19,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_success_updates_balances_and_message",
+    "test_send_money_insufficient_balance_including_fee"
+   ]
+  },
+  {
+   "id": "m043",
+   "op": "ROR",
+   "line": 19,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_success_updates_balances_and_message",
+    "test_send_money_at_exact_limit_with_zero_fee",
+    "test_send_money_insufficient_balance_including_fee"
+   ]
+  },
+  {
+   "id": "m044",
+   "op": "ROR",
+   "line": 19,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_at_exact_limit_with_zero_fee",
+    "test_send_money_insufficient_balance_including_fee"
+   ]
+  },
+  {
+   "id": "m045",
+   "op": "ROR",
+   "line": 19,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_success_updates_balances_and_message"
+   ]
+  },
+  {
+   "id": "m046",
+   "op": "CRP",
+   "line": 19,
+   "desc": "'balance' -> 'XXbalanceXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_success_updates_balances_and_message",
+    "test_send_money_at_exact_limit_with_zero_fee",
+    "test_send_money_insufficient_balance_including_fee"
+   ]
+  },
+  {
+   "id": "m047",
+   "op": "RVR",
+   "line": 20,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_insufficient_balance_including_fee"
+   ]
+  },
+  {
+   "id": "m048",
+   "op": "CRP",
+   "line": 20,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_insufficient_balance_including_fee"
+   ]
+  },
+  {
+   "id": "m049",
+   "op": "CRP",
+   "line": 20,
+   "desc": "'Insufficient balance including fee' -> 'XXInsufficient balance including feeXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_insufficient_balance_including_fee"
+   ]
+  },
+  {
+   "id": "m050",
+   "op": "ASR",
+   "line": 21,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_success_updates_balances_and_message",
+    "test_send_money_at_exact_limit_with_zero_fee"
+   ]
+  },
+  {
+   "id": "m051",
+   "op": "CRP",
+   "line": 21,
+   "desc": "'balance' -> 'XXbalanceXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_success_updates_balances_and_message",
+    "test_send_money_at_exact_limit_with_zero_fee"
+   ]
+  },
+  {
+   "id": "m052",
+   "op": "ASR",
+   "line": 22,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_success_updates_balances_and_message",
+    "test_send_money_at_exact_limit_with_zero_fee"
+   ]
+  },
+  {
+   "id": "m053",
+   "op": "CRP",
+   "line": 22,
+   "desc": "'balance' -> 'XXbalanceXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_success_updates_balances_and_message",
+    "test_send_money_at_exact_limit_with_zero_fee"
+   ]
+  },
+  {
+   "id": "m054",
+   "op": "RVR",
+   "line": 23,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_success_updates_balances_and_message",
+    "test_send_money_at_exact_limit_with_zero_fee"
+   ]
+  },
+  {
+   "id": "m055",
+   "op": "CRP",
+   "line": 23,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_success_updates_balances_and_message",
+    "test_send_money_at_exact_limit_with_zero_fee"
+   ]
+  }
+ ],
+ "mutants_generated": 56
+}

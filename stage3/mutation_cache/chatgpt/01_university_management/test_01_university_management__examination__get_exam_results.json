@@ -1,0 +1,76 @@
+{
+ "key": "a5aaa1fb203ee76d77fba9b6048a26c1d8b33eb9",
+ "module": "chatgpt/01_university_management/test_01_university_management__examination__get_exam_results.py",
+ "target": "01_university_management__examination__get_exam_results",
+ "target_file": "research_projects/01_university_management/examination.py",
+ "function": "get_exam_results",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_get_exam_results_case_1": "passed",
+  "test_get_exam_results_case_2": "passed",
+  "test_get_exam_results_case_3": "passed",
+  "test_get_exam_results_case_4": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 50,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_get_exam_results_case_1",
+    "test_get_exam_results_case_2",
+    "test_get_exam_results_case_3",
+    "test_get_exam_results_case_4"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 50,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_get_exam_results_case_1",
+    "test_get_exam_results_case_2",
+    "test_get_exam_results_case_3",
+    "test_get_exam_results_case_4"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 51,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_exam_results_case_2",
+    "test_get_exam_results_case_3",
+    "test_get_exam_results_case_4"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "RVR",
+   "line": 52,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_exam_results_case_1"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 52,
+   "desc": "'results' -> 'XXresultsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_get_exam_results_case_1"
+   ]
+  }
+ ],
+ "mutants_generated": 5
+}

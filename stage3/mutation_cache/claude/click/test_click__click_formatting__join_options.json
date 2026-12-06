@@ -1,0 +1,301 @@
+{
+ "key": "d7902d8d7db3c58f793fbfeeb449e5b5cfbf884f",
+ "module": "claude/click/test_click__click_formatting__join_options.py",
+ "target": "click__click.formatting__join_options",
+ "target_file": "research_projects/click/src/click/formatting.py",
+ "function": "join_options",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_single_long_option": "passed",
+  "test_single_short_option": "passed",
+  "test_short_sorted_before_long": "passed",
+  "test_already_sorted_order_kept": "passed",
+  "test_slash_prefix_detected": "passed",
+  "test_mixed_slash_and_dash": "passed",
+  "test_empty_iterable": "passed",
+  "test_stable_sort_same_prefix_length": "passed",
+  "test_accepts_generator": "passed",
+  "test_option_without_prefix": "passed",
+  "test_plus_prefix_not_slash": "passed",
+  "test_double_slash_prefix_is_not_single_slash": "passed",
+  "test_returns_tuple": "passed",
+  "test_none_raises": "passed",
+  "test_non_string_items_raise": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 318,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_single_long_option",
+    "test_single_short_option",
+    "test_short_sorted_before_long",
+    "test_already_sorted_order_kept",
+    "test_empty_iterable",
+    "test_stable_sort_same_prefix_length",
+    "test_accepts_generator",
+    "test_option_without_prefix",
+    "test_plus_prefix_not_slash",
+    "test_double_slash_prefix_is_not_single_slash"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 321,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_slash_prefix_detected",
+    "test_mixed_slash_and_dash",
+    "test_accepts_generator",
+    "test_option_without_prefix"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 321,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_slash_prefix_detected",
+    "test_mixed_slash_and_dash",
+    "test_accepts_generator",
+    "test_option_without_prefix"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "COI",
+   "line": 323,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_single_long_option",
+    "test_single_short_option",
+    "test_short_sorted_before_long",
+    "test_already_sorted_order_kept",
+    "test_slash_prefix_detected",
+    "test_stable_sort_same_prefix_length",
+    "test_accepts_generator",
+    "test_option_without_prefix",
+    "test_plus_prefix_not_slash",
+    "test_double_slash_prefix_is_not_single_slash"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 323,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_single_long_option",
+    "test_single_short_option",
+    "test_short_sorted_before_long",
+    "test_already_sorted_order_kept",
+    "test_slash_prefix_detected",
+    "test_stable_sort_same_prefix_length",
+    "test_accepts_generator",
+    "test_option_without_prefix",
+    "test_plus_prefix_not_slash"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 323,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_single_long_option",
+    "test_single_short_option",
+    "test_short_sorted_before_long",
+    "test_already_sorted_order_kept",
+    "test_stable_sort_same_prefix_length",
+    "test_accepts_generator",
+    "test_option_without_prefix",
+    "test_plus_prefix_not_slash"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 323,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_slash_prefix_detected",
+    "test_mixed_slash_and_dash",
+    "test_double_slash_prefix_is_not_single_slash"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 323,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_double_slash_prefix_is_not_single_slash"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 323,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_single_long_option",
+    "test_single_short_option",
+    "test_short_sorted_before_long",
+    "test_already_sorted_order_kept",
+    "test_slash_prefix_detected",
+    "test_stable_sort_same_prefix_length",
+    "test_accepts_generator",
+    "test_option_without_prefix",
+    "test_plus_prefix_not_slash",
+    "test_double_slash_prefix_is_not_single_slash"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 323,
+   "desc": "'/' -> 'XX/XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_slash_prefix_detected",
+    "test_mixed_slash_and_dash"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 324,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_slash_prefix_detected",
+    "test_mixed_slash_and_dash"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 328,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_short_sorted_before_long",
+    "test_already_sorted_order_kept",
+    "test_mixed_slash_and_dash",
+    "test_stable_sort_same_prefix_length",
+    "test_accepts_generator",
+    "test_option_without_prefix"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 328,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_short_sorted_before_long",
+    "test_already_sorted_order_kept",
+    "test_mixed_slash_and_dash",
+    "test_stable_sort_same_prefix_length",
+    "test_accepts_generator",
+    "test_option_without_prefix"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "RVR",
+   "line": 329,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_single_long_option",
+    "test_single_short_option",
+    "test_short_sorted_before_long",
+    "test_already_sorted_order_kept",
+    "test_slash_prefix_detected",
+    "test_mixed_slash_and_dash",
+    "test_empty_iterable",
+    "test_stable_sort_same_prefix_length",
+    "test_accepts_generator",
+    "test_option_without_prefix",
+    "test_plus_prefix_not_slash",
+    "test_double_slash_prefix_is_not_single_slash",
+    "test_returns_tuple"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 329,
+   "desc": "', ' -> 'XX, XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_short_sorted_before_long",
+    "test_already_sorted_order_kept",
+    "test_mixed_slash_and_dash",
+    "test_stable_sort_same_prefix_length",
+    "test_accepts_generator",
+    "test_option_without_prefix",
+    "test_plus_prefix_not_slash"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 329,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_single_long_option",
+    "test_single_short_option",
+    "test_short_sorted_before_long",
+    "test_already_sorted_order_kept",
+    "test_slash_prefix_detected",
+    "test_mixed_slash_and_dash",
+    "test_stable_sort_same_prefix_length",
+    "test_accepts_generator",
+    "test_option_without_prefix",
+    "test_plus_prefix_not_slash",
+    "test_double_slash_prefix_is_not_single_slash",
+    "test_returns_tuple"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 329,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_single_long_option",
+    "test_single_short_option",
+    "test_short_sorted_before_long",
+    "test_already_sorted_order_kept",
+    "test_slash_prefix_detected",
+    "test_mixed_slash_and_dash",
+    "test_stable_sort_same_prefix_length",
+    "test_accepts_generator",
+    "test_option_without_prefix",
+    "test_plus_prefix_not_slash",
+    "test_double_slash_prefix_is_not_single_slash",
+    "test_returns_tuple"
+   ]
+  }
+ ],
+ "mutants_generated": 17
+}

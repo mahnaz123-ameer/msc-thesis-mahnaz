@@ -1,0 +1,87 @@
+{
+ "key": "f3b15fc4e938768954904dba1da2d904b8639b7c",
+ "module": "claude/01_university_management/test_01_university_management__courses__get_course_credits.py",
+ "target": "01_university_management__courses__get_course_credits",
+ "target_file": "research_projects/01_university_management/courses.py",
+ "function": "get_course_credits",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_returns_credits_for_existing_course": "passed",
+  "test_returns_credits_for_another_course": "passed",
+  "test_zero_credit_course_returns_zero_not_none": "passed",
+  "test_fractional_credits": "passed",
+  "test_unknown_course_returns_none": "passed",
+  "test_empty_courses_returns_none": "passed",
+  "test_case_sensitive_course_id": "passed",
+  "test_none_course_id_returns_none": "passed",
+  "test_missing_credits_key_raises": "passed",
+  "test_none_courses_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 120,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_credits_for_existing_course",
+    "test_returns_credits_for_another_course",
+    "test_zero_credit_course_returns_zero_not_none",
+    "test_fractional_credits",
+    "test_unknown_course_returns_none",
+    "test_empty_courses_returns_none",
+    "test_case_sensitive_course_id",
+    "test_none_course_id_returns_none",
+    "test_missing_credits_key_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 120,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_credits_for_existing_course",
+    "test_returns_credits_for_another_course",
+    "test_zero_credit_course_returns_zero_not_none",
+    "test_fractional_credits",
+    "test_unknown_course_returns_none",
+    "test_empty_courses_returns_none",
+    "test_case_sensitive_course_id",
+    "test_none_course_id_returns_none",
+    "test_missing_credits_key_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 122,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_credits_for_existing_course",
+    "test_returns_credits_for_another_course",
+    "test_zero_credit_course_returns_zero_not_none",
+    "test_fractional_credits",
+    "test_missing_credits_key_raises"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 122,
+   "desc": "'credits' -> 'XXcreditsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_credits_for_existing_course",
+    "test_returns_credits_for_another_course",
+    "test_zero_credit_course_returns_zero_not_none",
+    "test_fractional_credits"
+   ]
+  }
+ ],
+ "mutants_generated": 4
+}

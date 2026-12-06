@@ -1,0 +1,103 @@
+{
+ "key": "966edec7f01cfffad126190b242eba5210e108c1",
+ "module": "claude/httpx/test_httpx__httpx__urlparse__PERCENT.py",
+ "target": "httpx__httpx._urlparse__PERCENT",
+ "target_file": "research_projects/httpx/httpx/_urlparse.py",
+ "function": "PERCENT",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_percent_single_ascii_char": "passed",
+  "test_percent_space": "passed",
+  "test_percent_multiple_chars": "passed",
+  "test_percent_reserved_characters": "passed",
+  "test_percent_uses_uppercase_hex": "passed",
+  "test_percent_two_byte_utf8": "passed",
+  "test_percent_three_byte_utf8": "passed",
+  "test_percent_four_byte_utf8": "passed",
+  "test_percent_null_byte": "passed",
+  "test_percent_high_ascii_boundary": "passed",
+  "test_percent_empty_string": "passed",
+  "test_percent_output_length_is_three_times_bytes": "passed",
+  "test_percent_every_token_starts_with_percent": "passed",
+  "test_percent_round_trip_with_urllib": "passed",
+  "test_percent_returns_str": "passed",
+  "test_percent_bytes_input_raises_attribute_error": "passed",
+  "test_percent_none_raises_attribute_error": "passed",
+  "test_percent_int_raises_attribute_error": "passed",
+  "test_percent_lone_surrogate_raises_unicode_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 479,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_percent_single_ascii_char",
+    "test_percent_space",
+    "test_percent_multiple_chars",
+    "test_percent_reserved_characters",
+    "test_percent_uses_uppercase_hex",
+    "test_percent_two_byte_utf8",
+    "test_percent_three_byte_utf8",
+    "test_percent_four_byte_utf8",
+    "test_percent_null_byte",
+    "test_percent_high_ascii_boundary",
+    "test_percent_empty_string",
+    "test_percent_output_length_is_three_times_bytes",
+    "test_percent_every_token_starts_with_percent",
+    "test_percent_round_trip_with_urllib",
+    "test_percent_returns_str",
+    "test_percent_bytes_input_raises_attribute_error",
+    "test_percent_none_raises_attribute_error",
+    "test_percent_int_raises_attribute_error",
+    "test_percent_lone_surrogate_raises_unicode_error"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 479,
+   "desc": "'' -> 'XXXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_percent_multiple_chars",
+    "test_percent_uses_uppercase_hex",
+    "test_percent_two_byte_utf8",
+    "test_percent_three_byte_utf8",
+    "test_percent_four_byte_utf8",
+    "test_percent_output_length_is_three_times_bytes",
+    "test_percent_every_token_starts_with_percent",
+    "test_percent_round_trip_with_urllib"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 479,
+   "desc": "'utf-8' -> 'XXutf-8XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_percent_single_ascii_char",
+    "test_percent_space",
+    "test_percent_multiple_chars",
+    "test_percent_reserved_characters",
+    "test_percent_uses_uppercase_hex",
+    "test_percent_two_byte_utf8",
+    "test_percent_three_byte_utf8",
+    "test_percent_four_byte_utf8",
+    "test_percent_null_byte",
+    "test_percent_high_ascii_boundary",
+    "test_percent_empty_string",
+    "test_percent_output_length_is_three_times_bytes",
+    "test_percent_every_token_starts_with_percent",
+    "test_percent_round_trip_with_urllib",
+    "test_percent_returns_str",
+    "test_percent_lone_surrogate_raises_unicode_error"
+   ]
+  }
+ ],
+ "mutants_generated": 3
+}

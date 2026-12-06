@@ -1,0 +1,677 @@
+{
+ "key": "370d21cde1b264b51174f32d40563988221ea765",
+ "module": "claude/black/test_black__blackd_middlewares__cors.py",
+ "target": "black__blackd.middlewares__cors",
+ "target_file": "research_projects/black/src/blackd/middlewares.py",
+ "function": "cors",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_returns_callable_middleware": "passed",
+  "test_marked_as_new_style_middleware": "passed",
+  "test_arguments_are_keyword_only": "passed",
+  "test_all_arguments_required": "passed",
+  "test_each_call_returns_new_middleware": "passed",
+  "test_request_without_origin_passes_through": "passed",
+  "test_empty_origin_passes_through": "passed",
+  "test_options_without_origin_passes_through": "passed",
+  "test_handler_response_returned_unchanged_without_origin": "passed",
+  "test_disallowed_origin_gets_403": "passed",
+  "test_disallowed_origin_does_not_call_handler": "passed",
+  "test_disallowed_origin_has_no_cors_headers": "passed",
+  "test_disallowed_preflight_gets_403": "passed",
+  "test_origin_matching_is_exact": "passed",
+  "test_empty_allow_origins_rejects_everything": "passed",
+  "test_wildcard_is_not_special": "passed",
+  "test_allowed_post_calls_handler": "passed",
+  "test_allowed_post_sets_allow_origin": "passed",
+  "test_allowed_post_sets_expose_headers": "passed",
+  "test_allowed_post_has_no_allow_headers_or_methods": "passed",
+  "test_empty_expose_headers_not_set": "passed",
+  "test_handler_status_preserved_for_allowed_origin": "passed",
+  "test_one_of_several_allowed_origins": "passed",
+  "test_other_methods_are_not_treated_as_options[0]": "passed",
+  "test_other_methods_are_not_treated_as_options[1]": "passed",
+  "test_other_methods_are_not_treated_as_options[2]": "passed",
+  "test_other_methods_are_not_treated_as_options[3]": "passed",
+  "test_options_without_request_method_calls_handler": "passed",
+  "test_options_without_request_method_sets_all_headers": "passed",
+  "test_preflight_does_not_call_handler": "passed",
+  "test_preflight_returns_fresh_response_with_status_200": "passed",
+  "test_preflight_sets_cors_headers": "passed",
+  "test_preflight_with_empty_allow_headers": "passed",
+  "test_preflight_without_expose_headers": "passed",
+  "test_preflight_request_method_value_is_irrelevant": "passed",
+  "test_allowed_methods_do_not_depend_on_request": "passed",
+  "test_single_allow_header": "passed",
+  "test_middleware_reusable_across_requests": "passed",
+  "test_allowed_and_disallowed_requests_with_same_middleware": "passed",
+  "test_handler_exception_propagates": "passed",
+  "test_handler_exception_propagates_without_origin": "passed",
+  "test_none_allow_origins_raises_on_use": "passed",
+  "test_non_string_allow_headers_raise_on_options": "passed",
+  "test_non_string_expose_headers_raise": "passed",
+  "test_request_without_headers_attribute_raises": "passed",
+  "test_non_async_handler_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 20,
+   "desc": "'Origin' -> 'XXOriginXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_disallowed_origin_gets_403",
+    "test_disallowed_origin_does_not_call_handler",
+    "test_disallowed_preflight_gets_403",
+    "test_origin_matching_is_exact",
+    "test_empty_allow_origins_rejects_everything",
+    "test_wildcard_is_not_special",
+    "test_allowed_post_sets_allow_origin",
+    "test_allowed_post_sets_expose_headers",
+    "test_one_of_several_allowed_origins",
+    "test_other_methods_are_not_treated_as_options[0]",
+    "test_other_methods_are_not_treated_as_options[1]",
+    "test_other_methods_are_not_treated_as_options[2]",
+    "test_other_methods_are_not_treated_as_options[3]",
+    "test_options_without_request_method_sets_all_headers",
+    "test_preflight_does_not_call_handler",
+    "test_preflight_returns_fresh_response_with_status_200",
+    "test_preflight_sets_cors_headers",
+    "test_preflight_with_empty_allow_headers",
+    "test_preflight_request_method_value_is_irrelevant",
+    "test_allowed_methods_do_not_depend_on_request",
+    "test_single_allow_header",
+    "test_middleware_reusable_across_requests",
+    "test_allowed_and_disallowed_requests_with_same_middleware",
+    "test_none_allow_origins_raises_on_use",
+    "test_non_string_allow_headers_raise_on_options",
+    "test_non_string_expose_headers_raise"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "UOD",
+   "line": 21,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_request_without_origin_passes_through",
+    "test_empty_origin_passes_through",
+    "test_options_without_origin_passes_through",
+    "test_handler_response_returned_unchanged_without_origin",
+    "test_disallowed_origin_gets_403",
+    "test_disallowed_origin_does_not_call_handler",
+    "test_disallowed_preflight_gets_403",
+    "test_origin_matching_is_exact",
+    "test_empty_allow_origins_rejects_everything",
+    "test_wildcard_is_not_special",
+    "test_allowed_post_sets_allow_origin",
+    "test_allowed_post_sets_expose_headers",
+    "test_one_of_several_allowed_origins",
+    "test_other_methods_are_not_treated_as_options[0]",
+    "test_other_methods_are_not_treated_as_options[1]",
+    "test_other_methods_are_not_treated_as_options[2]",
+    "test_other_methods_are_not_treated_as_options[3]",
+    "test_options_without_request_method_sets_all_headers",
+    "test_preflight_does_not_call_handler",
+    "test_preflight_returns_fresh_response_with_status_200",
+    "test_preflight_sets_cors_headers",
+    "test_preflight_with_empty_allow_headers",
+    "test_preflight_request_method_value_is_irrelevant",
+    "test_allowed_methods_do_not_depend_on_request",
+    "test_single_allow_header",
+    "test_middleware_reusable_across_requests",
+    "test_allowed_and_disallowed_requests_with_same_middleware",
+    "test_handler_exception_propagates_without_origin",
+    "test_none_allow_origins_raises_on_use",
+    "test_non_string_allow_headers_raise_on_options",
+    "test_non_string_expose_headers_raise"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 22,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_request_without_origin_passes_through",
+    "test_empty_origin_passes_through",
+    "test_options_without_origin_passes_through",
+    "test_handler_response_returned_unchanged_without_origin",
+    "test_handler_exception_propagates_without_origin"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "COI",
+   "line": 24,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_disallowed_origin_gets_403",
+    "test_disallowed_origin_does_not_call_handler",
+    "test_disallowed_origin_has_no_cors_headers",
+    "test_disallowed_preflight_gets_403",
+    "test_origin_matching_is_exact",
+    "test_empty_allow_origins_rejects_everything",
+    "test_wildcard_is_not_special",
+    "test_allowed_post_calls_handler",
+    "test_allowed_post_sets_allow_origin",
+    "test_allowed_post_sets_expose_headers",
+    "test_handler_status_preserved_for_allowed_origin",
+    "test_one_of_several_allowed_origins",
+    "test_other_methods_are_not_treated_as_options[0]",
+    "test_other_methods_are_not_treated_as_options[1]",
+    "test_other_methods_are_not_treated_as_options[2]",
+    "test_other_methods_are_not_treated_as_options[3]",
+    "test_options_without_request_method_calls_handler",
+    "test_options_without_request_method_sets_all_headers",
+    "test_preflight_returns_fresh_response_with_status_200",
+    "test_preflight_sets_cors_headers",
+    "test_preflight_with_empty_allow_headers",
+    "test_preflight_request_method_value_is_irrelevant",
+    "test_allowed_methods_do_not_depend_on_request",
+    "test_single_allow_header",
+    "test_middleware_reusable_across_requests",
+    "test_allowed_and_disallowed_requests_with_same_middleware",
+    "test_handler_exception_propagates",
+    "test_non_string_allow_headers_raise_on_options",
+    "test_non_string_expose_headers_raise",
+    "test_non_async_handler_raises_type_error"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 24,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_disallowed_origin_gets_403",
+    "test_disallowed_origin_does_not_call_handler",
+    "test_disallowed_origin_has_no_cors_headers",
+    "test_disallowed_preflight_gets_403",
+    "test_origin_matching_is_exact",
+    "test_empty_allow_origins_rejects_everything",
+    "test_wildcard_is_not_special",
+    "test_allowed_post_calls_handler",
+    "test_allowed_post_sets_allow_origin",
+    "test_allowed_post_sets_expose_headers",
+    "test_handler_status_preserved_for_allowed_origin",
+    "test_one_of_several_allowed_origins",
+    "test_other_methods_are_not_treated_as_options[0]",
+    "test_other_methods_are_not_treated_as_options[1]",
+    "test_other_methods_are_not_treated_as_options[2]",
+    "test_other_methods_are_not_treated_as_options[3]",
+    "test_options_without_request_method_calls_handler",
+    "test_options_without_request_method_sets_all_headers",
+    "test_preflight_returns_fresh_response_with_status_200",
+    "test_preflight_sets_cors_headers",
+    "test_preflight_with_empty_allow_headers",
+    "test_preflight_request_method_value_is_irrelevant",
+    "test_allowed_methods_do_not_depend_on_request",
+    "test_single_allow_header",
+    "test_middleware_reusable_across_requests",
+    "test_allowed_and_disallowed_requests_with_same_middleware",
+    "test_handler_exception_propagates",
+    "test_non_string_allow_headers_raise_on_options",
+    "test_non_string_expose_headers_raise",
+    "test_non_async_handler_raises_type_error"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "RVR",
+   "line": 25,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_disallowed_origin_gets_403",
+    "test_disallowed_origin_has_no_cors_headers",
+    "test_disallowed_preflight_gets_403",
+    "test_origin_matching_is_exact",
+    "test_empty_allow_origins_rejects_everything",
+    "test_wildcard_is_not_special",
+    "test_allowed_and_disallowed_requests_with_same_middleware"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 25,
+   "desc": "403 -> 404",
+   "status": "ok",
+   "killed_by": [
+    "test_disallowed_origin_gets_403",
+    "test_disallowed_preflight_gets_403",
+    "test_origin_matching_is_exact",
+    "test_empty_allow_origins_rejects_everything",
+    "test_wildcard_is_not_special",
+    "test_allowed_and_disallowed_requests_with_same_middleware"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 25,
+   "desc": "403 -> 402",
+   "status": "ok",
+   "killed_by": [
+    "test_disallowed_origin_gets_403",
+    "test_disallowed_preflight_gets_403",
+    "test_origin_matching_is_exact",
+    "test_empty_allow_origins_rejects_everything",
+    "test_wildcard_is_not_special",
+    "test_allowed_and_disallowed_requests_with_same_middleware"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 25,
+   "desc": "'CORS origin is not allowed' -> 'XXCORS origin is not allowedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_disallowed_origin_gets_403"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 27,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_other_methods_are_not_treated_as_options[0]",
+    "test_other_methods_are_not_treated_as_options[2]",
+    "test_options_without_request_method_sets_all_headers",
+    "test_preflight_does_not_call_handler",
+    "test_preflight_returns_fresh_response_with_status_200",
+    "test_preflight_sets_cors_headers",
+    "test_preflight_with_empty_allow_headers",
+    "test_preflight_request_method_value_is_irrelevant",
+    "test_allowed_methods_do_not_depend_on_request",
+    "test_single_allow_header",
+    "test_middleware_reusable_across_requests",
+    "test_non_string_allow_headers_raise_on_options"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 27,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_other_methods_are_not_treated_as_options[0]",
+    "test_other_methods_are_not_treated_as_options[2]"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 27,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_allowed_post_has_no_allow_headers_or_methods",
+    "test_other_methods_are_not_treated_as_options[1]",
+    "test_other_methods_are_not_treated_as_options[3]",
+    "test_options_without_request_method_sets_all_headers",
+    "test_preflight_does_not_call_handler",
+    "test_preflight_returns_fresh_response_with_status_200",
+    "test_preflight_sets_cors_headers",
+    "test_preflight_with_empty_allow_headers",
+    "test_preflight_request_method_value_is_irrelevant",
+    "test_allowed_methods_do_not_depend_on_request",
+    "test_single_allow_header",
+    "test_middleware_reusable_across_requests",
+    "test_non_string_allow_headers_raise_on_options"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 27,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_allowed_post_has_no_allow_headers_or_methods",
+    "test_other_methods_are_not_treated_as_options[1]",
+    "test_other_methods_are_not_treated_as_options[3]"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 27,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_allowed_post_has_no_allow_headers_or_methods",
+    "test_other_methods_are_not_treated_as_options[0]",
+    "test_other_methods_are_not_treated_as_options[1]",
+    "test_other_methods_are_not_treated_as_options[2]",
+    "test_other_methods_are_not_treated_as_options[3]",
+    "test_options_without_request_method_sets_all_headers",
+    "test_preflight_does_not_call_handler",
+    "test_preflight_returns_fresh_response_with_status_200",
+    "test_preflight_sets_cors_headers",
+    "test_preflight_with_empty_allow_headers",
+    "test_preflight_request_method_value_is_irrelevant",
+    "test_allowed_methods_do_not_depend_on_request",
+    "test_single_allow_header",
+    "test_middleware_reusable_across_requests",
+    "test_non_string_allow_headers_raise_on_options"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 27,
+   "desc": "'OPTIONS' -> 'XXOPTIONSXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_options_without_request_method_sets_all_headers",
+    "test_preflight_does_not_call_handler",
+    "test_preflight_returns_fresh_response_with_status_200",
+    "test_preflight_sets_cors_headers",
+    "test_preflight_with_empty_allow_headers",
+    "test_preflight_request_method_value_is_irrelevant",
+    "test_allowed_methods_do_not_depend_on_request",
+    "test_single_allow_header",
+    "test_middleware_reusable_across_requests",
+    "test_non_string_allow_headers_raise_on_options"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "LCR",
+   "line": 28,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_options_without_request_method_calls_handler"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "ROR",
+   "line": 28,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_options_without_request_method_calls_handler",
+    "test_preflight_does_not_call_handler",
+    "test_preflight_returns_fresh_response_with_status_200",
+    "test_preflight_request_method_value_is_irrelevant"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 28,
+   "desc": "'Access-Control-Request-Method' -> 'XXAccess-Control-Request-MethodXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_preflight_does_not_call_handler",
+    "test_preflight_returns_fresh_response_with_status_200",
+    "test_preflight_request_method_value_is_irrelevant"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "COI",
+   "line": 29,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_allowed_post_calls_handler",
+    "test_handler_status_preserved_for_allowed_origin",
+    "test_options_without_request_method_calls_handler",
+    "test_preflight_does_not_call_handler",
+    "test_preflight_returns_fresh_response_with_status_200",
+    "test_preflight_request_method_value_is_irrelevant",
+    "test_handler_exception_propagates",
+    "test_non_async_handler_raises_type_error"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 34,
+   "desc": "'Access-Control-Allow-Origin' -> 'XXAccess-Control-Allow-OriginXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_allowed_post_sets_allow_origin",
+    "test_one_of_several_allowed_origins",
+    "test_other_methods_are_not_treated_as_options[0]",
+    "test_other_methods_are_not_treated_as_options[1]",
+    "test_other_methods_are_not_treated_as_options[2]",
+    "test_other_methods_are_not_treated_as_options[3]",
+    "test_options_without_request_method_sets_all_headers",
+    "test_preflight_sets_cors_headers",
+    "test_allowed_and_disallowed_requests_with_same_middleware"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "COI",
+   "line": 35,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_allowed_post_sets_expose_headers",
+    "test_empty_expose_headers_not_set",
+    "test_options_without_request_method_sets_all_headers",
+    "test_preflight_sets_cors_headers",
+    "test_preflight_without_expose_headers",
+    "test_non_string_expose_headers_raise"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 36,
+   "desc": "'Access-Control-Expose-Headers' -> 'XXAccess-Control-Expose-HeadersXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_allowed_post_sets_expose_headers",
+    "test_options_without_request_method_sets_all_headers",
+    "test_preflight_sets_cors_headers"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 36,
+   "desc": "', ' -> 'XX, XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_allowed_post_sets_expose_headers"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "COI",
+   "line": 37,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_allowed_post_has_no_allow_headers_or_methods",
+    "test_other_methods_are_not_treated_as_options[0]",
+    "test_other_methods_are_not_treated_as_options[1]",
+    "test_other_methods_are_not_treated_as_options[2]",
+    "test_other_methods_are_not_treated_as_options[3]",
+    "test_options_without_request_method_sets_all_headers",
+    "test_preflight_sets_cors_headers",
+    "test_preflight_with_empty_allow_headers",
+    "test_preflight_request_method_value_is_irrelevant",
+    "test_allowed_methods_do_not_depend_on_request",
+    "test_single_allow_header",
+    "test_middleware_reusable_across_requests",
+    "test_non_string_allow_headers_raise_on_options"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 38,
+   "desc": "'Access-Control-Allow-Headers' -> 'XXAccess-Control-Allow-HeadersXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_options_without_request_method_sets_all_headers",
+    "test_preflight_sets_cors_headers",
+    "test_preflight_with_empty_allow_headers",
+    "test_single_allow_header",
+    "test_middleware_reusable_across_requests"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 38,
+   "desc": "', ' -> 'XX, XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_options_without_request_method_sets_all_headers",
+    "test_preflight_sets_cors_headers",
+    "test_middleware_reusable_across_requests"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 39,
+   "desc": "'Access-Control-Allow-Methods' -> 'XXAccess-Control-Allow-MethodsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_options_without_request_method_sets_all_headers",
+    "test_preflight_sets_cors_headers",
+    "test_preflight_request_method_value_is_irrelevant",
+    "test_allowed_methods_do_not_depend_on_request"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 39,
+   "desc": "', ' -> 'XX, XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_options_without_request_method_sets_all_headers",
+    "test_preflight_sets_cors_headers",
+    "test_preflight_request_method_value_is_irrelevant",
+    "test_allowed_methods_do_not_depend_on_request"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 40,
+   "desc": "'OPTIONS' -> 'XXOPTIONSXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_options_without_request_method_sets_all_headers",
+    "test_preflight_sets_cors_headers",
+    "test_preflight_request_method_value_is_irrelevant",
+    "test_allowed_methods_do_not_depend_on_request"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "CRP",
+   "line": 40,
+   "desc": "'POST' -> 'XXPOSTXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_options_without_request_method_sets_all_headers",
+    "test_preflight_sets_cors_headers",
+    "test_preflight_request_method_value_is_irrelevant",
+    "test_allowed_methods_do_not_depend_on_request"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "RVR",
+   "line": 43,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_allowed_post_sets_allow_origin",
+    "test_allowed_post_sets_expose_headers",
+    "test_allowed_post_has_no_allow_headers_or_methods",
+    "test_empty_expose_headers_not_set",
+    "test_handler_status_preserved_for_allowed_origin",
+    "test_one_of_several_allowed_origins",
+    "test_other_methods_are_not_treated_as_options[0]",
+    "test_other_methods_are_not_treated_as_options[1]",
+    "test_other_methods_are_not_treated_as_options[2]",
+    "test_other_methods_are_not_treated_as_options[3]",
+    "test_options_without_request_method_sets_all_headers",
+    "test_preflight_returns_fresh_response_with_status_200",
+    "test_preflight_sets_cors_headers",
+    "test_preflight_with_empty_allow_headers",
+    "test_preflight_without_expose_headers",
+    "test_preflight_request_method_value_is_irrelevant",
+    "test_allowed_methods_do_not_depend_on_request",
+    "test_single_allow_header",
+    "test_middleware_reusable_across_requests",
+    "test_allowed_and_disallowed_requests_with_same_middleware"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "RVR",
+   "line": 45,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_callable_middleware",
+    "test_marked_as_new_style_middleware",
+    "test_each_call_returns_new_middleware",
+    "test_request_without_origin_passes_through",
+    "test_empty_origin_passes_through",
+    "test_options_without_origin_passes_through",
+    "test_handler_response_returned_unchanged_without_origin",
+    "test_disallowed_origin_gets_403",
+    "test_disallowed_origin_does_not_call_handler",
+    "test_disallowed_origin_has_no_cors_headers",
+    "test_disallowed_preflight_gets_403",
+    "test_origin_matching_is_exact",
+    "test_empty_allow_origins_rejects_everything",
+    "test_wildcard_is_not_special",
+    "test_allowed_post_calls_handler",
+    "test_allowed_post_sets_allow_origin",
+    "test_allowed_post_sets_expose_headers",
+    "test_allowed_post_has_no_allow_headers_or_methods",
+    "test_empty_expose_headers_not_set",
+    "test_handler_status_preserved_for_allowed_origin",
+    "test_one_of_several_allowed_origins",
+    "test_other_methods_are_not_treated_as_options[0]",
+    "test_other_methods_are_not_treated_as_options[1]",
+    "test_other_methods_are_not_treated_as_options[2]",
+    "test_other_methods_are_not_treated_as_options[3]",
+    "test_options_without_request_method_calls_handler",
+    "test_options_without_request_method_sets_all_headers",
+    "test_preflight_does_not_call_handler",
+    "test_preflight_returns_fresh_response_with_status_200",
+    "test_preflight_sets_cors_headers",
+    "test_preflight_with_empty_allow_headers",
+    "test_preflight_without_expose_headers",
+    "test_preflight_request_method_value_is_irrelevant",
+    "test_allowed_methods_do_not_depend_on_request",
+    "test_single_allow_header",
+    "test_middleware_reusable_across_requests",
+    "test_allowed_and_disallowed_requests_with_same_middleware",
+    "test_handler_exception_propagates",
+    "test_handler_exception_propagates_without_origin",
+    "test_request_without_headers_attribute_raises"
+   ]
+  }
+ ],
+ "mutants_generated": 32
+}

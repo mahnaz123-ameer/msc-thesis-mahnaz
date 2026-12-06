@@ -1,0 +1,307 @@
+{
+ "key": "312cdec694d2d47dece8fdf1113dc011060d2c5f",
+ "module": "claude/requests/test_requests__requests_utils__guess_filename.py",
+ "target": "requests__requests.utils__guess_filename",
+ "target_file": "research_projects/requests/src/requests/utils.py",
+ "function": "guess_filename",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_simple_name": "passed",
+  "test_path_returns_basename": "passed",
+  "test_relative_path": "passed",
+  "test_bytes_name": "passed",
+  "test_no_name_attribute": "passed",
+  "test_none_object": "passed",
+  "test_name_none": "passed",
+  "test_empty_name": "passed",
+  "test_angle_bracket_name_rejected": "passed",
+  "test_starts_with_angle_bracket": "passed",
+  "test_ends_with_angle_bracket": "passed",
+  "test_non_string_name": "passed",
+  "test_stringio_has_no_name": "passed",
+  "test_real_file_object": "passed",
+  "test_trailing_slash_gives_empty": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 285,
+   "desc": "'name' -> 'XXnameXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_simple_name",
+    "test_path_returns_basename",
+    "test_relative_path",
+    "test_bytes_name",
+    "test_real_file_object",
+    "test_trailing_slash_gives_empty"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "COI",
+   "line": 286,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_simple_name",
+    "test_path_returns_basename",
+    "test_relative_path",
+    "test_bytes_name",
+    "test_no_name_attribute",
+    "test_none_object",
+    "test_name_none",
+    "test_empty_name",
+    "test_angle_bracket_name_rejected",
+    "test_starts_with_angle_bracket",
+    "test_ends_with_angle_bracket",
+    "test_non_string_name",
+    "test_stringio_has_no_name",
+    "test_real_file_object",
+    "test_trailing_slash_gives_empty"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "LCR",
+   "line": 286,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_no_name_attribute",
+    "test_none_object",
+    "test_name_none",
+    "test_empty_name",
+    "test_angle_bracket_name_rejected",
+    "test_starts_with_angle_bracket",
+    "test_ends_with_angle_bracket",
+    "test_non_string_name",
+    "test_stringio_has_no_name"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 286,
+   "desc": "NotEq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_simple_name",
+    "test_relative_path",
+    "test_bytes_name",
+    "test_trailing_slash_gives_empty"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 286,
+   "desc": "NotEq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_simple_name",
+    "test_relative_path",
+    "test_bytes_name",
+    "test_starts_with_angle_bracket",
+    "test_trailing_slash_gives_empty"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 286,
+   "desc": "NotEq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_path_returns_basename",
+    "test_bytes_name",
+    "test_real_file_object"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 286,
+   "desc": "NotEq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_path_returns_basename",
+    "test_bytes_name",
+    "test_starts_with_angle_bracket",
+    "test_real_file_object"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 286,
+   "desc": "NotEq -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_simple_name",
+    "test_path_returns_basename",
+    "test_relative_path",
+    "test_bytes_name",
+    "test_starts_with_angle_bracket",
+    "test_real_file_object",
+    "test_trailing_slash_gives_empty"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 286,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_starts_with_angle_bracket"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 286,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_starts_with_angle_bracket"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 286,
+   "desc": "'<' -> 'XX<XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_starts_with_angle_bracket"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 286,
+   "desc": "NotEq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_simple_name",
+    "test_path_returns_basename",
+    "test_relative_path",
+    "test_bytes_name",
+    "test_real_file_object"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 286,
+   "desc": "NotEq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_simple_name",
+    "test_path_returns_basename",
+    "test_relative_path",
+    "test_bytes_name",
+    "test_ends_with_angle_bracket",
+    "test_real_file_object"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 286,
+   "desc": "NotEq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_bytes_name",
+    "test_trailing_slash_gives_empty"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 286,
+   "desc": "NotEq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_bytes_name",
+    "test_ends_with_angle_bracket",
+    "test_trailing_slash_gives_empty"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 286,
+   "desc": "NotEq -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_simple_name",
+    "test_path_returns_basename",
+    "test_relative_path",
+    "test_bytes_name",
+    "test_ends_with_angle_bracket",
+    "test_real_file_object",
+    "test_trailing_slash_gives_empty"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "UOD",
+   "line": 286,
+   "desc": "remove USub",
+   "status": "ok",
+   "killed_by": [
+    "test_ends_with_angle_bracket"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 286,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_ends_with_angle_bracket"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 286,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_ends_with_angle_bracket"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 286,
+   "desc": "'>' -> 'XX>XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_ends_with_angle_bracket"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "RVR",
+   "line": 287,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_simple_name",
+    "test_path_returns_basename",
+    "test_relative_path",
+    "test_bytes_name",
+    "test_real_file_object",
+    "test_trailing_slash_gives_empty"
+   ]
+  }
+ ],
+ "mutants_generated": 21
+}

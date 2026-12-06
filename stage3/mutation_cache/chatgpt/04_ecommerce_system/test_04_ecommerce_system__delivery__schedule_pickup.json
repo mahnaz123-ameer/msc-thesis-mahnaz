@@ -1,0 +1,226 @@
+{
+ "key": "adc24686dbf250272e4fcc96af330df2d5e8dcb4",
+ "module": "chatgpt/04_ecommerce_system/test_04_ecommerce_system__delivery__schedule_pickup.py",
+ "target": "04_ecommerce_system__delivery__schedule_pickup",
+ "target_file": "research_projects/04_ecommerce_system/delivery.py",
+ "function": "schedule_pickup",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_schedule_pickup_01_normal_example": "passed",
+  "test_schedule_pickup_02_none_input_pickups": "passed",
+  "test_schedule_pickup_03_unmatched_key_pickups": "passed",
+  "test_schedule_pickup_04_empty_string_pickup_id": "passed",
+  "test_schedule_pickup_05_missing_value_pickup_id": "passed",
+  "test_schedule_pickup_06_none_input_pickup_id": "passed",
+  "test_schedule_pickup_07_alternate_value_pickup_id": "passed",
+  "test_schedule_pickup_08_empty_string_seller_id": "passed",
+  "test_schedule_pickup_09_missing_value_seller_id": "passed",
+  "test_schedule_pickup_10_none_input_seller_id": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 92,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 92,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 93,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 93,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 93,
+   "desc": "'Pickup ID exists' -> 'XXPickup ID existsXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 94,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 94,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 94,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 94,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 94,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 94,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 94,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 94,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "RVR",
+   "line": 95,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 95,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 95,
+   "desc": "'No items to pick up' -> 'XXNo items to pick upXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 97,
+   "desc": "'seller_id' -> 'XXseller_idXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 97,
+   "desc": "'date' -> 'XXdateXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 98,
+   "desc": "'items_count' -> 'XXitems_countXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 98,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 98,
+   "desc": "'scheduled' -> 'XXscheduledXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m021",
+   "op": "RVR",
+   "line": 100,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_schedule_pickup_01_normal_example",
+    "test_schedule_pickup_03_unmatched_key_pickups",
+    "test_schedule_pickup_04_empty_string_pickup_id",
+    "test_schedule_pickup_05_missing_value_pickup_id",
+    "test_schedule_pickup_06_none_input_pickup_id",
+    "test_schedule_pickup_07_alternate_value_pickup_id",
+    "test_schedule_pickup_08_empty_string_seller_id",
+    "test_schedule_pickup_09_missing_value_seller_id",
+    "test_schedule_pickup_10_none_input_seller_id"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 100,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 100,
+   "desc": "'Pickup scheduled' -> 'XXPickup scheduledXX'",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 24
+}

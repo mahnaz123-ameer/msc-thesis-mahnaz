@@ -1,0 +1,199 @@
+{
+ "key": "933b0cdf4890ea0e2712ba50f5b492ab0c30209b",
+ "module": "chatgpt/02_banking_system/test_02_banking_system__interest__compare_fd_plans.py",
+ "target": "02_banking_system__interest__compare_fd_plans",
+ "target_file": "research_projects/02_banking_system/interest.py",
+ "function": "compare_fd_plans",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_compare_fd_plans_01_normal_example": "passed",
+  "test_compare_fd_plans_02_zero_principal": "passed",
+  "test_compare_fd_plans_03_one_principal": "passed",
+  "test_compare_fd_plans_04_principal": "passed",
+  "test_compare_fd_plans_05_principal": "passed",
+  "test_compare_fd_plans_06_negative_principal": "passed",
+  "test_compare_fd_plans_07_lower_boundary_principal": "passed",
+  "test_compare_fd_plans_08_upper_boundary_principal": "passed",
+  "test_compare_fd_plans_09_list_of_numbers_plans": "passed",
+  "test_compare_fd_plans_10_list_of_texts_plans": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 108,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_compare_fd_plans_09_list_of_numbers_plans",
+    "test_compare_fd_plans_10_list_of_texts_plans"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 108,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "UOD",
+   "line": 108,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_compare_fd_plans_09_list_of_numbers_plans",
+    "test_compare_fd_plans_10_list_of_texts_plans"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 108,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 108,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_compare_fd_plans_09_list_of_numbers_plans",
+    "test_compare_fd_plans_10_list_of_texts_plans"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 108,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_compare_fd_plans_09_list_of_numbers_plans",
+    "test_compare_fd_plans_10_list_of_texts_plans"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 108,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 108,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_compare_fd_plans_09_list_of_numbers_plans",
+    "test_compare_fd_plans_10_list_of_texts_plans"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 108,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 108,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "COI",
+   "line": 113,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 114,
+   "desc": "'plan' -> 'XXplanXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 114,
+   "desc": "'maturity' -> 'XXmaturityXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 114,
+   "desc": "'interest' -> 'XXinterestXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m014",
+   "op": "AOR",
+   "line": 114,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 114,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 114,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m017",
+   "op": "UOD",
+   "line": 115,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m018",
+   "op": "RVR",
+   "line": 117,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 117,
+   "desc": "'maturity' -> 'XXmaturityXX'",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 20
+}

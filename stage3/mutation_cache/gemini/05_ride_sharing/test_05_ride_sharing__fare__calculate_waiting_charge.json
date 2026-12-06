@@ -1,0 +1,248 @@
+{
+ "key": "715cc456b0fda242e43afca61b186eb7e7b25282",
+ "module": "gemini/05_ride_sharing/test_05_ride_sharing__fare__calculate_waiting_charge.py",
+ "target": "05_ride_sharing__fare__calculate_waiting_charge",
+ "target_file": "research_projects/05_ride_sharing/fare.py",
+ "function": "calculate_waiting_charge",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_wait_time_less_than_free_period": "passed",
+  "test_wait_time_equal_to_free_period": "passed",
+  "test_wait_time_zero": "passed",
+  "test_normal_waiting_charge_default_params": "passed",
+  "test_custom_free_wait_mins": "passed",
+  "test_custom_rate_per_min": "passed",
+  "test_floating_point_rounding": "passed",
+  "test_negative_wait_mins": "passed",
+  "test_invalid_wait_mins_type": "passed",
+  "test_invalid_rate_type": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 104,
+   "desc": "3 -> 4",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_waiting_charge_default_params"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 104,
+   "desc": "3 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_wait_time_equal_to_free_period",
+    "test_normal_waiting_charge_default_params"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 104,
+   "desc": "5 -> 6",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_waiting_charge_default_params"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 104,
+   "desc": "5 -> 4",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_waiting_charge_default_params"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "COI",
+   "line": 106,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_wait_time_less_than_free_period",
+    "test_wait_time_zero",
+    "test_normal_waiting_charge_default_params",
+    "test_custom_free_wait_mins",
+    "test_custom_rate_per_min",
+    "test_floating_point_rounding",
+    "test_negative_wait_mins",
+    "test_invalid_rate_type"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 106,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 106,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_wait_time_less_than_free_period",
+    "test_wait_time_zero",
+    "test_normal_waiting_charge_default_params",
+    "test_custom_free_wait_mins",
+    "test_custom_rate_per_min",
+    "test_floating_point_rounding",
+    "test_negative_wait_mins",
+    "test_invalid_rate_type"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 106,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_wait_time_less_than_free_period",
+    "test_wait_time_zero",
+    "test_normal_waiting_charge_default_params",
+    "test_custom_free_wait_mins",
+    "test_custom_rate_per_min",
+    "test_floating_point_rounding",
+    "test_negative_wait_mins",
+    "test_invalid_rate_type"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 106,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_wait_time_less_than_free_period",
+    "test_wait_time_zero",
+    "test_negative_wait_mins"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 106,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_waiting_charge_default_params",
+    "test_custom_free_wait_mins",
+    "test_custom_rate_per_min",
+    "test_floating_point_rounding",
+    "test_invalid_wait_mins_type",
+    "test_invalid_rate_type"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "RVR",
+   "line": 107,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_wait_time_less_than_free_period",
+    "test_wait_time_equal_to_free_period",
+    "test_wait_time_zero",
+    "test_negative_wait_mins"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 107,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_wait_time_less_than_free_period",
+    "test_wait_time_equal_to_free_period",
+    "test_wait_time_zero",
+    "test_negative_wait_mins"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 107,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_wait_time_less_than_free_period",
+    "test_wait_time_equal_to_free_period",
+    "test_wait_time_zero",
+    "test_negative_wait_mins"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "AOR",
+   "line": 108,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_waiting_charge_default_params",
+    "test_custom_free_wait_mins",
+    "test_custom_rate_per_min",
+    "test_floating_point_rounding"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "RVR",
+   "line": 109,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_waiting_charge_default_params",
+    "test_custom_free_wait_mins",
+    "test_custom_rate_per_min",
+    "test_floating_point_rounding",
+    "test_invalid_rate_type"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "AOR",
+   "line": 109,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_waiting_charge_default_params",
+    "test_custom_free_wait_mins",
+    "test_custom_rate_per_min",
+    "test_floating_point_rounding"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 109,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_floating_point_rounding"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 109,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 18
+}

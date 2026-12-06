@@ -1,0 +1,256 @@
+{
+ "key": "56b95e1c508a9724a0a0f5c5831d96576c368e05",
+ "module": "claude/04_ecommerce_system/test_04_ecommerce_system__promotions__calculate_loyalty_points.py",
+ "target": "04_ecommerce_system__promotions__calculate_loyalty_points",
+ "target_file": "research_projects/04_ecommerce_system/promotions.py",
+ "function": "calculate_loyalty_points",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_points_basic": "passed",
+  "test_points_exact_hundred": "passed",
+  "test_points_below_hundred": "passed",
+  "test_points_float_total_truncated": "passed",
+  "test_points_custom_rate": "passed",
+  "test_points_custom_rate_keyword": "passed",
+  "test_points_zero_rate": "passed",
+  "test_points_zero_total": "passed",
+  "test_points_negative_total": "passed",
+  "test_points_return_type_int": "passed",
+  "test_points_large_total": "passed",
+  "test_points_none_total_raises": "passed",
+  "test_points_string_total_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 117,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_points_basic",
+    "test_points_exact_hundred",
+    "test_points_float_total_truncated",
+    "test_points_large_total"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 117,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_points_basic",
+    "test_points_exact_hundred",
+    "test_points_float_total_truncated",
+    "test_points_large_total"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 119,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_points_basic",
+    "test_points_exact_hundred",
+    "test_points_float_total_truncated",
+    "test_points_custom_rate",
+    "test_points_custom_rate_keyword",
+    "test_points_negative_total",
+    "test_points_large_total"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 119,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 119,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_points_basic",
+    "test_points_exact_hundred",
+    "test_points_float_total_truncated",
+    "test_points_custom_rate",
+    "test_points_custom_rate_keyword",
+    "test_points_negative_total",
+    "test_points_large_total"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 119,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_points_basic",
+    "test_points_exact_hundred",
+    "test_points_float_total_truncated",
+    "test_points_custom_rate",
+    "test_points_custom_rate_keyword",
+    "test_points_negative_total",
+    "test_points_large_total"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 119,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_points_negative_total"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 119,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_points_basic",
+    "test_points_exact_hundred",
+    "test_points_float_total_truncated",
+    "test_points_custom_rate",
+    "test_points_custom_rate_keyword",
+    "test_points_large_total",
+    "test_points_none_total_raises",
+    "test_points_string_total_raises"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 119,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 119,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "RVR",
+   "line": 120,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_points_zero_total",
+    "test_points_negative_total"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 120,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_points_zero_total",
+    "test_points_negative_total"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 120,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_points_zero_total",
+    "test_points_negative_total"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "RVR",
+   "line": 121,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_points_basic",
+    "test_points_exact_hundred",
+    "test_points_below_hundred",
+    "test_points_float_total_truncated",
+    "test_points_custom_rate",
+    "test_points_custom_rate_keyword",
+    "test_points_zero_rate",
+    "test_points_return_type_int",
+    "test_points_large_total"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "AOR",
+   "line": 121,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_points_custom_rate",
+    "test_points_custom_rate_keyword",
+    "test_points_zero_rate",
+    "test_points_return_type_int"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "AOR",
+   "line": 121,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_points_basic",
+    "test_points_exact_hundred",
+    "test_points_below_hundred",
+    "test_points_float_total_truncated",
+    "test_points_custom_rate",
+    "test_points_custom_rate_keyword",
+    "test_points_large_total"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 121,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_points_exact_hundred",
+    "test_points_custom_rate",
+    "test_points_large_total"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 121,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_points_below_hundred",
+    "test_points_float_total_truncated",
+    "test_points_large_total"
+   ]
+  }
+ ],
+ "mutants_generated": 18
+}

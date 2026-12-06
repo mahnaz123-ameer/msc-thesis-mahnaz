@@ -1,0 +1,760 @@
+{
+ "key": "16c67ffe06834db8b9bbd3df5770559e06aee504",
+ "module": "gemini/02_banking_system/test_02_banking_system__account__create_account.py",
+ "target": "02_banking_system__account__create_account",
+ "target_file": "research_projects/02_banking_system/account.py",
+ "function": "create_account",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_create_account_success_default_type": "passed",
+  "test_create_account_success_various_types[0]": "passed",
+  "test_create_account_success_various_types[1]": "passed",
+  "test_create_account_success_various_types[2]": "passed",
+  "test_create_account_success_various_types[3]": "passed",
+  "test_create_account_success_various_types[4]": "passed",
+  "test_create_account_already_exists": "passed",
+  "test_create_account_negative_deposit": "passed",
+  "test_create_account_invalid_account_type": "passed",
+  "test_create_account_below_minimum_deposit[0]": "passed",
+  "test_create_account_below_minimum_deposit[1]": "passed",
+  "test_create_account_below_minimum_deposit[2]": "passed",
+  "test_create_account_below_minimum_deposit[3]": "failed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 7,
+   "desc": "'savings' -> 'XXsavingsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_create_account_success_default_type"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 7,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 7,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m003",
+   "op": "COI",
+   "line": 9,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_create_account_success_default_type",
+    "test_create_account_success_various_types[0]",
+    "test_create_account_success_various_types[1]",
+    "test_create_account_success_various_types[2]",
+    "test_create_account_success_various_types[3]",
+    "test_create_account_success_various_types[4]",
+    "test_create_account_already_exists",
+    "test_create_account_negative_deposit",
+    "test_create_account_invalid_account_type",
+    "test_create_account_below_minimum_deposit[0]",
+    "test_create_account_below_minimum_deposit[1]",
+    "test_create_account_below_minimum_deposit[2]"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 9,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_create_account_success_default_type",
+    "test_create_account_success_various_types[0]",
+    "test_create_account_success_various_types[1]",
+    "test_create_account_success_various_types[2]",
+    "test_create_account_success_various_types[3]",
+    "test_create_account_success_various_types[4]",
+    "test_create_account_already_exists",
+    "test_create_account_negative_deposit",
+    "test_create_account_invalid_account_type",
+    "test_create_account_below_minimum_deposit[0]",
+    "test_create_account_below_minimum_deposit[1]",
+    "test_create_account_below_minimum_deposit[2]"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "RVR",
+   "line": 10,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_create_account_already_exists"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 10,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_create_account_already_exists"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 10,
+   "desc": "'Account already exists' -> 'XXAccount already existsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_create_account_already_exists"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "COI",
+   "line": 11,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_create_account_success_default_type",
+    "test_create_account_success_various_types[0]",
+    "test_create_account_success_various_types[1]",
+    "test_create_account_success_various_types[2]",
+    "test_create_account_success_various_types[3]",
+    "test_create_account_success_various_types[4]",
+    "test_create_account_negative_deposit",
+    "test_create_account_invalid_account_type",
+    "test_create_account_below_minimum_deposit[0]",
+    "test_create_account_below_minimum_deposit[1]",
+    "test_create_account_below_minimum_deposit[2]"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 11,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_create_account_success_various_types[3]"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 11,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_create_account_success_default_type",
+    "test_create_account_success_various_types[0]",
+    "test_create_account_success_various_types[1]",
+    "test_create_account_success_various_types[2]",
+    "test_create_account_success_various_types[4]",
+    "test_create_account_negative_deposit",
+    "test_create_account_invalid_account_type",
+    "test_create_account_below_minimum_deposit[0]",
+    "test_create_account_below_minimum_deposit[1]",
+    "test_create_account_below_minimum_deposit[2]"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 11,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_create_account_success_default_type",
+    "test_create_account_success_various_types[0]",
+    "test_create_account_success_various_types[1]",
+    "test_create_account_success_various_types[2]",
+    "test_create_account_success_various_types[3]",
+    "test_create_account_success_various_types[4]",
+    "test_create_account_negative_deposit",
+    "test_create_account_invalid_account_type",
+    "test_create_account_below_minimum_deposit[0]",
+    "test_create_account_below_minimum_deposit[1]",
+    "test_create_account_below_minimum_deposit[2]"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 11,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_create_account_success_various_types[3]",
+    "test_create_account_negative_deposit"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 11,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_create_account_success_default_type",
+    "test_create_account_success_various_types[0]",
+    "test_create_account_success_various_types[1]",
+    "test_create_account_success_various_types[2]",
+    "test_create_account_success_various_types[4]",
+    "test_create_account_invalid_account_type",
+    "test_create_account_below_minimum_deposit[0]",
+    "test_create_account_below_minimum_deposit[1]",
+    "test_create_account_below_minimum_deposit[2]"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 11,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_create_account_success_various_types[3]"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 11,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "RVR",
+   "line": 12,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_create_account_negative_deposit"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 12,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_create_account_negative_deposit"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 12,
+   "desc": "'Initial deposit cannot be negative' -> 'XXInitial deposit cannot be negativeXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_create_account_negative_deposit"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 13,
+   "desc": "'savings' -> 'XXsavingsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_create_account_success_default_type",
+    "test_create_account_success_various_types[0]",
+    "test_create_account_below_minimum_deposit[0]"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 13,
+   "desc": "'current' -> 'XXcurrentXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_create_account_success_various_types[1]",
+    "test_create_account_below_minimum_deposit[1]"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 13,
+   "desc": "'fixed_deposit' -> 'XXfixed_depositXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_create_account_success_various_types[2]",
+    "test_create_account_below_minimum_deposit[2]"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 13,
+   "desc": "'student' -> 'XXstudentXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_create_account_success_various_types[3]",
+    "test_create_account_success_various_types[4]"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "COI",
+   "line": 14,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_create_account_success_default_type",
+    "test_create_account_success_various_types[0]",
+    "test_create_account_success_various_types[1]",
+    "test_create_account_success_various_types[2]",
+    "test_create_account_success_various_types[3]",
+    "test_create_account_success_various_types[4]",
+    "test_create_account_invalid_account_type",
+    "test_create_account_below_minimum_deposit[0]",
+    "test_create_account_below_minimum_deposit[1]",
+    "test_create_account_below_minimum_deposit[2]"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "ROR",
+   "line": 14,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_create_account_success_default_type",
+    "test_create_account_success_various_types[0]",
+    "test_create_account_success_various_types[1]",
+    "test_create_account_success_various_types[2]",
+    "test_create_account_success_various_types[3]",
+    "test_create_account_success_various_types[4]",
+    "test_create_account_invalid_account_type",
+    "test_create_account_below_minimum_deposit[0]",
+    "test_create_account_below_minimum_deposit[1]",
+    "test_create_account_below_minimum_deposit[2]"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "RVR",
+   "line": 15,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_create_account_invalid_account_type"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 15,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_create_account_invalid_account_type"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 15,
+   "desc": "'Invalid account type' -> 'XXInvalid account typeXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_create_account_invalid_account_type"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 16,
+   "desc": "'savings' -> 'XXsavingsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_create_account_success_default_type",
+    "test_create_account_success_various_types[0]",
+    "test_create_account_below_minimum_deposit[0]"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "CRP",
+   "line": 16,
+   "desc": "'current' -> 'XXcurrentXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_create_account_success_various_types[1]",
+    "test_create_account_below_minimum_deposit[1]"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "CRP",
+   "line": 16,
+   "desc": "'fixed_deposit' -> 'XXfixed_depositXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_create_account_success_various_types[2]",
+    "test_create_account_below_minimum_deposit[2]"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "CRP",
+   "line": 16,
+   "desc": "'student' -> 'XXstudentXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_create_account_success_various_types[3]",
+    "test_create_account_success_various_types[4]"
+   ]
+  },
+  {
+   "id": "m032",
+   "op": "CRP",
+   "line": 16,
+   "desc": "500 -> 501",
+   "status": "ok",
+   "killed_by": [
+    "test_create_account_success_default_type",
+    "test_create_account_success_various_types[0]",
+    "test_create_account_below_minimum_deposit[0]"
+   ]
+  },
+  {
+   "id": "m033",
+   "op": "CRP",
+   "line": 16,
+   "desc": "500 -> 499",
+   "status": "ok",
+   "killed_by": [
+    "test_create_account_below_minimum_deposit[0]"
+   ]
+  },
+  {
+   "id": "m034",
+   "op": "CRP",
+   "line": 16,
+   "desc": "1000 -> 1001",
+   "status": "ok",
+   "killed_by": [
+    "test_create_account_success_various_types[1]",
+    "test_create_account_below_minimum_deposit[1]"
+   ]
+  },
+  {
+   "id": "m035",
+   "op": "CRP",
+   "line": 16,
+   "desc": "1000 -> 999",
+   "status": "ok",
+   "killed_by": [
+    "test_create_account_below_minimum_deposit[1]"
+   ]
+  },
+  {
+   "id": "m036",
+   "op": "CRP",
+   "line": 16,
+   "desc": "5000 -> 5001",
+   "status": "ok",
+   "killed_by": [
+    "test_create_account_success_various_types[2]",
+    "test_create_account_below_minimum_deposit[2]"
+   ]
+  },
+  {
+   "id": "m037",
+   "op": "CRP",
+   "line": 16,
+   "desc": "5000 -> 4999",
+   "status": "ok",
+   "killed_by": [
+    "test_create_account_below_minimum_deposit[2]"
+   ]
+  },
+  {
+   "id": "m038",
+   "op": "CRP",
+   "line": 16,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_create_account_success_various_types[3]"
+   ]
+  },
+  {
+   "id": "m039",
+   "op": "CRP",
+   "line": 16,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m040",
+   "op": "COI",
+   "line": 17,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_create_account_success_default_type",
+    "test_create_account_success_various_types[0]",
+    "test_create_account_success_various_types[1]",
+    "test_create_account_success_various_types[2]",
+    "test_create_account_success_various_types[3]",
+    "test_create_account_success_various_types[4]",
+    "test_create_account_below_minimum_deposit[0]",
+    "test_create_account_below_minimum_deposit[1]",
+    "test_create_account_below_minimum_deposit[2]"
+   ]
+  },
+  {
+   "id": "m041",
+   "op": "ROR",
+   "line": 17,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_create_account_success_default_type",
+    "test_create_account_success_various_types[0]",
+    "test_create_account_success_various_types[1]",
+    "test_create_account_success_various_types[2]",
+    "test_create_account_success_various_types[3]"
+   ]
+  },
+  {
+   "id": "m042",
+   "op": "ROR",
+   "line": 17,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_create_account_success_various_types[4]",
+    "test_create_account_below_minimum_deposit[0]",
+    "test_create_account_below_minimum_deposit[1]",
+    "test_create_account_below_minimum_deposit[2]"
+   ]
+  },
+  {
+   "id": "m043",
+   "op": "ROR",
+   "line": 17,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_create_account_success_default_type",
+    "test_create_account_success_various_types[0]",
+    "test_create_account_success_various_types[1]",
+    "test_create_account_success_various_types[2]",
+    "test_create_account_success_various_types[3]",
+    "test_create_account_success_various_types[4]",
+    "test_create_account_below_minimum_deposit[0]",
+    "test_create_account_below_minimum_deposit[1]",
+    "test_create_account_below_minimum_deposit[2]"
+   ]
+  },
+  {
+   "id": "m044",
+   "op": "ROR",
+   "line": 17,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_create_account_success_default_type",
+    "test_create_account_success_various_types[0]",
+    "test_create_account_success_various_types[1]",
+    "test_create_account_success_various_types[2]",
+    "test_create_account_success_various_types[3]",
+    "test_create_account_below_minimum_deposit[0]",
+    "test_create_account_below_minimum_deposit[1]",
+    "test_create_account_below_minimum_deposit[2]"
+   ]
+  },
+  {
+   "id": "m045",
+   "op": "ROR",
+   "line": 17,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_create_account_success_various_types[4]"
+   ]
+  },
+  {
+   "id": "m046",
+   "op": "RVR",
+   "line": 18,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_create_account_below_minimum_deposit[0]",
+    "test_create_account_below_minimum_deposit[1]",
+    "test_create_account_below_minimum_deposit[2]"
+   ]
+  },
+  {
+   "id": "m047",
+   "op": "CRP",
+   "line": 18,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_create_account_below_minimum_deposit[0]",
+    "test_create_account_below_minimum_deposit[1]",
+    "test_create_account_below_minimum_deposit[2]"
+   ]
+  },
+  {
+   "id": "m048",
+   "op": "CRP",
+   "line": 20,
+   "desc": "'name' -> 'XXnameXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_create_account_success_default_type"
+   ]
+  },
+  {
+   "id": "m049",
+   "op": "CRP",
+   "line": 21,
+   "desc": "'type' -> 'XXtypeXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_create_account_success_default_type",
+    "test_create_account_success_various_types[0]",
+    "test_create_account_success_various_types[1]",
+    "test_create_account_success_various_types[2]",
+    "test_create_account_success_various_types[3]",
+    "test_create_account_success_various_types[4]"
+   ]
+  },
+  {
+   "id": "m050",
+   "op": "CRP",
+   "line": 22,
+   "desc": "'balance' -> 'XXbalanceXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_create_account_success_default_type",
+    "test_create_account_success_various_types[0]",
+    "test_create_account_success_various_types[1]",
+    "test_create_account_success_various_types[2]",
+    "test_create_account_success_various_types[3]",
+    "test_create_account_success_various_types[4]"
+   ]
+  },
+  {
+   "id": "m051",
+   "op": "CRP",
+   "line": 23,
+   "desc": "'active' -> 'XXactiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_create_account_success_default_type"
+   ]
+  },
+  {
+   "id": "m052",
+   "op": "CRP",
+   "line": 24,
+   "desc": "'frozen' -> 'XXfrozenXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_create_account_success_default_type"
+   ]
+  },
+  {
+   "id": "m053",
+   "op": "CRP",
+   "line": 25,
+   "desc": "'transactions' -> 'XXtransactionsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_create_account_success_default_type"
+   ]
+  },
+  {
+   "id": "m054",
+   "op": "CRP",
+   "line": 23,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_create_account_success_default_type"
+   ]
+  },
+  {
+   "id": "m055",
+   "op": "CRP",
+   "line": 24,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_create_account_success_default_type"
+   ]
+  },
+  {
+   "id": "m056",
+   "op": "RVR",
+   "line": 27,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_create_account_success_default_type",
+    "test_create_account_success_various_types[0]",
+    "test_create_account_success_various_types[1]",
+    "test_create_account_success_various_types[2]",
+    "test_create_account_success_various_types[3]",
+    "test_create_account_success_various_types[4]"
+   ]
+  },
+  {
+   "id": "m057",
+   "op": "CRP",
+   "line": 27,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_create_account_success_default_type",
+    "test_create_account_success_various_types[0]",
+    "test_create_account_success_various_types[1]",
+    "test_create_account_success_various_types[2]",
+    "test_create_account_success_various_types[3]",
+    "test_create_account_success_various_types[4]"
+   ]
+  },
+  {
+   "id": "m058",
+   "op": "CRP",
+   "line": 27,
+   "desc": "'Account created' -> 'XXAccount createdXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_create_account_success_default_type",
+    "test_create_account_success_various_types[0]",
+    "test_create_account_success_various_types[1]",
+    "test_create_account_success_various_types[2]",
+    "test_create_account_success_various_types[3]",
+    "test_create_account_success_various_types[4]"
+   ]
+  }
+ ],
+ "mutants_generated": 59
+}

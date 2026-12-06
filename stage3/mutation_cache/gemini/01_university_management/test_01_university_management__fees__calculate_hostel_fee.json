@@ -1,0 +1,282 @@
+{
+ "key": "faa27dabfe83f57afcf8917b12073e0c185b6f7c",
+ "module": "gemini/01_university_management/test_01_university_management__fees__calculate_hostel_fee.py",
+ "target": "01_university_management__fees__calculate_hostel_fee",
+ "target_file": "research_projects/01_university_management/fees.py",
+ "function": "calculate_hostel_fee",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_calculate_hostel_fee_single_room_normal": "passed",
+  "test_calculate_hostel_fee_double_room_normal": "passed",
+  "test_calculate_hostel_fee_dormitory_normal": "passed",
+  "test_calculate_hostel_fee_default_room_type": "passed",
+  "test_calculate_hostel_fee_zero_months": "passed",
+  "test_calculate_hostel_fee_negative_months": "passed",
+  "test_calculate_hostel_fee_invalid_room_type": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 79,
+   "desc": "'single' -> 'XXsingleXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_hostel_fee_default_room_type"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 81,
+   "desc": "'single' -> 'XXsingleXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_hostel_fee_single_room_normal",
+    "test_calculate_hostel_fee_default_room_type",
+    "test_calculate_hostel_fee_zero_months"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 81,
+   "desc": "'double' -> 'XXdoubleXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_hostel_fee_double_room_normal",
+    "test_calculate_hostel_fee_zero_months"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 81,
+   "desc": "'dormitory' -> 'XXdormitoryXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_hostel_fee_dormitory_normal",
+    "test_calculate_hostel_fee_zero_months"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 81,
+   "desc": "8000 -> 8001",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_hostel_fee_single_room_normal",
+    "test_calculate_hostel_fee_default_room_type"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 81,
+   "desc": "8000 -> 7999",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_hostel_fee_single_room_normal",
+    "test_calculate_hostel_fee_default_room_type"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 81,
+   "desc": "5000 -> 5001",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_hostel_fee_double_room_normal"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 81,
+   "desc": "5000 -> 4999",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_hostel_fee_double_room_normal"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 81,
+   "desc": "3000 -> 3001",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_hostel_fee_dormitory_normal"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 81,
+   "desc": "3000 -> 2999",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_hostel_fee_dormitory_normal"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "COI",
+   "line": 82,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_hostel_fee_single_room_normal",
+    "test_calculate_hostel_fee_double_room_normal",
+    "test_calculate_hostel_fee_dormitory_normal",
+    "test_calculate_hostel_fee_default_room_type",
+    "test_calculate_hostel_fee_zero_months",
+    "test_calculate_hostel_fee_negative_months"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 82,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_hostel_fee_zero_months"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 82,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_hostel_fee_single_room_normal",
+    "test_calculate_hostel_fee_double_room_normal",
+    "test_calculate_hostel_fee_dormitory_normal",
+    "test_calculate_hostel_fee_default_room_type",
+    "test_calculate_hostel_fee_negative_months"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 82,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_hostel_fee_single_room_normal",
+    "test_calculate_hostel_fee_double_room_normal",
+    "test_calculate_hostel_fee_dormitory_normal",
+    "test_calculate_hostel_fee_default_room_type",
+    "test_calculate_hostel_fee_zero_months",
+    "test_calculate_hostel_fee_negative_months"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 82,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_hostel_fee_zero_months",
+    "test_calculate_hostel_fee_negative_months"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 82,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_hostel_fee_single_room_normal",
+    "test_calculate_hostel_fee_double_room_normal",
+    "test_calculate_hostel_fee_dormitory_normal",
+    "test_calculate_hostel_fee_default_room_type"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 82,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_hostel_fee_zero_months"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 82,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_hostel_fee_negative_months"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "COI",
+   "line": 84,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_hostel_fee_single_room_normal",
+    "test_calculate_hostel_fee_double_room_normal",
+    "test_calculate_hostel_fee_dormitory_normal",
+    "test_calculate_hostel_fee_default_room_type",
+    "test_calculate_hostel_fee_zero_months",
+    "test_calculate_hostel_fee_invalid_room_type"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 84,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_hostel_fee_single_room_normal",
+    "test_calculate_hostel_fee_double_room_normal",
+    "test_calculate_hostel_fee_dormitory_normal",
+    "test_calculate_hostel_fee_default_room_type",
+    "test_calculate_hostel_fee_zero_months",
+    "test_calculate_hostel_fee_invalid_room_type"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "RVR",
+   "line": 86,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_hostel_fee_single_room_normal",
+    "test_calculate_hostel_fee_double_room_normal",
+    "test_calculate_hostel_fee_dormitory_normal",
+    "test_calculate_hostel_fee_default_room_type",
+    "test_calculate_hostel_fee_zero_months"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "AOR",
+   "line": 86,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_hostel_fee_single_room_normal",
+    "test_calculate_hostel_fee_double_room_normal",
+    "test_calculate_hostel_fee_dormitory_normal",
+    "test_calculate_hostel_fee_default_room_type"
+   ]
+  }
+ ],
+ "mutants_generated": 22
+}

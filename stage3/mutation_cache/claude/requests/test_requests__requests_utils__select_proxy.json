@@ -1,0 +1,261 @@
+{
+ "key": "d4c08e0e7611b8727044231e43587f3faaf67f61",
+ "module": "claude/requests/test_requests__requests_utils__select_proxy.py",
+ "target": "requests__requests.utils__select_proxy",
+ "target_file": "research_projects/requests/src/requests/utils.py",
+ "function": "select_proxy",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_none_proxies": "passed",
+  "test_empty_proxies": "passed",
+  "test_scheme_match": "passed",
+  "test_scheme_mismatch": "passed",
+  "test_scheme_and_host_takes_priority": "passed",
+  "test_scheme_before_all_host": "passed",
+  "test_all_host": "passed",
+  "test_all_fallback": "passed",
+  "test_other_host_not_matched": "passed",
+  "test_hostname_is_lowercased": "passed",
+  "test_port_ignored_in_key": "passed",
+  "test_no_hostname_uses_scheme": "passed",
+  "test_no_hostname_falls_back_to_all": "passed",
+  "test_no_hostname_no_match": "passed",
+  "test_invalid_url_type": "failed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "LCR",
+   "line": 891,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_none_proxies",
+    "test_scheme_match",
+    "test_scheme_and_host_takes_priority",
+    "test_scheme_before_all_host",
+    "test_all_host",
+    "test_all_fallback",
+    "test_hostname_is_lowercased",
+    "test_port_ignored_in_key",
+    "test_no_hostname_uses_scheme",
+    "test_no_hostname_falls_back_to_all"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "COI",
+   "line": 893,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_scheme_and_host_takes_priority",
+    "test_all_host",
+    "test_hostname_is_lowercased",
+    "test_port_ignored_in_key",
+    "test_no_hostname_uses_scheme",
+    "test_no_hostname_falls_back_to_all",
+    "test_no_hostname_no_match"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 893,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": [
+    "test_scheme_and_host_takes_priority",
+    "test_all_host",
+    "test_hostname_is_lowercased",
+    "test_port_ignored_in_key",
+    "test_no_hostname_uses_scheme",
+    "test_no_hostname_falls_back_to_all",
+    "test_no_hostname_no_match"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "RVR",
+   "line": 894,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_no_hostname_uses_scheme",
+    "test_no_hostname_falls_back_to_all"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 894,
+   "desc": "'all' -> 'XXallXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_no_hostname_falls_back_to_all"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "AOR",
+   "line": 897,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_none_proxies",
+    "test_empty_proxies",
+    "test_scheme_match",
+    "test_scheme_mismatch",
+    "test_scheme_and_host_takes_priority",
+    "test_scheme_before_all_host",
+    "test_all_host",
+    "test_all_fallback",
+    "test_other_host_not_matched",
+    "test_hostname_is_lowercased",
+    "test_port_ignored_in_key"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "AOR",
+   "line": 897,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_none_proxies",
+    "test_empty_proxies",
+    "test_scheme_match",
+    "test_scheme_mismatch",
+    "test_scheme_and_host_takes_priority",
+    "test_scheme_before_all_host",
+    "test_all_host",
+    "test_all_fallback",
+    "test_other_host_not_matched",
+    "test_hostname_is_lowercased",
+    "test_port_ignored_in_key"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 897,
+   "desc": "'://' -> 'XX://XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_scheme_and_host_takes_priority",
+    "test_hostname_is_lowercased",
+    "test_port_ignored_in_key"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "AOR",
+   "line": 899,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_none_proxies",
+    "test_empty_proxies",
+    "test_scheme_match",
+    "test_scheme_mismatch",
+    "test_scheme_and_host_takes_priority",
+    "test_scheme_before_all_host",
+    "test_all_host",
+    "test_all_fallback",
+    "test_other_host_not_matched",
+    "test_hostname_is_lowercased",
+    "test_port_ignored_in_key"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 899,
+   "desc": "'all://' -> 'XXall://XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_all_host"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 900,
+   "desc": "'all' -> 'XXallXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_all_fallback"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "COI",
+   "line": 904,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_none_proxies",
+    "test_empty_proxies",
+    "test_scheme_match",
+    "test_scheme_mismatch",
+    "test_scheme_and_host_takes_priority",
+    "test_scheme_before_all_host",
+    "test_all_host",
+    "test_all_fallback",
+    "test_other_host_not_matched",
+    "test_hostname_is_lowercased",
+    "test_port_ignored_in_key"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 904,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_none_proxies",
+    "test_empty_proxies",
+    "test_scheme_match",
+    "test_scheme_mismatch",
+    "test_scheme_and_host_takes_priority",
+    "test_scheme_before_all_host",
+    "test_all_host",
+    "test_all_fallback",
+    "test_other_host_not_matched",
+    "test_hostname_is_lowercased",
+    "test_port_ignored_in_key"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "BCR",
+   "line": 906,
+   "desc": "Break -> Continue",
+   "status": "ok",
+   "killed_by": [
+    "test_scheme_and_host_takes_priority",
+    "test_scheme_before_all_host",
+    "test_all_host"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "RVR",
+   "line": 908,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_scheme_match",
+    "test_scheme_and_host_takes_priority",
+    "test_scheme_before_all_host",
+    "test_all_host",
+    "test_all_fallback",
+    "test_hostname_is_lowercased",
+    "test_port_ignored_in_key"
+   ]
+  }
+ ],
+ "mutants_generated": 15
+}

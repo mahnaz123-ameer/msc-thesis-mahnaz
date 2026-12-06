@@ -1,0 +1,196 @@
+{
+ "key": "918b556678613fe7356958b001d2c6eb37d58178",
+ "module": "chatgpt/01_university_management/test_01_university_management__grades__calculate_weighted_average.py",
+ "target": "01_university_management__grades__calculate_weighted_average",
+ "target_file": "research_projects/01_university_management/grades.py",
+ "function": "calculate_weighted_average",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_calculate_weighted_average_01_normal_example": "passed",
+  "test_calculate_weighted_average_02_list_of_numbers_assessments": "passed",
+  "test_calculate_weighted_average_03_list_of_texts_assessments": "passed",
+  "test_calculate_weighted_average_04_none_input_assessments": "passed",
+  "test_calculate_weighted_average_05_single_element_assessments": "passed",
+  "test_calculate_weighted_average_06_duplicate_elements_assessments": "passed",
+  "test_calculate_weighted_average_additional_07_edge_collection_assessments": "passed",
+  "test_calculate_weighted_average_additional_08_edge_collection_assessments": "passed",
+  "test_calculate_weighted_average_additional_09_edge_collection_assessments": "passed",
+  "test_calculate_weighted_average_additional_10_edge_collection_assessments": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "UOD",
+   "line": 184,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_weighted_average_01_normal_example",
+    "test_calculate_weighted_average_02_list_of_numbers_assessments",
+    "test_calculate_weighted_average_03_list_of_texts_assessments",
+    "test_calculate_weighted_average_04_none_input_assessments",
+    "test_calculate_weighted_average_05_single_element_assessments",
+    "test_calculate_weighted_average_06_duplicate_elements_assessments",
+    "test_calculate_weighted_average_additional_07_edge_collection_assessments",
+    "test_calculate_weighted_average_additional_08_edge_collection_assessments",
+    "test_calculate_weighted_average_additional_09_edge_collection_assessments",
+    "test_calculate_weighted_average_additional_10_edge_collection_assessments"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "RVR",
+   "line": 185,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_weighted_average_01_normal_example",
+    "test_calculate_weighted_average_04_none_input_assessments"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 185,
+   "desc": "0.0 -> 1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_weighted_average_01_normal_example",
+    "test_calculate_weighted_average_04_none_input_assessments"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 185,
+   "desc": "0.0 -> -1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_weighted_average_01_normal_example",
+    "test_calculate_weighted_average_04_none_input_assessments"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "COI",
+   "line": 187,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 187,
+   "desc": "NotEq -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 187,
+   "desc": "NotEq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 187,
+   "desc": "NotEq -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 187,
+   "desc": "NotEq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 187,
+   "desc": "NotEq -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 187,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 187,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "RVR",
+   "line": 189,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "AOR",
+   "line": 189,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m014",
+   "op": "AOR",
+   "line": 189,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 189,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 189,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 189,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 189,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 19
+}

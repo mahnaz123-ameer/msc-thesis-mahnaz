@@ -1,0 +1,571 @@
+{
+ "key": "dda67119c5461c3f657f66406b69c72a0c6bf34f",
+ "module": "chatgpt/black/test_black__black_output__color_diff.py",
+ "target": "black__black.output__color_diff",
+ "target_file": "research_projects/black/src/black/output.py",
+ "function": "color_diff",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_returns_original_contents_when_color_is_disabled": "passed",
+  "test_colors_file_headers_bold_when_color_is_enabled": "passed",
+  "test_colors_hunk_headers_cyan_when_color_is_enabled": "passed",
+  "test_colors_added_lines_green_when_color_is_enabled": "passed",
+  "test_colors_removed_lines_red_when_color_is_enabled": "passed",
+  "test_does_not_color_context_lines": "passed",
+  "test_colors_mixed_diff_lines_correctly": "passed",
+  "test_header_prefixes_take_precedence_over_added_and_removed_lines": "passed",
+  "test_hunk_prefix_takes_precedence_over_other_prefixes": "passed",
+  "test_empty_string_remains_empty_when_color_is_enabled": "passed",
+  "test_empty_string_remains_empty_when_color_is_disabled": "passed",
+  "test_preserves_blank_lines": "passed",
+  "test_preserves_trailing_newline": "passed",
+  "test_preserves_multiple_trailing_newlines": "passed",
+  "test_only_colors_lines_starting_with_diff_prefixes": "passed",
+  "test_colors_lines_with_only_prefix_character": "passed",
+  "test_preserves_unicode_diff_content": "passed",
+  "test_does_not_mutate_input_string": "passed",
+  "test_colors_each_line_according_to_its_prefix[0]": "passed",
+  "test_colors_each_line_according_to_its_prefix[1]": "passed",
+  "test_colors_each_line_according_to_its_prefix[2]": "passed",
+  "test_colors_each_line_according_to_its_prefix[3]": "passed",
+  "test_colors_each_line_according_to_its_prefix[4]": "passed",
+  "test_colors_each_line_according_to_its_prefix[5]": "passed",
+  "test_colors_each_line_according_to_its_prefix[6]": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "UOD",
+   "line": 99,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_original_contents_when_color_is_disabled",
+    "test_colors_file_headers_bold_when_color_is_enabled",
+    "test_colors_hunk_headers_cyan_when_color_is_enabled",
+    "test_colors_added_lines_green_when_color_is_enabled",
+    "test_colors_removed_lines_red_when_color_is_enabled",
+    "test_colors_mixed_diff_lines_correctly",
+    "test_header_prefixes_take_precedence_over_added_and_removed_lines",
+    "test_hunk_prefix_takes_precedence_over_other_prefixes",
+    "test_preserves_blank_lines",
+    "test_preserves_trailing_newline",
+    "test_preserves_multiple_trailing_newlines",
+    "test_colors_lines_with_only_prefix_character",
+    "test_preserves_unicode_diff_content",
+    "test_colors_each_line_according_to_its_prefix[0]",
+    "test_colors_each_line_according_to_its_prefix[1]",
+    "test_colors_each_line_according_to_its_prefix[2]",
+    "test_colors_each_line_according_to_its_prefix[3]",
+    "test_colors_each_line_according_to_its_prefix[4]"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "RVR",
+   "line": 100,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_original_contents_when_color_is_disabled",
+    "test_empty_string_remains_empty_when_color_is_disabled"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 101,
+   "desc": "'\\n' -> 'XX\\nXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_colors_file_headers_bold_when_color_is_enabled",
+    "test_colors_mixed_diff_lines_correctly",
+    "test_header_prefixes_take_precedence_over_added_and_removed_lines",
+    "test_preserves_blank_lines",
+    "test_preserves_trailing_newline",
+    "test_preserves_multiple_trailing_newlines",
+    "test_colors_lines_with_only_prefix_character",
+    "test_preserves_unicode_diff_content"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "COI",
+   "line": 103,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_colors_file_headers_bold_when_color_is_enabled",
+    "test_colors_hunk_headers_cyan_when_color_is_enabled",
+    "test_colors_added_lines_green_when_color_is_enabled",
+    "test_colors_removed_lines_red_when_color_is_enabled",
+    "test_does_not_color_context_lines",
+    "test_colors_mixed_diff_lines_correctly",
+    "test_header_prefixes_take_precedence_over_added_and_removed_lines",
+    "test_hunk_prefix_takes_precedence_over_other_prefixes",
+    "test_empty_string_remains_empty_when_color_is_enabled",
+    "test_preserves_blank_lines",
+    "test_preserves_trailing_newline",
+    "test_preserves_multiple_trailing_newlines",
+    "test_only_colors_lines_starting_with_diff_prefixes",
+    "test_colors_lines_with_only_prefix_character",
+    "test_preserves_unicode_diff_content",
+    "test_colors_each_line_according_to_its_prefix[0]",
+    "test_colors_each_line_according_to_its_prefix[1]",
+    "test_colors_each_line_according_to_its_prefix[2]",
+    "test_colors_each_line_according_to_its_prefix[3]",
+    "test_colors_each_line_according_to_its_prefix[4]",
+    "test_colors_each_line_according_to_its_prefix[5]",
+    "test_colors_each_line_according_to_its_prefix[6]"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "LCR",
+   "line": 103,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_colors_file_headers_bold_when_color_is_enabled",
+    "test_colors_mixed_diff_lines_correctly",
+    "test_header_prefixes_take_precedence_over_added_and_removed_lines",
+    "test_colors_each_line_according_to_its_prefix[0]",
+    "test_colors_each_line_according_to_its_prefix[1]"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 103,
+   "desc": "'+++' -> 'XX+++XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_colors_file_headers_bold_when_color_is_enabled",
+    "test_colors_mixed_diff_lines_correctly",
+    "test_header_prefixes_take_precedence_over_added_and_removed_lines",
+    "test_colors_each_line_according_to_its_prefix[0]"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 103,
+   "desc": "'---' -> 'XX---XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_colors_file_headers_bold_when_color_is_enabled",
+    "test_colors_mixed_diff_lines_correctly",
+    "test_header_prefixes_take_precedence_over_added_and_removed_lines",
+    "test_colors_each_line_according_to_its_prefix[1]"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "AOR",
+   "line": 104,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_colors_file_headers_bold_when_color_is_enabled",
+    "test_colors_mixed_diff_lines_correctly",
+    "test_header_prefixes_take_precedence_over_added_and_removed_lines",
+    "test_colors_each_line_according_to_its_prefix[0]",
+    "test_colors_each_line_according_to_its_prefix[1]"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "AOR",
+   "line": 104,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_colors_file_headers_bold_when_color_is_enabled",
+    "test_colors_mixed_diff_lines_correctly",
+    "test_header_prefixes_take_precedence_over_added_and_removed_lines",
+    "test_colors_each_line_according_to_its_prefix[0]",
+    "test_colors_each_line_according_to_its_prefix[1]"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 104,
+   "desc": "'\\x1b[1m' -> 'XX\\x1b[1mXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_colors_file_headers_bold_when_color_is_enabled",
+    "test_colors_mixed_diff_lines_correctly",
+    "test_header_prefixes_take_precedence_over_added_and_removed_lines",
+    "test_colors_each_line_according_to_its_prefix[0]",
+    "test_colors_each_line_according_to_its_prefix[1]"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 104,
+   "desc": "'\\x1b[0m' -> 'XX\\x1b[0mXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_colors_file_headers_bold_when_color_is_enabled",
+    "test_colors_mixed_diff_lines_correctly",
+    "test_header_prefixes_take_precedence_over_added_and_removed_lines",
+    "test_colors_each_line_according_to_its_prefix[0]",
+    "test_colors_each_line_according_to_its_prefix[1]"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "COI",
+   "line": 105,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_colors_hunk_headers_cyan_when_color_is_enabled",
+    "test_colors_added_lines_green_when_color_is_enabled",
+    "test_colors_removed_lines_red_when_color_is_enabled",
+    "test_does_not_color_context_lines",
+    "test_colors_mixed_diff_lines_correctly",
+    "test_hunk_prefix_takes_precedence_over_other_prefixes",
+    "test_empty_string_remains_empty_when_color_is_enabled",
+    "test_preserves_blank_lines",
+    "test_preserves_trailing_newline",
+    "test_preserves_multiple_trailing_newlines",
+    "test_only_colors_lines_starting_with_diff_prefixes",
+    "test_colors_lines_with_only_prefix_character",
+    "test_preserves_unicode_diff_content",
+    "test_colors_each_line_according_to_its_prefix[2]",
+    "test_colors_each_line_according_to_its_prefix[3]",
+    "test_colors_each_line_according_to_its_prefix[4]",
+    "test_colors_each_line_according_to_its_prefix[5]",
+    "test_colors_each_line_according_to_its_prefix[6]"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 105,
+   "desc": "'@@' -> 'XX@@XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_colors_hunk_headers_cyan_when_color_is_enabled",
+    "test_colors_mixed_diff_lines_correctly",
+    "test_hunk_prefix_takes_precedence_over_other_prefixes",
+    "test_colors_each_line_according_to_its_prefix[2]"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "AOR",
+   "line": 106,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_colors_hunk_headers_cyan_when_color_is_enabled",
+    "test_colors_mixed_diff_lines_correctly",
+    "test_hunk_prefix_takes_precedence_over_other_prefixes",
+    "test_colors_each_line_according_to_its_prefix[2]"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "AOR",
+   "line": 106,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_colors_hunk_headers_cyan_when_color_is_enabled",
+    "test_colors_mixed_diff_lines_correctly",
+    "test_hunk_prefix_takes_precedence_over_other_prefixes",
+    "test_colors_each_line_according_to_its_prefix[2]"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 106,
+   "desc": "'\\x1b[36m' -> 'XX\\x1b[36mXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_colors_hunk_headers_cyan_when_color_is_enabled",
+    "test_colors_mixed_diff_lines_correctly",
+    "test_hunk_prefix_takes_precedence_over_other_prefixes",
+    "test_colors_each_line_according_to_its_prefix[2]"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 106,
+   "desc": "'\\x1b[0m' -> 'XX\\x1b[0mXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_colors_hunk_headers_cyan_when_color_is_enabled",
+    "test_colors_mixed_diff_lines_correctly",
+    "test_hunk_prefix_takes_precedence_over_other_prefixes",
+    "test_colors_each_line_according_to_its_prefix[2]"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "COI",
+   "line": 107,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_colors_added_lines_green_when_color_is_enabled",
+    "test_colors_removed_lines_red_when_color_is_enabled",
+    "test_does_not_color_context_lines",
+    "test_colors_mixed_diff_lines_correctly",
+    "test_empty_string_remains_empty_when_color_is_enabled",
+    "test_preserves_blank_lines",
+    "test_preserves_trailing_newline",
+    "test_preserves_multiple_trailing_newlines",
+    "test_only_colors_lines_starting_with_diff_prefixes",
+    "test_colors_lines_with_only_prefix_character",
+    "test_preserves_unicode_diff_content",
+    "test_colors_each_line_according_to_its_prefix[3]",
+    "test_colors_each_line_according_to_its_prefix[4]",
+    "test_colors_each_line_according_to_its_prefix[5]",
+    "test_colors_each_line_according_to_its_prefix[6]"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 107,
+   "desc": "'+' -> 'XX+XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_colors_added_lines_green_when_color_is_enabled",
+    "test_colors_mixed_diff_lines_correctly",
+    "test_preserves_blank_lines",
+    "test_preserves_trailing_newline",
+    "test_preserves_multiple_trailing_newlines",
+    "test_colors_lines_with_only_prefix_character",
+    "test_preserves_unicode_diff_content",
+    "test_colors_each_line_according_to_its_prefix[3]"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "AOR",
+   "line": 108,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_colors_added_lines_green_when_color_is_enabled",
+    "test_colors_mixed_diff_lines_correctly",
+    "test_preserves_blank_lines",
+    "test_preserves_trailing_newline",
+    "test_preserves_multiple_trailing_newlines",
+    "test_colors_lines_with_only_prefix_character",
+    "test_preserves_unicode_diff_content",
+    "test_does_not_mutate_input_string",
+    "test_colors_each_line_according_to_its_prefix[3]"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "AOR",
+   "line": 108,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_colors_added_lines_green_when_color_is_enabled",
+    "test_colors_mixed_diff_lines_correctly",
+    "test_preserves_blank_lines",
+    "test_preserves_trailing_newline",
+    "test_preserves_multiple_trailing_newlines",
+    "test_colors_lines_with_only_prefix_character",
+    "test_preserves_unicode_diff_content",
+    "test_does_not_mutate_input_string",
+    "test_colors_each_line_according_to_its_prefix[3]"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 108,
+   "desc": "'\\x1b[32m' -> 'XX\\x1b[32mXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_colors_added_lines_green_when_color_is_enabled",
+    "test_colors_mixed_diff_lines_correctly",
+    "test_preserves_blank_lines",
+    "test_preserves_trailing_newline",
+    "test_preserves_multiple_trailing_newlines",
+    "test_colors_lines_with_only_prefix_character",
+    "test_preserves_unicode_diff_content",
+    "test_colors_each_line_according_to_its_prefix[3]"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 108,
+   "desc": "'\\x1b[0m' -> 'XX\\x1b[0mXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_colors_added_lines_green_when_color_is_enabled",
+    "test_colors_mixed_diff_lines_correctly",
+    "test_preserves_blank_lines",
+    "test_preserves_trailing_newline",
+    "test_preserves_multiple_trailing_newlines",
+    "test_colors_lines_with_only_prefix_character",
+    "test_preserves_unicode_diff_content",
+    "test_colors_each_line_according_to_its_prefix[3]"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "COI",
+   "line": 109,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_colors_removed_lines_red_when_color_is_enabled",
+    "test_does_not_color_context_lines",
+    "test_colors_mixed_diff_lines_correctly",
+    "test_empty_string_remains_empty_when_color_is_enabled",
+    "test_preserves_blank_lines",
+    "test_preserves_trailing_newline",
+    "test_preserves_multiple_trailing_newlines",
+    "test_only_colors_lines_starting_with_diff_prefixes",
+    "test_colors_lines_with_only_prefix_character",
+    "test_preserves_unicode_diff_content",
+    "test_colors_each_line_according_to_its_prefix[4]",
+    "test_colors_each_line_according_to_its_prefix[5]",
+    "test_colors_each_line_according_to_its_prefix[6]"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 109,
+   "desc": "'-' -> 'XX-XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_colors_removed_lines_red_when_color_is_enabled",
+    "test_colors_mixed_diff_lines_correctly",
+    "test_preserves_blank_lines",
+    "test_colors_lines_with_only_prefix_character",
+    "test_preserves_unicode_diff_content",
+    "test_colors_each_line_according_to_its_prefix[4]"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "AOR",
+   "line": 110,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_colors_removed_lines_red_when_color_is_enabled",
+    "test_colors_mixed_diff_lines_correctly",
+    "test_preserves_blank_lines",
+    "test_colors_lines_with_only_prefix_character",
+    "test_preserves_unicode_diff_content",
+    "test_colors_each_line_according_to_its_prefix[4]"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "AOR",
+   "line": 110,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_colors_removed_lines_red_when_color_is_enabled",
+    "test_colors_mixed_diff_lines_correctly",
+    "test_preserves_blank_lines",
+    "test_colors_lines_with_only_prefix_character",
+    "test_preserves_unicode_diff_content",
+    "test_colors_each_line_according_to_its_prefix[4]"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 110,
+   "desc": "'\\x1b[31m' -> 'XX\\x1b[31mXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_colors_removed_lines_red_when_color_is_enabled",
+    "test_colors_mixed_diff_lines_correctly",
+    "test_preserves_blank_lines",
+    "test_colors_lines_with_only_prefix_character",
+    "test_preserves_unicode_diff_content",
+    "test_colors_each_line_according_to_its_prefix[4]"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 110,
+   "desc": "'\\x1b[0m' -> 'XX\\x1b[0mXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_colors_removed_lines_red_when_color_is_enabled",
+    "test_colors_mixed_diff_lines_correctly",
+    "test_preserves_blank_lines",
+    "test_colors_lines_with_only_prefix_character",
+    "test_preserves_unicode_diff_content",
+    "test_colors_each_line_according_to_its_prefix[4]"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "RVR",
+   "line": 112,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_colors_file_headers_bold_when_color_is_enabled",
+    "test_colors_hunk_headers_cyan_when_color_is_enabled",
+    "test_colors_added_lines_green_when_color_is_enabled",
+    "test_colors_removed_lines_red_when_color_is_enabled",
+    "test_does_not_color_context_lines",
+    "test_colors_mixed_diff_lines_correctly",
+    "test_header_prefixes_take_precedence_over_added_and_removed_lines",
+    "test_hunk_prefix_takes_precedence_over_other_prefixes",
+    "test_empty_string_remains_empty_when_color_is_enabled",
+    "test_preserves_blank_lines",
+    "test_preserves_trailing_newline",
+    "test_preserves_multiple_trailing_newlines",
+    "test_only_colors_lines_starting_with_diff_prefixes",
+    "test_colors_lines_with_only_prefix_character",
+    "test_preserves_unicode_diff_content",
+    "test_colors_each_line_according_to_its_prefix[0]",
+    "test_colors_each_line_according_to_its_prefix[1]",
+    "test_colors_each_line_according_to_its_prefix[2]",
+    "test_colors_each_line_according_to_its_prefix[3]",
+    "test_colors_each_line_according_to_its_prefix[4]",
+    "test_colors_each_line_according_to_its_prefix[5]",
+    "test_colors_each_line_according_to_its_prefix[6]"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "CRP",
+   "line": 112,
+   "desc": "'\\n' -> 'XX\\nXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_colors_file_headers_bold_when_color_is_enabled",
+    "test_does_not_color_context_lines",
+    "test_colors_mixed_diff_lines_correctly",
+    "test_header_prefixes_take_precedence_over_added_and_removed_lines",
+    "test_preserves_blank_lines",
+    "test_preserves_trailing_newline",
+    "test_preserves_multiple_trailing_newlines",
+    "test_only_colors_lines_starting_with_diff_prefixes",
+    "test_colors_lines_with_only_prefix_character",
+    "test_preserves_unicode_diff_content"
+   ]
+  }
+ ],
+ "mutants_generated": 31
+}

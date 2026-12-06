@@ -1,0 +1,410 @@
+{
+ "key": "5beddb28b4fa478506ee5a2ee72d73f2aaab418d",
+ "module": "gemini/02_banking_system/test_02_banking_system__interest__calculate_effective_annual_rate.py",
+ "target": "02_banking_system__interest__calculate_effective_annual_rate",
+ "target_file": "research_projects/02_banking_system/interest.py",
+ "function": "calculate_effective_annual_rate",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_normal_case_monthly": "passed",
+  "test_normal_case_annually": "passed",
+  "test_normal_case_daily": "failed",
+  "test_edge_case_small_rates": "passed",
+  "test_invalid_nominal_rate_zero": "passed",
+  "test_invalid_nominal_rate_negative": "passed",
+  "test_invalid_compounds_per_year_zero": "passed",
+  "test_invalid_compounds_per_year_negative": "passed",
+  "test_both_invalid_inputs": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 61,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_monthly",
+    "test_normal_case_annually",
+    "test_edge_case_small_rates",
+    "test_invalid_nominal_rate_zero",
+    "test_invalid_nominal_rate_negative",
+    "test_invalid_compounds_per_year_zero",
+    "test_invalid_compounds_per_year_negative",
+    "test_both_invalid_inputs"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 61,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_nominal_rate_zero",
+    "test_invalid_nominal_rate_negative",
+    "test_invalid_compounds_per_year_zero",
+    "test_invalid_compounds_per_year_negative"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 61,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_nominal_rate_zero"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 61,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_monthly",
+    "test_normal_case_annually",
+    "test_edge_case_small_rates",
+    "test_invalid_nominal_rate_zero",
+    "test_invalid_nominal_rate_negative"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 61,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_monthly",
+    "test_normal_case_annually",
+    "test_edge_case_small_rates",
+    "test_invalid_nominal_rate_negative"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 61,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_nominal_rate_negative"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 61,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_monthly",
+    "test_normal_case_annually",
+    "test_edge_case_small_rates",
+    "test_invalid_nominal_rate_zero"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 61,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_edge_case_small_rates"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 61,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_nominal_rate_zero"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 61,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_compounds_per_year_zero"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 61,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_monthly",
+    "test_normal_case_annually",
+    "test_edge_case_small_rates",
+    "test_invalid_compounds_per_year_zero",
+    "test_invalid_compounds_per_year_negative"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 61,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_monthly",
+    "test_normal_case_annually",
+    "test_edge_case_small_rates",
+    "test_invalid_compounds_per_year_negative"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 61,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_compounds_per_year_negative"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 61,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_monthly",
+    "test_normal_case_annually",
+    "test_edge_case_small_rates",
+    "test_invalid_compounds_per_year_zero"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 61,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_annually",
+    "test_edge_case_small_rates"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 61,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_compounds_per_year_zero"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "AOR",
+   "line": 63,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_monthly",
+    "test_normal_case_annually",
+    "test_edge_case_small_rates"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "AOR",
+   "line": 63,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_monthly",
+    "test_normal_case_annually",
+    "test_edge_case_small_rates"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "AOR",
+   "line": 63,
+   "desc": "Pow -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_monthly"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "AOR",
+   "line": 63,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_monthly",
+    "test_normal_case_annually",
+    "test_edge_case_small_rates"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 63,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_monthly",
+    "test_normal_case_annually",
+    "test_edge_case_small_rates"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 63,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_monthly",
+    "test_normal_case_annually",
+    "test_edge_case_small_rates"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "AOR",
+   "line": 63,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_monthly"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "AOR",
+   "line": 63,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_monthly",
+    "test_normal_case_annually",
+    "test_edge_case_small_rates"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 63,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_monthly",
+    "test_normal_case_annually",
+    "test_edge_case_small_rates"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 63,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_monthly",
+    "test_normal_case_annually",
+    "test_edge_case_small_rates"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 63,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_monthly",
+    "test_normal_case_annually",
+    "test_edge_case_small_rates"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 63,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_monthly",
+    "test_normal_case_annually",
+    "test_edge_case_small_rates"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 63,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_monthly",
+    "test_normal_case_annually",
+    "test_edge_case_small_rates"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "CRP",
+   "line": 63,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_monthly",
+    "test_normal_case_annually",
+    "test_edge_case_small_rates"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "RVR",
+   "line": 64,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_monthly",
+    "test_normal_case_annually",
+    "test_edge_case_small_rates"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "CRP",
+   "line": 64,
+   "desc": "4 -> 5",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_monthly"
+   ]
+  },
+  {
+   "id": "m032",
+   "op": "CRP",
+   "line": 64,
+   "desc": "4 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_monthly"
+   ]
+  }
+ ],
+ "mutants_generated": 33
+}

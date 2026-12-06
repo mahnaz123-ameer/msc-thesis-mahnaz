@@ -1,0 +1,101 @@
+{
+ "key": "da8bfbbd5a72f7352712714ec60bd4a599ef6398",
+ "module": "claude/requests/test_requests__requests_utils__is_ipv4_address.py",
+ "target": "requests__requests.utils__is_ipv4_address",
+ "target_file": "research_projects/requests/src/requests/utils.py",
+ "function": "is_ipv4_address",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_valid_ipv4_addresses[0]": "passed",
+  "test_valid_ipv4_addresses[1]": "passed",
+  "test_valid_ipv4_addresses[2]": "passed",
+  "test_valid_ipv4_addresses[3]": "passed",
+  "test_valid_ipv4_addresses[4]": "passed",
+  "test_valid_ipv4_addresses[5]": "passed",
+  "test_shorthand_form_accepted_by_inet_aton": "passed",
+  "test_invalid_ipv4_addresses[0]": "passed",
+  "test_invalid_ipv4_addresses[1]": "passed",
+  "test_invalid_ipv4_addresses[2]": "passed",
+  "test_invalid_ipv4_addresses[3]": "passed",
+  "test_invalid_ipv4_addresses[4]": "passed",
+  "test_invalid_ipv4_addresses[5]": "passed",
+  "test_invalid_ipv4_addresses[6]": "passed",
+  "test_invalid_ipv4_addresses[7]": "passed",
+  "test_returns_bool": "passed",
+  "test_none_raises_type_error": "passed",
+  "test_integer_raises_type_error": "passed",
+  "test_embedded_null_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 759,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_ipv4_addresses[0]",
+    "test_invalid_ipv4_addresses[1]",
+    "test_invalid_ipv4_addresses[2]",
+    "test_invalid_ipv4_addresses[3]",
+    "test_invalid_ipv4_addresses[4]",
+    "test_invalid_ipv4_addresses[5]",
+    "test_invalid_ipv4_addresses[6]",
+    "test_invalid_ipv4_addresses[7]",
+    "test_returns_bool"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 759,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_ipv4_addresses[0]",
+    "test_invalid_ipv4_addresses[1]",
+    "test_invalid_ipv4_addresses[2]",
+    "test_invalid_ipv4_addresses[3]",
+    "test_invalid_ipv4_addresses[4]",
+    "test_invalid_ipv4_addresses[5]",
+    "test_invalid_ipv4_addresses[6]",
+    "test_invalid_ipv4_addresses[7]"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 760,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_ipv4_addresses[0]",
+    "test_valid_ipv4_addresses[1]",
+    "test_valid_ipv4_addresses[2]",
+    "test_valid_ipv4_addresses[3]",
+    "test_valid_ipv4_addresses[4]",
+    "test_valid_ipv4_addresses[5]",
+    "test_shorthand_form_accepted_by_inet_aton",
+    "test_returns_bool"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 760,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_ipv4_addresses[0]",
+    "test_valid_ipv4_addresses[1]",
+    "test_valid_ipv4_addresses[2]",
+    "test_valid_ipv4_addresses[3]",
+    "test_valid_ipv4_addresses[4]",
+    "test_valid_ipv4_addresses[5]",
+    "test_shorthand_form_accepted_by_inet_aton"
+   ]
+  }
+ ],
+ "mutants_generated": 4
+}

@@ -1,0 +1,260 @@
+{
+ "key": "830f2ba752fb7eee73530e71b47a7961e1943be6",
+ "module": "chatgpt/01_university_management/test_01_university_management__staff__is_leave_eligible.py",
+ "target": "01_university_management__staff__is_leave_eligible",
+ "target_file": "research_projects/01_university_management/staff.py",
+ "function": "is_leave_eligible",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_is_leave_eligible_01_normal_example": "passed",
+  "test_is_leave_eligible_02_zero_leave_balance": "passed",
+  "test_is_leave_eligible_03_one_leave_balance": "passed",
+  "test_is_leave_eligible_04_leave_balance": "passed",
+  "test_is_leave_eligible_05_leave_balance": "passed",
+  "test_is_leave_eligible_06_negative_leave_balance": "passed",
+  "test_is_leave_eligible_07_lower_boundary_leave_balance": "passed",
+  "test_is_leave_eligible_08_upper_boundary_leave_balance": "passed",
+  "test_is_leave_eligible_09_zero_days_requested": "passed",
+  "test_is_leave_eligible_10_one_days_requested": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 136,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_is_leave_eligible_01_normal_example",
+    "test_is_leave_eligible_04_leave_balance",
+    "test_is_leave_eligible_05_leave_balance",
+    "test_is_leave_eligible_07_lower_boundary_leave_balance",
+    "test_is_leave_eligible_08_upper_boundary_leave_balance",
+    "test_is_leave_eligible_09_zero_days_requested",
+    "test_is_leave_eligible_10_one_days_requested"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 136,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_is_leave_eligible_09_zero_days_requested"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 136,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": [
+    "test_is_leave_eligible_01_normal_example",
+    "test_is_leave_eligible_04_leave_balance",
+    "test_is_leave_eligible_05_leave_balance",
+    "test_is_leave_eligible_07_lower_boundary_leave_balance",
+    "test_is_leave_eligible_08_upper_boundary_leave_balance",
+    "test_is_leave_eligible_10_one_days_requested"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 136,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_is_leave_eligible_09_zero_days_requested"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 136,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_is_leave_eligible_01_normal_example",
+    "test_is_leave_eligible_04_leave_balance",
+    "test_is_leave_eligible_05_leave_balance",
+    "test_is_leave_eligible_07_lower_boundary_leave_balance",
+    "test_is_leave_eligible_08_upper_boundary_leave_balance",
+    "test_is_leave_eligible_09_zero_days_requested",
+    "test_is_leave_eligible_10_one_days_requested"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 136,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_is_leave_eligible_01_normal_example",
+    "test_is_leave_eligible_04_leave_balance",
+    "test_is_leave_eligible_05_leave_balance",
+    "test_is_leave_eligible_07_lower_boundary_leave_balance",
+    "test_is_leave_eligible_08_upper_boundary_leave_balance",
+    "test_is_leave_eligible_10_one_days_requested"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 136,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 136,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_is_leave_eligible_01_normal_example",
+    "test_is_leave_eligible_04_leave_balance",
+    "test_is_leave_eligible_05_leave_balance",
+    "test_is_leave_eligible_07_lower_boundary_leave_balance",
+    "test_is_leave_eligible_08_upper_boundary_leave_balance",
+    "test_is_leave_eligible_09_zero_days_requested",
+    "test_is_leave_eligible_10_one_days_requested"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 136,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_is_leave_eligible_10_one_days_requested"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 136,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_is_leave_eligible_09_zero_days_requested"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "RVR",
+   "line": 137,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_is_leave_eligible_09_zero_days_requested"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 137,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_is_leave_eligible_09_zero_days_requested"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "RVR",
+   "line": 138,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_is_leave_eligible_01_normal_example",
+    "test_is_leave_eligible_02_zero_leave_balance",
+    "test_is_leave_eligible_03_one_leave_balance",
+    "test_is_leave_eligible_04_leave_balance",
+    "test_is_leave_eligible_05_leave_balance",
+    "test_is_leave_eligible_06_negative_leave_balance",
+    "test_is_leave_eligible_07_lower_boundary_leave_balance",
+    "test_is_leave_eligible_08_upper_boundary_leave_balance",
+    "test_is_leave_eligible_10_one_days_requested"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 138,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_is_leave_eligible_01_normal_example",
+    "test_is_leave_eligible_02_zero_leave_balance",
+    "test_is_leave_eligible_03_one_leave_balance",
+    "test_is_leave_eligible_04_leave_balance",
+    "test_is_leave_eligible_05_leave_balance",
+    "test_is_leave_eligible_06_negative_leave_balance",
+    "test_is_leave_eligible_07_lower_boundary_leave_balance",
+    "test_is_leave_eligible_08_upper_boundary_leave_balance",
+    "test_is_leave_eligible_10_one_days_requested"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 138,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_is_leave_eligible_01_normal_example",
+    "test_is_leave_eligible_02_zero_leave_balance",
+    "test_is_leave_eligible_03_one_leave_balance",
+    "test_is_leave_eligible_05_leave_balance",
+    "test_is_leave_eligible_06_negative_leave_balance",
+    "test_is_leave_eligible_07_lower_boundary_leave_balance",
+    "test_is_leave_eligible_08_upper_boundary_leave_balance",
+    "test_is_leave_eligible_10_one_days_requested"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 138,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_is_leave_eligible_04_leave_balance"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "ROR",
+   "line": 138,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_is_leave_eligible_01_normal_example",
+    "test_is_leave_eligible_05_leave_balance",
+    "test_is_leave_eligible_07_lower_boundary_leave_balance",
+    "test_is_leave_eligible_08_upper_boundary_leave_balance",
+    "test_is_leave_eligible_10_one_days_requested"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 138,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_is_leave_eligible_02_zero_leave_balance",
+    "test_is_leave_eligible_03_one_leave_balance",
+    "test_is_leave_eligible_04_leave_balance",
+    "test_is_leave_eligible_06_negative_leave_balance"
+   ]
+  }
+ ],
+ "mutants_generated": 18
+}

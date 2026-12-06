@@ -1,0 +1,119 @@
+{
+ "key": "32b8ae4c966a7b9138775d386a90aab8b9f9b2cc",
+ "module": "gemini/01_university_management/test_01_university_management__attendance__get_total_classes.py",
+ "target": "01_university_management__attendance__get_total_classes",
+ "target_file": "research_projects/01_university_management/attendance.py",
+ "function": "get_total_classes",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_normal_case": "passed",
+  "test_multiple_students_and_courses": "passed",
+  "test_empty_records": "passed",
+  "test_student_not_in_records": "passed",
+  "test_course_not_in_student_records": "passed",
+  "test_empty_attendance_list": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 73,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case",
+    "test_multiple_students_and_courses",
+    "test_empty_records",
+    "test_student_not_in_records",
+    "test_course_not_in_student_records"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 73,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_records",
+    "test_student_not_in_records",
+    "test_course_not_in_student_records"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 73,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case",
+    "test_multiple_students_and_courses",
+    "test_empty_records",
+    "test_student_not_in_records"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 73,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case",
+    "test_multiple_students_and_courses",
+    "test_course_not_in_student_records"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 74,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_records",
+    "test_student_not_in_records",
+    "test_course_not_in_student_records"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 74,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_records",
+    "test_student_not_in_records",
+    "test_course_not_in_student_records"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 74,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_records",
+    "test_student_not_in_records",
+    "test_course_not_in_student_records"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 75,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case",
+    "test_multiple_students_and_courses",
+    "test_empty_attendance_list"
+   ]
+  }
+ ],
+ "mutants_generated": 8
+}

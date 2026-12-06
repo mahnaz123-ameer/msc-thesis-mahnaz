@@ -1,0 +1,180 @@
+{
+ "key": "b72b140c7aefd223d76651d016b72e31fc862f8a",
+ "module": "gemini/httpx/test_httpx__httpx__urlparse__validate_path.py",
+ "target": "httpx__httpx._urlparse__validate_path",
+ "target_file": "research_projects/httpx/httpx/_urlparse.py",
+ "function": "validate_path",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_validate_path_valid_cases": "passed",
+  "test_validate_path_with_authority_must_start_with_slash": "passed",
+  "test_validate_path_relative_cannot_start_with_double_slash": "passed",
+  "test_validate_path_relative_cannot_start_with_colon": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 429,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_validate_path_valid_cases",
+    "test_validate_path_with_authority_must_start_with_slash",
+    "test_validate_path_relative_cannot_start_with_colon"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "COI",
+   "line": 432,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_validate_path_valid_cases",
+    "test_validate_path_with_authority_must_start_with_slash"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "LCR",
+   "line": 432,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_validate_path_valid_cases"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "UOD",
+   "line": 432,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_validate_path_valid_cases",
+    "test_validate_path_with_authority_must_start_with_slash"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 432,
+   "desc": "'/' -> 'XX/XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_validate_path_valid_cases"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 433,
+   "desc": "\"For absolute URLs, path must be empty or begin with '/'\" -> \"XXFor absolute URL",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "COI",
+   "line": 435,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_validate_path_relative_cannot_start_with_double_slash",
+    "test_validate_path_relative_cannot_start_with_colon"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "LCR",
+   "line": 435,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "UOD",
+   "line": 435,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_validate_path_relative_cannot_start_with_double_slash",
+    "test_validate_path_relative_cannot_start_with_colon"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "UOD",
+   "line": 435,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_validate_path_relative_cannot_start_with_double_slash",
+    "test_validate_path_relative_cannot_start_with_colon"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "COI",
+   "line": 438,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_validate_path_valid_cases",
+    "test_validate_path_relative_cannot_start_with_double_slash",
+    "test_validate_path_relative_cannot_start_with_colon"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 438,
+   "desc": "'//' -> 'XX//XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_validate_path_relative_cannot_start_with_double_slash"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 439,
+   "desc": "\"Relative URLs cannot have a path starting with '//'\" -> \"XXRelative URLs cannot",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "COI",
+   "line": 443,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_validate_path_valid_cases",
+    "test_validate_path_relative_cannot_start_with_colon"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 443,
+   "desc": "':' -> 'XX:XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_validate_path_relative_cannot_start_with_colon"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 444,
+   "desc": "\"Relative URLs cannot have a path starting with ':'\" -> \"XXRelative URLs cannot ",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 16
+}

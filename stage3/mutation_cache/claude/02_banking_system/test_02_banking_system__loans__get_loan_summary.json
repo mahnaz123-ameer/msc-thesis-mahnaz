@@ -1,0 +1,163 @@
+{
+ "key": "08b455beb457758dd4c51b7f129a8fca1dd7e95e",
+ "module": "claude/02_banking_system/test_02_banking_system__loans__get_loan_summary.py",
+ "target": "02_banking_system__loans__get_loan_summary",
+ "target_file": "research_projects/02_banking_system/loans.py",
+ "function": "get_loan_summary",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_summary_has_all_keys": "passed",
+  "test_summary_echoes_inputs": "passed",
+  "test_emi_standard_formula": "passed",
+  "test_total_repayment_is_emi_times_tenure": "passed",
+  "test_total_interest_is_repayment_minus_principal": "passed",
+  "test_interest_positive_for_positive_rate": "passed",
+  "test_longer_tenure_lowers_emi_raises_interest": "passed",
+  "test_with_stubbed_helpers": "passed",
+  "test_returns_none_when_emi_is_none": "passed",
+  "test_zero_principal_returns_none": "passed",
+  "test_negative_principal_returns_none": "passed",
+  "test_zero_tenure_returns_none": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 127,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_summary_has_all_keys",
+    "test_summary_echoes_inputs",
+    "test_emi_standard_formula",
+    "test_total_repayment_is_emi_times_tenure",
+    "test_total_interest_is_repayment_minus_principal",
+    "test_interest_positive_for_positive_rate",
+    "test_longer_tenure_lowers_emi_raises_interest",
+    "test_with_stubbed_helpers",
+    "test_returns_none_when_emi_is_none",
+    "test_zero_principal_returns_none",
+    "test_negative_principal_returns_none",
+    "test_zero_tenure_returns_none"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 127,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": [
+    "test_summary_has_all_keys",
+    "test_summary_echoes_inputs",
+    "test_emi_standard_formula",
+    "test_total_repayment_is_emi_times_tenure",
+    "test_total_interest_is_repayment_minus_principal",
+    "test_interest_positive_for_positive_rate",
+    "test_longer_tenure_lowers_emi_raises_interest",
+    "test_with_stubbed_helpers",
+    "test_returns_none_when_emi_is_none",
+    "test_zero_principal_returns_none",
+    "test_negative_principal_returns_none",
+    "test_zero_tenure_returns_none"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 131,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_summary_has_all_keys",
+    "test_summary_echoes_inputs",
+    "test_emi_standard_formula",
+    "test_total_repayment_is_emi_times_tenure",
+    "test_total_interest_is_repayment_minus_principal",
+    "test_interest_positive_for_positive_rate",
+    "test_longer_tenure_lowers_emi_raises_interest",
+    "test_with_stubbed_helpers"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 132,
+   "desc": "'principal' -> 'XXprincipalXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_summary_has_all_keys",
+    "test_summary_echoes_inputs",
+    "test_with_stubbed_helpers"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 133,
+   "desc": "'annual_rate' -> 'XXannual_rateXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_summary_has_all_keys",
+    "test_summary_echoes_inputs",
+    "test_with_stubbed_helpers"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 134,
+   "desc": "'tenure_months' -> 'XXtenure_monthsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_summary_has_all_keys",
+    "test_summary_echoes_inputs",
+    "test_with_stubbed_helpers"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 135,
+   "desc": "'emi' -> 'XXemiXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_summary_has_all_keys",
+    "test_emi_standard_formula",
+    "test_total_repayment_is_emi_times_tenure",
+    "test_longer_tenure_lowers_emi_raises_interest",
+    "test_with_stubbed_helpers"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 136,
+   "desc": "'total_repayment' -> 'XXtotal_repaymentXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_summary_has_all_keys",
+    "test_total_repayment_is_emi_times_tenure",
+    "test_total_interest_is_repayment_minus_principal",
+    "test_interest_positive_for_positive_rate",
+    "test_with_stubbed_helpers"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 137,
+   "desc": "'total_interest' -> 'XXtotal_interestXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_summary_has_all_keys",
+    "test_total_interest_is_repayment_minus_principal",
+    "test_interest_positive_for_positive_rate",
+    "test_longer_tenure_lowers_emi_raises_interest",
+    "test_with_stubbed_helpers"
+   ]
+  }
+ ],
+ "mutants_generated": 9
+}

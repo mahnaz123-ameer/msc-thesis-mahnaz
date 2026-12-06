@@ -1,0 +1,85 @@
+{
+ "key": "88b2b89a44f845427e22d3c4f5770aaba160de66",
+ "module": "gemini/pydantic/test_pydantic__pydantic_version__version_short.py",
+ "target": "pydantic__pydantic.version__version_short",
+ "target_file": "research_projects/pydantic/pydantic/version.py",
+ "function": "version_short",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_version_short_standard": "passed",
+  "test_version_short_major_minor_only": "passed",
+  "test_version_short_with_pre_release_suffix": "passed",
+  "test_version_short_single_digit": "passed",
+  "test_version_short_empty_string": "passed",
+  "test_version_short_many_parts": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 30,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_version_short_standard",
+    "test_version_short_major_minor_only",
+    "test_version_short_with_pre_release_suffix",
+    "test_version_short_single_digit",
+    "test_version_short_empty_string",
+    "test_version_short_many_parts"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 30,
+   "desc": "'.' -> 'XX.XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_version_short_standard",
+    "test_version_short_major_minor_only",
+    "test_version_short_with_pre_release_suffix",
+    "test_version_short_many_parts"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 30,
+   "desc": "'.' -> 'XX.XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_version_short_standard",
+    "test_version_short_with_pre_release_suffix",
+    "test_version_short_many_parts"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 30,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_version_short_standard",
+    "test_version_short_with_pre_release_suffix",
+    "test_version_short_many_parts"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 30,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_version_short_standard",
+    "test_version_short_major_minor_only",
+    "test_version_short_with_pre_release_suffix",
+    "test_version_short_many_parts"
+   ]
+  }
+ ],
+ "mutants_generated": 5
+}

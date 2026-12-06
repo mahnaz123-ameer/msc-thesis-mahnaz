@@ -1,0 +1,222 @@
+{
+ "key": "76d7e1186053876961f56dfad03432730dfbe236",
+ "module": "chatgpt/black/test_black__black_handle_ipynb_magics__get_token.py",
+ "target": "black__black.handle_ipynb_magics__get_token",
+ "target_file": "research_projects/black/src/black/handle_ipynb_magics.py",
+ "function": "get_token",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_token_length_matches_magic_length": "passed",
+  "test_token_is_not_in_source": "passed",
+  "test_token_is_not_in_existing_tokens": "passed",
+  "test_short_magic_gets_one_character_token": "passed",
+  "test_two_character_magic_gets_two_character_token": "passed",
+  "test_three_character_magic_gets_three_character_token": "passed",
+  "test_longer_magic_gets_equal_length_token": "passed",
+  "test_retries_when_candidate_occurs_in_source": "passed",
+  "test_retries_when_candidate_is_already_used": "passed",
+  "test_empty_magic_is_rejected": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 224,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 224,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 225,
+   "desc": "negate While condition",
+   "status": "ok",
+   "killed_by": [
+    "test_token_length_matches_magic_length",
+    "test_token_is_not_in_source",
+    "test_token_is_not_in_existing_tokens",
+    "test_short_magic_gets_one_character_token",
+    "test_two_character_magic_gets_two_character_token",
+    "test_three_character_magic_gets_three_character_token",
+    "test_longer_magic_gets_equal_length_token",
+    "test_retries_when_candidate_occurs_in_source",
+    "test_retries_when_candidate_is_already_used"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "LCR",
+   "line": 225,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_retries_when_candidate_occurs_in_source",
+    "test_retries_when_candidate_is_already_used"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 225,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_token_length_matches_magic_length",
+    "test_token_is_not_in_source",
+    "test_token_is_not_in_existing_tokens",
+    "test_short_magic_gets_one_character_token",
+    "test_two_character_magic_gets_two_character_token",
+    "test_three_character_magic_gets_three_character_token",
+    "test_longer_magic_gets_equal_length_token",
+    "test_retries_when_candidate_occurs_in_source",
+    "test_retries_when_candidate_is_already_used"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 225,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_token_length_matches_magic_length",
+    "test_token_is_not_in_source",
+    "test_token_is_not_in_existing_tokens",
+    "test_short_magic_gets_one_character_token",
+    "test_two_character_magic_gets_two_character_token",
+    "test_three_character_magic_gets_three_character_token",
+    "test_longer_magic_gets_equal_length_token",
+    "test_retries_when_candidate_occurs_in_source",
+    "test_retries_when_candidate_is_already_used"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ASR",
+   "line": 227,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 227,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 227,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "COI",
+   "line": 228,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_retries_when_candidate_occurs_in_source",
+    "test_retries_when_candidate_is_already_used"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 228,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_retries_when_candidate_occurs_in_source",
+    "test_retries_when_candidate_is_already_used"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 228,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_retries_when_candidate_occurs_in_source",
+    "test_retries_when_candidate_is_already_used"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 228,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 228,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 228,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_retries_when_candidate_occurs_in_source",
+    "test_retries_when_candidate_is_already_used"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 228,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 228,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m017",
+   "op": "RVR",
+   "line": 234,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_token_length_matches_magic_length",
+    "test_token_is_not_in_source",
+    "test_short_magic_gets_one_character_token",
+    "test_two_character_magic_gets_two_character_token",
+    "test_three_character_magic_gets_three_character_token",
+    "test_longer_magic_gets_equal_length_token",
+    "test_retries_when_candidate_occurs_in_source",
+    "test_retries_when_candidate_is_already_used"
+   ]
+  }
+ ],
+ "mutants_generated": 18
+}

@@ -1,0 +1,103 @@
+{
+ "key": "4a241b39e453d6bc545faa1651d6f052bdc164b5",
+ "module": "claude/black/test_black__black___init____re_compile_maybe_verbose.py",
+ "target": "black__black.__init____re_compile_maybe_verbose",
+ "target_file": "research_projects/black/src/black/__init__.py",
+ "function": "re_compile_maybe_verbose",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_returns_compiled_pattern": "passed",
+  "test_single_line_not_verbose": "passed",
+  "test_multiline_uses_verbose_mode": "passed",
+  "test_verbose_mode_allows_comments": "passed",
+  "test_typical_exclude_pattern": "passed",
+  "test_empty_regex_matches_everything": "passed",
+  "test_only_newline": "passed",
+  "test_invalid_regex_raises": "passed",
+  "test_invalid_multiline_regex_raises": "passed",
+  "test_non_string_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 259,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_single_line_not_verbose",
+    "test_multiline_uses_verbose_mode",
+    "test_verbose_mode_allows_comments",
+    "test_only_newline"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 259,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_single_line_not_verbose",
+    "test_multiline_uses_verbose_mode",
+    "test_verbose_mode_allows_comments",
+    "test_only_newline"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 259,
+   "desc": "'\\n' -> 'XX\\nXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_multiline_uses_verbose_mode",
+    "test_verbose_mode_allows_comments",
+    "test_only_newline"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "AOR",
+   "line": 260,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_multiline_uses_verbose_mode",
+    "test_verbose_mode_allows_comments",
+    "test_only_newline",
+    "test_invalid_multiline_regex_raises"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 260,
+   "desc": "'(?x)' -> 'XX(?x)XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_multiline_uses_verbose_mode",
+    "test_verbose_mode_allows_comments",
+    "test_only_newline"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "RVR",
+   "line": 262,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_compiled_pattern",
+    "test_single_line_not_verbose",
+    "test_multiline_uses_verbose_mode",
+    "test_verbose_mode_allows_comments",
+    "test_typical_exclude_pattern",
+    "test_empty_regex_matches_everything",
+    "test_only_newline"
+   ]
+  }
+ ],
+ "mutants_generated": 6
+}

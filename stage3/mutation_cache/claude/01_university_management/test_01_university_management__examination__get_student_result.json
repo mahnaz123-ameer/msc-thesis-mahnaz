@@ -1,0 +1,82 @@
+{
+ "key": "0b2a8ea6ad9cb0b7f604ec19e528d2a6cf40eacb",
+ "module": "claude/01_university_management/test_01_university_management__examination__get_student_result.py",
+ "target": "01_university_management__examination__get_student_result",
+ "target_file": "research_projects/01_university_management/examination.py",
+ "function": "get_student_result",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_returns_student_marks": "passed",
+  "test_zero_marks_returned_not_none": "passed",
+  "test_student_not_in_results_returns_none": "passed",
+  "test_exam_with_no_results_returns_none": "passed",
+  "test_unknown_exam_returns_none": "passed",
+  "test_empty_exams_returns_none": "passed",
+  "test_none_student_id_returns_none": "passed",
+  "test_float_marks": "passed",
+  "test_missing_results_key_raises": "passed",
+  "test_none_exams_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 43,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_student_marks",
+    "test_zero_marks_returned_not_none",
+    "test_unknown_exam_returns_none",
+    "test_empty_exams_returns_none",
+    "test_float_marks",
+    "test_missing_results_key_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 43,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_student_marks",
+    "test_zero_marks_returned_not_none",
+    "test_unknown_exam_returns_none",
+    "test_empty_exams_returns_none",
+    "test_float_marks",
+    "test_missing_results_key_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 45,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_student_marks",
+    "test_zero_marks_returned_not_none",
+    "test_float_marks",
+    "test_missing_results_key_raises"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 45,
+   "desc": "'results' -> 'XXresultsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_student_marks",
+    "test_zero_marks_returned_not_none",
+    "test_student_not_in_results_returns_none",
+    "test_exam_with_no_results_returns_none",
+    "test_none_student_id_returns_none",
+    "test_float_marks"
+   ]
+  }
+ ],
+ "mutants_generated": 4
+}

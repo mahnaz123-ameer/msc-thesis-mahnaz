@@ -1,0 +1,117 @@
+{
+ "key": "c914c30186df7ef7ec2c0722dd47e8cc42f6abce",
+ "module": "claude/02_banking_system/test_02_banking_system__account__get_balance.py",
+ "target": "02_banking_system__account__get_balance",
+ "target_file": "research_projects/02_banking_system/account.py",
+ "function": "get_balance",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_balance_of_active_account": "passed",
+  "test_zero_balance": "passed",
+  "test_float_balance": "passed",
+  "test_frozen_active_account_still_returns_balance": "passed",
+  "test_inactive_account_returns_none": "passed",
+  "test_unknown_account_returns_none": "passed",
+  "test_empty_accounts_returns_none": "passed",
+  "test_none_id_returns_none": "passed",
+  "test_does_not_mutate": "passed",
+  "test_missing_balance_key_raises": "passed",
+  "test_none_accounts_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 64,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_balance_of_active_account",
+    "test_zero_balance",
+    "test_float_balance",
+    "test_frozen_active_account_still_returns_balance",
+    "test_unknown_account_returns_none",
+    "test_empty_accounts_returns_none",
+    "test_none_id_returns_none",
+    "test_missing_balance_key_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 64,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_balance_of_active_account",
+    "test_zero_balance",
+    "test_float_balance",
+    "test_frozen_active_account_still_returns_balance",
+    "test_unknown_account_returns_none",
+    "test_empty_accounts_returns_none",
+    "test_none_id_returns_none",
+    "test_missing_balance_key_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "UOD",
+   "line": 66,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_balance_of_active_account",
+    "test_zero_balance",
+    "test_float_balance",
+    "test_frozen_active_account_still_returns_balance",
+    "test_inactive_account_returns_none",
+    "test_missing_balance_key_raises"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 66,
+   "desc": "'active' -> 'XXactiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_balance_of_active_account",
+    "test_zero_balance",
+    "test_float_balance",
+    "test_frozen_active_account_still_returns_balance",
+    "test_inactive_account_returns_none",
+    "test_does_not_mutate"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 68,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_balance_of_active_account",
+    "test_zero_balance",
+    "test_float_balance",
+    "test_frozen_active_account_still_returns_balance",
+    "test_missing_balance_key_raises"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 68,
+   "desc": "'balance' -> 'XXbalanceXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_balance_of_active_account",
+    "test_zero_balance",
+    "test_float_balance",
+    "test_frozen_active_account_still_returns_balance",
+    "test_does_not_mutate"
+   ]
+  }
+ ],
+ "mutants_generated": 6
+}

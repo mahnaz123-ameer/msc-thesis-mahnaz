@@ -1,0 +1,118 @@
+{
+ "key": "2a95961c6933cfd3182be11d002692f2337f8dfb",
+ "module": "claude/02_banking_system/test_02_banking_system__account__is_account_active.py",
+ "target": "02_banking_system__account__is_account_active",
+ "target_file": "research_projects/02_banking_system/account.py",
+ "function": "is_account_active",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_active_account_returns_true": "passed",
+  "test_inactive_account_returns_false": "passed",
+  "test_missing_account_returns_false": "passed",
+  "test_empty_accounts_returns_false": "passed",
+  "test_account_id_case_sensitive": "passed",
+  "test_none_account_id_returns_false": "passed",
+  "test_returns_raw_stored_value": "passed",
+  "test_integer_account_ids": "passed",
+  "test_does_not_modify_accounts": "passed",
+  "test_missing_active_key_raises_key_error": "passed",
+  "test_accounts_none_raises_type_error": "passed",
+  "test_unhashable_account_id_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 133,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_active_account_returns_true",
+    "test_missing_account_returns_false",
+    "test_empty_accounts_returns_false",
+    "test_account_id_case_sensitive",
+    "test_none_account_id_returns_false",
+    "test_returns_raw_stored_value",
+    "test_integer_account_ids",
+    "test_does_not_modify_accounts",
+    "test_missing_active_key_raises_key_error"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 133,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_active_account_returns_true",
+    "test_missing_account_returns_false",
+    "test_empty_accounts_returns_false",
+    "test_account_id_case_sensitive",
+    "test_none_account_id_returns_false",
+    "test_returns_raw_stored_value",
+    "test_integer_account_ids",
+    "test_does_not_modify_accounts",
+    "test_missing_active_key_raises_key_error"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 134,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_missing_account_returns_false",
+    "test_empty_accounts_returns_false",
+    "test_account_id_case_sensitive",
+    "test_none_account_id_returns_false",
+    "test_integer_account_ids"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 134,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_missing_account_returns_false",
+    "test_empty_accounts_returns_false",
+    "test_account_id_case_sensitive",
+    "test_none_account_id_returns_false",
+    "test_integer_account_ids"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 135,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_active_account_returns_true",
+    "test_inactive_account_returns_false",
+    "test_returns_raw_stored_value",
+    "test_integer_account_ids",
+    "test_missing_active_key_raises_key_error"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 135,
+   "desc": "'active' -> 'XXactiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_active_account_returns_true",
+    "test_inactive_account_returns_false",
+    "test_returns_raw_stored_value",
+    "test_integer_account_ids",
+    "test_does_not_modify_accounts"
+   ]
+  }
+ ],
+ "mutants_generated": 6
+}

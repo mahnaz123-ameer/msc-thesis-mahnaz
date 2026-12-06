@@ -1,0 +1,143 @@
+{
+ "key": "3870844840898e92baab006a2c7cd3045745de3a",
+ "module": "chatgpt/04_ecommerce_system/test_04_ecommerce_system__inventory__release_reservation.py",
+ "target": "04_ecommerce_system__inventory__release_reservation",
+ "target_file": "research_projects/04_ecommerce_system/inventory.py",
+ "function": "release_reservation",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_release_reservation_01_normal_example": "passed",
+  "test_release_reservation_02_empty_reservations": "passed",
+  "test_release_reservation_03_none_input_reservations": "passed",
+  "test_release_reservation_04_unmatched_key_reservations": "passed",
+  "test_release_reservation_05_empty_string_product_id": "passed",
+  "test_release_reservation_06_missing_value_product_id": "passed",
+  "test_release_reservation_07_none_input_product_id": "passed",
+  "test_release_reservation_08_alternate_value_product_id": "passed",
+  "test_release_reservation_09_empty_string_order_id": "passed",
+  "test_release_reservation_10_missing_value_order_id": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 106,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_release_reservation_02_empty_reservations",
+    "test_release_reservation_04_unmatched_key_reservations",
+    "test_release_reservation_05_empty_string_product_id",
+    "test_release_reservation_06_missing_value_product_id",
+    "test_release_reservation_07_none_input_product_id",
+    "test_release_reservation_08_alternate_value_product_id",
+    "test_release_reservation_09_empty_string_order_id",
+    "test_release_reservation_10_missing_value_order_id"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 106,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_release_reservation_02_empty_reservations",
+    "test_release_reservation_04_unmatched_key_reservations",
+    "test_release_reservation_05_empty_string_product_id",
+    "test_release_reservation_06_missing_value_product_id",
+    "test_release_reservation_07_none_input_product_id",
+    "test_release_reservation_08_alternate_value_product_id",
+    "test_release_reservation_09_empty_string_order_id",
+    "test_release_reservation_10_missing_value_order_id"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 106,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_release_reservation_02_empty_reservations",
+    "test_release_reservation_04_unmatched_key_reservations",
+    "test_release_reservation_05_empty_string_product_id",
+    "test_release_reservation_06_missing_value_product_id",
+    "test_release_reservation_07_none_input_product_id",
+    "test_release_reservation_08_alternate_value_product_id"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 106,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_release_reservation_09_empty_string_order_id",
+    "test_release_reservation_10_missing_value_order_id"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 107,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_release_reservation_02_empty_reservations",
+    "test_release_reservation_04_unmatched_key_reservations",
+    "test_release_reservation_05_empty_string_product_id",
+    "test_release_reservation_06_missing_value_product_id",
+    "test_release_reservation_07_none_input_product_id",
+    "test_release_reservation_08_alternate_value_product_id",
+    "test_release_reservation_09_empty_string_order_id",
+    "test_release_reservation_10_missing_value_order_id"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 107,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 107,
+   "desc": "'Reservation not found' -> 'XXReservation not foundXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 109,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_release_reservation_01_normal_example"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 109,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 109,
+   "desc": "'Reservation released' -> 'XXReservation releasedXX'",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 10
+}

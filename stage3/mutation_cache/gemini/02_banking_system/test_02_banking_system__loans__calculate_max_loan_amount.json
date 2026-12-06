@@ -1,0 +1,795 @@
+{
+ "key": "279fbe3729963d2ec63255fe4549796df2aebc9b",
+ "module": "gemini/02_banking_system/test_02_banking_system__loans__calculate_max_loan_amount.py",
+ "target": "02_banking_system__loans__calculate_max_loan_amount",
+ "target_file": "research_projects/02_banking_system/loans.py",
+ "function": "calculate_max_loan_amount",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_calculate_max_loan_amount_normal_cases[0]": "passed",
+  "test_calculate_max_loan_amount_normal_cases[1]": "passed",
+  "test_calculate_max_loan_amount_normal_cases[2]": "passed",
+  "test_calculate_max_loan_amount_normal_cases[3]": "passed",
+  "test_calculate_max_loan_amount_normal_cases[4]": "passed",
+  "test_calculate_max_loan_amount_normal_cases[5]": "passed",
+  "test_calculate_max_loan_amount_normal_cases[6]": "passed",
+  "test_calculate_max_loan_amount_normal_cases[7]": "passed",
+  "test_calculate_max_loan_amount_default_loan_type": "passed",
+  "test_calculate_max_loan_amount_invalid_income[0]": "passed",
+  "test_calculate_max_loan_amount_invalid_income[1]": "passed",
+  "test_calculate_max_loan_amount_invalid_income[2]": "passed",
+  "test_calculate_max_loan_amount_credit_score_boundaries[0]": "passed",
+  "test_calculate_max_loan_amount_credit_score_boundaries[1]": "passed",
+  "test_calculate_max_loan_amount_credit_score_boundaries[2]": "passed",
+  "test_calculate_max_loan_amount_credit_score_boundaries[3]": "passed",
+  "test_calculate_max_loan_amount_credit_score_boundaries[4]": "passed",
+  "test_calculate_max_loan_amount_credit_score_boundaries[5]": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 21,
+   "desc": "'personal' -> 'XXpersonalXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "COI",
+   "line": 23,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_normal_cases[0]",
+    "test_calculate_max_loan_amount_normal_cases[1]",
+    "test_calculate_max_loan_amount_normal_cases[2]",
+    "test_calculate_max_loan_amount_normal_cases[3]",
+    "test_calculate_max_loan_amount_normal_cases[4]",
+    "test_calculate_max_loan_amount_normal_cases[5]",
+    "test_calculate_max_loan_amount_normal_cases[6]",
+    "test_calculate_max_loan_amount_normal_cases[7]",
+    "test_calculate_max_loan_amount_default_loan_type",
+    "test_calculate_max_loan_amount_invalid_income[0]",
+    "test_calculate_max_loan_amount_invalid_income[1]",
+    "test_calculate_max_loan_amount_invalid_income[2]",
+    "test_calculate_max_loan_amount_credit_score_boundaries[0]",
+    "test_calculate_max_loan_amount_credit_score_boundaries[1]",
+    "test_calculate_max_loan_amount_credit_score_boundaries[2]",
+    "test_calculate_max_loan_amount_credit_score_boundaries[3]",
+    "test_calculate_max_loan_amount_credit_score_boundaries[4]",
+    "test_calculate_max_loan_amount_credit_score_boundaries[5]"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 23,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_invalid_income[0]"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 23,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_normal_cases[0]",
+    "test_calculate_max_loan_amount_normal_cases[1]",
+    "test_calculate_max_loan_amount_normal_cases[2]",
+    "test_calculate_max_loan_amount_normal_cases[3]",
+    "test_calculate_max_loan_amount_normal_cases[4]",
+    "test_calculate_max_loan_amount_normal_cases[5]",
+    "test_calculate_max_loan_amount_normal_cases[6]",
+    "test_calculate_max_loan_amount_normal_cases[7]",
+    "test_calculate_max_loan_amount_default_loan_type",
+    "test_calculate_max_loan_amount_invalid_income[0]",
+    "test_calculate_max_loan_amount_invalid_income[1]",
+    "test_calculate_max_loan_amount_invalid_income[2]",
+    "test_calculate_max_loan_amount_credit_score_boundaries[0]",
+    "test_calculate_max_loan_amount_credit_score_boundaries[1]",
+    "test_calculate_max_loan_amount_credit_score_boundaries[2]",
+    "test_calculate_max_loan_amount_credit_score_boundaries[3]",
+    "test_calculate_max_loan_amount_credit_score_boundaries[4]",
+    "test_calculate_max_loan_amount_credit_score_boundaries[5]"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 23,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_normal_cases[0]",
+    "test_calculate_max_loan_amount_normal_cases[1]",
+    "test_calculate_max_loan_amount_normal_cases[2]",
+    "test_calculate_max_loan_amount_normal_cases[3]",
+    "test_calculate_max_loan_amount_normal_cases[4]",
+    "test_calculate_max_loan_amount_normal_cases[5]",
+    "test_calculate_max_loan_amount_normal_cases[6]",
+    "test_calculate_max_loan_amount_normal_cases[7]",
+    "test_calculate_max_loan_amount_default_loan_type",
+    "test_calculate_max_loan_amount_invalid_income[1]",
+    "test_calculate_max_loan_amount_invalid_income[2]",
+    "test_calculate_max_loan_amount_credit_score_boundaries[0]",
+    "test_calculate_max_loan_amount_credit_score_boundaries[1]",
+    "test_calculate_max_loan_amount_credit_score_boundaries[2]",
+    "test_calculate_max_loan_amount_credit_score_boundaries[3]",
+    "test_calculate_max_loan_amount_credit_score_boundaries[4]",
+    "test_calculate_max_loan_amount_credit_score_boundaries[5]"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 23,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_invalid_income[1]",
+    "test_calculate_max_loan_amount_invalid_income[2]"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 23,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_normal_cases[0]",
+    "test_calculate_max_loan_amount_normal_cases[1]",
+    "test_calculate_max_loan_amount_normal_cases[2]",
+    "test_calculate_max_loan_amount_normal_cases[3]",
+    "test_calculate_max_loan_amount_normal_cases[4]",
+    "test_calculate_max_loan_amount_normal_cases[5]",
+    "test_calculate_max_loan_amount_normal_cases[6]",
+    "test_calculate_max_loan_amount_normal_cases[7]",
+    "test_calculate_max_loan_amount_default_loan_type",
+    "test_calculate_max_loan_amount_invalid_income[0]",
+    "test_calculate_max_loan_amount_credit_score_boundaries[0]",
+    "test_calculate_max_loan_amount_credit_score_boundaries[1]",
+    "test_calculate_max_loan_amount_credit_score_boundaries[2]",
+    "test_calculate_max_loan_amount_credit_score_boundaries[3]",
+    "test_calculate_max_loan_amount_credit_score_boundaries[4]",
+    "test_calculate_max_loan_amount_credit_score_boundaries[5]"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 23,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 23,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_invalid_income[0]",
+    "test_calculate_max_loan_amount_invalid_income[2]"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 25,
+   "desc": "'personal' -> 'XXpersonalXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 25,
+   "desc": "'home' -> 'XXhomeXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_normal_cases[4]"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 25,
+   "desc": "'car' -> 'XXcarXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_normal_cases[5]"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 25,
+   "desc": "'education' -> 'XXeducationXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_normal_cases[6]"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 25,
+   "desc": "10 -> 11",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_normal_cases[0]",
+    "test_calculate_max_loan_amount_normal_cases[1]",
+    "test_calculate_max_loan_amount_normal_cases[2]",
+    "test_calculate_max_loan_amount_normal_cases[3]",
+    "test_calculate_max_loan_amount_default_loan_type"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 25,
+   "desc": "10 -> 9",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_normal_cases[0]",
+    "test_calculate_max_loan_amount_normal_cases[1]",
+    "test_calculate_max_loan_amount_normal_cases[2]",
+    "test_calculate_max_loan_amount_normal_cases[3]",
+    "test_calculate_max_loan_amount_default_loan_type"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 25,
+   "desc": "60 -> 61",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_normal_cases[4]"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 25,
+   "desc": "60 -> 59",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_normal_cases[4]"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 25,
+   "desc": "24 -> 25",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_normal_cases[5]"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 25,
+   "desc": "24 -> 23",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_normal_cases[5]"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 25,
+   "desc": "36 -> 37",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_normal_cases[6]"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 25,
+   "desc": "36 -> 35",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_normal_cases[6]"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "AOR",
+   "line": 26,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_normal_cases[0]",
+    "test_calculate_max_loan_amount_normal_cases[1]",
+    "test_calculate_max_loan_amount_normal_cases[2]",
+    "test_calculate_max_loan_amount_normal_cases[3]",
+    "test_calculate_max_loan_amount_normal_cases[4]",
+    "test_calculate_max_loan_amount_normal_cases[5]",
+    "test_calculate_max_loan_amount_normal_cases[6]",
+    "test_calculate_max_loan_amount_normal_cases[7]",
+    "test_calculate_max_loan_amount_default_loan_type"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 26,
+   "desc": "10 -> 11",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_normal_cases[7]"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 26,
+   "desc": "10 -> 9",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_normal_cases[7]"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "COI",
+   "line": 27,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_normal_cases[0]",
+    "test_calculate_max_loan_amount_normal_cases[1]",
+    "test_calculate_max_loan_amount_normal_cases[2]",
+    "test_calculate_max_loan_amount_normal_cases[3]",
+    "test_calculate_max_loan_amount_normal_cases[4]",
+    "test_calculate_max_loan_amount_normal_cases[5]",
+    "test_calculate_max_loan_amount_normal_cases[6]",
+    "test_calculate_max_loan_amount_normal_cases[7]",
+    "test_calculate_max_loan_amount_default_loan_type"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "ROR",
+   "line": 27,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_normal_cases[0]",
+    "test_calculate_max_loan_amount_normal_cases[1]",
+    "test_calculate_max_loan_amount_normal_cases[2]",
+    "test_calculate_max_loan_amount_normal_cases[3]",
+    "test_calculate_max_loan_amount_normal_cases[4]",
+    "test_calculate_max_loan_amount_normal_cases[5]",
+    "test_calculate_max_loan_amount_normal_cases[6]",
+    "test_calculate_max_loan_amount_normal_cases[7]",
+    "test_calculate_max_loan_amount_default_loan_type"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "ROR",
+   "line": 27,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_normal_cases[0]",
+    "test_calculate_max_loan_amount_normal_cases[1]",
+    "test_calculate_max_loan_amount_normal_cases[2]",
+    "test_calculate_max_loan_amount_normal_cases[3]",
+    "test_calculate_max_loan_amount_normal_cases[5]",
+    "test_calculate_max_loan_amount_normal_cases[6]",
+    "test_calculate_max_loan_amount_default_loan_type"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "ROR",
+   "line": 27,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_normal_cases[4]",
+    "test_calculate_max_loan_amount_normal_cases[7]"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "ROR",
+   "line": 27,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_normal_cases[0]"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "ROR",
+   "line": 27,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_normal_cases[1]",
+    "test_calculate_max_loan_amount_normal_cases[2]",
+    "test_calculate_max_loan_amount_normal_cases[3]",
+    "test_calculate_max_loan_amount_normal_cases[4]",
+    "test_calculate_max_loan_amount_normal_cases[5]",
+    "test_calculate_max_loan_amount_normal_cases[6]",
+    "test_calculate_max_loan_amount_normal_cases[7]",
+    "test_calculate_max_loan_amount_default_loan_type"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "CRP",
+   "line": 27,
+   "desc": "750 -> 751",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_normal_cases[4]",
+    "test_calculate_max_loan_amount_normal_cases[7]"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "CRP",
+   "line": 27,
+   "desc": "750 -> 749",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m032",
+   "op": "RVR",
+   "line": 28,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_normal_cases[0]",
+    "test_calculate_max_loan_amount_normal_cases[4]",
+    "test_calculate_max_loan_amount_normal_cases[7]",
+    "test_calculate_max_loan_amount_credit_score_boundaries[0]",
+    "test_calculate_max_loan_amount_credit_score_boundaries[4]"
+   ]
+  },
+  {
+   "id": "m033",
+   "op": "AOR",
+   "line": 28,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_normal_cases[0]",
+    "test_calculate_max_loan_amount_normal_cases[4]",
+    "test_calculate_max_loan_amount_normal_cases[7]"
+   ]
+  },
+  {
+   "id": "m034",
+   "op": "CRP",
+   "line": 28,
+   "desc": "1.2 -> 2.2",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_normal_cases[0]",
+    "test_calculate_max_loan_amount_normal_cases[4]",
+    "test_calculate_max_loan_amount_normal_cases[7]"
+   ]
+  },
+  {
+   "id": "m035",
+   "op": "CRP",
+   "line": 28,
+   "desc": "1.2 -> 0.19999999999999996",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_normal_cases[0]",
+    "test_calculate_max_loan_amount_normal_cases[4]",
+    "test_calculate_max_loan_amount_normal_cases[7]"
+   ]
+  },
+  {
+   "id": "m036",
+   "op": "COI",
+   "line": 29,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_normal_cases[1]",
+    "test_calculate_max_loan_amount_normal_cases[2]",
+    "test_calculate_max_loan_amount_normal_cases[3]",
+    "test_calculate_max_loan_amount_normal_cases[5]",
+    "test_calculate_max_loan_amount_normal_cases[6]",
+    "test_calculate_max_loan_amount_default_loan_type"
+   ]
+  },
+  {
+   "id": "m037",
+   "op": "ROR",
+   "line": 29,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_normal_cases[1]",
+    "test_calculate_max_loan_amount_normal_cases[2]",
+    "test_calculate_max_loan_amount_normal_cases[3]",
+    "test_calculate_max_loan_amount_normal_cases[5]",
+    "test_calculate_max_loan_amount_normal_cases[6]",
+    "test_calculate_max_loan_amount_default_loan_type"
+   ]
+  },
+  {
+   "id": "m038",
+   "op": "ROR",
+   "line": 29,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_normal_cases[1]",
+    "test_calculate_max_loan_amount_normal_cases[2]",
+    "test_calculate_max_loan_amount_normal_cases[3]",
+    "test_calculate_max_loan_amount_normal_cases[6]",
+    "test_calculate_max_loan_amount_default_loan_type"
+   ]
+  },
+  {
+   "id": "m039",
+   "op": "ROR",
+   "line": 29,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_normal_cases[5]"
+   ]
+  },
+  {
+   "id": "m040",
+   "op": "ROR",
+   "line": 29,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_normal_cases[1]"
+   ]
+  },
+  {
+   "id": "m041",
+   "op": "ROR",
+   "line": 29,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_normal_cases[2]",
+    "test_calculate_max_loan_amount_normal_cases[3]",
+    "test_calculate_max_loan_amount_normal_cases[5]",
+    "test_calculate_max_loan_amount_normal_cases[6]",
+    "test_calculate_max_loan_amount_default_loan_type"
+   ]
+  },
+  {
+   "id": "m042",
+   "op": "CRP",
+   "line": 29,
+   "desc": "700 -> 701",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_normal_cases[5]"
+   ]
+  },
+  {
+   "id": "m043",
+   "op": "CRP",
+   "line": 29,
+   "desc": "700 -> 699",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m044",
+   "op": "RVR",
+   "line": 30,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_normal_cases[1]",
+    "test_calculate_max_loan_amount_normal_cases[5]",
+    "test_calculate_max_loan_amount_credit_score_boundaries[1]"
+   ]
+  },
+  {
+   "id": "m045",
+   "op": "AOR",
+   "line": 30,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_normal_cases[1]",
+    "test_calculate_max_loan_amount_normal_cases[5]"
+   ]
+  },
+  {
+   "id": "m046",
+   "op": "CRP",
+   "line": 30,
+   "desc": "1.1 -> 2.1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_normal_cases[1]",
+    "test_calculate_max_loan_amount_normal_cases[5]"
+   ]
+  },
+  {
+   "id": "m047",
+   "op": "CRP",
+   "line": 30,
+   "desc": "1.1 -> 0.10000000000000009",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_normal_cases[1]",
+    "test_calculate_max_loan_amount_normal_cases[5]"
+   ]
+  },
+  {
+   "id": "m048",
+   "op": "COI",
+   "line": 31,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_normal_cases[2]",
+    "test_calculate_max_loan_amount_normal_cases[3]",
+    "test_calculate_max_loan_amount_normal_cases[6]",
+    "test_calculate_max_loan_amount_default_loan_type"
+   ]
+  },
+  {
+   "id": "m049",
+   "op": "ROR",
+   "line": 31,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_normal_cases[2]",
+    "test_calculate_max_loan_amount_normal_cases[3]",
+    "test_calculate_max_loan_amount_normal_cases[6]",
+    "test_calculate_max_loan_amount_default_loan_type"
+   ]
+  },
+  {
+   "id": "m050",
+   "op": "ROR",
+   "line": 31,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_normal_cases[2]",
+    "test_calculate_max_loan_amount_normal_cases[3]"
+   ]
+  },
+  {
+   "id": "m051",
+   "op": "ROR",
+   "line": 31,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_normal_cases[6]",
+    "test_calculate_max_loan_amount_default_loan_type"
+   ]
+  },
+  {
+   "id": "m052",
+   "op": "ROR",
+   "line": 31,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_normal_cases[2]"
+   ]
+  },
+  {
+   "id": "m053",
+   "op": "ROR",
+   "line": 31,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_normal_cases[3]",
+    "test_calculate_max_loan_amount_normal_cases[6]",
+    "test_calculate_max_loan_amount_default_loan_type"
+   ]
+  },
+  {
+   "id": "m054",
+   "op": "CRP",
+   "line": 31,
+   "desc": "650 -> 651",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_normal_cases[6]",
+    "test_calculate_max_loan_amount_default_loan_type"
+   ]
+  },
+  {
+   "id": "m055",
+   "op": "CRP",
+   "line": 31,
+   "desc": "650 -> 649",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m056",
+   "op": "RVR",
+   "line": 32,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_normal_cases[2]",
+    "test_calculate_max_loan_amount_normal_cases[6]",
+    "test_calculate_max_loan_amount_default_loan_type",
+    "test_calculate_max_loan_amount_credit_score_boundaries[2]"
+   ]
+  },
+  {
+   "id": "m057",
+   "op": "RVR",
+   "line": 34,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_normal_cases[3]",
+    "test_calculate_max_loan_amount_credit_score_boundaries[3]",
+    "test_calculate_max_loan_amount_credit_score_boundaries[5]"
+   ]
+  },
+  {
+   "id": "m058",
+   "op": "AOR",
+   "line": 34,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_normal_cases[3]"
+   ]
+  },
+  {
+   "id": "m059",
+   "op": "CRP",
+   "line": 34,
+   "desc": "0.8 -> 1.8",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_normal_cases[3]"
+   ]
+  },
+  {
+   "id": "m060",
+   "op": "CRP",
+   "line": 34,
+   "desc": "0.8 -> -0.19999999999999996",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_max_loan_amount_normal_cases[3]",
+    "test_calculate_max_loan_amount_credit_score_boundaries[3]",
+    "test_calculate_max_loan_amount_credit_score_boundaries[5]"
+   ]
+  }
+ ],
+ "mutants_generated": 61
+}

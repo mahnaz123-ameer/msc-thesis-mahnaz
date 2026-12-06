@@ -1,0 +1,118 @@
+{
+ "key": "7d178c51e3fc6156388980b601e43c76538bd624",
+ "module": "claude/04_ecommerce_system/test_04_ecommerce_system__payment__get_failed_payments.py",
+ "target": "04_ecommerce_system__payment__get_failed_payments",
+ "target_file": "research_projects/04_ecommerce_system/payment.py",
+ "function": "get_failed_payments",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_returns_only_failed": "passed",
+  "test_no_failed": "passed",
+  "test_empty": "passed",
+  "test_case_sensitive": "passed",
+  "test_all_failed": "passed",
+  "test_missing_status_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 128,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_only_failed",
+    "test_no_failed",
+    "test_empty",
+    "test_case_sensitive",
+    "test_all_failed",
+    "test_missing_status_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 128,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_only_failed",
+    "test_no_failed",
+    "test_case_sensitive",
+    "test_all_failed"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 128,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_only_failed",
+    "test_no_failed",
+    "test_case_sensitive"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 128,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_only_failed",
+    "test_all_failed"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 128,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_only_failed"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 128,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_only_failed",
+    "test_no_failed",
+    "test_case_sensitive",
+    "test_all_failed"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 128,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_only_failed",
+    "test_no_failed",
+    "test_case_sensitive",
+    "test_all_failed"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 128,
+   "desc": "'failed' -> 'XXfailedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_only_failed",
+    "test_all_failed"
+   ]
+  }
+ ],
+ "mutants_generated": 8
+}

@@ -1,0 +1,114 @@
+{
+ "key": "e3648a180c3417c5766c9e4222ca12c22e2ab469",
+ "module": "chatgpt/03_hospital_management/test_03_hospital_management__ward__get_wards_by_type.py",
+ "target": "03_hospital_management__ward__get_wards_by_type",
+ "target_file": "research_projects/03_hospital_management/ward.py",
+ "function": "get_wards_by_type",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_get_wards_by_type_01_normal_example": "passed",
+  "test_get_wards_by_type_02_empty_wards": "passed",
+  "test_get_wards_by_type_03_none_input_wards": "passed",
+  "test_get_wards_by_type_04_unmatched_key_wards": "passed",
+  "test_get_wards_by_type_05_empty_string_ward_type": "passed",
+  "test_get_wards_by_type_06_missing_value_ward_type": "passed",
+  "test_get_wards_by_type_07_none_input_ward_type": "passed",
+  "test_get_wards_by_type_08_alternate_value_ward_type": "passed",
+  "test_get_wards_by_type_09_combined_boundary_inputs": "passed",
+  "test_get_wards_by_type_10_combined_boundary_inputs": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 100,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_wards_by_type_01_normal_example",
+    "test_get_wards_by_type_02_empty_wards",
+    "test_get_wards_by_type_03_none_input_wards",
+    "test_get_wards_by_type_04_unmatched_key_wards",
+    "test_get_wards_by_type_05_empty_string_ward_type",
+    "test_get_wards_by_type_06_missing_value_ward_type",
+    "test_get_wards_by_type_07_none_input_ward_type",
+    "test_get_wards_by_type_08_alternate_value_ward_type",
+    "test_get_wards_by_type_09_combined_boundary_inputs",
+    "test_get_wards_by_type_10_combined_boundary_inputs"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 101,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_get_wards_by_type_01_normal_example",
+    "test_get_wards_by_type_08_alternate_value_ward_type"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 101,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_get_wards_by_type_08_alternate_value_ward_type"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 101,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_get_wards_by_type_01_normal_example",
+    "test_get_wards_by_type_05_empty_string_ward_type",
+    "test_get_wards_by_type_06_missing_value_ward_type"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 101,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_get_wards_by_type_05_empty_string_ward_type",
+    "test_get_wards_by_type_06_missing_value_ward_type"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 101,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_get_wards_by_type_01_normal_example",
+    "test_get_wards_by_type_05_empty_string_ward_type",
+    "test_get_wards_by_type_06_missing_value_ward_type",
+    "test_get_wards_by_type_08_alternate_value_ward_type"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 101,
+   "desc": "'type' -> 'XXtypeXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_get_wards_by_type_01_normal_example",
+    "test_get_wards_by_type_05_empty_string_ward_type",
+    "test_get_wards_by_type_06_missing_value_ward_type",
+    "test_get_wards_by_type_07_none_input_ward_type",
+    "test_get_wards_by_type_08_alternate_value_ward_type"
+   ]
+  }
+ ],
+ "mutants_generated": 7
+}

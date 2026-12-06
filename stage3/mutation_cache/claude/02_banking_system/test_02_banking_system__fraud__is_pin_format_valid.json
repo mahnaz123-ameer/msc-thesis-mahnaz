@@ -1,0 +1,256 @@
+{
+ "key": "ba1840942acaba9a32efca0da4e0e6ed62039774",
+ "module": "claude/02_banking_system/test_02_banking_system__fraud__is_pin_format_valid.py",
+ "target": "02_banking_system__fraud__is_pin_format_valid",
+ "target_file": "research_projects/02_banking_system/fraud.py",
+ "function": "is_pin_format_valid",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_valid_string_pins[0]": "passed",
+  "test_valid_string_pins[1]": "passed",
+  "test_valid_string_pins[2]": "passed",
+  "test_valid_integer_pin": "passed",
+  "test_valid_six_digit_integer_pin": "passed",
+  "test_leading_zeros_string_valid": "passed",
+  "test_leading_zeros_integer_loses_digits": "passed",
+  "test_three_digits_too_short": "passed",
+  "test_seven_digits_too_long": "passed",
+  "test_empty_string_invalid": "passed",
+  "test_letters_invalid": "passed",
+  "test_spaces_invalid": "passed",
+  "test_negative_integer_invalid": "passed",
+  "test_float_invalid": "passed",
+  "test_none_invalid": "passed",
+  "test_symbols_invalid": "passed",
+  "test_bool_invalid": "passed",
+  "test_list_invalid": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 93,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_string_pins[0]",
+    "test_valid_string_pins[1]",
+    "test_valid_string_pins[2]",
+    "test_valid_integer_pin",
+    "test_valid_six_digit_integer_pin",
+    "test_leading_zeros_string_valid",
+    "test_leading_zeros_integer_loses_digits",
+    "test_three_digits_too_short",
+    "test_seven_digits_too_long",
+    "test_empty_string_invalid",
+    "test_letters_invalid",
+    "test_spaces_invalid",
+    "test_negative_integer_invalid",
+    "test_float_invalid",
+    "test_none_invalid",
+    "test_symbols_invalid",
+    "test_bool_invalid",
+    "test_list_invalid"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 93,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_leading_zeros_integer_loses_digits",
+    "test_three_digits_too_short",
+    "test_seven_digits_too_long",
+    "test_letters_invalid",
+    "test_spaces_invalid",
+    "test_negative_integer_invalid",
+    "test_float_invalid",
+    "test_none_invalid",
+    "test_symbols_invalid",
+    "test_bool_invalid"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 93,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_string_pins[0]",
+    "test_valid_integer_pin",
+    "test_leading_zeros_string_valid"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 93,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_string_pins[0]",
+    "test_valid_string_pins[1]",
+    "test_valid_string_pins[2]",
+    "test_valid_integer_pin",
+    "test_valid_six_digit_integer_pin",
+    "test_leading_zeros_string_valid",
+    "test_leading_zeros_integer_loses_digits",
+    "test_three_digits_too_short"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 93,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_string_pins[1]",
+    "test_valid_string_pins[2]",
+    "test_valid_six_digit_integer_pin",
+    "test_leading_zeros_integer_loses_digits",
+    "test_three_digits_too_short"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 93,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_string_pins[1]",
+    "test_valid_string_pins[2]",
+    "test_valid_six_digit_integer_pin"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 93,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_string_pins[0]",
+    "test_valid_integer_pin",
+    "test_leading_zeros_string_valid",
+    "test_leading_zeros_integer_loses_digits",
+    "test_three_digits_too_short"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 93,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_string_pins[2]",
+    "test_valid_six_digit_integer_pin"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 93,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_string_pins[0]",
+    "test_valid_string_pins[1]",
+    "test_valid_string_pins[2]",
+    "test_valid_integer_pin",
+    "test_valid_six_digit_integer_pin",
+    "test_leading_zeros_string_valid",
+    "test_seven_digits_too_long"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 93,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_string_pins[0]",
+    "test_valid_string_pins[1]",
+    "test_valid_integer_pin",
+    "test_leading_zeros_string_valid",
+    "test_seven_digits_too_long"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 93,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_string_pins[0]",
+    "test_valid_string_pins[1]",
+    "test_valid_integer_pin",
+    "test_leading_zeros_string_valid"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 93,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_string_pins[2]",
+    "test_valid_six_digit_integer_pin",
+    "test_seven_digits_too_long"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 93,
+   "desc": "4 -> 5",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_string_pins[0]",
+    "test_valid_integer_pin",
+    "test_leading_zeros_string_valid"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 93,
+   "desc": "4 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_three_digits_too_short"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 93,
+   "desc": "6 -> 7",
+   "status": "ok",
+   "killed_by": [
+    "test_seven_digits_too_long"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 93,
+   "desc": "6 -> 5",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_string_pins[2]",
+    "test_valid_six_digit_integer_pin"
+   ]
+  }
+ ],
+ "mutants_generated": 16
+}

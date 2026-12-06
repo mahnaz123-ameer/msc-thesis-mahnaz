@@ -1,0 +1,82 @@
+{
+ "key": "d5dc140229963bef22211031023944bb0e5702f2",
+ "module": "claude/requests/test_requests__requests__internal_utils__to_native_string.py",
+ "target": "requests__requests._internal_utils__to_native_string",
+ "target_file": "research_projects/requests/src/requests/_internal_utils.py",
+ "function": "to_native_string",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_str_input_returned_unchanged": "passed",
+  "test_str_input_returns_same_object": "passed",
+  "test_bytes_input_decoded_with_ascii": "passed",
+  "test_empty_str": "passed",
+  "test_empty_bytes": "passed",
+  "test_non_ascii_str_returned_unchanged": "passed",
+  "test_str_ignores_encoding_argument": "passed",
+  "test_utf8_bytes_with_utf8_encoding": "passed",
+  "test_latin1_bytes_with_latin1_encoding": "passed",
+  "test_bytearray_is_decoded": "passed",
+  "test_non_ascii_bytes_with_default_encoding_raises": "passed",
+  "test_unknown_encoding_raises_lookup_error": "passed",
+  "test_int_input_raises_attribute_error": "passed",
+  "test_none_input_raises_attribute_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 26,
+   "desc": "'ascii' -> 'XXasciiXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_bytes_input_decoded_with_ascii",
+    "test_bytearray_is_decoded",
+    "test_non_ascii_bytes_with_default_encoding_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "COI",
+   "line": 31,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_str_input_returned_unchanged",
+    "test_str_input_returns_same_object",
+    "test_bytes_input_decoded_with_ascii",
+    "test_empty_str",
+    "test_empty_bytes",
+    "test_non_ascii_str_returned_unchanged",
+    "test_str_ignores_encoding_argument",
+    "test_utf8_bytes_with_utf8_encoding",
+    "test_latin1_bytes_with_latin1_encoding",
+    "test_bytearray_is_decoded",
+    "test_non_ascii_bytes_with_default_encoding_raises",
+    "test_unknown_encoding_raises_lookup_error",
+    "test_int_input_raises_attribute_error",
+    "test_none_input_raises_attribute_error"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 36,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_str_input_returned_unchanged",
+    "test_str_input_returns_same_object",
+    "test_bytes_input_decoded_with_ascii",
+    "test_empty_str",
+    "test_empty_bytes",
+    "test_non_ascii_str_returned_unchanged",
+    "test_str_ignores_encoding_argument",
+    "test_utf8_bytes_with_utf8_encoding",
+    "test_latin1_bytes_with_latin1_encoding",
+    "test_bytearray_is_decoded"
+   ]
+  }
+ ],
+ "mutants_generated": 3
+}

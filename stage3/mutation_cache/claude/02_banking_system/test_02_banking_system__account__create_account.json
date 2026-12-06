@@ -1,0 +1,853 @@
+{
+ "key": "386c3bc5a7d729b19086298f31b43cc9c86a9503",
+ "module": "claude/02_banking_system/test_02_banking_system__account__create_account.py",
+ "target": "02_banking_system__account__create_account",
+ "target_file": "research_projects/02_banking_system/account.py",
+ "function": "create_account",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_create_default_savings_account": "passed",
+  "test_create_each_type_at_minimum[0]": "passed",
+  "test_create_each_type_at_minimum[1]": "passed",
+  "test_create_each_type_at_minimum[2]": "passed",
+  "test_create_each_type_at_minimum[3]": "passed",
+  "test_create_below_minimum_rejected[0]": "passed",
+  "test_create_below_minimum_rejected[1]": "passed",
+  "test_create_below_minimum_rejected[2]": "passed",
+  "test_default_deposit_for_savings_fails_minimum": "passed",
+  "test_student_with_zero_default_deposit": "passed",
+  "test_duplicate_account_rejected": "passed",
+  "test_negative_deposit_rejected": "passed",
+  "test_negative_deposit_checked_before_type": "passed",
+  "test_invalid_type_rejected": "passed",
+  "test_type_is_case_sensitive": "passed",
+  "test_transactions_list_is_independent_per_account": "passed",
+  "test_float_deposit_above_minimum": "passed",
+  "test_none_deposit_raises": "passed",
+  "test_none_accounts_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 7,
+   "desc": "'savings' -> 'XXsavingsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_create_default_savings_account",
+    "test_default_deposit_for_savings_fails_minimum"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 7,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_student_with_zero_default_deposit"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 7,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_default_deposit_for_savings_fails_minimum",
+    "test_student_with_zero_default_deposit"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "COI",
+   "line": 9,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_create_default_savings_account",
+    "test_create_each_type_at_minimum[0]",
+    "test_create_each_type_at_minimum[1]",
+    "test_create_each_type_at_minimum[2]",
+    "test_create_each_type_at_minimum[3]",
+    "test_create_below_minimum_rejected[0]",
+    "test_create_below_minimum_rejected[1]",
+    "test_create_below_minimum_rejected[2]",
+    "test_default_deposit_for_savings_fails_minimum",
+    "test_student_with_zero_default_deposit",
+    "test_duplicate_account_rejected",
+    "test_negative_deposit_rejected",
+    "test_negative_deposit_checked_before_type",
+    "test_invalid_type_rejected",
+    "test_type_is_case_sensitive",
+    "test_transactions_list_is_independent_per_account",
+    "test_float_deposit_above_minimum",
+    "test_none_deposit_raises"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 9,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_create_default_savings_account",
+    "test_create_each_type_at_minimum[0]",
+    "test_create_each_type_at_minimum[1]",
+    "test_create_each_type_at_minimum[2]",
+    "test_create_each_type_at_minimum[3]",
+    "test_create_below_minimum_rejected[0]",
+    "test_create_below_minimum_rejected[1]",
+    "test_create_below_minimum_rejected[2]",
+    "test_default_deposit_for_savings_fails_minimum",
+    "test_student_with_zero_default_deposit",
+    "test_duplicate_account_rejected",
+    "test_negative_deposit_rejected",
+    "test_negative_deposit_checked_before_type",
+    "test_invalid_type_rejected",
+    "test_type_is_case_sensitive",
+    "test_transactions_list_is_independent_per_account",
+    "test_float_deposit_above_minimum",
+    "test_none_deposit_raises"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "RVR",
+   "line": 10,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_duplicate_account_rejected"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 10,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_duplicate_account_rejected"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 10,
+   "desc": "'Account already exists' -> 'XXAccount already existsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_duplicate_account_rejected"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "COI",
+   "line": 11,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_create_default_savings_account",
+    "test_create_each_type_at_minimum[0]",
+    "test_create_each_type_at_minimum[1]",
+    "test_create_each_type_at_minimum[2]",
+    "test_create_each_type_at_minimum[3]",
+    "test_create_below_minimum_rejected[0]",
+    "test_create_below_minimum_rejected[1]",
+    "test_create_below_minimum_rejected[2]",
+    "test_default_deposit_for_savings_fails_minimum",
+    "test_student_with_zero_default_deposit",
+    "test_negative_deposit_rejected",
+    "test_negative_deposit_checked_before_type",
+    "test_invalid_type_rejected",
+    "test_type_is_case_sensitive",
+    "test_transactions_list_is_independent_per_account",
+    "test_float_deposit_above_minimum"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 11,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_create_each_type_at_minimum[3]",
+    "test_default_deposit_for_savings_fails_minimum",
+    "test_student_with_zero_default_deposit",
+    "test_transactions_list_is_independent_per_account"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 11,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_create_default_savings_account",
+    "test_create_each_type_at_minimum[0]",
+    "test_create_each_type_at_minimum[1]",
+    "test_create_each_type_at_minimum[2]",
+    "test_create_below_minimum_rejected[0]",
+    "test_create_below_minimum_rejected[1]",
+    "test_create_below_minimum_rejected[2]",
+    "test_negative_deposit_rejected",
+    "test_negative_deposit_checked_before_type",
+    "test_invalid_type_rejected",
+    "test_type_is_case_sensitive",
+    "test_float_deposit_above_minimum"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 11,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_create_default_savings_account",
+    "test_create_each_type_at_minimum[0]",
+    "test_create_each_type_at_minimum[1]",
+    "test_create_each_type_at_minimum[2]",
+    "test_create_each_type_at_minimum[3]",
+    "test_create_below_minimum_rejected[0]",
+    "test_create_below_minimum_rejected[1]",
+    "test_create_below_minimum_rejected[2]",
+    "test_default_deposit_for_savings_fails_minimum",
+    "test_student_with_zero_default_deposit",
+    "test_negative_deposit_rejected",
+    "test_negative_deposit_checked_before_type",
+    "test_invalid_type_rejected",
+    "test_type_is_case_sensitive",
+    "test_transactions_list_is_independent_per_account",
+    "test_float_deposit_above_minimum"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 11,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_create_each_type_at_minimum[3]",
+    "test_default_deposit_for_savings_fails_minimum",
+    "test_student_with_zero_default_deposit",
+    "test_negative_deposit_rejected",
+    "test_negative_deposit_checked_before_type",
+    "test_transactions_list_is_independent_per_account"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 11,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_create_default_savings_account",
+    "test_create_each_type_at_minimum[0]",
+    "test_create_each_type_at_minimum[1]",
+    "test_create_each_type_at_minimum[2]",
+    "test_create_below_minimum_rejected[0]",
+    "test_create_below_minimum_rejected[1]",
+    "test_create_below_minimum_rejected[2]",
+    "test_invalid_type_rejected",
+    "test_type_is_case_sensitive",
+    "test_float_deposit_above_minimum",
+    "test_none_deposit_raises"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 11,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_create_each_type_at_minimum[3]",
+    "test_default_deposit_for_savings_fails_minimum",
+    "test_student_with_zero_default_deposit",
+    "test_transactions_list_is_independent_per_account"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 11,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_deposit_rejected",
+    "test_negative_deposit_checked_before_type"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "RVR",
+   "line": 12,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_deposit_rejected",
+    "test_negative_deposit_checked_before_type"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 12,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_deposit_rejected",
+    "test_negative_deposit_checked_before_type"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 12,
+   "desc": "'Initial deposit cannot be negative' -> 'XXInitial deposit cannot be negativeXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_deposit_rejected",
+    "test_negative_deposit_checked_before_type"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 13,
+   "desc": "'savings' -> 'XXsavingsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_create_default_savings_account",
+    "test_create_each_type_at_minimum[0]",
+    "test_create_below_minimum_rejected[0]",
+    "test_default_deposit_for_savings_fails_minimum"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 13,
+   "desc": "'current' -> 'XXcurrentXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_create_each_type_at_minimum[1]",
+    "test_create_below_minimum_rejected[1]",
+    "test_float_deposit_above_minimum"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 13,
+   "desc": "'fixed_deposit' -> 'XXfixed_depositXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_create_each_type_at_minimum[2]",
+    "test_create_below_minimum_rejected[2]"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 13,
+   "desc": "'student' -> 'XXstudentXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_create_each_type_at_minimum[3]",
+    "test_student_with_zero_default_deposit",
+    "test_transactions_list_is_independent_per_account"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "COI",
+   "line": 14,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_create_default_savings_account",
+    "test_create_each_type_at_minimum[0]",
+    "test_create_each_type_at_minimum[1]",
+    "test_create_each_type_at_minimum[2]",
+    "test_create_each_type_at_minimum[3]",
+    "test_create_below_minimum_rejected[0]",
+    "test_create_below_minimum_rejected[1]",
+    "test_create_below_minimum_rejected[2]",
+    "test_default_deposit_for_savings_fails_minimum",
+    "test_student_with_zero_default_deposit",
+    "test_invalid_type_rejected",
+    "test_type_is_case_sensitive",
+    "test_transactions_list_is_independent_per_account",
+    "test_float_deposit_above_minimum"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "ROR",
+   "line": 14,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_create_default_savings_account",
+    "test_create_each_type_at_minimum[0]",
+    "test_create_each_type_at_minimum[1]",
+    "test_create_each_type_at_minimum[2]",
+    "test_create_each_type_at_minimum[3]",
+    "test_create_below_minimum_rejected[0]",
+    "test_create_below_minimum_rejected[1]",
+    "test_create_below_minimum_rejected[2]",
+    "test_default_deposit_for_savings_fails_minimum",
+    "test_student_with_zero_default_deposit",
+    "test_invalid_type_rejected",
+    "test_type_is_case_sensitive",
+    "test_transactions_list_is_independent_per_account",
+    "test_float_deposit_above_minimum"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "RVR",
+   "line": 15,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_type_rejected",
+    "test_type_is_case_sensitive"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 15,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_type_rejected",
+    "test_type_is_case_sensitive"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 15,
+   "desc": "'Invalid account type' -> 'XXInvalid account typeXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_type_rejected",
+    "test_type_is_case_sensitive"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 16,
+   "desc": "'savings' -> 'XXsavingsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_create_default_savings_account",
+    "test_create_each_type_at_minimum[0]",
+    "test_create_below_minimum_rejected[0]",
+    "test_default_deposit_for_savings_fails_minimum"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "CRP",
+   "line": 16,
+   "desc": "'current' -> 'XXcurrentXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_create_each_type_at_minimum[1]",
+    "test_create_below_minimum_rejected[1]",
+    "test_float_deposit_above_minimum"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "CRP",
+   "line": 16,
+   "desc": "'fixed_deposit' -> 'XXfixed_depositXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_create_each_type_at_minimum[2]",
+    "test_create_below_minimum_rejected[2]"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "CRP",
+   "line": 16,
+   "desc": "'student' -> 'XXstudentXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_create_each_type_at_minimum[3]",
+    "test_student_with_zero_default_deposit",
+    "test_transactions_list_is_independent_per_account"
+   ]
+  },
+  {
+   "id": "m032",
+   "op": "CRP",
+   "line": 16,
+   "desc": "500 -> 501",
+   "status": "ok",
+   "killed_by": [
+    "test_create_default_savings_account",
+    "test_create_each_type_at_minimum[0]",
+    "test_create_below_minimum_rejected[0]",
+    "test_default_deposit_for_savings_fails_minimum"
+   ]
+  },
+  {
+   "id": "m033",
+   "op": "CRP",
+   "line": 16,
+   "desc": "500 -> 499",
+   "status": "ok",
+   "killed_by": [
+    "test_create_below_minimum_rejected[0]",
+    "test_default_deposit_for_savings_fails_minimum"
+   ]
+  },
+  {
+   "id": "m034",
+   "op": "CRP",
+   "line": 16,
+   "desc": "1000 -> 1001",
+   "status": "ok",
+   "killed_by": [
+    "test_create_each_type_at_minimum[1]",
+    "test_create_below_minimum_rejected[1]",
+    "test_float_deposit_above_minimum"
+   ]
+  },
+  {
+   "id": "m035",
+   "op": "CRP",
+   "line": 16,
+   "desc": "1000 -> 999",
+   "status": "ok",
+   "killed_by": [
+    "test_create_below_minimum_rejected[1]"
+   ]
+  },
+  {
+   "id": "m036",
+   "op": "CRP",
+   "line": 16,
+   "desc": "5000 -> 5001",
+   "status": "ok",
+   "killed_by": [
+    "test_create_each_type_at_minimum[2]",
+    "test_create_below_minimum_rejected[2]"
+   ]
+  },
+  {
+   "id": "m037",
+   "op": "CRP",
+   "line": 16,
+   "desc": "5000 -> 4999",
+   "status": "ok",
+   "killed_by": [
+    "test_create_below_minimum_rejected[2]"
+   ]
+  },
+  {
+   "id": "m038",
+   "op": "CRP",
+   "line": 16,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_create_each_type_at_minimum[3]",
+    "test_student_with_zero_default_deposit",
+    "test_transactions_list_is_independent_per_account"
+   ]
+  },
+  {
+   "id": "m039",
+   "op": "CRP",
+   "line": 16,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m040",
+   "op": "COI",
+   "line": 17,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_create_default_savings_account",
+    "test_create_each_type_at_minimum[0]",
+    "test_create_each_type_at_minimum[1]",
+    "test_create_each_type_at_minimum[2]",
+    "test_create_each_type_at_minimum[3]",
+    "test_create_below_minimum_rejected[0]",
+    "test_create_below_minimum_rejected[1]",
+    "test_create_below_minimum_rejected[2]",
+    "test_default_deposit_for_savings_fails_minimum",
+    "test_student_with_zero_default_deposit",
+    "test_transactions_list_is_independent_per_account",
+    "test_float_deposit_above_minimum"
+   ]
+  },
+  {
+   "id": "m041",
+   "op": "ROR",
+   "line": 17,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_create_default_savings_account",
+    "test_create_each_type_at_minimum[0]",
+    "test_create_each_type_at_minimum[1]",
+    "test_create_each_type_at_minimum[2]",
+    "test_create_each_type_at_minimum[3]",
+    "test_student_with_zero_default_deposit",
+    "test_transactions_list_is_independent_per_account"
+   ]
+  },
+  {
+   "id": "m042",
+   "op": "ROR",
+   "line": 17,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_create_below_minimum_rejected[0]",
+    "test_create_below_minimum_rejected[1]",
+    "test_create_below_minimum_rejected[2]",
+    "test_default_deposit_for_savings_fails_minimum",
+    "test_float_deposit_above_minimum"
+   ]
+  },
+  {
+   "id": "m043",
+   "op": "ROR",
+   "line": 17,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_create_default_savings_account",
+    "test_create_each_type_at_minimum[0]",
+    "test_create_each_type_at_minimum[1]",
+    "test_create_each_type_at_minimum[2]",
+    "test_create_each_type_at_minimum[3]",
+    "test_create_below_minimum_rejected[0]",
+    "test_create_below_minimum_rejected[1]",
+    "test_create_below_minimum_rejected[2]",
+    "test_default_deposit_for_savings_fails_minimum",
+    "test_student_with_zero_default_deposit",
+    "test_transactions_list_is_independent_per_account",
+    "test_float_deposit_above_minimum"
+   ]
+  },
+  {
+   "id": "m044",
+   "op": "ROR",
+   "line": 17,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_create_default_savings_account",
+    "test_create_each_type_at_minimum[0]",
+    "test_create_each_type_at_minimum[1]",
+    "test_create_each_type_at_minimum[2]",
+    "test_create_each_type_at_minimum[3]",
+    "test_create_below_minimum_rejected[0]",
+    "test_create_below_minimum_rejected[1]",
+    "test_create_below_minimum_rejected[2]",
+    "test_default_deposit_for_savings_fails_minimum",
+    "test_student_with_zero_default_deposit",
+    "test_transactions_list_is_independent_per_account"
+   ]
+  },
+  {
+   "id": "m045",
+   "op": "ROR",
+   "line": 17,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_float_deposit_above_minimum"
+   ]
+  },
+  {
+   "id": "m046",
+   "op": "RVR",
+   "line": 18,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_create_below_minimum_rejected[0]",
+    "test_create_below_minimum_rejected[1]",
+    "test_create_below_minimum_rejected[2]",
+    "test_default_deposit_for_savings_fails_minimum"
+   ]
+  },
+  {
+   "id": "m047",
+   "op": "CRP",
+   "line": 18,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_create_below_minimum_rejected[0]",
+    "test_create_below_minimum_rejected[1]",
+    "test_create_below_minimum_rejected[2]",
+    "test_default_deposit_for_savings_fails_minimum"
+   ]
+  },
+  {
+   "id": "m048",
+   "op": "CRP",
+   "line": 20,
+   "desc": "'name' -> 'XXnameXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_create_default_savings_account"
+   ]
+  },
+  {
+   "id": "m049",
+   "op": "CRP",
+   "line": 21,
+   "desc": "'type' -> 'XXtypeXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_create_default_savings_account",
+    "test_create_each_type_at_minimum[0]",
+    "test_create_each_type_at_minimum[1]",
+    "test_create_each_type_at_minimum[2]",
+    "test_create_each_type_at_minimum[3]"
+   ]
+  },
+  {
+   "id": "m050",
+   "op": "CRP",
+   "line": 22,
+   "desc": "'balance' -> 'XXbalanceXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_create_default_savings_account",
+    "test_create_each_type_at_minimum[0]",
+    "test_create_each_type_at_minimum[1]",
+    "test_create_each_type_at_minimum[2]",
+    "test_create_each_type_at_minimum[3]",
+    "test_student_with_zero_default_deposit",
+    "test_float_deposit_above_minimum"
+   ]
+  },
+  {
+   "id": "m051",
+   "op": "CRP",
+   "line": 23,
+   "desc": "'active' -> 'XXactiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_create_default_savings_account"
+   ]
+  },
+  {
+   "id": "m052",
+   "op": "CRP",
+   "line": 24,
+   "desc": "'frozen' -> 'XXfrozenXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_create_default_savings_account"
+   ]
+  },
+  {
+   "id": "m053",
+   "op": "CRP",
+   "line": 25,
+   "desc": "'transactions' -> 'XXtransactionsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_create_default_savings_account",
+    "test_transactions_list_is_independent_per_account"
+   ]
+  },
+  {
+   "id": "m054",
+   "op": "CRP",
+   "line": 23,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_create_default_savings_account"
+   ]
+  },
+  {
+   "id": "m055",
+   "op": "CRP",
+   "line": 24,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_create_default_savings_account"
+   ]
+  },
+  {
+   "id": "m056",
+   "op": "RVR",
+   "line": 27,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_create_default_savings_account",
+    "test_create_each_type_at_minimum[0]",
+    "test_create_each_type_at_minimum[1]",
+    "test_create_each_type_at_minimum[2]",
+    "test_create_each_type_at_minimum[3]",
+    "test_student_with_zero_default_deposit",
+    "test_float_deposit_above_minimum"
+   ]
+  },
+  {
+   "id": "m057",
+   "op": "CRP",
+   "line": 27,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_create_default_savings_account",
+    "test_create_each_type_at_minimum[0]",
+    "test_create_each_type_at_minimum[1]",
+    "test_create_each_type_at_minimum[2]",
+    "test_create_each_type_at_minimum[3]",
+    "test_student_with_zero_default_deposit",
+    "test_float_deposit_above_minimum"
+   ]
+  },
+  {
+   "id": "m058",
+   "op": "CRP",
+   "line": 27,
+   "desc": "'Account created' -> 'XXAccount createdXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_create_default_savings_account",
+    "test_create_each_type_at_minimum[0]",
+    "test_create_each_type_at_minimum[1]",
+    "test_create_each_type_at_minimum[2]",
+    "test_create_each_type_at_minimum[3]",
+    "test_student_with_zero_default_deposit"
+   ]
+  }
+ ],
+ "mutants_generated": 59
+}

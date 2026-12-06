@@ -1,0 +1,55 @@
+{
+ "key": "ec36be545bb4551cec1f84c5b53a7e7afa834059",
+ "module": "claude/03_hospital_management/test_03_hospital_management__lab__has_critical_results.py",
+ "target": "03_hospital_management__lab__has_critical_results",
+ "target_file": "research_projects/03_hospital_management/lab.py",
+ "function": "has_critical_results",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_critical_test_with_abnormal_result_returns_true": "failed",
+  "test_one_of_several_critical_tests_abnormal": "failed",
+  "test_critical_test_with_normal_result_returns_false": "passed",
+  "test_all_results_normal_returns_false": "passed",
+  "test_critical_test_not_in_order_returns_false": "passed",
+  "test_empty_critical_tests_returns_false": "passed",
+  "test_critical_tests_as_tuple": "failed",
+  "test_critical_tests_as_set": "failed",
+  "test_test_name_case_sensitive": "passed",
+  "test_returns_bool": "passed",
+  "test_does_not_modify_orders": "passed",
+  "test_none_critical_tests_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 63,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_critical_test_with_normal_result_returns_false",
+    "test_all_results_normal_returns_false",
+    "test_critical_test_not_in_order_returns_false",
+    "test_empty_critical_tests_returns_false",
+    "test_test_name_case_sensitive",
+    "test_returns_bool",
+    "test_none_critical_tests_raises_type_error"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 63,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_critical_test_with_normal_result_returns_false",
+    "test_all_results_normal_returns_false",
+    "test_critical_test_not_in_order_returns_false",
+    "test_test_name_case_sensitive"
+   ]
+  }
+ ],
+ "mutants_generated": 2
+}

@@ -1,0 +1,443 @@
+{
+ "key": "08436f5bb34001ee7108b19ffe33619421ced103",
+ "module": "claude/02_banking_system/test_02_banking_system__account__check_minimum_balance.py",
+ "target": "02_banking_system__account__check_minimum_balance",
+ "target_file": "research_projects/02_banking_system/account.py",
+ "function": "check_minimum_balance",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_missing_account_returns_false": "passed",
+  "test_missing_account_among_others_returns_false": "passed",
+  "test_exactly_at_minimum_is_ok[0]": "passed",
+  "test_exactly_at_minimum_is_ok[1]": "passed",
+  "test_exactly_at_minimum_is_ok[2]": "passed",
+  "test_exactly_at_minimum_is_ok[3]": "passed",
+  "test_just_below_minimum_fails[0]": "passed",
+  "test_just_below_minimum_fails[1]": "passed",
+  "test_just_below_minimum_fails[2]": "passed",
+  "test_above_minimum_is_ok[0]": "passed",
+  "test_above_minimum_is_ok[1]": "passed",
+  "test_above_minimum_is_ok[2]": "passed",
+  "test_above_minimum_is_ok[3]": "passed",
+  "test_student_zero_balance_is_ok": "passed",
+  "test_student_negative_balance_fails": "passed",
+  "test_unknown_type_defaults_to_zero_minimum": "passed",
+  "test_unknown_type_negative_balance_fails": "passed",
+  "test_type_is_case_sensitive": "passed",
+  "test_large_balance_ok": "passed",
+  "test_does_not_modify_accounts": "passed",
+  "test_checks_only_requested_account": "passed",
+  "test_missing_balance_key_raises": "passed",
+  "test_missing_type_key_raises": "passed",
+  "test_non_numeric_balance_raises": "passed",
+  "test_none_accounts_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 124,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_missing_account_returns_false",
+    "test_missing_account_among_others_returns_false",
+    "test_exactly_at_minimum_is_ok[0]",
+    "test_exactly_at_minimum_is_ok[1]",
+    "test_exactly_at_minimum_is_ok[2]",
+    "test_exactly_at_minimum_is_ok[3]",
+    "test_above_minimum_is_ok[0]",
+    "test_above_minimum_is_ok[1]",
+    "test_above_minimum_is_ok[2]",
+    "test_above_minimum_is_ok[3]",
+    "test_student_zero_balance_is_ok",
+    "test_unknown_type_defaults_to_zero_minimum",
+    "test_type_is_case_sensitive",
+    "test_large_balance_ok",
+    "test_checks_only_requested_account",
+    "test_missing_balance_key_raises",
+    "test_missing_type_key_raises",
+    "test_non_numeric_balance_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 124,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_missing_account_returns_false",
+    "test_missing_account_among_others_returns_false",
+    "test_exactly_at_minimum_is_ok[0]",
+    "test_exactly_at_minimum_is_ok[1]",
+    "test_exactly_at_minimum_is_ok[2]",
+    "test_exactly_at_minimum_is_ok[3]",
+    "test_above_minimum_is_ok[0]",
+    "test_above_minimum_is_ok[1]",
+    "test_above_minimum_is_ok[2]",
+    "test_above_minimum_is_ok[3]",
+    "test_student_zero_balance_is_ok",
+    "test_unknown_type_defaults_to_zero_minimum",
+    "test_type_is_case_sensitive",
+    "test_large_balance_ok",
+    "test_checks_only_requested_account",
+    "test_missing_balance_key_raises",
+    "test_missing_type_key_raises",
+    "test_non_numeric_balance_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 125,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_missing_account_returns_false",
+    "test_missing_account_among_others_returns_false"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 125,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_missing_account_returns_false",
+    "test_missing_account_among_others_returns_false"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 126,
+   "desc": "'savings' -> 'XXsavingsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_just_below_minimum_fails[0]",
+    "test_checks_only_requested_account"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 126,
+   "desc": "'current' -> 'XXcurrentXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_just_below_minimum_fails[1]"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 126,
+   "desc": "'fixed_deposit' -> 'XXfixed_depositXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_just_below_minimum_fails[2]"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 126,
+   "desc": "'student' -> 'XXstudentXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 126,
+   "desc": "500 -> 501",
+   "status": "ok",
+   "killed_by": [
+    "test_exactly_at_minimum_is_ok[0]"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 126,
+   "desc": "500 -> 499",
+   "status": "ok",
+   "killed_by": [
+    "test_just_below_minimum_fails[0]"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 126,
+   "desc": "1000 -> 1001",
+   "status": "ok",
+   "killed_by": [
+    "test_exactly_at_minimum_is_ok[1]"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 126,
+   "desc": "1000 -> 999",
+   "status": "ok",
+   "killed_by": [
+    "test_just_below_minimum_fails[1]"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 126,
+   "desc": "5000 -> 5001",
+   "status": "ok",
+   "killed_by": [
+    "test_exactly_at_minimum_is_ok[2]"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 126,
+   "desc": "5000 -> 4999",
+   "status": "ok",
+   "killed_by": [
+    "test_just_below_minimum_fails[2]"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 126,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_exactly_at_minimum_is_ok[3]",
+    "test_student_zero_balance_is_ok"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 126,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_student_negative_balance_fails"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "RVR",
+   "line": 128,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_exactly_at_minimum_is_ok[0]",
+    "test_exactly_at_minimum_is_ok[1]",
+    "test_exactly_at_minimum_is_ok[2]",
+    "test_exactly_at_minimum_is_ok[3]",
+    "test_just_below_minimum_fails[0]",
+    "test_just_below_minimum_fails[1]",
+    "test_just_below_minimum_fails[2]",
+    "test_above_minimum_is_ok[0]",
+    "test_above_minimum_is_ok[1]",
+    "test_above_minimum_is_ok[2]",
+    "test_above_minimum_is_ok[3]",
+    "test_student_zero_balance_is_ok",
+    "test_student_negative_balance_fails",
+    "test_unknown_type_defaults_to_zero_minimum",
+    "test_unknown_type_negative_balance_fails",
+    "test_type_is_case_sensitive",
+    "test_large_balance_ok",
+    "test_checks_only_requested_account",
+    "test_missing_balance_key_raises",
+    "test_missing_type_key_raises",
+    "test_non_numeric_balance_raises"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 128,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_exactly_at_minimum_is_ok[0]",
+    "test_exactly_at_minimum_is_ok[1]",
+    "test_exactly_at_minimum_is_ok[2]",
+    "test_exactly_at_minimum_is_ok[3]",
+    "test_just_below_minimum_fails[0]",
+    "test_just_below_minimum_fails[1]",
+    "test_just_below_minimum_fails[2]",
+    "test_above_minimum_is_ok[0]",
+    "test_above_minimum_is_ok[1]",
+    "test_above_minimum_is_ok[2]",
+    "test_above_minimum_is_ok[3]",
+    "test_student_zero_balance_is_ok",
+    "test_student_negative_balance_fails",
+    "test_unknown_type_defaults_to_zero_minimum",
+    "test_unknown_type_negative_balance_fails",
+    "test_type_is_case_sensitive",
+    "test_large_balance_ok",
+    "test_checks_only_requested_account"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 128,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_just_below_minimum_fails[0]",
+    "test_just_below_minimum_fails[1]",
+    "test_just_below_minimum_fails[2]",
+    "test_above_minimum_is_ok[0]",
+    "test_above_minimum_is_ok[1]",
+    "test_above_minimum_is_ok[2]",
+    "test_above_minimum_is_ok[3]",
+    "test_student_negative_balance_fails",
+    "test_unknown_type_negative_balance_fails",
+    "test_type_is_case_sensitive",
+    "test_large_balance_ok",
+    "test_checks_only_requested_account"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 128,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_exactly_at_minimum_is_ok[0]",
+    "test_exactly_at_minimum_is_ok[1]",
+    "test_exactly_at_minimum_is_ok[2]",
+    "test_exactly_at_minimum_is_ok[3]",
+    "test_student_zero_balance_is_ok",
+    "test_unknown_type_defaults_to_zero_minimum"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 128,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_above_minimum_is_ok[0]",
+    "test_above_minimum_is_ok[1]",
+    "test_above_minimum_is_ok[2]",
+    "test_above_minimum_is_ok[3]",
+    "test_type_is_case_sensitive",
+    "test_large_balance_ok",
+    "test_checks_only_requested_account",
+    "test_non_numeric_balance_raises"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 128,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_exactly_at_minimum_is_ok[0]",
+    "test_exactly_at_minimum_is_ok[1]",
+    "test_exactly_at_minimum_is_ok[2]",
+    "test_exactly_at_minimum_is_ok[3]",
+    "test_just_below_minimum_fails[0]",
+    "test_just_below_minimum_fails[1]",
+    "test_just_below_minimum_fails[2]",
+    "test_student_zero_balance_is_ok",
+    "test_student_negative_balance_fails",
+    "test_unknown_type_defaults_to_zero_minimum",
+    "test_unknown_type_negative_balance_fails",
+    "test_checks_only_requested_account",
+    "test_non_numeric_balance_raises"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 128,
+   "desc": "'balance' -> 'XXbalanceXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_exactly_at_minimum_is_ok[0]",
+    "test_exactly_at_minimum_is_ok[1]",
+    "test_exactly_at_minimum_is_ok[2]",
+    "test_exactly_at_minimum_is_ok[3]",
+    "test_just_below_minimum_fails[0]",
+    "test_just_below_minimum_fails[1]",
+    "test_just_below_minimum_fails[2]",
+    "test_above_minimum_is_ok[0]",
+    "test_above_minimum_is_ok[1]",
+    "test_above_minimum_is_ok[2]",
+    "test_above_minimum_is_ok[3]",
+    "test_student_zero_balance_is_ok",
+    "test_student_negative_balance_fails",
+    "test_unknown_type_defaults_to_zero_minimum",
+    "test_unknown_type_negative_balance_fails",
+    "test_type_is_case_sensitive",
+    "test_large_balance_ok",
+    "test_does_not_modify_accounts",
+    "test_checks_only_requested_account",
+    "test_non_numeric_balance_raises"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 128,
+   "desc": "'type' -> 'XXtypeXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_exactly_at_minimum_is_ok[0]",
+    "test_exactly_at_minimum_is_ok[1]",
+    "test_exactly_at_minimum_is_ok[2]",
+    "test_exactly_at_minimum_is_ok[3]",
+    "test_just_below_minimum_fails[0]",
+    "test_just_below_minimum_fails[1]",
+    "test_just_below_minimum_fails[2]",
+    "test_above_minimum_is_ok[0]",
+    "test_above_minimum_is_ok[1]",
+    "test_above_minimum_is_ok[2]",
+    "test_above_minimum_is_ok[3]",
+    "test_student_zero_balance_is_ok",
+    "test_student_negative_balance_fails",
+    "test_unknown_type_defaults_to_zero_minimum",
+    "test_unknown_type_negative_balance_fails",
+    "test_type_is_case_sensitive",
+    "test_large_balance_ok",
+    "test_does_not_modify_accounts",
+    "test_checks_only_requested_account",
+    "test_non_numeric_balance_raises"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 128,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_type_defaults_to_zero_minimum"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 128,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 26
+}

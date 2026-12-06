@@ -1,0 +1,576 @@
+{
+ "key": "ee0643ac46efa79ef7c0c1432c2bde9759f348e1",
+ "module": "claude/fastapi/test_fastapi__fastapi_utils__is_body_allowed_for_status_code.py",
+ "target": "fastapi__fastapi.utils__is_body_allowed_for_status_code",
+ "target_file": "research_projects/fastapi/fastapi/utils.py",
+ "function": "is_body_allowed_for_status_code",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_none_allowed": "passed",
+  "test_regular_codes_allowed[0]": "passed",
+  "test_regular_codes_allowed[1]": "passed",
+  "test_regular_codes_allowed[2]": "passed",
+  "test_regular_codes_allowed[3]": "passed",
+  "test_regular_codes_allowed[4]": "passed",
+  "test_regular_codes_allowed[5]": "passed",
+  "test_regular_codes_allowed[6]": "passed",
+  "test_informational_not_allowed[0]": "passed",
+  "test_informational_not_allowed[1]": "passed",
+  "test_informational_not_allowed[2]": "passed",
+  "test_informational_not_allowed[3]": "passed",
+  "test_informational_not_allowed[4]": "passed",
+  "test_no_content_codes_not_allowed[0]": "passed",
+  "test_no_content_codes_not_allowed[1]": "passed",
+  "test_no_content_codes_not_allowed[2]": "passed",
+  "test_boundary_200_allowed": "passed",
+  "test_boundary_199_not_allowed": "passed",
+  "test_206_allowed": "passed",
+  "test_303_and_305_allowed": "passed",
+  "test_patterned_strings_allowed[0]": "passed",
+  "test_patterned_strings_allowed[1]": "passed",
+  "test_patterned_strings_allowed[2]": "passed",
+  "test_patterned_strings_allowed[3]": "passed",
+  "test_patterned_strings_allowed[4]": "passed",
+  "test_patterned_strings_allowed[5]": "passed",
+  "test_string_numeric_allowed": "passed",
+  "test_string_numeric_204_not_allowed": "passed",
+  "test_string_numeric_100_not_allowed": "passed",
+  "test_zero_and_negative_not_allowed": "passed",
+  "test_large_code_allowed": "passed",
+  "test_lowercase_pattern_invalid": "passed",
+  "test_non_numeric_string_raises": "passed",
+  "test_empty_string_raises": "passed",
+  "test_list_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 27,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_none_allowed",
+    "test_informational_not_allowed[0]",
+    "test_informational_not_allowed[1]",
+    "test_informational_not_allowed[2]",
+    "test_informational_not_allowed[3]",
+    "test_informational_not_allowed[4]",
+    "test_no_content_codes_not_allowed[0]",
+    "test_no_content_codes_not_allowed[1]",
+    "test_no_content_codes_not_allowed[2]",
+    "test_boundary_199_not_allowed",
+    "test_string_numeric_204_not_allowed",
+    "test_string_numeric_100_not_allowed",
+    "test_zero_and_negative_not_allowed",
+    "test_lowercase_pattern_invalid",
+    "test_non_numeric_string_raises",
+    "test_empty_string_raises",
+    "test_list_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 27,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": [
+    "test_none_allowed",
+    "test_informational_not_allowed[0]",
+    "test_informational_not_allowed[1]",
+    "test_informational_not_allowed[2]",
+    "test_informational_not_allowed[3]",
+    "test_informational_not_allowed[4]",
+    "test_no_content_codes_not_allowed[0]",
+    "test_no_content_codes_not_allowed[1]",
+    "test_no_content_codes_not_allowed[2]",
+    "test_boundary_199_not_allowed",
+    "test_string_numeric_204_not_allowed",
+    "test_string_numeric_100_not_allowed",
+    "test_zero_and_negative_not_allowed",
+    "test_lowercase_pattern_invalid",
+    "test_non_numeric_string_raises",
+    "test_empty_string_raises",
+    "test_list_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 28,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_none_allowed"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 28,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_none_allowed"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "COI",
+   "line": 30,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_informational_not_allowed[0]",
+    "test_informational_not_allowed[1]",
+    "test_informational_not_allowed[2]",
+    "test_informational_not_allowed[3]",
+    "test_informational_not_allowed[4]",
+    "test_no_content_codes_not_allowed[0]",
+    "test_no_content_codes_not_allowed[1]",
+    "test_no_content_codes_not_allowed[2]",
+    "test_boundary_199_not_allowed",
+    "test_patterned_strings_allowed[0]",
+    "test_patterned_strings_allowed[1]",
+    "test_patterned_strings_allowed[2]",
+    "test_patterned_strings_allowed[3]",
+    "test_patterned_strings_allowed[4]",
+    "test_patterned_strings_allowed[5]",
+    "test_string_numeric_204_not_allowed",
+    "test_string_numeric_100_not_allowed",
+    "test_zero_and_negative_not_allowed",
+    "test_lowercase_pattern_invalid",
+    "test_non_numeric_string_raises",
+    "test_empty_string_raises"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 30,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_informational_not_allowed[0]",
+    "test_informational_not_allowed[1]",
+    "test_informational_not_allowed[2]",
+    "test_informational_not_allowed[3]",
+    "test_informational_not_allowed[4]",
+    "test_no_content_codes_not_allowed[0]",
+    "test_no_content_codes_not_allowed[1]",
+    "test_no_content_codes_not_allowed[2]",
+    "test_boundary_199_not_allowed",
+    "test_patterned_strings_allowed[0]",
+    "test_patterned_strings_allowed[1]",
+    "test_patterned_strings_allowed[2]",
+    "test_patterned_strings_allowed[3]",
+    "test_patterned_strings_allowed[4]",
+    "test_patterned_strings_allowed[5]",
+    "test_string_numeric_204_not_allowed",
+    "test_string_numeric_100_not_allowed",
+    "test_zero_and_negative_not_allowed",
+    "test_lowercase_pattern_invalid",
+    "test_non_numeric_string_raises",
+    "test_empty_string_raises"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 31,
+   "desc": "'default' -> 'XXdefaultXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_patterned_strings_allowed[0]"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 32,
+   "desc": "'1XX' -> 'XX1XXXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_patterned_strings_allowed[1]"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 33,
+   "desc": "'2XX' -> 'XX2XXXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_patterned_strings_allowed[2]"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 34,
+   "desc": "'3XX' -> 'XX3XXXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_patterned_strings_allowed[3]"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 35,
+   "desc": "'4XX' -> 'XX4XXXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_patterned_strings_allowed[4]"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 36,
+   "desc": "'5XX' -> 'XX5XXXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_patterned_strings_allowed[5]"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "RVR",
+   "line": 38,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_patterned_strings_allowed[0]",
+    "test_patterned_strings_allowed[1]",
+    "test_patterned_strings_allowed[2]",
+    "test_patterned_strings_allowed[3]",
+    "test_patterned_strings_allowed[4]",
+    "test_patterned_strings_allowed[5]"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 38,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_patterned_strings_allowed[0]",
+    "test_patterned_strings_allowed[1]",
+    "test_patterned_strings_allowed[2]",
+    "test_patterned_strings_allowed[3]",
+    "test_patterned_strings_allowed[4]",
+    "test_patterned_strings_allowed[5]"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "RVR",
+   "line": 40,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_regular_codes_allowed[0]",
+    "test_regular_codes_allowed[1]",
+    "test_regular_codes_allowed[2]",
+    "test_regular_codes_allowed[3]",
+    "test_regular_codes_allowed[4]",
+    "test_regular_codes_allowed[5]",
+    "test_regular_codes_allowed[6]",
+    "test_informational_not_allowed[0]",
+    "test_informational_not_allowed[1]",
+    "test_informational_not_allowed[2]",
+    "test_informational_not_allowed[3]",
+    "test_informational_not_allowed[4]",
+    "test_no_content_codes_not_allowed[0]",
+    "test_no_content_codes_not_allowed[1]",
+    "test_no_content_codes_not_allowed[2]",
+    "test_boundary_200_allowed",
+    "test_boundary_199_not_allowed",
+    "test_206_allowed",
+    "test_303_and_305_allowed",
+    "test_string_numeric_allowed",
+    "test_string_numeric_204_not_allowed",
+    "test_string_numeric_100_not_allowed",
+    "test_zero_and_negative_not_allowed",
+    "test_large_code_allowed"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "UOD",
+   "line": 40,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_regular_codes_allowed[0]",
+    "test_regular_codes_allowed[1]",
+    "test_regular_codes_allowed[2]",
+    "test_regular_codes_allowed[3]",
+    "test_regular_codes_allowed[4]",
+    "test_regular_codes_allowed[5]",
+    "test_regular_codes_allowed[6]",
+    "test_informational_not_allowed[0]",
+    "test_informational_not_allowed[1]",
+    "test_informational_not_allowed[2]",
+    "test_informational_not_allowed[3]",
+    "test_informational_not_allowed[4]",
+    "test_no_content_codes_not_allowed[0]",
+    "test_no_content_codes_not_allowed[1]",
+    "test_no_content_codes_not_allowed[2]",
+    "test_boundary_200_allowed",
+    "test_boundary_199_not_allowed",
+    "test_206_allowed",
+    "test_303_and_305_allowed",
+    "test_string_numeric_allowed",
+    "test_string_numeric_204_not_allowed",
+    "test_string_numeric_100_not_allowed",
+    "test_zero_and_negative_not_allowed",
+    "test_large_code_allowed"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "LCR",
+   "line": 40,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_informational_not_allowed[0]",
+    "test_informational_not_allowed[1]",
+    "test_informational_not_allowed[2]",
+    "test_informational_not_allowed[3]",
+    "test_informational_not_allowed[4]",
+    "test_no_content_codes_not_allowed[0]",
+    "test_no_content_codes_not_allowed[1]",
+    "test_no_content_codes_not_allowed[2]",
+    "test_boundary_199_not_allowed",
+    "test_string_numeric_204_not_allowed",
+    "test_string_numeric_100_not_allowed",
+    "test_zero_and_negative_not_allowed"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 40,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_regular_codes_allowed[0]",
+    "test_boundary_200_allowed",
+    "test_string_numeric_allowed"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 40,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_regular_codes_allowed[1]",
+    "test_regular_codes_allowed[2]",
+    "test_regular_codes_allowed[3]",
+    "test_regular_codes_allowed[4]",
+    "test_regular_codes_allowed[5]",
+    "test_regular_codes_allowed[6]",
+    "test_informational_not_allowed[0]",
+    "test_informational_not_allowed[1]",
+    "test_informational_not_allowed[2]",
+    "test_informational_not_allowed[3]",
+    "test_informational_not_allowed[4]",
+    "test_boundary_199_not_allowed",
+    "test_206_allowed",
+    "test_303_and_305_allowed",
+    "test_string_numeric_100_not_allowed",
+    "test_zero_and_negative_not_allowed",
+    "test_large_code_allowed"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 40,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_regular_codes_allowed[0]",
+    "test_regular_codes_allowed[1]",
+    "test_regular_codes_allowed[2]",
+    "test_regular_codes_allowed[3]",
+    "test_regular_codes_allowed[4]",
+    "test_regular_codes_allowed[5]",
+    "test_regular_codes_allowed[6]",
+    "test_informational_not_allowed[0]",
+    "test_informational_not_allowed[1]",
+    "test_informational_not_allowed[2]",
+    "test_informational_not_allowed[3]",
+    "test_informational_not_allowed[4]",
+    "test_boundary_200_allowed",
+    "test_boundary_199_not_allowed",
+    "test_206_allowed",
+    "test_303_and_305_allowed",
+    "test_string_numeric_allowed",
+    "test_string_numeric_100_not_allowed",
+    "test_zero_and_negative_not_allowed",
+    "test_large_code_allowed"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 40,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_regular_codes_allowed[0]",
+    "test_informational_not_allowed[0]",
+    "test_informational_not_allowed[1]",
+    "test_informational_not_allowed[2]",
+    "test_informational_not_allowed[3]",
+    "test_informational_not_allowed[4]",
+    "test_boundary_200_allowed",
+    "test_boundary_199_not_allowed",
+    "test_string_numeric_allowed",
+    "test_string_numeric_100_not_allowed",
+    "test_zero_and_negative_not_allowed"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 40,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_regular_codes_allowed[1]",
+    "test_regular_codes_allowed[2]",
+    "test_regular_codes_allowed[3]",
+    "test_regular_codes_allowed[4]",
+    "test_regular_codes_allowed[5]",
+    "test_regular_codes_allowed[6]",
+    "test_206_allowed",
+    "test_303_and_305_allowed",
+    "test_large_code_allowed"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 40,
+   "desc": "200 -> 201",
+   "status": "ok",
+   "killed_by": [
+    "test_regular_codes_allowed[0]",
+    "test_boundary_200_allowed",
+    "test_string_numeric_allowed"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 40,
+   "desc": "200 -> 199",
+   "status": "ok",
+   "killed_by": [
+    "test_informational_not_allowed[4]",
+    "test_boundary_199_not_allowed"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "ROR",
+   "line": 40,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_regular_codes_allowed[0]",
+    "test_regular_codes_allowed[1]",
+    "test_regular_codes_allowed[2]",
+    "test_regular_codes_allowed[3]",
+    "test_regular_codes_allowed[4]",
+    "test_regular_codes_allowed[5]",
+    "test_regular_codes_allowed[6]",
+    "test_no_content_codes_not_allowed[0]",
+    "test_no_content_codes_not_allowed[1]",
+    "test_no_content_codes_not_allowed[2]",
+    "test_boundary_200_allowed",
+    "test_206_allowed",
+    "test_303_and_305_allowed",
+    "test_string_numeric_allowed",
+    "test_string_numeric_204_not_allowed",
+    "test_large_code_allowed"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 40,
+   "desc": "204 -> 205",
+   "status": "ok",
+   "killed_by": [
+    "test_no_content_codes_not_allowed[0]",
+    "test_string_numeric_204_not_allowed"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 40,
+   "desc": "204 -> 203",
+   "status": "ok",
+   "killed_by": [
+    "test_no_content_codes_not_allowed[0]",
+    "test_string_numeric_204_not_allowed"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 40,
+   "desc": "205 -> 206",
+   "status": "ok",
+   "killed_by": [
+    "test_no_content_codes_not_allowed[1]",
+    "test_206_allowed"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 40,
+   "desc": "205 -> 204",
+   "status": "ok",
+   "killed_by": [
+    "test_no_content_codes_not_allowed[1]"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "CRP",
+   "line": 40,
+   "desc": "304 -> 305",
+   "status": "ok",
+   "killed_by": [
+    "test_no_content_codes_not_allowed[2]",
+    "test_303_and_305_allowed"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "CRP",
+   "line": 40,
+   "desc": "304 -> 303",
+   "status": "ok",
+   "killed_by": [
+    "test_no_content_codes_not_allowed[2]",
+    "test_303_and_305_allowed"
+   ]
+  }
+ ],
+ "mutants_generated": 31
+}

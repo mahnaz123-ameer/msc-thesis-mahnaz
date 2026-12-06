@@ -1,0 +1,233 @@
+{
+ "key": "3800eb717e4edcd261315755514408f3b5e06471",
+ "module": "gemini/01_university_management/test_01_university_management__staff__is_leave_eligible.py",
+ "target": "01_university_management__staff__is_leave_eligible",
+ "target_file": "research_projects/01_university_management/staff.py",
+ "function": "is_leave_eligible",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_normal_eligible": "passed",
+  "test_normal_exact_balance": "passed",
+  "test_normal_not_eligible": "passed",
+  "test_edge_case_zero_balance_positive_request": "passed",
+  "test_edge_case_zero_request": "passed",
+  "test_edge_case_negative_request": "passed",
+  "test_edge_case_negative_balance": "passed",
+  "test_invalid_input_none_balance": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 136,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_eligible",
+    "test_normal_exact_balance",
+    "test_edge_case_zero_request",
+    "test_edge_case_negative_request",
+    "test_invalid_input_none_balance"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 136,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_edge_case_zero_request",
+    "test_edge_case_negative_request",
+    "test_invalid_input_none_balance"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 136,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_eligible",
+    "test_normal_exact_balance",
+    "test_invalid_input_none_balance"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 136,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_edge_case_zero_request"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 136,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_eligible",
+    "test_normal_exact_balance",
+    "test_edge_case_zero_request",
+    "test_edge_case_negative_request"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 136,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_eligible",
+    "test_normal_exact_balance",
+    "test_edge_case_negative_request"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 136,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_edge_case_negative_request"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 136,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_eligible",
+    "test_normal_exact_balance",
+    "test_edge_case_zero_request"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 136,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 136,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_edge_case_zero_request"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "RVR",
+   "line": 137,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_edge_case_zero_request",
+    "test_edge_case_negative_request",
+    "test_invalid_input_none_balance"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 137,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_edge_case_zero_request",
+    "test_edge_case_negative_request",
+    "test_invalid_input_none_balance"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "RVR",
+   "line": 138,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_eligible",
+    "test_normal_exact_balance",
+    "test_normal_not_eligible",
+    "test_edge_case_zero_balance_positive_request",
+    "test_edge_case_negative_balance"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 138,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_eligible",
+    "test_normal_exact_balance",
+    "test_normal_not_eligible",
+    "test_edge_case_zero_balance_positive_request",
+    "test_edge_case_negative_balance"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 138,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_eligible",
+    "test_normal_not_eligible",
+    "test_edge_case_zero_balance_positive_request",
+    "test_edge_case_negative_balance"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 138,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_exact_balance"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "ROR",
+   "line": 138,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_eligible"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 138,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_exact_balance",
+    "test_normal_not_eligible",
+    "test_edge_case_zero_balance_positive_request",
+    "test_edge_case_negative_balance"
+   ]
+  }
+ ],
+ "mutants_generated": 18
+}

@@ -1,0 +1,211 @@
+{
+ "key": "fab946ea55b50dc7557f5b8d759c6cce2033e2e9",
+ "module": "claude/02_banking_system/test_02_banking_system__mobile_banking__calculate_cash_out_fee.py",
+ "target": "02_banking_system__mobile_banking__calculate_cash_out_fee",
+ "target_file": "research_projects/02_banking_system/mobile_banking.py",
+ "function": "calculate_cash_out_fee",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_fee_on_1000": "passed",
+  "test_fee_on_100": "passed",
+  "test_fee_on_large_amount": "passed",
+  "test_fee_on_float_amount": "passed",
+  "test_result_rounded_to_two_decimals": "passed",
+  "test_tiny_amount_rounds_to_zero": "passed",
+  "test_zero_amount_returns_none": "passed",
+  "test_negative_amount_returns_none": "passed",
+  "test_none_amount_raises_type_error": "passed",
+  "test_string_amount_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 68,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_fee_on_1000",
+    "test_fee_on_100",
+    "test_fee_on_large_amount",
+    "test_fee_on_float_amount",
+    "test_result_rounded_to_two_decimals",
+    "test_tiny_amount_rounds_to_zero",
+    "test_zero_amount_returns_none",
+    "test_negative_amount_returns_none"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 68,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_amount_returns_none"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 68,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_fee_on_1000",
+    "test_fee_on_100",
+    "test_fee_on_large_amount",
+    "test_fee_on_float_amount",
+    "test_result_rounded_to_two_decimals",
+    "test_tiny_amount_rounds_to_zero",
+    "test_zero_amount_returns_none",
+    "test_negative_amount_returns_none"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 68,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_fee_on_1000",
+    "test_fee_on_100",
+    "test_fee_on_large_amount",
+    "test_fee_on_float_amount",
+    "test_result_rounded_to_two_decimals",
+    "test_tiny_amount_rounds_to_zero",
+    "test_negative_amount_returns_none"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 68,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_amount_returns_none"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 68,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_fee_on_1000",
+    "test_fee_on_100",
+    "test_fee_on_large_amount",
+    "test_fee_on_float_amount",
+    "test_result_rounded_to_two_decimals",
+    "test_tiny_amount_rounds_to_zero",
+    "test_zero_amount_returns_none",
+    "test_none_amount_raises_type_error",
+    "test_string_amount_raises_type_error"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 68,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_tiny_amount_rounds_to_zero"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 68,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_amount_returns_none"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "RVR",
+   "line": 70,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_fee_on_1000",
+    "test_fee_on_100",
+    "test_fee_on_large_amount",
+    "test_fee_on_float_amount",
+    "test_result_rounded_to_two_decimals",
+    "test_tiny_amount_rounds_to_zero"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "AOR",
+   "line": 70,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_fee_on_1000",
+    "test_fee_on_100",
+    "test_fee_on_large_amount",
+    "test_fee_on_float_amount",
+    "test_tiny_amount_rounds_to_zero"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 70,
+   "desc": "0.0185 -> 1.0185",
+   "status": "ok",
+   "killed_by": [
+    "test_fee_on_1000",
+    "test_fee_on_100",
+    "test_fee_on_large_amount",
+    "test_fee_on_float_amount",
+    "test_tiny_amount_rounds_to_zero"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 70,
+   "desc": "0.0185 -> -0.9815",
+   "status": "ok",
+   "killed_by": [
+    "test_fee_on_1000",
+    "test_fee_on_100",
+    "test_fee_on_large_amount",
+    "test_fee_on_float_amount",
+    "test_tiny_amount_rounds_to_zero"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 70,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_result_rounded_to_two_decimals",
+    "test_tiny_amount_rounds_to_zero"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 70,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_fee_on_100",
+    "test_fee_on_float_amount"
+   ]
+  }
+ ],
+ "mutants_generated": 14
+}

@@ -1,0 +1,98 @@
+{
+ "key": "724ab1fad84b51c37f78f49000ce4fd101885ef0",
+ "module": "claude/04_ecommerce_system/test_04_ecommerce_system__product__search_products.py",
+ "target": "04_ecommerce_system__product__search_products",
+ "target_file": "research_projects/04_ecommerce_system/product.py",
+ "function": "search_products",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_keyword_match_case_insensitive": "passed",
+  "test_uppercase_keyword": "passed",
+  "test_inactive_excluded": "passed",
+  "test_substring_match": "passed",
+  "test_no_match": "passed",
+  "test_empty_keyword_matches_all_active": "passed",
+  "test_empty_products": "passed",
+  "test_none_keyword_raises": "passed",
+  "test_missing_name_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 76,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_keyword_match_case_insensitive",
+    "test_uppercase_keyword",
+    "test_inactive_excluded",
+    "test_substring_match",
+    "test_no_match",
+    "test_empty_keyword_matches_all_active",
+    "test_empty_products",
+    "test_missing_name_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 77,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_keyword_match_case_insensitive",
+    "test_uppercase_keyword",
+    "test_inactive_excluded",
+    "test_substring_match",
+    "test_no_match",
+    "test_empty_keyword_matches_all_active"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 77,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_keyword_match_case_insensitive",
+    "test_uppercase_keyword",
+    "test_substring_match",
+    "test_no_match",
+    "test_empty_keyword_matches_all_active"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 77,
+   "desc": "'name' -> 'XXnameXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_keyword_match_case_insensitive",
+    "test_uppercase_keyword",
+    "test_inactive_excluded",
+    "test_substring_match",
+    "test_no_match",
+    "test_empty_keyword_matches_all_active"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 77,
+   "desc": "'active' -> 'XXactiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_keyword_match_case_insensitive",
+    "test_uppercase_keyword",
+    "test_inactive_excluded",
+    "test_substring_match",
+    "test_empty_keyword_matches_all_active"
+   ]
+  }
+ ],
+ "mutants_generated": 5
+}

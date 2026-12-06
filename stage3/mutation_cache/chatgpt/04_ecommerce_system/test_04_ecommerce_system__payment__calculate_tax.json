@@ -1,0 +1,365 @@
+{
+ "key": "c331f440bdb007771f1fad582aae3253face3652",
+ "module": "chatgpt/04_ecommerce_system/test_04_ecommerce_system__payment__calculate_tax.py",
+ "target": "04_ecommerce_system__payment__calculate_tax",
+ "target_file": "research_projects/04_ecommerce_system/payment.py",
+ "function": "calculate_tax",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_calculate_tax_01_normal_example": "passed",
+  "test_calculate_tax_02_zero_subtotal": "passed",
+  "test_calculate_tax_03_one_subtotal": "passed",
+  "test_calculate_tax_04_subtotal": "passed",
+  "test_calculate_tax_05_negative_subtotal": "passed",
+  "test_calculate_tax_06_lower_boundary_subtotal": "passed",
+  "test_calculate_tax_07_upper_boundary_subtotal": "passed",
+  "test_calculate_tax_08_tax_rate": "passed",
+  "test_calculate_tax_09_zero_tax_rate": "passed",
+  "test_calculate_tax_10_one_tax_rate": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 78,
+   "desc": "5 -> 6",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_tax_01_normal_example",
+    "test_calculate_tax_03_one_subtotal",
+    "test_calculate_tax_04_subtotal",
+    "test_calculate_tax_06_lower_boundary_subtotal",
+    "test_calculate_tax_07_upper_boundary_subtotal"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 78,
+   "desc": "5 -> 4",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_tax_01_normal_example",
+    "test_calculate_tax_03_one_subtotal",
+    "test_calculate_tax_04_subtotal",
+    "test_calculate_tax_06_lower_boundary_subtotal",
+    "test_calculate_tax_07_upper_boundary_subtotal"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 80,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_tax_01_normal_example",
+    "test_calculate_tax_02_zero_subtotal",
+    "test_calculate_tax_03_one_subtotal",
+    "test_calculate_tax_04_subtotal",
+    "test_calculate_tax_05_negative_subtotal",
+    "test_calculate_tax_06_lower_boundary_subtotal",
+    "test_calculate_tax_07_upper_boundary_subtotal",
+    "test_calculate_tax_08_tax_rate",
+    "test_calculate_tax_09_zero_tax_rate",
+    "test_calculate_tax_10_one_tax_rate"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "LCR",
+   "line": 80,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_tax_05_negative_subtotal"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 80,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_tax_02_zero_subtotal"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 80,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_tax_01_normal_example",
+    "test_calculate_tax_03_one_subtotal",
+    "test_calculate_tax_04_subtotal",
+    "test_calculate_tax_05_negative_subtotal",
+    "test_calculate_tax_06_lower_boundary_subtotal",
+    "test_calculate_tax_07_upper_boundary_subtotal",
+    "test_calculate_tax_08_tax_rate",
+    "test_calculate_tax_09_zero_tax_rate",
+    "test_calculate_tax_10_one_tax_rate"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 80,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_tax_01_normal_example",
+    "test_calculate_tax_02_zero_subtotal",
+    "test_calculate_tax_03_one_subtotal",
+    "test_calculate_tax_04_subtotal",
+    "test_calculate_tax_05_negative_subtotal",
+    "test_calculate_tax_06_lower_boundary_subtotal",
+    "test_calculate_tax_07_upper_boundary_subtotal",
+    "test_calculate_tax_08_tax_rate",
+    "test_calculate_tax_09_zero_tax_rate",
+    "test_calculate_tax_10_one_tax_rate"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 80,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_tax_02_zero_subtotal",
+    "test_calculate_tax_05_negative_subtotal"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 80,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_tax_01_normal_example",
+    "test_calculate_tax_03_one_subtotal",
+    "test_calculate_tax_04_subtotal",
+    "test_calculate_tax_06_lower_boundary_subtotal",
+    "test_calculate_tax_07_upper_boundary_subtotal",
+    "test_calculate_tax_08_tax_rate",
+    "test_calculate_tax_09_zero_tax_rate",
+    "test_calculate_tax_10_one_tax_rate"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 80,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_tax_02_zero_subtotal"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 80,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_tax_05_negative_subtotal"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 80,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_tax_09_zero_tax_rate"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 80,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_tax_01_normal_example",
+    "test_calculate_tax_02_zero_subtotal",
+    "test_calculate_tax_03_one_subtotal",
+    "test_calculate_tax_04_subtotal",
+    "test_calculate_tax_06_lower_boundary_subtotal",
+    "test_calculate_tax_07_upper_boundary_subtotal",
+    "test_calculate_tax_08_tax_rate",
+    "test_calculate_tax_10_one_tax_rate"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 80,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_tax_01_normal_example",
+    "test_calculate_tax_02_zero_subtotal",
+    "test_calculate_tax_03_one_subtotal",
+    "test_calculate_tax_04_subtotal",
+    "test_calculate_tax_06_lower_boundary_subtotal",
+    "test_calculate_tax_07_upper_boundary_subtotal",
+    "test_calculate_tax_08_tax_rate",
+    "test_calculate_tax_09_zero_tax_rate",
+    "test_calculate_tax_10_one_tax_rate"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 80,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_tax_09_zero_tax_rate"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 80,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_tax_01_normal_example",
+    "test_calculate_tax_02_zero_subtotal",
+    "test_calculate_tax_03_one_subtotal",
+    "test_calculate_tax_04_subtotal",
+    "test_calculate_tax_06_lower_boundary_subtotal",
+    "test_calculate_tax_07_upper_boundary_subtotal",
+    "test_calculate_tax_08_tax_rate",
+    "test_calculate_tax_10_one_tax_rate"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 80,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_tax_09_zero_tax_rate"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 80,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m018",
+   "op": "RVR",
+   "line": 82,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_tax_01_normal_example",
+    "test_calculate_tax_02_zero_subtotal",
+    "test_calculate_tax_03_one_subtotal",
+    "test_calculate_tax_04_subtotal",
+    "test_calculate_tax_06_lower_boundary_subtotal",
+    "test_calculate_tax_07_upper_boundary_subtotal",
+    "test_calculate_tax_08_tax_rate",
+    "test_calculate_tax_09_zero_tax_rate",
+    "test_calculate_tax_10_one_tax_rate"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "AOR",
+   "line": 82,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_tax_01_normal_example",
+    "test_calculate_tax_03_one_subtotal",
+    "test_calculate_tax_04_subtotal",
+    "test_calculate_tax_06_lower_boundary_subtotal",
+    "test_calculate_tax_07_upper_boundary_subtotal",
+    "test_calculate_tax_08_tax_rate",
+    "test_calculate_tax_09_zero_tax_rate",
+    "test_calculate_tax_10_one_tax_rate"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "AOR",
+   "line": 82,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_tax_01_normal_example",
+    "test_calculate_tax_02_zero_subtotal",
+    "test_calculate_tax_03_one_subtotal",
+    "test_calculate_tax_04_subtotal",
+    "test_calculate_tax_06_lower_boundary_subtotal",
+    "test_calculate_tax_07_upper_boundary_subtotal",
+    "test_calculate_tax_08_tax_rate",
+    "test_calculate_tax_09_zero_tax_rate",
+    "test_calculate_tax_10_one_tax_rate"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 82,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_tax_04_subtotal",
+    "test_calculate_tax_07_upper_boundary_subtotal",
+    "test_calculate_tax_08_tax_rate"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 82,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_tax_01_normal_example",
+    "test_calculate_tax_04_subtotal",
+    "test_calculate_tax_07_upper_boundary_subtotal",
+    "test_calculate_tax_08_tax_rate"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 82,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 82,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_tax_03_one_subtotal",
+    "test_calculate_tax_06_lower_boundary_subtotal",
+    "test_calculate_tax_07_upper_boundary_subtotal",
+    "test_calculate_tax_08_tax_rate"
+   ]
+  }
+ ],
+ "mutants_generated": 25
+}

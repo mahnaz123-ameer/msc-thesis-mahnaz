@@ -1,0 +1,386 @@
+{
+ "key": "662a0db9b439d65e1289bb76fddfc94e6d9dde79",
+ "module": "claude/03_hospital_management/test_03_hospital_management__billing__calculate_bed_charge.py",
+ "target": "03_hospital_management__billing__calculate_bed_charge",
+ "target_file": "research_projects/03_hospital_management/billing.py",
+ "function": "calculate_bed_charge",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_daily_rates_for_each_ward[0]": "passed",
+  "test_daily_rates_for_each_ward[1]": "passed",
+  "test_daily_rates_for_each_ward[2]": "passed",
+  "test_daily_rates_for_each_ward[3]": "passed",
+  "test_daily_rates_for_each_ward[4]": "passed",
+  "test_multiple_days_general": "passed",
+  "test_multiple_days_icu": "passed",
+  "test_zero_days_returns_zero": "passed",
+  "test_fractional_days": "passed",
+  "test_negative_days_returns_none": "passed",
+  "test_unknown_ward_returns_none": "passed",
+  "test_ward_type_case_sensitive": "passed",
+  "test_empty_ward_type_returns_none": "passed",
+  "test_none_ward_type_returns_none": "passed",
+  "test_negative_days_with_unknown_ward_returns_none": "passed",
+  "test_string_days_raises_type_error": "passed",
+  "test_unhashable_ward_type_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 21,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_daily_rates_for_each_ward[0]",
+    "test_daily_rates_for_each_ward[1]",
+    "test_daily_rates_for_each_ward[2]",
+    "test_daily_rates_for_each_ward[3]",
+    "test_daily_rates_for_each_ward[4]",
+    "test_multiple_days_general",
+    "test_multiple_days_icu",
+    "test_zero_days_returns_zero",
+    "test_fractional_days",
+    "test_negative_days_returns_none",
+    "test_unhashable_ward_type_raises_type_error"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 21,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_days_returns_zero"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 21,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_daily_rates_for_each_ward[0]",
+    "test_daily_rates_for_each_ward[1]",
+    "test_daily_rates_for_each_ward[2]",
+    "test_daily_rates_for_each_ward[3]",
+    "test_daily_rates_for_each_ward[4]",
+    "test_multiple_days_general",
+    "test_multiple_days_icu",
+    "test_fractional_days",
+    "test_negative_days_returns_none",
+    "test_unhashable_ward_type_raises_type_error"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 21,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_daily_rates_for_each_ward[0]",
+    "test_daily_rates_for_each_ward[1]",
+    "test_daily_rates_for_each_ward[2]",
+    "test_daily_rates_for_each_ward[3]",
+    "test_daily_rates_for_each_ward[4]",
+    "test_multiple_days_general",
+    "test_multiple_days_icu",
+    "test_zero_days_returns_zero",
+    "test_fractional_days",
+    "test_negative_days_returns_none",
+    "test_unhashable_ward_type_raises_type_error"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 21,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_days_returns_zero",
+    "test_negative_days_returns_none",
+    "test_string_days_raises_type_error"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 21,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_daily_rates_for_each_ward[0]",
+    "test_daily_rates_for_each_ward[1]",
+    "test_daily_rates_for_each_ward[2]",
+    "test_daily_rates_for_each_ward[3]",
+    "test_daily_rates_for_each_ward[4]",
+    "test_multiple_days_general",
+    "test_multiple_days_icu",
+    "test_fractional_days",
+    "test_string_days_raises_type_error",
+    "test_unhashable_ward_type_raises_type_error"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 21,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_days_returns_zero"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 21,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_days_returns_none"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 23,
+   "desc": "'general' -> 'XXgeneralXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_daily_rates_for_each_ward[0]",
+    "test_multiple_days_general",
+    "test_fractional_days"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 23,
+   "desc": "'semi_private' -> 'XXsemi_privateXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_daily_rates_for_each_ward[1]"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 23,
+   "desc": "'private' -> 'XXprivateXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_daily_rates_for_each_ward[2]",
+    "test_zero_days_returns_zero"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 23,
+   "desc": "'icu' -> 'XXicuXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_daily_rates_for_each_ward[3]",
+    "test_multiple_days_icu"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 23,
+   "desc": "'nicu' -> 'XXnicuXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_daily_rates_for_each_ward[4]"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 23,
+   "desc": "1000 -> 1001",
+   "status": "ok",
+   "killed_by": [
+    "test_daily_rates_for_each_ward[0]",
+    "test_multiple_days_general",
+    "test_fractional_days"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 23,
+   "desc": "1000 -> 999",
+   "status": "ok",
+   "killed_by": [
+    "test_daily_rates_for_each_ward[0]",
+    "test_multiple_days_general",
+    "test_fractional_days"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 23,
+   "desc": "2500 -> 2501",
+   "status": "ok",
+   "killed_by": [
+    "test_daily_rates_for_each_ward[1]"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 23,
+   "desc": "2500 -> 2499",
+   "status": "ok",
+   "killed_by": [
+    "test_daily_rates_for_each_ward[1]"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 23,
+   "desc": "5000 -> 5001",
+   "status": "ok",
+   "killed_by": [
+    "test_daily_rates_for_each_ward[2]"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 23,
+   "desc": "5000 -> 4999",
+   "status": "ok",
+   "killed_by": [
+    "test_daily_rates_for_each_ward[2]"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 23,
+   "desc": "15000 -> 15001",
+   "status": "ok",
+   "killed_by": [
+    "test_daily_rates_for_each_ward[3]",
+    "test_multiple_days_icu"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 23,
+   "desc": "15000 -> 14999",
+   "status": "ok",
+   "killed_by": [
+    "test_daily_rates_for_each_ward[3]",
+    "test_multiple_days_icu"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 23,
+   "desc": "20000 -> 20001",
+   "status": "ok",
+   "killed_by": [
+    "test_daily_rates_for_each_ward[4]"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 23,
+   "desc": "20000 -> 19999",
+   "status": "ok",
+   "killed_by": [
+    "test_daily_rates_for_each_ward[4]"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "COI",
+   "line": 24,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_daily_rates_for_each_ward[0]",
+    "test_daily_rates_for_each_ward[1]",
+    "test_daily_rates_for_each_ward[2]",
+    "test_daily_rates_for_each_ward[3]",
+    "test_daily_rates_for_each_ward[4]",
+    "test_multiple_days_general",
+    "test_multiple_days_icu",
+    "test_zero_days_returns_zero",
+    "test_fractional_days",
+    "test_unknown_ward_returns_none",
+    "test_ward_type_case_sensitive",
+    "test_empty_ward_type_returns_none",
+    "test_none_ward_type_returns_none"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "ROR",
+   "line": 24,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_daily_rates_for_each_ward[0]",
+    "test_daily_rates_for_each_ward[1]",
+    "test_daily_rates_for_each_ward[2]",
+    "test_daily_rates_for_each_ward[3]",
+    "test_daily_rates_for_each_ward[4]",
+    "test_multiple_days_general",
+    "test_multiple_days_icu",
+    "test_zero_days_returns_zero",
+    "test_fractional_days",
+    "test_unknown_ward_returns_none",
+    "test_ward_type_case_sensitive",
+    "test_empty_ward_type_returns_none",
+    "test_none_ward_type_returns_none"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "RVR",
+   "line": 26,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_daily_rates_for_each_ward[0]",
+    "test_daily_rates_for_each_ward[1]",
+    "test_daily_rates_for_each_ward[2]",
+    "test_daily_rates_for_each_ward[3]",
+    "test_daily_rates_for_each_ward[4]",
+    "test_multiple_days_general",
+    "test_multiple_days_icu",
+    "test_zero_days_returns_zero",
+    "test_fractional_days"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "AOR",
+   "line": 26,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_multiple_days_general",
+    "test_multiple_days_icu",
+    "test_zero_days_returns_zero",
+    "test_fractional_days"
+   ]
+  }
+ ],
+ "mutants_generated": 27
+}

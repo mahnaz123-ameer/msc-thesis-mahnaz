@@ -1,0 +1,125 @@
+{
+ "key": "61c61faf161dfd9f7dbe332f03b49f7a8685317d",
+ "module": "chatgpt/04_ecommerce_system/test_04_ecommerce_system__inventory__get_low_stock_items.py",
+ "target": "04_ecommerce_system__inventory__get_low_stock_items",
+ "target_file": "research_projects/04_ecommerce_system/inventory.py",
+ "function": "get_low_stock_items",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_get_low_stock_items_01_normal_example": "passed",
+  "test_get_low_stock_items_02_empty_inventory": "passed",
+  "test_get_low_stock_items_03_none_input_inventory": "passed",
+  "test_get_low_stock_items_04_unmatched_key_inventory": "passed",
+  "test_get_low_stock_items_05_threshold": "passed",
+  "test_get_low_stock_items_06_zero_threshold": "passed",
+  "test_get_low_stock_items_07_one_threshold": "passed",
+  "test_get_low_stock_items_08_threshold": "passed",
+  "test_get_low_stock_items_09_negative_threshold": "passed",
+  "test_get_low_stock_items_10_lower_boundary_threshold": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 56,
+   "desc": "10 -> 11",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 56,
+   "desc": "10 -> 9",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 58,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_low_stock_items_01_normal_example",
+    "test_get_low_stock_items_02_empty_inventory",
+    "test_get_low_stock_items_03_none_input_inventory",
+    "test_get_low_stock_items_04_unmatched_key_inventory",
+    "test_get_low_stock_items_05_threshold",
+    "test_get_low_stock_items_06_zero_threshold",
+    "test_get_low_stock_items_07_one_threshold",
+    "test_get_low_stock_items_08_threshold",
+    "test_get_low_stock_items_09_negative_threshold",
+    "test_get_low_stock_items_10_lower_boundary_threshold"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 59,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_get_low_stock_items_06_zero_threshold"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 59,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_get_low_stock_items_01_normal_example",
+    "test_get_low_stock_items_05_threshold",
+    "test_get_low_stock_items_06_zero_threshold",
+    "test_get_low_stock_items_07_one_threshold",
+    "test_get_low_stock_items_08_threshold",
+    "test_get_low_stock_items_09_negative_threshold",
+    "test_get_low_stock_items_10_lower_boundary_threshold"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 59,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_get_low_stock_items_01_normal_example",
+    "test_get_low_stock_items_05_threshold",
+    "test_get_low_stock_items_07_one_threshold",
+    "test_get_low_stock_items_08_threshold",
+    "test_get_low_stock_items_09_negative_threshold",
+    "test_get_low_stock_items_10_lower_boundary_threshold"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 59,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_get_low_stock_items_01_normal_example",
+    "test_get_low_stock_items_05_threshold",
+    "test_get_low_stock_items_07_one_threshold",
+    "test_get_low_stock_items_08_threshold",
+    "test_get_low_stock_items_10_lower_boundary_threshold"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 59,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_get_low_stock_items_06_zero_threshold",
+    "test_get_low_stock_items_09_negative_threshold"
+   ]
+  }
+ ],
+ "mutants_generated": 8
+}

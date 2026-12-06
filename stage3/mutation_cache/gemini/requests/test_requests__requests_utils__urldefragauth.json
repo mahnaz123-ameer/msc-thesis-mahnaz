@@ -1,0 +1,148 @@
+{
+ "key": "32baa8c369cbe1f4580f06f1aeeecd972b6d2f07",
+ "module": "gemini/requests/test_requests__requests_utils__urldefragauth.py",
+ "target": "requests__requests.utils__urldefragauth",
+ "target_file": "research_projects/requests/src/requests/utils.py",
+ "function": "urldefragauth",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_urldefragauth_normal": "passed",
+  "test_urldefragauth_no_auth": "passed",
+  "test_urldefragauth_no_fragment": "passed",
+  "test_urldefragauth_neither": "passed",
+  "test_urldefragauth_multiple_at_symbols": "passed",
+  "test_urldefragauth_empty_string": "passed",
+  "test_urldefragauth_fragment_only": "passed",
+  "test_urldefragauth_netloc_in_path": "failed",
+  "test_urldefragauth_with_params_and_query": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "UOD",
+   "line": 1131,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_urldefragauth_normal",
+    "test_urldefragauth_no_auth",
+    "test_urldefragauth_no_fragment",
+    "test_urldefragauth_neither",
+    "test_urldefragauth_multiple_at_symbols",
+    "test_urldefragauth_with_params_and_query"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 1134,
+   "desc": "'@' -> 'XX@XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_urldefragauth_normal",
+    "test_urldefragauth_no_fragment",
+    "test_urldefragauth_multiple_at_symbols",
+    "test_urldefragauth_with_params_and_query"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 1134,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 1134,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_urldefragauth_normal",
+    "test_urldefragauth_no_fragment",
+    "test_urldefragauth_multiple_at_symbols",
+    "test_urldefragauth_with_params_and_query"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "UOD",
+   "line": 1134,
+   "desc": "remove USub",
+   "status": "ok",
+   "killed_by": [
+    "test_urldefragauth_no_auth",
+    "test_urldefragauth_neither",
+    "test_urldefragauth_empty_string",
+    "test_urldefragauth_fragment_only"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 1134,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_urldefragauth_normal",
+    "test_urldefragauth_no_auth",
+    "test_urldefragauth_no_fragment",
+    "test_urldefragauth_neither",
+    "test_urldefragauth_multiple_at_symbols",
+    "test_urldefragauth_empty_string",
+    "test_urldefragauth_fragment_only",
+    "test_urldefragauth_with_params_and_query"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 1134,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_urldefragauth_normal",
+    "test_urldefragauth_no_fragment",
+    "test_urldefragauth_multiple_at_symbols",
+    "test_urldefragauth_with_params_and_query"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 1136,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_urldefragauth_normal",
+    "test_urldefragauth_no_auth",
+    "test_urldefragauth_no_fragment",
+    "test_urldefragauth_neither",
+    "test_urldefragauth_multiple_at_symbols",
+    "test_urldefragauth_empty_string",
+    "test_urldefragauth_fragment_only",
+    "test_urldefragauth_with_params_and_query"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 1136,
+   "desc": "'' -> 'XXXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_urldefragauth_normal",
+    "test_urldefragauth_no_auth",
+    "test_urldefragauth_no_fragment",
+    "test_urldefragauth_neither",
+    "test_urldefragauth_multiple_at_symbols",
+    "test_urldefragauth_empty_string",
+    "test_urldefragauth_with_params_and_query"
+   ]
+  }
+ ],
+ "mutants_generated": 9
+}

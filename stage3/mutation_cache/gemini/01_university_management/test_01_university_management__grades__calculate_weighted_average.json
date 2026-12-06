@@ -1,0 +1,247 @@
+{
+ "key": "35b8dc6228e089befc16467b7b3ec84b0b56b339",
+ "module": "gemini/01_university_management/test_01_university_management__grades__calculate_weighted_average.py",
+ "target": "01_university_management__grades__calculate_weighted_average",
+ "target_file": "research_projects/01_university_management/grades.py",
+ "function": "calculate_weighted_average",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_normal_case": "passed",
+  "test_multiple_assessments": "passed",
+  "test_rounding_case": "passed",
+  "test_empty_assessments": "passed",
+  "test_invalid_total_weight_less_than_100": "passed",
+  "test_invalid_total_weight_greater_than_100": "passed",
+  "test_zero_weight_assessments_invalid": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "UOD",
+   "line": 184,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case",
+    "test_multiple_assessments",
+    "test_rounding_case",
+    "test_empty_assessments",
+    "test_invalid_total_weight_less_than_100",
+    "test_invalid_total_weight_greater_than_100",
+    "test_zero_weight_assessments_invalid"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "RVR",
+   "line": 185,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_assessments"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 185,
+   "desc": "0.0 -> 1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_assessments"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 185,
+   "desc": "0.0 -> -1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_assessments"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "COI",
+   "line": 187,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case",
+    "test_multiple_assessments",
+    "test_rounding_case",
+    "test_invalid_total_weight_less_than_100",
+    "test_invalid_total_weight_greater_than_100",
+    "test_zero_weight_assessments_invalid"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 187,
+   "desc": "NotEq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_total_weight_greater_than_100"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 187,
+   "desc": "NotEq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case",
+    "test_multiple_assessments",
+    "test_rounding_case",
+    "test_invalid_total_weight_greater_than_100"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 187,
+   "desc": "NotEq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_total_weight_less_than_100",
+    "test_zero_weight_assessments_invalid"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 187,
+   "desc": "NotEq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case",
+    "test_multiple_assessments",
+    "test_rounding_case",
+    "test_invalid_total_weight_less_than_100",
+    "test_zero_weight_assessments_invalid"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 187,
+   "desc": "NotEq -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case",
+    "test_multiple_assessments",
+    "test_rounding_case",
+    "test_invalid_total_weight_less_than_100",
+    "test_invalid_total_weight_greater_than_100",
+    "test_zero_weight_assessments_invalid"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 187,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case",
+    "test_multiple_assessments",
+    "test_rounding_case"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 187,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case",
+    "test_multiple_assessments",
+    "test_rounding_case"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "RVR",
+   "line": 189,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case",
+    "test_multiple_assessments",
+    "test_rounding_case"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "AOR",
+   "line": 189,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case",
+    "test_multiple_assessments",
+    "test_rounding_case"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "AOR",
+   "line": 189,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case",
+    "test_multiple_assessments",
+    "test_rounding_case"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 189,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case",
+    "test_multiple_assessments",
+    "test_rounding_case"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 189,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case",
+    "test_multiple_assessments",
+    "test_rounding_case"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 189,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 189,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_rounding_case"
+   ]
+  }
+ ],
+ "mutants_generated": 19
+}

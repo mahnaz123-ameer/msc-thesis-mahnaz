@@ -1,0 +1,130 @@
+{
+ "key": "e9b3e43ea039b3cd20fe58a3cee60dbce52d50f9",
+ "module": "gemini/01_university_management/test_01_university_management__courses__count_enrolled.py",
+ "target": "01_university_management__courses__count_enrolled",
+ "target_file": "research_projects/01_university_management/courses.py",
+ "function": "count_enrolled",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_count_enrolled_normal": "passed",
+  "test_count_enrolled_single_student": "passed",
+  "test_count_enrolled_empty_list": "passed",
+  "test_count_enrolled_course_not_found": "passed",
+  "test_count_enrolled_empty_courses_dict": "passed",
+  "test_count_enrolled_multiple_courses": "passed",
+  "test_count_enrolled_different_iterable_types": "passed",
+  "test_count_enrolled_non_string_course_id": "passed",
+  "test_count_enrolled_missing_enrolled_key": "passed",
+  "test_count_enrolled_invalid_enrolled_type": "passed",
+  "test_count_enrolled_invalid_courses_container": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 71,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_count_enrolled_normal",
+    "test_count_enrolled_single_student",
+    "test_count_enrolled_course_not_found",
+    "test_count_enrolled_empty_courses_dict",
+    "test_count_enrolled_multiple_courses",
+    "test_count_enrolled_different_iterable_types",
+    "test_count_enrolled_non_string_course_id",
+    "test_count_enrolled_missing_enrolled_key",
+    "test_count_enrolled_invalid_enrolled_type"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 71,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_count_enrolled_normal",
+    "test_count_enrolled_single_student",
+    "test_count_enrolled_course_not_found",
+    "test_count_enrolled_empty_courses_dict",
+    "test_count_enrolled_multiple_courses",
+    "test_count_enrolled_different_iterable_types",
+    "test_count_enrolled_non_string_course_id",
+    "test_count_enrolled_missing_enrolled_key",
+    "test_count_enrolled_invalid_enrolled_type"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 72,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_count_enrolled_course_not_found",
+    "test_count_enrolled_empty_courses_dict",
+    "test_count_enrolled_non_string_course_id"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 72,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_count_enrolled_course_not_found",
+    "test_count_enrolled_empty_courses_dict",
+    "test_count_enrolled_non_string_course_id"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 72,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_count_enrolled_course_not_found",
+    "test_count_enrolled_empty_courses_dict",
+    "test_count_enrolled_non_string_course_id"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "RVR",
+   "line": 73,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_count_enrolled_normal",
+    "test_count_enrolled_single_student",
+    "test_count_enrolled_empty_list",
+    "test_count_enrolled_multiple_courses",
+    "test_count_enrolled_different_iterable_types",
+    "test_count_enrolled_non_string_course_id",
+    "test_count_enrolled_missing_enrolled_key",
+    "test_count_enrolled_invalid_enrolled_type"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 73,
+   "desc": "'enrolled' -> 'XXenrolledXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_count_enrolled_normal",
+    "test_count_enrolled_single_student",
+    "test_count_enrolled_empty_list",
+    "test_count_enrolled_multiple_courses",
+    "test_count_enrolled_different_iterable_types",
+    "test_count_enrolled_non_string_course_id",
+    "test_count_enrolled_invalid_enrolled_type"
+   ]
+  }
+ ],
+ "mutants_generated": 7
+}

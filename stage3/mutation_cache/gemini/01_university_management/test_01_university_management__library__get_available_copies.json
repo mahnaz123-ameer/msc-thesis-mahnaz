@@ -1,0 +1,125 @@
+{
+ "key": "5c71a509b8fdf18fc53b47f2ffe79df627abb818",
+ "module": "gemini/01_university_management/test_01_university_management__library__get_available_copies.py",
+ "target": "01_university_management__library__get_available_copies",
+ "target_file": "research_projects/01_university_management/library.py",
+ "function": "get_available_copies",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_get_available_copies_normal": "passed",
+  "test_get_available_copies_all_borrowed": "passed",
+  "test_get_available_copies_none_borrowed": "passed",
+  "test_get_available_copies_book_not_in_catalog": "passed",
+  "test_get_available_copies_empty_catalog": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 78,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_get_available_copies_normal",
+    "test_get_available_copies_none_borrowed",
+    "test_get_available_copies_book_not_in_catalog",
+    "test_get_available_copies_empty_catalog"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 78,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_get_available_copies_normal",
+    "test_get_available_copies_none_borrowed",
+    "test_get_available_copies_book_not_in_catalog",
+    "test_get_available_copies_empty_catalog"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 79,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_available_copies_book_not_in_catalog",
+    "test_get_available_copies_empty_catalog"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 79,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_get_available_copies_book_not_in_catalog",
+    "test_get_available_copies_empty_catalog"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 79,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_get_available_copies_book_not_in_catalog",
+    "test_get_available_copies_empty_catalog"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "RVR",
+   "line": 80,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_available_copies_normal",
+    "test_get_available_copies_all_borrowed",
+    "test_get_available_copies_none_borrowed"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "AOR",
+   "line": 80,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_get_available_copies_normal",
+    "test_get_available_copies_all_borrowed"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 80,
+   "desc": "'copies' -> 'XXcopiesXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_get_available_copies_normal",
+    "test_get_available_copies_all_borrowed",
+    "test_get_available_copies_none_borrowed"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 80,
+   "desc": "'borrowed' -> 'XXborrowedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_get_available_copies_normal",
+    "test_get_available_copies_all_borrowed",
+    "test_get_available_copies_none_borrowed"
+   ]
+  }
+ ],
+ "mutants_generated": 9
+}

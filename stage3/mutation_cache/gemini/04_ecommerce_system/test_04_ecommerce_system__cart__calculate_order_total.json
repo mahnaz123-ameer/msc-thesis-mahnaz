@@ -1,0 +1,348 @@
+{
+ "key": "c3b625978d9ec6d60cf08837f821e2d0c361605d",
+ "module": "gemini/04_ecommerce_system/test_04_ecommerce_system__cart__calculate_order_total.py",
+ "target": "04_ecommerce_system__cart__calculate_order_total",
+ "target_file": "research_projects/04_ecommerce_system/cart.py",
+ "function": "calculate_order_total",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_normal_defaults": "passed",
+  "test_normal_with_vat_and_discount": "passed",
+  "test_normal_positional_floats": "passed",
+  "test_normal_float_precision_rounding": "passed",
+  "test_normal_rounds_to_two_decimal_places": "passed",
+  "test_edge_all_zeros": "passed",
+  "test_edge_zero_subtotal_with_shipping": "passed",
+  "test_edge_free_shipping": "passed",
+  "test_edge_discount_equals_total": "passed",
+  "test_edge_discount_exceeds_total": "passed",
+  "test_edge_large_values": "passed",
+  "test_edge_small_values_round_to_zero": "passed",
+  "test_invalid_negative_subtotal": "passed",
+  "test_invalid_negative_shipping": "passed",
+  "test_invalid_negative_vat": "passed",
+  "test_invalid_negative_discount": "passed",
+  "test_invalid_all_negative": "passed",
+  "test_invalid_string_input_raises_type_error": "passed",
+  "test_invalid_none_input_raises_type_error": "passed",
+  "test_invalid_vat_type_raises_type_error": "passed",
+  "test_invalid_discount_type_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 100,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_defaults",
+    "test_normal_float_precision_rounding",
+    "test_edge_zero_subtotal_with_shipping",
+    "test_edge_small_values_round_to_zero"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 100,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_defaults",
+    "test_normal_float_precision_rounding",
+    "test_edge_zero_subtotal_with_shipping",
+    "test_edge_small_values_round_to_zero",
+    "test_invalid_discount_type_raises_type_error"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 100,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_defaults",
+    "test_normal_float_precision_rounding",
+    "test_edge_zero_subtotal_with_shipping",
+    "test_edge_free_shipping",
+    "test_edge_small_values_round_to_zero"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 100,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_defaults",
+    "test_normal_float_precision_rounding",
+    "test_edge_zero_subtotal_with_shipping",
+    "test_edge_free_shipping",
+    "test_edge_small_values_round_to_zero"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "COI",
+   "line": 102,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_defaults",
+    "test_normal_with_vat_and_discount",
+    "test_normal_positional_floats",
+    "test_normal_float_precision_rounding",
+    "test_normal_rounds_to_two_decimal_places",
+    "test_edge_all_zeros",
+    "test_edge_zero_subtotal_with_shipping",
+    "test_edge_free_shipping",
+    "test_edge_discount_equals_total",
+    "test_edge_discount_exceeds_total",
+    "test_edge_large_values",
+    "test_edge_small_values_round_to_zero",
+    "test_invalid_negative_subtotal",
+    "test_invalid_negative_shipping",
+    "test_invalid_negative_vat",
+    "test_invalid_negative_discount",
+    "test_invalid_all_negative"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 102,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_defaults",
+    "test_normal_float_precision_rounding",
+    "test_edge_all_zeros",
+    "test_edge_zero_subtotal_with_shipping",
+    "test_edge_free_shipping",
+    "test_edge_discount_exceeds_total",
+    "test_edge_small_values_round_to_zero",
+    "test_invalid_discount_type_raises_type_error"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 102,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_defaults",
+    "test_normal_with_vat_and_discount",
+    "test_normal_positional_floats",
+    "test_normal_float_precision_rounding",
+    "test_normal_rounds_to_two_decimal_places",
+    "test_edge_zero_subtotal_with_shipping",
+    "test_edge_free_shipping",
+    "test_edge_discount_equals_total",
+    "test_edge_discount_exceeds_total",
+    "test_edge_large_values",
+    "test_edge_small_values_round_to_zero",
+    "test_invalid_all_negative",
+    "test_invalid_none_input_raises_type_error",
+    "test_invalid_vat_type_raises_type_error",
+    "test_invalid_discount_type_raises_type_error"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 102,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_defaults",
+    "test_normal_with_vat_and_discount",
+    "test_normal_positional_floats",
+    "test_normal_float_precision_rounding",
+    "test_normal_rounds_to_two_decimal_places",
+    "test_edge_all_zeros",
+    "test_edge_zero_subtotal_with_shipping",
+    "test_edge_free_shipping",
+    "test_edge_discount_equals_total",
+    "test_edge_discount_exceeds_total",
+    "test_edge_large_values",
+    "test_edge_small_values_round_to_zero",
+    "test_invalid_all_negative",
+    "test_invalid_none_input_raises_type_error",
+    "test_invalid_vat_type_raises_type_error",
+    "test_invalid_discount_type_raises_type_error"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 102,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_defaults",
+    "test_normal_float_precision_rounding",
+    "test_edge_all_zeros",
+    "test_edge_zero_subtotal_with_shipping",
+    "test_edge_free_shipping",
+    "test_edge_discount_exceeds_total",
+    "test_edge_small_values_round_to_zero",
+    "test_invalid_all_negative",
+    "test_invalid_string_input_raises_type_error",
+    "test_invalid_none_input_raises_type_error",
+    "test_invalid_vat_type_raises_type_error",
+    "test_invalid_discount_type_raises_type_error"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 102,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_defaults",
+    "test_normal_with_vat_and_discount",
+    "test_normal_positional_floats",
+    "test_normal_float_precision_rounding",
+    "test_normal_rounds_to_two_decimal_places",
+    "test_edge_zero_subtotal_with_shipping",
+    "test_edge_free_shipping",
+    "test_edge_discount_equals_total",
+    "test_edge_discount_exceeds_total",
+    "test_edge_large_values",
+    "test_edge_small_values_round_to_zero",
+    "test_invalid_string_input_raises_type_error",
+    "test_invalid_none_input_raises_type_error",
+    "test_invalid_vat_type_raises_type_error",
+    "test_invalid_discount_type_raises_type_error"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 102,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_defaults",
+    "test_normal_float_precision_rounding",
+    "test_normal_rounds_to_two_decimal_places",
+    "test_edge_all_zeros",
+    "test_edge_zero_subtotal_with_shipping",
+    "test_edge_free_shipping",
+    "test_edge_discount_exceeds_total",
+    "test_edge_small_values_round_to_zero",
+    "test_invalid_discount_type_raises_type_error"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 102,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_negative_subtotal",
+    "test_invalid_negative_vat"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "RVR",
+   "line": 104,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_defaults",
+    "test_normal_with_vat_and_discount",
+    "test_normal_positional_floats",
+    "test_normal_float_precision_rounding",
+    "test_normal_rounds_to_two_decimal_places",
+    "test_edge_all_zeros",
+    "test_edge_zero_subtotal_with_shipping",
+    "test_edge_free_shipping",
+    "test_edge_discount_equals_total",
+    "test_edge_discount_exceeds_total",
+    "test_edge_large_values",
+    "test_edge_small_values_round_to_zero"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "AOR",
+   "line": 104,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_with_vat_and_discount",
+    "test_normal_positional_floats",
+    "test_edge_discount_equals_total",
+    "test_edge_discount_exceeds_total",
+    "test_edge_large_values"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "AOR",
+   "line": 104,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_with_vat_and_discount",
+    "test_normal_positional_floats",
+    "test_normal_rounds_to_two_decimal_places",
+    "test_edge_free_shipping",
+    "test_edge_discount_equals_total",
+    "test_edge_large_values"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "AOR",
+   "line": 104,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_defaults",
+    "test_normal_with_vat_and_discount",
+    "test_normal_positional_floats",
+    "test_normal_float_precision_rounding",
+    "test_normal_rounds_to_two_decimal_places",
+    "test_edge_zero_subtotal_with_shipping",
+    "test_edge_discount_equals_total",
+    "test_edge_discount_exceeds_total",
+    "test_edge_large_values"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 104,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_rounds_to_two_decimal_places",
+    "test_edge_small_values_round_to_zero"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 104,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_positional_floats",
+    "test_normal_rounds_to_two_decimal_places",
+    "test_edge_zero_subtotal_with_shipping",
+    "test_edge_free_shipping"
+   ]
+  }
+ ],
+ "mutants_generated": 18
+}

@@ -1,0 +1,448 @@
+{
+ "key": "bb747833bca335044d8ef8b0c23d447dbc83561b",
+ "module": "chatgpt/03_hospital_management/test_03_hospital_management__billing__apply_discount.py",
+ "target": "03_hospital_management__billing__apply_discount",
+ "target_file": "research_projects/03_hospital_management/billing.py",
+ "function": "apply_discount",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_apply_discount_01_normal_example": "passed",
+  "test_apply_discount_02_zero_bill": "passed",
+  "test_apply_discount_03_one_bill": "passed",
+  "test_apply_discount_04_bill": "passed",
+  "test_apply_discount_05_negative_bill": "passed",
+  "test_apply_discount_06_lower_boundary_bill": "passed",
+  "test_apply_discount_07_upper_boundary_bill": "passed",
+  "test_apply_discount_08_zero_discount_percent": "passed",
+  "test_apply_discount_09_one_discount_percent": "passed",
+  "test_apply_discount_10_discount_percent": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 77,
+   "desc": "'' -> 'XXXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "COI",
+   "line": 79,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_discount_01_normal_example",
+    "test_apply_discount_02_zero_bill",
+    "test_apply_discount_03_one_bill",
+    "test_apply_discount_04_bill",
+    "test_apply_discount_05_negative_bill",
+    "test_apply_discount_06_lower_boundary_bill",
+    "test_apply_discount_07_upper_boundary_bill",
+    "test_apply_discount_08_zero_discount_percent",
+    "test_apply_discount_09_one_discount_percent",
+    "test_apply_discount_10_discount_percent"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "LCR",
+   "line": 79,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_discount_05_negative_bill"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 79,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_discount_02_zero_bill"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 79,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_discount_01_normal_example",
+    "test_apply_discount_03_one_bill",
+    "test_apply_discount_04_bill",
+    "test_apply_discount_05_negative_bill",
+    "test_apply_discount_06_lower_boundary_bill",
+    "test_apply_discount_07_upper_boundary_bill",
+    "test_apply_discount_08_zero_discount_percent",
+    "test_apply_discount_09_one_discount_percent",
+    "test_apply_discount_10_discount_percent"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 79,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_discount_01_normal_example",
+    "test_apply_discount_02_zero_bill",
+    "test_apply_discount_03_one_bill",
+    "test_apply_discount_04_bill",
+    "test_apply_discount_05_negative_bill",
+    "test_apply_discount_06_lower_boundary_bill",
+    "test_apply_discount_07_upper_boundary_bill",
+    "test_apply_discount_08_zero_discount_percent",
+    "test_apply_discount_09_one_discount_percent",
+    "test_apply_discount_10_discount_percent"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 79,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_discount_02_zero_bill",
+    "test_apply_discount_05_negative_bill"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 79,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_discount_01_normal_example",
+    "test_apply_discount_03_one_bill",
+    "test_apply_discount_04_bill",
+    "test_apply_discount_06_lower_boundary_bill",
+    "test_apply_discount_07_upper_boundary_bill",
+    "test_apply_discount_08_zero_discount_percent",
+    "test_apply_discount_09_one_discount_percent",
+    "test_apply_discount_10_discount_percent"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 79,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_discount_02_zero_bill"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 79,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_discount_05_negative_bill"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 79,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_discount_08_zero_discount_percent"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 79,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_discount_01_normal_example",
+    "test_apply_discount_02_zero_bill",
+    "test_apply_discount_03_one_bill",
+    "test_apply_discount_04_bill",
+    "test_apply_discount_06_lower_boundary_bill",
+    "test_apply_discount_07_upper_boundary_bill",
+    "test_apply_discount_09_one_discount_percent",
+    "test_apply_discount_10_discount_percent"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 79,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_discount_01_normal_example",
+    "test_apply_discount_02_zero_bill",
+    "test_apply_discount_03_one_bill",
+    "test_apply_discount_04_bill",
+    "test_apply_discount_06_lower_boundary_bill",
+    "test_apply_discount_07_upper_boundary_bill",
+    "test_apply_discount_08_zero_discount_percent",
+    "test_apply_discount_09_one_discount_percent",
+    "test_apply_discount_10_discount_percent"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 79,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_discount_08_zero_discount_percent"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 79,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_discount_01_normal_example",
+    "test_apply_discount_02_zero_bill",
+    "test_apply_discount_03_one_bill",
+    "test_apply_discount_04_bill",
+    "test_apply_discount_06_lower_boundary_bill",
+    "test_apply_discount_07_upper_boundary_bill",
+    "test_apply_discount_09_one_discount_percent",
+    "test_apply_discount_10_discount_percent"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 79,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_discount_08_zero_discount_percent"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 79,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 79,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_discount_01_normal_example",
+    "test_apply_discount_02_zero_bill",
+    "test_apply_discount_03_one_bill",
+    "test_apply_discount_04_bill",
+    "test_apply_discount_06_lower_boundary_bill",
+    "test_apply_discount_07_upper_boundary_bill",
+    "test_apply_discount_08_zero_discount_percent",
+    "test_apply_discount_09_one_discount_percent"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 79,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_discount_01_normal_example",
+    "test_apply_discount_02_zero_bill",
+    "test_apply_discount_03_one_bill",
+    "test_apply_discount_04_bill",
+    "test_apply_discount_06_lower_boundary_bill",
+    "test_apply_discount_07_upper_boundary_bill",
+    "test_apply_discount_08_zero_discount_percent",
+    "test_apply_discount_09_one_discount_percent",
+    "test_apply_discount_10_discount_percent"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 79,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_discount_10_discount_percent"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 79,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_discount_10_discount_percent"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 79,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_discount_01_normal_example",
+    "test_apply_discount_02_zero_bill",
+    "test_apply_discount_03_one_bill",
+    "test_apply_discount_04_bill",
+    "test_apply_discount_06_lower_boundary_bill",
+    "test_apply_discount_07_upper_boundary_bill",
+    "test_apply_discount_08_zero_discount_percent",
+    "test_apply_discount_09_one_discount_percent"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 79,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 79,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_discount_10_discount_percent"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "AOR",
+   "line": 81,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_discount_01_normal_example",
+    "test_apply_discount_03_one_bill",
+    "test_apply_discount_04_bill",
+    "test_apply_discount_06_lower_boundary_bill",
+    "test_apply_discount_07_upper_boundary_bill",
+    "test_apply_discount_08_zero_discount_percent",
+    "test_apply_discount_09_one_discount_percent"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "AOR",
+   "line": 81,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_discount_01_normal_example",
+    "test_apply_discount_02_zero_bill",
+    "test_apply_discount_03_one_bill",
+    "test_apply_discount_04_bill",
+    "test_apply_discount_06_lower_boundary_bill",
+    "test_apply_discount_07_upper_boundary_bill",
+    "test_apply_discount_08_zero_discount_percent",
+    "test_apply_discount_09_one_discount_percent",
+    "test_apply_discount_10_discount_percent"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 81,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_discount_01_normal_example",
+    "test_apply_discount_04_bill",
+    "test_apply_discount_06_lower_boundary_bill",
+    "test_apply_discount_07_upper_boundary_bill",
+    "test_apply_discount_10_discount_percent"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 81,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_discount_01_normal_example",
+    "test_apply_discount_04_bill",
+    "test_apply_discount_06_lower_boundary_bill",
+    "test_apply_discount_07_upper_boundary_bill",
+    "test_apply_discount_10_discount_percent"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "RVR",
+   "line": 82,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_discount_01_normal_example",
+    "test_apply_discount_02_zero_bill",
+    "test_apply_discount_03_one_bill",
+    "test_apply_discount_04_bill",
+    "test_apply_discount_06_lower_boundary_bill",
+    "test_apply_discount_07_upper_boundary_bill",
+    "test_apply_discount_08_zero_discount_percent",
+    "test_apply_discount_09_one_discount_percent",
+    "test_apply_discount_10_discount_percent"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "AOR",
+   "line": 82,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_discount_01_normal_example",
+    "test_apply_discount_03_one_bill",
+    "test_apply_discount_04_bill",
+    "test_apply_discount_06_lower_boundary_bill",
+    "test_apply_discount_07_upper_boundary_bill",
+    "test_apply_discount_09_one_discount_percent",
+    "test_apply_discount_10_discount_percent"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "CRP",
+   "line": 82,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m031",
+   "op": "CRP",
+   "line": 82,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 32
+}

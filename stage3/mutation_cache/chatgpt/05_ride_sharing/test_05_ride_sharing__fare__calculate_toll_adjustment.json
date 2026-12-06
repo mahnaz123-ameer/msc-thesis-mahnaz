@@ -1,0 +1,289 @@
+{
+ "key": "2ba33161df21452ede793ba9c60356b82f8f4517",
+ "module": "chatgpt/05_ride_sharing/test_05_ride_sharing__fare__calculate_toll_adjustment.py",
+ "target": "05_ride_sharing__fare__calculate_toll_adjustment",
+ "target_file": "research_projects/05_ride_sharing/fare.py",
+ "function": "calculate_toll_adjustment",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_calculate_toll_adjustment_01_normal_example": "passed",
+  "test_calculate_toll_adjustment_02_zero_base_fare": "passed",
+  "test_calculate_toll_adjustment_03_one_base_fare": "passed",
+  "test_calculate_toll_adjustment_04_base_fare": "passed",
+  "test_calculate_toll_adjustment_05_base_fare": "passed",
+  "test_calculate_toll_adjustment_06_negative_base_fare": "passed",
+  "test_calculate_toll_adjustment_07_lower_boundary_base_fare": "passed",
+  "test_calculate_toll_adjustment_08_upper_boundary_base_fare": "passed",
+  "test_calculate_toll_adjustment_09_zero_toll_amount": "passed",
+  "test_calculate_toll_adjustment_10_one_toll_amount": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 123,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_toll_adjustment_01_normal_example",
+    "test_calculate_toll_adjustment_02_zero_base_fare",
+    "test_calculate_toll_adjustment_03_one_base_fare",
+    "test_calculate_toll_adjustment_04_base_fare",
+    "test_calculate_toll_adjustment_05_base_fare",
+    "test_calculate_toll_adjustment_06_negative_base_fare",
+    "test_calculate_toll_adjustment_07_lower_boundary_base_fare",
+    "test_calculate_toll_adjustment_08_upper_boundary_base_fare",
+    "test_calculate_toll_adjustment_09_zero_toll_amount",
+    "test_calculate_toll_adjustment_10_one_toll_amount"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 123,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_toll_adjustment_06_negative_base_fare"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 123,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_toll_adjustment_02_zero_base_fare"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 123,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_toll_adjustment_01_normal_example",
+    "test_calculate_toll_adjustment_03_one_base_fare",
+    "test_calculate_toll_adjustment_04_base_fare",
+    "test_calculate_toll_adjustment_05_base_fare",
+    "test_calculate_toll_adjustment_06_negative_base_fare",
+    "test_calculate_toll_adjustment_07_lower_boundary_base_fare",
+    "test_calculate_toll_adjustment_08_upper_boundary_base_fare",
+    "test_calculate_toll_adjustment_09_zero_toll_amount",
+    "test_calculate_toll_adjustment_10_one_toll_amount"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 123,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_toll_adjustment_01_normal_example",
+    "test_calculate_toll_adjustment_02_zero_base_fare",
+    "test_calculate_toll_adjustment_03_one_base_fare",
+    "test_calculate_toll_adjustment_04_base_fare",
+    "test_calculate_toll_adjustment_05_base_fare",
+    "test_calculate_toll_adjustment_06_negative_base_fare",
+    "test_calculate_toll_adjustment_07_lower_boundary_base_fare",
+    "test_calculate_toll_adjustment_08_upper_boundary_base_fare",
+    "test_calculate_toll_adjustment_09_zero_toll_amount",
+    "test_calculate_toll_adjustment_10_one_toll_amount"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 123,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_toll_adjustment_02_zero_base_fare",
+    "test_calculate_toll_adjustment_06_negative_base_fare"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 123,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_toll_adjustment_01_normal_example",
+    "test_calculate_toll_adjustment_03_one_base_fare",
+    "test_calculate_toll_adjustment_04_base_fare",
+    "test_calculate_toll_adjustment_05_base_fare",
+    "test_calculate_toll_adjustment_07_lower_boundary_base_fare",
+    "test_calculate_toll_adjustment_08_upper_boundary_base_fare",
+    "test_calculate_toll_adjustment_09_zero_toll_amount",
+    "test_calculate_toll_adjustment_10_one_toll_amount"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 123,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_toll_adjustment_02_zero_base_fare"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 123,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_toll_adjustment_06_negative_base_fare"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 123,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_toll_adjustment_09_zero_toll_amount"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 123,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_toll_adjustment_01_normal_example",
+    "test_calculate_toll_adjustment_02_zero_base_fare",
+    "test_calculate_toll_adjustment_03_one_base_fare",
+    "test_calculate_toll_adjustment_04_base_fare",
+    "test_calculate_toll_adjustment_05_base_fare",
+    "test_calculate_toll_adjustment_07_lower_boundary_base_fare",
+    "test_calculate_toll_adjustment_08_upper_boundary_base_fare",
+    "test_calculate_toll_adjustment_10_one_toll_amount"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 123,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_toll_adjustment_01_normal_example",
+    "test_calculate_toll_adjustment_02_zero_base_fare",
+    "test_calculate_toll_adjustment_03_one_base_fare",
+    "test_calculate_toll_adjustment_04_base_fare",
+    "test_calculate_toll_adjustment_05_base_fare",
+    "test_calculate_toll_adjustment_07_lower_boundary_base_fare",
+    "test_calculate_toll_adjustment_08_upper_boundary_base_fare",
+    "test_calculate_toll_adjustment_09_zero_toll_amount",
+    "test_calculate_toll_adjustment_10_one_toll_amount"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 123,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_toll_adjustment_09_zero_toll_amount"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 123,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_toll_adjustment_01_normal_example",
+    "test_calculate_toll_adjustment_02_zero_base_fare",
+    "test_calculate_toll_adjustment_03_one_base_fare",
+    "test_calculate_toll_adjustment_04_base_fare",
+    "test_calculate_toll_adjustment_05_base_fare",
+    "test_calculate_toll_adjustment_07_lower_boundary_base_fare",
+    "test_calculate_toll_adjustment_08_upper_boundary_base_fare",
+    "test_calculate_toll_adjustment_10_one_toll_amount"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 123,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_toll_adjustment_09_zero_toll_amount"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 123,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "RVR",
+   "line": 125,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_toll_adjustment_01_normal_example",
+    "test_calculate_toll_adjustment_02_zero_base_fare",
+    "test_calculate_toll_adjustment_03_one_base_fare",
+    "test_calculate_toll_adjustment_04_base_fare",
+    "test_calculate_toll_adjustment_05_base_fare",
+    "test_calculate_toll_adjustment_07_lower_boundary_base_fare",
+    "test_calculate_toll_adjustment_08_upper_boundary_base_fare",
+    "test_calculate_toll_adjustment_09_zero_toll_amount",
+    "test_calculate_toll_adjustment_10_one_toll_amount"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "AOR",
+   "line": 125,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_toll_adjustment_01_normal_example",
+    "test_calculate_toll_adjustment_02_zero_base_fare",
+    "test_calculate_toll_adjustment_03_one_base_fare",
+    "test_calculate_toll_adjustment_04_base_fare",
+    "test_calculate_toll_adjustment_05_base_fare",
+    "test_calculate_toll_adjustment_07_lower_boundary_base_fare",
+    "test_calculate_toll_adjustment_08_upper_boundary_base_fare",
+    "test_calculate_toll_adjustment_10_one_toll_amount"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 125,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 125,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 20
+}

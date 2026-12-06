@@ -1,0 +1,383 @@
+{
+ "key": "b8cecbe37e7630a34818ee9db8349ba89c0c8743",
+ "module": "gemini/05_ride_sharing/test_05_ride_sharing__driver__add_rating.py",
+ "target": "05_ride_sharing__driver__add_rating",
+ "target_file": "research_projects/05_ride_sharing/driver.py",
+ "function": "add_rating",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_add_rating_normal": "passed",
+  "test_add_rating_boundary_min_and_max": "passed",
+  "test_add_rating_float_within_range": "passed",
+  "test_add_rating_driver_not_found": "passed",
+  "test_add_rating_out_of_range[0]": "passed",
+  "test_add_rating_out_of_range[1]": "passed",
+  "test_add_rating_out_of_range[2]": "passed",
+  "test_add_rating_out_of_range[3]": "passed",
+  "test_add_rating_out_of_range[4]": "passed",
+  "test_add_rating_invalid_type_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 77,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_add_rating_normal",
+    "test_add_rating_boundary_min_and_max",
+    "test_add_rating_float_within_range",
+    "test_add_rating_driver_not_found",
+    "test_add_rating_out_of_range[0]",
+    "test_add_rating_out_of_range[1]",
+    "test_add_rating_out_of_range[2]",
+    "test_add_rating_out_of_range[3]",
+    "test_add_rating_out_of_range[4]",
+    "test_add_rating_invalid_type_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 77,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_add_rating_normal",
+    "test_add_rating_boundary_min_and_max",
+    "test_add_rating_float_within_range",
+    "test_add_rating_driver_not_found",
+    "test_add_rating_out_of_range[0]",
+    "test_add_rating_out_of_range[1]",
+    "test_add_rating_out_of_range[2]",
+    "test_add_rating_out_of_range[3]",
+    "test_add_rating_out_of_range[4]",
+    "test_add_rating_invalid_type_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 78,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_add_rating_driver_not_found"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 78,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_add_rating_driver_not_found"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 78,
+   "desc": "'Driver not found' -> 'XXDriver not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_add_rating_driver_not_found"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 79,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_add_rating_normal",
+    "test_add_rating_boundary_min_and_max",
+    "test_add_rating_float_within_range",
+    "test_add_rating_out_of_range[0]",
+    "test_add_rating_out_of_range[1]",
+    "test_add_rating_out_of_range[2]",
+    "test_add_rating_out_of_range[3]",
+    "test_add_rating_out_of_range[4]"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "LCR",
+   "line": 79,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_add_rating_out_of_range[0]",
+    "test_add_rating_out_of_range[1]",
+    "test_add_rating_out_of_range[2]",
+    "test_add_rating_out_of_range[3]",
+    "test_add_rating_out_of_range[4]"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 79,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_add_rating_boundary_min_and_max"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 79,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_add_rating_normal",
+    "test_add_rating_boundary_min_and_max",
+    "test_add_rating_float_within_range",
+    "test_add_rating_out_of_range[0]",
+    "test_add_rating_out_of_range[1]",
+    "test_add_rating_out_of_range[2]"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 79,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_add_rating_normal",
+    "test_add_rating_boundary_min_and_max",
+    "test_add_rating_float_within_range",
+    "test_add_rating_out_of_range[0]",
+    "test_add_rating_out_of_range[1]",
+    "test_add_rating_out_of_range[2]"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 79,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_add_rating_boundary_min_and_max",
+    "test_add_rating_out_of_range[0]",
+    "test_add_rating_out_of_range[1]",
+    "test_add_rating_out_of_range[2]"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 79,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_add_rating_normal",
+    "test_add_rating_boundary_min_and_max",
+    "test_add_rating_float_within_range",
+    "test_add_rating_invalid_type_raises"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 79,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_add_rating_boundary_min_and_max"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 79,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_add_rating_out_of_range[0]",
+    "test_add_rating_out_of_range[2]"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 79,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_add_rating_boundary_min_and_max",
+    "test_add_rating_float_within_range",
+    "test_add_rating_out_of_range[3]",
+    "test_add_rating_out_of_range[4]"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 79,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_add_rating_normal",
+    "test_add_rating_boundary_min_and_max",
+    "test_add_rating_float_within_range",
+    "test_add_rating_out_of_range[3]",
+    "test_add_rating_out_of_range[4]"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "ROR",
+   "line": 79,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_add_rating_normal",
+    "test_add_rating_boundary_min_and_max"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 79,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_add_rating_normal",
+    "test_add_rating_boundary_min_and_max",
+    "test_add_rating_out_of_range[3]",
+    "test_add_rating_out_of_range[4]"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 79,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_add_rating_boundary_min_and_max",
+    "test_add_rating_float_within_range"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 79,
+   "desc": "5 -> 6",
+   "status": "ok",
+   "killed_by": [
+    "test_add_rating_out_of_range[3]",
+    "test_add_rating_out_of_range[4]"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 79,
+   "desc": "5 -> 4",
+   "status": "ok",
+   "killed_by": [
+    "test_add_rating_normal",
+    "test_add_rating_boundary_min_and_max",
+    "test_add_rating_float_within_range"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "RVR",
+   "line": 80,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_add_rating_out_of_range[0]",
+    "test_add_rating_out_of_range[1]",
+    "test_add_rating_out_of_range[2]",
+    "test_add_rating_out_of_range[3]",
+    "test_add_rating_out_of_range[4]"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 80,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_add_rating_out_of_range[0]",
+    "test_add_rating_out_of_range[1]",
+    "test_add_rating_out_of_range[2]",
+    "test_add_rating_out_of_range[3]",
+    "test_add_rating_out_of_range[4]"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 80,
+   "desc": "'Rating must be 1-5' -> 'XXRating must be 1-5XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_add_rating_out_of_range[0]",
+    "test_add_rating_out_of_range[1]",
+    "test_add_rating_out_of_range[2]",
+    "test_add_rating_out_of_range[3]",
+    "test_add_rating_out_of_range[4]"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 81,
+   "desc": "'rating' -> 'XXratingXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_add_rating_normal",
+    "test_add_rating_boundary_min_and_max",
+    "test_add_rating_float_within_range"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "RVR",
+   "line": 82,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_add_rating_normal",
+    "test_add_rating_boundary_min_and_max",
+    "test_add_rating_float_within_range"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 82,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_add_rating_normal",
+    "test_add_rating_boundary_min_and_max",
+    "test_add_rating_float_within_range"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 82,
+   "desc": "'Rating added' -> 'XXRating addedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_add_rating_normal"
+   ]
+  }
+ ],
+ "mutants_generated": 28
+}

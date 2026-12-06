@@ -1,0 +1,185 @@
+{
+ "key": "ab0c96e981ab595525e51b8aef5884a58823bac5",
+ "module": "claude/requests/test_requests__requests_utils__urldefragauth.py",
+ "target": "requests__requests.utils__urldefragauth",
+ "target_file": "research_projects/requests/src/requests/utils.py",
+ "function": "urldefragauth",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_removes_auth_and_fragment": "passed",
+  "test_removes_only_fragment": "passed",
+  "test_removes_only_auth": "passed",
+  "test_plain_url_unchanged": "passed",
+  "test_username_only_removed": "passed",
+  "test_port_preserved": "passed",
+  "test_at_sign_in_password_uses_last_at": "passed",
+  "test_params_preserved": "passed",
+  "test_empty_fragment_removed": "passed",
+  "test_scheme_relative_url": "passed",
+  "test_url_without_scheme": "passed",
+  "test_url_without_scheme_with_auth": "passed",
+  "test_empty_string": "passed",
+  "test_returns_str": "passed",
+  "test_none_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "UOD",
+   "line": 1131,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_removes_auth_and_fragment",
+    "test_removes_only_fragment",
+    "test_removes_only_auth",
+    "test_plain_url_unchanged",
+    "test_username_only_removed",
+    "test_port_preserved",
+    "test_at_sign_in_password_uses_last_at",
+    "test_params_preserved",
+    "test_empty_fragment_removed",
+    "test_scheme_relative_url",
+    "test_url_without_scheme"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 1134,
+   "desc": "'@' -> 'XX@XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_removes_auth_and_fragment",
+    "test_removes_only_auth",
+    "test_username_only_removed",
+    "test_port_preserved",
+    "test_at_sign_in_password_uses_last_at",
+    "test_scheme_relative_url"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 1134,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 1134,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_removes_auth_and_fragment",
+    "test_removes_only_auth",
+    "test_username_only_removed",
+    "test_port_preserved",
+    "test_at_sign_in_password_uses_last_at",
+    "test_scheme_relative_url"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "UOD",
+   "line": 1134,
+   "desc": "remove USub",
+   "status": "ok",
+   "killed_by": [
+    "test_removes_only_fragment",
+    "test_plain_url_unchanged",
+    "test_params_preserved",
+    "test_empty_fragment_removed",
+    "test_url_without_scheme",
+    "test_empty_string",
+    "test_returns_str"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 1134,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_removes_auth_and_fragment",
+    "test_removes_only_fragment",
+    "test_removes_only_auth",
+    "test_plain_url_unchanged",
+    "test_username_only_removed",
+    "test_port_preserved",
+    "test_at_sign_in_password_uses_last_at",
+    "test_params_preserved",
+    "test_empty_fragment_removed",
+    "test_scheme_relative_url",
+    "test_url_without_scheme",
+    "test_empty_string",
+    "test_returns_str"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 1134,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_removes_auth_and_fragment",
+    "test_removes_only_auth",
+    "test_username_only_removed",
+    "test_port_preserved",
+    "test_at_sign_in_password_uses_last_at",
+    "test_scheme_relative_url"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 1136,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_removes_auth_and_fragment",
+    "test_removes_only_fragment",
+    "test_removes_only_auth",
+    "test_plain_url_unchanged",
+    "test_username_only_removed",
+    "test_port_preserved",
+    "test_at_sign_in_password_uses_last_at",
+    "test_params_preserved",
+    "test_empty_fragment_removed",
+    "test_scheme_relative_url",
+    "test_url_without_scheme",
+    "test_url_without_scheme_with_auth",
+    "test_empty_string",
+    "test_returns_str"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 1136,
+   "desc": "'' -> 'XXXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_removes_auth_and_fragment",
+    "test_removes_only_fragment",
+    "test_removes_only_auth",
+    "test_plain_url_unchanged",
+    "test_username_only_removed",
+    "test_port_preserved",
+    "test_at_sign_in_password_uses_last_at",
+    "test_params_preserved",
+    "test_empty_fragment_removed",
+    "test_scheme_relative_url",
+    "test_url_without_scheme",
+    "test_url_without_scheme_with_auth",
+    "test_empty_string"
+   ]
+  }
+ ],
+ "mutants_generated": 9
+}

@@ -1,0 +1,79 @@
+{
+ "key": "b43a5f324578aac13369c696052b8165f0ca6ba8",
+ "module": "chatgpt/rich/test_rich__rich_pretty__pprint.py",
+ "target": "rich__rich.pretty__pprint",
+ "target_file": "research_projects/rich/rich/pretty.py",
+ "function": "pprint",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_pprint_case_1": "passed",
+  "test_pprint_case_2": "passed",
+  "test_pprint_case_3": "passed",
+  "test_pprint_case_4": "passed",
+  "test_pprint_case_5": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 906,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 910,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 924,
+   "desc": "negate IfExp condition",
+   "status": "ok",
+   "killed_by": [
+    "test_pprint_case_1",
+    "test_pprint_case_2",
+    "test_pprint_case_3",
+    "test_pprint_case_4",
+    "test_pprint_case_5"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 924,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": [
+    "test_pprint_case_1",
+    "test_pprint_case_2",
+    "test_pprint_case_3",
+    "test_pprint_case_4",
+    "test_pprint_case_5"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 933,
+   "desc": "'ignore' -> 'XXignoreXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 935,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 6
+}

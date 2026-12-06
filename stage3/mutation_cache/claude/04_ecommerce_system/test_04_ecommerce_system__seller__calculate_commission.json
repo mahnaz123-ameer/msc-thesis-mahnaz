@@ -1,0 +1,451 @@
+{
+ "key": "a22d5cbf48ff2e9be5f78dffca3280505484779e",
+ "module": "claude/04_ecommerce_system/test_04_ecommerce_system__seller__calculate_commission.py",
+ "target": "04_ecommerce_system__seller__calculate_commission",
+ "target_file": "research_projects/04_ecommerce_system/seller.py",
+ "function": "calculate_commission",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_commission_known_categories[0]": "passed",
+  "test_commission_known_categories[1]": "passed",
+  "test_commission_known_categories[2]": "passed",
+  "test_commission_known_categories[3]": "passed",
+  "test_commission_known_categories[4]": "passed",
+  "test_commission_known_categories[5]": "passed",
+  "test_commission_known_categories[6]": "passed",
+  "test_commission_unknown_category_uses_default": "passed",
+  "test_commission_default_keyword_category": "passed",
+  "test_commission_category_case_insensitive": "passed",
+  "test_commission_zero_sale": "passed",
+  "test_commission_rounded": "passed",
+  "test_commission_empty_category_uses_default": "passed",
+  "test_commission_negative_sale": "passed",
+  "test_commission_none_category_raises": "passed",
+  "test_commission_non_string_category_raises": "passed",
+  "test_commission_string_sale_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 33,
+   "desc": "'electronics' -> 'XXelectronicsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_commission_known_categories[0]",
+    "test_commission_category_case_insensitive",
+    "test_commission_rounded"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 33,
+   "desc": "'clothing' -> 'XXclothingXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_commission_known_categories[1]"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 33,
+   "desc": "'food' -> 'XXfoodXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_commission_known_categories[2]",
+    "test_commission_negative_sale"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 34,
+   "desc": "'beauty' -> 'XXbeautyXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_commission_known_categories[3]",
+    "test_commission_category_case_insensitive"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 34,
+   "desc": "'books' -> 'XXbooksXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 34,
+   "desc": "'home' -> 'XXhomeXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 35,
+   "desc": "'sports' -> 'XXsportsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_commission_known_categories[6]"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 35,
+   "desc": "'default' -> 'XXdefaultXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_commission_known_categories[0]",
+    "test_commission_known_categories[1]",
+    "test_commission_known_categories[2]",
+    "test_commission_known_categories[3]",
+    "test_commission_known_categories[4]",
+    "test_commission_known_categories[5]",
+    "test_commission_known_categories[6]",
+    "test_commission_unknown_category_uses_default",
+    "test_commission_default_keyword_category",
+    "test_commission_category_case_insensitive",
+    "test_commission_zero_sale",
+    "test_commission_rounded",
+    "test_commission_empty_category_uses_default",
+    "test_commission_negative_sale",
+    "test_commission_string_sale_raises"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 33,
+   "desc": "8 -> 9",
+   "status": "ok",
+   "killed_by": [
+    "test_commission_known_categories[0]",
+    "test_commission_category_case_insensitive",
+    "test_commission_rounded"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 33,
+   "desc": "8 -> 7",
+   "status": "ok",
+   "killed_by": [
+    "test_commission_known_categories[0]",
+    "test_commission_category_case_insensitive",
+    "test_commission_rounded"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 33,
+   "desc": "12 -> 13",
+   "status": "ok",
+   "killed_by": [
+    "test_commission_known_categories[1]"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 33,
+   "desc": "12 -> 11",
+   "status": "ok",
+   "killed_by": [
+    "test_commission_known_categories[1]"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 33,
+   "desc": "5 -> 6",
+   "status": "ok",
+   "killed_by": [
+    "test_commission_known_categories[2]",
+    "test_commission_negative_sale"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 33,
+   "desc": "5 -> 4",
+   "status": "ok",
+   "killed_by": [
+    "test_commission_known_categories[2]",
+    "test_commission_negative_sale"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 34,
+   "desc": "15 -> 16",
+   "status": "ok",
+   "killed_by": [
+    "test_commission_known_categories[3]",
+    "test_commission_category_case_insensitive"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 34,
+   "desc": "15 -> 14",
+   "status": "ok",
+   "killed_by": [
+    "test_commission_known_categories[3]",
+    "test_commission_category_case_insensitive"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 34,
+   "desc": "10 -> 11",
+   "status": "ok",
+   "killed_by": [
+    "test_commission_known_categories[4]"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 34,
+   "desc": "10 -> 9",
+   "status": "ok",
+   "killed_by": [
+    "test_commission_known_categories[4]"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 34,
+   "desc": "10 -> 11",
+   "status": "ok",
+   "killed_by": [
+    "test_commission_known_categories[5]"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 34,
+   "desc": "10 -> 9",
+   "status": "ok",
+   "killed_by": [
+    "test_commission_known_categories[5]"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 35,
+   "desc": "12 -> 13",
+   "status": "ok",
+   "killed_by": [
+    "test_commission_known_categories[6]"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 35,
+   "desc": "12 -> 11",
+   "status": "ok",
+   "killed_by": [
+    "test_commission_known_categories[6]"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 35,
+   "desc": "10 -> 11",
+   "status": "ok",
+   "killed_by": [
+    "test_commission_unknown_category_uses_default",
+    "test_commission_default_keyword_category",
+    "test_commission_empty_category_uses_default"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 35,
+   "desc": "10 -> 9",
+   "status": "ok",
+   "killed_by": [
+    "test_commission_unknown_category_uses_default",
+    "test_commission_default_keyword_category",
+    "test_commission_empty_category_uses_default"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 37,
+   "desc": "'default' -> 'XXdefaultXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_commission_known_categories[0]",
+    "test_commission_known_categories[1]",
+    "test_commission_known_categories[2]",
+    "test_commission_known_categories[3]",
+    "test_commission_known_categories[4]",
+    "test_commission_known_categories[5]",
+    "test_commission_known_categories[6]",
+    "test_commission_unknown_category_uses_default",
+    "test_commission_default_keyword_category",
+    "test_commission_category_case_insensitive",
+    "test_commission_zero_sale",
+    "test_commission_rounded",
+    "test_commission_empty_category_uses_default",
+    "test_commission_negative_sale",
+    "test_commission_string_sale_raises"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "RVR",
+   "line": 38,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_commission_known_categories[0]",
+    "test_commission_known_categories[1]",
+    "test_commission_known_categories[2]",
+    "test_commission_known_categories[3]",
+    "test_commission_known_categories[4]",
+    "test_commission_known_categories[5]",
+    "test_commission_known_categories[6]",
+    "test_commission_unknown_category_uses_default",
+    "test_commission_default_keyword_category",
+    "test_commission_category_case_insensitive",
+    "test_commission_zero_sale",
+    "test_commission_rounded",
+    "test_commission_empty_category_uses_default",
+    "test_commission_negative_sale",
+    "test_commission_string_sale_raises"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "AOR",
+   "line": 38,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_commission_known_categories[0]",
+    "test_commission_known_categories[1]",
+    "test_commission_known_categories[2]",
+    "test_commission_known_categories[3]",
+    "test_commission_known_categories[4]",
+    "test_commission_known_categories[5]",
+    "test_commission_known_categories[6]",
+    "test_commission_unknown_category_uses_default",
+    "test_commission_default_keyword_category",
+    "test_commission_category_case_insensitive",
+    "test_commission_rounded",
+    "test_commission_empty_category_uses_default",
+    "test_commission_negative_sale"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "AOR",
+   "line": 38,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_commission_known_categories[0]",
+    "test_commission_known_categories[1]",
+    "test_commission_known_categories[2]",
+    "test_commission_known_categories[3]",
+    "test_commission_known_categories[4]",
+    "test_commission_known_categories[5]",
+    "test_commission_known_categories[6]",
+    "test_commission_unknown_category_uses_default",
+    "test_commission_default_keyword_category",
+    "test_commission_category_case_insensitive",
+    "test_commission_rounded",
+    "test_commission_empty_category_uses_default",
+    "test_commission_negative_sale"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 38,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_commission_known_categories[0]",
+    "test_commission_known_categories[1]",
+    "test_commission_known_categories[2]",
+    "test_commission_known_categories[3]",
+    "test_commission_known_categories[4]",
+    "test_commission_known_categories[5]",
+    "test_commission_known_categories[6]",
+    "test_commission_unknown_category_uses_default",
+    "test_commission_default_keyword_category",
+    "test_commission_category_case_insensitive",
+    "test_commission_rounded",
+    "test_commission_empty_category_uses_default",
+    "test_commission_negative_sale"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "CRP",
+   "line": 38,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_commission_known_categories[0]",
+    "test_commission_known_categories[1]",
+    "test_commission_known_categories[2]",
+    "test_commission_known_categories[3]",
+    "test_commission_known_categories[4]",
+    "test_commission_known_categories[5]",
+    "test_commission_known_categories[6]",
+    "test_commission_unknown_category_uses_default",
+    "test_commission_default_keyword_category",
+    "test_commission_category_case_insensitive",
+    "test_commission_rounded",
+    "test_commission_empty_category_uses_default",
+    "test_commission_negative_sale"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "CRP",
+   "line": 38,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_commission_rounded"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "CRP",
+   "line": 38,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 32
+}

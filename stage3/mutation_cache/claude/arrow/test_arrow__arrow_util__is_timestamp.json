@@ -1,0 +1,237 @@
+{
+ "key": "1c5d27b66013cb95da1aa66a27ee5aef907f3eec",
+ "module": "claude/arrow/test_arrow__arrow_util__is_timestamp.py",
+ "target": "arrow__arrow.util__is_timestamp",
+ "target_file": "research_projects/arrow/arrow/util.py",
+ "function": "is_timestamp",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_numeric_values_are_timestamps[0]": "passed",
+  "test_numeric_values_are_timestamps[1]": "passed",
+  "test_numeric_values_are_timestamps[2]": "passed",
+  "test_numeric_values_are_timestamps[3]": "passed",
+  "test_numeric_values_are_timestamps[4]": "passed",
+  "test_numeric_values_are_timestamps[5]": "passed",
+  "test_numeric_values_are_timestamps[6]": "passed",
+  "test_numeric_strings_are_timestamps[0]": "passed",
+  "test_numeric_strings_are_timestamps[1]": "passed",
+  "test_numeric_strings_are_timestamps[2]": "passed",
+  "test_numeric_strings_are_timestamps[3]": "passed",
+  "test_numeric_strings_are_timestamps[4]": "passed",
+  "test_numeric_strings_are_timestamps[5]": "passed",
+  "test_non_numeric_strings[0]": "passed",
+  "test_non_numeric_strings[1]": "passed",
+  "test_non_numeric_strings[2]": "passed",
+  "test_non_numeric_strings[3]": "passed",
+  "test_non_numeric_strings[4]": "passed",
+  "test_bools_are_not_timestamps[0]": "passed",
+  "test_bools_are_not_timestamps[1]": "passed",
+  "test_other_types_are_not_timestamps[0]": "passed",
+  "test_other_types_are_not_timestamps[1]": "passed",
+  "test_other_types_are_not_timestamps[2]": "passed",
+  "test_other_types_are_not_timestamps[3]": "passed",
+  "test_other_types_are_not_timestamps[4]": "passed",
+  "test_other_types_are_not_timestamps[5]": "passed",
+  "test_other_types_are_not_timestamps[6]": "passed",
+  "test_other_types_are_not_timestamps[7]": "passed",
+  "test_special_float_strings": "passed",
+  "test_special_floats": "passed",
+  "test_returns_bool": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 47,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_numeric_values_are_timestamps[0]",
+    "test_numeric_values_are_timestamps[1]",
+    "test_numeric_values_are_timestamps[2]",
+    "test_numeric_values_are_timestamps[3]",
+    "test_numeric_values_are_timestamps[4]",
+    "test_numeric_values_are_timestamps[5]",
+    "test_numeric_values_are_timestamps[6]",
+    "test_numeric_strings_are_timestamps[0]",
+    "test_numeric_strings_are_timestamps[1]",
+    "test_numeric_strings_are_timestamps[2]",
+    "test_numeric_strings_are_timestamps[3]",
+    "test_numeric_strings_are_timestamps[4]",
+    "test_numeric_strings_are_timestamps[5]",
+    "test_bools_are_not_timestamps[0]",
+    "test_bools_are_not_timestamps[1]",
+    "test_special_float_strings",
+    "test_special_floats"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "RVR",
+   "line": 48,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_bools_are_not_timestamps[0]",
+    "test_bools_are_not_timestamps[1]"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 48,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_bools_are_not_timestamps[0]",
+    "test_bools_are_not_timestamps[1]"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "UOD",
+   "line": 49,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_numeric_values_are_timestamps[0]",
+    "test_numeric_values_are_timestamps[1]",
+    "test_numeric_values_are_timestamps[2]",
+    "test_numeric_values_are_timestamps[3]",
+    "test_numeric_values_are_timestamps[4]",
+    "test_numeric_values_are_timestamps[5]",
+    "test_numeric_values_are_timestamps[6]",
+    "test_numeric_strings_are_timestamps[0]",
+    "test_numeric_strings_are_timestamps[1]",
+    "test_numeric_strings_are_timestamps[2]",
+    "test_numeric_strings_are_timestamps[3]",
+    "test_numeric_strings_are_timestamps[4]",
+    "test_numeric_strings_are_timestamps[5]",
+    "test_other_types_are_not_timestamps[0]",
+    "test_other_types_are_not_timestamps[1]",
+    "test_other_types_are_not_timestamps[2]",
+    "test_other_types_are_not_timestamps[3]",
+    "test_other_types_are_not_timestamps[4]",
+    "test_other_types_are_not_timestamps[5]",
+    "test_other_types_are_not_timestamps[6]",
+    "test_other_types_are_not_timestamps[7]",
+    "test_special_float_strings",
+    "test_special_floats"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 50,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_other_types_are_not_timestamps[0]",
+    "test_other_types_are_not_timestamps[1]",
+    "test_other_types_are_not_timestamps[2]",
+    "test_other_types_are_not_timestamps[3]",
+    "test_other_types_are_not_timestamps[4]",
+    "test_other_types_are_not_timestamps[5]",
+    "test_other_types_are_not_timestamps[6]",
+    "test_other_types_are_not_timestamps[7]"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 50,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_other_types_are_not_timestamps[0]",
+    "test_other_types_are_not_timestamps[1]",
+    "test_other_types_are_not_timestamps[2]",
+    "test_other_types_are_not_timestamps[3]",
+    "test_other_types_are_not_timestamps[4]",
+    "test_other_types_are_not_timestamps[5]",
+    "test_other_types_are_not_timestamps[6]",
+    "test_other_types_are_not_timestamps[7]"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "RVR",
+   "line": 53,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_numeric_values_are_timestamps[0]",
+    "test_numeric_values_are_timestamps[1]",
+    "test_numeric_values_are_timestamps[2]",
+    "test_numeric_values_are_timestamps[3]",
+    "test_numeric_values_are_timestamps[4]",
+    "test_numeric_values_are_timestamps[5]",
+    "test_numeric_values_are_timestamps[6]",
+    "test_numeric_strings_are_timestamps[0]",
+    "test_numeric_strings_are_timestamps[1]",
+    "test_numeric_strings_are_timestamps[2]",
+    "test_numeric_strings_are_timestamps[3]",
+    "test_numeric_strings_are_timestamps[4]",
+    "test_numeric_strings_are_timestamps[5]",
+    "test_special_float_strings",
+    "test_special_floats",
+    "test_returns_bool"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 53,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_numeric_values_are_timestamps[0]",
+    "test_numeric_values_are_timestamps[1]",
+    "test_numeric_values_are_timestamps[2]",
+    "test_numeric_values_are_timestamps[3]",
+    "test_numeric_values_are_timestamps[4]",
+    "test_numeric_values_are_timestamps[5]",
+    "test_numeric_values_are_timestamps[6]",
+    "test_numeric_strings_are_timestamps[0]",
+    "test_numeric_strings_are_timestamps[1]",
+    "test_numeric_strings_are_timestamps[2]",
+    "test_numeric_strings_are_timestamps[3]",
+    "test_numeric_strings_are_timestamps[4]",
+    "test_numeric_strings_are_timestamps[5]",
+    "test_special_float_strings",
+    "test_special_floats"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "RVR",
+   "line": 55,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_non_numeric_strings[0]",
+    "test_non_numeric_strings[1]",
+    "test_non_numeric_strings[2]",
+    "test_non_numeric_strings[3]",
+    "test_non_numeric_strings[4]",
+    "test_returns_bool"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 55,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_non_numeric_strings[0]",
+    "test_non_numeric_strings[1]",
+    "test_non_numeric_strings[2]",
+    "test_non_numeric_strings[3]",
+    "test_non_numeric_strings[4]"
+   ]
+  }
+ ],
+ "mutants_generated": 10
+}

@@ -1,0 +1,1036 @@
+{
+ "key": "63d394dfe4789bfe709bcb82f0b6fbc5120c7b48",
+ "module": "chatgpt/05_ride_sharing/test_05_ride_sharing__rating__calculate_rating_trend.py",
+ "target": "05_ride_sharing__rating__calculate_rating_trend",
+ "target_file": "research_projects/05_ride_sharing/rating.py",
+ "function": "calculate_rating_trend",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_returns_insufficient_data_with_no_ratings": "passed",
+  "test_returns_insufficient_data_with_fewer_than_ten_ratings": "passed",
+  "test_returns_insufficient_data_with_exactly_nine_ratings": "passed",
+  "test_returns_stable_with_exactly_ten_identical_ratings": "passed",
+  "test_returns_stable_when_recent_average_equals_overall_average": "passed",
+  "test_returns_improving_when_recent_average_is_above_threshold": "passed",
+  "test_returns_declining_when_recent_average_is_below_threshold": "passed",
+  "test_returns_stable_when_recent_average_is_exactly_0_3_above_overall": "passed",
+  "test_returns_stable_when_recent_average_is_exactly_0_3_below_overall": "passed",
+  "test_returns_improving_when_recent_average_exceeds_0_3_threshold": "failed",
+  "test_returns_declining_when_recent_average_is_below_0_3_threshold": "failed",
+  "test_uses_only_ratings_for_requested_user": "failed",
+  "test_ignores_ratings_for_other_user_types": "failed",
+  "test_uses_driver_as_default_user_type": "passed",
+  "test_calculates_trend_for_rider": "passed",
+  "test_returns_insufficient_data_when_only_other_users_have_ratings": "passed",
+  "test_uses_insertion_order_to_determine_recent_ratings": "passed",
+  "test_recent_ratings_are_the_last_ten_matching_ratings": "passed",
+  "test_returns_stable_when_all_ratings_are_zero": "passed",
+  "test_returns_stable_when_all_ratings_are_maximum": "passed",
+  "test_handles_float_rating_scores": "passed",
+  "test_handles_integer_rating_scores": "passed",
+  "test_returns_insufficient_data_for_none_ratings": "passed",
+  "test_returns_insufficient_data_for_non_dictionary_ratings": "passed",
+  "test_raises_key_error_when_score_is_missing": "passed",
+  "test_raises_key_error_when_to_id_is_missing": "passed",
+  "test_raises_key_error_when_type_is_missing": "passed",
+  "test_raises_type_error_for_non_numeric_score": "passed",
+  "test_raises_type_error_for_none_score": "passed",
+  "test_returns_insufficient_data_when_user_id_is_none": "passed",
+  "test_returns_insufficient_data_when_user_type_does_not_match": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 74,
+   "desc": "'driver' -> 'XXdriverXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_stable_with_exactly_ten_identical_ratings",
+    "test_returns_stable_when_recent_average_equals_overall_average",
+    "test_returns_improving_when_recent_average_is_above_threshold",
+    "test_returns_declining_when_recent_average_is_below_threshold",
+    "test_returns_stable_when_recent_average_is_exactly_0_3_above_overall",
+    "test_returns_stable_when_recent_average_is_exactly_0_3_below_overall",
+    "test_uses_driver_as_default_user_type",
+    "test_uses_insertion_order_to_determine_recent_ratings",
+    "test_recent_ratings_are_the_last_ten_matching_ratings",
+    "test_returns_stable_when_all_ratings_are_zero",
+    "test_returns_stable_when_all_ratings_are_maximum",
+    "test_handles_float_rating_scores",
+    "test_handles_integer_rating_scores",
+    "test_raises_key_error_when_score_is_missing",
+    "test_raises_type_error_for_non_numeric_score",
+    "test_raises_type_error_for_none_score"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 76,
+   "desc": "'score' -> 'XXscoreXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_insufficient_data_with_fewer_than_ten_ratings",
+    "test_returns_insufficient_data_with_exactly_nine_ratings",
+    "test_returns_stable_with_exactly_ten_identical_ratings",
+    "test_returns_stable_when_recent_average_equals_overall_average",
+    "test_returns_improving_when_recent_average_is_above_threshold",
+    "test_returns_declining_when_recent_average_is_below_threshold",
+    "test_returns_stable_when_recent_average_is_exactly_0_3_above_overall",
+    "test_returns_stable_when_recent_average_is_exactly_0_3_below_overall",
+    "test_uses_driver_as_default_user_type",
+    "test_calculates_trend_for_rider",
+    "test_uses_insertion_order_to_determine_recent_ratings",
+    "test_recent_ratings_are_the_last_ten_matching_ratings",
+    "test_returns_stable_when_all_ratings_are_zero",
+    "test_returns_stable_when_all_ratings_are_maximum",
+    "test_handles_float_rating_scores",
+    "test_handles_integer_rating_scores",
+    "test_raises_type_error_for_non_numeric_score",
+    "test_raises_type_error_for_none_score"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "LCR",
+   "line": 77,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_insufficient_data_when_only_other_users_have_ratings",
+    "test_raises_key_error_when_type_is_missing",
+    "test_returns_insufficient_data_when_user_id_is_none",
+    "test_returns_insufficient_data_when_user_type_does_not_match"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 77,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_stable_with_exactly_ten_identical_ratings",
+    "test_returns_stable_when_recent_average_equals_overall_average",
+    "test_returns_improving_when_recent_average_is_above_threshold",
+    "test_returns_declining_when_recent_average_is_below_threshold",
+    "test_returns_stable_when_recent_average_is_exactly_0_3_above_overall",
+    "test_returns_stable_when_recent_average_is_exactly_0_3_below_overall",
+    "test_uses_driver_as_default_user_type",
+    "test_calculates_trend_for_rider",
+    "test_uses_insertion_order_to_determine_recent_ratings",
+    "test_recent_ratings_are_the_last_ten_matching_ratings",
+    "test_returns_stable_when_all_ratings_are_zero",
+    "test_returns_stable_when_all_ratings_are_maximum",
+    "test_handles_float_rating_scores",
+    "test_handles_integer_rating_scores",
+    "test_raises_key_error_when_score_is_missing",
+    "test_raises_key_error_when_type_is_missing",
+    "test_raises_type_error_for_non_numeric_score",
+    "test_raises_type_error_for_none_score",
+    "test_returns_insufficient_data_when_user_id_is_none"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 77,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_insufficient_data_when_user_id_is_none"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 77,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_stable_with_exactly_ten_identical_ratings",
+    "test_returns_stable_when_recent_average_equals_overall_average",
+    "test_returns_improving_when_recent_average_is_above_threshold",
+    "test_returns_declining_when_recent_average_is_below_threshold",
+    "test_returns_stable_when_recent_average_is_exactly_0_3_above_overall",
+    "test_returns_stable_when_recent_average_is_exactly_0_3_below_overall",
+    "test_uses_driver_as_default_user_type",
+    "test_calculates_trend_for_rider",
+    "test_returns_insufficient_data_when_only_other_users_have_ratings",
+    "test_uses_insertion_order_to_determine_recent_ratings",
+    "test_recent_ratings_are_the_last_ten_matching_ratings",
+    "test_returns_stable_when_all_ratings_are_zero",
+    "test_returns_stable_when_all_ratings_are_maximum",
+    "test_handles_float_rating_scores",
+    "test_handles_integer_rating_scores",
+    "test_raises_key_error_when_score_is_missing",
+    "test_raises_key_error_when_type_is_missing",
+    "test_raises_type_error_for_non_numeric_score",
+    "test_raises_type_error_for_none_score",
+    "test_returns_insufficient_data_when_user_id_is_none"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 77,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_insufficient_data_when_only_other_users_have_ratings",
+    "test_returns_insufficient_data_when_user_id_is_none"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 77,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_stable_with_exactly_ten_identical_ratings",
+    "test_returns_stable_when_recent_average_equals_overall_average",
+    "test_returns_improving_when_recent_average_is_above_threshold",
+    "test_returns_declining_when_recent_average_is_below_threshold",
+    "test_returns_stable_when_recent_average_is_exactly_0_3_above_overall",
+    "test_returns_stable_when_recent_average_is_exactly_0_3_below_overall",
+    "test_uses_driver_as_default_user_type",
+    "test_calculates_trend_for_rider",
+    "test_returns_insufficient_data_when_only_other_users_have_ratings",
+    "test_uses_insertion_order_to_determine_recent_ratings",
+    "test_recent_ratings_are_the_last_ten_matching_ratings",
+    "test_returns_stable_when_all_ratings_are_zero",
+    "test_returns_stable_when_all_ratings_are_maximum",
+    "test_handles_float_rating_scores",
+    "test_handles_integer_rating_scores",
+    "test_raises_key_error_when_score_is_missing",
+    "test_raises_key_error_when_type_is_missing",
+    "test_raises_type_error_for_non_numeric_score",
+    "test_raises_type_error_for_none_score",
+    "test_returns_insufficient_data_when_user_id_is_none"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 77,
+   "desc": "'to_id' -> 'XXto_idXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_insufficient_data_with_fewer_than_ten_ratings",
+    "test_returns_insufficient_data_with_exactly_nine_ratings",
+    "test_returns_stable_with_exactly_ten_identical_ratings",
+    "test_returns_stable_when_recent_average_equals_overall_average",
+    "test_returns_improving_when_recent_average_is_above_threshold",
+    "test_returns_declining_when_recent_average_is_below_threshold",
+    "test_returns_stable_when_recent_average_is_exactly_0_3_above_overall",
+    "test_returns_stable_when_recent_average_is_exactly_0_3_below_overall",
+    "test_uses_driver_as_default_user_type",
+    "test_calculates_trend_for_rider",
+    "test_returns_insufficient_data_when_only_other_users_have_ratings",
+    "test_uses_insertion_order_to_determine_recent_ratings",
+    "test_recent_ratings_are_the_last_ten_matching_ratings",
+    "test_returns_stable_when_all_ratings_are_zero",
+    "test_returns_stable_when_all_ratings_are_maximum",
+    "test_handles_float_rating_scores",
+    "test_handles_integer_rating_scores",
+    "test_raises_type_error_for_non_numeric_score",
+    "test_raises_type_error_for_none_score",
+    "test_returns_insufficient_data_when_user_id_is_none",
+    "test_returns_insufficient_data_when_user_type_does_not_match"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 77,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_stable_with_exactly_ten_identical_ratings",
+    "test_returns_stable_when_recent_average_equals_overall_average",
+    "test_returns_improving_when_recent_average_is_above_threshold",
+    "test_returns_declining_when_recent_average_is_below_threshold",
+    "test_returns_stable_when_recent_average_is_exactly_0_3_above_overall",
+    "test_returns_stable_when_recent_average_is_exactly_0_3_below_overall",
+    "test_uses_driver_as_default_user_type",
+    "test_calculates_trend_for_rider",
+    "test_uses_insertion_order_to_determine_recent_ratings",
+    "test_recent_ratings_are_the_last_ten_matching_ratings",
+    "test_returns_stable_when_all_ratings_are_zero",
+    "test_returns_stable_when_all_ratings_are_maximum",
+    "test_handles_float_rating_scores",
+    "test_handles_integer_rating_scores",
+    "test_raises_key_error_when_score_is_missing",
+    "test_raises_type_error_for_non_numeric_score",
+    "test_raises_type_error_for_none_score",
+    "test_returns_insufficient_data_when_user_type_does_not_match"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 77,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_insufficient_data_when_user_type_does_not_match"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 77,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_stable_with_exactly_ten_identical_ratings",
+    "test_returns_stable_when_recent_average_equals_overall_average",
+    "test_returns_improving_when_recent_average_is_above_threshold",
+    "test_returns_declining_when_recent_average_is_below_threshold",
+    "test_returns_stable_when_recent_average_is_exactly_0_3_above_overall",
+    "test_returns_stable_when_recent_average_is_exactly_0_3_below_overall",
+    "test_uses_driver_as_default_user_type",
+    "test_calculates_trend_for_rider",
+    "test_uses_insertion_order_to_determine_recent_ratings",
+    "test_recent_ratings_are_the_last_ten_matching_ratings",
+    "test_returns_stable_when_all_ratings_are_zero",
+    "test_returns_stable_when_all_ratings_are_maximum",
+    "test_handles_float_rating_scores",
+    "test_handles_integer_rating_scores",
+    "test_raises_key_error_when_score_is_missing",
+    "test_raises_type_error_for_non_numeric_score",
+    "test_raises_type_error_for_none_score"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 77,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 77,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_stable_with_exactly_ten_identical_ratings",
+    "test_returns_stable_when_recent_average_equals_overall_average",
+    "test_returns_improving_when_recent_average_is_above_threshold",
+    "test_returns_declining_when_recent_average_is_below_threshold",
+    "test_returns_stable_when_recent_average_is_exactly_0_3_above_overall",
+    "test_returns_stable_when_recent_average_is_exactly_0_3_below_overall",
+    "test_uses_driver_as_default_user_type",
+    "test_calculates_trend_for_rider",
+    "test_uses_insertion_order_to_determine_recent_ratings",
+    "test_recent_ratings_are_the_last_ten_matching_ratings",
+    "test_returns_stable_when_all_ratings_are_zero",
+    "test_returns_stable_when_all_ratings_are_maximum",
+    "test_handles_float_rating_scores",
+    "test_handles_integer_rating_scores",
+    "test_raises_key_error_when_score_is_missing",
+    "test_raises_type_error_for_non_numeric_score",
+    "test_raises_type_error_for_none_score",
+    "test_returns_insufficient_data_when_user_type_does_not_match"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 77,
+   "desc": "'type' -> 'XXtypeXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_insufficient_data_with_fewer_than_ten_ratings",
+    "test_returns_insufficient_data_with_exactly_nine_ratings",
+    "test_returns_stable_with_exactly_ten_identical_ratings",
+    "test_returns_stable_when_recent_average_equals_overall_average",
+    "test_returns_improving_when_recent_average_is_above_threshold",
+    "test_returns_declining_when_recent_average_is_below_threshold",
+    "test_returns_stable_when_recent_average_is_exactly_0_3_above_overall",
+    "test_returns_stable_when_recent_average_is_exactly_0_3_below_overall",
+    "test_uses_driver_as_default_user_type",
+    "test_calculates_trend_for_rider",
+    "test_uses_insertion_order_to_determine_recent_ratings",
+    "test_recent_ratings_are_the_last_ten_matching_ratings",
+    "test_returns_stable_when_all_ratings_are_zero",
+    "test_returns_stable_when_all_ratings_are_maximum",
+    "test_handles_float_rating_scores",
+    "test_handles_integer_rating_scores",
+    "test_raises_type_error_for_non_numeric_score",
+    "test_raises_type_error_for_none_score",
+    "test_returns_insufficient_data_when_user_type_does_not_match"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "COI",
+   "line": 78,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_insufficient_data_with_no_ratings",
+    "test_returns_insufficient_data_with_fewer_than_ten_ratings",
+    "test_returns_insufficient_data_with_exactly_nine_ratings",
+    "test_returns_stable_with_exactly_ten_identical_ratings",
+    "test_returns_stable_when_recent_average_equals_overall_average",
+    "test_returns_improving_when_recent_average_is_above_threshold",
+    "test_returns_declining_when_recent_average_is_below_threshold",
+    "test_returns_stable_when_recent_average_is_exactly_0_3_above_overall",
+    "test_returns_stable_when_recent_average_is_exactly_0_3_below_overall",
+    "test_uses_driver_as_default_user_type",
+    "test_calculates_trend_for_rider",
+    "test_returns_insufficient_data_when_only_other_users_have_ratings",
+    "test_uses_insertion_order_to_determine_recent_ratings",
+    "test_recent_ratings_are_the_last_ten_matching_ratings",
+    "test_returns_stable_when_all_ratings_are_zero",
+    "test_returns_stable_when_all_ratings_are_maximum",
+    "test_handles_float_rating_scores",
+    "test_handles_integer_rating_scores",
+    "test_raises_type_error_for_non_numeric_score",
+    "test_raises_type_error_for_none_score",
+    "test_returns_insufficient_data_when_user_id_is_none",
+    "test_returns_insufficient_data_when_user_type_does_not_match"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "ROR",
+   "line": 78,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_stable_with_exactly_ten_identical_ratings",
+    "test_uses_driver_as_default_user_type",
+    "test_returns_stable_when_all_ratings_are_zero",
+    "test_returns_stable_when_all_ratings_are_maximum",
+    "test_raises_type_error_for_non_numeric_score",
+    "test_raises_type_error_for_none_score"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 78,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_insufficient_data_with_no_ratings",
+    "test_returns_insufficient_data_with_fewer_than_ten_ratings",
+    "test_returns_insufficient_data_with_exactly_nine_ratings",
+    "test_returns_stable_when_recent_average_equals_overall_average",
+    "test_returns_improving_when_recent_average_is_above_threshold",
+    "test_returns_declining_when_recent_average_is_below_threshold",
+    "test_returns_stable_when_recent_average_is_exactly_0_3_above_overall",
+    "test_returns_stable_when_recent_average_is_exactly_0_3_below_overall",
+    "test_calculates_trend_for_rider",
+    "test_returns_insufficient_data_when_only_other_users_have_ratings",
+    "test_uses_insertion_order_to_determine_recent_ratings",
+    "test_recent_ratings_are_the_last_ten_matching_ratings",
+    "test_handles_float_rating_scores",
+    "test_handles_integer_rating_scores",
+    "test_returns_insufficient_data_when_user_id_is_none",
+    "test_returns_insufficient_data_when_user_type_does_not_match"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 78,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_insufficient_data_with_no_ratings",
+    "test_returns_insufficient_data_with_fewer_than_ten_ratings",
+    "test_returns_insufficient_data_with_exactly_nine_ratings",
+    "test_returns_stable_with_exactly_ten_identical_ratings",
+    "test_returns_stable_when_recent_average_equals_overall_average",
+    "test_returns_improving_when_recent_average_is_above_threshold",
+    "test_returns_declining_when_recent_average_is_below_threshold",
+    "test_returns_stable_when_recent_average_is_exactly_0_3_above_overall",
+    "test_returns_stable_when_recent_average_is_exactly_0_3_below_overall",
+    "test_uses_driver_as_default_user_type",
+    "test_calculates_trend_for_rider",
+    "test_returns_insufficient_data_when_only_other_users_have_ratings",
+    "test_uses_insertion_order_to_determine_recent_ratings",
+    "test_recent_ratings_are_the_last_ten_matching_ratings",
+    "test_returns_stable_when_all_ratings_are_zero",
+    "test_returns_stable_when_all_ratings_are_maximum",
+    "test_handles_float_rating_scores",
+    "test_handles_integer_rating_scores",
+    "test_raises_type_error_for_non_numeric_score",
+    "test_raises_type_error_for_none_score",
+    "test_returns_insufficient_data_when_user_id_is_none",
+    "test_returns_insufficient_data_when_user_type_does_not_match"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 78,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_insufficient_data_with_no_ratings",
+    "test_returns_insufficient_data_with_fewer_than_ten_ratings",
+    "test_returns_insufficient_data_with_exactly_nine_ratings",
+    "test_returns_stable_with_exactly_ten_identical_ratings",
+    "test_uses_driver_as_default_user_type",
+    "test_returns_insufficient_data_when_only_other_users_have_ratings",
+    "test_returns_stable_when_all_ratings_are_zero",
+    "test_returns_stable_when_all_ratings_are_maximum",
+    "test_raises_type_error_for_non_numeric_score",
+    "test_raises_type_error_for_none_score",
+    "test_returns_insufficient_data_when_user_id_is_none",
+    "test_returns_insufficient_data_when_user_type_does_not_match"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 78,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_stable_when_recent_average_equals_overall_average",
+    "test_returns_improving_when_recent_average_is_above_threshold",
+    "test_returns_declining_when_recent_average_is_below_threshold",
+    "test_returns_stable_when_recent_average_is_exactly_0_3_above_overall",
+    "test_returns_stable_when_recent_average_is_exactly_0_3_below_overall",
+    "test_calculates_trend_for_rider",
+    "test_uses_insertion_order_to_determine_recent_ratings",
+    "test_recent_ratings_are_the_last_ten_matching_ratings",
+    "test_handles_float_rating_scores",
+    "test_handles_integer_rating_scores"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 78,
+   "desc": "10 -> 11",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_stable_with_exactly_ten_identical_ratings",
+    "test_uses_driver_as_default_user_type",
+    "test_returns_stable_when_all_ratings_are_zero",
+    "test_returns_stable_when_all_ratings_are_maximum",
+    "test_raises_type_error_for_non_numeric_score",
+    "test_raises_type_error_for_none_score"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 78,
+   "desc": "10 -> 9",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_insufficient_data_with_fewer_than_ten_ratings",
+    "test_returns_insufficient_data_with_exactly_nine_ratings"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "RVR",
+   "line": 79,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_insufficient_data_with_no_ratings",
+    "test_returns_insufficient_data_with_fewer_than_ten_ratings",
+    "test_returns_insufficient_data_with_exactly_nine_ratings",
+    "test_returns_insufficient_data_when_only_other_users_have_ratings",
+    "test_returns_insufficient_data_when_user_id_is_none",
+    "test_returns_insufficient_data_when_user_type_does_not_match"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 79,
+   "desc": "'insufficient_data' -> 'XXinsufficient_dataXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_insufficient_data_with_no_ratings",
+    "test_returns_insufficient_data_with_fewer_than_ten_ratings",
+    "test_returns_insufficient_data_with_exactly_nine_ratings",
+    "test_returns_insufficient_data_when_only_other_users_have_ratings",
+    "test_returns_insufficient_data_when_user_id_is_none",
+    "test_returns_insufficient_data_when_user_type_does_not_match"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "AOR",
+   "line": 80,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_stable_with_exactly_ten_identical_ratings",
+    "test_returns_stable_when_recent_average_equals_overall_average",
+    "test_returns_improving_when_recent_average_is_above_threshold",
+    "test_returns_stable_when_recent_average_is_exactly_0_3_above_overall",
+    "test_returns_stable_when_recent_average_is_exactly_0_3_below_overall",
+    "test_uses_driver_as_default_user_type",
+    "test_calculates_trend_for_rider",
+    "test_uses_insertion_order_to_determine_recent_ratings",
+    "test_recent_ratings_are_the_last_ten_matching_ratings",
+    "test_returns_stable_when_all_ratings_are_maximum",
+    "test_handles_float_rating_scores"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "AOR",
+   "line": 81,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_stable_with_exactly_ten_identical_ratings",
+    "test_returns_stable_when_recent_average_equals_overall_average",
+    "test_returns_declining_when_recent_average_is_below_threshold",
+    "test_returns_stable_when_recent_average_is_exactly_0_3_above_overall",
+    "test_returns_stable_when_recent_average_is_exactly_0_3_below_overall",
+    "test_uses_driver_as_default_user_type",
+    "test_returns_stable_when_all_ratings_are_maximum",
+    "test_handles_integer_rating_scores"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "UOD",
+   "line": 81,
+   "desc": "remove USub",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_stable_with_exactly_ten_identical_ratings",
+    "test_returns_stable_when_recent_average_equals_overall_average",
+    "test_uses_driver_as_default_user_type",
+    "test_returns_stable_when_all_ratings_are_maximum"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 81,
+   "desc": "10 -> 11",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_stable_when_recent_average_equals_overall_average",
+    "test_returns_stable_when_recent_average_is_exactly_0_3_above_overall"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "CRP",
+   "line": 81,
+   "desc": "10 -> 9",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_stable_with_exactly_ten_identical_ratings",
+    "test_returns_stable_when_recent_average_equals_overall_average",
+    "test_returns_stable_when_recent_average_is_exactly_0_3_below_overall",
+    "test_uses_driver_as_default_user_type",
+    "test_returns_stable_when_all_ratings_are_maximum"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "CRP",
+   "line": 81,
+   "desc": "10 -> 11",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_stable_with_exactly_ten_identical_ratings",
+    "test_returns_stable_when_recent_average_equals_overall_average",
+    "test_returns_stable_when_recent_average_is_exactly_0_3_below_overall",
+    "test_uses_driver_as_default_user_type",
+    "test_returns_stable_when_all_ratings_are_maximum"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "CRP",
+   "line": 81,
+   "desc": "10 -> 9",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_stable_with_exactly_ten_identical_ratings",
+    "test_returns_stable_when_recent_average_equals_overall_average",
+    "test_returns_stable_when_recent_average_is_exactly_0_3_above_overall",
+    "test_uses_driver_as_default_user_type",
+    "test_returns_stable_when_all_ratings_are_maximum"
+   ]
+  },
+  {
+   "id": "m032",
+   "op": "COI",
+   "line": 82,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_stable_with_exactly_ten_identical_ratings",
+    "test_returns_stable_when_recent_average_equals_overall_average",
+    "test_returns_improving_when_recent_average_is_above_threshold",
+    "test_returns_declining_when_recent_average_is_below_threshold",
+    "test_returns_stable_when_recent_average_is_exactly_0_3_above_overall",
+    "test_returns_stable_when_recent_average_is_exactly_0_3_below_overall",
+    "test_uses_driver_as_default_user_type",
+    "test_calculates_trend_for_rider",
+    "test_uses_insertion_order_to_determine_recent_ratings",
+    "test_recent_ratings_are_the_last_ten_matching_ratings",
+    "test_returns_stable_when_all_ratings_are_zero",
+    "test_returns_stable_when_all_ratings_are_maximum",
+    "test_handles_float_rating_scores",
+    "test_handles_integer_rating_scores"
+   ]
+  },
+  {
+   "id": "m033",
+   "op": "ROR",
+   "line": 82,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_stable_with_exactly_ten_identical_ratings",
+    "test_returns_stable_when_recent_average_equals_overall_average",
+    "test_returns_improving_when_recent_average_is_above_threshold",
+    "test_returns_declining_when_recent_average_is_below_threshold",
+    "test_returns_stable_when_recent_average_is_exactly_0_3_above_overall",
+    "test_returns_stable_when_recent_average_is_exactly_0_3_below_overall",
+    "test_uses_driver_as_default_user_type",
+    "test_calculates_trend_for_rider",
+    "test_uses_insertion_order_to_determine_recent_ratings",
+    "test_recent_ratings_are_the_last_ten_matching_ratings",
+    "test_returns_stable_when_all_ratings_are_zero",
+    "test_returns_stable_when_all_ratings_are_maximum",
+    "test_handles_float_rating_scores",
+    "test_handles_integer_rating_scores"
+   ]
+  },
+  {
+   "id": "m034",
+   "op": "ROR",
+   "line": 82,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_stable_with_exactly_ten_identical_ratings",
+    "test_returns_stable_when_recent_average_equals_overall_average",
+    "test_returns_improving_when_recent_average_is_above_threshold",
+    "test_returns_declining_when_recent_average_is_below_threshold",
+    "test_returns_stable_when_recent_average_is_exactly_0_3_above_overall",
+    "test_returns_stable_when_recent_average_is_exactly_0_3_below_overall",
+    "test_uses_driver_as_default_user_type",
+    "test_calculates_trend_for_rider",
+    "test_uses_insertion_order_to_determine_recent_ratings",
+    "test_recent_ratings_are_the_last_ten_matching_ratings",
+    "test_returns_stable_when_all_ratings_are_zero",
+    "test_returns_stable_when_all_ratings_are_maximum",
+    "test_handles_float_rating_scores",
+    "test_handles_integer_rating_scores"
+   ]
+  },
+  {
+   "id": "m035",
+   "op": "ROR",
+   "line": 82,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m036",
+   "op": "ROR",
+   "line": 82,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_improving_when_recent_average_is_above_threshold",
+    "test_calculates_trend_for_rider",
+    "test_uses_insertion_order_to_determine_recent_ratings",
+    "test_recent_ratings_are_the_last_ten_matching_ratings",
+    "test_handles_float_rating_scores"
+   ]
+  },
+  {
+   "id": "m037",
+   "op": "ROR",
+   "line": 82,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_stable_with_exactly_ten_identical_ratings",
+    "test_returns_stable_when_recent_average_equals_overall_average",
+    "test_returns_declining_when_recent_average_is_below_threshold",
+    "test_returns_stable_when_recent_average_is_exactly_0_3_above_overall",
+    "test_returns_stable_when_recent_average_is_exactly_0_3_below_overall",
+    "test_uses_driver_as_default_user_type",
+    "test_returns_stable_when_all_ratings_are_zero",
+    "test_returns_stable_when_all_ratings_are_maximum",
+    "test_handles_integer_rating_scores"
+   ]
+  },
+  {
+   "id": "m038",
+   "op": "AOR",
+   "line": 82,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_stable_with_exactly_ten_identical_ratings",
+    "test_returns_stable_when_recent_average_equals_overall_average",
+    "test_returns_stable_when_recent_average_is_exactly_0_3_above_overall",
+    "test_returns_stable_when_recent_average_is_exactly_0_3_below_overall",
+    "test_uses_driver_as_default_user_type",
+    "test_returns_stable_when_all_ratings_are_zero",
+    "test_returns_stable_when_all_ratings_are_maximum"
+   ]
+  },
+  {
+   "id": "m039",
+   "op": "CRP",
+   "line": 82,
+   "desc": "0.3 -> 1.3",
+   "status": "ok",
+   "killed_by": [
+    "test_handles_float_rating_scores"
+   ]
+  },
+  {
+   "id": "m040",
+   "op": "CRP",
+   "line": 82,
+   "desc": "0.3 -> -0.7",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_stable_with_exactly_ten_identical_ratings",
+    "test_returns_stable_when_recent_average_equals_overall_average",
+    "test_returns_stable_when_recent_average_is_exactly_0_3_above_overall",
+    "test_returns_stable_when_recent_average_is_exactly_0_3_below_overall",
+    "test_uses_driver_as_default_user_type",
+    "test_returns_stable_when_all_ratings_are_zero",
+    "test_returns_stable_when_all_ratings_are_maximum"
+   ]
+  },
+  {
+   "id": "m041",
+   "op": "RVR",
+   "line": 83,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_improving_when_recent_average_is_above_threshold",
+    "test_calculates_trend_for_rider",
+    "test_uses_insertion_order_to_determine_recent_ratings",
+    "test_recent_ratings_are_the_last_ten_matching_ratings",
+    "test_handles_float_rating_scores"
+   ]
+  },
+  {
+   "id": "m042",
+   "op": "CRP",
+   "line": 83,
+   "desc": "'improving' -> 'XXimprovingXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_improving_when_recent_average_is_above_threshold",
+    "test_calculates_trend_for_rider",
+    "test_uses_insertion_order_to_determine_recent_ratings",
+    "test_recent_ratings_are_the_last_ten_matching_ratings",
+    "test_handles_float_rating_scores"
+   ]
+  },
+  {
+   "id": "m043",
+   "op": "COI",
+   "line": 84,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_stable_with_exactly_ten_identical_ratings",
+    "test_returns_stable_when_recent_average_equals_overall_average",
+    "test_returns_declining_when_recent_average_is_below_threshold",
+    "test_returns_stable_when_recent_average_is_exactly_0_3_above_overall",
+    "test_returns_stable_when_recent_average_is_exactly_0_3_below_overall",
+    "test_uses_driver_as_default_user_type",
+    "test_returns_stable_when_all_ratings_are_zero",
+    "test_returns_stable_when_all_ratings_are_maximum",
+    "test_handles_integer_rating_scores"
+   ]
+  },
+  {
+   "id": "m044",
+   "op": "ROR",
+   "line": 84,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m045",
+   "op": "ROR",
+   "line": 84,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_stable_with_exactly_ten_identical_ratings",
+    "test_returns_stable_when_recent_average_equals_overall_average",
+    "test_returns_declining_when_recent_average_is_below_threshold",
+    "test_returns_stable_when_recent_average_is_exactly_0_3_above_overall",
+    "test_returns_stable_when_recent_average_is_exactly_0_3_below_overall",
+    "test_uses_driver_as_default_user_type",
+    "test_returns_stable_when_all_ratings_are_zero",
+    "test_returns_stable_when_all_ratings_are_maximum",
+    "test_handles_integer_rating_scores"
+   ]
+  },
+  {
+   "id": "m046",
+   "op": "ROR",
+   "line": 84,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_stable_with_exactly_ten_identical_ratings",
+    "test_returns_stable_when_recent_average_equals_overall_average",
+    "test_returns_declining_when_recent_average_is_below_threshold",
+    "test_returns_stable_when_recent_average_is_exactly_0_3_above_overall",
+    "test_returns_stable_when_recent_average_is_exactly_0_3_below_overall",
+    "test_uses_driver_as_default_user_type",
+    "test_returns_stable_when_all_ratings_are_zero",
+    "test_returns_stable_when_all_ratings_are_maximum",
+    "test_handles_integer_rating_scores"
+   ]
+  },
+  {
+   "id": "m047",
+   "op": "ROR",
+   "line": 84,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_declining_when_recent_average_is_below_threshold",
+    "test_handles_integer_rating_scores"
+   ]
+  },
+  {
+   "id": "m048",
+   "op": "ROR",
+   "line": 84,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_stable_with_exactly_ten_identical_ratings",
+    "test_returns_stable_when_recent_average_equals_overall_average",
+    "test_returns_stable_when_recent_average_is_exactly_0_3_above_overall",
+    "test_returns_stable_when_recent_average_is_exactly_0_3_below_overall",
+    "test_uses_driver_as_default_user_type",
+    "test_returns_stable_when_all_ratings_are_zero",
+    "test_returns_stable_when_all_ratings_are_maximum"
+   ]
+  },
+  {
+   "id": "m049",
+   "op": "AOR",
+   "line": 84,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_stable_with_exactly_ten_identical_ratings",
+    "test_returns_stable_when_recent_average_equals_overall_average",
+    "test_returns_stable_when_recent_average_is_exactly_0_3_above_overall",
+    "test_returns_stable_when_recent_average_is_exactly_0_3_below_overall",
+    "test_uses_driver_as_default_user_type",
+    "test_returns_stable_when_all_ratings_are_zero",
+    "test_returns_stable_when_all_ratings_are_maximum"
+   ]
+  },
+  {
+   "id": "m050",
+   "op": "CRP",
+   "line": 84,
+   "desc": "0.3 -> 1.3",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m051",
+   "op": "CRP",
+   "line": 84,
+   "desc": "0.3 -> -0.7",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_stable_with_exactly_ten_identical_ratings",
+    "test_returns_stable_when_recent_average_equals_overall_average",
+    "test_returns_stable_when_recent_average_is_exactly_0_3_above_overall",
+    "test_returns_stable_when_recent_average_is_exactly_0_3_below_overall",
+    "test_uses_driver_as_default_user_type",
+    "test_returns_stable_when_all_ratings_are_zero",
+    "test_returns_stable_when_all_ratings_are_maximum"
+   ]
+  },
+  {
+   "id": "m052",
+   "op": "RVR",
+   "line": 85,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_declining_when_recent_average_is_below_threshold",
+    "test_handles_integer_rating_scores"
+   ]
+  },
+  {
+   "id": "m053",
+   "op": "CRP",
+   "line": 85,
+   "desc": "'declining' -> 'XXdecliningXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_declining_when_recent_average_is_below_threshold",
+    "test_handles_integer_rating_scores"
+   ]
+  },
+  {
+   "id": "m054",
+   "op": "RVR",
+   "line": 86,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_stable_with_exactly_ten_identical_ratings",
+    "test_returns_stable_when_recent_average_equals_overall_average",
+    "test_returns_stable_when_recent_average_is_exactly_0_3_above_overall",
+    "test_returns_stable_when_recent_average_is_exactly_0_3_below_overall",
+    "test_uses_driver_as_default_user_type",
+    "test_returns_stable_when_all_ratings_are_zero",
+    "test_returns_stable_when_all_ratings_are_maximum"
+   ]
+  },
+  {
+   "id": "m055",
+   "op": "CRP",
+   "line": 86,
+   "desc": "'stable' -> 'XXstableXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_stable_with_exactly_ten_identical_ratings",
+    "test_returns_stable_when_recent_average_equals_overall_average",
+    "test_returns_stable_when_recent_average_is_exactly_0_3_above_overall",
+    "test_returns_stable_when_recent_average_is_exactly_0_3_below_overall",
+    "test_uses_driver_as_default_user_type",
+    "test_returns_stable_when_all_ratings_are_zero",
+    "test_returns_stable_when_all_ratings_are_maximum"
+   ]
+  }
+ ],
+ "mutants_generated": 56
+}

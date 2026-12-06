@@ -1,0 +1,333 @@
+{
+ "key": "63310ab34545722a4fef2be91541857064e97f8b",
+ "module": "claude/05_ride_sharing/test_05_ride_sharing__ride__assign_driver.py",
+ "target": "05_ride_sharing__ride__assign_driver",
+ "target_file": "research_projects/05_ride_sharing/ride.py",
+ "function": "assign_driver",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_assign_success": "passed",
+  "test_ride_not_found": "passed",
+  "test_not_available[0]": "passed",
+  "test_not_available[1]": "passed",
+  "test_not_available[2]": "passed",
+  "test_not_available[3]": "passed",
+  "test_not_available[4]": "passed",
+  "test_not_available[5]": "passed",
+  "test_cannot_reassign": "passed",
+  "test_other_fields_preserved": "passed",
+  "test_other_rides_untouched": "passed",
+  "test_none_driver_id_still_assigns": "passed",
+  "test_missing_status_raises": "passed",
+  "test_none_rides_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 25,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_success",
+    "test_ride_not_found",
+    "test_not_available[0]",
+    "test_not_available[1]",
+    "test_not_available[2]",
+    "test_not_available[3]",
+    "test_not_available[4]",
+    "test_not_available[5]",
+    "test_cannot_reassign",
+    "test_none_driver_id_still_assigns",
+    "test_missing_status_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 25,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_success",
+    "test_ride_not_found",
+    "test_not_available[0]",
+    "test_not_available[1]",
+    "test_not_available[2]",
+    "test_not_available[3]",
+    "test_not_available[4]",
+    "test_not_available[5]",
+    "test_cannot_reassign",
+    "test_none_driver_id_still_assigns",
+    "test_missing_status_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 26,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_ride_not_found"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 26,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_ride_not_found"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 26,
+   "desc": "'Ride not found' -> 'XXRide not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_ride_not_found"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 27,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_success",
+    "test_not_available[0]",
+    "test_not_available[1]",
+    "test_not_available[2]",
+    "test_not_available[3]",
+    "test_not_available[4]",
+    "test_not_available[5]",
+    "test_cannot_reassign",
+    "test_none_driver_id_still_assigns"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 27,
+   "desc": "NotEq -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 27,
+   "desc": "NotEq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_success",
+    "test_cannot_reassign",
+    "test_none_driver_id_still_assigns"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 27,
+   "desc": "NotEq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_not_available[0]",
+    "test_not_available[1]",
+    "test_not_available[2]",
+    "test_not_available[3]",
+    "test_not_available[4]",
+    "test_not_available[5]",
+    "test_cannot_reassign"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 27,
+   "desc": "NotEq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_success",
+    "test_not_available[0]",
+    "test_not_available[1]",
+    "test_not_available[2]",
+    "test_not_available[3]",
+    "test_not_available[4]",
+    "test_not_available[5]",
+    "test_cannot_reassign",
+    "test_none_driver_id_still_assigns"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 27,
+   "desc": "NotEq -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_success",
+    "test_not_available[0]",
+    "test_not_available[1]",
+    "test_not_available[2]",
+    "test_not_available[3]",
+    "test_not_available[4]",
+    "test_not_available[5]",
+    "test_cannot_reassign",
+    "test_none_driver_id_still_assigns"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 27,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_success",
+    "test_not_available[0]",
+    "test_not_available[1]",
+    "test_not_available[2]",
+    "test_not_available[3]",
+    "test_not_available[4]",
+    "test_not_available[5]",
+    "test_cannot_reassign",
+    "test_other_fields_preserved",
+    "test_other_rides_untouched",
+    "test_none_driver_id_still_assigns"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 27,
+   "desc": "'requested' -> 'XXrequestedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_success",
+    "test_cannot_reassign",
+    "test_none_driver_id_still_assigns"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "RVR",
+   "line": 28,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_not_available[0]",
+    "test_not_available[1]",
+    "test_not_available[2]",
+    "test_not_available[3]",
+    "test_not_available[4]",
+    "test_not_available[5]",
+    "test_cannot_reassign"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 28,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_not_available[0]",
+    "test_not_available[1]",
+    "test_not_available[2]",
+    "test_not_available[3]",
+    "test_not_available[4]",
+    "test_not_available[5]",
+    "test_cannot_reassign"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 28,
+   "desc": "'Ride not available for assignment' -> 'XXRide not available for assignmentXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_not_available[0]",
+    "test_not_available[1]",
+    "test_not_available[2]",
+    "test_not_available[3]",
+    "test_not_available[4]",
+    "test_not_available[5]",
+    "test_cannot_reassign"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 29,
+   "desc": "'driver_id' -> 'XXdriver_idXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_success",
+    "test_cannot_reassign",
+    "test_none_driver_id_still_assigns"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 30,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_success",
+    "test_cannot_reassign"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 30,
+   "desc": "'accepted' -> 'XXacceptedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_success"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "RVR",
+   "line": 31,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_success",
+    "test_none_driver_id_still_assigns"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 31,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_success",
+    "test_none_driver_id_still_assigns"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 31,
+   "desc": "'Driver assigned' -> 'XXDriver assignedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_success"
+   ]
+  }
+ ],
+ "mutants_generated": 22
+}

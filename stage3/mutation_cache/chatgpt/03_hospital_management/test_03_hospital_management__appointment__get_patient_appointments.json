@@ -1,0 +1,119 @@
+{
+ "key": "172592615bc372dc6e8afac4d48b0ea0ca935703",
+ "module": "chatgpt/03_hospital_management/test_03_hospital_management__appointment__get_patient_appointments.py",
+ "target": "03_hospital_management__appointment__get_patient_appointments",
+ "target_file": "research_projects/03_hospital_management/appointment.py",
+ "function": "get_patient_appointments",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_get_patient_appointments_01_normal_example": "passed",
+  "test_get_patient_appointments_02_empty_appointments": "passed",
+  "test_get_patient_appointments_03_none_input_appointments": "passed",
+  "test_get_patient_appointments_04_unmatched_key_appointments": "passed",
+  "test_get_patient_appointments_05_empty_string_patient_id": "passed",
+  "test_get_patient_appointments_06_missing_value_patient_id": "passed",
+  "test_get_patient_appointments_07_none_input_patient_id": "passed",
+  "test_get_patient_appointments_08_alternate_value_patient_id": "passed",
+  "test_get_patient_appointments_09_combined_boundary_inputs": "passed",
+  "test_get_patient_appointments_10_combined_boundary_inputs": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 83,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_patient_appointments_01_normal_example",
+    "test_get_patient_appointments_02_empty_appointments",
+    "test_get_patient_appointments_03_none_input_appointments",
+    "test_get_patient_appointments_04_unmatched_key_appointments",
+    "test_get_patient_appointments_05_empty_string_patient_id",
+    "test_get_patient_appointments_06_missing_value_patient_id",
+    "test_get_patient_appointments_07_none_input_patient_id",
+    "test_get_patient_appointments_08_alternate_value_patient_id",
+    "test_get_patient_appointments_09_combined_boundary_inputs",
+    "test_get_patient_appointments_10_combined_boundary_inputs"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 83,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_get_patient_appointments_01_normal_example",
+    "test_get_patient_appointments_06_missing_value_patient_id",
+    "test_get_patient_appointments_07_none_input_patient_id",
+    "test_get_patient_appointments_08_alternate_value_patient_id"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 83,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_get_patient_appointments_06_missing_value_patient_id",
+    "test_get_patient_appointments_07_none_input_patient_id",
+    "test_get_patient_appointments_08_alternate_value_patient_id"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 83,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_get_patient_appointments_01_normal_example",
+    "test_get_patient_appointments_05_empty_string_patient_id",
+    "test_get_patient_appointments_07_none_input_patient_id"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 83,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_get_patient_appointments_05_empty_string_patient_id",
+    "test_get_patient_appointments_07_none_input_patient_id"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 83,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_get_patient_appointments_01_normal_example",
+    "test_get_patient_appointments_05_empty_string_patient_id",
+    "test_get_patient_appointments_06_missing_value_patient_id",
+    "test_get_patient_appointments_07_none_input_patient_id",
+    "test_get_patient_appointments_08_alternate_value_patient_id"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 83,
+   "desc": "'patient_id' -> 'XXpatient_idXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_get_patient_appointments_01_normal_example",
+    "test_get_patient_appointments_05_empty_string_patient_id",
+    "test_get_patient_appointments_06_missing_value_patient_id",
+    "test_get_patient_appointments_07_none_input_patient_id",
+    "test_get_patient_appointments_08_alternate_value_patient_id"
+   ]
+  }
+ ],
+ "mutants_generated": 7
+}

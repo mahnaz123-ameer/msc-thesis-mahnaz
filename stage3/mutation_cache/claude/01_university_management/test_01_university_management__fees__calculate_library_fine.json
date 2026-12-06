@@ -1,0 +1,221 @@
+{
+ "key": "7f1e378bbee448e4f874b76e61af44ab38b82f83",
+ "module": "claude/01_university_management/test_01_university_management__fees__calculate_library_fine.py",
+ "target": "01_university_management__fees__calculate_library_fine",
+ "target_file": "research_projects/01_university_management/fees.py",
+ "function": "calculate_library_fine",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_normal_fine": "passed",
+  "test_zero_days": "passed",
+  "test_fine_just_below_cap": "passed",
+  "test_fine_exactly_at_cap": "passed",
+  "test_fine_above_cap_is_capped": "passed",
+  "test_custom_fine_per_day": "passed",
+  "test_custom_max_fine": "passed",
+  "test_custom_rate_and_cap": "passed",
+  "test_zero_max_fine": "passed",
+  "test_negative_days_returns_none": "passed",
+  "test_none_days_raises": "passed",
+  "test_string_days_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 99,
+   "desc": "10 -> 11",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_fine",
+    "test_fine_just_below_cap"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 99,
+   "desc": "10 -> 9",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_fine",
+    "test_fine_just_below_cap",
+    "test_fine_exactly_at_cap",
+    "test_fine_above_cap_is_capped"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 99,
+   "desc": "500 -> 501",
+   "status": "ok",
+   "killed_by": [
+    "test_fine_above_cap_is_capped"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 99,
+   "desc": "500 -> 499",
+   "status": "ok",
+   "killed_by": [
+    "test_fine_exactly_at_cap",
+    "test_fine_above_cap_is_capped"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "COI",
+   "line": 101,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_fine",
+    "test_zero_days",
+    "test_fine_just_below_cap",
+    "test_fine_exactly_at_cap",
+    "test_fine_above_cap_is_capped",
+    "test_custom_fine_per_day",
+    "test_custom_max_fine",
+    "test_custom_rate_and_cap",
+    "test_zero_max_fine",
+    "test_negative_days_returns_none"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 101,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_days"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 101,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_fine",
+    "test_fine_just_below_cap",
+    "test_fine_exactly_at_cap",
+    "test_fine_above_cap_is_capped",
+    "test_custom_fine_per_day",
+    "test_custom_max_fine",
+    "test_custom_rate_and_cap",
+    "test_zero_max_fine",
+    "test_negative_days_returns_none"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 101,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_fine",
+    "test_zero_days",
+    "test_fine_just_below_cap",
+    "test_fine_exactly_at_cap",
+    "test_fine_above_cap_is_capped",
+    "test_custom_fine_per_day",
+    "test_custom_max_fine",
+    "test_custom_rate_and_cap",
+    "test_zero_max_fine",
+    "test_negative_days_returns_none"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 101,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_days",
+    "test_negative_days_returns_none"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 101,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_fine",
+    "test_fine_just_below_cap",
+    "test_fine_exactly_at_cap",
+    "test_fine_above_cap_is_capped",
+    "test_custom_fine_per_day",
+    "test_custom_max_fine",
+    "test_custom_rate_and_cap",
+    "test_zero_max_fine",
+    "test_none_days_raises",
+    "test_string_days_raises"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 101,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_days"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 101,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_days_returns_none"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "RVR",
+   "line": 103,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_fine",
+    "test_zero_days",
+    "test_fine_just_below_cap",
+    "test_fine_exactly_at_cap",
+    "test_fine_above_cap_is_capped",
+    "test_custom_fine_per_day",
+    "test_custom_max_fine",
+    "test_custom_rate_and_cap",
+    "test_zero_max_fine"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "AOR",
+   "line": 103,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_fine",
+    "test_fine_just_below_cap",
+    "test_fine_exactly_at_cap",
+    "test_fine_above_cap_is_capped",
+    "test_custom_fine_per_day",
+    "test_custom_max_fine",
+    "test_custom_rate_and_cap"
+   ]
+  }
+ ],
+ "mutants_generated": 14
+}

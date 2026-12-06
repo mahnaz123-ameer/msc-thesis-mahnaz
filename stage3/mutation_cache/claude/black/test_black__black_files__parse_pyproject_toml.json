@@ -1,0 +1,242 @@
+{
+ "key": "d684182aa163c226e774d945e45644c88ac8d9ac",
+ "module": "claude/black/test_black__black_files__parse_pyproject_toml.py",
+ "target": "black__black.files__parse_pyproject_toml",
+ "target_file": "research_projects/black/src/black/files.py",
+ "function": "parse_pyproject_toml",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_basic_tool_black_section": "passed",
+  "test_dashes_converted_to_underscores": "passed",
+  "test_double_dash_prefix_removed": "passed",
+  "test_no_tool_section_returns_empty": "passed",
+  "test_empty_file_returns_empty": "passed",
+  "test_other_tool_section_ignored": "passed",
+  "test_target_version_explicit_kept": "passed",
+  "test_target_version_inferred_from_requires_python": "passed",
+  "test_target_version_exact_inferred": "passed",
+  "test_invalid_requires_python_no_target_version": "passed",
+  "test_tool_black_not_table_raises": "passed",
+  "test_invalid_toml_raises": "passed",
+  "test_missing_file_raises": "passed",
+  "test_list_values_preserved": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 140,
+   "desc": "'tool' -> 'XXtoolXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_tool_black_section",
+    "test_dashes_converted_to_underscores",
+    "test_double_dash_prefix_removed",
+    "test_target_version_explicit_kept",
+    "test_invalid_requires_python_no_target_version",
+    "test_tool_black_not_table_raises",
+    "test_list_values_preserved"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 140,
+   "desc": "'black' -> 'XXblackXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_tool_black_section",
+    "test_dashes_converted_to_underscores",
+    "test_double_dash_prefix_removed",
+    "test_target_version_explicit_kept",
+    "test_invalid_requires_python_no_target_version",
+    "test_tool_black_not_table_raises",
+    "test_list_values_preserved"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "UOD",
+   "line": 141,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_tool_black_section",
+    "test_dashes_converted_to_underscores",
+    "test_double_dash_prefix_removed",
+    "test_no_tool_section_returns_empty",
+    "test_empty_file_returns_empty",
+    "test_other_tool_section_ignored",
+    "test_target_version_explicit_kept",
+    "test_target_version_inferred_from_requires_python",
+    "test_target_version_exact_inferred",
+    "test_invalid_requires_python_no_target_version",
+    "test_tool_black_not_table_raises",
+    "test_list_values_preserved"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 142,
+   "desc": "'Config key tool.black must be a table' -> 'XXConfig key tool.black must be a ta",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 143,
+   "desc": "'--' -> 'XX--XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_double_dash_prefix_removed"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 143,
+   "desc": "'' -> 'XXXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_double_dash_prefix_removed"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 143,
+   "desc": "'-' -> 'XX-XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_tool_black_section",
+    "test_dashes_converted_to_underscores",
+    "test_double_dash_prefix_removed",
+    "test_target_version_explicit_kept",
+    "test_invalid_requires_python_no_target_version",
+    "test_list_values_preserved"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 143,
+   "desc": "'_' -> 'XX_XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_tool_black_section",
+    "test_dashes_converted_to_underscores",
+    "test_double_dash_prefix_removed",
+    "test_target_version_explicit_kept",
+    "test_invalid_requires_python_no_target_version",
+    "test_list_values_preserved"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "COI",
+   "line": 145,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_target_version_explicit_kept",
+    "test_target_version_inferred_from_requires_python",
+    "test_target_version_exact_inferred"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 145,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_target_version_explicit_kept",
+    "test_target_version_inferred_from_requires_python",
+    "test_target_version_exact_inferred"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 145,
+   "desc": "'target_version' -> 'XXtarget_versionXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_target_version_explicit_kept"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "COI",
+   "line": 147,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_tool_black_section",
+    "test_dashes_converted_to_underscores",
+    "test_double_dash_prefix_removed",
+    "test_no_tool_section_returns_empty",
+    "test_empty_file_returns_empty",
+    "test_other_tool_section_ignored",
+    "test_target_version_inferred_from_requires_python",
+    "test_target_version_exact_inferred",
+    "test_invalid_requires_python_no_target_version",
+    "test_list_values_preserved"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 147,
+   "desc": "IsNot -> Is",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_tool_black_section",
+    "test_dashes_converted_to_underscores",
+    "test_double_dash_prefix_removed",
+    "test_no_tool_section_returns_empty",
+    "test_empty_file_returns_empty",
+    "test_other_tool_section_ignored",
+    "test_target_version_inferred_from_requires_python",
+    "test_target_version_exact_inferred",
+    "test_invalid_requires_python_no_target_version",
+    "test_list_values_preserved"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 148,
+   "desc": "'target_version' -> 'XXtarget_versionXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_target_version_inferred_from_requires_python",
+    "test_target_version_exact_inferred"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "RVR",
+   "line": 150,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_tool_black_section",
+    "test_dashes_converted_to_underscores",
+    "test_double_dash_prefix_removed",
+    "test_no_tool_section_returns_empty",
+    "test_empty_file_returns_empty",
+    "test_other_tool_section_ignored",
+    "test_target_version_explicit_kept",
+    "test_target_version_inferred_from_requires_python",
+    "test_target_version_exact_inferred",
+    "test_invalid_requires_python_no_target_version",
+    "test_list_values_preserved"
+   ]
+  }
+ ],
+ "mutants_generated": 15
+}

@@ -1,0 +1,104 @@
+{
+ "key": "f66c0a9c875a0279104503e24cbb90e4d242298c",
+ "module": "claude/05_ride_sharing/test_05_ride_sharing__ride__get_active_rides.py",
+ "target": "05_ride_sharing__ride__get_active_rides",
+ "target_file": "research_projects/05_ride_sharing/ride.py",
+ "function": "get_active_rides",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_returns_only_active_rides": "passed",
+  "test_preserves_ride_data": "passed",
+  "test_empty_rides": "passed",
+  "test_no_active_rides": "passed",
+  "test_all_active": "passed",
+  "test_returns_new_dict": "passed",
+  "test_unknown_status_excluded": "passed",
+  "test_input_not_modified": "passed",
+  "test_missing_status_raises": "passed",
+  "test_none_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 87,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_only_active_rides",
+    "test_preserves_ride_data",
+    "test_empty_rides",
+    "test_no_active_rides",
+    "test_all_active",
+    "test_unknown_status_excluded",
+    "test_missing_status_raises",
+    "test_none_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 87,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_only_active_rides",
+    "test_preserves_ride_data",
+    "test_no_active_rides",
+    "test_all_active",
+    "test_unknown_status_excluded"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 87,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_only_active_rides",
+    "test_preserves_ride_data",
+    "test_no_active_rides",
+    "test_all_active",
+    "test_returns_new_dict",
+    "test_unknown_status_excluded",
+    "test_input_not_modified"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 87,
+   "desc": "'requested' -> 'XXrequestedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_only_active_rides",
+    "test_preserves_ride_data",
+    "test_all_active"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 87,
+   "desc": "'accepted' -> 'XXacceptedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_only_active_rides"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 87,
+   "desc": "'in_progress' -> 'XXin_progressXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_only_active_rides",
+    "test_all_active"
+   ]
+  }
+ ],
+ "mutants_generated": 6
+}

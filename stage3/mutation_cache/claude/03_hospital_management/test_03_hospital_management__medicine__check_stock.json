@@ -1,0 +1,89 @@
+{
+ "key": "57f52fcb80e60c25db983796b28dfbdc99afd906",
+ "module": "claude/03_hospital_management/test_03_hospital_management__medicine__check_stock.py",
+ "target": "03_hospital_management__medicine__check_stock",
+ "target_file": "research_projects/03_hospital_management/medicine.py",
+ "function": "check_stock",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_check_stock_existing_medicine": "passed",
+  "test_check_stock_zero": "passed",
+  "test_check_stock_zero_is_not_none": "passed",
+  "test_check_stock_unknown_medicine_returns_none": "passed",
+  "test_check_stock_empty_inventory": "passed",
+  "test_check_stock_none_id": "passed",
+  "test_check_stock_case_sensitive_id": "passed",
+  "test_check_stock_reflects_updates": "passed",
+  "test_check_stock_does_not_modify_inventory": "passed",
+  "test_check_stock_missing_stock_key_raises_key_error": "passed",
+  "test_check_stock_unhashable_id_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 44,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_check_stock_existing_medicine",
+    "test_check_stock_zero",
+    "test_check_stock_zero_is_not_none",
+    "test_check_stock_unknown_medicine_returns_none",
+    "test_check_stock_empty_inventory",
+    "test_check_stock_none_id",
+    "test_check_stock_case_sensitive_id",
+    "test_check_stock_reflects_updates",
+    "test_check_stock_missing_stock_key_raises_key_error"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 44,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_check_stock_existing_medicine",
+    "test_check_stock_zero",
+    "test_check_stock_zero_is_not_none",
+    "test_check_stock_unknown_medicine_returns_none",
+    "test_check_stock_empty_inventory",
+    "test_check_stock_none_id",
+    "test_check_stock_case_sensitive_id",
+    "test_check_stock_reflects_updates",
+    "test_check_stock_missing_stock_key_raises_key_error"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 46,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_check_stock_existing_medicine",
+    "test_check_stock_zero",
+    "test_check_stock_zero_is_not_none",
+    "test_check_stock_reflects_updates",
+    "test_check_stock_missing_stock_key_raises_key_error"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 46,
+   "desc": "'stock' -> 'XXstockXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_check_stock_existing_medicine",
+    "test_check_stock_zero",
+    "test_check_stock_zero_is_not_none",
+    "test_check_stock_reflects_updates",
+    "test_check_stock_does_not_modify_inventory"
+   ]
+  }
+ ],
+ "mutants_generated": 4
+}

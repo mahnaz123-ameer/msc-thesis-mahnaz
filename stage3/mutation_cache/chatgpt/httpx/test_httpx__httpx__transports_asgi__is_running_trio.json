@@ -1,0 +1,168 @@
+{
+ "key": "197878686a84cbf4ffa2faa5905a6b6ba53879a8",
+ "module": "chatgpt/httpx/test_httpx__httpx__transports_asgi__is_running_trio.py",
+ "target": "httpx__httpx._transports.asgi__is_running_trio",
+ "target_file": "research_projects/httpx/httpx/_transports/asgi.py",
+ "function": "is_running_trio",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_missing_sniffio_returns_false": "passed",
+  "test_detects_trio": "passed",
+  "test_asyncio_is_not_trio": "passed",
+  "test_curio_is_not_trio": "passed",
+  "test_case_sensitive_library_name": "passed",
+  "test_empty_library_name": "passed",
+  "test_none_library_name": "passed",
+  "test_import_error_falls_back_to_false": "passed",
+  "test_returns_boolean_for_trio": "passed",
+  "test_returns_boolean_for_fallback": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 36,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_detects_trio",
+    "test_asyncio_is_not_trio",
+    "test_curio_is_not_trio",
+    "test_case_sensitive_library_name",
+    "test_empty_library_name",
+    "test_none_library_name"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 36,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_detects_trio",
+    "test_asyncio_is_not_trio",
+    "test_curio_is_not_trio",
+    "test_case_sensitive_library_name",
+    "test_empty_library_name",
+    "test_none_library_name"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 36,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_asyncio_is_not_trio",
+    "test_curio_is_not_trio",
+    "test_case_sensitive_library_name",
+    "test_empty_library_name",
+    "test_none_library_name"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 36,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_detects_trio",
+    "test_none_library_name"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 36,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_none_library_name"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 36,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_detects_trio",
+    "test_asyncio_is_not_trio",
+    "test_curio_is_not_trio",
+    "test_case_sensitive_library_name",
+    "test_empty_library_name",
+    "test_none_library_name"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 36,
+   "desc": "'trio' -> 'XXtrioXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_detects_trio"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 37,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_detects_trio",
+    "test_returns_boolean_for_trio"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 37,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_detects_trio"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "RVR",
+   "line": 41,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_missing_sniffio_returns_false",
+    "test_asyncio_is_not_trio",
+    "test_curio_is_not_trio",
+    "test_case_sensitive_library_name",
+    "test_empty_library_name",
+    "test_none_library_name",
+    "test_import_error_falls_back_to_false",
+    "test_returns_boolean_for_fallback"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 41,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_missing_sniffio_returns_false",
+    "test_asyncio_is_not_trio",
+    "test_curio_is_not_trio",
+    "test_case_sensitive_library_name",
+    "test_empty_library_name",
+    "test_none_library_name",
+    "test_import_error_falls_back_to_false"
+   ]
+  }
+ ],
+ "mutants_generated": 11
+}

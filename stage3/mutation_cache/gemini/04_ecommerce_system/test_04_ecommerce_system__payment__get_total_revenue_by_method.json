@@ -1,0 +1,370 @@
+{
+ "key": "1b5db2ce4ef24339951463fa3350dac17211e473",
+ "module": "gemini/04_ecommerce_system/test_04_ecommerce_system__payment__get_total_revenue_by_method.py",
+ "target": "04_ecommerce_system__payment__get_total_revenue_by_method",
+ "target_file": "research_projects/04_ecommerce_system/payment.py",
+ "function": "get_total_revenue_by_method",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_single_completed_payment": "passed",
+  "test_multiple_completed_payments_same_method": "passed",
+  "test_filters_by_method": "passed",
+  "test_filters_by_completed_status": "passed",
+  "test_floating_point_rounding": "passed",
+  "test_mixed_int_and_float_amounts": "passed",
+  "test_empty_payments_dict": "passed",
+  "test_no_matching_method": "passed",
+  "test_no_completed_payments_for_method": "passed",
+  "test_zero_amount_payment": "passed",
+  "test_negative_amount_payment": "passed",
+  "test_case_sensitive_method_and_status": "passed",
+  "test_extra_fields_in_payment_record": "passed",
+  "test_none_method_matches_none": "passed",
+  "test_invalid_payments_none": "passed",
+  "test_invalid_payments_list": "passed",
+  "test_invalid_payment_entry_not_subscriptable": "passed",
+  "test_missing_method_key": "passed",
+  "test_missing_status_key": "passed",
+  "test_missing_amount_key": "passed",
+  "test_invalid_amount_type": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 115,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_single_completed_payment",
+    "test_multiple_completed_payments_same_method",
+    "test_filters_by_method",
+    "test_filters_by_completed_status",
+    "test_floating_point_rounding",
+    "test_mixed_int_and_float_amounts",
+    "test_empty_payments_dict",
+    "test_no_matching_method",
+    "test_no_completed_payments_for_method",
+    "test_zero_amount_payment",
+    "test_negative_amount_payment",
+    "test_case_sensitive_method_and_status",
+    "test_extra_fields_in_payment_record",
+    "test_none_method_matches_none",
+    "test_invalid_payments_none",
+    "test_invalid_payments_list",
+    "test_invalid_payment_entry_not_subscriptable",
+    "test_missing_method_key",
+    "test_missing_status_key",
+    "test_missing_amount_key",
+    "test_invalid_amount_type"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 115,
+   "desc": "'amount' -> 'XXamountXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_single_completed_payment",
+    "test_multiple_completed_payments_same_method",
+    "test_filters_by_method",
+    "test_filters_by_completed_status",
+    "test_floating_point_rounding",
+    "test_mixed_int_and_float_amounts",
+    "test_zero_amount_payment",
+    "test_negative_amount_payment",
+    "test_case_sensitive_method_and_status",
+    "test_extra_fields_in_payment_record",
+    "test_none_method_matches_none",
+    "test_invalid_amount_type"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "LCR",
+   "line": 116,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_filters_by_method",
+    "test_filters_by_completed_status",
+    "test_no_matching_method",
+    "test_no_completed_payments_for_method",
+    "test_case_sensitive_method_and_status",
+    "test_none_method_matches_none",
+    "test_missing_status_key"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 116,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_single_completed_payment",
+    "test_multiple_completed_payments_same_method",
+    "test_filters_by_method",
+    "test_filters_by_completed_status",
+    "test_floating_point_rounding",
+    "test_mixed_int_and_float_amounts",
+    "test_negative_amount_payment",
+    "test_case_sensitive_method_and_status",
+    "test_extra_fields_in_payment_record",
+    "test_none_method_matches_none",
+    "test_missing_status_key",
+    "test_missing_amount_key",
+    "test_invalid_amount_type"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 116,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_filters_by_method",
+    "test_case_sensitive_method_and_status",
+    "test_none_method_matches_none"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 116,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_single_completed_payment",
+    "test_multiple_completed_payments_same_method",
+    "test_filters_by_method",
+    "test_filters_by_completed_status",
+    "test_floating_point_rounding",
+    "test_mixed_int_and_float_amounts",
+    "test_no_matching_method",
+    "test_negative_amount_payment",
+    "test_case_sensitive_method_and_status",
+    "test_extra_fields_in_payment_record",
+    "test_none_method_matches_none",
+    "test_missing_status_key",
+    "test_missing_amount_key",
+    "test_invalid_amount_type"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 116,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_filters_by_method",
+    "test_no_matching_method",
+    "test_none_method_matches_none"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 116,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_single_completed_payment",
+    "test_multiple_completed_payments_same_method",
+    "test_filters_by_method",
+    "test_filters_by_completed_status",
+    "test_floating_point_rounding",
+    "test_mixed_int_and_float_amounts",
+    "test_no_matching_method",
+    "test_negative_amount_payment",
+    "test_case_sensitive_method_and_status",
+    "test_extra_fields_in_payment_record",
+    "test_none_method_matches_none",
+    "test_missing_status_key",
+    "test_missing_amount_key",
+    "test_invalid_amount_type"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 116,
+   "desc": "'method' -> 'XXmethodXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_single_completed_payment",
+    "test_multiple_completed_payments_same_method",
+    "test_filters_by_method",
+    "test_filters_by_completed_status",
+    "test_floating_point_rounding",
+    "test_mixed_int_and_float_amounts",
+    "test_no_matching_method",
+    "test_no_completed_payments_for_method",
+    "test_zero_amount_payment",
+    "test_negative_amount_payment",
+    "test_case_sensitive_method_and_status",
+    "test_extra_fields_in_payment_record",
+    "test_none_method_matches_none",
+    "test_invalid_amount_type"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 116,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_single_completed_payment",
+    "test_multiple_completed_payments_same_method",
+    "test_filters_by_method",
+    "test_filters_by_completed_status",
+    "test_floating_point_rounding",
+    "test_mixed_int_and_float_amounts",
+    "test_negative_amount_payment",
+    "test_case_sensitive_method_and_status",
+    "test_extra_fields_in_payment_record",
+    "test_none_method_matches_none",
+    "test_missing_amount_key",
+    "test_invalid_amount_type"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 116,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_case_sensitive_method_and_status"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 116,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_single_completed_payment",
+    "test_multiple_completed_payments_same_method",
+    "test_filters_by_method",
+    "test_filters_by_completed_status",
+    "test_floating_point_rounding",
+    "test_mixed_int_and_float_amounts",
+    "test_no_completed_payments_for_method",
+    "test_negative_amount_payment",
+    "test_case_sensitive_method_and_status",
+    "test_extra_fields_in_payment_record",
+    "test_none_method_matches_none",
+    "test_missing_amount_key",
+    "test_invalid_amount_type"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 116,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_filters_by_completed_status",
+    "test_no_completed_payments_for_method"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 116,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_single_completed_payment",
+    "test_multiple_completed_payments_same_method",
+    "test_filters_by_method",
+    "test_filters_by_completed_status",
+    "test_floating_point_rounding",
+    "test_mixed_int_and_float_amounts",
+    "test_no_completed_payments_for_method",
+    "test_negative_amount_payment",
+    "test_case_sensitive_method_and_status",
+    "test_extra_fields_in_payment_record",
+    "test_none_method_matches_none",
+    "test_missing_amount_key",
+    "test_invalid_amount_type"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 116,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_single_completed_payment",
+    "test_multiple_completed_payments_same_method",
+    "test_filters_by_method",
+    "test_filters_by_completed_status",
+    "test_floating_point_rounding",
+    "test_mixed_int_and_float_amounts",
+    "test_no_completed_payments_for_method",
+    "test_zero_amount_payment",
+    "test_negative_amount_payment",
+    "test_case_sensitive_method_and_status",
+    "test_extra_fields_in_payment_record",
+    "test_none_method_matches_none",
+    "test_invalid_amount_type"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 116,
+   "desc": "'completed' -> 'XXcompletedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_single_completed_payment",
+    "test_multiple_completed_payments_same_method",
+    "test_filters_by_method",
+    "test_filters_by_completed_status",
+    "test_floating_point_rounding",
+    "test_mixed_int_and_float_amounts",
+    "test_negative_amount_payment",
+    "test_case_sensitive_method_and_status",
+    "test_extra_fields_in_payment_record",
+    "test_none_method_matches_none",
+    "test_missing_amount_key",
+    "test_invalid_amount_type"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 116,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_floating_point_rounding"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 116,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_single_completed_payment",
+    "test_mixed_int_and_float_amounts",
+    "test_negative_amount_payment",
+    "test_extra_fields_in_payment_record",
+    "test_none_method_matches_none"
+   ]
+  }
+ ],
+ "mutants_generated": 18
+}

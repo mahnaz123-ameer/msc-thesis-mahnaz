@@ -1,0 +1,81 @@
+{
+ "key": "06503f961d9e1df9e2bbe4f28c1b681a5f2bc3a9",
+ "module": "claude/rich/test_rich__rich_cells__split_text.py",
+ "target": "rich__rich.cells__split_text",
+ "target_file": "research_projects/rich/rich/cells.py",
+ "function": "split_text",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_split_ascii_in_middle": "passed",
+  "test_split_at_zero": "passed",
+  "test_split_at_end": "passed",
+  "test_split_beyond_end": "passed",
+  "test_empty_string": "passed",
+  "test_split_wide_characters_on_boundary": "passed",
+  "test_split_inside_wide_character_uses_spaces": "passed",
+  "test_split_inside_wide_character_preserves_cell_widths": "passed",
+  "test_split_mixed_text": "passed",
+  "test_parts_join_to_original_on_boundary": "passed",
+  "test_returns_tuple_of_two_strings": "passed",
+  "test_latest_unicode_version": "passed",
+  "test_none_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 280,
+   "desc": "'auto' -> 'XXautoXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "COI",
+   "line": 294,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_split_beyond_end",
+    "test_empty_string",
+    "test_split_wide_characters_on_boundary",
+    "test_split_inside_wide_character_uses_spaces",
+    "test_split_inside_wide_character_preserves_cell_widths",
+    "test_split_mixed_text",
+    "test_latest_unicode_version"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 295,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_split_ascii_in_middle",
+    "test_split_at_zero",
+    "test_split_at_end",
+    "test_split_beyond_end",
+    "test_empty_string",
+    "test_returns_tuple_of_two_strings"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "RVR",
+   "line": 296,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_split_wide_characters_on_boundary",
+    "test_split_inside_wide_character_uses_spaces",
+    "test_split_inside_wide_character_preserves_cell_widths",
+    "test_split_mixed_text",
+    "test_parts_join_to_original_on_boundary",
+    "test_latest_unicode_version"
+   ]
+  }
+ ],
+ "mutants_generated": 4
+}

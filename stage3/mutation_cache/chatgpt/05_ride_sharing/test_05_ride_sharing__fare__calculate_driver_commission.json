@@ -1,0 +1,359 @@
+{
+ "key": "538066f48ffd33c660521ce718a678aad0cac111",
+ "module": "chatgpt/05_ride_sharing/test_05_ride_sharing__fare__calculate_driver_commission.py",
+ "target": "05_ride_sharing__fare__calculate_driver_commission",
+ "target_file": "research_projects/05_ride_sharing/fare.py",
+ "function": "calculate_driver_commission",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_calculate_driver_commission_01_normal_example": "passed",
+  "test_calculate_driver_commission_02_zero_fare": "passed",
+  "test_calculate_driver_commission_03_one_fare": "passed",
+  "test_calculate_driver_commission_04_fare": "passed",
+  "test_calculate_driver_commission_05_fare": "passed",
+  "test_calculate_driver_commission_06_negative_fare": "passed",
+  "test_calculate_driver_commission_07_lower_boundary_fare": "passed",
+  "test_calculate_driver_commission_08_upper_boundary_fare": "passed",
+  "test_calculate_driver_commission_09_commission_percent": "passed",
+  "test_calculate_driver_commission_10_zero_commission_percent": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 82,
+   "desc": "80 -> 81",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_driver_commission_01_normal_example",
+    "test_calculate_driver_commission_03_one_fare",
+    "test_calculate_driver_commission_04_fare",
+    "test_calculate_driver_commission_05_fare",
+    "test_calculate_driver_commission_07_lower_boundary_fare",
+    "test_calculate_driver_commission_08_upper_boundary_fare"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 82,
+   "desc": "80 -> 79",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_driver_commission_01_normal_example",
+    "test_calculate_driver_commission_03_one_fare",
+    "test_calculate_driver_commission_04_fare",
+    "test_calculate_driver_commission_05_fare",
+    "test_calculate_driver_commission_07_lower_boundary_fare",
+    "test_calculate_driver_commission_08_upper_boundary_fare"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 84,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_driver_commission_01_normal_example",
+    "test_calculate_driver_commission_02_zero_fare",
+    "test_calculate_driver_commission_03_one_fare",
+    "test_calculate_driver_commission_04_fare",
+    "test_calculate_driver_commission_05_fare",
+    "test_calculate_driver_commission_06_negative_fare",
+    "test_calculate_driver_commission_07_lower_boundary_fare",
+    "test_calculate_driver_commission_08_upper_boundary_fare",
+    "test_calculate_driver_commission_09_commission_percent",
+    "test_calculate_driver_commission_10_zero_commission_percent"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "LCR",
+   "line": 84,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_driver_commission_02_zero_fare",
+    "test_calculate_driver_commission_06_negative_fare",
+    "test_calculate_driver_commission_10_zero_commission_percent"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 84,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_driver_commission_02_zero_fare"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 84,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_driver_commission_01_normal_example",
+    "test_calculate_driver_commission_02_zero_fare",
+    "test_calculate_driver_commission_03_one_fare",
+    "test_calculate_driver_commission_04_fare",
+    "test_calculate_driver_commission_05_fare",
+    "test_calculate_driver_commission_06_negative_fare",
+    "test_calculate_driver_commission_07_lower_boundary_fare",
+    "test_calculate_driver_commission_08_upper_boundary_fare",
+    "test_calculate_driver_commission_09_commission_percent"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 84,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_driver_commission_01_normal_example",
+    "test_calculate_driver_commission_03_one_fare",
+    "test_calculate_driver_commission_04_fare",
+    "test_calculate_driver_commission_05_fare",
+    "test_calculate_driver_commission_06_negative_fare",
+    "test_calculate_driver_commission_07_lower_boundary_fare",
+    "test_calculate_driver_commission_08_upper_boundary_fare",
+    "test_calculate_driver_commission_09_commission_percent"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 84,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_driver_commission_06_negative_fare"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 84,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_driver_commission_01_normal_example",
+    "test_calculate_driver_commission_02_zero_fare",
+    "test_calculate_driver_commission_03_one_fare",
+    "test_calculate_driver_commission_04_fare",
+    "test_calculate_driver_commission_05_fare",
+    "test_calculate_driver_commission_07_lower_boundary_fare",
+    "test_calculate_driver_commission_08_upper_boundary_fare",
+    "test_calculate_driver_commission_09_commission_percent"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 84,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_driver_commission_03_one_fare"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 84,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_driver_commission_02_zero_fare"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 84,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_driver_commission_10_zero_commission_percent"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 84,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_driver_commission_01_normal_example",
+    "test_calculate_driver_commission_03_one_fare",
+    "test_calculate_driver_commission_04_fare",
+    "test_calculate_driver_commission_05_fare",
+    "test_calculate_driver_commission_07_lower_boundary_fare",
+    "test_calculate_driver_commission_08_upper_boundary_fare",
+    "test_calculate_driver_commission_09_commission_percent",
+    "test_calculate_driver_commission_10_zero_commission_percent"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 84,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_driver_commission_01_normal_example",
+    "test_calculate_driver_commission_03_one_fare",
+    "test_calculate_driver_commission_04_fare",
+    "test_calculate_driver_commission_05_fare",
+    "test_calculate_driver_commission_07_lower_boundary_fare",
+    "test_calculate_driver_commission_08_upper_boundary_fare",
+    "test_calculate_driver_commission_09_commission_percent"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 84,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 84,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_driver_commission_01_normal_example",
+    "test_calculate_driver_commission_03_one_fare",
+    "test_calculate_driver_commission_04_fare",
+    "test_calculate_driver_commission_05_fare",
+    "test_calculate_driver_commission_07_lower_boundary_fare",
+    "test_calculate_driver_commission_08_upper_boundary_fare",
+    "test_calculate_driver_commission_09_commission_percent",
+    "test_calculate_driver_commission_10_zero_commission_percent"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 84,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 84,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_driver_commission_10_zero_commission_percent"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "RVR",
+   "line": 86,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_driver_commission_01_normal_example",
+    "test_calculate_driver_commission_03_one_fare",
+    "test_calculate_driver_commission_04_fare",
+    "test_calculate_driver_commission_05_fare",
+    "test_calculate_driver_commission_07_lower_boundary_fare",
+    "test_calculate_driver_commission_08_upper_boundary_fare",
+    "test_calculate_driver_commission_09_commission_percent"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "AOR",
+   "line": 86,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_driver_commission_01_normal_example",
+    "test_calculate_driver_commission_03_one_fare",
+    "test_calculate_driver_commission_04_fare",
+    "test_calculate_driver_commission_05_fare",
+    "test_calculate_driver_commission_07_lower_boundary_fare",
+    "test_calculate_driver_commission_08_upper_boundary_fare",
+    "test_calculate_driver_commission_09_commission_percent"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "AOR",
+   "line": 86,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_driver_commission_01_normal_example",
+    "test_calculate_driver_commission_03_one_fare",
+    "test_calculate_driver_commission_04_fare",
+    "test_calculate_driver_commission_05_fare",
+    "test_calculate_driver_commission_07_lower_boundary_fare",
+    "test_calculate_driver_commission_08_upper_boundary_fare",
+    "test_calculate_driver_commission_09_commission_percent"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 86,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_driver_commission_01_normal_example",
+    "test_calculate_driver_commission_03_one_fare",
+    "test_calculate_driver_commission_04_fare",
+    "test_calculate_driver_commission_05_fare",
+    "test_calculate_driver_commission_07_lower_boundary_fare",
+    "test_calculate_driver_commission_08_upper_boundary_fare",
+    "test_calculate_driver_commission_09_commission_percent"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 86,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_driver_commission_01_normal_example",
+    "test_calculate_driver_commission_03_one_fare",
+    "test_calculate_driver_commission_04_fare",
+    "test_calculate_driver_commission_05_fare",
+    "test_calculate_driver_commission_07_lower_boundary_fare",
+    "test_calculate_driver_commission_08_upper_boundary_fare",
+    "test_calculate_driver_commission_09_commission_percent"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 86,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 86,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 25
+}

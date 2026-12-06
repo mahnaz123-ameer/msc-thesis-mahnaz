@@ -1,0 +1,182 @@
+{
+ "key": "5dda01770f4ebc1fbf660f2c7e7301731e63acb0",
+ "module": "claude/flask/test_flask__flask_helpers__get_load_dotenv.py",
+ "target": "flask__flask.helpers__get_load_dotenv",
+ "target_file": "research_projects/flask/src/flask/helpers.py",
+ "function": "get_load_dotenv",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_unset_returns_default_true": "passed",
+  "test_unset_returns_custom_default_false": "passed",
+  "test_empty_string_returns_default": "passed",
+  "test_skip_values_return_false[0]": "passed",
+  "test_skip_values_return_false[1]": "passed",
+  "test_skip_values_return_false[2]": "passed",
+  "test_skip_values_return_false[3]": "passed",
+  "test_skip_values_return_false[4]": "passed",
+  "test_skip_values_return_false[5]": "passed",
+  "test_non_skip_values_return_true[0]": "passed",
+  "test_non_skip_values_return_true[1]": "passed",
+  "test_non_skip_values_return_true[2]": "passed",
+  "test_non_skip_values_return_true[3]": "passed",
+  "test_non_skip_values_return_true[4]": "passed",
+  "test_non_skip_values_return_true[5]": "passed",
+  "test_set_value_ignores_default": "passed",
+  "test_whitespace_padded_zero_is_treated_as_skip": "passed",
+  "test_default_returned_unchanged_when_unset": "passed",
+  "test_reads_env_at_call_time": "passed",
+  "test_too_many_arguments_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 36,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_unset_returns_default_true",
+    "test_empty_string_returns_default",
+    "test_reads_env_at_call_time"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 43,
+   "desc": "'FLASK_SKIP_DOTENV' -> 'XXFLASK_SKIP_DOTENVXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_skip_values_return_false[0]",
+    "test_skip_values_return_false[1]",
+    "test_skip_values_return_false[2]",
+    "test_skip_values_return_false[3]",
+    "test_skip_values_return_false[4]",
+    "test_skip_values_return_false[5]",
+    "test_set_value_ignores_default",
+    "test_whitespace_padded_zero_is_treated_as_skip",
+    "test_reads_env_at_call_time"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "UOD",
+   "line": 45,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_unset_returns_default_true",
+    "test_unset_returns_custom_default_false",
+    "test_empty_string_returns_default",
+    "test_skip_values_return_false[0]",
+    "test_skip_values_return_false[1]",
+    "test_skip_values_return_false[2]",
+    "test_skip_values_return_false[3]",
+    "test_skip_values_return_false[4]",
+    "test_skip_values_return_false[5]",
+    "test_set_value_ignores_default",
+    "test_whitespace_padded_zero_is_treated_as_skip",
+    "test_default_returned_unchanged_when_unset",
+    "test_reads_env_at_call_time"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "RVR",
+   "line": 46,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_unset_returns_default_true",
+    "test_unset_returns_custom_default_false",
+    "test_empty_string_returns_default",
+    "test_default_returned_unchanged_when_unset",
+    "test_reads_env_at_call_time"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 48,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_skip_values_return_false[0]",
+    "test_skip_values_return_false[1]",
+    "test_skip_values_return_false[2]",
+    "test_skip_values_return_false[3]",
+    "test_skip_values_return_false[4]",
+    "test_skip_values_return_false[5]",
+    "test_non_skip_values_return_true[0]",
+    "test_non_skip_values_return_true[1]",
+    "test_non_skip_values_return_true[2]",
+    "test_non_skip_values_return_true[3]",
+    "test_non_skip_values_return_true[4]",
+    "test_non_skip_values_return_true[5]",
+    "test_set_value_ignores_default",
+    "test_whitespace_padded_zero_is_treated_as_skip",
+    "test_reads_env_at_call_time"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 48,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_skip_values_return_false[0]",
+    "test_skip_values_return_false[1]",
+    "test_skip_values_return_false[2]",
+    "test_skip_values_return_false[3]",
+    "test_skip_values_return_false[4]",
+    "test_skip_values_return_false[5]",
+    "test_non_skip_values_return_true[0]",
+    "test_non_skip_values_return_true[1]",
+    "test_non_skip_values_return_true[2]",
+    "test_non_skip_values_return_true[3]",
+    "test_non_skip_values_return_true[4]",
+    "test_non_skip_values_return_true[5]",
+    "test_set_value_ignores_default",
+    "test_whitespace_padded_zero_is_treated_as_skip",
+    "test_reads_env_at_call_time"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 48,
+   "desc": "'0' -> 'XX0XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_non_skip_values_return_true[0]",
+    "test_set_value_ignores_default"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 48,
+   "desc": "'false' -> 'XXfalseXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_non_skip_values_return_true[1]",
+    "test_non_skip_values_return_true[2]",
+    "test_non_skip_values_return_true[3]"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 48,
+   "desc": "'no' -> 'XXnoXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_non_skip_values_return_true[4]",
+    "test_non_skip_values_return_true[5]"
+   ]
+  }
+ ],
+ "mutants_generated": 9
+}

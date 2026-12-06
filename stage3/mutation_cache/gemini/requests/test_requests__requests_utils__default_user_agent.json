@@ -1,0 +1,44 @@
+{
+ "key": "b8f0735558955629f307b6d3c1e8b246714dab34",
+ "module": "gemini/requests/test_requests__requests_utils__default_user_agent.py",
+ "target": "requests__requests.utils__default_user_agent",
+ "target_file": "research_projects/requests/src/requests/utils.py",
+ "function": "default_user_agent",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_default_user_agent_default_argument": "passed",
+  "test_default_user_agent_custom_name": "passed",
+  "test_default_user_agent_empty_string": "passed",
+  "test_default_user_agent_numeric_string": "passed",
+  "test_default_user_agent_special_characters": "passed",
+  "test_default_user_agent_invalid_type": "failed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 942,
+   "desc": "'python-requests' -> 'XXpython-requestsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_default_user_agent_default_argument"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "RVR",
+   "line": 948,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_default_user_agent_default_argument",
+    "test_default_user_agent_custom_name",
+    "test_default_user_agent_empty_string",
+    "test_default_user_agent_numeric_string",
+    "test_default_user_agent_special_characters"
+   ]
+  }
+ ],
+ "mutants_generated": 2
+}

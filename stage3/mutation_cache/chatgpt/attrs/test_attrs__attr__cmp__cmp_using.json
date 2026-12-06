@@ -1,0 +1,879 @@
+{
+ "key": "f8ddf9ecf8f7b081a64065d12f0a0ed7c8c3cd32",
+ "module": "chatgpt/attrs/test_attrs__attr__cmp__cmp_using.py",
+ "target": "attrs__attr._cmp__cmp_using",
+ "target_file": "research_projects/attrs/src/attr/_cmp.py",
+ "function": "cmp_using",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_creates_comparable_class_with_default_arguments": "passed",
+  "test_uses_custom_class_name": "passed",
+  "test_class_name_can_be_none": "failed",
+  "test_instances_store_value": "passed",
+  "test_instances_can_store_different_value_types": "passed",
+  "test_instances_have_slots": "passed",
+  "test_instances_do_not_allow_arbitrary_attributes": "passed",
+  "test_equality_uses_custom_eq_function": "failed",
+  "test_equality_can_use_custom_comparison_logic": "failed",
+  "test_inequality_uses_negation_of_equality": "failed",
+  "test_less_than_uses_custom_lt_function": "failed",
+  "test_less_than_or_equal_uses_custom_le_function": "failed",
+  "test_greater_than_uses_custom_gt_function": "failed",
+  "test_greater_than_or_equal_uses_custom_ge_function": "failed",
+  "test_lt_generates_remaining_ordering_methods": "failed",
+  "test_le_generates_remaining_ordering_methods": "failed",
+  "test_gt_generates_remaining_ordering_methods": "failed",
+  "test_ge_generates_remaining_ordering_methods": "failed",
+  "test_all_four_ordering_functions_can_be_provided": "failed",
+  "test_ordering_without_eq_raises_value_error": "passed",
+  "test_each_single_ordering_function_without_eq_raises_value_error[0]": "passed",
+  "test_each_single_ordering_function_without_eq_raises_value_error[1]": "passed",
+  "test_each_single_ordering_function_without_eq_raises_value_error[2]": "passed",
+  "test_eq_without_ordering_functions_does_not_raise": "failed",
+  "test_no_comparison_functions_creates_class_without_comparison_methods": "passed",
+  "test_same_type_equality_is_supported_by_default": "failed",
+  "test_different_types_return_not_implemented_for_equality": "failed",
+  "test_different_types_return_not_implemented_for_ordering": "failed",
+  "test_same_type_requirement_can_be_disabled_for_equality": "failed",
+  "test_same_type_requirement_can_be_disabled_for_ordering": "failed",
+  "test_comparison_between_unrelated_types_returns_not_implemented": "failed",
+  "test_comparison_function_receives_both_instances": "failed",
+  "test_custom_comparison_function_exception_is_propagated": "passed",
+  "test_comparison_function_return_value_is_used": "passed",
+  "test_invalid_eq_argument_raises_type_error_when_comparing": "passed",
+  "test_invalid_lt_argument_raises_type_error_when_comparing": "passed",
+  "test_class_can_be_instantiated_multiple_times": "passed",
+  "test_class_name_is_preserved_for_custom_name": "passed",
+  "test_instances_of_separately_created_classes_are_different_types": "failed",
+  "test_comparison_with_same_instance": "failed",
+  "test_comparison_with_none_value": "failed",
+  "test_comparison_with_string_values": "failed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 19,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 20,
+   "desc": "'Comparable' -> 'XXComparableXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_creates_comparable_class_with_default_arguments"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 61,
+   "desc": "'__slots__' -> 'XX__slots__XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_instances_have_slots",
+    "test_instances_do_not_allow_arbitrary_attributes"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 62,
+   "desc": "'__init__' -> 'XX__init__XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_instances_store_value",
+    "test_instances_can_store_different_value_types",
+    "test_instances_have_slots",
+    "test_instances_do_not_allow_arbitrary_attributes",
+    "test_custom_comparison_function_exception_is_propagated",
+    "test_comparison_function_return_value_is_used",
+    "test_class_can_be_instantiated_multiple_times"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 63,
+   "desc": "'_requirements' -> 'XX_requirementsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_creates_comparable_class_with_default_arguments",
+    "test_uses_custom_class_name",
+    "test_instances_store_value",
+    "test_instances_can_store_different_value_types",
+    "test_instances_have_slots",
+    "test_instances_do_not_allow_arbitrary_attributes",
+    "test_ordering_without_eq_raises_value_error",
+    "test_each_single_ordering_function_without_eq_raises_value_error[0]",
+    "test_each_single_ordering_function_without_eq_raises_value_error[1]",
+    "test_each_single_ordering_function_without_eq_raises_value_error[2]",
+    "test_no_comparison_functions_creates_class_without_comparison_methods",
+    "test_custom_comparison_function_exception_is_propagated",
+    "test_comparison_function_return_value_is_used",
+    "test_invalid_eq_argument_raises_type_error_when_comparing",
+    "test_invalid_lt_argument_raises_type_error_when_comparing",
+    "test_class_can_be_instantiated_multiple_times",
+    "test_class_name_is_preserved_for_custom_name"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 64,
+   "desc": "'_is_comparable_to' -> 'XX_is_comparable_toXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_custom_comparison_function_exception_is_propagated",
+    "test_comparison_function_return_value_is_used",
+    "test_invalid_eq_argument_raises_type_error_when_comparing",
+    "test_invalid_lt_argument_raises_type_error_when_comparing"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 61,
+   "desc": "'value' -> 'XXvalueXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_instances_store_value",
+    "test_instances_can_store_different_value_types",
+    "test_instances_have_slots",
+    "test_instances_do_not_allow_arbitrary_attributes",
+    "test_custom_comparison_function_exception_is_propagated",
+    "test_comparison_function_return_value_is_used",
+    "test_invalid_eq_argument_raises_type_error_when_comparing",
+    "test_invalid_lt_argument_raises_type_error_when_comparing",
+    "test_class_can_be_instantiated_multiple_times"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 68,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_creates_comparable_class_with_default_arguments",
+    "test_uses_custom_class_name",
+    "test_instances_store_value",
+    "test_instances_can_store_different_value_types",
+    "test_instances_have_slots",
+    "test_instances_do_not_allow_arbitrary_attributes",
+    "test_no_comparison_functions_creates_class_without_comparison_methods",
+    "test_custom_comparison_function_exception_is_propagated",
+    "test_comparison_function_return_value_is_used",
+    "test_invalid_eq_argument_raises_type_error_when_comparing",
+    "test_class_can_be_instantiated_multiple_times",
+    "test_class_name_is_preserved_for_custom_name"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 68,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_ordering_without_eq_raises_value_error",
+    "test_each_single_ordering_function_without_eq_raises_value_error[0]",
+    "test_each_single_ordering_function_without_eq_raises_value_error[1]",
+    "test_each_single_ordering_function_without_eq_raises_value_error[2]"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 69,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_ordering_without_eq_raises_value_error",
+    "test_each_single_ordering_function_without_eq_raises_value_error[0]",
+    "test_each_single_ordering_function_without_eq_raises_value_error[1]",
+    "test_each_single_ordering_function_without_eq_raises_value_error[2]"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "COI",
+   "line": 71,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_ordering_without_eq_raises_value_error",
+    "test_each_single_ordering_function_without_eq_raises_value_error[0]",
+    "test_each_single_ordering_function_without_eq_raises_value_error[1]",
+    "test_each_single_ordering_function_without_eq_raises_value_error[2]",
+    "test_no_comparison_functions_creates_class_without_comparison_methods",
+    "test_custom_comparison_function_exception_is_propagated",
+    "test_comparison_function_return_value_is_used",
+    "test_invalid_eq_argument_raises_type_error_when_comparing",
+    "test_invalid_lt_argument_raises_type_error_when_comparing"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 71,
+   "desc": "IsNot -> Is",
+   "status": "ok",
+   "killed_by": [
+    "test_ordering_without_eq_raises_value_error",
+    "test_each_single_ordering_function_without_eq_raises_value_error[0]",
+    "test_each_single_ordering_function_without_eq_raises_value_error[1]",
+    "test_each_single_ordering_function_without_eq_raises_value_error[2]",
+    "test_no_comparison_functions_creates_class_without_comparison_methods",
+    "test_custom_comparison_function_exception_is_propagated",
+    "test_comparison_function_return_value_is_used",
+    "test_invalid_eq_argument_raises_type_error_when_comparing",
+    "test_invalid_lt_argument_raises_type_error_when_comparing"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 72,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_lt_argument_raises_type_error_when_comparing"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 73,
+   "desc": "'__eq__' -> 'XX__eq__XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_custom_comparison_function_exception_is_propagated",
+    "test_comparison_function_return_value_is_used",
+    "test_invalid_eq_argument_raises_type_error_when_comparing"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 73,
+   "desc": "'eq' -> 'XXeqXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_custom_comparison_function_exception_is_propagated",
+    "test_comparison_function_return_value_is_used",
+    "test_invalid_eq_argument_raises_type_error_when_comparing",
+    "test_invalid_lt_argument_raises_type_error_when_comparing",
+    "test_class_name_is_preserved_for_custom_name"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 74,
+   "desc": "'__ne__' -> 'XX__ne__XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "COI",
+   "line": 76,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_creates_comparable_class_with_default_arguments",
+    "test_uses_custom_class_name",
+    "test_instances_store_value",
+    "test_instances_can_store_different_value_types",
+    "test_instances_have_slots",
+    "test_instances_do_not_allow_arbitrary_attributes",
+    "test_ordering_without_eq_raises_value_error",
+    "test_each_single_ordering_function_without_eq_raises_value_error[0]",
+    "test_each_single_ordering_function_without_eq_raises_value_error[1]",
+    "test_each_single_ordering_function_without_eq_raises_value_error[2]",
+    "test_no_comparison_functions_creates_class_without_comparison_methods",
+    "test_class_can_be_instantiated_multiple_times"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 76,
+   "desc": "IsNot -> Is",
+   "status": "ok",
+   "killed_by": [
+    "test_creates_comparable_class_with_default_arguments",
+    "test_uses_custom_class_name",
+    "test_instances_store_value",
+    "test_instances_can_store_different_value_types",
+    "test_instances_have_slots",
+    "test_instances_do_not_allow_arbitrary_attributes",
+    "test_ordering_without_eq_raises_value_error",
+    "test_each_single_ordering_function_without_eq_raises_value_error[0]",
+    "test_each_single_ordering_function_without_eq_raises_value_error[1]",
+    "test_each_single_ordering_function_without_eq_raises_value_error[2]",
+    "test_no_comparison_functions_creates_class_without_comparison_methods",
+    "test_class_can_be_instantiated_multiple_times"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ASR",
+   "line": 77,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_ordering_without_eq_raises_value_error",
+    "test_each_single_ordering_function_without_eq_raises_value_error[0]",
+    "test_each_single_ordering_function_without_eq_raises_value_error[1]",
+    "test_each_single_ordering_function_without_eq_raises_value_error[2]"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 77,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 77,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_ordering_without_eq_raises_value_error",
+    "test_each_single_ordering_function_without_eq_raises_value_error[0]",
+    "test_each_single_ordering_function_without_eq_raises_value_error[1]",
+    "test_each_single_ordering_function_without_eq_raises_value_error[2]"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 78,
+   "desc": "'__lt__' -> 'XX__lt__XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_lt_argument_raises_type_error_when_comparing"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 78,
+   "desc": "'lt' -> 'XXltXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_ordering_without_eq_raises_value_error",
+    "test_each_single_ordering_function_without_eq_raises_value_error[0]",
+    "test_each_single_ordering_function_without_eq_raises_value_error[1]",
+    "test_each_single_ordering_function_without_eq_raises_value_error[2]",
+    "test_invalid_lt_argument_raises_type_error_when_comparing"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "COI",
+   "line": 80,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_creates_comparable_class_with_default_arguments",
+    "test_uses_custom_class_name",
+    "test_instances_store_value",
+    "test_instances_can_store_different_value_types",
+    "test_instances_have_slots",
+    "test_instances_do_not_allow_arbitrary_attributes",
+    "test_no_comparison_functions_creates_class_without_comparison_methods",
+    "test_class_can_be_instantiated_multiple_times"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "ROR",
+   "line": 80,
+   "desc": "IsNot -> Is",
+   "status": "ok",
+   "killed_by": [
+    "test_creates_comparable_class_with_default_arguments",
+    "test_uses_custom_class_name",
+    "test_instances_store_value",
+    "test_instances_can_store_different_value_types",
+    "test_instances_have_slots",
+    "test_instances_do_not_allow_arbitrary_attributes",
+    "test_no_comparison_functions_creates_class_without_comparison_methods",
+    "test_class_can_be_instantiated_multiple_times"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "ASR",
+   "line": 81,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 81,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 81,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 82,
+   "desc": "'__le__' -> 'XX__le__XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m029",
+   "op": "CRP",
+   "line": 82,
+   "desc": "'le' -> 'XXleXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m030",
+   "op": "COI",
+   "line": 84,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_creates_comparable_class_with_default_arguments",
+    "test_uses_custom_class_name",
+    "test_instances_store_value",
+    "test_instances_can_store_different_value_types",
+    "test_instances_have_slots",
+    "test_instances_do_not_allow_arbitrary_attributes",
+    "test_no_comparison_functions_creates_class_without_comparison_methods",
+    "test_class_can_be_instantiated_multiple_times"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "ROR",
+   "line": 84,
+   "desc": "IsNot -> Is",
+   "status": "ok",
+   "killed_by": [
+    "test_creates_comparable_class_with_default_arguments",
+    "test_uses_custom_class_name",
+    "test_instances_store_value",
+    "test_instances_can_store_different_value_types",
+    "test_instances_have_slots",
+    "test_instances_do_not_allow_arbitrary_attributes",
+    "test_no_comparison_functions_creates_class_without_comparison_methods",
+    "test_class_can_be_instantiated_multiple_times"
+   ]
+  },
+  {
+   "id": "m032",
+   "op": "ASR",
+   "line": 85,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m033",
+   "op": "CRP",
+   "line": 85,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m034",
+   "op": "CRP",
+   "line": 85,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m035",
+   "op": "CRP",
+   "line": 86,
+   "desc": "'__gt__' -> 'XX__gt__XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m036",
+   "op": "CRP",
+   "line": 86,
+   "desc": "'gt' -> 'XXgtXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m037",
+   "op": "COI",
+   "line": 88,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_creates_comparable_class_with_default_arguments",
+    "test_uses_custom_class_name",
+    "test_instances_store_value",
+    "test_instances_can_store_different_value_types",
+    "test_instances_have_slots",
+    "test_instances_do_not_allow_arbitrary_attributes",
+    "test_no_comparison_functions_creates_class_without_comparison_methods",
+    "test_class_can_be_instantiated_multiple_times"
+   ]
+  },
+  {
+   "id": "m038",
+   "op": "ROR",
+   "line": 88,
+   "desc": "IsNot -> Is",
+   "status": "ok",
+   "killed_by": [
+    "test_creates_comparable_class_with_default_arguments",
+    "test_uses_custom_class_name",
+    "test_instances_store_value",
+    "test_instances_can_store_different_value_types",
+    "test_instances_have_slots",
+    "test_instances_do_not_allow_arbitrary_attributes",
+    "test_no_comparison_functions_creates_class_without_comparison_methods",
+    "test_class_can_be_instantiated_multiple_times"
+   ]
+  },
+  {
+   "id": "m039",
+   "op": "ASR",
+   "line": 89,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m040",
+   "op": "CRP",
+   "line": 89,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m041",
+   "op": "CRP",
+   "line": 89,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m042",
+   "op": "CRP",
+   "line": 90,
+   "desc": "'__ge__' -> 'XX__ge__XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m043",
+   "op": "CRP",
+   "line": 90,
+   "desc": "'ge' -> 'XXgeXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m044",
+   "op": "COI",
+   "line": 97,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m045",
+   "op": "COI",
+   "line": 101,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_creates_comparable_class_with_default_arguments",
+    "test_uses_custom_class_name",
+    "test_instances_store_value",
+    "test_instances_can_store_different_value_types",
+    "test_instances_have_slots",
+    "test_instances_do_not_allow_arbitrary_attributes",
+    "test_ordering_without_eq_raises_value_error",
+    "test_each_single_ordering_function_without_eq_raises_value_error[0]",
+    "test_each_single_ordering_function_without_eq_raises_value_error[1]",
+    "test_each_single_ordering_function_without_eq_raises_value_error[2]",
+    "test_no_comparison_functions_creates_class_without_comparison_methods",
+    "test_custom_comparison_function_exception_is_propagated",
+    "test_comparison_function_return_value_is_used",
+    "test_invalid_eq_argument_raises_type_error_when_comparing",
+    "test_class_can_be_instantiated_multiple_times",
+    "test_class_name_is_preserved_for_custom_name"
+   ]
+  },
+  {
+   "id": "m046",
+   "op": "ROR",
+   "line": 101,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_creates_comparable_class_with_default_arguments",
+    "test_uses_custom_class_name",
+    "test_instances_store_value",
+    "test_instances_can_store_different_value_types",
+    "test_instances_have_slots",
+    "test_instances_do_not_allow_arbitrary_attributes",
+    "test_no_comparison_functions_creates_class_without_comparison_methods",
+    "test_custom_comparison_function_exception_is_propagated",
+    "test_comparison_function_return_value_is_used",
+    "test_invalid_eq_argument_raises_type_error_when_comparing",
+    "test_class_can_be_instantiated_multiple_times",
+    "test_class_name_is_preserved_for_custom_name"
+   ]
+  },
+  {
+   "id": "m047",
+   "op": "ROR",
+   "line": 101,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_ordering_without_eq_raises_value_error",
+    "test_each_single_ordering_function_without_eq_raises_value_error[0]",
+    "test_each_single_ordering_function_without_eq_raises_value_error[1]",
+    "test_each_single_ordering_function_without_eq_raises_value_error[2]"
+   ]
+  },
+  {
+   "id": "m048",
+   "op": "ROR",
+   "line": 101,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_creates_comparable_class_with_default_arguments",
+    "test_uses_custom_class_name",
+    "test_instances_store_value",
+    "test_instances_can_store_different_value_types",
+    "test_instances_have_slots",
+    "test_instances_do_not_allow_arbitrary_attributes",
+    "test_ordering_without_eq_raises_value_error",
+    "test_each_single_ordering_function_without_eq_raises_value_error[0]",
+    "test_each_single_ordering_function_without_eq_raises_value_error[1]",
+    "test_each_single_ordering_function_without_eq_raises_value_error[2]",
+    "test_no_comparison_functions_creates_class_without_comparison_methods",
+    "test_custom_comparison_function_exception_is_propagated",
+    "test_comparison_function_return_value_is_used",
+    "test_invalid_eq_argument_raises_type_error_when_comparing",
+    "test_class_can_be_instantiated_multiple_times",
+    "test_class_name_is_preserved_for_custom_name"
+   ]
+  },
+  {
+   "id": "m049",
+   "op": "ROR",
+   "line": 101,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_creates_comparable_class_with_default_arguments",
+    "test_uses_custom_class_name",
+    "test_instances_store_value",
+    "test_instances_can_store_different_value_types",
+    "test_instances_have_slots",
+    "test_instances_do_not_allow_arbitrary_attributes",
+    "test_ordering_without_eq_raises_value_error",
+    "test_each_single_ordering_function_without_eq_raises_value_error[0]",
+    "test_each_single_ordering_function_without_eq_raises_value_error[1]",
+    "test_each_single_ordering_function_without_eq_raises_value_error[2]",
+    "test_no_comparison_functions_creates_class_without_comparison_methods",
+    "test_custom_comparison_function_exception_is_propagated",
+    "test_comparison_function_return_value_is_used",
+    "test_invalid_eq_argument_raises_type_error_when_comparing",
+    "test_class_can_be_instantiated_multiple_times",
+    "test_class_name_is_preserved_for_custom_name"
+   ]
+  },
+  {
+   "id": "m050",
+   "op": "ROR",
+   "line": 101,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m051",
+   "op": "ROR",
+   "line": 101,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m052",
+   "op": "ROR",
+   "line": 101,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_ordering_without_eq_raises_value_error",
+    "test_each_single_ordering_function_without_eq_raises_value_error[0]",
+    "test_each_single_ordering_function_without_eq_raises_value_error[1]",
+    "test_each_single_ordering_function_without_eq_raises_value_error[2]"
+   ]
+  },
+  {
+   "id": "m053",
+   "op": "ROR",
+   "line": 101,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_ordering_without_eq_raises_value_error",
+    "test_each_single_ordering_function_without_eq_raises_value_error[0]",
+    "test_each_single_ordering_function_without_eq_raises_value_error[1]",
+    "test_each_single_ordering_function_without_eq_raises_value_error[2]"
+   ]
+  },
+  {
+   "id": "m054",
+   "op": "ROR",
+   "line": 101,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_ordering_without_eq_raises_value_error",
+    "test_each_single_ordering_function_without_eq_raises_value_error[0]",
+    "test_each_single_ordering_function_without_eq_raises_value_error[1]",
+    "test_each_single_ordering_function_without_eq_raises_value_error[2]"
+   ]
+  },
+  {
+   "id": "m055",
+   "op": "ROR",
+   "line": 101,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m056",
+   "op": "CRP",
+   "line": 101,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_ordering_without_eq_raises_value_error",
+    "test_each_single_ordering_function_without_eq_raises_value_error[0]",
+    "test_each_single_ordering_function_without_eq_raises_value_error[1]",
+    "test_each_single_ordering_function_without_eq_raises_value_error[2]"
+   ]
+  },
+  {
+   "id": "m057",
+   "op": "CRP",
+   "line": 101,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_creates_comparable_class_with_default_arguments",
+    "test_uses_custom_class_name",
+    "test_instances_store_value",
+    "test_instances_can_store_different_value_types",
+    "test_instances_have_slots",
+    "test_instances_do_not_allow_arbitrary_attributes",
+    "test_no_comparison_functions_creates_class_without_comparison_methods",
+    "test_custom_comparison_function_exception_is_propagated",
+    "test_comparison_function_return_value_is_used",
+    "test_invalid_eq_argument_raises_type_error_when_comparing",
+    "test_class_can_be_instantiated_multiple_times",
+    "test_class_name_is_preserved_for_custom_name"
+   ]
+  },
+  {
+   "id": "m058",
+   "op": "CRP",
+   "line": 101,
+   "desc": "4 -> 5",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m059",
+   "op": "CRP",
+   "line": 101,
+   "desc": "4 -> 3",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m060",
+   "op": "UOD",
+   "line": 102,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_ordering_without_eq_raises_value_error",
+    "test_each_single_ordering_function_without_eq_raises_value_error[0]",
+    "test_each_single_ordering_function_without_eq_raises_value_error[1]",
+    "test_each_single_ordering_function_without_eq_raises_value_error[2]",
+    "test_invalid_lt_argument_raises_type_error_when_comparing"
+   ]
+  },
+  {
+   "id": "m061",
+   "op": "CRP",
+   "line": 105,
+   "desc": "'eq must be define is order to complete ordering from lt, le, gt, ge.' -> 'XXeq ",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m062",
+   "op": "RVR",
+   "line": 109,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_creates_comparable_class_with_default_arguments",
+    "test_uses_custom_class_name",
+    "test_instances_store_value",
+    "test_instances_can_store_different_value_types",
+    "test_instances_have_slots",
+    "test_instances_do_not_allow_arbitrary_attributes",
+    "test_no_comparison_functions_creates_class_without_comparison_methods",
+    "test_custom_comparison_function_exception_is_propagated",
+    "test_comparison_function_return_value_is_used",
+    "test_class_can_be_instantiated_multiple_times",
+    "test_class_name_is_preserved_for_custom_name"
+   ]
+  }
+ ],
+ "mutants_generated": 63
+}

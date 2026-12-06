@@ -1,0 +1,74 @@
+{
+ "key": "6ac19bda871b519630fc4c64ef8a757afeb5aacd",
+ "module": "claude/04_ecommerce_system/test_04_ecommerce_system__inventory__get_available_stock.py",
+ "target": "04_ecommerce_system__inventory__get_available_stock",
+ "target_file": "research_projects/04_ecommerce_system/inventory.py",
+ "function": "get_available_stock",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_available_stock_with_reservations": "passed",
+  "test_available_stock_no_reservations": "passed",
+  "test_available_stock_fully_reserved": "passed",
+  "test_available_stock_over_reserved_clamped_to_zero": "passed",
+  "test_available_stock_unknown_product": "passed",
+  "test_available_stock_reservation_for_other_product_ignored": "passed",
+  "test_available_stock_empty_reservation_dict_for_product": "passed",
+  "test_available_stock_none_inventory_raises": "passed",
+  "test_available_stock_none_reservations_raises": "passed",
+  "test_available_stock_non_numeric_reservation_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 123,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_available_stock_with_reservations",
+    "test_available_stock_no_reservations",
+    "test_available_stock_fully_reserved",
+    "test_available_stock_over_reserved_clamped_to_zero",
+    "test_available_stock_unknown_product",
+    "test_available_stock_reservation_for_other_product_ignored",
+    "test_available_stock_empty_reservation_dict_for_product"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 123,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_available_stock_fully_reserved",
+    "test_available_stock_over_reserved_clamped_to_zero",
+    "test_available_stock_unknown_product"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 123,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_available_stock_over_reserved_clamped_to_zero"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "AOR",
+   "line": 123,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_available_stock_with_reservations",
+    "test_available_stock_fully_reserved",
+    "test_available_stock_over_reserved_clamped_to_zero"
+   ]
+  }
+ ],
+ "mutants_generated": 4
+}

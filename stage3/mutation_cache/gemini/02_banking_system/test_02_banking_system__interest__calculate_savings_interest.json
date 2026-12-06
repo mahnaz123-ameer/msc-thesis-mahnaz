@@ -1,0 +1,398 @@
+{
+ "key": "9d8df21e5aeb35cd9a952258073d712e1affdd57",
+ "module": "gemini/02_banking_system/test_02_banking_system__interest__calculate_savings_interest.py",
+ "target": "02_banking_system__interest__calculate_savings_interest",
+ "target_file": "research_projects/02_banking_system/interest.py",
+ "function": "calculate_savings_interest",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_calculate_savings_interest_normal": "passed",
+  "test_calculate_savings_interest_rounding": "passed",
+  "test_calculate_savings_interest_zero_balance": "passed",
+  "test_calculate_savings_interest_negative_balance": "passed",
+  "test_calculate_savings_interest_zero_rate": "passed",
+  "test_calculate_savings_interest_negative_rate": "passed",
+  "test_calculate_savings_interest_zero_months": "passed",
+  "test_calculate_savings_interest_negative_months": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 9,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_savings_interest_normal",
+    "test_calculate_savings_interest_rounding",
+    "test_calculate_savings_interest_zero_balance",
+    "test_calculate_savings_interest_negative_balance",
+    "test_calculate_savings_interest_zero_rate",
+    "test_calculate_savings_interest_negative_rate",
+    "test_calculate_savings_interest_zero_months",
+    "test_calculate_savings_interest_negative_months"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 9,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_savings_interest_zero_balance",
+    "test_calculate_savings_interest_negative_balance",
+    "test_calculate_savings_interest_zero_rate",
+    "test_calculate_savings_interest_negative_rate",
+    "test_calculate_savings_interest_zero_months",
+    "test_calculate_savings_interest_negative_months"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 9,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_savings_interest_zero_balance"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 9,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_savings_interest_normal",
+    "test_calculate_savings_interest_rounding",
+    "test_calculate_savings_interest_zero_balance",
+    "test_calculate_savings_interest_negative_balance"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 9,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_savings_interest_normal",
+    "test_calculate_savings_interest_rounding",
+    "test_calculate_savings_interest_negative_balance"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 9,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_savings_interest_negative_balance"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 9,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_savings_interest_normal",
+    "test_calculate_savings_interest_rounding",
+    "test_calculate_savings_interest_zero_balance"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 9,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 9,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_savings_interest_zero_balance"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 9,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_savings_interest_zero_rate"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 9,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_savings_interest_normal",
+    "test_calculate_savings_interest_rounding",
+    "test_calculate_savings_interest_zero_rate",
+    "test_calculate_savings_interest_negative_rate"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 9,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_savings_interest_normal",
+    "test_calculate_savings_interest_rounding",
+    "test_calculate_savings_interest_negative_rate"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 9,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_savings_interest_negative_rate"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 9,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_savings_interest_normal",
+    "test_calculate_savings_interest_rounding",
+    "test_calculate_savings_interest_zero_rate"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 9,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 9,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_savings_interest_zero_rate"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "ROR",
+   "line": 9,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_savings_interest_zero_months"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 9,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_savings_interest_normal",
+    "test_calculate_savings_interest_rounding",
+    "test_calculate_savings_interest_zero_months",
+    "test_calculate_savings_interest_negative_months"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 9,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_savings_interest_normal",
+    "test_calculate_savings_interest_rounding",
+    "test_calculate_savings_interest_negative_months"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 9,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_savings_interest_negative_months"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 9,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_savings_interest_normal",
+    "test_calculate_savings_interest_rounding",
+    "test_calculate_savings_interest_zero_months"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 9,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_savings_interest_rounding"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 9,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_savings_interest_zero_months"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "AOR",
+   "line": 11,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_savings_interest_normal",
+    "test_calculate_savings_interest_rounding"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "AOR",
+   "line": 11,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_savings_interest_normal",
+    "test_calculate_savings_interest_rounding"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 11,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_savings_interest_normal",
+    "test_calculate_savings_interest_rounding"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 11,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_savings_interest_normal"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 11,
+   "desc": "12 -> 13",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_savings_interest_normal",
+    "test_calculate_savings_interest_rounding"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 11,
+   "desc": "12 -> 11",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_savings_interest_normal",
+    "test_calculate_savings_interest_rounding"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "RVR",
+   "line": 12,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_savings_interest_normal",
+    "test_calculate_savings_interest_rounding"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "AOR",
+   "line": 12,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_savings_interest_normal"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "AOR",
+   "line": 12,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_savings_interest_normal",
+    "test_calculate_savings_interest_rounding"
+   ]
+  },
+  {
+   "id": "m032",
+   "op": "CRP",
+   "line": 12,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_savings_interest_rounding"
+   ]
+  },
+  {
+   "id": "m033",
+   "op": "CRP",
+   "line": 12,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_savings_interest_rounding"
+   ]
+  }
+ ],
+ "mutants_generated": 34
+}

@@ -1,0 +1,278 @@
+{
+ "key": "537f0e38f92518b73157877957b488d156bdb2da",
+ "module": "gemini/04_ecommerce_system/test_04_ecommerce_system__delivery__assign_courier.py",
+ "target": "04_ecommerce_system__delivery__assign_courier",
+ "target_file": "research_projects/04_ecommerce_system/delivery.py",
+ "function": "assign_courier",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_assign_single_available_courier": "passed",
+  "test_assign_picks_courier_with_lowest_load": "passed",
+  "test_assign_skips_inactive_courier_even_with_lower_load": "passed",
+  "test_assign_skips_courier_not_in_zone": "passed",
+  "test_sequential_assignments_balance_load": "passed",
+  "test_tie_in_current_load_selects_first_courier": "passed",
+  "test_empty_couriers_returns_none": "passed",
+  "test_no_active_couriers_returns_none_and_does_not_mutate": "passed",
+  "test_no_courier_for_zone_returns_none_and_does_not_mutate": "passed",
+  "test_zones_as_set_and_tuple_supported": "passed",
+  "test_negative_and_zero_load_supported": "passed",
+  "test_empty_string_or_none_zone": "passed",
+  "test_invalid_couriers_container_raises_attribute_error[0]": "passed",
+  "test_invalid_couriers_container_raises_attribute_error[1]": "passed",
+  "test_invalid_couriers_container_raises_attribute_error[2]": "passed",
+  "test_invalid_couriers_container_raises_attribute_error[3]": "passed",
+  "test_missing_active_key_raises_key_error": "passed",
+  "test_missing_zones_key_on_active_courier_raises_key_error": "passed",
+  "test_missing_current_load_key_on_eligible_courier_raises_key_error": "passed",
+  "test_non_subscriptable_courier_info_raises_type_error": "passed",
+  "test_non_iterable_zones_raises_type_error": "passed",
+  "test_non_numeric_current_load_raises_type_error": "passed",
+  "test_incomparable_current_loads_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "LCR",
+   "line": 31,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_skips_inactive_courier_even_with_lower_load",
+    "test_assign_skips_courier_not_in_zone",
+    "test_no_active_couriers_returns_none_and_does_not_mutate",
+    "test_no_courier_for_zone_returns_none_and_does_not_mutate",
+    "test_empty_string_or_none_zone",
+    "test_missing_zones_key_on_active_courier_raises_key_error",
+    "test_non_iterable_zones_raises_type_error"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 31,
+   "desc": "'active' -> 'XXactiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_single_available_courier",
+    "test_assign_picks_courier_with_lowest_load",
+    "test_assign_skips_inactive_courier_even_with_lower_load",
+    "test_assign_skips_courier_not_in_zone",
+    "test_sequential_assignments_balance_load",
+    "test_tie_in_current_load_selects_first_courier",
+    "test_no_active_couriers_returns_none_and_does_not_mutate",
+    "test_no_courier_for_zone_returns_none_and_does_not_mutate",
+    "test_zones_as_set_and_tuple_supported",
+    "test_negative_and_zero_load_supported",
+    "test_empty_string_or_none_zone",
+    "test_non_iterable_zones_raises_type_error",
+    "test_non_numeric_current_load_raises_type_error",
+    "test_incomparable_current_loads_raises_type_error"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 31,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_single_available_courier",
+    "test_assign_picks_courier_with_lowest_load",
+    "test_assign_skips_inactive_courier_even_with_lower_load",
+    "test_assign_skips_courier_not_in_zone",
+    "test_sequential_assignments_balance_load",
+    "test_tie_in_current_load_selects_first_courier",
+    "test_no_courier_for_zone_returns_none_and_does_not_mutate",
+    "test_zones_as_set_and_tuple_supported",
+    "test_negative_and_zero_load_supported",
+    "test_empty_string_or_none_zone",
+    "test_missing_current_load_key_on_eligible_courier_raises_key_error",
+    "test_non_numeric_current_load_raises_type_error",
+    "test_incomparable_current_loads_raises_type_error"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 31,
+   "desc": "'zones' -> 'XXzonesXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_single_available_courier",
+    "test_assign_picks_courier_with_lowest_load",
+    "test_assign_skips_inactive_courier_even_with_lower_load",
+    "test_assign_skips_courier_not_in_zone",
+    "test_sequential_assignments_balance_load",
+    "test_tie_in_current_load_selects_first_courier",
+    "test_no_courier_for_zone_returns_none_and_does_not_mutate",
+    "test_zones_as_set_and_tuple_supported",
+    "test_negative_and_zero_load_supported",
+    "test_empty_string_or_none_zone",
+    "test_non_iterable_zones_raises_type_error",
+    "test_non_numeric_current_load_raises_type_error",
+    "test_incomparable_current_loads_raises_type_error"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "UOD",
+   "line": 32,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_single_available_courier",
+    "test_assign_picks_courier_with_lowest_load",
+    "test_assign_skips_inactive_courier_even_with_lower_load",
+    "test_assign_skips_courier_not_in_zone",
+    "test_sequential_assignments_balance_load",
+    "test_tie_in_current_load_selects_first_courier",
+    "test_empty_couriers_returns_none",
+    "test_no_active_couriers_returns_none_and_does_not_mutate",
+    "test_no_courier_for_zone_returns_none_and_does_not_mutate",
+    "test_zones_as_set_and_tuple_supported",
+    "test_negative_and_zero_load_supported",
+    "test_empty_string_or_none_zone",
+    "test_missing_current_load_key_on_eligible_courier_raises_key_error",
+    "test_non_numeric_current_load_raises_type_error",
+    "test_incomparable_current_loads_raises_type_error"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "RVR",
+   "line": 33,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_couriers_returns_none",
+    "test_no_active_couriers_returns_none_and_does_not_mutate",
+    "test_no_courier_for_zone_returns_none_and_does_not_mutate",
+    "test_empty_string_or_none_zone"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 33,
+   "desc": "'No courier available for this zone' -> 'XXNo courier available for this zoneXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_couriers_returns_none",
+    "test_no_active_couriers_returns_none_and_does_not_mutate",
+    "test_no_courier_for_zone_returns_none_and_does_not_mutate",
+    "test_empty_string_or_none_zone"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 34,
+   "desc": "'current_load' -> 'XXcurrent_loadXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_single_available_courier",
+    "test_assign_picks_courier_with_lowest_load",
+    "test_assign_skips_inactive_courier_even_with_lower_load",
+    "test_assign_skips_courier_not_in_zone",
+    "test_sequential_assignments_balance_load",
+    "test_tie_in_current_load_selects_first_courier",
+    "test_zones_as_set_and_tuple_supported",
+    "test_negative_and_zero_load_supported",
+    "test_empty_string_or_none_zone",
+    "test_non_numeric_current_load_raises_type_error",
+    "test_incomparable_current_loads_raises_type_error"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ASR",
+   "line": 35,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_single_available_courier",
+    "test_assign_picks_courier_with_lowest_load",
+    "test_assign_skips_inactive_courier_even_with_lower_load",
+    "test_assign_skips_courier_not_in_zone",
+    "test_sequential_assignments_balance_load",
+    "test_tie_in_current_load_selects_first_courier",
+    "test_zones_as_set_and_tuple_supported",
+    "test_negative_and_zero_load_supported"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 35,
+   "desc": "'current_load' -> 'XXcurrent_loadXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_single_available_courier",
+    "test_assign_picks_courier_with_lowest_load",
+    "test_assign_skips_inactive_courier_even_with_lower_load",
+    "test_assign_skips_courier_not_in_zone",
+    "test_sequential_assignments_balance_load",
+    "test_tie_in_current_load_selects_first_courier",
+    "test_zones_as_set_and_tuple_supported",
+    "test_negative_and_zero_load_supported",
+    "test_empty_string_or_none_zone",
+    "test_non_numeric_current_load_raises_type_error"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 35,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_single_available_courier",
+    "test_assign_picks_courier_with_lowest_load",
+    "test_assign_skips_inactive_courier_even_with_lower_load",
+    "test_assign_skips_courier_not_in_zone",
+    "test_sequential_assignments_balance_load",
+    "test_tie_in_current_load_selects_first_courier",
+    "test_zones_as_set_and_tuple_supported",
+    "test_negative_and_zero_load_supported"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 35,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_single_available_courier",
+    "test_assign_picks_courier_with_lowest_load",
+    "test_assign_skips_inactive_courier_even_with_lower_load",
+    "test_assign_skips_courier_not_in_zone",
+    "test_sequential_assignments_balance_load",
+    "test_tie_in_current_load_selects_first_courier",
+    "test_zones_as_set_and_tuple_supported",
+    "test_negative_and_zero_load_supported"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "RVR",
+   "line": 36,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_single_available_courier",
+    "test_assign_picks_courier_with_lowest_load",
+    "test_assign_skips_inactive_courier_even_with_lower_load",
+    "test_assign_skips_courier_not_in_zone",
+    "test_sequential_assignments_balance_load",
+    "test_tie_in_current_load_selects_first_courier",
+    "test_zones_as_set_and_tuple_supported",
+    "test_negative_and_zero_load_supported",
+    "test_empty_string_or_none_zone"
+   ]
+  }
+ ],
+ "mutants_generated": 13
+}

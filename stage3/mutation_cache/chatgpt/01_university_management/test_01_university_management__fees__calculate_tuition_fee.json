@@ -1,0 +1,155 @@
+{
+ "key": "a2aef6615122fca83145da2f5a92df3e705368e5",
+ "module": "chatgpt/01_university_management/test_01_university_management__fees__calculate_tuition_fee.py",
+ "target": "01_university_management__fees__calculate_tuition_fee",
+ "target_file": "research_projects/01_university_management/fees.py",
+ "function": "calculate_tuition_fee",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_calculate_tuition_fee_case_1": "passed",
+  "test_calculate_tuition_fee_case_2": "passed",
+  "test_calculate_tuition_fee_case_3": "passed",
+  "test_calculate_tuition_fee_case_4": "passed",
+  "test_calculate_tuition_fee_case_5": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 7,
+   "desc": "5000 -> 5001",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 7,
+   "desc": "5000 -> 4999",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 9,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_tuition_fee_case_1",
+    "test_calculate_tuition_fee_case_2",
+    "test_calculate_tuition_fee_case_3",
+    "test_calculate_tuition_fee_case_4",
+    "test_calculate_tuition_fee_case_5"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 9,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_tuition_fee_case_2"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 9,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_tuition_fee_case_1",
+    "test_calculate_tuition_fee_case_3",
+    "test_calculate_tuition_fee_case_4",
+    "test_calculate_tuition_fee_case_5"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 9,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_tuition_fee_case_1",
+    "test_calculate_tuition_fee_case_2",
+    "test_calculate_tuition_fee_case_3",
+    "test_calculate_tuition_fee_case_4",
+    "test_calculate_tuition_fee_case_5"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 9,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_tuition_fee_case_2"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 9,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_tuition_fee_case_1",
+    "test_calculate_tuition_fee_case_3",
+    "test_calculate_tuition_fee_case_4",
+    "test_calculate_tuition_fee_case_5"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 9,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_tuition_fee_case_2"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 9,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "RVR",
+   "line": 11,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_tuition_fee_case_1",
+    "test_calculate_tuition_fee_case_2",
+    "test_calculate_tuition_fee_case_3",
+    "test_calculate_tuition_fee_case_4",
+    "test_calculate_tuition_fee_case_5"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "AOR",
+   "line": 11,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_tuition_fee_case_1",
+    "test_calculate_tuition_fee_case_2",
+    "test_calculate_tuition_fee_case_3",
+    "test_calculate_tuition_fee_case_4",
+    "test_calculate_tuition_fee_case_5"
+   ]
+  }
+ ],
+ "mutants_generated": 12
+}

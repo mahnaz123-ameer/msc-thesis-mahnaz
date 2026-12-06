@@ -1,0 +1,137 @@
+{
+ "key": "70ab13a0aba2fe92289010dc2fa9a489603309b7",
+ "module": "gemini/05_ride_sharing/test_05_ride_sharing__rider__deactivate_rider.py",
+ "target": "05_ride_sharing__rider__deactivate_rider",
+ "target_file": "research_projects/05_ride_sharing/rider.py",
+ "function": "deactivate_rider",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_deactivate_rider_success": "passed",
+  "test_deactivate_rider_already_inactive": "passed",
+  "test_deactivate_rider_not_found": "passed",
+  "test_deactivate_rider_empty_dictionary": "passed",
+  "test_deactivate_rider_none_id": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 124,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_rider_success",
+    "test_deactivate_rider_already_inactive",
+    "test_deactivate_rider_not_found",
+    "test_deactivate_rider_empty_dictionary",
+    "test_deactivate_rider_none_id"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 124,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_rider_success",
+    "test_deactivate_rider_already_inactive",
+    "test_deactivate_rider_not_found",
+    "test_deactivate_rider_empty_dictionary",
+    "test_deactivate_rider_none_id"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 125,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_rider_not_found",
+    "test_deactivate_rider_empty_dictionary",
+    "test_deactivate_rider_none_id"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 125,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_rider_not_found",
+    "test_deactivate_rider_empty_dictionary",
+    "test_deactivate_rider_none_id"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 125,
+   "desc": "'Rider not found' -> 'XXRider not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_rider_not_found",
+    "test_deactivate_rider_empty_dictionary",
+    "test_deactivate_rider_none_id"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 126,
+   "desc": "'active' -> 'XXactiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_rider_success"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 126,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_rider_success",
+    "test_deactivate_rider_already_inactive"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 127,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_rider_success",
+    "test_deactivate_rider_already_inactive"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 127,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_rider_success",
+    "test_deactivate_rider_already_inactive"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 127,
+   "desc": "'Rider deactivated' -> 'XXRider deactivatedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_rider_success",
+    "test_deactivate_rider_already_inactive"
+   ]
+  }
+ ],
+ "mutants_generated": 10
+}

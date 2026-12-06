@@ -1,0 +1,70 @@
+{
+ "key": "c9b92c0f4d9f5d67e758d18cb7e3d2883438003a",
+ "module": "claude/fastapi/test_fastapi__fastapi_utils__get_path_param_names.py",
+ "target": "fastapi__fastapi.utils__get_path_param_names",
+ "target_file": "research_projects/fastapi/fastapi/utils.py",
+ "function": "get_path_param_names",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_single_param": "passed",
+  "test_multiple_params": "passed",
+  "test_no_params": "passed",
+  "test_empty_path": "passed",
+  "test_duplicate_params_deduplicated": "passed",
+  "test_path_converter_kept_in_name": "passed",
+  "test_empty_braces": "passed",
+  "test_adjacent_params": "passed",
+  "test_param_inside_segment": "passed",
+  "test_unclosed_brace_ignored": "passed",
+  "test_closing_brace_only": "passed",
+  "test_non_greedy_matching": "passed",
+  "test_returns_set": "passed",
+  "test_none_raises_type_error": "passed",
+  "test_bytes_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 44,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_single_param",
+    "test_multiple_params",
+    "test_no_params",
+    "test_empty_path",
+    "test_duplicate_params_deduplicated",
+    "test_path_converter_kept_in_name",
+    "test_empty_braces",
+    "test_adjacent_params",
+    "test_param_inside_segment",
+    "test_unclosed_brace_ignored",
+    "test_closing_brace_only",
+    "test_non_greedy_matching",
+    "test_returns_set",
+    "test_none_raises_type_error",
+    "test_bytes_raises_type_error"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 44,
+   "desc": "'{(.*?)}' -> 'XX{(.*?)}XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_single_param",
+    "test_multiple_params",
+    "test_duplicate_params_deduplicated",
+    "test_path_converter_kept_in_name",
+    "test_empty_braces",
+    "test_adjacent_params",
+    "test_param_inside_segment",
+    "test_non_greedy_matching"
+   ]
+  }
+ ],
+ "mutants_generated": 2
+}

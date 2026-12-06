@@ -1,0 +1,345 @@
+{
+ "key": "717c5abd504671415303ae0f76f0d75918f66e8d",
+ "module": "claude/04_ecommerce_system/test_04_ecommerce_system__delivery__estimate_delivery_days.py",
+ "target": "04_ecommerce_system__delivery__estimate_delivery_days",
+ "target_file": "research_projects/04_ecommerce_system/delivery.py",
+ "function": "estimate_delivery_days",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_standard_days_known_zones[0]": "passed",
+  "test_standard_days_known_zones[1]": "passed",
+  "test_standard_days_known_zones[2]": "passed",
+  "test_standard_days_known_zones[3]": "passed",
+  "test_standard_days_known_zones[4]": "passed",
+  "test_express_days_known_zones[0]": "passed",
+  "test_express_days_known_zones[1]": "passed",
+  "test_express_days_known_zones[2]": "passed",
+  "test_express_days_known_zones[3]": "passed",
+  "test_express_days_known_zones[4]": "passed",
+  "test_unknown_zone_standard_defaults_to_five": "passed",
+  "test_unknown_zone_express": "passed",
+  "test_express_never_below_one_day": "passed",
+  "test_zone_lookup_is_case_sensitive": "passed",
+  "test_empty_zone_uses_default": "passed",
+  "test_none_zone_uses_default": "passed",
+  "test_explicit_false_express_is_standard": "passed",
+  "test_unhashable_zone_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 21,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_days_known_zones[1]",
+    "test_standard_days_known_zones[2]",
+    "test_standard_days_known_zones[3]",
+    "test_standard_days_known_zones[4]",
+    "test_unknown_zone_standard_defaults_to_five",
+    "test_zone_lookup_is_case_sensitive",
+    "test_empty_zone_uses_default",
+    "test_none_zone_uses_default"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 23,
+   "desc": "'dhaka' -> 'XXdhakaXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_days_known_zones[0]",
+    "test_express_days_known_zones[0]"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 23,
+   "desc": "'chittagong' -> 'XXchittagongXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_days_known_zones[1]",
+    "test_express_days_known_zones[1]"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 23,
+   "desc": "'sylhet' -> 'XXsylhetXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_days_known_zones[2]",
+    "test_express_days_known_zones[2]"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 23,
+   "desc": "'other' -> 'XXotherXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_days_known_zones[3]"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 23,
+   "desc": "'international' -> 'XXinternationalXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_days_known_zones[4]",
+    "test_express_days_known_zones[4]",
+    "test_explicit_false_express_is_standard"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 23,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_days_known_zones[0]"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 23,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_days_known_zones[0]"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 23,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_days_known_zones[1]"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 23,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_days_known_zones[1]"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 23,
+   "desc": "3 -> 4",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_days_known_zones[2]",
+    "test_express_days_known_zones[2]"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 23,
+   "desc": "3 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_days_known_zones[2]"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 23,
+   "desc": "4 -> 5",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_days_known_zones[3]"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 23,
+   "desc": "4 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_days_known_zones[3]",
+    "test_express_days_known_zones[3]"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 23,
+   "desc": "14 -> 15",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_days_known_zones[4]",
+    "test_explicit_false_express_is_standard"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 23,
+   "desc": "14 -> 13",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_days_known_zones[4]",
+    "test_express_days_known_zones[4]",
+    "test_explicit_false_express_is_standard"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 24,
+   "desc": "5 -> 6",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_zone_standard_defaults_to_five",
+    "test_unknown_zone_express",
+    "test_zone_lookup_is_case_sensitive",
+    "test_empty_zone_uses_default",
+    "test_none_zone_uses_default"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 24,
+   "desc": "5 -> 4",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_zone_standard_defaults_to_five",
+    "test_zone_lookup_is_case_sensitive",
+    "test_empty_zone_uses_default",
+    "test_none_zone_uses_default"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "RVR",
+   "line": 25,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_days_known_zones[0]",
+    "test_standard_days_known_zones[1]",
+    "test_standard_days_known_zones[2]",
+    "test_standard_days_known_zones[3]",
+    "test_standard_days_known_zones[4]",
+    "test_express_days_known_zones[0]",
+    "test_express_days_known_zones[1]",
+    "test_express_days_known_zones[2]",
+    "test_express_days_known_zones[3]",
+    "test_express_days_known_zones[4]",
+    "test_unknown_zone_standard_defaults_to_five",
+    "test_unknown_zone_express",
+    "test_express_never_below_one_day",
+    "test_zone_lookup_is_case_sensitive",
+    "test_empty_zone_uses_default",
+    "test_none_zone_uses_default",
+    "test_explicit_false_express_is_standard"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "COI",
+   "line": 25,
+   "desc": "negate IfExp condition",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_days_known_zones[1]",
+    "test_standard_days_known_zones[2]",
+    "test_standard_days_known_zones[3]",
+    "test_standard_days_known_zones[4]",
+    "test_express_days_known_zones[1]",
+    "test_express_days_known_zones[2]",
+    "test_express_days_known_zones[3]",
+    "test_express_days_known_zones[4]",
+    "test_unknown_zone_standard_defaults_to_five",
+    "test_unknown_zone_express",
+    "test_zone_lookup_is_case_sensitive",
+    "test_empty_zone_uses_default",
+    "test_none_zone_uses_default",
+    "test_explicit_false_express_is_standard"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 25,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_express_days_known_zones[0]",
+    "test_express_days_known_zones[1]",
+    "test_express_days_known_zones[2]"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 25,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_express_days_known_zones[0]",
+    "test_express_never_below_one_day"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "AOR",
+   "line": 25,
+   "desc": "FloorDiv -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_express_days_known_zones[2]",
+    "test_unknown_zone_express"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 25,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_express_days_known_zones[3]",
+    "test_express_days_known_zones[4]",
+    "test_unknown_zone_express"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 25,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_express_days_known_zones[1]",
+    "test_express_days_known_zones[2]",
+    "test_express_days_known_zones[3]",
+    "test_express_days_known_zones[4]",
+    "test_unknown_zone_express"
+   ]
+  }
+ ],
+ "mutants_generated": 25
+}

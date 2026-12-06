@@ -1,0 +1,545 @@
+{
+ "key": "70850dfd186d62c71561eaf252828ccbf8b32f17",
+ "module": "claude/01_university_management/test_01_university_management__grades__get_grade_distribution.py",
+ "target": "01_university_management__grades__get_grade_distribution",
+ "target_file": "research_projects/01_university_management/grades.py",
+ "function": "get_grade_distribution",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_empty_list_all_zero": "passed",
+  "test_keys_always_present": "passed",
+  "test_total_count_matches_valid_marks": "passed",
+  "test_perfect_score_is_a_plus": "passed",
+  "test_zero_is_f": "passed",
+  "test_failing_marks_are_f": "passed",
+  "test_duplicate_marks_counted": "passed",
+  "test_same_mark_same_grade": "passed",
+  "test_invalid_marks_ignored": "passed",
+  "test_mixed_valid_and_invalid": "passed",
+  "test_returns_new_dict_each_call": "passed",
+  "test_values_are_ints": "passed",
+  "test_none_input_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 125,
+   "desc": "'A+' -> 'XXA+XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_list_all_zero",
+    "test_keys_always_present",
+    "test_total_count_matches_valid_marks",
+    "test_perfect_score_is_a_plus",
+    "test_duplicate_marks_counted",
+    "test_mixed_valid_and_invalid",
+    "test_returns_new_dict_each_call",
+    "test_values_are_ints"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 125,
+   "desc": "'A' -> 'XXAXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_list_all_zero",
+    "test_keys_always_present",
+    "test_total_count_matches_valid_marks"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 125,
+   "desc": "'A-' -> 'XXA-XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_list_all_zero",
+    "test_keys_always_present",
+    "test_same_mark_same_grade"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 125,
+   "desc": "'B+' -> 'XXB+XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_list_all_zero",
+    "test_keys_always_present",
+    "test_total_count_matches_valid_marks"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 125,
+   "desc": "'B' -> 'XXBXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_list_all_zero",
+    "test_keys_always_present"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 126,
+   "desc": "'B-' -> 'XXB-XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_list_all_zero",
+    "test_keys_always_present",
+    "test_total_count_matches_valid_marks"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 126,
+   "desc": "'C+' -> 'XXC+XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_list_all_zero",
+    "test_keys_always_present",
+    "test_values_are_ints"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 126,
+   "desc": "'C' -> 'XXCXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_list_all_zero",
+    "test_keys_always_present",
+    "test_total_count_matches_valid_marks"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 126,
+   "desc": "'D' -> 'XXDXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_list_all_zero",
+    "test_keys_always_present"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 126,
+   "desc": "'F' -> 'XXFXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_list_all_zero",
+    "test_keys_always_present",
+    "test_total_count_matches_valid_marks",
+    "test_zero_is_f",
+    "test_failing_marks_are_f",
+    "test_mixed_valid_and_invalid"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 125,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_list_all_zero",
+    "test_total_count_matches_valid_marks",
+    "test_perfect_score_is_a_plus",
+    "test_zero_is_f",
+    "test_duplicate_marks_counted",
+    "test_invalid_marks_ignored",
+    "test_mixed_valid_and_invalid"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 125,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_list_all_zero",
+    "test_total_count_matches_valid_marks",
+    "test_perfect_score_is_a_plus",
+    "test_zero_is_f",
+    "test_duplicate_marks_counted",
+    "test_invalid_marks_ignored",
+    "test_mixed_valid_and_invalid"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 125,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_list_all_zero",
+    "test_total_count_matches_valid_marks",
+    "test_perfect_score_is_a_plus",
+    "test_zero_is_f",
+    "test_invalid_marks_ignored",
+    "test_mixed_valid_and_invalid"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 125,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_list_all_zero",
+    "test_total_count_matches_valid_marks",
+    "test_perfect_score_is_a_plus",
+    "test_zero_is_f",
+    "test_invalid_marks_ignored",
+    "test_mixed_valid_and_invalid"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 125,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_list_all_zero",
+    "test_total_count_matches_valid_marks",
+    "test_perfect_score_is_a_plus",
+    "test_zero_is_f",
+    "test_same_mark_same_grade",
+    "test_invalid_marks_ignored",
+    "test_mixed_valid_and_invalid"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 125,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_list_all_zero",
+    "test_total_count_matches_valid_marks",
+    "test_perfect_score_is_a_plus",
+    "test_zero_is_f",
+    "test_same_mark_same_grade",
+    "test_invalid_marks_ignored",
+    "test_mixed_valid_and_invalid"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 125,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_list_all_zero",
+    "test_total_count_matches_valid_marks",
+    "test_perfect_score_is_a_plus",
+    "test_zero_is_f",
+    "test_invalid_marks_ignored",
+    "test_mixed_valid_and_invalid"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 125,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_list_all_zero",
+    "test_total_count_matches_valid_marks",
+    "test_perfect_score_is_a_plus",
+    "test_zero_is_f",
+    "test_invalid_marks_ignored",
+    "test_mixed_valid_and_invalid"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 125,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_list_all_zero",
+    "test_total_count_matches_valid_marks",
+    "test_perfect_score_is_a_plus",
+    "test_zero_is_f",
+    "test_invalid_marks_ignored",
+    "test_mixed_valid_and_invalid"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 125,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_list_all_zero",
+    "test_total_count_matches_valid_marks",
+    "test_perfect_score_is_a_plus",
+    "test_zero_is_f",
+    "test_invalid_marks_ignored",
+    "test_mixed_valid_and_invalid"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 126,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_list_all_zero",
+    "test_total_count_matches_valid_marks",
+    "test_perfect_score_is_a_plus",
+    "test_zero_is_f",
+    "test_invalid_marks_ignored",
+    "test_mixed_valid_and_invalid"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 126,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_list_all_zero",
+    "test_total_count_matches_valid_marks",
+    "test_perfect_score_is_a_plus",
+    "test_zero_is_f",
+    "test_invalid_marks_ignored",
+    "test_mixed_valid_and_invalid"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 126,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_list_all_zero",
+    "test_total_count_matches_valid_marks",
+    "test_perfect_score_is_a_plus",
+    "test_zero_is_f",
+    "test_invalid_marks_ignored",
+    "test_mixed_valid_and_invalid"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 126,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_list_all_zero",
+    "test_total_count_matches_valid_marks",
+    "test_perfect_score_is_a_plus",
+    "test_zero_is_f",
+    "test_invalid_marks_ignored",
+    "test_mixed_valid_and_invalid"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 126,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_list_all_zero",
+    "test_total_count_matches_valid_marks",
+    "test_perfect_score_is_a_plus",
+    "test_zero_is_f",
+    "test_invalid_marks_ignored",
+    "test_mixed_valid_and_invalid"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 126,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_list_all_zero",
+    "test_total_count_matches_valid_marks",
+    "test_perfect_score_is_a_plus",
+    "test_zero_is_f",
+    "test_invalid_marks_ignored",
+    "test_mixed_valid_and_invalid"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 126,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_list_all_zero",
+    "test_total_count_matches_valid_marks",
+    "test_perfect_score_is_a_plus",
+    "test_zero_is_f",
+    "test_invalid_marks_ignored",
+    "test_mixed_valid_and_invalid"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 126,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_list_all_zero",
+    "test_total_count_matches_valid_marks",
+    "test_perfect_score_is_a_plus",
+    "test_zero_is_f",
+    "test_invalid_marks_ignored",
+    "test_mixed_valid_and_invalid"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 126,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_list_all_zero",
+    "test_total_count_matches_valid_marks",
+    "test_perfect_score_is_a_plus",
+    "test_zero_is_f",
+    "test_failing_marks_are_f",
+    "test_invalid_marks_ignored",
+    "test_mixed_valid_and_invalid"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "CRP",
+   "line": 126,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_list_all_zero",
+    "test_total_count_matches_valid_marks",
+    "test_perfect_score_is_a_plus",
+    "test_zero_is_f",
+    "test_failing_marks_are_f",
+    "test_invalid_marks_ignored",
+    "test_mixed_valid_and_invalid"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "COI",
+   "line": 129,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_total_count_matches_valid_marks",
+    "test_perfect_score_is_a_plus",
+    "test_zero_is_f",
+    "test_failing_marks_are_f",
+    "test_duplicate_marks_counted",
+    "test_same_mark_same_grade",
+    "test_invalid_marks_ignored",
+    "test_mixed_valid_and_invalid"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "ASR",
+   "line": 130,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_total_count_matches_valid_marks",
+    "test_perfect_score_is_a_plus",
+    "test_zero_is_f",
+    "test_failing_marks_are_f",
+    "test_duplicate_marks_counted",
+    "test_same_mark_same_grade",
+    "test_mixed_valid_and_invalid"
+   ]
+  },
+  {
+   "id": "m032",
+   "op": "CRP",
+   "line": 130,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_total_count_matches_valid_marks",
+    "test_perfect_score_is_a_plus",
+    "test_zero_is_f",
+    "test_failing_marks_are_f",
+    "test_duplicate_marks_counted",
+    "test_same_mark_same_grade",
+    "test_mixed_valid_and_invalid"
+   ]
+  },
+  {
+   "id": "m033",
+   "op": "CRP",
+   "line": 130,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_total_count_matches_valid_marks",
+    "test_perfect_score_is_a_plus",
+    "test_zero_is_f",
+    "test_failing_marks_are_f",
+    "test_duplicate_marks_counted",
+    "test_same_mark_same_grade",
+    "test_mixed_valid_and_invalid"
+   ]
+  },
+  {
+   "id": "m034",
+   "op": "RVR",
+   "line": 131,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_list_all_zero",
+    "test_keys_always_present",
+    "test_total_count_matches_valid_marks",
+    "test_perfect_score_is_a_plus",
+    "test_zero_is_f",
+    "test_failing_marks_are_f",
+    "test_duplicate_marks_counted",
+    "test_same_mark_same_grade",
+    "test_invalid_marks_ignored",
+    "test_mixed_valid_and_invalid",
+    "test_returns_new_dict_each_call",
+    "test_values_are_ints"
+   ]
+  }
+ ],
+ "mutants_generated": 35
+}

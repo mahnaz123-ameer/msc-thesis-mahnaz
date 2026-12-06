@@ -1,0 +1,324 @@
+{
+ "key": "1d0ff84c36dbcc53e4762640e8a6cdc2f9907b43",
+ "module": "claude/01_university_management/test_01_university_management__fees__calculate_hostel_fee.py",
+ "target": "01_university_management__fees__calculate_hostel_fee",
+ "target_file": "research_projects/01_university_management/fees.py",
+ "function": "calculate_hostel_fee",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_default_single_room": "passed",
+  "test_single_room_explicit": "passed",
+  "test_double_room": "passed",
+  "test_dormitory_room": "passed",
+  "test_zero_months": "passed",
+  "test_negative_months_returns_none": "passed",
+  "test_unknown_room_type_returns_none": "passed",
+  "test_room_type_case_sensitive": "passed",
+  "test_empty_room_type_returns_none": "passed",
+  "test_none_room_type_returns_none": "passed",
+  "test_fractional_months": "passed",
+  "test_negative_months_checked_before_room_type": "passed",
+  "test_large_months": "passed",
+  "test_none_months_raises_type_error": "passed",
+  "test_string_months_raises_type_error": "passed",
+  "test_unhashable_room_type_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 79,
+   "desc": "'single' -> 'XXsingleXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_default_single_room"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 81,
+   "desc": "'single' -> 'XXsingleXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_default_single_room",
+    "test_single_room_explicit"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 81,
+   "desc": "'double' -> 'XXdoubleXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_double_room",
+    "test_zero_months",
+    "test_fractional_months"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 81,
+   "desc": "'dormitory' -> 'XXdormitoryXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_dormitory_room",
+    "test_large_months"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 81,
+   "desc": "8000 -> 8001",
+   "status": "ok",
+   "killed_by": [
+    "test_default_single_room",
+    "test_single_room_explicit"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 81,
+   "desc": "8000 -> 7999",
+   "status": "ok",
+   "killed_by": [
+    "test_default_single_room",
+    "test_single_room_explicit"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 81,
+   "desc": "5000 -> 5001",
+   "status": "ok",
+   "killed_by": [
+    "test_double_room",
+    "test_fractional_months"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 81,
+   "desc": "5000 -> 4999",
+   "status": "ok",
+   "killed_by": [
+    "test_double_room",
+    "test_fractional_months"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 81,
+   "desc": "3000 -> 3001",
+   "status": "ok",
+   "killed_by": [
+    "test_dormitory_room",
+    "test_large_months"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 81,
+   "desc": "3000 -> 2999",
+   "status": "ok",
+   "killed_by": [
+    "test_dormitory_room",
+    "test_large_months"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "COI",
+   "line": 82,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_default_single_room",
+    "test_single_room_explicit",
+    "test_double_room",
+    "test_dormitory_room",
+    "test_zero_months",
+    "test_negative_months_returns_none",
+    "test_fractional_months",
+    "test_large_months",
+    "test_unhashable_room_type_raises_type_error"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 82,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_months"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 82,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_default_single_room",
+    "test_single_room_explicit",
+    "test_double_room",
+    "test_dormitory_room",
+    "test_negative_months_returns_none",
+    "test_fractional_months",
+    "test_large_months",
+    "test_unhashable_room_type_raises_type_error"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 82,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_default_single_room",
+    "test_single_room_explicit",
+    "test_double_room",
+    "test_dormitory_room",
+    "test_zero_months",
+    "test_negative_months_returns_none",
+    "test_fractional_months",
+    "test_large_months",
+    "test_unhashable_room_type_raises_type_error"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 82,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_months",
+    "test_negative_months_returns_none",
+    "test_string_months_raises_type_error"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 82,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_default_single_room",
+    "test_single_room_explicit",
+    "test_double_room",
+    "test_dormitory_room",
+    "test_fractional_months",
+    "test_large_months",
+    "test_none_months_raises_type_error",
+    "test_string_months_raises_type_error",
+    "test_unhashable_room_type_raises_type_error"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 82,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_months"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 82,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_months_returns_none"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "COI",
+   "line": 84,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_default_single_room",
+    "test_single_room_explicit",
+    "test_double_room",
+    "test_dormitory_room",
+    "test_zero_months",
+    "test_unknown_room_type_returns_none",
+    "test_room_type_case_sensitive",
+    "test_empty_room_type_returns_none",
+    "test_none_room_type_returns_none",
+    "test_fractional_months",
+    "test_large_months"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 84,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_default_single_room",
+    "test_single_room_explicit",
+    "test_double_room",
+    "test_dormitory_room",
+    "test_zero_months",
+    "test_unknown_room_type_returns_none",
+    "test_room_type_case_sensitive",
+    "test_empty_room_type_returns_none",
+    "test_none_room_type_returns_none",
+    "test_fractional_months",
+    "test_large_months"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "RVR",
+   "line": 86,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_default_single_room",
+    "test_single_room_explicit",
+    "test_double_room",
+    "test_dormitory_room",
+    "test_zero_months",
+    "test_fractional_months",
+    "test_large_months"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "AOR",
+   "line": 86,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_default_single_room",
+    "test_single_room_explicit",
+    "test_double_room",
+    "test_dormitory_room",
+    "test_fractional_months",
+    "test_large_months"
+   ]
+  }
+ ],
+ "mutants_generated": 22
+}

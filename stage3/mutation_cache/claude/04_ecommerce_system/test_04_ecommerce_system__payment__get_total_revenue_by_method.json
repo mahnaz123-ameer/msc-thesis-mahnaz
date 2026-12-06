@@ -1,0 +1,245 @@
+{
+ "key": "85cd4e27bb82d70f3e34a6d70ecd6152f3ce8365",
+ "module": "claude/04_ecommerce_system/test_04_ecommerce_system__payment__get_total_revenue_by_method.py",
+ "target": "04_ecommerce_system__payment__get_total_revenue_by_method",
+ "target_file": "research_projects/04_ecommerce_system/payment.py",
+ "function": "get_total_revenue_by_method",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_sums_completed_for_method": "passed",
+  "test_other_method": "passed",
+  "test_method_without_completed_payments": "passed",
+  "test_unknown_method": "passed",
+  "test_empty_payments": "passed",
+  "test_rounding": "passed",
+  "test_missing_amount_raises": "passed",
+  "test_missing_method_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 115,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_sums_completed_for_method",
+    "test_other_method",
+    "test_method_without_completed_payments",
+    "test_unknown_method",
+    "test_empty_payments",
+    "test_rounding",
+    "test_missing_amount_raises",
+    "test_missing_method_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 115,
+   "desc": "'amount' -> 'XXamountXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_sums_completed_for_method",
+    "test_other_method",
+    "test_rounding"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "LCR",
+   "line": 116,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_sums_completed_for_method",
+    "test_other_method",
+    "test_method_without_completed_payments",
+    "test_unknown_method"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 116,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_sums_completed_for_method",
+    "test_other_method",
+    "test_method_without_completed_payments",
+    "test_unknown_method",
+    "test_rounding",
+    "test_missing_amount_raises"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 116,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_other_method",
+    "test_method_without_completed_payments",
+    "test_unknown_method"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 116,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_sums_completed_for_method",
+    "test_other_method",
+    "test_rounding",
+    "test_missing_amount_raises"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 116,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_sums_completed_for_method"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 116,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_sums_completed_for_method",
+    "test_other_method",
+    "test_method_without_completed_payments",
+    "test_unknown_method",
+    "test_rounding",
+    "test_missing_amount_raises"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 116,
+   "desc": "'method' -> 'XXmethodXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_sums_completed_for_method",
+    "test_other_method",
+    "test_method_without_completed_payments",
+    "test_unknown_method",
+    "test_rounding"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 116,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_sums_completed_for_method",
+    "test_other_method",
+    "test_rounding",
+    "test_missing_amount_raises"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 116,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 116,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_sums_completed_for_method",
+    "test_other_method",
+    "test_method_without_completed_payments",
+    "test_rounding",
+    "test_missing_amount_raises"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 116,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_sums_completed_for_method",
+    "test_method_without_completed_payments"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 116,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_sums_completed_for_method",
+    "test_other_method",
+    "test_method_without_completed_payments",
+    "test_rounding",
+    "test_missing_amount_raises"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 116,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_sums_completed_for_method",
+    "test_other_method",
+    "test_method_without_completed_payments",
+    "test_rounding"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 116,
+   "desc": "'completed' -> 'XXcompletedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_sums_completed_for_method",
+    "test_other_method",
+    "test_rounding",
+    "test_missing_amount_raises"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 116,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 116,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 18
+}

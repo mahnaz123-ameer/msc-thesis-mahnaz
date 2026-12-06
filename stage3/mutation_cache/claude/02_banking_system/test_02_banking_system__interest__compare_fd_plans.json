@@ -1,0 +1,284 @@
+{
+ "key": "13fc83437ed7e9fc8ef8f7613f1744eca23aa82a",
+ "module": "claude/02_banking_system/test_02_banking_system__interest__compare_fd_plans.py",
+ "target": "02_banking_system__interest__compare_fd_plans",
+ "target_file": "research_projects/02_banking_system/interest.py",
+ "function": "compare_fd_plans",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_returns_best_plan": "passed",
+  "test_longer_tenure_can_win": "passed",
+  "test_single_plan": "passed",
+  "test_invalid_plans_skipped": "passed",
+  "test_all_invalid_plans_returns_none": "passed",
+  "test_tie_returns_first": "passed",
+  "test_with_real_maturity_higher_rate_wins": "passed",
+  "test_empty_plans_returns_none": "passed",
+  "test_none_plans_returns_none": "passed",
+  "test_zero_principal_returns_none": "passed",
+  "test_negative_principal_returns_none": "passed",
+  "test_malformed_plan_tuple_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 108,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_best_plan",
+    "test_longer_tenure_can_win",
+    "test_single_plan",
+    "test_invalid_plans_skipped",
+    "test_tie_returns_first",
+    "test_with_real_maturity_higher_rate_wins",
+    "test_none_plans_returns_none",
+    "test_malformed_plan_tuple_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 108,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_none_plans_returns_none"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "UOD",
+   "line": 108,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_best_plan",
+    "test_longer_tenure_can_win",
+    "test_single_plan",
+    "test_invalid_plans_skipped",
+    "test_tie_returns_first",
+    "test_with_real_maturity_higher_rate_wins",
+    "test_none_plans_returns_none",
+    "test_malformed_plan_tuple_raises"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 108,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 108,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_best_plan",
+    "test_longer_tenure_can_win",
+    "test_single_plan",
+    "test_invalid_plans_skipped",
+    "test_tie_returns_first",
+    "test_with_real_maturity_higher_rate_wins",
+    "test_malformed_plan_tuple_raises"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 108,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_best_plan",
+    "test_longer_tenure_can_win",
+    "test_single_plan",
+    "test_invalid_plans_skipped",
+    "test_tie_returns_first",
+    "test_with_real_maturity_higher_rate_wins",
+    "test_malformed_plan_tuple_raises"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 108,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 108,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_best_plan",
+    "test_longer_tenure_can_win",
+    "test_single_plan",
+    "test_invalid_plans_skipped",
+    "test_tie_returns_first",
+    "test_with_real_maturity_higher_rate_wins",
+    "test_malformed_plan_tuple_raises"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 108,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 108,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "COI",
+   "line": 113,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_best_plan",
+    "test_longer_tenure_can_win",
+    "test_single_plan",
+    "test_invalid_plans_skipped",
+    "test_all_invalid_plans_returns_none",
+    "test_tie_returns_first",
+    "test_with_real_maturity_higher_rate_wins"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 114,
+   "desc": "'plan' -> 'XXplanXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_best_plan",
+    "test_longer_tenure_can_win",
+    "test_single_plan",
+    "test_invalid_plans_skipped",
+    "test_tie_returns_first",
+    "test_with_real_maturity_higher_rate_wins"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 114,
+   "desc": "'maturity' -> 'XXmaturityXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_best_plan",
+    "test_longer_tenure_can_win",
+    "test_single_plan",
+    "test_invalid_plans_skipped",
+    "test_tie_returns_first",
+    "test_with_real_maturity_higher_rate_wins"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 114,
+   "desc": "'interest' -> 'XXinterestXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_best_plan",
+    "test_longer_tenure_can_win",
+    "test_single_plan",
+    "test_with_real_maturity_higher_rate_wins"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "AOR",
+   "line": 114,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_best_plan",
+    "test_longer_tenure_can_win",
+    "test_single_plan",
+    "test_with_real_maturity_higher_rate_wins"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 114,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 114,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m017",
+   "op": "UOD",
+   "line": 115,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_best_plan",
+    "test_longer_tenure_can_win",
+    "test_single_plan",
+    "test_invalid_plans_skipped",
+    "test_all_invalid_plans_returns_none",
+    "test_tie_returns_first",
+    "test_with_real_maturity_higher_rate_wins"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "RVR",
+   "line": 117,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_best_plan",
+    "test_longer_tenure_can_win",
+    "test_single_plan",
+    "test_invalid_plans_skipped",
+    "test_tie_returns_first",
+    "test_with_real_maturity_higher_rate_wins"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 117,
+   "desc": "'maturity' -> 'XXmaturityXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_best_plan",
+    "test_longer_tenure_can_win",
+    "test_single_plan",
+    "test_invalid_plans_skipped",
+    "test_tie_returns_first",
+    "test_with_real_maturity_higher_rate_wins"
+   ]
+  }
+ ],
+ "mutants_generated": 20
+}

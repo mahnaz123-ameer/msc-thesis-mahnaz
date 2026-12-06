@@ -1,0 +1,125 @@
+{
+ "key": "4b5f1aebd740fa1b079983888266d2ca7e71753c",
+ "module": "gemini/pydantic/test_pydantic__pydantic_alias_generators__to_camel.py",
+ "target": "pydantic__pydantic.alias_generators__to_camel",
+ "target_file": "research_projects/pydantic/pydantic/alias_generators.py",
+ "function": "to_camel",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_to_camel_snake_case": "passed",
+  "test_to_camel_already_camel_and_leading_underscores": "passed",
+  "test_to_camel_digits_and_empty": "passed",
+  "test_to_camel_invalid_type": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 36,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_to_camel_snake_case",
+    "test_to_camel_already_camel_and_leading_underscores",
+    "test_to_camel_digits_and_empty"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 36,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_to_camel_snake_case",
+    "test_to_camel_already_camel_and_leading_underscores",
+    "test_to_camel_digits_and_empty"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 36,
+   "desc": "'^[a-z]+[A-Za-z0-9]*$' -> 'XX^[a-z]+[A-Za-z0-9]*$XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_to_camel_already_camel_and_leading_underscores"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "UOD",
+   "line": 36,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_to_camel_already_camel_and_leading_underscores"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 36,
+   "desc": "'\\\\d[a-z]' -> 'XX\\\\d[a-z]XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "RVR",
+   "line": 37,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_to_camel_snake_case",
+    "test_to_camel_already_camel_and_leading_underscores"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "RVR",
+   "line": 40,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_to_camel_snake_case",
+    "test_to_camel_already_camel_and_leading_underscores",
+    "test_to_camel_digits_and_empty"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 40,
+   "desc": "'(^_*[A-Z])' -> 'XX(^_*[A-Z])XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_to_camel_snake_case",
+    "test_to_camel_already_camel_and_leading_underscores",
+    "test_to_camel_digits_and_empty"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 40,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_to_camel_snake_case",
+    "test_to_camel_already_camel_and_leading_underscores",
+    "test_to_camel_digits_and_empty"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 40,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 10
+}

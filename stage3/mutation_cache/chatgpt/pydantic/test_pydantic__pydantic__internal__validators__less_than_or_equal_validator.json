@@ -1,0 +1,125 @@
+{
+ "key": "6be1cd14a08d346dff9a10ec0e46e658f05d00dd",
+ "module": "chatgpt/pydantic/test_pydantic__pydantic__internal__validators__less_than_or_equal_validator.py",
+ "target": "pydantic__pydantic._internal._validators__less_than_or_equal_validator",
+ "target_file": "research_projects/pydantic/pydantic/_internal/_validators.py",
+ "function": "less_than_or_equal_validator",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_less_than_or_equal_validator_01_normal_example": "passed",
+  "test_less_than_or_equal_validator_02_empty_value_x": "passed",
+  "test_less_than_or_equal_validator_03_zero_value_x": "passed",
+  "test_less_than_or_equal_validator_04_empty_value_le": "passed",
+  "test_less_than_or_equal_validator_05_zero_value_le": "passed",
+  "test_less_than_or_equal_validator_06_combined_boundary_inputs": "passed",
+  "test_less_than_or_equal_validator_07_combined_boundary_inputs": "passed",
+  "test_less_than_or_equal_validator_additional_08_edge_value_x": "passed",
+  "test_less_than_or_equal_validator_additional_09_edge_value_x": "passed",
+  "test_less_than_or_equal_validator_additional_10_edge_value_x": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "UOD",
+   "line": 296,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_less_than_or_equal_validator_07_combined_boundary_inputs"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 296,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_less_than_or_equal_validator_07_combined_boundary_inputs"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 296,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_less_than_or_equal_validator_07_combined_boundary_inputs"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 296,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 296,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_less_than_or_equal_validator_01_normal_example",
+    "test_less_than_or_equal_validator_02_empty_value_x",
+    "test_less_than_or_equal_validator_03_zero_value_x",
+    "test_less_than_or_equal_validator_04_empty_value_le",
+    "test_less_than_or_equal_validator_05_zero_value_le",
+    "test_less_than_or_equal_validator_06_combined_boundary_inputs",
+    "test_less_than_or_equal_validator_additional_08_edge_value_x",
+    "test_less_than_or_equal_validator_additional_09_edge_value_x",
+    "test_less_than_or_equal_validator_additional_10_edge_value_x"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 296,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_less_than_or_equal_validator_01_normal_example",
+    "test_less_than_or_equal_validator_02_empty_value_x",
+    "test_less_than_or_equal_validator_03_zero_value_x",
+    "test_less_than_or_equal_validator_04_empty_value_le",
+    "test_less_than_or_equal_validator_05_zero_value_le",
+    "test_less_than_or_equal_validator_06_combined_boundary_inputs",
+    "test_less_than_or_equal_validator_07_combined_boundary_inputs",
+    "test_less_than_or_equal_validator_additional_08_edge_value_x",
+    "test_less_than_or_equal_validator_additional_09_edge_value_x",
+    "test_less_than_or_equal_validator_additional_10_edge_value_x"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 297,
+   "desc": "'less_than_equal' -> 'XXless_than_equalXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 297,
+   "desc": "'le' -> 'XXleXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "RVR",
+   "line": 298,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_less_than_or_equal_validator_07_combined_boundary_inputs"
+   ]
+  }
+ ],
+ "mutants_generated": 9
+}

@@ -1,0 +1,528 @@
+{
+ "key": "39d5a2875d0df5753291270d3d8da9d8e89a493e",
+ "module": "chatgpt/click/test_click__click_formatting__wrap_text.py",
+ "target": "click__click.formatting__wrap_text",
+ "target_file": "research_projects/click/src/click/formatting.py",
+ "function": "wrap_text",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_wraps_short_text_without_breaking_lines": "passed",
+  "test_wraps_text_at_specified_width": "passed",
+  "test_wraps_text_at_default_width": "passed",
+  "test_returns_empty_string_for_empty_input": "passed",
+  "test_returns_empty_string_for_whitespace_input": "passed",
+  "test_handles_single_word": "passed",
+  "test_handles_single_word_longer_than_width": "passed",
+  "test_does_not_break_long_words": "passed",
+  "test_long_word_appears_on_its_own_line": "passed",
+  "test_does_not_break_hyphenated_words": "passed",
+  "test_wraps_around_hyphenated_words": "passed",
+  "test_preserves_hyphens_in_words": "passed",
+  "test_applies_initial_indent": "passed",
+  "test_applies_subsequent_indent": "failed",
+  "test_applies_initial_and_subsequent_indent": "failed",
+  "test_initial_indent_is_applied_to_single_line": "passed",
+  "test_subsequent_indent_is_not_applied_to_single_line": "passed",
+  "test_handles_empty_initial_indent": "passed",
+  "test_handles_empty_subsequent_indent": "passed",
+  "test_handles_tabs_by_expanding_them": "passed",
+  "test_expands_multiple_tabs": "passed",
+  "test_expands_tabs_before_wrapping": "passed",
+  "test_preserves_existing_single_newlines_without_paragraph_mode": "passed",
+  "test_handles_multiple_existing_newlines_without_paragraph_mode": "passed",
+  "test_preserves_whitespace_when_replace_whitespace_is_false": "passed",
+  "test_handles_leading_whitespace": "passed",
+  "test_handles_trailing_whitespace": "failed",
+  "test_handles_text_with_special_characters": "passed",
+  "test_handles_unicode_characters": "passed",
+  "test_wraps_unicode_text": "failed",
+  "test_handles_ansi_color_codes": "passed",
+  "test_ansi_escape_sequences_do_not_count_toward_width": "passed",
+  "test_ansi_codes_in_initial_indent_do_not_count_toward_width": "passed",
+  "test_ansi_codes_in_subsequent_indent_do_not_count_toward_width": "passed",
+  "test_preserve_paragraphs_wraps_paragraphs_independently": "passed",
+  "test_preserve_paragraphs_keeps_paragraph_separation": "passed",
+  "test_preserve_paragraphs_handles_three_paragraphs": "passed",
+  "test_preserve_paragraphs_handles_empty_input": "passed",
+  "test_preserve_paragraphs_handles_only_blank_lines": "passed",
+  "test_preserve_paragraphs_handles_leading_blank_lines": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 33,
+   "desc": "78 -> 79",
+   "status": "ok",
+   "killed_by": [
+    "test_wraps_text_at_default_width"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 33,
+   "desc": "78 -> 77",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 34,
+   "desc": "'' -> 'XXXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_wraps_short_text_without_breaking_lines",
+    "test_wraps_text_at_specified_width",
+    "test_handles_single_word",
+    "test_handles_single_word_longer_than_width",
+    "test_does_not_break_long_words",
+    "test_long_word_appears_on_its_own_line",
+    "test_does_not_break_hyphenated_words",
+    "test_wraps_around_hyphenated_words",
+    "test_handles_empty_subsequent_indent",
+    "test_handles_tabs_by_expanding_them",
+    "test_expands_multiple_tabs",
+    "test_expands_tabs_before_wrapping",
+    "test_preserves_existing_single_newlines_without_paragraph_mode",
+    "test_handles_multiple_existing_newlines_without_paragraph_mode",
+    "test_preserves_whitespace_when_replace_whitespace_is_false",
+    "test_handles_leading_whitespace",
+    "test_handles_text_with_special_characters",
+    "test_handles_unicode_characters",
+    "test_ansi_escape_sequences_do_not_count_toward_width",
+    "test_preserve_paragraphs_wraps_paragraphs_independently",
+    "test_preserve_paragraphs_keeps_paragraph_separation",
+    "test_preserve_paragraphs_handles_three_paragraphs",
+    "test_preserve_paragraphs_handles_leading_blank_lines"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 35,
+   "desc": "'' -> 'XXXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_wraps_text_at_specified_width",
+    "test_long_word_appears_on_its_own_line",
+    "test_wraps_around_hyphenated_words",
+    "test_applies_initial_indent",
+    "test_handles_empty_initial_indent",
+    "test_preserve_paragraphs_wraps_paragraphs_independently"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 36,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_preserves_existing_single_newlines_without_paragraph_mode"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 76,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_preserves_existing_single_newlines_without_paragraph_mode",
+    "test_handles_multiple_existing_newlines_without_paragraph_mode"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 77,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_does_not_break_hyphenated_words"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 78,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_handles_single_word_longer_than_width",
+    "test_does_not_break_long_words",
+    "test_long_word_appears_on_its_own_line",
+    "test_does_not_break_hyphenated_words"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "UOD",
+   "line": 80,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_preserves_existing_single_newlines_without_paragraph_mode",
+    "test_preserve_paragraphs_handles_leading_blank_lines"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "RVR",
+   "line": 81,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_wraps_short_text_without_breaking_lines",
+    "test_wraps_text_at_specified_width",
+    "test_wraps_text_at_default_width",
+    "test_returns_empty_string_for_empty_input",
+    "test_returns_empty_string_for_whitespace_input",
+    "test_handles_single_word",
+    "test_handles_single_word_longer_than_width",
+    "test_does_not_break_long_words",
+    "test_long_word_appears_on_its_own_line",
+    "test_does_not_break_hyphenated_words",
+    "test_wraps_around_hyphenated_words",
+    "test_preserves_hyphens_in_words",
+    "test_applies_initial_indent",
+    "test_initial_indent_is_applied_to_single_line",
+    "test_subsequent_indent_is_not_applied_to_single_line",
+    "test_handles_empty_initial_indent",
+    "test_handles_empty_subsequent_indent",
+    "test_handles_tabs_by_expanding_them",
+    "test_expands_multiple_tabs",
+    "test_expands_tabs_before_wrapping",
+    "test_preserves_existing_single_newlines_without_paragraph_mode",
+    "test_handles_multiple_existing_newlines_without_paragraph_mode",
+    "test_preserves_whitespace_when_replace_whitespace_is_false",
+    "test_handles_leading_whitespace",
+    "test_handles_text_with_special_characters",
+    "test_handles_unicode_characters",
+    "test_handles_ansi_color_codes",
+    "test_ansi_escape_sequences_do_not_count_toward_width",
+    "test_ansi_codes_in_initial_indent_do_not_count_toward_width",
+    "test_ansi_codes_in_subsequent_indent_do_not_count_toward_width"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "UOD",
+   "line": 88,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_preserve_paragraphs_wraps_paragraphs_independently",
+    "test_preserve_paragraphs_keeps_paragraph_separation",
+    "test_preserve_paragraphs_handles_three_paragraphs",
+    "test_preserve_paragraphs_handles_empty_input",
+    "test_preserve_paragraphs_handles_only_blank_lines",
+    "test_preserve_paragraphs_handles_leading_blank_lines"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "COI",
+   "line": 90,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_preserve_paragraphs_wraps_paragraphs_independently",
+    "test_preserve_paragraphs_keeps_paragraph_separation",
+    "test_preserve_paragraphs_handles_three_paragraphs",
+    "test_preserve_paragraphs_handles_leading_blank_lines"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 90,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 90,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 90,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_preserve_paragraphs_wraps_paragraphs_independently",
+    "test_preserve_paragraphs_keeps_paragraph_separation",
+    "test_preserve_paragraphs_handles_three_paragraphs",
+    "test_preserve_paragraphs_handles_leading_blank_lines"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 90,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_preserve_paragraphs_wraps_paragraphs_independently",
+    "test_preserve_paragraphs_keeps_paragraph_separation",
+    "test_preserve_paragraphs_handles_three_paragraphs",
+    "test_preserve_paragraphs_handles_leading_blank_lines"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "ROR",
+   "line": 90,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_preserve_paragraphs_wraps_paragraphs_independently",
+    "test_preserve_paragraphs_keeps_paragraph_separation",
+    "test_preserve_paragraphs_handles_three_paragraphs",
+    "test_preserve_paragraphs_handles_leading_blank_lines"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 90,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_preserve_paragraphs_wraps_paragraphs_independently",
+    "test_preserve_paragraphs_keeps_paragraph_separation",
+    "test_preserve_paragraphs_handles_three_paragraphs",
+    "test_preserve_paragraphs_handles_leading_blank_lines"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 90,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 90,
+   "desc": "'\\x08' -> 'XX\\x08XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m020",
+   "op": "LCR",
+   "line": 91,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 91,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 91,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 91,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 91,
+   "desc": "'\\n' -> 'XX\\nXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 91,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 91,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m027",
+   "op": "LCR",
+   "line": 93,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 93,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_preserve_paragraphs_wraps_paragraphs_independently",
+    "test_preserve_paragraphs_keeps_paragraph_separation",
+    "test_preserve_paragraphs_handles_three_paragraphs",
+    "test_preserve_paragraphs_handles_leading_blank_lines"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "CRP",
+   "line": 93,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m030",
+   "op": "CRP",
+   "line": 93,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_preserve_paragraphs_wraps_paragraphs_independently"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "CRP",
+   "line": 93,
+   "desc": "' ' -> 'XX XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m032",
+   "op": "UOD",
+   "line": 97,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_preserve_paragraphs_wraps_paragraphs_independently",
+    "test_preserve_paragraphs_keeps_paragraph_separation",
+    "test_preserve_paragraphs_handles_three_paragraphs",
+    "test_preserve_paragraphs_handles_leading_blank_lines"
+   ]
+  },
+  {
+   "id": "m033",
+   "op": "COI",
+   "line": 101,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m034",
+   "op": "ROR",
+   "line": 101,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m035",
+   "op": "AOR",
+   "line": 104,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_preserve_paragraphs_wraps_paragraphs_independently",
+    "test_preserve_paragraphs_keeps_paragraph_separation",
+    "test_preserve_paragraphs_handles_three_paragraphs",
+    "test_preserve_paragraphs_handles_leading_blank_lines"
+   ]
+  },
+  {
+   "id": "m036",
+   "op": "AOR",
+   "line": 110,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_preserve_paragraphs_wraps_paragraphs_independently",
+    "test_preserve_paragraphs_keeps_paragraph_separation",
+    "test_preserve_paragraphs_handles_three_paragraphs",
+    "test_preserve_paragraphs_handles_leading_blank_lines"
+   ]
+  },
+  {
+   "id": "m037",
+   "op": "CRP",
+   "line": 110,
+   "desc": "' ' -> 'XX XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m038",
+   "op": "COI",
+   "line": 111,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_preserve_paragraphs_wraps_paragraphs_independently"
+   ]
+  },
+  {
+   "id": "m039",
+   "op": "RVR",
+   "line": 116,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_preserve_paragraphs_wraps_paragraphs_independently",
+    "test_preserve_paragraphs_keeps_paragraph_separation",
+    "test_preserve_paragraphs_handles_three_paragraphs",
+    "test_preserve_paragraphs_handles_empty_input",
+    "test_preserve_paragraphs_handles_only_blank_lines",
+    "test_preserve_paragraphs_handles_leading_blank_lines"
+   ]
+  },
+  {
+   "id": "m040",
+   "op": "CRP",
+   "line": 116,
+   "desc": "'\\n\\n' -> 'XX\\n\\nXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_preserve_paragraphs_wraps_paragraphs_independently",
+    "test_preserve_paragraphs_keeps_paragraph_separation",
+    "test_preserve_paragraphs_handles_three_paragraphs"
+   ]
+  }
+ ],
+ "mutants_generated": 41
+}

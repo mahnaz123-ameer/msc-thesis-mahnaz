@@ -1,0 +1,796 @@
+{
+ "key": "568b64e4b121d2f8705b93f0130e76f4dfb75255",
+ "module": "gemini/04_ecommerce_system/test_04_ecommerce_system__payment__calculate_installment_amount.py",
+ "target": "04_ecommerce_system__payment__calculate_installment_amount",
+ "target_file": "research_projects/04_ecommerce_system/payment.py",
+ "function": "calculate_installment_amount",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_zero_interest_default_even_division": "passed",
+  "test_zero_interest_explicit_even_division": "passed",
+  "test_zero_interest_float_zero": "passed",
+  "test_zero_interest_rounds_down": "passed",
+  "test_zero_interest_rounds_up": "passed",
+  "test_zero_interest_float_total": "passed",
+  "test_single_installment_zero_interest": "passed",
+  "test_with_interest_standard_emi": "passed",
+  "test_single_installment_with_interest": "passed",
+  "test_with_high_interest_rate": "passed",
+  "test_with_fractional_interest_rate": "failed",
+  "test_very_small_positive_total": "passed",
+  "test_very_small_total_rounds_to_zero": "passed",
+  "test_large_total_and_long_tenure": "passed",
+  "test_very_small_interest_rate": "passed",
+  "test_zero_total_returns_none": "passed",
+  "test_negative_total_returns_none": "passed",
+  "test_zero_installments_returns_none": "passed",
+  "test_negative_installments_returns_none": "passed",
+  "test_both_total_and_installments_invalid_returns_none": "passed",
+  "test_invalid_types_raise_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 131,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_interest_default_even_division",
+    "test_zero_interest_rounds_down",
+    "test_zero_interest_rounds_up",
+    "test_zero_interest_float_total",
+    "test_single_installment_zero_interest"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 131,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_interest_default_even_division",
+    "test_zero_interest_rounds_down",
+    "test_zero_interest_rounds_up",
+    "test_zero_interest_float_total",
+    "test_single_installment_zero_interest"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 133,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_interest_default_even_division",
+    "test_zero_interest_explicit_even_division",
+    "test_zero_interest_float_zero",
+    "test_zero_interest_rounds_down",
+    "test_zero_interest_rounds_up",
+    "test_zero_interest_float_total",
+    "test_single_installment_zero_interest",
+    "test_with_interest_standard_emi",
+    "test_single_installment_with_interest",
+    "test_with_high_interest_rate",
+    "test_very_small_positive_total",
+    "test_very_small_total_rounds_to_zero",
+    "test_large_total_and_long_tenure",
+    "test_very_small_interest_rate",
+    "test_zero_total_returns_none",
+    "test_negative_total_returns_none",
+    "test_zero_installments_returns_none",
+    "test_negative_installments_returns_none",
+    "test_both_total_and_installments_invalid_returns_none",
+    "test_invalid_types_raise_type_error"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "LCR",
+   "line": 133,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_total_returns_none",
+    "test_negative_total_returns_none",
+    "test_zero_installments_returns_none",
+    "test_negative_installments_returns_none"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 133,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_total_returns_none"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 133,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_interest_default_even_division",
+    "test_zero_interest_explicit_even_division",
+    "test_zero_interest_float_zero",
+    "test_zero_interest_rounds_down",
+    "test_zero_interest_rounds_up",
+    "test_zero_interest_float_total",
+    "test_single_installment_zero_interest",
+    "test_with_interest_standard_emi",
+    "test_single_installment_with_interest",
+    "test_with_high_interest_rate",
+    "test_very_small_positive_total",
+    "test_very_small_total_rounds_to_zero",
+    "test_large_total_and_long_tenure",
+    "test_very_small_interest_rate",
+    "test_zero_total_returns_none",
+    "test_negative_total_returns_none",
+    "test_invalid_types_raise_type_error"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 133,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_interest_default_even_division",
+    "test_zero_interest_explicit_even_division",
+    "test_zero_interest_float_zero",
+    "test_zero_interest_rounds_down",
+    "test_zero_interest_rounds_up",
+    "test_zero_interest_float_total",
+    "test_single_installment_zero_interest",
+    "test_with_interest_standard_emi",
+    "test_single_installment_with_interest",
+    "test_with_high_interest_rate",
+    "test_very_small_positive_total",
+    "test_very_small_total_rounds_to_zero",
+    "test_large_total_and_long_tenure",
+    "test_very_small_interest_rate",
+    "test_negative_total_returns_none",
+    "test_invalid_types_raise_type_error"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 133,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_total_returns_none"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 133,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_interest_default_even_division",
+    "test_zero_interest_explicit_even_division",
+    "test_zero_interest_float_zero",
+    "test_zero_interest_rounds_down",
+    "test_zero_interest_rounds_up",
+    "test_zero_interest_float_total",
+    "test_single_installment_zero_interest",
+    "test_with_interest_standard_emi",
+    "test_single_installment_with_interest",
+    "test_with_high_interest_rate",
+    "test_very_small_positive_total",
+    "test_very_small_total_rounds_to_zero",
+    "test_large_total_and_long_tenure",
+    "test_very_small_interest_rate",
+    "test_zero_total_returns_none",
+    "test_invalid_types_raise_type_error"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 133,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_very_small_positive_total",
+    "test_very_small_total_rounds_to_zero"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 133,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_total_returns_none"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 133,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_installments_returns_none"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 133,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_interest_default_even_division",
+    "test_zero_interest_explicit_even_division",
+    "test_zero_interest_float_zero",
+    "test_zero_interest_rounds_down",
+    "test_zero_interest_rounds_up",
+    "test_zero_interest_float_total",
+    "test_single_installment_zero_interest",
+    "test_with_interest_standard_emi",
+    "test_single_installment_with_interest",
+    "test_with_high_interest_rate",
+    "test_very_small_positive_total",
+    "test_very_small_total_rounds_to_zero",
+    "test_large_total_and_long_tenure",
+    "test_very_small_interest_rate",
+    "test_zero_installments_returns_none",
+    "test_negative_installments_returns_none",
+    "test_invalid_types_raise_type_error"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 133,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_interest_default_even_division",
+    "test_zero_interest_explicit_even_division",
+    "test_zero_interest_float_zero",
+    "test_zero_interest_rounds_down",
+    "test_zero_interest_rounds_up",
+    "test_zero_interest_float_total",
+    "test_single_installment_zero_interest",
+    "test_with_interest_standard_emi",
+    "test_single_installment_with_interest",
+    "test_with_high_interest_rate",
+    "test_very_small_positive_total",
+    "test_very_small_total_rounds_to_zero",
+    "test_large_total_and_long_tenure",
+    "test_very_small_interest_rate",
+    "test_negative_installments_returns_none",
+    "test_invalid_types_raise_type_error"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 133,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_installments_returns_none"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 133,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_interest_default_even_division",
+    "test_zero_interest_explicit_even_division",
+    "test_zero_interest_float_zero",
+    "test_zero_interest_rounds_down",
+    "test_zero_interest_rounds_up",
+    "test_zero_interest_float_total",
+    "test_single_installment_zero_interest",
+    "test_with_interest_standard_emi",
+    "test_single_installment_with_interest",
+    "test_with_high_interest_rate",
+    "test_very_small_positive_total",
+    "test_very_small_total_rounds_to_zero",
+    "test_large_total_and_long_tenure",
+    "test_very_small_interest_rate",
+    "test_zero_installments_returns_none",
+    "test_invalid_types_raise_type_error"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 133,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_single_installment_zero_interest",
+    "test_single_installment_with_interest",
+    "test_very_small_positive_total"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 133,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_installments_returns_none"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "COI",
+   "line": 135,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_interest_default_even_division",
+    "test_zero_interest_explicit_even_division",
+    "test_zero_interest_float_zero",
+    "test_zero_interest_rounds_down",
+    "test_zero_interest_rounds_up",
+    "test_zero_interest_float_total",
+    "test_single_installment_zero_interest",
+    "test_with_interest_standard_emi",
+    "test_single_installment_with_interest",
+    "test_with_high_interest_rate",
+    "test_very_small_positive_total",
+    "test_very_small_total_rounds_to_zero",
+    "test_large_total_and_long_tenure",
+    "test_invalid_types_raise_type_error"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 135,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_interest_default_even_division",
+    "test_zero_interest_explicit_even_division",
+    "test_zero_interest_float_zero",
+    "test_zero_interest_rounds_down",
+    "test_zero_interest_rounds_up",
+    "test_zero_interest_float_total",
+    "test_single_installment_zero_interest",
+    "test_very_small_positive_total",
+    "test_very_small_total_rounds_to_zero"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 135,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 135,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_interest_default_even_division",
+    "test_zero_interest_explicit_even_division",
+    "test_zero_interest_float_zero",
+    "test_zero_interest_rounds_down",
+    "test_zero_interest_rounds_up",
+    "test_zero_interest_float_total",
+    "test_single_installment_zero_interest",
+    "test_with_interest_standard_emi",
+    "test_single_installment_with_interest",
+    "test_with_high_interest_rate",
+    "test_very_small_positive_total",
+    "test_very_small_total_rounds_to_zero",
+    "test_large_total_and_long_tenure"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "ROR",
+   "line": 135,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_with_interest_standard_emi",
+    "test_single_installment_with_interest",
+    "test_with_high_interest_rate",
+    "test_large_total_and_long_tenure"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "ROR",
+   "line": 135,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_interest_default_even_division",
+    "test_zero_interest_explicit_even_division",
+    "test_zero_interest_float_zero",
+    "test_zero_interest_rounds_down",
+    "test_zero_interest_rounds_up",
+    "test_zero_interest_float_total",
+    "test_single_installment_zero_interest",
+    "test_with_interest_standard_emi",
+    "test_single_installment_with_interest",
+    "test_with_high_interest_rate",
+    "test_very_small_positive_total",
+    "test_very_small_total_rounds_to_zero",
+    "test_large_total_and_long_tenure",
+    "test_invalid_types_raise_type_error"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 135,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_interest_default_even_division",
+    "test_zero_interest_explicit_even_division",
+    "test_zero_interest_float_zero",
+    "test_zero_interest_rounds_down",
+    "test_zero_interest_rounds_up",
+    "test_zero_interest_float_total",
+    "test_single_installment_zero_interest",
+    "test_very_small_positive_total",
+    "test_very_small_total_rounds_to_zero"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 135,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_interest_default_even_division",
+    "test_zero_interest_explicit_even_division",
+    "test_zero_interest_float_zero",
+    "test_zero_interest_rounds_down",
+    "test_zero_interest_rounds_up",
+    "test_zero_interest_float_total",
+    "test_single_installment_zero_interest",
+    "test_very_small_positive_total",
+    "test_very_small_total_rounds_to_zero"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "RVR",
+   "line": 136,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_interest_default_even_division",
+    "test_zero_interest_explicit_even_division",
+    "test_zero_interest_float_zero",
+    "test_zero_interest_rounds_down",
+    "test_zero_interest_rounds_up",
+    "test_zero_interest_float_total",
+    "test_single_installment_zero_interest",
+    "test_very_small_positive_total",
+    "test_very_small_total_rounds_to_zero"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "AOR",
+   "line": 136,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_interest_default_even_division",
+    "test_zero_interest_explicit_even_division",
+    "test_zero_interest_float_zero",
+    "test_zero_interest_rounds_down",
+    "test_zero_interest_rounds_up",
+    "test_zero_interest_float_total",
+    "test_very_small_total_rounds_to_zero"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 136,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_interest_rounds_down",
+    "test_zero_interest_rounds_up",
+    "test_very_small_total_rounds_to_zero"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "CRP",
+   "line": 136,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_interest_rounds_down",
+    "test_zero_interest_rounds_up",
+    "test_zero_interest_float_total",
+    "test_very_small_positive_total"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "AOR",
+   "line": 137,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_with_interest_standard_emi",
+    "test_single_installment_with_interest",
+    "test_with_high_interest_rate",
+    "test_large_total_and_long_tenure"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "AOR",
+   "line": 137,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_with_interest_standard_emi",
+    "test_single_installment_with_interest",
+    "test_with_high_interest_rate",
+    "test_large_total_and_long_tenure"
+   ]
+  },
+  {
+   "id": "m032",
+   "op": "CRP",
+   "line": 137,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_with_interest_standard_emi",
+    "test_single_installment_with_interest",
+    "test_with_high_interest_rate",
+    "test_large_total_and_long_tenure"
+   ]
+  },
+  {
+   "id": "m033",
+   "op": "CRP",
+   "line": 137,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_with_interest_standard_emi",
+    "test_single_installment_with_interest",
+    "test_with_high_interest_rate",
+    "test_large_total_and_long_tenure"
+   ]
+  },
+  {
+   "id": "m034",
+   "op": "CRP",
+   "line": 137,
+   "desc": "12 -> 13",
+   "status": "ok",
+   "killed_by": [
+    "test_with_interest_standard_emi",
+    "test_single_installment_with_interest",
+    "test_with_high_interest_rate",
+    "test_large_total_and_long_tenure"
+   ]
+  },
+  {
+   "id": "m035",
+   "op": "CRP",
+   "line": 137,
+   "desc": "12 -> 11",
+   "status": "ok",
+   "killed_by": [
+    "test_with_interest_standard_emi",
+    "test_single_installment_with_interest",
+    "test_with_high_interest_rate",
+    "test_large_total_and_long_tenure"
+   ]
+  },
+  {
+   "id": "m036",
+   "op": "AOR",
+   "line": 138,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_with_interest_standard_emi",
+    "test_single_installment_with_interest",
+    "test_with_high_interest_rate",
+    "test_large_total_and_long_tenure",
+    "test_very_small_interest_rate"
+   ]
+  },
+  {
+   "id": "m037",
+   "op": "AOR",
+   "line": 138,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_with_interest_standard_emi",
+    "test_single_installment_with_interest",
+    "test_with_high_interest_rate",
+    "test_large_total_and_long_tenure"
+   ]
+  },
+  {
+   "id": "m038",
+   "op": "AOR",
+   "line": 138,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_with_interest_standard_emi",
+    "test_single_installment_with_interest",
+    "test_with_high_interest_rate",
+    "test_large_total_and_long_tenure",
+    "test_very_small_interest_rate"
+   ]
+  },
+  {
+   "id": "m039",
+   "op": "CRP",
+   "line": 138,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_with_interest_standard_emi",
+    "test_single_installment_with_interest",
+    "test_with_high_interest_rate",
+    "test_large_total_and_long_tenure",
+    "test_very_small_interest_rate"
+   ]
+  },
+  {
+   "id": "m040",
+   "op": "CRP",
+   "line": 138,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_with_interest_standard_emi",
+    "test_single_installment_with_interest",
+    "test_with_high_interest_rate",
+    "test_large_total_and_long_tenure",
+    "test_very_small_interest_rate"
+   ]
+  },
+  {
+   "id": "m041",
+   "op": "AOR",
+   "line": 138,
+   "desc": "Pow -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_with_interest_standard_emi",
+    "test_single_installment_with_interest",
+    "test_with_high_interest_rate",
+    "test_large_total_and_long_tenure",
+    "test_very_small_interest_rate"
+   ]
+  },
+  {
+   "id": "m042",
+   "op": "AOR",
+   "line": 138,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_with_interest_standard_emi",
+    "test_single_installment_with_interest",
+    "test_with_high_interest_rate",
+    "test_large_total_and_long_tenure",
+    "test_very_small_interest_rate"
+   ]
+  },
+  {
+   "id": "m043",
+   "op": "CRP",
+   "line": 138,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_with_interest_standard_emi",
+    "test_single_installment_with_interest",
+    "test_with_high_interest_rate",
+    "test_large_total_and_long_tenure",
+    "test_very_small_interest_rate"
+   ]
+  },
+  {
+   "id": "m044",
+   "op": "CRP",
+   "line": 138,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_with_interest_standard_emi",
+    "test_single_installment_with_interest",
+    "test_with_high_interest_rate",
+    "test_large_total_and_long_tenure",
+    "test_very_small_interest_rate"
+   ]
+  },
+  {
+   "id": "m045",
+   "op": "UOD",
+   "line": 138,
+   "desc": "remove USub",
+   "status": "ok",
+   "killed_by": [
+    "test_with_interest_standard_emi",
+    "test_single_installment_with_interest",
+    "test_with_high_interest_rate",
+    "test_large_total_and_long_tenure",
+    "test_very_small_interest_rate"
+   ]
+  },
+  {
+   "id": "m046",
+   "op": "RVR",
+   "line": 139,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_with_interest_standard_emi",
+    "test_single_installment_with_interest",
+    "test_with_high_interest_rate",
+    "test_large_total_and_long_tenure",
+    "test_very_small_interest_rate"
+   ]
+  },
+  {
+   "id": "m047",
+   "op": "CRP",
+   "line": 139,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_with_interest_standard_emi",
+    "test_large_total_and_long_tenure"
+   ]
+  },
+  {
+   "id": "m048",
+   "op": "CRP",
+   "line": 139,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_with_interest_standard_emi",
+    "test_with_high_interest_rate",
+    "test_large_total_and_long_tenure"
+   ]
+  }
+ ],
+ "mutants_generated": 49
+}

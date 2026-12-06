@@ -1,0 +1,200 @@
+{
+ "key": "08c9231a1e9006d98d7b6131bafaed52d7e61808",
+ "module": "chatgpt/pydantic/test_pydantic__pydantic_networks__import_email_validator.py",
+ "target": "pydantic__pydantic.networks__import_email_validator",
+ "target_file": "research_projects/pydantic/pydantic/networks.py",
+ "function": "import_email_validator",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_import_succeeds_with_supported_version": "passed",
+  "test_supported_patch_version": "passed",
+  "test_supported_later_minor_version": "passed",
+  "test_rejects_version_one": "passed",
+  "test_rejects_version_three": "passed",
+  "test_rejects_version_zero": "passed",
+  "test_rejects_empty_version": "passed",
+  "test_checks_expected_distribution_name": "passed",
+  "test_rejects_unparseable_major_version": "passed",
+  "test_supported_version_still_returns_none": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 1040,
+   "desc": "\"email-validator is not installed, run `pip install 'pydantic[email]'`\" -> \"XXem",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "UOD",
+   "line": 1041,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_import_succeeds_with_supported_version",
+    "test_supported_patch_version",
+    "test_supported_later_minor_version",
+    "test_rejects_version_one",
+    "test_rejects_version_three",
+    "test_rejects_version_zero",
+    "test_rejects_empty_version",
+    "test_checks_expected_distribution_name",
+    "test_rejects_unparseable_major_version",
+    "test_supported_version_still_returns_none"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 1041,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_import_succeeds_with_supported_version",
+    "test_supported_patch_version",
+    "test_supported_later_minor_version",
+    "test_rejects_version_one",
+    "test_rejects_version_zero",
+    "test_rejects_empty_version",
+    "test_checks_expected_distribution_name",
+    "test_supported_version_still_returns_none"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 1041,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_rejects_version_one",
+    "test_rejects_version_zero",
+    "test_rejects_empty_version"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 1041,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_import_succeeds_with_supported_version",
+    "test_supported_patch_version",
+    "test_supported_later_minor_version",
+    "test_rejects_version_three",
+    "test_checks_expected_distribution_name",
+    "test_rejects_unparseable_major_version",
+    "test_supported_version_still_returns_none"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 1041,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_rejects_version_three",
+    "test_rejects_unparseable_major_version"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 1041,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_import_succeeds_with_supported_version",
+    "test_supported_patch_version",
+    "test_supported_later_minor_version",
+    "test_rejects_version_one",
+    "test_rejects_version_three",
+    "test_rejects_version_zero",
+    "test_rejects_empty_version",
+    "test_checks_expected_distribution_name",
+    "test_rejects_unparseable_major_version",
+    "test_supported_version_still_returns_none"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 1041,
+   "desc": "'email-validator' -> 'XXemail-validatorXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_checks_expected_distribution_name"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 1041,
+   "desc": "'.' -> 'XX.XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_import_succeeds_with_supported_version",
+    "test_supported_patch_version",
+    "test_supported_later_minor_version",
+    "test_checks_expected_distribution_name",
+    "test_supported_version_still_returns_none"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 1041,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_import_succeeds_with_supported_version",
+    "test_supported_patch_version",
+    "test_supported_later_minor_version",
+    "test_checks_expected_distribution_name",
+    "test_supported_version_still_returns_none"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 1041,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_import_succeeds_with_supported_version",
+    "test_supported_patch_version",
+    "test_supported_later_minor_version",
+    "test_checks_expected_distribution_name",
+    "test_supported_version_still_returns_none"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 1041,
+   "desc": "'2' -> 'XX2XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_import_succeeds_with_supported_version",
+    "test_supported_patch_version",
+    "test_supported_later_minor_version",
+    "test_checks_expected_distribution_name",
+    "test_supported_version_still_returns_none"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 1042,
+   "desc": "'email-validator version >= 2.0 required, run pip install -U email-validator' ->",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 13
+}

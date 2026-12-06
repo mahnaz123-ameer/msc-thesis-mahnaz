@@ -1,0 +1,106 @@
+{
+ "key": "4f91206c725e9099ac86989fb0bc60dcdfdaf1e9",
+ "module": "chatgpt/03_hospital_management/test_03_hospital_management__patient__update_phone.py",
+ "target": "03_hospital_management__patient__update_phone",
+ "target_file": "research_projects/03_hospital_management/patient.py",
+ "function": "update_phone",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_update_phone_case_1": "passed",
+  "test_update_phone_case_2": "passed",
+  "test_update_phone_case_3": "passed",
+  "test_update_phone_case_4": "passed",
+  "test_update_phone_case_5": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 120,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_update_phone_case_2",
+    "test_update_phone_case_3",
+    "test_update_phone_case_4"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 120,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_update_phone_case_2",
+    "test_update_phone_case_3",
+    "test_update_phone_case_4"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 121,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_update_phone_case_2",
+    "test_update_phone_case_3",
+    "test_update_phone_case_4"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 121,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 121,
+   "desc": "'Patient not found' -> 'XXPatient not foundXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 122,
+   "desc": "'phone' -> 'XXphoneXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "RVR",
+   "line": 123,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_update_phone_case_1",
+    "test_update_phone_case_5"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 123,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 123,
+   "desc": "'Phone updated' -> 'XXPhone updatedXX'",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 9
+}

@@ -1,0 +1,339 @@
+{
+ "key": "c04776d4ed2b9d82c552305f3863ea06aed4cc9d",
+ "module": "gemini/04_ecommerce_system/test_04_ecommerce_system__product__calculate_seller_revenue.py",
+ "target": "04_ecommerce_system__product__calculate_seller_revenue",
+ "target_file": "research_projects/04_ecommerce_system/product.py",
+ "function": "calculate_seller_revenue",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_single_product_for_seller": "passed",
+  "test_multiple_products_for_seller": "passed",
+  "test_filters_out_other_sellers": "passed",
+  "test_integer_seller_id": "passed",
+  "test_rounds_to_two_decimal_places": "passed",
+  "test_empty_products_returns_zero": "passed",
+  "test_no_matching_seller_returns_zero": "passed",
+  "test_zero_sold_count_returns_zero": "passed",
+  "test_zero_price_returns_zero": "passed",
+  "test_none_seller_id_matches_none": "passed",
+  "test_non_matching_product_missing_price_or_sold_count_is_ignored": "passed",
+  "test_large_values": "passed",
+  "test_invalid_products_container_raises_attribute_error[0]": "passed",
+  "test_invalid_products_container_raises_attribute_error[1]": "passed",
+  "test_invalid_products_container_raises_attribute_error[2]": "passed",
+  "test_invalid_products_container_raises_attribute_error[3]": "passed",
+  "test_non_mapping_product_entry_raises_type_error[0]": "passed",
+  "test_non_mapping_product_entry_raises_type_error[1]": "passed",
+  "test_non_mapping_product_entry_raises_type_error[2]": "passed",
+  "test_missing_seller_id_key_raises_key_error": "passed",
+  "test_missing_price_key_raises_key_error": "passed",
+  "test_missing_sold_count_key_raises_key_error": "passed",
+  "test_invalid_price_or_sold_count_type_raises_type_error[0]": "passed",
+  "test_invalid_price_or_sold_count_type_raises_type_error[1]": "passed",
+  "test_invalid_price_or_sold_count_type_raises_type_error[2]": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 148,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_single_product_for_seller",
+    "test_multiple_products_for_seller",
+    "test_filters_out_other_sellers",
+    "test_integer_seller_id",
+    "test_rounds_to_two_decimal_places",
+    "test_empty_products_returns_zero",
+    "test_no_matching_seller_returns_zero",
+    "test_zero_sold_count_returns_zero",
+    "test_zero_price_returns_zero",
+    "test_none_seller_id_matches_none",
+    "test_non_matching_product_missing_price_or_sold_count_is_ignored",
+    "test_large_values"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 148,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_single_product_for_seller",
+    "test_multiple_products_for_seller",
+    "test_filters_out_other_sellers",
+    "test_integer_seller_id",
+    "test_rounds_to_two_decimal_places",
+    "test_empty_products_returns_zero",
+    "test_no_matching_seller_returns_zero",
+    "test_zero_sold_count_returns_zero",
+    "test_zero_price_returns_zero",
+    "test_none_seller_id_matches_none",
+    "test_non_matching_product_missing_price_or_sold_count_is_ignored",
+    "test_large_values"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 150,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_single_product_for_seller",
+    "test_multiple_products_for_seller",
+    "test_filters_out_other_sellers",
+    "test_integer_seller_id",
+    "test_rounds_to_two_decimal_places",
+    "test_no_matching_seller_returns_zero",
+    "test_none_seller_id_matches_none",
+    "test_non_matching_product_missing_price_or_sold_count_is_ignored",
+    "test_large_values",
+    "test_missing_price_key_raises_key_error",
+    "test_missing_sold_count_key_raises_key_error",
+    "test_invalid_price_or_sold_count_type_raises_type_error[0]",
+    "test_invalid_price_or_sold_count_type_raises_type_error[1]",
+    "test_invalid_price_or_sold_count_type_raises_type_error[2]"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 150,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_single_product_for_seller",
+    "test_multiple_products_for_seller",
+    "test_filters_out_other_sellers",
+    "test_integer_seller_id",
+    "test_rounds_to_two_decimal_places",
+    "test_none_seller_id_matches_none",
+    "test_non_matching_product_missing_price_or_sold_count_is_ignored",
+    "test_large_values",
+    "test_missing_price_key_raises_key_error",
+    "test_missing_sold_count_key_raises_key_error",
+    "test_invalid_price_or_sold_count_type_raises_type_error[0]",
+    "test_invalid_price_or_sold_count_type_raises_type_error[1]",
+    "test_invalid_price_or_sold_count_type_raises_type_error[2]"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 150,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_none_seller_id_matches_none"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 150,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_single_product_for_seller",
+    "test_multiple_products_for_seller",
+    "test_filters_out_other_sellers",
+    "test_integer_seller_id",
+    "test_rounds_to_two_decimal_places",
+    "test_no_matching_seller_returns_zero",
+    "test_none_seller_id_matches_none",
+    "test_non_matching_product_missing_price_or_sold_count_is_ignored",
+    "test_large_values",
+    "test_missing_price_key_raises_key_error",
+    "test_missing_sold_count_key_raises_key_error",
+    "test_invalid_price_or_sold_count_type_raises_type_error[0]",
+    "test_invalid_price_or_sold_count_type_raises_type_error[1]",
+    "test_invalid_price_or_sold_count_type_raises_type_error[2]"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 150,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_filters_out_other_sellers",
+    "test_integer_seller_id",
+    "test_no_matching_seller_returns_zero",
+    "test_none_seller_id_matches_none",
+    "test_non_matching_product_missing_price_or_sold_count_is_ignored"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 150,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_single_product_for_seller",
+    "test_multiple_products_for_seller",
+    "test_filters_out_other_sellers",
+    "test_integer_seller_id",
+    "test_rounds_to_two_decimal_places",
+    "test_no_matching_seller_returns_zero",
+    "test_none_seller_id_matches_none",
+    "test_non_matching_product_missing_price_or_sold_count_is_ignored",
+    "test_large_values",
+    "test_missing_price_key_raises_key_error",
+    "test_missing_sold_count_key_raises_key_error",
+    "test_invalid_price_or_sold_count_type_raises_type_error[0]",
+    "test_invalid_price_or_sold_count_type_raises_type_error[1]",
+    "test_invalid_price_or_sold_count_type_raises_type_error[2]"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 150,
+   "desc": "'seller_id' -> 'XXseller_idXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_single_product_for_seller",
+    "test_multiple_products_for_seller",
+    "test_filters_out_other_sellers",
+    "test_integer_seller_id",
+    "test_rounds_to_two_decimal_places",
+    "test_no_matching_seller_returns_zero",
+    "test_zero_sold_count_returns_zero",
+    "test_zero_price_returns_zero",
+    "test_none_seller_id_matches_none",
+    "test_non_matching_product_missing_price_or_sold_count_is_ignored",
+    "test_large_values",
+    "test_invalid_price_or_sold_count_type_raises_type_error[0]",
+    "test_invalid_price_or_sold_count_type_raises_type_error[1]",
+    "test_invalid_price_or_sold_count_type_raises_type_error[2]"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ASR",
+   "line": 151,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_single_product_for_seller",
+    "test_multiple_products_for_seller",
+    "test_filters_out_other_sellers",
+    "test_integer_seller_id",
+    "test_rounds_to_two_decimal_places",
+    "test_none_seller_id_matches_none",
+    "test_non_matching_product_missing_price_or_sold_count_is_ignored",
+    "test_large_values"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "AOR",
+   "line": 151,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_single_product_for_seller",
+    "test_multiple_products_for_seller",
+    "test_filters_out_other_sellers",
+    "test_integer_seller_id",
+    "test_rounds_to_two_decimal_places",
+    "test_zero_sold_count_returns_zero",
+    "test_none_seller_id_matches_none",
+    "test_non_matching_product_missing_price_or_sold_count_is_ignored",
+    "test_large_values"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 151,
+   "desc": "'price' -> 'XXpriceXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_single_product_for_seller",
+    "test_multiple_products_for_seller",
+    "test_filters_out_other_sellers",
+    "test_integer_seller_id",
+    "test_rounds_to_two_decimal_places",
+    "test_zero_sold_count_returns_zero",
+    "test_zero_price_returns_zero",
+    "test_none_seller_id_matches_none",
+    "test_non_matching_product_missing_price_or_sold_count_is_ignored",
+    "test_large_values",
+    "test_invalid_price_or_sold_count_type_raises_type_error[0]",
+    "test_invalid_price_or_sold_count_type_raises_type_error[1]",
+    "test_invalid_price_or_sold_count_type_raises_type_error[2]"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 151,
+   "desc": "'sold_count' -> 'XXsold_countXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_single_product_for_seller",
+    "test_multiple_products_for_seller",
+    "test_filters_out_other_sellers",
+    "test_integer_seller_id",
+    "test_rounds_to_two_decimal_places",
+    "test_zero_sold_count_returns_zero",
+    "test_zero_price_returns_zero",
+    "test_none_seller_id_matches_none",
+    "test_non_matching_product_missing_price_or_sold_count_is_ignored",
+    "test_large_values",
+    "test_invalid_price_or_sold_count_type_raises_type_error[0]",
+    "test_invalid_price_or_sold_count_type_raises_type_error[1]",
+    "test_invalid_price_or_sold_count_type_raises_type_error[2]"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "RVR",
+   "line": 152,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_single_product_for_seller",
+    "test_multiple_products_for_seller",
+    "test_filters_out_other_sellers",
+    "test_integer_seller_id",
+    "test_rounds_to_two_decimal_places",
+    "test_empty_products_returns_zero",
+    "test_no_matching_seller_returns_zero",
+    "test_zero_sold_count_returns_zero",
+    "test_zero_price_returns_zero",
+    "test_none_seller_id_matches_none",
+    "test_non_matching_product_missing_price_or_sold_count_is_ignored",
+    "test_large_values"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 152,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_rounds_to_two_decimal_places"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 152,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_rounds_to_two_decimal_places"
+   ]
+  }
+ ],
+ "mutants_generated": 16
+}

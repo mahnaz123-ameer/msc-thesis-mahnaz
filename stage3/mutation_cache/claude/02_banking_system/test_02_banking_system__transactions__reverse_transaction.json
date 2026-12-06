@@ -1,0 +1,443 @@
+{
+ "key": "53ee5253885e468321b457b852ee57062413b048",
+ "module": "claude/02_banking_system/test_02_banking_system__transactions__reverse_transaction.py",
+ "target": "02_banking_system__transactions__reverse_transaction",
+ "target_file": "research_projects/02_banking_system/transactions.py",
+ "function": "reverse_transaction",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_reverse_withdrawal_adds_credit": "passed",
+  "test_reverse_debit_adds_credit": "passed",
+  "test_reverse_deposit_adds_debit": "passed",
+  "test_reverse_transfer_out_adds_debit": "passed",
+  "test_original_unchanged": "passed",
+  "test_reverse_last_index": "passed",
+  "test_index_out_of_range": "passed",
+  "test_negative_index_rejected": "passed",
+  "test_unknown_account": "passed",
+  "test_empty_account_history": "passed",
+  "test_reversal_can_itself_be_reversed": "passed",
+  "test_none_index_raises": "passed",
+  "test_string_index_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 94,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_reverse_withdrawal_adds_credit",
+    "test_reverse_debit_adds_credit",
+    "test_reverse_deposit_adds_debit",
+    "test_reverse_transfer_out_adds_debit",
+    "test_original_unchanged",
+    "test_reverse_last_index",
+    "test_index_out_of_range",
+    "test_negative_index_rejected",
+    "test_unknown_account",
+    "test_empty_account_history",
+    "test_reversal_can_itself_be_reversed"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 94,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_index_out_of_range",
+    "test_negative_index_rejected",
+    "test_unknown_account",
+    "test_empty_account_history"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 94,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_reverse_withdrawal_adds_credit",
+    "test_reverse_debit_adds_credit",
+    "test_reverse_deposit_adds_debit",
+    "test_reverse_transfer_out_adds_debit",
+    "test_original_unchanged",
+    "test_reversal_can_itself_be_reversed"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 94,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_reverse_last_index",
+    "test_negative_index_rejected",
+    "test_reversal_can_itself_be_reversed"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 94,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_reverse_withdrawal_adds_credit",
+    "test_reverse_debit_adds_credit",
+    "test_reverse_deposit_adds_debit",
+    "test_reverse_transfer_out_adds_debit",
+    "test_original_unchanged",
+    "test_reverse_last_index",
+    "test_negative_index_rejected",
+    "test_reversal_can_itself_be_reversed"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 94,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_reverse_withdrawal_adds_credit",
+    "test_reverse_debit_adds_credit",
+    "test_reverse_deposit_adds_debit",
+    "test_reverse_transfer_out_adds_debit",
+    "test_original_unchanged",
+    "test_negative_index_rejected",
+    "test_reversal_can_itself_be_reversed"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 94,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_reverse_last_index",
+    "test_reversal_can_itself_be_reversed",
+    "test_none_index_raises",
+    "test_string_index_raises"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 94,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_reverse_withdrawal_adds_credit",
+    "test_reverse_debit_adds_credit",
+    "test_reverse_deposit_adds_debit",
+    "test_reverse_transfer_out_adds_debit",
+    "test_original_unchanged",
+    "test_reversal_can_itself_be_reversed"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 94,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_index_rejected"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 94,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_reverse_withdrawal_adds_credit",
+    "test_reverse_debit_adds_credit",
+    "test_reverse_deposit_adds_debit",
+    "test_reverse_transfer_out_adds_debit",
+    "test_original_unchanged",
+    "test_reverse_last_index",
+    "test_index_out_of_range",
+    "test_unknown_account",
+    "test_empty_account_history",
+    "test_reversal_can_itself_be_reversed"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 94,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_reverse_withdrawal_adds_credit",
+    "test_reverse_debit_adds_credit",
+    "test_reverse_deposit_adds_debit",
+    "test_reverse_transfer_out_adds_debit",
+    "test_original_unchanged",
+    "test_reverse_last_index",
+    "test_reversal_can_itself_be_reversed"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 94,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_index_out_of_range",
+    "test_unknown_account",
+    "test_empty_account_history"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 94,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 94,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_reverse_withdrawal_adds_credit",
+    "test_reverse_debit_adds_credit",
+    "test_reverse_deposit_adds_debit",
+    "test_reverse_transfer_out_adds_debit",
+    "test_original_unchanged",
+    "test_reverse_last_index",
+    "test_index_out_of_range",
+    "test_unknown_account",
+    "test_empty_account_history",
+    "test_reversal_can_itself_be_reversed"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "RVR",
+   "line": 95,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_index_out_of_range",
+    "test_negative_index_rejected",
+    "test_unknown_account",
+    "test_empty_account_history"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 95,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_index_out_of_range",
+    "test_negative_index_rejected",
+    "test_unknown_account",
+    "test_empty_account_history"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 95,
+   "desc": "'Transaction not found' -> 'XXTransaction not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_index_out_of_range",
+    "test_negative_index_rejected",
+    "test_unknown_account",
+    "test_empty_account_history"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "COI",
+   "line": 97,
+   "desc": "negate IfExp condition",
+   "status": "ok",
+   "killed_by": [
+    "test_reverse_withdrawal_adds_credit",
+    "test_reverse_debit_adds_credit",
+    "test_reverse_deposit_adds_debit",
+    "test_reverse_transfer_out_adds_debit"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 97,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_reverse_withdrawal_adds_credit",
+    "test_reverse_debit_adds_credit",
+    "test_reverse_deposit_adds_debit",
+    "test_reverse_transfer_out_adds_debit"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 97,
+   "desc": "'type' -> 'XXtypeXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_reverse_withdrawal_adds_credit",
+    "test_reverse_debit_adds_credit",
+    "test_reverse_deposit_adds_debit",
+    "test_reverse_transfer_out_adds_debit",
+    "test_original_unchanged",
+    "test_reverse_last_index",
+    "test_reversal_can_itself_be_reversed"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 97,
+   "desc": "'debit' -> 'XXdebitXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_reverse_debit_adds_credit"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 97,
+   "desc": "'withdrawal' -> 'XXwithdrawalXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_reverse_withdrawal_adds_credit",
+    "test_reversal_can_itself_be_reversed"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 97,
+   "desc": "'credit' -> 'XXcreditXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_reverse_withdrawal_adds_credit",
+    "test_reverse_debit_adds_credit"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 97,
+   "desc": "'debit' -> 'XXdebitXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_reverse_deposit_adds_debit",
+    "test_reverse_transfer_out_adds_debit",
+    "test_reversal_can_itself_be_reversed"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 99,
+   "desc": "'type' -> 'XXtypeXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_reverse_withdrawal_adds_credit",
+    "test_reverse_debit_adds_credit",
+    "test_reverse_deposit_adds_debit",
+    "test_reverse_transfer_out_adds_debit",
+    "test_reversal_can_itself_be_reversed"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 100,
+   "desc": "'amount' -> 'XXamountXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_reverse_withdrawal_adds_credit",
+    "test_reverse_deposit_adds_debit",
+    "test_reverse_last_index",
+    "test_reversal_can_itself_be_reversed"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 101,
+   "desc": "'description' -> 'XXdescriptionXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_reverse_withdrawal_adds_credit",
+    "test_reverse_last_index"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 100,
+   "desc": "'amount' -> 'XXamountXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_reverse_withdrawal_adds_credit",
+    "test_reverse_debit_adds_credit",
+    "test_reverse_deposit_adds_debit",
+    "test_reverse_transfer_out_adds_debit",
+    "test_original_unchanged",
+    "test_reverse_last_index",
+    "test_reversal_can_itself_be_reversed"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "RVR",
+   "line": 103,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_reverse_withdrawal_adds_credit",
+    "test_reverse_last_index"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "CRP",
+   "line": 103,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_reverse_withdrawal_adds_credit",
+    "test_reverse_last_index"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "CRP",
+   "line": 103,
+   "desc": "'Transaction reversed' -> 'XXTransaction reversedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_reverse_withdrawal_adds_credit"
+   ]
+  }
+ ],
+ "mutants_generated": 31
+}

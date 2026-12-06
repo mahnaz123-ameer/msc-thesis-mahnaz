@@ -1,0 +1,137 @@
+{
+ "key": "99c8e252de1345e649fbbc4940b50ba140794cea",
+ "module": "gemini/05_ride_sharing/test_05_ride_sharing__safety__stop_trip_sharing.py",
+ "target": "05_ride_sharing__safety__stop_trip_sharing",
+ "target_file": "research_projects/05_ride_sharing/safety.py",
+ "function": "stop_trip_sharing",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_stop_trip_sharing_success": "passed",
+  "test_stop_trip_sharing_not_found": "passed",
+  "test_stop_trip_sharing_empty_dict": "passed",
+  "test_stop_trip_sharing_already_inactive": "passed",
+  "test_stop_trip_sharing_none_ride_id": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 66,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_stop_trip_sharing_success",
+    "test_stop_trip_sharing_not_found",
+    "test_stop_trip_sharing_empty_dict",
+    "test_stop_trip_sharing_already_inactive",
+    "test_stop_trip_sharing_none_ride_id"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 66,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_stop_trip_sharing_success",
+    "test_stop_trip_sharing_not_found",
+    "test_stop_trip_sharing_empty_dict",
+    "test_stop_trip_sharing_already_inactive",
+    "test_stop_trip_sharing_none_ride_id"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 67,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_stop_trip_sharing_not_found",
+    "test_stop_trip_sharing_empty_dict",
+    "test_stop_trip_sharing_none_ride_id"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 67,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_stop_trip_sharing_not_found",
+    "test_stop_trip_sharing_empty_dict",
+    "test_stop_trip_sharing_none_ride_id"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 67,
+   "desc": "'No active trip sharing' -> 'XXNo active trip sharingXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_stop_trip_sharing_not_found",
+    "test_stop_trip_sharing_empty_dict",
+    "test_stop_trip_sharing_none_ride_id"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 68,
+   "desc": "'active' -> 'XXactiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_stop_trip_sharing_success"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 68,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_stop_trip_sharing_success",
+    "test_stop_trip_sharing_already_inactive"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 69,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_stop_trip_sharing_success",
+    "test_stop_trip_sharing_already_inactive"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 69,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_stop_trip_sharing_success",
+    "test_stop_trip_sharing_already_inactive"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 69,
+   "desc": "'Trip sharing stopped' -> 'XXTrip sharing stoppedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_stop_trip_sharing_success",
+    "test_stop_trip_sharing_already_inactive"
+   ]
+  }
+ ],
+ "mutants_generated": 10
+}

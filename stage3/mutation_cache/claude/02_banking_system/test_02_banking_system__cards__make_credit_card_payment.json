@@ -1,0 +1,496 @@
+{
+ "key": "f4baa14df2c5a46b18845c9d93ed0ac19d3b23ed",
+ "module": "claude/02_banking_system/test_02_banking_system__cards__make_credit_card_payment.py",
+ "target": "02_banking_system__cards__make_credit_card_payment",
+ "target_file": "research_projects/02_banking_system/cards.py",
+ "function": "make_credit_card_payment",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_partial_payment": "passed",
+  "test_full_payment": "passed",
+  "test_overpayment_floors_at_zero": "passed",
+  "test_payment_on_zero_outstanding": "passed",
+  "test_float_payment": "passed",
+  "test_zero_payment_rejected": "passed",
+  "test_negative_payment_rejected": "passed",
+  "test_debit_card_rejected": "passed",
+  "test_unknown_card": "passed",
+  "test_type_checked_before_amount": "passed",
+  "test_none_amount_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 69,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_partial_payment",
+    "test_full_payment",
+    "test_overpayment_floors_at_zero",
+    "test_payment_on_zero_outstanding",
+    "test_float_payment",
+    "test_zero_payment_rejected",
+    "test_negative_payment_rejected",
+    "test_debit_card_rejected",
+    "test_unknown_card",
+    "test_type_checked_before_amount",
+    "test_none_amount_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 69,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_partial_payment",
+    "test_full_payment",
+    "test_overpayment_floors_at_zero",
+    "test_payment_on_zero_outstanding",
+    "test_float_payment",
+    "test_zero_payment_rejected",
+    "test_negative_payment_rejected",
+    "test_debit_card_rejected",
+    "test_unknown_card",
+    "test_type_checked_before_amount",
+    "test_none_amount_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 70,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_card"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 70,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_card"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 70,
+   "desc": "'Card not found' -> 'XXCard not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_card"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 71,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_partial_payment",
+    "test_full_payment",
+    "test_overpayment_floors_at_zero",
+    "test_payment_on_zero_outstanding",
+    "test_float_payment",
+    "test_zero_payment_rejected",
+    "test_negative_payment_rejected",
+    "test_debit_card_rejected",
+    "test_type_checked_before_amount",
+    "test_none_amount_raises"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 71,
+   "desc": "NotEq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_debit_card_rejected",
+    "test_type_checked_before_amount"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 71,
+   "desc": "NotEq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_partial_payment",
+    "test_full_payment",
+    "test_overpayment_floors_at_zero",
+    "test_payment_on_zero_outstanding",
+    "test_float_payment",
+    "test_zero_payment_rejected",
+    "test_negative_payment_rejected",
+    "test_debit_card_rejected",
+    "test_type_checked_before_amount",
+    "test_none_amount_raises"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 71,
+   "desc": "NotEq -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 71,
+   "desc": "NotEq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_partial_payment",
+    "test_full_payment",
+    "test_overpayment_floors_at_zero",
+    "test_payment_on_zero_outstanding",
+    "test_float_payment",
+    "test_zero_payment_rejected",
+    "test_negative_payment_rejected",
+    "test_none_amount_raises"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 71,
+   "desc": "NotEq -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_partial_payment",
+    "test_full_payment",
+    "test_overpayment_floors_at_zero",
+    "test_payment_on_zero_outstanding",
+    "test_float_payment",
+    "test_zero_payment_rejected",
+    "test_negative_payment_rejected",
+    "test_debit_card_rejected",
+    "test_type_checked_before_amount",
+    "test_none_amount_raises"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 71,
+   "desc": "'type' -> 'XXtypeXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_partial_payment",
+    "test_full_payment",
+    "test_overpayment_floors_at_zero",
+    "test_payment_on_zero_outstanding",
+    "test_float_payment",
+    "test_zero_payment_rejected",
+    "test_negative_payment_rejected",
+    "test_debit_card_rejected",
+    "test_type_checked_before_amount",
+    "test_none_amount_raises"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 71,
+   "desc": "'credit' -> 'XXcreditXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_partial_payment",
+    "test_full_payment",
+    "test_overpayment_floors_at_zero",
+    "test_payment_on_zero_outstanding",
+    "test_float_payment",
+    "test_zero_payment_rejected",
+    "test_negative_payment_rejected",
+    "test_none_amount_raises"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "RVR",
+   "line": 72,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_debit_card_rejected",
+    "test_type_checked_before_amount"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 72,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_debit_card_rejected",
+    "test_type_checked_before_amount"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 72,
+   "desc": "'Not a credit card' -> 'XXNot a credit cardXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_debit_card_rejected",
+    "test_type_checked_before_amount"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "COI",
+   "line": 73,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_partial_payment",
+    "test_full_payment",
+    "test_overpayment_floors_at_zero",
+    "test_payment_on_zero_outstanding",
+    "test_float_payment",
+    "test_zero_payment_rejected",
+    "test_negative_payment_rejected"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 73,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_payment_rejected"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 73,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_partial_payment",
+    "test_full_payment",
+    "test_overpayment_floors_at_zero",
+    "test_payment_on_zero_outstanding",
+    "test_float_payment",
+    "test_zero_payment_rejected",
+    "test_negative_payment_rejected"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 73,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_partial_payment",
+    "test_full_payment",
+    "test_overpayment_floors_at_zero",
+    "test_payment_on_zero_outstanding",
+    "test_float_payment",
+    "test_negative_payment_rejected"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 73,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_payment_rejected"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 73,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_partial_payment",
+    "test_full_payment",
+    "test_overpayment_floors_at_zero",
+    "test_payment_on_zero_outstanding",
+    "test_float_payment",
+    "test_zero_payment_rejected",
+    "test_none_amount_raises"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 73,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_float_payment"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 73,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_payment_rejected"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "RVR",
+   "line": 74,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_payment_rejected",
+    "test_negative_payment_rejected"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 74,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_payment_rejected",
+    "test_negative_payment_rejected"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 74,
+   "desc": "'Invalid amount' -> 'XXInvalid amountXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_payment_rejected",
+    "test_negative_payment_rejected"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 75,
+   "desc": "'outstanding' -> 'XXoutstandingXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_partial_payment",
+    "test_full_payment",
+    "test_overpayment_floors_at_zero",
+    "test_float_payment"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 75,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_full_payment",
+    "test_overpayment_floors_at_zero",
+    "test_payment_on_zero_outstanding"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "CRP",
+   "line": 75,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_overpayment_floors_at_zero",
+    "test_payment_on_zero_outstanding"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "AOR",
+   "line": 75,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_partial_payment",
+    "test_full_payment",
+    "test_overpayment_floors_at_zero",
+    "test_payment_on_zero_outstanding",
+    "test_float_payment"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "CRP",
+   "line": 75,
+   "desc": "'outstanding' -> 'XXoutstandingXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_partial_payment",
+    "test_full_payment",
+    "test_overpayment_floors_at_zero",
+    "test_payment_on_zero_outstanding",
+    "test_float_payment"
+   ]
+  },
+  {
+   "id": "m032",
+   "op": "RVR",
+   "line": 76,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_partial_payment",
+    "test_full_payment",
+    "test_overpayment_floors_at_zero",
+    "test_payment_on_zero_outstanding"
+   ]
+  },
+  {
+   "id": "m033",
+   "op": "CRP",
+   "line": 76,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_partial_payment",
+    "test_full_payment",
+    "test_overpayment_floors_at_zero",
+    "test_payment_on_zero_outstanding"
+   ]
+  },
+  {
+   "id": "m034",
+   "op": "CRP",
+   "line": 76,
+   "desc": "'Payment processed' -> 'XXPayment processedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_partial_payment",
+    "test_full_payment",
+    "test_overpayment_floors_at_zero",
+    "test_payment_on_zero_outstanding"
+   ]
+  }
+ ],
+ "mutants_generated": 35
+}

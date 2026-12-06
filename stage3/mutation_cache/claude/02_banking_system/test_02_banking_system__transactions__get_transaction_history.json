@@ -1,0 +1,43 @@
+{
+ "key": "4be887714dec90344c73cbcd7766e7f093d05ada",
+ "module": "claude/02_banking_system/test_02_banking_system__transactions__get_transaction_history.py",
+ "target": "02_banking_system__transactions__get_transaction_history",
+ "target_file": "research_projects/02_banking_system/transactions.py",
+ "function": "get_transaction_history",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_returns_history_for_account": "passed",
+  "test_returns_same_list_object": "passed",
+  "test_empty_history_for_account": "passed",
+  "test_unknown_account_returns_empty_list": "passed",
+  "test_unknown_account_does_not_add_key": "passed",
+  "test_empty_history_dict": "passed",
+  "test_order_preserved": "passed",
+  "test_non_list_value_returned_as_is": "passed",
+  "test_integer_account_id": "passed",
+  "test_history_none_raises_attribute_error": "passed",
+  "test_unhashable_account_id_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 23,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_history_for_account",
+    "test_returns_same_list_object",
+    "test_empty_history_for_account",
+    "test_unknown_account_returns_empty_list",
+    "test_empty_history_dict",
+    "test_order_preserved",
+    "test_integer_account_id",
+    "test_history_none_raises_attribute_error",
+    "test_unhashable_account_id_raises_type_error"
+   ]
+  }
+ ],
+ "mutants_generated": 1
+}

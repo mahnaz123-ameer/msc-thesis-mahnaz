@@ -1,0 +1,154 @@
+{
+ "key": "c8a3ce8cfce9085b78c7eb297a098f3ab1d4a274",
+ "module": "chatgpt/01_university_management/test_01_university_management__student__transfer_student_program.py",
+ "target": "01_university_management__student__transfer_student_program",
+ "target_file": "research_projects/01_university_management/student.py",
+ "function": "transfer_student_program",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_transfer_student_program_01_normal_example": "passed",
+  "test_transfer_student_program_02_empty_students": "passed",
+  "test_transfer_student_program_03_none_input_students": "passed",
+  "test_transfer_student_program_04_unmatched_key_students": "passed",
+  "test_transfer_student_program_05_empty_string_student_id": "passed",
+  "test_transfer_student_program_06_missing_value_student_id": "passed",
+  "test_transfer_student_program_07_none_input_student_id": "passed",
+  "test_transfer_student_program_08_alternate_value_student_id": "passed",
+  "test_transfer_student_program_09_empty_string_new_program": "passed",
+  "test_transfer_student_program_10_missing_value_new_program": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 154,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_transfer_student_program_02_empty_students",
+    "test_transfer_student_program_04_unmatched_key_students",
+    "test_transfer_student_program_05_empty_string_student_id",
+    "test_transfer_student_program_06_missing_value_student_id",
+    "test_transfer_student_program_07_none_input_student_id",
+    "test_transfer_student_program_08_alternate_value_student_id"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 154,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_transfer_student_program_02_empty_students",
+    "test_transfer_student_program_04_unmatched_key_students",
+    "test_transfer_student_program_05_empty_string_student_id",
+    "test_transfer_student_program_06_missing_value_student_id",
+    "test_transfer_student_program_07_none_input_student_id",
+    "test_transfer_student_program_08_alternate_value_student_id"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 155,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_transfer_student_program_02_empty_students",
+    "test_transfer_student_program_04_unmatched_key_students",
+    "test_transfer_student_program_05_empty_string_student_id",
+    "test_transfer_student_program_06_missing_value_student_id",
+    "test_transfer_student_program_07_none_input_student_id",
+    "test_transfer_student_program_08_alternate_value_student_id"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 155,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 155,
+   "desc": "'Student not found' -> 'XXStudent not foundXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "UOD",
+   "line": 156,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "RVR",
+   "line": 157,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_transfer_student_program_09_empty_string_new_program"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 157,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 157,
+   "desc": "'Program name cannot be empty' -> 'XXProgram name cannot be emptyXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 158,
+   "desc": "'program' -> 'XXprogramXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "RVR",
+   "line": 159,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_transfer_student_program_01_normal_example",
+    "test_transfer_student_program_10_missing_value_new_program"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 159,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 159,
+   "desc": "'Program transferred' -> 'XXProgram transferredXX'",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 13
+}

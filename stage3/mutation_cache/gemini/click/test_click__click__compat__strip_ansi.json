@@ -1,0 +1,49 @@
+{
+ "key": "4532aacf3ee6a407f394848cb4009fd0df3be7a4",
+ "module": "gemini/click/test_click__click__compat__strip_ansi.py",
+ "target": "click__click._compat__strip_ansi",
+ "target_file": "research_projects/click/src/click/_compat.py",
+ "function": "strip_ansi",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_strip_ansi_normal_text": "passed",
+  "test_strip_ansi_simple_color": "passed",
+  "test_strip_ansi_complex_styles": "passed",
+  "test_strip_ansi_mixed_content": "passed",
+  "test_strip_ansi_empty_string": "passed",
+  "test_strip_ansi_no_ansi_present": "passed",
+  "test_strip_ansi_invalid_input_type": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 492,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_strip_ansi_normal_text",
+    "test_strip_ansi_simple_color",
+    "test_strip_ansi_complex_styles",
+    "test_strip_ansi_mixed_content",
+    "test_strip_ansi_empty_string",
+    "test_strip_ansi_no_ansi_present",
+    "test_strip_ansi_invalid_input_type"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 492,
+   "desc": "'' -> 'XXXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_strip_ansi_simple_color",
+    "test_strip_ansi_complex_styles",
+    "test_strip_ansi_mixed_content"
+   ]
+  }
+ ],
+ "mutants_generated": 2
+}

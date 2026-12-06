@@ -1,0 +1,384 @@
+{
+ "key": "9755db13b80c70e742e4536013dfd530627b6e06",
+ "module": "chatgpt/04_ecommerce_system/test_04_ecommerce_system__payment__calculate_cashback.py",
+ "target": "04_ecommerce_system__payment__calculate_cashback",
+ "target_file": "research_projects/04_ecommerce_system/payment.py",
+ "function": "calculate_cashback",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_calculate_cashback_01_normal_example": "passed",
+  "test_calculate_cashback_02_zero_amount": "passed",
+  "test_calculate_cashback_03_one_amount": "passed",
+  "test_calculate_cashback_04_amount": "passed",
+  "test_calculate_cashback_05_amount": "passed",
+  "test_calculate_cashback_06_negative_amount": "passed",
+  "test_calculate_cashback_07_lower_boundary_amount": "passed",
+  "test_calculate_cashback_08_upper_boundary_amount": "passed",
+  "test_calculate_cashback_09_zero_cashback_percent": "passed",
+  "test_calculate_cashback_10_one_cashback_percent": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 92,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_cashback_08_upper_boundary_amount"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 92,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_cashback_01_normal_example",
+    "test_calculate_cashback_07_lower_boundary_amount",
+    "test_calculate_cashback_08_upper_boundary_amount"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 94,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_cashback_01_normal_example",
+    "test_calculate_cashback_02_zero_amount",
+    "test_calculate_cashback_03_one_amount",
+    "test_calculate_cashback_04_amount",
+    "test_calculate_cashback_05_amount",
+    "test_calculate_cashback_06_negative_amount",
+    "test_calculate_cashback_07_lower_boundary_amount",
+    "test_calculate_cashback_08_upper_boundary_amount",
+    "test_calculate_cashback_09_zero_cashback_percent",
+    "test_calculate_cashback_10_one_cashback_percent"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "LCR",
+   "line": 94,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_cashback_02_zero_amount",
+    "test_calculate_cashback_06_negative_amount",
+    "test_calculate_cashback_09_zero_cashback_percent"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 94,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_cashback_02_zero_amount"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 94,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_cashback_01_normal_example",
+    "test_calculate_cashback_02_zero_amount",
+    "test_calculate_cashback_03_one_amount",
+    "test_calculate_cashback_04_amount",
+    "test_calculate_cashback_05_amount",
+    "test_calculate_cashback_06_negative_amount",
+    "test_calculate_cashback_07_lower_boundary_amount",
+    "test_calculate_cashback_08_upper_boundary_amount",
+    "test_calculate_cashback_10_one_cashback_percent"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 94,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_cashback_01_normal_example",
+    "test_calculate_cashback_03_one_amount",
+    "test_calculate_cashback_04_amount",
+    "test_calculate_cashback_05_amount",
+    "test_calculate_cashback_06_negative_amount",
+    "test_calculate_cashback_07_lower_boundary_amount",
+    "test_calculate_cashback_08_upper_boundary_amount",
+    "test_calculate_cashback_10_one_cashback_percent"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 94,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_cashback_06_negative_amount"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 94,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_cashback_01_normal_example",
+    "test_calculate_cashback_02_zero_amount",
+    "test_calculate_cashback_03_one_amount",
+    "test_calculate_cashback_04_amount",
+    "test_calculate_cashback_05_amount",
+    "test_calculate_cashback_07_lower_boundary_amount",
+    "test_calculate_cashback_08_upper_boundary_amount",
+    "test_calculate_cashback_10_one_cashback_percent"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 94,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_cashback_03_one_amount"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 94,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_cashback_02_zero_amount"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 94,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_cashback_09_zero_cashback_percent"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 94,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_cashback_01_normal_example",
+    "test_calculate_cashback_03_one_amount",
+    "test_calculate_cashback_04_amount",
+    "test_calculate_cashback_05_amount",
+    "test_calculate_cashback_07_lower_boundary_amount",
+    "test_calculate_cashback_08_upper_boundary_amount",
+    "test_calculate_cashback_09_zero_cashback_percent",
+    "test_calculate_cashback_10_one_cashback_percent"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 94,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_cashback_01_normal_example",
+    "test_calculate_cashback_03_one_amount",
+    "test_calculate_cashback_04_amount",
+    "test_calculate_cashback_05_amount",
+    "test_calculate_cashback_07_lower_boundary_amount",
+    "test_calculate_cashback_08_upper_boundary_amount",
+    "test_calculate_cashback_10_one_cashback_percent"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 94,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 94,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_cashback_01_normal_example",
+    "test_calculate_cashback_03_one_amount",
+    "test_calculate_cashback_04_amount",
+    "test_calculate_cashback_05_amount",
+    "test_calculate_cashback_07_lower_boundary_amount",
+    "test_calculate_cashback_08_upper_boundary_amount",
+    "test_calculate_cashback_09_zero_cashback_percent",
+    "test_calculate_cashback_10_one_cashback_percent"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 94,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_cashback_10_one_cashback_percent"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 94,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_cashback_09_zero_cashback_percent"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "RVR",
+   "line": 95,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_cashback_02_zero_amount",
+    "test_calculate_cashback_06_negative_amount",
+    "test_calculate_cashback_09_zero_cashback_percent"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 95,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_cashback_02_zero_amount",
+    "test_calculate_cashback_06_negative_amount",
+    "test_calculate_cashback_09_zero_cashback_percent"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 95,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_cashback_02_zero_amount",
+    "test_calculate_cashback_06_negative_amount",
+    "test_calculate_cashback_09_zero_cashback_percent"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "AOR",
+   "line": 96,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_cashback_01_normal_example",
+    "test_calculate_cashback_03_one_amount",
+    "test_calculate_cashback_04_amount",
+    "test_calculate_cashback_05_amount",
+    "test_calculate_cashback_07_lower_boundary_amount",
+    "test_calculate_cashback_10_one_cashback_percent"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "AOR",
+   "line": 96,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_cashback_01_normal_example",
+    "test_calculate_cashback_03_one_amount",
+    "test_calculate_cashback_04_amount",
+    "test_calculate_cashback_05_amount",
+    "test_calculate_cashback_07_lower_boundary_amount",
+    "test_calculate_cashback_10_one_cashback_percent"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 96,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_cashback_01_normal_example",
+    "test_calculate_cashback_04_amount",
+    "test_calculate_cashback_05_amount",
+    "test_calculate_cashback_07_lower_boundary_amount",
+    "test_calculate_cashback_08_upper_boundary_amount",
+    "test_calculate_cashback_10_one_cashback_percent"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 96,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_cashback_01_normal_example",
+    "test_calculate_cashback_04_amount",
+    "test_calculate_cashback_05_amount",
+    "test_calculate_cashback_07_lower_boundary_amount",
+    "test_calculate_cashback_10_one_cashback_percent"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "RVR",
+   "line": 97,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_cashback_01_normal_example",
+    "test_calculate_cashback_03_one_amount",
+    "test_calculate_cashback_04_amount",
+    "test_calculate_cashback_05_amount",
+    "test_calculate_cashback_07_lower_boundary_amount",
+    "test_calculate_cashback_08_upper_boundary_amount",
+    "test_calculate_cashback_10_one_cashback_percent"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 97,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 97,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 28
+}

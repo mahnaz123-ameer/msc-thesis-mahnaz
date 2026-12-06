@@ -1,0 +1,132 @@
+{
+ "key": "007435b52cc10420551dca319a29f35188b3f1b4",
+ "module": "claude/04_ecommerce_system/test_04_ecommerce_system__delivery__get_failed_deliveries.py",
+ "target": "04_ecommerce_system__delivery__get_failed_deliveries",
+ "target_file": "research_projects/04_ecommerce_system/delivery.py",
+ "function": "get_failed_deliveries",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_returns_only_failed": "passed",
+  "test_values_preserved": "passed",
+  "test_no_failed_returns_empty": "passed",
+  "test_empty_input": "passed",
+  "test_all_failed": "passed",
+  "test_returns_new_dict": "passed",
+  "test_case_sensitive_status": "passed",
+  "test_input_not_mutated": "passed",
+  "test_missing_status_raises_keyerror": "passed",
+  "test_none_input_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 78,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_only_failed",
+    "test_values_preserved",
+    "test_no_failed_returns_empty",
+    "test_empty_input",
+    "test_all_failed",
+    "test_case_sensitive_status",
+    "test_missing_status_raises_keyerror",
+    "test_none_input_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 78,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_only_failed",
+    "test_values_preserved",
+    "test_no_failed_returns_empty",
+    "test_all_failed",
+    "test_case_sensitive_status"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 78,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_only_failed",
+    "test_no_failed_returns_empty",
+    "test_case_sensitive_status"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 78,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_only_failed",
+    "test_values_preserved",
+    "test_no_failed_returns_empty",
+    "test_all_failed"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 78,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_no_failed_returns_empty"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 78,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_only_failed",
+    "test_values_preserved",
+    "test_no_failed_returns_empty",
+    "test_all_failed",
+    "test_case_sensitive_status"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 78,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_only_failed",
+    "test_values_preserved",
+    "test_no_failed_returns_empty",
+    "test_all_failed",
+    "test_returns_new_dict",
+    "test_case_sensitive_status",
+    "test_input_not_mutated"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 78,
+   "desc": "'failed' -> 'XXfailedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_only_failed",
+    "test_values_preserved",
+    "test_all_failed"
+   ]
+  }
+ ],
+ "mutants_generated": 8
+}

@@ -1,0 +1,441 @@
+{
+ "key": "86be0b09327e8781385f6808c6b8477dc810d667",
+ "module": "claude/02_banking_system/test_02_banking_system__interest__calculate_penalty_for_early_fd_withdrawal.py",
+ "target": "02_banking_system__interest__calculate_penalty_for_early_fd_withdrawal",
+ "target_file": "research_projects/02_banking_system/interest.py",
+ "function": "calculate_penalty_for_early_fd_withdrawal",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_default_penalty_rate": "passed",
+  "test_custom_penalty_rate": "passed",
+  "test_zero_penalty_rate": "passed",
+  "test_rate_equal_to_penalty_gives_zero": "passed",
+  "test_rate_below_penalty_clamped_to_zero": "passed",
+  "test_zero_months_held": "passed",
+  "test_result_rounded": "passed",
+  "test_zero_principal_returns_none": "passed",
+  "test_negative_principal_returns_none": "passed",
+  "test_negative_months_returns_none": "passed",
+  "test_none_principal_raises": "passed",
+  "test_none_rate_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 120,
+   "desc": "1.0 -> 2.0",
+   "status": "ok",
+   "killed_by": [
+    "test_default_penalty_rate",
+    "test_result_rounded"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 120,
+   "desc": "1.0 -> 0.0",
+   "status": "ok",
+   "killed_by": [
+    "test_default_penalty_rate",
+    "test_rate_equal_to_penalty_gives_zero",
+    "test_rate_below_penalty_clamped_to_zero",
+    "test_result_rounded"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 122,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_default_penalty_rate",
+    "test_custom_penalty_rate",
+    "test_zero_penalty_rate",
+    "test_rate_equal_to_penalty_gives_zero",
+    "test_rate_below_penalty_clamped_to_zero",
+    "test_zero_months_held",
+    "test_result_rounded",
+    "test_zero_principal_returns_none",
+    "test_negative_principal_returns_none",
+    "test_negative_months_returns_none",
+    "test_none_rate_raises"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "LCR",
+   "line": 122,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_principal_returns_none",
+    "test_negative_principal_returns_none",
+    "test_negative_months_returns_none"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 122,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_principal_returns_none"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 122,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_default_penalty_rate",
+    "test_custom_penalty_rate",
+    "test_zero_penalty_rate",
+    "test_rate_equal_to_penalty_gives_zero",
+    "test_rate_below_penalty_clamped_to_zero",
+    "test_zero_months_held",
+    "test_result_rounded",
+    "test_zero_principal_returns_none",
+    "test_negative_principal_returns_none",
+    "test_none_rate_raises"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 122,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_default_penalty_rate",
+    "test_custom_penalty_rate",
+    "test_zero_penalty_rate",
+    "test_rate_equal_to_penalty_gives_zero",
+    "test_rate_below_penalty_clamped_to_zero",
+    "test_zero_months_held",
+    "test_result_rounded",
+    "test_negative_principal_returns_none",
+    "test_none_rate_raises"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 122,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_principal_returns_none"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 122,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_default_penalty_rate",
+    "test_custom_penalty_rate",
+    "test_zero_penalty_rate",
+    "test_rate_equal_to_penalty_gives_zero",
+    "test_rate_below_penalty_clamped_to_zero",
+    "test_zero_months_held",
+    "test_result_rounded",
+    "test_zero_principal_returns_none",
+    "test_none_principal_raises",
+    "test_none_rate_raises"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 122,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 122,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_principal_returns_none"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 122,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_months_held"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 122,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_default_penalty_rate",
+    "test_custom_penalty_rate",
+    "test_zero_penalty_rate",
+    "test_rate_equal_to_penalty_gives_zero",
+    "test_rate_below_penalty_clamped_to_zero",
+    "test_result_rounded",
+    "test_negative_months_returns_none",
+    "test_none_rate_raises"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 122,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_default_penalty_rate",
+    "test_custom_penalty_rate",
+    "test_zero_penalty_rate",
+    "test_rate_equal_to_penalty_gives_zero",
+    "test_rate_below_penalty_clamped_to_zero",
+    "test_zero_months_held",
+    "test_result_rounded",
+    "test_negative_months_returns_none",
+    "test_none_rate_raises"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 122,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_months_held",
+    "test_negative_months_returns_none"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 122,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_default_penalty_rate",
+    "test_custom_penalty_rate",
+    "test_zero_penalty_rate",
+    "test_rate_equal_to_penalty_gives_zero",
+    "test_rate_below_penalty_clamped_to_zero",
+    "test_result_rounded",
+    "test_none_rate_raises"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 122,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_months_held"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 122,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_months_returns_none"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 124,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_rate_equal_to_penalty_gives_zero",
+    "test_rate_below_penalty_clamped_to_zero"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 124,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_rate_below_penalty_clamped_to_zero"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "AOR",
+   "line": 124,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_default_penalty_rate",
+    "test_custom_penalty_rate",
+    "test_rate_equal_to_penalty_gives_zero",
+    "test_rate_below_penalty_clamped_to_zero",
+    "test_result_rounded"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "AOR",
+   "line": 125,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_default_penalty_rate",
+    "test_custom_penalty_rate",
+    "test_zero_months_held",
+    "test_result_rounded"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "AOR",
+   "line": 125,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_default_penalty_rate",
+    "test_custom_penalty_rate",
+    "test_zero_penalty_rate",
+    "test_rate_equal_to_penalty_gives_zero",
+    "test_rate_below_penalty_clamped_to_zero",
+    "test_result_rounded"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "AOR",
+   "line": 125,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_default_penalty_rate",
+    "test_custom_penalty_rate",
+    "test_zero_penalty_rate",
+    "test_result_rounded"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "AOR",
+   "line": 125,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_default_penalty_rate",
+    "test_custom_penalty_rate",
+    "test_zero_penalty_rate",
+    "test_result_rounded"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 125,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_default_penalty_rate",
+    "test_custom_penalty_rate",
+    "test_zero_penalty_rate",
+    "test_result_rounded"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 125,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_default_penalty_rate",
+    "test_custom_penalty_rate",
+    "test_zero_penalty_rate",
+    "test_result_rounded"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 125,
+   "desc": "12 -> 13",
+   "status": "ok",
+   "killed_by": [
+    "test_default_penalty_rate",
+    "test_custom_penalty_rate",
+    "test_zero_penalty_rate",
+    "test_result_rounded"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 125,
+   "desc": "12 -> 11",
+   "status": "ok",
+   "killed_by": [
+    "test_default_penalty_rate",
+    "test_custom_penalty_rate",
+    "test_zero_penalty_rate",
+    "test_result_rounded"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "RVR",
+   "line": 126,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_default_penalty_rate",
+    "test_custom_penalty_rate",
+    "test_zero_penalty_rate",
+    "test_rate_equal_to_penalty_gives_zero",
+    "test_rate_below_penalty_clamped_to_zero",
+    "test_zero_months_held",
+    "test_result_rounded"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "CRP",
+   "line": 126,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m031",
+   "op": "CRP",
+   "line": 126,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 32
+}

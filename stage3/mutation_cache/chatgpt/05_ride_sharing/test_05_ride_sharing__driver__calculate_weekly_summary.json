@@ -1,0 +1,478 @@
+{
+ "key": "c27b0c45d65bd849613abf26e0a521edcc85d017",
+ "module": "chatgpt/05_ride_sharing/test_05_ride_sharing__driver__calculate_weekly_summary.py",
+ "target": "05_ride_sharing__driver__calculate_weekly_summary",
+ "target_file": "research_projects/05_ride_sharing/driver.py",
+ "function": "calculate_weekly_summary",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_calculate_weekly_summary_01_normal_example": "passed",
+  "test_calculate_weekly_summary_02_zero_rides_this_week": "passed",
+  "test_calculate_weekly_summary_03_one_rides_this_week": "passed",
+  "test_calculate_weekly_summary_04_rides_this_week": "passed",
+  "test_calculate_weekly_summary_05_negative_rides_this_week": "passed",
+  "test_calculate_weekly_summary_06_lower_boundary_rides_this_week": "passed",
+  "test_calculate_weekly_summary_07_upper_boundary_rides_this_week": "passed",
+  "test_calculate_weekly_summary_08_zero_earnings_this_week": "passed",
+  "test_calculate_weekly_summary_09_one_earnings_this_week": "passed",
+  "test_calculate_weekly_summary_10_earnings_this_week": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 153,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_weekly_summary_01_normal_example",
+    "test_calculate_weekly_summary_02_zero_rides_this_week",
+    "test_calculate_weekly_summary_03_one_rides_this_week",
+    "test_calculate_weekly_summary_04_rides_this_week",
+    "test_calculate_weekly_summary_05_negative_rides_this_week",
+    "test_calculate_weekly_summary_06_lower_boundary_rides_this_week",
+    "test_calculate_weekly_summary_07_upper_boundary_rides_this_week",
+    "test_calculate_weekly_summary_08_zero_earnings_this_week",
+    "test_calculate_weekly_summary_09_one_earnings_this_week",
+    "test_calculate_weekly_summary_10_earnings_this_week"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 153,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_weekly_summary_05_negative_rides_this_week"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 153,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_weekly_summary_02_zero_rides_this_week"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 153,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_weekly_summary_01_normal_example",
+    "test_calculate_weekly_summary_03_one_rides_this_week",
+    "test_calculate_weekly_summary_04_rides_this_week",
+    "test_calculate_weekly_summary_05_negative_rides_this_week",
+    "test_calculate_weekly_summary_06_lower_boundary_rides_this_week",
+    "test_calculate_weekly_summary_07_upper_boundary_rides_this_week",
+    "test_calculate_weekly_summary_08_zero_earnings_this_week",
+    "test_calculate_weekly_summary_09_one_earnings_this_week",
+    "test_calculate_weekly_summary_10_earnings_this_week"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 153,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_weekly_summary_01_normal_example",
+    "test_calculate_weekly_summary_02_zero_rides_this_week",
+    "test_calculate_weekly_summary_03_one_rides_this_week",
+    "test_calculate_weekly_summary_04_rides_this_week",
+    "test_calculate_weekly_summary_05_negative_rides_this_week",
+    "test_calculate_weekly_summary_06_lower_boundary_rides_this_week",
+    "test_calculate_weekly_summary_07_upper_boundary_rides_this_week",
+    "test_calculate_weekly_summary_08_zero_earnings_this_week",
+    "test_calculate_weekly_summary_09_one_earnings_this_week",
+    "test_calculate_weekly_summary_10_earnings_this_week"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 153,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_weekly_summary_02_zero_rides_this_week",
+    "test_calculate_weekly_summary_05_negative_rides_this_week"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 153,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_weekly_summary_01_normal_example",
+    "test_calculate_weekly_summary_03_one_rides_this_week",
+    "test_calculate_weekly_summary_04_rides_this_week",
+    "test_calculate_weekly_summary_06_lower_boundary_rides_this_week",
+    "test_calculate_weekly_summary_07_upper_boundary_rides_this_week",
+    "test_calculate_weekly_summary_08_zero_earnings_this_week",
+    "test_calculate_weekly_summary_09_one_earnings_this_week",
+    "test_calculate_weekly_summary_10_earnings_this_week"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 153,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_weekly_summary_02_zero_rides_this_week"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 153,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_weekly_summary_05_negative_rides_this_week"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 153,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_weekly_summary_08_zero_earnings_this_week"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 153,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_weekly_summary_01_normal_example",
+    "test_calculate_weekly_summary_02_zero_rides_this_week",
+    "test_calculate_weekly_summary_03_one_rides_this_week",
+    "test_calculate_weekly_summary_04_rides_this_week",
+    "test_calculate_weekly_summary_06_lower_boundary_rides_this_week",
+    "test_calculate_weekly_summary_07_upper_boundary_rides_this_week",
+    "test_calculate_weekly_summary_09_one_earnings_this_week",
+    "test_calculate_weekly_summary_10_earnings_this_week"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 153,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_weekly_summary_01_normal_example",
+    "test_calculate_weekly_summary_02_zero_rides_this_week",
+    "test_calculate_weekly_summary_03_one_rides_this_week",
+    "test_calculate_weekly_summary_04_rides_this_week",
+    "test_calculate_weekly_summary_06_lower_boundary_rides_this_week",
+    "test_calculate_weekly_summary_07_upper_boundary_rides_this_week",
+    "test_calculate_weekly_summary_08_zero_earnings_this_week",
+    "test_calculate_weekly_summary_09_one_earnings_this_week",
+    "test_calculate_weekly_summary_10_earnings_this_week"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 153,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_weekly_summary_08_zero_earnings_this_week"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 153,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_weekly_summary_01_normal_example",
+    "test_calculate_weekly_summary_02_zero_rides_this_week",
+    "test_calculate_weekly_summary_03_one_rides_this_week",
+    "test_calculate_weekly_summary_04_rides_this_week",
+    "test_calculate_weekly_summary_06_lower_boundary_rides_this_week",
+    "test_calculate_weekly_summary_07_upper_boundary_rides_this_week",
+    "test_calculate_weekly_summary_09_one_earnings_this_week",
+    "test_calculate_weekly_summary_10_earnings_this_week"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 153,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_weekly_summary_08_zero_earnings_this_week"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 153,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "COI",
+   "line": 155,
+   "desc": "negate IfExp condition",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_weekly_summary_01_normal_example",
+    "test_calculate_weekly_summary_02_zero_rides_this_week",
+    "test_calculate_weekly_summary_03_one_rides_this_week",
+    "test_calculate_weekly_summary_04_rides_this_week",
+    "test_calculate_weekly_summary_06_lower_boundary_rides_this_week",
+    "test_calculate_weekly_summary_07_upper_boundary_rides_this_week",
+    "test_calculate_weekly_summary_08_zero_earnings_this_week",
+    "test_calculate_weekly_summary_09_one_earnings_this_week",
+    "test_calculate_weekly_summary_10_earnings_this_week"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 155,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_weekly_summary_01_normal_example",
+    "test_calculate_weekly_summary_03_one_rides_this_week",
+    "test_calculate_weekly_summary_04_rides_this_week",
+    "test_calculate_weekly_summary_06_lower_boundary_rides_this_week",
+    "test_calculate_weekly_summary_07_upper_boundary_rides_this_week",
+    "test_calculate_weekly_summary_08_zero_earnings_this_week",
+    "test_calculate_weekly_summary_09_one_earnings_this_week",
+    "test_calculate_weekly_summary_10_earnings_this_week"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 155,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_weekly_summary_01_normal_example",
+    "test_calculate_weekly_summary_02_zero_rides_this_week",
+    "test_calculate_weekly_summary_03_one_rides_this_week",
+    "test_calculate_weekly_summary_04_rides_this_week",
+    "test_calculate_weekly_summary_06_lower_boundary_rides_this_week",
+    "test_calculate_weekly_summary_07_upper_boundary_rides_this_week",
+    "test_calculate_weekly_summary_08_zero_earnings_this_week",
+    "test_calculate_weekly_summary_09_one_earnings_this_week",
+    "test_calculate_weekly_summary_10_earnings_this_week"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 155,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_weekly_summary_02_zero_rides_this_week"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 155,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_weekly_summary_01_normal_example",
+    "test_calculate_weekly_summary_02_zero_rides_this_week",
+    "test_calculate_weekly_summary_03_one_rides_this_week",
+    "test_calculate_weekly_summary_04_rides_this_week",
+    "test_calculate_weekly_summary_06_lower_boundary_rides_this_week",
+    "test_calculate_weekly_summary_07_upper_boundary_rides_this_week",
+    "test_calculate_weekly_summary_08_zero_earnings_this_week",
+    "test_calculate_weekly_summary_09_one_earnings_this_week",
+    "test_calculate_weekly_summary_10_earnings_this_week"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 155,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 155,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_weekly_summary_03_one_rides_this_week"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 155,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_weekly_summary_02_zero_rides_this_week"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "AOR",
+   "line": 155,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_weekly_summary_01_normal_example",
+    "test_calculate_weekly_summary_03_one_rides_this_week",
+    "test_calculate_weekly_summary_04_rides_this_week",
+    "test_calculate_weekly_summary_06_lower_boundary_rides_this_week",
+    "test_calculate_weekly_summary_07_upper_boundary_rides_this_week",
+    "test_calculate_weekly_summary_08_zero_earnings_this_week",
+    "test_calculate_weekly_summary_09_one_earnings_this_week",
+    "test_calculate_weekly_summary_10_earnings_this_week"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 155,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_weekly_summary_06_lower_boundary_rides_this_week",
+    "test_calculate_weekly_summary_07_upper_boundary_rides_this_week"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 155,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_weekly_summary_06_lower_boundary_rides_this_week",
+    "test_calculate_weekly_summary_07_upper_boundary_rides_this_week"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 155,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_weekly_summary_02_zero_rides_this_week"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 155,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_weekly_summary_02_zero_rides_this_week"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "RVR",
+   "line": 156,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_weekly_summary_01_normal_example",
+    "test_calculate_weekly_summary_02_zero_rides_this_week",
+    "test_calculate_weekly_summary_03_one_rides_this_week",
+    "test_calculate_weekly_summary_04_rides_this_week",
+    "test_calculate_weekly_summary_06_lower_boundary_rides_this_week",
+    "test_calculate_weekly_summary_07_upper_boundary_rides_this_week",
+    "test_calculate_weekly_summary_08_zero_earnings_this_week",
+    "test_calculate_weekly_summary_09_one_earnings_this_week",
+    "test_calculate_weekly_summary_10_earnings_this_week"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "CRP",
+   "line": 157,
+   "desc": "'rides' -> 'XXridesXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_weekly_summary_01_normal_example",
+    "test_calculate_weekly_summary_02_zero_rides_this_week",
+    "test_calculate_weekly_summary_03_one_rides_this_week",
+    "test_calculate_weekly_summary_04_rides_this_week",
+    "test_calculate_weekly_summary_06_lower_boundary_rides_this_week",
+    "test_calculate_weekly_summary_07_upper_boundary_rides_this_week",
+    "test_calculate_weekly_summary_08_zero_earnings_this_week",
+    "test_calculate_weekly_summary_09_one_earnings_this_week",
+    "test_calculate_weekly_summary_10_earnings_this_week"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "CRP",
+   "line": 158,
+   "desc": "'earnings' -> 'XXearningsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_weekly_summary_01_normal_example",
+    "test_calculate_weekly_summary_02_zero_rides_this_week",
+    "test_calculate_weekly_summary_03_one_rides_this_week",
+    "test_calculate_weekly_summary_04_rides_this_week",
+    "test_calculate_weekly_summary_06_lower_boundary_rides_this_week",
+    "test_calculate_weekly_summary_07_upper_boundary_rides_this_week",
+    "test_calculate_weekly_summary_08_zero_earnings_this_week",
+    "test_calculate_weekly_summary_09_one_earnings_this_week",
+    "test_calculate_weekly_summary_10_earnings_this_week"
+   ]
+  },
+  {
+   "id": "m032",
+   "op": "CRP",
+   "line": 159,
+   "desc": "'avg_per_ride' -> 'XXavg_per_rideXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_weekly_summary_01_normal_example",
+    "test_calculate_weekly_summary_02_zero_rides_this_week",
+    "test_calculate_weekly_summary_03_one_rides_this_week",
+    "test_calculate_weekly_summary_04_rides_this_week",
+    "test_calculate_weekly_summary_06_lower_boundary_rides_this_week",
+    "test_calculate_weekly_summary_07_upper_boundary_rides_this_week",
+    "test_calculate_weekly_summary_08_zero_earnings_this_week",
+    "test_calculate_weekly_summary_09_one_earnings_this_week",
+    "test_calculate_weekly_summary_10_earnings_this_week"
+   ]
+  }
+ ],
+ "mutants_generated": 33
+}

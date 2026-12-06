@@ -1,0 +1,165 @@
+{
+ "key": "b7b4482c317910960d001be0f825ad95004f62d1",
+ "module": "claude/01_university_management/test_01_university_management__courses__is_credit_limit_exceeded.py",
+ "target": "01_university_management__courses__is_credit_limit_exceeded",
+ "target_file": "research_projects/01_university_management/courses.py",
+ "function": "is_credit_limit_exceeded",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_below_default_limit": "passed",
+  "test_at_default_limit_not_exceeded": "passed",
+  "test_just_above_default_limit": "passed",
+  "test_far_above_default_limit": "passed",
+  "test_zero_credits": "passed",
+  "test_float_just_above_limit": "passed",
+  "test_custom_limit_exceeded": "passed",
+  "test_custom_limit_equal_not_exceeded": "passed",
+  "test_custom_zero_limit": "passed",
+  "test_negative_credits_not_exceeded": "passed",
+  "test_boundaries_parametrized[0]": "passed",
+  "test_boundaries_parametrized[1]": "passed",
+  "test_boundaries_parametrized[2]": "passed",
+  "test_string_credits_raises": "passed",
+  "test_none_credits_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 98,
+   "desc": "24 -> 25",
+   "status": "ok",
+   "killed_by": [
+    "test_just_above_default_limit",
+    "test_float_just_above_limit",
+    "test_boundaries_parametrized[2]"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 98,
+   "desc": "24 -> 23",
+   "status": "ok",
+   "killed_by": [
+    "test_at_default_limit_not_exceeded",
+    "test_boundaries_parametrized[1]"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 100,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_below_default_limit",
+    "test_at_default_limit_not_exceeded",
+    "test_just_above_default_limit",
+    "test_far_above_default_limit",
+    "test_zero_credits",
+    "test_float_just_above_limit",
+    "test_custom_limit_exceeded",
+    "test_custom_limit_equal_not_exceeded",
+    "test_custom_zero_limit",
+    "test_negative_credits_not_exceeded",
+    "test_boundaries_parametrized[0]",
+    "test_boundaries_parametrized[1]",
+    "test_boundaries_parametrized[2]",
+    "test_string_credits_raises",
+    "test_none_credits_raises"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 100,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_below_default_limit",
+    "test_just_above_default_limit",
+    "test_far_above_default_limit",
+    "test_zero_credits",
+    "test_float_just_above_limit",
+    "test_custom_limit_exceeded",
+    "test_custom_zero_limit",
+    "test_negative_credits_not_exceeded",
+    "test_boundaries_parametrized[0]",
+    "test_boundaries_parametrized[2]"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 100,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_below_default_limit",
+    "test_at_default_limit_not_exceeded",
+    "test_just_above_default_limit",
+    "test_far_above_default_limit",
+    "test_zero_credits",
+    "test_float_just_above_limit",
+    "test_custom_limit_exceeded",
+    "test_custom_limit_equal_not_exceeded",
+    "test_custom_zero_limit",
+    "test_negative_credits_not_exceeded",
+    "test_boundaries_parametrized[0]",
+    "test_boundaries_parametrized[1]",
+    "test_boundaries_parametrized[2]"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 100,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_at_default_limit_not_exceeded",
+    "test_custom_limit_equal_not_exceeded",
+    "test_custom_zero_limit",
+    "test_boundaries_parametrized[1]"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 100,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_at_default_limit_not_exceeded",
+    "test_just_above_default_limit",
+    "test_far_above_default_limit",
+    "test_float_just_above_limit",
+    "test_custom_limit_exceeded",
+    "test_custom_limit_equal_not_exceeded",
+    "test_custom_zero_limit",
+    "test_boundaries_parametrized[1]",
+    "test_boundaries_parametrized[2]",
+    "test_string_credits_raises",
+    "test_none_credits_raises"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 100,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_below_default_limit",
+    "test_zero_credits",
+    "test_negative_credits_not_exceeded",
+    "test_boundaries_parametrized[0]",
+    "test_string_credits_raises",
+    "test_none_credits_raises"
+   ]
+  }
+ ],
+ "mutants_generated": 8
+}

@@ -1,0 +1,664 @@
+{
+ "key": "b3c0ed42bdcd34eda027dca66a3747a196590696",
+ "module": "chatgpt/02_banking_system/test_02_banking_system__interest__calculate_recurring_deposit_maturity.py",
+ "target": "02_banking_system__interest__calculate_recurring_deposit_maturity",
+ "target_file": "research_projects/02_banking_system/interest.py",
+ "function": "calculate_recurring_deposit_maturity",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_calculate_recurring_deposit_maturity_01_normal_example": "passed",
+  "test_calculate_recurring_deposit_maturity_02_zero_monthly_deposit": "passed",
+  "test_calculate_recurring_deposit_maturity_03_one_monthly_deposit": "passed",
+  "test_calculate_recurring_deposit_maturity_04_monthly_deposit": "passed",
+  "test_calculate_recurring_deposit_maturity_05_monthly_deposit": "passed",
+  "test_calculate_recurring_deposit_maturity_06_negative_monthly_deposit": "passed",
+  "test_calculate_recurring_deposit_maturity_07_lower_boundary_monthly_deposit": "passed",
+  "test_calculate_recurring_deposit_maturity_08_upper_boundary_monthly_deposit": "passed",
+  "test_calculate_recurring_deposit_maturity_09_zero_annual_rate_percent": "passed",
+  "test_calculate_recurring_deposit_maturity_10_one_annual_rate_percent": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 52,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_recurring_deposit_maturity_01_normal_example",
+    "test_calculate_recurring_deposit_maturity_02_zero_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_03_one_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_04_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_05_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_06_negative_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_07_lower_boundary_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_08_upper_boundary_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_09_zero_annual_rate_percent",
+    "test_calculate_recurring_deposit_maturity_10_one_annual_rate_percent"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 52,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_recurring_deposit_maturity_02_zero_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_06_negative_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_09_zero_annual_rate_percent"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 52,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_recurring_deposit_maturity_02_zero_monthly_deposit"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 52,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_recurring_deposit_maturity_01_normal_example",
+    "test_calculate_recurring_deposit_maturity_02_zero_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_03_one_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_04_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_05_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_06_negative_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_07_lower_boundary_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_08_upper_boundary_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_10_one_annual_rate_percent"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 52,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_recurring_deposit_maturity_01_normal_example",
+    "test_calculate_recurring_deposit_maturity_03_one_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_04_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_05_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_06_negative_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_07_lower_boundary_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_08_upper_boundary_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_10_one_annual_rate_percent"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 52,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_recurring_deposit_maturity_06_negative_monthly_deposit"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 52,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_recurring_deposit_maturity_01_normal_example",
+    "test_calculate_recurring_deposit_maturity_02_zero_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_03_one_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_04_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_05_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_07_lower_boundary_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_08_upper_boundary_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_10_one_annual_rate_percent"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 52,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_recurring_deposit_maturity_03_one_monthly_deposit"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 52,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_recurring_deposit_maturity_02_zero_monthly_deposit"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 52,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_recurring_deposit_maturity_09_zero_annual_rate_percent"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 52,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_recurring_deposit_maturity_01_normal_example",
+    "test_calculate_recurring_deposit_maturity_03_one_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_04_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_05_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_07_lower_boundary_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_08_upper_boundary_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_09_zero_annual_rate_percent",
+    "test_calculate_recurring_deposit_maturity_10_one_annual_rate_percent"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 52,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_recurring_deposit_maturity_01_normal_example",
+    "test_calculate_recurring_deposit_maturity_03_one_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_04_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_05_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_07_lower_boundary_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_08_upper_boundary_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_10_one_annual_rate_percent"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 52,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 52,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_recurring_deposit_maturity_01_normal_example",
+    "test_calculate_recurring_deposit_maturity_03_one_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_04_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_05_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_07_lower_boundary_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_08_upper_boundary_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_09_zero_annual_rate_percent",
+    "test_calculate_recurring_deposit_maturity_10_one_annual_rate_percent"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 52,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_recurring_deposit_maturity_10_one_annual_rate_percent"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 52,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_recurring_deposit_maturity_09_zero_annual_rate_percent"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "ROR",
+   "line": 52,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 52,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_recurring_deposit_maturity_01_normal_example",
+    "test_calculate_recurring_deposit_maturity_03_one_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_04_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_05_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_07_lower_boundary_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_08_upper_boundary_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_10_one_annual_rate_percent"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 52,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_recurring_deposit_maturity_01_normal_example",
+    "test_calculate_recurring_deposit_maturity_03_one_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_04_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_05_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_07_lower_boundary_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_08_upper_boundary_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_10_one_annual_rate_percent"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 52,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 52,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_recurring_deposit_maturity_01_normal_example",
+    "test_calculate_recurring_deposit_maturity_03_one_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_04_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_05_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_07_lower_boundary_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_08_upper_boundary_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_10_one_annual_rate_percent"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 52,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 52,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m023",
+   "op": "AOR",
+   "line": 54,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_recurring_deposit_maturity_01_normal_example",
+    "test_calculate_recurring_deposit_maturity_03_one_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_04_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_05_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_07_lower_boundary_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_08_upper_boundary_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_10_one_annual_rate_percent"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "AOR",
+   "line": 54,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_recurring_deposit_maturity_01_normal_example",
+    "test_calculate_recurring_deposit_maturity_03_one_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_04_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_05_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_07_lower_boundary_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_08_upper_boundary_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_10_one_annual_rate_percent"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 54,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_recurring_deposit_maturity_01_normal_example",
+    "test_calculate_recurring_deposit_maturity_03_one_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_04_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_05_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_07_lower_boundary_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_08_upper_boundary_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_10_one_annual_rate_percent"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 54,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_recurring_deposit_maturity_01_normal_example",
+    "test_calculate_recurring_deposit_maturity_03_one_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_04_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_05_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_07_lower_boundary_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_08_upper_boundary_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_10_one_annual_rate_percent"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 54,
+   "desc": "12 -> 13",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_recurring_deposit_maturity_01_normal_example",
+    "test_calculate_recurring_deposit_maturity_03_one_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_04_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_05_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_07_lower_boundary_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_08_upper_boundary_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_10_one_annual_rate_percent"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 54,
+   "desc": "12 -> 11",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_recurring_deposit_maturity_01_normal_example",
+    "test_calculate_recurring_deposit_maturity_03_one_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_04_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_05_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_07_lower_boundary_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_08_upper_boundary_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_10_one_annual_rate_percent"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "AOR",
+   "line": 55,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_recurring_deposit_maturity_01_normal_example",
+    "test_calculate_recurring_deposit_maturity_03_one_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_04_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_05_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_07_lower_boundary_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_08_upper_boundary_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_10_one_annual_rate_percent"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "AOR",
+   "line": 55,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_recurring_deposit_maturity_01_normal_example",
+    "test_calculate_recurring_deposit_maturity_03_one_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_04_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_05_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_07_lower_boundary_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_08_upper_boundary_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_10_one_annual_rate_percent"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "AOR",
+   "line": 55,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_recurring_deposit_maturity_01_normal_example",
+    "test_calculate_recurring_deposit_maturity_03_one_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_04_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_05_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_07_lower_boundary_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_08_upper_boundary_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_10_one_annual_rate_percent"
+   ]
+  },
+  {
+   "id": "m032",
+   "op": "AOR",
+   "line": 55,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_recurring_deposit_maturity_01_normal_example",
+    "test_calculate_recurring_deposit_maturity_03_one_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_04_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_05_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_07_lower_boundary_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_08_upper_boundary_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_10_one_annual_rate_percent"
+   ]
+  },
+  {
+   "id": "m033",
+   "op": "AOR",
+   "line": 55,
+   "desc": "Pow -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_recurring_deposit_maturity_01_normal_example",
+    "test_calculate_recurring_deposit_maturity_03_one_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_04_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_05_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_07_lower_boundary_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_08_upper_boundary_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_10_one_annual_rate_percent"
+   ]
+  },
+  {
+   "id": "m034",
+   "op": "AOR",
+   "line": 55,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_recurring_deposit_maturity_01_normal_example",
+    "test_calculate_recurring_deposit_maturity_03_one_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_04_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_05_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_07_lower_boundary_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_08_upper_boundary_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_10_one_annual_rate_percent"
+   ]
+  },
+  {
+   "id": "m035",
+   "op": "CRP",
+   "line": 55,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_recurring_deposit_maturity_01_normal_example",
+    "test_calculate_recurring_deposit_maturity_03_one_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_04_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_05_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_07_lower_boundary_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_08_upper_boundary_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_10_one_annual_rate_percent"
+   ]
+  },
+  {
+   "id": "m036",
+   "op": "CRP",
+   "line": 55,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_recurring_deposit_maturity_01_normal_example",
+    "test_calculate_recurring_deposit_maturity_03_one_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_04_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_05_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_07_lower_boundary_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_08_upper_boundary_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_10_one_annual_rate_percent"
+   ]
+  },
+  {
+   "id": "m037",
+   "op": "CRP",
+   "line": 55,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_recurring_deposit_maturity_01_normal_example",
+    "test_calculate_recurring_deposit_maturity_03_one_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_04_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_05_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_07_lower_boundary_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_08_upper_boundary_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_10_one_annual_rate_percent"
+   ]
+  },
+  {
+   "id": "m038",
+   "op": "CRP",
+   "line": 55,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_recurring_deposit_maturity_01_normal_example",
+    "test_calculate_recurring_deposit_maturity_03_one_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_04_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_05_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_07_lower_boundary_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_08_upper_boundary_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_10_one_annual_rate_percent"
+   ]
+  },
+  {
+   "id": "m039",
+   "op": "AOR",
+   "line": 55,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_recurring_deposit_maturity_01_normal_example",
+    "test_calculate_recurring_deposit_maturity_03_one_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_04_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_05_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_07_lower_boundary_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_08_upper_boundary_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_10_one_annual_rate_percent"
+   ]
+  },
+  {
+   "id": "m040",
+   "op": "CRP",
+   "line": 55,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_recurring_deposit_maturity_01_normal_example",
+    "test_calculate_recurring_deposit_maturity_03_one_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_04_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_05_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_07_lower_boundary_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_08_upper_boundary_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_10_one_annual_rate_percent"
+   ]
+  },
+  {
+   "id": "m041",
+   "op": "CRP",
+   "line": 55,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_recurring_deposit_maturity_01_normal_example",
+    "test_calculate_recurring_deposit_maturity_03_one_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_04_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_05_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_07_lower_boundary_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_08_upper_boundary_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_10_one_annual_rate_percent"
+   ]
+  },
+  {
+   "id": "m042",
+   "op": "RVR",
+   "line": 56,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_recurring_deposit_maturity_01_normal_example",
+    "test_calculate_recurring_deposit_maturity_03_one_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_04_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_05_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_07_lower_boundary_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_08_upper_boundary_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_10_one_annual_rate_percent"
+   ]
+  },
+  {
+   "id": "m043",
+   "op": "CRP",
+   "line": 56,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_recurring_deposit_maturity_01_normal_example",
+    "test_calculate_recurring_deposit_maturity_04_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_05_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_07_lower_boundary_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_08_upper_boundary_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_10_one_annual_rate_percent"
+   ]
+  },
+  {
+   "id": "m044",
+   "op": "CRP",
+   "line": 56,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_recurring_deposit_maturity_01_normal_example",
+    "test_calculate_recurring_deposit_maturity_03_one_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_05_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_07_lower_boundary_monthly_deposit",
+    "test_calculate_recurring_deposit_maturity_08_upper_boundary_monthly_deposit"
+   ]
+  }
+ ],
+ "mutants_generated": 45
+}

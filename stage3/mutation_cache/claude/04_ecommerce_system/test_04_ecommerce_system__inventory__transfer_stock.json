@@ -1,0 +1,184 @@
+{
+ "key": "b7a51af2141f71e5be967103149d77260381b70f",
+ "module": "claude/04_ecommerce_system/test_04_ecommerce_system__inventory__transfer_stock.py",
+ "target": "04_ecommerce_system__inventory__transfer_stock",
+ "target_file": "research_projects/04_ecommerce_system/inventory.py",
+ "function": "transfer_stock",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_transfer_success_message": "passed",
+  "test_transfer_updates_both_warehouses": "passed",
+  "test_transfer_total_stock_unchanged": "passed",
+  "test_transfer_entire_stock": "passed",
+  "test_transfer_to_new_warehouse": "passed",
+  "test_transfer_insufficient_stock": "passed",
+  "test_transfer_insufficient_stock_leaves_inventory_unchanged": "passed",
+  "test_transfer_from_unknown_warehouse": "passed",
+  "test_transfer_unknown_product": "passed",
+  "test_transfer_none_quantity_raises": "passed",
+  "test_transfer_string_quantity_raises": "passed",
+  "test_transfer_none_inventory_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 44,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_transfer_success_message",
+    "test_transfer_updates_both_warehouses",
+    "test_transfer_entire_stock",
+    "test_transfer_to_new_warehouse",
+    "test_transfer_insufficient_stock",
+    "test_transfer_insufficient_stock_leaves_inventory_unchanged",
+    "test_transfer_from_unknown_warehouse",
+    "test_transfer_unknown_product"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 44,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_transfer_entire_stock"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 44,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_transfer_success_message",
+    "test_transfer_updates_both_warehouses",
+    "test_transfer_to_new_warehouse",
+    "test_transfer_insufficient_stock",
+    "test_transfer_insufficient_stock_leaves_inventory_unchanged",
+    "test_transfer_from_unknown_warehouse",
+    "test_transfer_unknown_product"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 44,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_transfer_success_message",
+    "test_transfer_updates_both_warehouses",
+    "test_transfer_entire_stock",
+    "test_transfer_to_new_warehouse",
+    "test_transfer_insufficient_stock",
+    "test_transfer_insufficient_stock_leaves_inventory_unchanged",
+    "test_transfer_from_unknown_warehouse",
+    "test_transfer_unknown_product"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 44,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_transfer_entire_stock",
+    "test_transfer_insufficient_stock",
+    "test_transfer_insufficient_stock_leaves_inventory_unchanged",
+    "test_transfer_from_unknown_warehouse",
+    "test_transfer_unknown_product"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 44,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_transfer_success_message",
+    "test_transfer_updates_both_warehouses",
+    "test_transfer_to_new_warehouse",
+    "test_transfer_none_quantity_raises",
+    "test_transfer_string_quantity_raises"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "RVR",
+   "line": 45,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_transfer_insufficient_stock",
+    "test_transfer_from_unknown_warehouse",
+    "test_transfer_unknown_product"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 45,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_transfer_insufficient_stock",
+    "test_transfer_from_unknown_warehouse",
+    "test_transfer_unknown_product"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 45,
+   "desc": "'Insufficient stock in source warehouse' -> 'XXInsufficient stock in source ware",
+   "status": "ok",
+   "killed_by": [
+    "test_transfer_insufficient_stock",
+    "test_transfer_from_unknown_warehouse",
+    "test_transfer_unknown_product"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "RVR",
+   "line": 48,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_transfer_success_message",
+    "test_transfer_entire_stock",
+    "test_transfer_to_new_warehouse"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 48,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_transfer_success_message",
+    "test_transfer_entire_stock",
+    "test_transfer_to_new_warehouse"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 48,
+   "desc": "'Stock transferred' -> 'XXStock transferredXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_transfer_success_message"
+   ]
+  }
+ ],
+ "mutants_generated": 12
+}

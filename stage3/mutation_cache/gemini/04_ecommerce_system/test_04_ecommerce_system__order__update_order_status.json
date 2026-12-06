@@ -1,0 +1,623 @@
+{
+ "key": "a1e502dec7f8fb555254f62d90b3e19be157c864",
+ "module": "gemini/04_ecommerce_system/test_04_ecommerce_system__order__update_order_status.py",
+ "target": "04_ecommerce_system__order__update_order_status",
+ "target_file": "research_projects/04_ecommerce_system/order.py",
+ "function": "update_order_status",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_update_to_every_valid_status[0]": "passed",
+  "test_update_to_every_valid_status[1]": "passed",
+  "test_update_to_every_valid_status[2]": "passed",
+  "test_update_to_every_valid_status[3]": "passed",
+  "test_update_to_every_valid_status[4]": "passed",
+  "test_update_to_every_valid_status[5]": "passed",
+  "test_update_to_every_valid_status[6]": "passed",
+  "test_update_to_every_valid_status[7]": "passed",
+  "test_update_status_to_same_status": "passed",
+  "test_update_does_not_modify_other_orders": "passed",
+  "test_update_non_cancelled_terminal_statuses": "passed",
+  "test_update_with_integer_order_id": "passed",
+  "test_order_not_found_in_empty_orders": "passed",
+  "test_order_not_found_with_nonexistent_id": "passed",
+  "test_order_not_found_checked_before_invalid_status": "passed",
+  "test_invalid_status_rejected[0]": "passed",
+  "test_invalid_status_rejected[1]": "passed",
+  "test_invalid_status_rejected[2]": "passed",
+  "test_invalid_status_rejected[3]": "passed",
+  "test_invalid_status_rejected[4]": "passed",
+  "test_invalid_status_rejected[5]": "passed",
+  "test_invalid_status_rejected[6]": "passed",
+  "test_invalid_status_rejected[7]": "passed",
+  "test_invalid_status_rejected[8]": "passed",
+  "test_cannot_update_cancelled_order": "passed",
+  "test_cannot_update_cancelled_order_even_to_cancelled": "passed",
+  "test_invalid_status_checked_before_cancelled_order": "passed",
+  "test_cancel_then_attempt_further_update": "passed",
+  "test_missing_status_key_raises_key_error": "passed",
+  "test_none_orders_raises_type_error": "passed",
+  "test_unhashable_order_id_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 38,
+   "desc": "'placed' -> 'XXplacedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_update_to_every_valid_status[0]"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 38,
+   "desc": "'confirmed' -> 'XXconfirmedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_update_to_every_valid_status[1]",
+    "test_update_status_to_same_status",
+    "test_update_with_integer_order_id",
+    "test_cancel_then_attempt_further_update",
+    "test_missing_status_key_raises_key_error"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 38,
+   "desc": "'packed' -> 'XXpackedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_update_to_every_valid_status[2]",
+    "test_update_does_not_modify_other_orders"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 38,
+   "desc": "'shipped' -> 'XXshippedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_update_to_every_valid_status[3]",
+    "test_cannot_update_cancelled_order"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 38,
+   "desc": "'out_for_delivery' -> 'XXout_for_deliveryXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_update_to_every_valid_status[4]"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 38,
+   "desc": "'delivered' -> 'XXdeliveredXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_update_to_every_valid_status[5]"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 38,
+   "desc": "'cancelled' -> 'XXcancelledXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_update_to_every_valid_status[6]",
+    "test_cannot_update_cancelled_order_even_to_cancelled",
+    "test_cancel_then_attempt_further_update"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 38,
+   "desc": "'returned' -> 'XXreturnedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_update_to_every_valid_status[7]",
+    "test_update_non_cancelled_terminal_statuses"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "COI",
+   "line": 39,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_update_to_every_valid_status[0]",
+    "test_update_to_every_valid_status[1]",
+    "test_update_to_every_valid_status[2]",
+    "test_update_to_every_valid_status[3]",
+    "test_update_to_every_valid_status[4]",
+    "test_update_to_every_valid_status[5]",
+    "test_update_to_every_valid_status[6]",
+    "test_update_to_every_valid_status[7]",
+    "test_update_status_to_same_status",
+    "test_update_does_not_modify_other_orders",
+    "test_update_non_cancelled_terminal_statuses",
+    "test_update_with_integer_order_id",
+    "test_order_not_found_in_empty_orders",
+    "test_order_not_found_with_nonexistent_id",
+    "test_order_not_found_checked_before_invalid_status",
+    "test_invalid_status_rejected[0]",
+    "test_invalid_status_rejected[1]",
+    "test_invalid_status_rejected[2]",
+    "test_invalid_status_rejected[3]",
+    "test_invalid_status_rejected[4]",
+    "test_invalid_status_rejected[5]",
+    "test_invalid_status_rejected[6]",
+    "test_invalid_status_rejected[7]",
+    "test_invalid_status_rejected[8]",
+    "test_cannot_update_cancelled_order",
+    "test_cannot_update_cancelled_order_even_to_cancelled",
+    "test_invalid_status_checked_before_cancelled_order",
+    "test_cancel_then_attempt_further_update",
+    "test_missing_status_key_raises_key_error"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 39,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_update_to_every_valid_status[0]",
+    "test_update_to_every_valid_status[1]",
+    "test_update_to_every_valid_status[2]",
+    "test_update_to_every_valid_status[3]",
+    "test_update_to_every_valid_status[4]",
+    "test_update_to_every_valid_status[5]",
+    "test_update_to_every_valid_status[6]",
+    "test_update_to_every_valid_status[7]",
+    "test_update_status_to_same_status",
+    "test_update_does_not_modify_other_orders",
+    "test_update_non_cancelled_terminal_statuses",
+    "test_update_with_integer_order_id",
+    "test_order_not_found_in_empty_orders",
+    "test_order_not_found_with_nonexistent_id",
+    "test_order_not_found_checked_before_invalid_status",
+    "test_invalid_status_rejected[0]",
+    "test_invalid_status_rejected[1]",
+    "test_invalid_status_rejected[2]",
+    "test_invalid_status_rejected[3]",
+    "test_invalid_status_rejected[4]",
+    "test_invalid_status_rejected[5]",
+    "test_invalid_status_rejected[6]",
+    "test_invalid_status_rejected[7]",
+    "test_invalid_status_rejected[8]",
+    "test_cannot_update_cancelled_order",
+    "test_cannot_update_cancelled_order_even_to_cancelled",
+    "test_invalid_status_checked_before_cancelled_order",
+    "test_cancel_then_attempt_further_update",
+    "test_missing_status_key_raises_key_error"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "RVR",
+   "line": 40,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_order_not_found_in_empty_orders",
+    "test_order_not_found_with_nonexistent_id",
+    "test_order_not_found_checked_before_invalid_status"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 40,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_order_not_found_in_empty_orders",
+    "test_order_not_found_with_nonexistent_id",
+    "test_order_not_found_checked_before_invalid_status"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 40,
+   "desc": "'Order not found' -> 'XXOrder not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_order_not_found_in_empty_orders",
+    "test_order_not_found_with_nonexistent_id",
+    "test_order_not_found_checked_before_invalid_status"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "COI",
+   "line": 41,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_update_to_every_valid_status[0]",
+    "test_update_to_every_valid_status[1]",
+    "test_update_to_every_valid_status[2]",
+    "test_update_to_every_valid_status[3]",
+    "test_update_to_every_valid_status[4]",
+    "test_update_to_every_valid_status[5]",
+    "test_update_to_every_valid_status[6]",
+    "test_update_to_every_valid_status[7]",
+    "test_update_status_to_same_status",
+    "test_update_does_not_modify_other_orders",
+    "test_update_non_cancelled_terminal_statuses",
+    "test_update_with_integer_order_id",
+    "test_invalid_status_rejected[0]",
+    "test_invalid_status_rejected[1]",
+    "test_invalid_status_rejected[2]",
+    "test_invalid_status_rejected[3]",
+    "test_invalid_status_rejected[4]",
+    "test_invalid_status_rejected[5]",
+    "test_invalid_status_rejected[6]",
+    "test_invalid_status_rejected[7]",
+    "test_invalid_status_rejected[8]",
+    "test_cannot_update_cancelled_order",
+    "test_cannot_update_cancelled_order_even_to_cancelled",
+    "test_invalid_status_checked_before_cancelled_order",
+    "test_cancel_then_attempt_further_update",
+    "test_missing_status_key_raises_key_error"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 41,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_update_to_every_valid_status[0]",
+    "test_update_to_every_valid_status[1]",
+    "test_update_to_every_valid_status[2]",
+    "test_update_to_every_valid_status[3]",
+    "test_update_to_every_valid_status[4]",
+    "test_update_to_every_valid_status[5]",
+    "test_update_to_every_valid_status[6]",
+    "test_update_to_every_valid_status[7]",
+    "test_update_status_to_same_status",
+    "test_update_does_not_modify_other_orders",
+    "test_update_non_cancelled_terminal_statuses",
+    "test_update_with_integer_order_id",
+    "test_invalid_status_rejected[0]",
+    "test_invalid_status_rejected[1]",
+    "test_invalid_status_rejected[2]",
+    "test_invalid_status_rejected[3]",
+    "test_invalid_status_rejected[4]",
+    "test_invalid_status_rejected[5]",
+    "test_invalid_status_rejected[6]",
+    "test_invalid_status_rejected[7]",
+    "test_invalid_status_rejected[8]",
+    "test_cannot_update_cancelled_order",
+    "test_cannot_update_cancelled_order_even_to_cancelled",
+    "test_invalid_status_checked_before_cancelled_order",
+    "test_cancel_then_attempt_further_update",
+    "test_missing_status_key_raises_key_error"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "RVR",
+   "line": 42,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_status_rejected[0]",
+    "test_invalid_status_rejected[1]",
+    "test_invalid_status_rejected[2]",
+    "test_invalid_status_rejected[3]",
+    "test_invalid_status_rejected[4]",
+    "test_invalid_status_rejected[5]",
+    "test_invalid_status_rejected[6]",
+    "test_invalid_status_rejected[7]",
+    "test_invalid_status_rejected[8]",
+    "test_invalid_status_checked_before_cancelled_order"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 42,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_status_rejected[0]",
+    "test_invalid_status_rejected[1]",
+    "test_invalid_status_rejected[2]",
+    "test_invalid_status_rejected[3]",
+    "test_invalid_status_rejected[4]",
+    "test_invalid_status_rejected[5]",
+    "test_invalid_status_rejected[6]",
+    "test_invalid_status_rejected[7]",
+    "test_invalid_status_rejected[8]",
+    "test_invalid_status_checked_before_cancelled_order"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 42,
+   "desc": "'Invalid status' -> 'XXInvalid statusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_status_rejected[0]",
+    "test_invalid_status_rejected[1]",
+    "test_invalid_status_rejected[2]",
+    "test_invalid_status_rejected[3]",
+    "test_invalid_status_rejected[4]",
+    "test_invalid_status_rejected[5]",
+    "test_invalid_status_rejected[6]",
+    "test_invalid_status_rejected[7]",
+    "test_invalid_status_rejected[8]",
+    "test_invalid_status_checked_before_cancelled_order"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "COI",
+   "line": 43,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_update_to_every_valid_status[0]",
+    "test_update_to_every_valid_status[1]",
+    "test_update_to_every_valid_status[2]",
+    "test_update_to_every_valid_status[3]",
+    "test_update_to_every_valid_status[4]",
+    "test_update_to_every_valid_status[5]",
+    "test_update_to_every_valid_status[6]",
+    "test_update_to_every_valid_status[7]",
+    "test_update_status_to_same_status",
+    "test_update_does_not_modify_other_orders",
+    "test_update_non_cancelled_terminal_statuses",
+    "test_update_with_integer_order_id",
+    "test_cannot_update_cancelled_order",
+    "test_cannot_update_cancelled_order_even_to_cancelled",
+    "test_cancel_then_attempt_further_update"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 43,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_cannot_update_cancelled_order",
+    "test_cannot_update_cancelled_order_even_to_cancelled",
+    "test_cancel_then_attempt_further_update"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 43,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 43,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_update_to_every_valid_status[0]",
+    "test_update_to_every_valid_status[1]",
+    "test_update_to_every_valid_status[2]",
+    "test_update_to_every_valid_status[3]",
+    "test_update_to_every_valid_status[4]",
+    "test_update_to_every_valid_status[5]",
+    "test_update_to_every_valid_status[6]",
+    "test_update_to_every_valid_status[7]",
+    "test_update_status_to_same_status",
+    "test_update_does_not_modify_other_orders",
+    "test_update_non_cancelled_terminal_statuses",
+    "test_update_with_integer_order_id",
+    "test_cannot_update_cancelled_order",
+    "test_cannot_update_cancelled_order_even_to_cancelled",
+    "test_cancel_then_attempt_further_update"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "ROR",
+   "line": 43,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_update_to_every_valid_status[0]",
+    "test_update_to_every_valid_status[1]",
+    "test_update_to_every_valid_status[2]",
+    "test_update_to_every_valid_status[3]",
+    "test_update_to_every_valid_status[4]",
+    "test_update_to_every_valid_status[5]",
+    "test_update_to_every_valid_status[6]",
+    "test_update_to_every_valid_status[7]",
+    "test_update_status_to_same_status",
+    "test_update_does_not_modify_other_orders",
+    "test_update_non_cancelled_terminal_statuses",
+    "test_update_with_integer_order_id",
+    "test_cancel_then_attempt_further_update"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "ROR",
+   "line": 43,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_update_to_every_valid_status[0]",
+    "test_update_to_every_valid_status[1]",
+    "test_update_to_every_valid_status[2]",
+    "test_update_to_every_valid_status[3]",
+    "test_update_to_every_valid_status[4]",
+    "test_update_to_every_valid_status[5]",
+    "test_update_to_every_valid_status[6]",
+    "test_update_to_every_valid_status[7]",
+    "test_update_status_to_same_status",
+    "test_update_does_not_modify_other_orders",
+    "test_update_non_cancelled_terminal_statuses",
+    "test_update_with_integer_order_id",
+    "test_cannot_update_cancelled_order",
+    "test_cannot_update_cancelled_order_even_to_cancelled",
+    "test_cancel_then_attempt_further_update"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 43,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_update_to_every_valid_status[0]",
+    "test_update_to_every_valid_status[1]",
+    "test_update_to_every_valid_status[2]",
+    "test_update_to_every_valid_status[3]",
+    "test_update_to_every_valid_status[4]",
+    "test_update_to_every_valid_status[5]",
+    "test_update_to_every_valid_status[6]",
+    "test_update_to_every_valid_status[7]",
+    "test_update_status_to_same_status",
+    "test_update_does_not_modify_other_orders",
+    "test_update_non_cancelled_terminal_statuses",
+    "test_update_with_integer_order_id",
+    "test_cannot_update_cancelled_order",
+    "test_cannot_update_cancelled_order_even_to_cancelled",
+    "test_cancel_then_attempt_further_update"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 43,
+   "desc": "'cancelled' -> 'XXcancelledXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_cannot_update_cancelled_order",
+    "test_cannot_update_cancelled_order_even_to_cancelled",
+    "test_cancel_then_attempt_further_update"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "RVR",
+   "line": 44,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_cannot_update_cancelled_order",
+    "test_cannot_update_cancelled_order_even_to_cancelled",
+    "test_cancel_then_attempt_further_update"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 44,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_cannot_update_cancelled_order",
+    "test_cannot_update_cancelled_order_even_to_cancelled",
+    "test_cancel_then_attempt_further_update"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 44,
+   "desc": "'Cannot update cancelled order' -> 'XXCannot update cancelled orderXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_cannot_update_cancelled_order",
+    "test_cannot_update_cancelled_order_even_to_cancelled",
+    "test_cancel_then_attempt_further_update"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "CRP",
+   "line": 45,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_update_to_every_valid_status[1]",
+    "test_update_to_every_valid_status[2]",
+    "test_update_to_every_valid_status[3]",
+    "test_update_to_every_valid_status[4]",
+    "test_update_to_every_valid_status[5]",
+    "test_update_to_every_valid_status[6]",
+    "test_update_to_every_valid_status[7]",
+    "test_update_does_not_modify_other_orders",
+    "test_update_non_cancelled_terminal_statuses",
+    "test_update_with_integer_order_id",
+    "test_cancel_then_attempt_further_update"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "RVR",
+   "line": 46,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_update_to_every_valid_status[0]",
+    "test_update_to_every_valid_status[1]",
+    "test_update_to_every_valid_status[2]",
+    "test_update_to_every_valid_status[3]",
+    "test_update_to_every_valid_status[4]",
+    "test_update_to_every_valid_status[5]",
+    "test_update_to_every_valid_status[6]",
+    "test_update_to_every_valid_status[7]",
+    "test_update_status_to_same_status",
+    "test_update_does_not_modify_other_orders",
+    "test_update_non_cancelled_terminal_statuses",
+    "test_update_with_integer_order_id",
+    "test_cancel_then_attempt_further_update"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "CRP",
+   "line": 46,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_update_to_every_valid_status[0]",
+    "test_update_to_every_valid_status[1]",
+    "test_update_to_every_valid_status[2]",
+    "test_update_to_every_valid_status[3]",
+    "test_update_to_every_valid_status[4]",
+    "test_update_to_every_valid_status[5]",
+    "test_update_to_every_valid_status[6]",
+    "test_update_to_every_valid_status[7]",
+    "test_update_status_to_same_status",
+    "test_update_does_not_modify_other_orders",
+    "test_update_non_cancelled_terminal_statuses",
+    "test_update_with_integer_order_id",
+    "test_cancel_then_attempt_further_update"
+   ]
+  }
+ ],
+ "mutants_generated": 32
+}

@@ -1,0 +1,154 @@
+{
+ "key": "570d7deaa2a129391c73c19c6354f4bdc6765172",
+ "module": "claude/01_university_management/test_01_university_management__staff__is_overloaded.py",
+ "target": "01_university_management__staff__is_overloaded",
+ "target_file": "research_projects/01_university_management/staff.py",
+ "function": "is_overloaded",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_below_default_max": "passed",
+  "test_at_default_max_not_overloaded": "passed",
+  "test_just_above_default_max": "passed",
+  "test_float_just_above_max": "passed",
+  "test_zero_workload": "passed",
+  "test_custom_max_exceeded": "passed",
+  "test_custom_max_equal": "passed",
+  "test_boundaries[0]": "passed",
+  "test_boundaries[1]": "passed",
+  "test_boundaries[2]": "passed",
+  "test_negative_workload": "passed",
+  "test_none_workload_raises": "passed",
+  "test_string_workload_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 91,
+   "desc": "18 -> 19",
+   "status": "ok",
+   "killed_by": [
+    "test_just_above_default_max",
+    "test_float_just_above_max",
+    "test_boundaries[2]"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 91,
+   "desc": "18 -> 17",
+   "status": "ok",
+   "killed_by": [
+    "test_at_default_max_not_overloaded",
+    "test_boundaries[1]"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 93,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_below_default_max",
+    "test_at_default_max_not_overloaded",
+    "test_just_above_default_max",
+    "test_float_just_above_max",
+    "test_zero_workload",
+    "test_custom_max_exceeded",
+    "test_custom_max_equal",
+    "test_boundaries[0]",
+    "test_boundaries[1]",
+    "test_boundaries[2]",
+    "test_negative_workload",
+    "test_none_workload_raises",
+    "test_string_workload_raises"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 93,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_below_default_max",
+    "test_just_above_default_max",
+    "test_float_just_above_max",
+    "test_zero_workload",
+    "test_custom_max_exceeded",
+    "test_boundaries[0]",
+    "test_boundaries[2]",
+    "test_negative_workload"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 93,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_below_default_max",
+    "test_at_default_max_not_overloaded",
+    "test_just_above_default_max",
+    "test_float_just_above_max",
+    "test_zero_workload",
+    "test_custom_max_exceeded",
+    "test_custom_max_equal",
+    "test_boundaries[0]",
+    "test_boundaries[1]",
+    "test_boundaries[2]",
+    "test_negative_workload"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 93,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_at_default_max_not_overloaded",
+    "test_custom_max_equal",
+    "test_boundaries[1]"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 93,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_at_default_max_not_overloaded",
+    "test_just_above_default_max",
+    "test_float_just_above_max",
+    "test_custom_max_exceeded",
+    "test_custom_max_equal",
+    "test_boundaries[1]",
+    "test_boundaries[2]",
+    "test_none_workload_raises",
+    "test_string_workload_raises"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 93,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_below_default_max",
+    "test_zero_workload",
+    "test_boundaries[0]",
+    "test_negative_workload",
+    "test_none_workload_raises",
+    "test_string_workload_raises"
+   ]
+  }
+ ],
+ "mutants_generated": 8
+}

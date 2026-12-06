@@ -1,0 +1,137 @@
+{
+ "key": "e9b21e502d8014adfc84438efa4ff1d6b875b18f",
+ "module": "gemini/03_hospital_management/test_03_hospital_management__doctor__deactivate_doctor.py",
+ "target": "03_hospital_management__doctor__deactivate_doctor",
+ "target_file": "research_projects/03_hospital_management/doctor.py",
+ "function": "deactivate_doctor",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_deactivate_existing_doctor": "passed",
+  "test_deactivate_already_inactive_doctor": "passed",
+  "test_deactivate_nonexistent_doctor": "passed",
+  "test_deactivate_empty_doctors_dict": "passed",
+  "test_deactivate_with_none_doctor_id": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 92,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_existing_doctor",
+    "test_deactivate_already_inactive_doctor",
+    "test_deactivate_nonexistent_doctor",
+    "test_deactivate_empty_doctors_dict",
+    "test_deactivate_with_none_doctor_id"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 92,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_existing_doctor",
+    "test_deactivate_already_inactive_doctor",
+    "test_deactivate_nonexistent_doctor",
+    "test_deactivate_empty_doctors_dict",
+    "test_deactivate_with_none_doctor_id"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 93,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_nonexistent_doctor",
+    "test_deactivate_empty_doctors_dict",
+    "test_deactivate_with_none_doctor_id"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 93,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_nonexistent_doctor",
+    "test_deactivate_empty_doctors_dict",
+    "test_deactivate_with_none_doctor_id"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 93,
+   "desc": "'Doctor not found' -> 'XXDoctor not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_nonexistent_doctor",
+    "test_deactivate_empty_doctors_dict",
+    "test_deactivate_with_none_doctor_id"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 94,
+   "desc": "'active' -> 'XXactiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_existing_doctor"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 94,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_existing_doctor",
+    "test_deactivate_already_inactive_doctor"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 95,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_existing_doctor",
+    "test_deactivate_already_inactive_doctor"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 95,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_existing_doctor",
+    "test_deactivate_already_inactive_doctor"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 95,
+   "desc": "'Doctor deactivated' -> 'XXDoctor deactivatedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_existing_doctor",
+    "test_deactivate_already_inactive_doctor"
+   ]
+  }
+ ],
+ "mutants_generated": 10
+}

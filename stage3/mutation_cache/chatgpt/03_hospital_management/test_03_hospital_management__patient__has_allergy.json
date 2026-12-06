@@ -1,0 +1,93 @@
+{
+ "key": "9f65d6c8229cf83585bd9f326ce2f35ea5cc4aa0",
+ "module": "chatgpt/03_hospital_management/test_03_hospital_management__patient__has_allergy.py",
+ "target": "03_hospital_management__patient__has_allergy",
+ "target_file": "research_projects/03_hospital_management/patient.py",
+ "function": "has_allergy",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_has_allergy_case_1": "passed",
+  "test_has_allergy_case_2": "passed",
+  "test_has_allergy_case_3": "passed",
+  "test_has_allergy_case_4": "passed",
+  "test_has_allergy_case_5": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 71,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_has_allergy_case_2",
+    "test_has_allergy_case_3",
+    "test_has_allergy_case_4"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 71,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_has_allergy_case_2",
+    "test_has_allergy_case_3",
+    "test_has_allergy_case_4"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 72,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_has_allergy_case_2",
+    "test_has_allergy_case_3",
+    "test_has_allergy_case_4"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 72,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 73,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_has_allergy_case_1",
+    "test_has_allergy_case_5"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 73,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 73,
+   "desc": "'allergies' -> 'XXallergiesXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_has_allergy_case_1",
+    "test_has_allergy_case_5"
+   ]
+  }
+ ],
+ "mutants_generated": 7
+}

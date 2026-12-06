@@ -1,0 +1,177 @@
+{
+ "key": "b52be2dbda2a83481673e68696b1f417ac4c53ae",
+ "module": "chatgpt/03_hospital_management/test_03_hospital_management__patient__add_allergy.py",
+ "target": "03_hospital_management__patient__add_allergy",
+ "target_file": "research_projects/03_hospital_management/patient.py",
+ "function": "add_allergy",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_add_allergy_01_normal_example": "passed",
+  "test_add_allergy_02_empty_patients": "passed",
+  "test_add_allergy_03_none_input_patients": "passed",
+  "test_add_allergy_04_unmatched_key_patients": "passed",
+  "test_add_allergy_05_empty_string_patient_id": "passed",
+  "test_add_allergy_06_missing_value_patient_id": "passed",
+  "test_add_allergy_07_none_input_patient_id": "passed",
+  "test_add_allergy_08_alternate_value_patient_id": "passed",
+  "test_add_allergy_09_empty_string_allergy": "passed",
+  "test_add_allergy_10_missing_value_allergy": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 61,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_add_allergy_02_empty_patients",
+    "test_add_allergy_04_unmatched_key_patients",
+    "test_add_allergy_05_empty_string_patient_id",
+    "test_add_allergy_06_missing_value_patient_id",
+    "test_add_allergy_07_none_input_patient_id",
+    "test_add_allergy_08_alternate_value_patient_id"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 61,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_add_allergy_02_empty_patients",
+    "test_add_allergy_04_unmatched_key_patients",
+    "test_add_allergy_05_empty_string_patient_id",
+    "test_add_allergy_06_missing_value_patient_id",
+    "test_add_allergy_07_none_input_patient_id",
+    "test_add_allergy_08_alternate_value_patient_id"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 62,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_add_allergy_02_empty_patients",
+    "test_add_allergy_04_unmatched_key_patients",
+    "test_add_allergy_05_empty_string_patient_id",
+    "test_add_allergy_06_missing_value_patient_id",
+    "test_add_allergy_07_none_input_patient_id",
+    "test_add_allergy_08_alternate_value_patient_id"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 62,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 62,
+   "desc": "'Patient not found' -> 'XXPatient not foundXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 63,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 63,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 63,
+   "desc": "'allergies' -> 'XXallergiesXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_add_allergy_01_normal_example",
+    "test_add_allergy_09_empty_string_allergy",
+    "test_add_allergy_10_missing_value_allergy"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "RVR",
+   "line": 64,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 64,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 64,
+   "desc": "'Allergy already recorded' -> 'XXAllergy already recordedXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 65,
+   "desc": "'allergies' -> 'XXallergiesXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_add_allergy_01_normal_example",
+    "test_add_allergy_09_empty_string_allergy",
+    "test_add_allergy_10_missing_value_allergy"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "RVR",
+   "line": 66,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_add_allergy_01_normal_example",
+    "test_add_allergy_09_empty_string_allergy",
+    "test_add_allergy_10_missing_value_allergy"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 66,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 66,
+   "desc": "'Allergy recorded' -> 'XXAllergy recordedXX'",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 15
+}

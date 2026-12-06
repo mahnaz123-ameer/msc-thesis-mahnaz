@@ -1,0 +1,143 @@
+{
+ "key": "e1efb8884462135dfc16526f91eaef2d8d05d305",
+ "module": "gemini/01_university_management/test_01_university_management__grades__calculate_pass_rate.py",
+ "target": "01_university_management__grades__calculate_pass_rate",
+ "target_file": "research_projects/01_university_management/grades.py",
+ "function": "calculate_pass_rate",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_normal_pass_rate": "passed",
+  "test_empty_list": "passed",
+  "test_all_passed": "passed",
+  "test_all_failed": "passed",
+  "test_rounding": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "UOD",
+   "line": 117,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_pass_rate",
+    "test_empty_list",
+    "test_all_passed",
+    "test_rounding"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "RVR",
+   "line": 118,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_list"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 118,
+   "desc": "0.0 -> 1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_list"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 118,
+   "desc": "0.0 -> -1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_list"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 120,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_pass_rate",
+    "test_all_passed",
+    "test_all_failed",
+    "test_rounding"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "AOR",
+   "line": 120,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_pass_rate",
+    "test_all_passed",
+    "test_rounding"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "AOR",
+   "line": 120,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_pass_rate",
+    "test_all_passed",
+    "test_rounding"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 120,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_pass_rate",
+    "test_all_passed",
+    "test_rounding"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 120,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_pass_rate",
+    "test_all_passed",
+    "test_rounding"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 120,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_rounding"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 120,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_rounding"
+   ]
+  }
+ ],
+ "mutants_generated": 11
+}

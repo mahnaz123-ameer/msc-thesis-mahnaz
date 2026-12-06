@@ -1,0 +1,338 @@
+{
+ "key": "fcd8fda0f60bc1057ee4e737b8d8ae5e230331fd",
+ "module": "chatgpt/01_university_management/test_01_university_management__attendance__has_consecutive_absences.py",
+ "target": "01_university_management__attendance__has_consecutive_absences",
+ "target_file": "research_projects/01_university_management/attendance.py",
+ "function": "has_consecutive_absences",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_has_consecutive_absences_01_normal_example": "passed",
+  "test_has_consecutive_absences_02_empty_records": "passed",
+  "test_has_consecutive_absences_03_none_input_records": "passed",
+  "test_has_consecutive_absences_04_unmatched_key_records": "passed",
+  "test_has_consecutive_absences_05_empty_string_student_id": "passed",
+  "test_has_consecutive_absences_06_missing_value_student_id": "passed",
+  "test_has_consecutive_absences_07_none_input_student_id": "passed",
+  "test_has_consecutive_absences_08_alternate_value_student_id": "passed",
+  "test_has_consecutive_absences_09_empty_string_course_id": "passed",
+  "test_has_consecutive_absences_10_missing_value_course_id": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 140,
+   "desc": "3 -> 4",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 140,
+   "desc": "3 -> 2",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 142,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_has_consecutive_absences_02_empty_records",
+    "test_has_consecutive_absences_04_unmatched_key_records",
+    "test_has_consecutive_absences_05_empty_string_student_id",
+    "test_has_consecutive_absences_06_missing_value_student_id",
+    "test_has_consecutive_absences_07_none_input_student_id",
+    "test_has_consecutive_absences_08_alternate_value_student_id",
+    "test_has_consecutive_absences_09_empty_string_course_id",
+    "test_has_consecutive_absences_10_missing_value_course_id"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "LCR",
+   "line": 142,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_has_consecutive_absences_02_empty_records",
+    "test_has_consecutive_absences_04_unmatched_key_records",
+    "test_has_consecutive_absences_05_empty_string_student_id",
+    "test_has_consecutive_absences_06_missing_value_student_id",
+    "test_has_consecutive_absences_07_none_input_student_id",
+    "test_has_consecutive_absences_08_alternate_value_student_id",
+    "test_has_consecutive_absences_09_empty_string_course_id",
+    "test_has_consecutive_absences_10_missing_value_course_id"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 142,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_has_consecutive_absences_02_empty_records",
+    "test_has_consecutive_absences_04_unmatched_key_records",
+    "test_has_consecutive_absences_05_empty_string_student_id",
+    "test_has_consecutive_absences_06_missing_value_student_id",
+    "test_has_consecutive_absences_07_none_input_student_id",
+    "test_has_consecutive_absences_08_alternate_value_student_id"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 142,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_has_consecutive_absences_09_empty_string_course_id",
+    "test_has_consecutive_absences_10_missing_value_course_id"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "RVR",
+   "line": 143,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_has_consecutive_absences_02_empty_records",
+    "test_has_consecutive_absences_04_unmatched_key_records",
+    "test_has_consecutive_absences_05_empty_string_student_id",
+    "test_has_consecutive_absences_06_missing_value_student_id",
+    "test_has_consecutive_absences_07_none_input_student_id",
+    "test_has_consecutive_absences_08_alternate_value_student_id",
+    "test_has_consecutive_absences_09_empty_string_course_id",
+    "test_has_consecutive_absences_10_missing_value_course_id"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 143,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_has_consecutive_absences_02_empty_records",
+    "test_has_consecutive_absences_04_unmatched_key_records",
+    "test_has_consecutive_absences_05_empty_string_student_id",
+    "test_has_consecutive_absences_06_missing_value_student_id",
+    "test_has_consecutive_absences_07_none_input_student_id",
+    "test_has_consecutive_absences_08_alternate_value_student_id",
+    "test_has_consecutive_absences_09_empty_string_course_id",
+    "test_has_consecutive_absences_10_missing_value_course_id"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 145,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 145,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "COI",
+   "line": 147,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 147,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 147,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 147,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 147,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 147,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 147,
+   "desc": "'absent' -> 'XXabsentXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m017",
+   "op": "ASR",
+   "line": 148,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 148,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 148,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m020",
+   "op": "COI",
+   "line": 149,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_has_consecutive_absences_01_normal_example"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 149,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_has_consecutive_absences_01_normal_example"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "ROR",
+   "line": 149,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_has_consecutive_absences_01_normal_example"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "ROR",
+   "line": 149,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m024",
+   "op": "ROR",
+   "line": 149,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m025",
+   "op": "ROR",
+   "line": 149,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_has_consecutive_absences_01_normal_example"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "RVR",
+   "line": 150,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 150,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 152,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m029",
+   "op": "CRP",
+   "line": 152,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m030",
+   "op": "RVR",
+   "line": 153,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_has_consecutive_absences_01_normal_example"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "CRP",
+   "line": 153,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_has_consecutive_absences_01_normal_example"
+   ]
+  }
+ ],
+ "mutants_generated": 32
+}

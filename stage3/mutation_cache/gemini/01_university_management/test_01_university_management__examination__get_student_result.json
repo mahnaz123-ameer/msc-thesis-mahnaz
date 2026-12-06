@@ -1,0 +1,90 @@
+{
+ "key": "c4b9ac7d87983c45a542d6bb07c22bc616115d74",
+ "module": "gemini/01_university_management/test_01_university_management__examination__get_student_result.py",
+ "target": "01_university_management__examination__get_student_result",
+ "target_file": "research_projects/01_university_management/examination.py",
+ "function": "get_student_result",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_get_student_result_success": "passed",
+  "test_get_student_result_dict_value": "passed",
+  "test_get_student_result_falsy_values": "passed",
+  "test_get_student_result_exam_not_found": "passed",
+  "test_get_student_result_student_not_found": "passed",
+  "test_get_student_result_empty_exams": "passed",
+  "test_get_student_result_empty_results": "passed",
+  "test_get_student_result_integer_ids": "passed",
+  "test_get_student_result_missing_results_key": "passed",
+  "test_get_student_result_invalid_results_type": "passed",
+  "test_get_student_result_invalid_exams_type": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 43,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_get_student_result_success",
+    "test_get_student_result_dict_value",
+    "test_get_student_result_falsy_values",
+    "test_get_student_result_exam_not_found",
+    "test_get_student_result_empty_exams",
+    "test_get_student_result_integer_ids",
+    "test_get_student_result_missing_results_key",
+    "test_get_student_result_invalid_results_type"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 43,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_get_student_result_success",
+    "test_get_student_result_dict_value",
+    "test_get_student_result_falsy_values",
+    "test_get_student_result_exam_not_found",
+    "test_get_student_result_empty_exams",
+    "test_get_student_result_integer_ids",
+    "test_get_student_result_missing_results_key",
+    "test_get_student_result_invalid_results_type"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 45,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_student_result_success",
+    "test_get_student_result_dict_value",
+    "test_get_student_result_falsy_values",
+    "test_get_student_result_integer_ids",
+    "test_get_student_result_missing_results_key",
+    "test_get_student_result_invalid_results_type"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 45,
+   "desc": "'results' -> 'XXresultsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_get_student_result_success",
+    "test_get_student_result_dict_value",
+    "test_get_student_result_falsy_values",
+    "test_get_student_result_student_not_found",
+    "test_get_student_result_empty_results",
+    "test_get_student_result_integer_ids",
+    "test_get_student_result_invalid_results_type"
+   ]
+  }
+ ],
+ "mutants_generated": 4
+}

@@ -1,0 +1,352 @@
+{
+ "key": "88373da1a7f5231391b365c95d94806c10e0393a",
+ "module": "gemini/02_banking_system/test_02_banking_system__account__check_minimum_balance.py",
+ "target": "02_banking_system__account__check_minimum_balance",
+ "target_file": "research_projects/02_banking_system/account.py",
+ "function": "check_minimum_balance",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_account_not_found": "passed",
+  "test_savings_account_meets_minimum": "passed",
+  "test_savings_account_above_minimum": "passed",
+  "test_savings_account_below_minimum": "passed",
+  "test_current_account_meets_minimum": "passed",
+  "test_current_account_below_minimum": "passed",
+  "test_fixed_deposit_account_meets_minimum": "passed",
+  "test_fixed_deposit_account_below_minimum": "passed",
+  "test_student_account_zero_balance": "passed",
+  "test_student_account_positive_balance": "passed",
+  "test_unknown_account_type_defaults_to_zero_minimum": "passed",
+  "test_unknown_account_type_negative_balance": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 124,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_account_not_found",
+    "test_savings_account_meets_minimum",
+    "test_savings_account_above_minimum",
+    "test_current_account_meets_minimum",
+    "test_fixed_deposit_account_meets_minimum",
+    "test_student_account_zero_balance",
+    "test_student_account_positive_balance",
+    "test_unknown_account_type_defaults_to_zero_minimum"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 124,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_account_not_found",
+    "test_savings_account_meets_minimum",
+    "test_savings_account_above_minimum",
+    "test_current_account_meets_minimum",
+    "test_fixed_deposit_account_meets_minimum",
+    "test_student_account_zero_balance",
+    "test_student_account_positive_balance",
+    "test_unknown_account_type_defaults_to_zero_minimum"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 125,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_account_not_found"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 125,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_account_not_found"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 126,
+   "desc": "'savings' -> 'XXsavingsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_savings_account_below_minimum"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 126,
+   "desc": "'current' -> 'XXcurrentXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_current_account_below_minimum"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 126,
+   "desc": "'fixed_deposit' -> 'XXfixed_depositXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_fixed_deposit_account_below_minimum"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 126,
+   "desc": "'student' -> 'XXstudentXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 126,
+   "desc": "500 -> 501",
+   "status": "ok",
+   "killed_by": [
+    "test_savings_account_meets_minimum"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 126,
+   "desc": "500 -> 499",
+   "status": "ok",
+   "killed_by": [
+    "test_savings_account_below_minimum"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 126,
+   "desc": "1000 -> 1001",
+   "status": "ok",
+   "killed_by": [
+    "test_current_account_meets_minimum"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 126,
+   "desc": "1000 -> 999",
+   "status": "ok",
+   "killed_by": [
+    "test_current_account_below_minimum"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 126,
+   "desc": "5000 -> 5001",
+   "status": "ok",
+   "killed_by": [
+    "test_fixed_deposit_account_meets_minimum"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 126,
+   "desc": "5000 -> 4999",
+   "status": "ok",
+   "killed_by": [
+    "test_fixed_deposit_account_below_minimum"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 126,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_student_account_zero_balance"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 126,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "RVR",
+   "line": 128,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_savings_account_meets_minimum",
+    "test_savings_account_above_minimum",
+    "test_savings_account_below_minimum",
+    "test_current_account_meets_minimum",
+    "test_current_account_below_minimum",
+    "test_fixed_deposit_account_meets_minimum",
+    "test_fixed_deposit_account_below_minimum",
+    "test_student_account_zero_balance",
+    "test_student_account_positive_balance",
+    "test_unknown_account_type_defaults_to_zero_minimum",
+    "test_unknown_account_type_negative_balance"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 128,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_savings_account_meets_minimum",
+    "test_savings_account_above_minimum",
+    "test_savings_account_below_minimum",
+    "test_current_account_meets_minimum",
+    "test_current_account_below_minimum",
+    "test_fixed_deposit_account_meets_minimum",
+    "test_fixed_deposit_account_below_minimum",
+    "test_student_account_zero_balance",
+    "test_student_account_positive_balance",
+    "test_unknown_account_type_defaults_to_zero_minimum",
+    "test_unknown_account_type_negative_balance"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 128,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_savings_account_above_minimum",
+    "test_savings_account_below_minimum",
+    "test_current_account_below_minimum",
+    "test_fixed_deposit_account_below_minimum",
+    "test_student_account_positive_balance",
+    "test_unknown_account_type_negative_balance"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 128,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_savings_account_meets_minimum",
+    "test_current_account_meets_minimum",
+    "test_fixed_deposit_account_meets_minimum",
+    "test_student_account_zero_balance",
+    "test_unknown_account_type_defaults_to_zero_minimum"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 128,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_savings_account_above_minimum",
+    "test_student_account_positive_balance"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 128,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_savings_account_meets_minimum",
+    "test_savings_account_below_minimum",
+    "test_current_account_meets_minimum",
+    "test_current_account_below_minimum",
+    "test_fixed_deposit_account_meets_minimum",
+    "test_fixed_deposit_account_below_minimum",
+    "test_student_account_zero_balance",
+    "test_unknown_account_type_defaults_to_zero_minimum",
+    "test_unknown_account_type_negative_balance"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 128,
+   "desc": "'balance' -> 'XXbalanceXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_savings_account_meets_minimum",
+    "test_savings_account_above_minimum",
+    "test_savings_account_below_minimum",
+    "test_current_account_meets_minimum",
+    "test_current_account_below_minimum",
+    "test_fixed_deposit_account_meets_minimum",
+    "test_fixed_deposit_account_below_minimum",
+    "test_student_account_zero_balance",
+    "test_student_account_positive_balance",
+    "test_unknown_account_type_defaults_to_zero_minimum",
+    "test_unknown_account_type_negative_balance"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 128,
+   "desc": "'type' -> 'XXtypeXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_savings_account_meets_minimum",
+    "test_savings_account_above_minimum",
+    "test_savings_account_below_minimum",
+    "test_current_account_meets_minimum",
+    "test_current_account_below_minimum",
+    "test_fixed_deposit_account_meets_minimum",
+    "test_fixed_deposit_account_below_minimum",
+    "test_student_account_zero_balance",
+    "test_student_account_positive_balance",
+    "test_unknown_account_type_defaults_to_zero_minimum",
+    "test_unknown_account_type_negative_balance"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 128,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_account_type_defaults_to_zero_minimum"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 128,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 26
+}

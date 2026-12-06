@@ -1,0 +1,104 @@
+{
+ "key": "be0198349f9ad7f2997d92d801d4a562d992e863",
+ "module": "claude/01_university_management/test_01_university_management__student__is_student_active.py",
+ "target": "01_university_management__student__is_student_active",
+ "target_file": "research_projects/01_university_management/student.py",
+ "function": "is_student_active",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_active_student": "passed",
+  "test_inactive_student": "passed",
+  "test_unknown_student_returns_false": "passed",
+  "test_empty_students_returns_false": "passed",
+  "test_case_sensitive_id": "passed",
+  "test_none_student_id_returns_false": "passed",
+  "test_status_change_reflected": "passed",
+  "test_missing_active_key_raises": "passed",
+  "test_none_students_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 130,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_active_student",
+    "test_unknown_student_returns_false",
+    "test_empty_students_returns_false",
+    "test_case_sensitive_id",
+    "test_none_student_id_returns_false",
+    "test_missing_active_key_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 130,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_active_student",
+    "test_unknown_student_returns_false",
+    "test_empty_students_returns_false",
+    "test_case_sensitive_id",
+    "test_none_student_id_returns_false",
+    "test_missing_active_key_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 131,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_student_returns_false",
+    "test_empty_students_returns_false",
+    "test_case_sensitive_id",
+    "test_none_student_id_returns_false"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 131,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_student_returns_false",
+    "test_empty_students_returns_false",
+    "test_case_sensitive_id",
+    "test_none_student_id_returns_false"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 132,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_active_student",
+    "test_inactive_student",
+    "test_status_change_reflected",
+    "test_missing_active_key_raises"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 132,
+   "desc": "'active' -> 'XXactiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_active_student",
+    "test_inactive_student",
+    "test_status_change_reflected"
+   ]
+  }
+ ],
+ "mutants_generated": 6
+}

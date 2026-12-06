@@ -1,0 +1,270 @@
+{
+ "key": "ea12739840018117ae957475e80ba7a50b9be94d",
+ "module": "gemini/01_university_management/test_01_university_management__examination__calculate_pass_rate.py",
+ "target": "01_university_management__examination__calculate_pass_rate",
+ "target_file": "research_projects/01_university_management/examination.py",
+ "function": "calculate_pass_rate",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_normal_case_mixed_results": "passed",
+  "test_all_passed": "passed",
+  "test_all_failed": "passed",
+  "test_custom_passing_marks": "passed",
+  "test_edge_case_empty_results": "passed",
+  "test_edge_case_none_results": "passed",
+  "test_rounding_precision": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 91,
+   "desc": "40 -> 41",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_mixed_results",
+    "test_all_passed"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 91,
+   "desc": "40 -> 39",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_mixed_results",
+    "test_all_failed"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "UOD",
+   "line": 94,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_mixed_results",
+    "test_all_passed",
+    "test_custom_passing_marks",
+    "test_edge_case_empty_results",
+    "test_edge_case_none_results",
+    "test_rounding_precision"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "RVR",
+   "line": 95,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_edge_case_empty_results",
+    "test_edge_case_none_results"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 95,
+   "desc": "0.0 -> 1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_edge_case_empty_results",
+    "test_edge_case_none_results"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 95,
+   "desc": "0.0 -> -1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_edge_case_empty_results",
+    "test_edge_case_none_results"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 96,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_mixed_results",
+    "test_all_passed",
+    "test_custom_passing_marks",
+    "test_rounding_precision"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 96,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_mixed_results",
+    "test_all_passed",
+    "test_custom_passing_marks",
+    "test_rounding_precision"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 96,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_mixed_results",
+    "test_all_passed",
+    "test_all_failed",
+    "test_custom_passing_marks",
+    "test_rounding_precision"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 96,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_all_passed",
+    "test_all_failed",
+    "test_custom_passing_marks",
+    "test_rounding_precision"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 96,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_mixed_results",
+    "test_all_passed"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 96,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_mixed_results",
+    "test_all_passed",
+    "test_custom_passing_marks",
+    "test_rounding_precision"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 96,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_mixed_results",
+    "test_all_passed",
+    "test_all_failed",
+    "test_custom_passing_marks",
+    "test_rounding_precision"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "RVR",
+   "line": 97,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_mixed_results",
+    "test_all_passed",
+    "test_all_failed",
+    "test_custom_passing_marks",
+    "test_rounding_precision"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "AOR",
+   "line": 97,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_mixed_results",
+    "test_all_passed",
+    "test_custom_passing_marks",
+    "test_rounding_precision"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "AOR",
+   "line": 97,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_mixed_results",
+    "test_all_passed",
+    "test_custom_passing_marks",
+    "test_rounding_precision"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 97,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_mixed_results",
+    "test_all_passed",
+    "test_custom_passing_marks",
+    "test_rounding_precision"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 97,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_mixed_results",
+    "test_all_passed",
+    "test_custom_passing_marks",
+    "test_rounding_precision"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 97,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_custom_passing_marks",
+    "test_rounding_precision"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 97,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_custom_passing_marks",
+    "test_rounding_precision"
+   ]
+  }
+ ],
+ "mutants_generated": 20
+}

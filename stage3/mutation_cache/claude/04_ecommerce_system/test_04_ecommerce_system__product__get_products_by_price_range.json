@@ -1,0 +1,292 @@
+{
+ "key": "dee3daeeee22f02963f2fc0eb6e4c6bd3e93a0c5",
+ "module": "claude/04_ecommerce_system/test_04_ecommerce_system__product__get_products_by_price_range.py",
+ "target": "04_ecommerce_system__product__get_products_by_price_range",
+ "target_file": "research_projects/04_ecommerce_system/product.py",
+ "function": "get_products_by_price_range",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_range_inclusive": "passed",
+  "test_inactive_excluded": "passed",
+  "test_all_active_in_wide_range": "passed",
+  "test_min_equals_max": "passed",
+  "test_no_products_in_range": "passed",
+  "test_min_greater_than_max_returns_empty": "passed",
+  "test_empty_products": "passed",
+  "test_float_bounds": "passed",
+  "test_non_numeric_bounds_raise": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 88,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_range_inclusive",
+    "test_all_active_in_wide_range",
+    "test_min_equals_max",
+    "test_float_bounds"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 88,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_range_inclusive",
+    "test_all_active_in_wide_range",
+    "test_float_bounds"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 88,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_range_inclusive",
+    "test_all_active_in_wide_range",
+    "test_min_equals_max",
+    "test_float_bounds"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 88,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_min_equals_max"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 88,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_min_equals_max"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 88,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_range_inclusive",
+    "test_all_active_in_wide_range",
+    "test_float_bounds",
+    "test_non_numeric_bounds_raise"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "RVR",
+   "line": 89,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_min_greater_than_max_returns_empty"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 90,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_range_inclusive",
+    "test_inactive_excluded",
+    "test_all_active_in_wide_range",
+    "test_min_equals_max",
+    "test_no_products_in_range",
+    "test_empty_products",
+    "test_float_bounds"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "LCR",
+   "line": 91,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_range_inclusive",
+    "test_inactive_excluded",
+    "test_all_active_in_wide_range",
+    "test_min_equals_max",
+    "test_no_products_in_range",
+    "test_float_bounds"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 91,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_range_inclusive",
+    "test_min_equals_max"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 91,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_range_inclusive",
+    "test_all_active_in_wide_range",
+    "test_min_equals_max",
+    "test_no_products_in_range",
+    "test_float_bounds"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 91,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_range_inclusive",
+    "test_all_active_in_wide_range",
+    "test_min_equals_max",
+    "test_no_products_in_range",
+    "test_float_bounds"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 91,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_range_inclusive",
+    "test_all_active_in_wide_range",
+    "test_float_bounds"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 91,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_range_inclusive",
+    "test_min_equals_max",
+    "test_no_products_in_range"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 91,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_range_inclusive",
+    "test_min_equals_max"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 91,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_range_inclusive",
+    "test_all_active_in_wide_range",
+    "test_min_equals_max",
+    "test_no_products_in_range",
+    "test_float_bounds"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "ROR",
+   "line": 91,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_range_inclusive",
+    "test_all_active_in_wide_range",
+    "test_min_equals_max",
+    "test_no_products_in_range",
+    "test_float_bounds"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 91,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_range_inclusive",
+    "test_all_active_in_wide_range",
+    "test_float_bounds"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 91,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_range_inclusive",
+    "test_min_equals_max",
+    "test_no_products_in_range",
+    "test_float_bounds"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 91,
+   "desc": "'price' -> 'XXpriceXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_range_inclusive",
+    "test_inactive_excluded",
+    "test_all_active_in_wide_range",
+    "test_min_equals_max",
+    "test_no_products_in_range",
+    "test_float_bounds"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 91,
+   "desc": "'active' -> 'XXactiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_range_inclusive",
+    "test_inactive_excluded",
+    "test_all_active_in_wide_range",
+    "test_min_equals_max",
+    "test_no_products_in_range",
+    "test_float_bounds"
+   ]
+  }
+ ],
+ "mutants_generated": 21
+}

@@ -1,0 +1,463 @@
+{
+ "key": "38c944e842064e69b6b908b54fb4e9d053706f83",
+ "module": "gemini/04_ecommerce_system/test_04_ecommerce_system__order__place_order.py",
+ "target": "04_ecommerce_system__order__place_order",
+ "target_file": "research_projects/04_ecommerce_system/order.py",
+ "function": "place_order",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_place_order_success_empty_orders": "passed",
+  "test_place_order_preserves_existing_orders": "passed",
+  "test_place_order_small_positive_amount": "passed",
+  "test_place_order_duplicate_order_id": "passed",
+  "test_place_order_empty_or_falsy_items[0]": "passed",
+  "test_place_order_empty_or_falsy_items[1]": "passed",
+  "test_place_order_empty_or_falsy_items[2]": "passed",
+  "test_place_order_empty_or_falsy_items[3]": "passed",
+  "test_place_order_non_positive_amount[0]": "passed",
+  "test_place_order_non_positive_amount[1]": "passed",
+  "test_place_order_non_positive_amount[2]": "passed",
+  "test_place_order_non_positive_amount[3]": "passed",
+  "test_place_order_non_positive_amount[4]": "passed",
+  "test_place_order_validation_precedence_duplicate_id_first": "passed",
+  "test_place_order_validation_precedence_empty_items_before_amount": "passed",
+  "test_place_order_invalid_amount_type_raises_type_error[0]": "passed",
+  "test_place_order_invalid_amount_type_raises_type_error[1]": "passed",
+  "test_place_order_invalid_amount_type_raises_type_error[2]": "passed",
+  "test_place_order_none_orders_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 9,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_place_order_success_empty_orders",
+    "test_place_order_preserves_existing_orders",
+    "test_place_order_small_positive_amount",
+    "test_place_order_duplicate_order_id",
+    "test_place_order_empty_or_falsy_items[0]",
+    "test_place_order_empty_or_falsy_items[1]",
+    "test_place_order_empty_or_falsy_items[2]",
+    "test_place_order_empty_or_falsy_items[3]",
+    "test_place_order_non_positive_amount[0]",
+    "test_place_order_non_positive_amount[1]",
+    "test_place_order_non_positive_amount[2]",
+    "test_place_order_non_positive_amount[3]",
+    "test_place_order_non_positive_amount[4]",
+    "test_place_order_validation_precedence_duplicate_id_first",
+    "test_place_order_validation_precedence_empty_items_before_amount",
+    "test_place_order_invalid_amount_type_raises_type_error[0]",
+    "test_place_order_invalid_amount_type_raises_type_error[1]",
+    "test_place_order_invalid_amount_type_raises_type_error[2]"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 9,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_place_order_success_empty_orders",
+    "test_place_order_preserves_existing_orders",
+    "test_place_order_small_positive_amount",
+    "test_place_order_duplicate_order_id",
+    "test_place_order_empty_or_falsy_items[0]",
+    "test_place_order_empty_or_falsy_items[1]",
+    "test_place_order_empty_or_falsy_items[2]",
+    "test_place_order_empty_or_falsy_items[3]",
+    "test_place_order_non_positive_amount[0]",
+    "test_place_order_non_positive_amount[1]",
+    "test_place_order_non_positive_amount[2]",
+    "test_place_order_non_positive_amount[3]",
+    "test_place_order_non_positive_amount[4]",
+    "test_place_order_validation_precedence_duplicate_id_first",
+    "test_place_order_validation_precedence_empty_items_before_amount",
+    "test_place_order_invalid_amount_type_raises_type_error[0]",
+    "test_place_order_invalid_amount_type_raises_type_error[1]",
+    "test_place_order_invalid_amount_type_raises_type_error[2]"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 10,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_place_order_duplicate_order_id",
+    "test_place_order_validation_precedence_duplicate_id_first"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 10,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_place_order_duplicate_order_id",
+    "test_place_order_validation_precedence_duplicate_id_first"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 10,
+   "desc": "'Order ID already exists' -> 'XXOrder ID already existsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_place_order_duplicate_order_id",
+    "test_place_order_validation_precedence_duplicate_id_first"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "UOD",
+   "line": 11,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_place_order_success_empty_orders",
+    "test_place_order_preserves_existing_orders",
+    "test_place_order_small_positive_amount",
+    "test_place_order_empty_or_falsy_items[0]",
+    "test_place_order_empty_or_falsy_items[1]",
+    "test_place_order_empty_or_falsy_items[2]",
+    "test_place_order_empty_or_falsy_items[3]",
+    "test_place_order_non_positive_amount[0]",
+    "test_place_order_non_positive_amount[1]",
+    "test_place_order_non_positive_amount[2]",
+    "test_place_order_non_positive_amount[3]",
+    "test_place_order_non_positive_amount[4]",
+    "test_place_order_validation_precedence_empty_items_before_amount",
+    "test_place_order_invalid_amount_type_raises_type_error[0]",
+    "test_place_order_invalid_amount_type_raises_type_error[1]",
+    "test_place_order_invalid_amount_type_raises_type_error[2]"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "RVR",
+   "line": 12,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_place_order_empty_or_falsy_items[0]",
+    "test_place_order_empty_or_falsy_items[1]",
+    "test_place_order_empty_or_falsy_items[2]",
+    "test_place_order_empty_or_falsy_items[3]",
+    "test_place_order_validation_precedence_empty_items_before_amount"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 12,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_place_order_empty_or_falsy_items[0]",
+    "test_place_order_empty_or_falsy_items[1]",
+    "test_place_order_empty_or_falsy_items[2]",
+    "test_place_order_empty_or_falsy_items[3]",
+    "test_place_order_validation_precedence_empty_items_before_amount"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 12,
+   "desc": "'No items in order' -> 'XXNo items in orderXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_place_order_empty_or_falsy_items[0]",
+    "test_place_order_empty_or_falsy_items[1]",
+    "test_place_order_empty_or_falsy_items[2]",
+    "test_place_order_empty_or_falsy_items[3]",
+    "test_place_order_validation_precedence_empty_items_before_amount"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "COI",
+   "line": 13,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_place_order_success_empty_orders",
+    "test_place_order_preserves_existing_orders",
+    "test_place_order_small_positive_amount",
+    "test_place_order_non_positive_amount[0]",
+    "test_place_order_non_positive_amount[1]",
+    "test_place_order_non_positive_amount[2]",
+    "test_place_order_non_positive_amount[3]",
+    "test_place_order_non_positive_amount[4]"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 13,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_place_order_non_positive_amount[0]",
+    "test_place_order_non_positive_amount[1]"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 13,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_place_order_success_empty_orders",
+    "test_place_order_preserves_existing_orders",
+    "test_place_order_small_positive_amount",
+    "test_place_order_non_positive_amount[0]",
+    "test_place_order_non_positive_amount[1]",
+    "test_place_order_non_positive_amount[2]",
+    "test_place_order_non_positive_amount[3]",
+    "test_place_order_non_positive_amount[4]"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 13,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_place_order_success_empty_orders",
+    "test_place_order_preserves_existing_orders",
+    "test_place_order_small_positive_amount",
+    "test_place_order_non_positive_amount[2]",
+    "test_place_order_non_positive_amount[3]",
+    "test_place_order_non_positive_amount[4]"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 13,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_place_order_non_positive_amount[2]",
+    "test_place_order_non_positive_amount[3]",
+    "test_place_order_non_positive_amount[4]",
+    "test_place_order_invalid_amount_type_raises_type_error[0]",
+    "test_place_order_invalid_amount_type_raises_type_error[1]",
+    "test_place_order_invalid_amount_type_raises_type_error[2]"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 13,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_place_order_success_empty_orders",
+    "test_place_order_preserves_existing_orders",
+    "test_place_order_small_positive_amount",
+    "test_place_order_non_positive_amount[0]",
+    "test_place_order_non_positive_amount[1]",
+    "test_place_order_invalid_amount_type_raises_type_error[0]",
+    "test_place_order_invalid_amount_type_raises_type_error[1]",
+    "test_place_order_invalid_amount_type_raises_type_error[2]"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 13,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_place_order_small_positive_amount"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 13,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_place_order_non_positive_amount[0]",
+    "test_place_order_non_positive_amount[1]",
+    "test_place_order_non_positive_amount[3]"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "RVR",
+   "line": 14,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_place_order_non_positive_amount[0]",
+    "test_place_order_non_positive_amount[1]",
+    "test_place_order_non_positive_amount[2]",
+    "test_place_order_non_positive_amount[3]",
+    "test_place_order_non_positive_amount[4]"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 14,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_place_order_non_positive_amount[0]",
+    "test_place_order_non_positive_amount[1]",
+    "test_place_order_non_positive_amount[2]",
+    "test_place_order_non_positive_amount[3]",
+    "test_place_order_non_positive_amount[4]"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 14,
+   "desc": "'Invalid order amount' -> 'XXInvalid order amountXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_place_order_non_positive_amount[0]",
+    "test_place_order_non_positive_amount[1]",
+    "test_place_order_non_positive_amount[2]",
+    "test_place_order_non_positive_amount[3]",
+    "test_place_order_non_positive_amount[4]"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 16,
+   "desc": "'user_id' -> 'XXuser_idXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_place_order_success_empty_orders"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 16,
+   "desc": "'items' -> 'XXitemsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_place_order_success_empty_orders"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 16,
+   "desc": "'total' -> 'XXtotalXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_place_order_success_empty_orders",
+    "test_place_order_small_positive_amount"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 17,
+   "desc": "'payment_method' -> 'XXpayment_methodXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_place_order_success_empty_orders"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 17,
+   "desc": "'address' -> 'XXaddressXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_place_order_success_empty_orders"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 18,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_place_order_success_empty_orders",
+    "test_place_order_preserves_existing_orders"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 18,
+   "desc": "'cancellation_reason' -> 'XXcancellation_reasonXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_place_order_success_empty_orders",
+    "test_place_order_preserves_existing_orders"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 18,
+   "desc": "'placed' -> 'XXplacedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_place_order_success_empty_orders",
+    "test_place_order_preserves_existing_orders"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "RVR",
+   "line": 20,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_place_order_success_empty_orders",
+    "test_place_order_preserves_existing_orders",
+    "test_place_order_small_positive_amount"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "CRP",
+   "line": 20,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_place_order_success_empty_orders",
+    "test_place_order_preserves_existing_orders",
+    "test_place_order_small_positive_amount"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "CRP",
+   "line": 20,
+   "desc": "'Order placed' -> 'XXOrder placedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_place_order_success_empty_orders",
+    "test_place_order_preserves_existing_orders",
+    "test_place_order_small_positive_amount"
+   ]
+  }
+ ],
+ "mutants_generated": 31
+}

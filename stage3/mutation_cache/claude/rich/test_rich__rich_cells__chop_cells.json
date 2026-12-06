@@ -1,0 +1,294 @@
+{
+ "key": "ae10122141984226705be57d640efaf856afbe48",
+ "module": "claude/rich/test_rich__rich_cells__chop_cells.py",
+ "target": "rich__rich.cells__chop_cells",
+ "target_file": "research_projects/rich/rich/cells.py",
+ "function": "chop_cells",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_ascii_even_split": "passed",
+  "test_ascii_uneven_split": "passed",
+  "test_width_larger_than_text": "passed",
+  "test_width_one": "passed",
+  "test_empty_text": "passed",
+  "test_wide_characters": "passed",
+  "test_wide_characters_odd_width": "passed",
+  "test_mixed_width": "passed",
+  "test_lines_fit_width": "passed",
+  "test_wide_char_wider_than_width": "passed",
+  "test_ascii_zero_width_raises": "passed",
+  "test_non_string_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 326,
+   "desc": "'auto' -> 'XXautoXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "COI",
+   "line": 337,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_wide_characters",
+    "test_wide_characters_odd_width",
+    "test_mixed_width",
+    "test_lines_fit_width",
+    "test_ascii_zero_width_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 338,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_ascii_even_split",
+    "test_ascii_uneven_split",
+    "test_width_larger_than_text",
+    "test_width_one",
+    "test_empty_text",
+    "test_ascii_zero_width_raises"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "AOR",
+   "line": 338,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_ascii_even_split",
+    "test_ascii_uneven_split",
+    "test_width_larger_than_text",
+    "test_width_one"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 338,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_ascii_even_split",
+    "test_ascii_uneven_split",
+    "test_width_larger_than_text",
+    "test_width_one"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 338,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_ascii_even_split",
+    "test_ascii_uneven_split",
+    "test_width_larger_than_text",
+    "test_width_one",
+    "test_empty_text"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 340,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_wide_characters"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 340,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_wide_characters_odd_width",
+    "test_mixed_width",
+    "test_lines_fit_width"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 342,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_wide_characters",
+    "test_wide_characters_odd_width",
+    "test_mixed_width",
+    "test_lines_fit_width"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 342,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_wide_characters",
+    "test_wide_characters_odd_width",
+    "test_mixed_width",
+    "test_lines_fit_width"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "COI",
+   "line": 344,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_wide_characters",
+    "test_wide_characters_odd_width",
+    "test_lines_fit_width"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 344,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_wide_characters",
+    "test_wide_characters_odd_width",
+    "test_mixed_width",
+    "test_lines_fit_width"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 344,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_wide_characters",
+    "test_wide_characters_odd_width",
+    "test_lines_fit_width"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 344,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_wide_characters"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 344,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_wide_characters",
+    "test_wide_characters_odd_width",
+    "test_lines_fit_width"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 344,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_wide_characters",
+    "test_wide_characters_odd_width"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "AOR",
+   "line": 344,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_wide_characters",
+    "test_wide_characters_odd_width",
+    "test_mixed_width",
+    "test_lines_fit_width"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 347,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 347,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_wide_characters_odd_width",
+    "test_lines_fit_width"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "ASR",
+   "line": 348,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_wide_characters",
+    "test_wide_characters_odd_width",
+    "test_mixed_width",
+    "test_lines_fit_width"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "COI",
+   "line": 349,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_wide_characters",
+    "test_wide_characters_odd_width",
+    "test_mixed_width",
+    "test_lines_fit_width",
+    "test_wide_char_wider_than_width"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "RVR",
+   "line": 352,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_wide_characters",
+    "test_wide_characters_odd_width",
+    "test_mixed_width",
+    "test_lines_fit_width",
+    "test_wide_char_wider_than_width"
+   ]
+  }
+ ],
+ "mutants_generated": 22
+}

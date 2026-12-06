@@ -1,0 +1,415 @@
+{
+ "key": "0441907a0d46bb0835c2c353f0ff739c0abbde15",
+ "module": "gemini/04_ecommerce_system/test_04_ecommerce_system__payment__calculate_tax.py",
+ "target": "04_ecommerce_system__payment__calculate_tax",
+ "target_file": "research_projects/04_ecommerce_system/payment.py",
+ "function": "calculate_tax",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_default_tax_rate": "passed",
+  "test_custom_tax_rate": "passed",
+  "test_float_subtotal_and_tax_rate": "passed",
+  "test_rounding_up": "passed",
+  "test_rounding_down": "passed",
+  "test_zero_subtotal": "passed",
+  "test_zero_tax_rate": "passed",
+  "test_zero_subtotal_and_tax_rate": "passed",
+  "test_small_subtotal_rounds_to_zero": "passed",
+  "test_large_subtotal": "passed",
+  "test_tax_rate_over_100_percent": "passed",
+  "test_negative_subtotal_returns_none": "passed",
+  "test_negative_float_subtotal_returns_none": "passed",
+  "test_negative_tax_rate_returns_none": "passed",
+  "test_both_negative_returns_none": "passed",
+  "test_none_subtotal_raises_type_error": "passed",
+  "test_string_subtotal_raises_type_error": "passed",
+  "test_string_tax_rate_raises_type_error": "passed",
+  "test_none_tax_rate_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 78,
+   "desc": "5 -> 6",
+   "status": "ok",
+   "killed_by": [
+    "test_default_tax_rate"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 78,
+   "desc": "5 -> 4",
+   "status": "ok",
+   "killed_by": [
+    "test_default_tax_rate"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 80,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_default_tax_rate",
+    "test_custom_tax_rate",
+    "test_float_subtotal_and_tax_rate",
+    "test_rounding_up",
+    "test_rounding_down",
+    "test_zero_subtotal",
+    "test_zero_tax_rate",
+    "test_zero_subtotal_and_tax_rate",
+    "test_small_subtotal_rounds_to_zero",
+    "test_large_subtotal",
+    "test_tax_rate_over_100_percent",
+    "test_negative_subtotal_returns_none",
+    "test_negative_float_subtotal_returns_none",
+    "test_negative_tax_rate_returns_none",
+    "test_both_negative_returns_none"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "LCR",
+   "line": 80,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_subtotal_returns_none",
+    "test_negative_float_subtotal_returns_none",
+    "test_negative_tax_rate_returns_none"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 80,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_subtotal",
+    "test_zero_subtotal_and_tax_rate"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 80,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_default_tax_rate",
+    "test_custom_tax_rate",
+    "test_float_subtotal_and_tax_rate",
+    "test_rounding_up",
+    "test_rounding_down",
+    "test_zero_tax_rate",
+    "test_small_subtotal_rounds_to_zero",
+    "test_large_subtotal",
+    "test_tax_rate_over_100_percent",
+    "test_negative_subtotal_returns_none",
+    "test_negative_float_subtotal_returns_none",
+    "test_string_tax_rate_raises_type_error",
+    "test_none_tax_rate_raises_type_error"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 80,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_default_tax_rate",
+    "test_custom_tax_rate",
+    "test_float_subtotal_and_tax_rate",
+    "test_rounding_up",
+    "test_rounding_down",
+    "test_zero_subtotal",
+    "test_zero_tax_rate",
+    "test_zero_subtotal_and_tax_rate",
+    "test_small_subtotal_rounds_to_zero",
+    "test_large_subtotal",
+    "test_tax_rate_over_100_percent",
+    "test_negative_subtotal_returns_none",
+    "test_negative_float_subtotal_returns_none",
+    "test_string_tax_rate_raises_type_error",
+    "test_none_tax_rate_raises_type_error"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 80,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_subtotal",
+    "test_zero_subtotal_and_tax_rate",
+    "test_negative_subtotal_returns_none",
+    "test_negative_float_subtotal_returns_none"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 80,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_default_tax_rate",
+    "test_custom_tax_rate",
+    "test_float_subtotal_and_tax_rate",
+    "test_rounding_up",
+    "test_rounding_down",
+    "test_zero_tax_rate",
+    "test_small_subtotal_rounds_to_zero",
+    "test_large_subtotal",
+    "test_tax_rate_over_100_percent",
+    "test_none_subtotal_raises_type_error",
+    "test_string_subtotal_raises_type_error",
+    "test_string_tax_rate_raises_type_error",
+    "test_none_tax_rate_raises_type_error"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 80,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_subtotal",
+    "test_zero_subtotal_and_tax_rate",
+    "test_small_subtotal_rounds_to_zero"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 80,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_float_subtotal_returns_none"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 80,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_tax_rate",
+    "test_zero_subtotal_and_tax_rate"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 80,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_default_tax_rate",
+    "test_custom_tax_rate",
+    "test_float_subtotal_and_tax_rate",
+    "test_rounding_up",
+    "test_rounding_down",
+    "test_zero_subtotal",
+    "test_small_subtotal_rounds_to_zero",
+    "test_large_subtotal",
+    "test_tax_rate_over_100_percent",
+    "test_negative_tax_rate_returns_none"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 80,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_default_tax_rate",
+    "test_custom_tax_rate",
+    "test_float_subtotal_and_tax_rate",
+    "test_rounding_up",
+    "test_rounding_down",
+    "test_zero_subtotal",
+    "test_zero_tax_rate",
+    "test_zero_subtotal_and_tax_rate",
+    "test_small_subtotal_rounds_to_zero",
+    "test_large_subtotal",
+    "test_tax_rate_over_100_percent",
+    "test_negative_tax_rate_returns_none"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 80,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_tax_rate",
+    "test_zero_subtotal_and_tax_rate",
+    "test_negative_tax_rate_returns_none"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 80,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_default_tax_rate",
+    "test_custom_tax_rate",
+    "test_float_subtotal_and_tax_rate",
+    "test_rounding_up",
+    "test_rounding_down",
+    "test_zero_subtotal",
+    "test_small_subtotal_rounds_to_zero",
+    "test_large_subtotal",
+    "test_tax_rate_over_100_percent",
+    "test_string_tax_rate_raises_type_error",
+    "test_none_tax_rate_raises_type_error"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 80,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_tax_rate",
+    "test_zero_subtotal_and_tax_rate"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 80,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m018",
+   "op": "RVR",
+   "line": 82,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_default_tax_rate",
+    "test_custom_tax_rate",
+    "test_float_subtotal_and_tax_rate",
+    "test_rounding_up",
+    "test_rounding_down",
+    "test_zero_subtotal",
+    "test_zero_tax_rate",
+    "test_zero_subtotal_and_tax_rate",
+    "test_small_subtotal_rounds_to_zero",
+    "test_large_subtotal",
+    "test_tax_rate_over_100_percent"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "AOR",
+   "line": 82,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_default_tax_rate",
+    "test_custom_tax_rate",
+    "test_float_subtotal_and_tax_rate",
+    "test_rounding_up",
+    "test_rounding_down",
+    "test_zero_tax_rate",
+    "test_zero_subtotal_and_tax_rate",
+    "test_small_subtotal_rounds_to_zero",
+    "test_large_subtotal",
+    "test_tax_rate_over_100_percent"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "AOR",
+   "line": 82,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_default_tax_rate",
+    "test_custom_tax_rate",
+    "test_float_subtotal_and_tax_rate",
+    "test_rounding_up",
+    "test_rounding_down",
+    "test_small_subtotal_rounds_to_zero",
+    "test_large_subtotal",
+    "test_tax_rate_over_100_percent"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 82,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_default_tax_rate",
+    "test_custom_tax_rate",
+    "test_float_subtotal_and_tax_rate",
+    "test_rounding_up",
+    "test_large_subtotal",
+    "test_tax_rate_over_100_percent"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 82,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_default_tax_rate",
+    "test_custom_tax_rate",
+    "test_float_subtotal_and_tax_rate",
+    "test_rounding_up",
+    "test_rounding_down",
+    "test_large_subtotal",
+    "test_tax_rate_over_100_percent"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 82,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_rounding_up",
+    "test_rounding_down",
+    "test_small_subtotal_rounds_to_zero"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 82,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_rounding_up",
+    "test_rounding_down"
+   ]
+  }
+ ],
+ "mutants_generated": 25
+}

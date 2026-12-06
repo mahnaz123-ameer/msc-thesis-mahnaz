@@ -1,0 +1,131 @@
+{
+ "key": "00fd1fb31dd57238e67ef3042c36826a1db888ce",
+ "module": "gemini/03_hospital_management/test_03_hospital_management__doctor__reactivate_doctor.py",
+ "target": "03_hospital_management__doctor__reactivate_doctor",
+ "target_file": "research_projects/03_hospital_management/doctor.py",
+ "function": "reactivate_doctor",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_reactivate_doctor_success": "passed",
+  "test_reactivate_doctor_already_active": "passed",
+  "test_reactivate_doctor_not_found": "passed",
+  "test_reactivate_doctor_empty_dictionary": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 100,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_reactivate_doctor_success",
+    "test_reactivate_doctor_already_active",
+    "test_reactivate_doctor_not_found",
+    "test_reactivate_doctor_empty_dictionary"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 100,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_reactivate_doctor_success",
+    "test_reactivate_doctor_already_active",
+    "test_reactivate_doctor_not_found",
+    "test_reactivate_doctor_empty_dictionary"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 101,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_reactivate_doctor_not_found",
+    "test_reactivate_doctor_empty_dictionary"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 101,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_reactivate_doctor_not_found",
+    "test_reactivate_doctor_empty_dictionary"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 101,
+   "desc": "'Doctor not found' -> 'XXDoctor not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_reactivate_doctor_not_found",
+    "test_reactivate_doctor_empty_dictionary"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 102,
+   "desc": "'active' -> 'XXactiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_reactivate_doctor_success"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 102,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_reactivate_doctor_success",
+    "test_reactivate_doctor_already_active"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 103,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_reactivate_doctor_success",
+    "test_reactivate_doctor_already_active"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 103,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_reactivate_doctor_success",
+    "test_reactivate_doctor_already_active"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 103,
+   "desc": "'Doctor reactivated' -> 'XXDoctor reactivatedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_reactivate_doctor_success",
+    "test_reactivate_doctor_already_active"
+   ]
+  }
+ ],
+ "mutants_generated": 10
+}

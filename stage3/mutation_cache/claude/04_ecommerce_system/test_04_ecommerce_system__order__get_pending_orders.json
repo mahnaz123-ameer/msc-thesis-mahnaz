@@ -1,0 +1,98 @@
+{
+ "key": "28a7ba1ac335742c90d667cc69a1a2cb33ea20d7",
+ "module": "claude/04_ecommerce_system/test_04_ecommerce_system__order__get_pending_orders.py",
+ "target": "04_ecommerce_system__order__get_pending_orders",
+ "target_file": "research_projects/04_ecommerce_system/order.py",
+ "function": "get_pending_orders",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_returns_placed_confirmed_packed": "passed",
+  "test_values_are_original_order_objects": "passed",
+  "test_no_pending_orders": "passed",
+  "test_empty_orders": "passed",
+  "test_pending_string_itself_not_considered_pending": "passed",
+  "test_status_case_sensitive": "passed",
+  "test_input_not_modified": "passed",
+  "test_missing_status_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 139,
+   "desc": "'placed' -> 'XXplacedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_placed_confirmed_packed",
+    "test_values_are_original_order_objects"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 139,
+   "desc": "'confirmed' -> 'XXconfirmedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_placed_confirmed_packed"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 139,
+   "desc": "'packed' -> 'XXpackedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_placed_confirmed_packed"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "RVR",
+   "line": 140,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_placed_confirmed_packed",
+    "test_values_are_original_order_objects",
+    "test_no_pending_orders",
+    "test_empty_orders",
+    "test_pending_string_itself_not_considered_pending",
+    "test_status_case_sensitive",
+    "test_missing_status_raises"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 140,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_placed_confirmed_packed",
+    "test_values_are_original_order_objects",
+    "test_no_pending_orders",
+    "test_pending_string_itself_not_considered_pending",
+    "test_status_case_sensitive"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 140,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_placed_confirmed_packed",
+    "test_values_are_original_order_objects",
+    "test_no_pending_orders",
+    "test_pending_string_itself_not_considered_pending",
+    "test_status_case_sensitive",
+    "test_input_not_modified"
+   ]
+  }
+ ],
+ "mutants_generated": 6
+}

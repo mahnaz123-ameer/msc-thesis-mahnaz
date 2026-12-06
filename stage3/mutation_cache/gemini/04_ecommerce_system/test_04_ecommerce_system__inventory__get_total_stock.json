@@ -1,0 +1,94 @@
+{
+ "key": "f62a7a9337a595e9786f9e51560526c6c6c5acff",
+ "module": "gemini/04_ecommerce_system/test_04_ecommerce_system__inventory__get_total_stock.py",
+ "target": "04_ecommerce_system__inventory__get_total_stock",
+ "target_file": "research_projects/04_ecommerce_system/inventory.py",
+ "function": "get_total_stock",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_get_total_stock_normal": "passed",
+  "test_get_total_stock_single_warehouse": "passed",
+  "test_get_total_stock_product_not_found": "passed",
+  "test_get_total_stock_empty_inventory": "passed",
+  "test_get_total_stock_empty_warehouse_dict": "passed",
+  "test_get_total_stock_zero_and_negative_quantities": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 30,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_get_total_stock_normal",
+    "test_get_total_stock_single_warehouse",
+    "test_get_total_stock_product_not_found",
+    "test_get_total_stock_empty_inventory",
+    "test_get_total_stock_zero_and_negative_quantities"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 30,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_get_total_stock_normal",
+    "test_get_total_stock_single_warehouse",
+    "test_get_total_stock_product_not_found",
+    "test_get_total_stock_empty_inventory",
+    "test_get_total_stock_zero_and_negative_quantities"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 31,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_total_stock_product_not_found",
+    "test_get_total_stock_empty_inventory"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 31,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_get_total_stock_product_not_found",
+    "test_get_total_stock_empty_inventory"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 31,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_get_total_stock_product_not_found",
+    "test_get_total_stock_empty_inventory"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "RVR",
+   "line": 32,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_total_stock_normal",
+    "test_get_total_stock_single_warehouse",
+    "test_get_total_stock_empty_warehouse_dict",
+    "test_get_total_stock_zero_and_negative_quantities"
+   ]
+  }
+ ],
+ "mutants_generated": 6
+}

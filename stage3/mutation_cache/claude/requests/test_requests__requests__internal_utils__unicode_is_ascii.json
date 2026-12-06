@@ -1,0 +1,99 @@
+{
+ "key": "10611e3720c1220a9d899b1bfabba8b13bdd029d",
+ "module": "claude/requests/test_requests__requests__internal_utils__unicode_is_ascii.py",
+ "target": "requests__requests._internal_utils__unicode_is_ascii",
+ "target_file": "research_projects/requests/src/requests/_internal_utils.py",
+ "function": "unicode_is_ascii",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_plain_ascii": "passed",
+  "test_empty_string": "passed",
+  "test_ascii_punctuation_and_digits": "passed",
+  "test_control_characters_are_ascii": "passed",
+  "test_latin1_character": "passed",
+  "test_first_non_ascii_codepoint": "passed",
+  "test_cjk_characters": "passed",
+  "test_emoji": "passed",
+  "test_mixed_ascii_and_non_ascii": "passed",
+  "test_non_str_input_raises_assertion[0]": "passed",
+  "test_non_str_input_raises_assertion[1]": "passed",
+  "test_non_str_input_raises_assertion[2]": "passed",
+  "test_non_str_input_raises_assertion[3]": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 48,
+   "desc": "'ascii' -> 'XXasciiXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_plain_ascii",
+    "test_empty_string",
+    "test_ascii_punctuation_and_digits",
+    "test_control_characters_are_ascii",
+    "test_latin1_character",
+    "test_first_non_ascii_codepoint",
+    "test_cjk_characters",
+    "test_emoji",
+    "test_mixed_ascii_and_non_ascii"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "RVR",
+   "line": 49,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_plain_ascii",
+    "test_empty_string",
+    "test_ascii_punctuation_and_digits",
+    "test_control_characters_are_ascii"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 49,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_plain_ascii",
+    "test_empty_string",
+    "test_ascii_punctuation_and_digits",
+    "test_control_characters_are_ascii"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "RVR",
+   "line": 51,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_latin1_character",
+    "test_first_non_ascii_codepoint",
+    "test_cjk_characters",
+    "test_emoji",
+    "test_mixed_ascii_and_non_ascii"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 51,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_latin1_character",
+    "test_first_non_ascii_codepoint",
+    "test_cjk_characters",
+    "test_emoji",
+    "test_mixed_ascii_and_non_ascii"
+   ]
+  }
+ ],
+ "mutants_generated": 5
+}

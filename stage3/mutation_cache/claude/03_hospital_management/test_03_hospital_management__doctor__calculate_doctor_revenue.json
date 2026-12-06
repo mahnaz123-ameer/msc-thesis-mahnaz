@@ -1,0 +1,119 @@
+{
+ "key": "0a91f38067285c0e31f76a53229444e0a49cac44",
+ "module": "claude/03_hospital_management/test_03_hospital_management__doctor__calculate_doctor_revenue.py",
+ "target": "03_hospital_management__doctor__calculate_doctor_revenue",
+ "target_file": "research_projects/03_hospital_management/doctor.py",
+ "function": "calculate_doctor_revenue",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_revenue_normal_case": "passed",
+  "test_revenue_single_patient": "passed",
+  "test_revenue_float_fee": "passed",
+  "test_revenue_zero_patients": "passed",
+  "test_revenue_zero_fee": "passed",
+  "test_revenue_large_number_of_patients": "passed",
+  "test_revenue_negative_patients_not_validated": "passed",
+  "test_revenue_unknown_doctor_returns_none": "passed",
+  "test_revenue_empty_doctors_returns_none": "passed",
+  "test_revenue_none_doctor_id_returns_none": "passed",
+  "test_revenue_does_not_modify_doctors": "passed",
+  "test_revenue_none_patients_raises_type_error": "passed",
+  "test_revenue_missing_fee_key_raises_key_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 77,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_revenue_normal_case",
+    "test_revenue_single_patient",
+    "test_revenue_float_fee",
+    "test_revenue_zero_patients",
+    "test_revenue_zero_fee",
+    "test_revenue_large_number_of_patients",
+    "test_revenue_negative_patients_not_validated",
+    "test_revenue_unknown_doctor_returns_none",
+    "test_revenue_empty_doctors_returns_none",
+    "test_revenue_none_doctor_id_returns_none",
+    "test_revenue_none_patients_raises_type_error",
+    "test_revenue_missing_fee_key_raises_key_error"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 77,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_revenue_normal_case",
+    "test_revenue_single_patient",
+    "test_revenue_float_fee",
+    "test_revenue_zero_patients",
+    "test_revenue_zero_fee",
+    "test_revenue_large_number_of_patients",
+    "test_revenue_negative_patients_not_validated",
+    "test_revenue_unknown_doctor_returns_none",
+    "test_revenue_empty_doctors_returns_none",
+    "test_revenue_none_doctor_id_returns_none",
+    "test_revenue_none_patients_raises_type_error",
+    "test_revenue_missing_fee_key_raises_key_error"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 79,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_revenue_normal_case",
+    "test_revenue_single_patient",
+    "test_revenue_float_fee",
+    "test_revenue_zero_patients",
+    "test_revenue_zero_fee",
+    "test_revenue_large_number_of_patients",
+    "test_revenue_negative_patients_not_validated",
+    "test_revenue_none_patients_raises_type_error",
+    "test_revenue_missing_fee_key_raises_key_error"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "AOR",
+   "line": 79,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_revenue_normal_case",
+    "test_revenue_float_fee",
+    "test_revenue_zero_patients",
+    "test_revenue_large_number_of_patients",
+    "test_revenue_negative_patients_not_validated"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 79,
+   "desc": "'consultation_fee' -> 'XXconsultation_feeXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_revenue_normal_case",
+    "test_revenue_single_patient",
+    "test_revenue_float_fee",
+    "test_revenue_zero_patients",
+    "test_revenue_zero_fee",
+    "test_revenue_large_number_of_patients",
+    "test_revenue_negative_patients_not_validated",
+    "test_revenue_does_not_modify_doctors",
+    "test_revenue_none_patients_raises_type_error"
+   ]
+  }
+ ],
+ "mutants_generated": 5
+}

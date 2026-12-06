@@ -1,0 +1,377 @@
+{
+ "key": "74694747b1ab3020b91d18f173bbf45eb1745c01",
+ "module": "gemini/02_banking_system/test_02_banking_system__cards__calculate_credit_utilization.py",
+ "target": "02_banking_system__cards__calculate_credit_utilization",
+ "target_file": "research_projects/02_banking_system/cards.py",
+ "function": "calculate_credit_utilization",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_calculate_credit_utilization_normal": "passed",
+  "test_calculate_credit_utilization_rounding": "passed",
+  "test_calculate_credit_utilization_zero_outstanding": "passed",
+  "test_calculate_credit_utilization_max_utilization": "passed",
+  "test_calculate_credit_utilization_over_limit": "passed",
+  "test_calculate_credit_utilization_card_not_found": "passed",
+  "test_calculate_credit_utilization_not_credit_card": "passed",
+  "test_calculate_credit_utilization_zero_credit_limit": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 97,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_credit_utilization_normal",
+    "test_calculate_credit_utilization_rounding",
+    "test_calculate_credit_utilization_zero_outstanding",
+    "test_calculate_credit_utilization_max_utilization",
+    "test_calculate_credit_utilization_over_limit",
+    "test_calculate_credit_utilization_card_not_found"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 97,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_credit_utilization_normal",
+    "test_calculate_credit_utilization_rounding",
+    "test_calculate_credit_utilization_zero_outstanding",
+    "test_calculate_credit_utilization_max_utilization",
+    "test_calculate_credit_utilization_over_limit",
+    "test_calculate_credit_utilization_card_not_found"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 100,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_credit_utilization_normal",
+    "test_calculate_credit_utilization_rounding",
+    "test_calculate_credit_utilization_zero_outstanding",
+    "test_calculate_credit_utilization_max_utilization",
+    "test_calculate_credit_utilization_over_limit",
+    "test_calculate_credit_utilization_not_credit_card",
+    "test_calculate_credit_utilization_zero_credit_limit"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "LCR",
+   "line": 100,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_credit_utilization_zero_credit_limit"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 100,
+   "desc": "NotEq -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 100,
+   "desc": "NotEq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_credit_utilization_normal",
+    "test_calculate_credit_utilization_rounding",
+    "test_calculate_credit_utilization_zero_outstanding",
+    "test_calculate_credit_utilization_max_utilization",
+    "test_calculate_credit_utilization_over_limit"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 100,
+   "desc": "NotEq -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 100,
+   "desc": "NotEq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_credit_utilization_normal",
+    "test_calculate_credit_utilization_rounding",
+    "test_calculate_credit_utilization_zero_outstanding",
+    "test_calculate_credit_utilization_max_utilization",
+    "test_calculate_credit_utilization_over_limit"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 100,
+   "desc": "NotEq -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_credit_utilization_normal",
+    "test_calculate_credit_utilization_rounding",
+    "test_calculate_credit_utilization_zero_outstanding",
+    "test_calculate_credit_utilization_max_utilization",
+    "test_calculate_credit_utilization_over_limit"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 100,
+   "desc": "'type' -> 'XXtypeXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_credit_utilization_normal",
+    "test_calculate_credit_utilization_rounding",
+    "test_calculate_credit_utilization_zero_outstanding",
+    "test_calculate_credit_utilization_max_utilization",
+    "test_calculate_credit_utilization_over_limit",
+    "test_calculate_credit_utilization_not_credit_card",
+    "test_calculate_credit_utilization_zero_credit_limit"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 100,
+   "desc": "'credit' -> 'XXcreditXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_credit_utilization_normal",
+    "test_calculate_credit_utilization_rounding",
+    "test_calculate_credit_utilization_zero_outstanding",
+    "test_calculate_credit_utilization_max_utilization",
+    "test_calculate_credit_utilization_over_limit"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 100,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_credit_utilization_zero_credit_limit"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 100,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 100,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_credit_utilization_normal",
+    "test_calculate_credit_utilization_rounding",
+    "test_calculate_credit_utilization_zero_outstanding",
+    "test_calculate_credit_utilization_max_utilization",
+    "test_calculate_credit_utilization_over_limit",
+    "test_calculate_credit_utilization_zero_credit_limit"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 100,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_credit_utilization_normal",
+    "test_calculate_credit_utilization_rounding",
+    "test_calculate_credit_utilization_zero_outstanding",
+    "test_calculate_credit_utilization_max_utilization",
+    "test_calculate_credit_utilization_over_limit"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 100,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_credit_utilization_normal",
+    "test_calculate_credit_utilization_rounding",
+    "test_calculate_credit_utilization_zero_outstanding",
+    "test_calculate_credit_utilization_max_utilization",
+    "test_calculate_credit_utilization_over_limit",
+    "test_calculate_credit_utilization_zero_credit_limit"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 100,
+   "desc": "'credit_limit' -> 'XXcredit_limitXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_credit_utilization_normal",
+    "test_calculate_credit_utilization_rounding",
+    "test_calculate_credit_utilization_zero_outstanding",
+    "test_calculate_credit_utilization_max_utilization",
+    "test_calculate_credit_utilization_over_limit",
+    "test_calculate_credit_utilization_zero_credit_limit"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 100,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_credit_utilization_zero_credit_limit"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 100,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_credit_utilization_zero_credit_limit"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "RVR",
+   "line": 102,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_credit_utilization_normal",
+    "test_calculate_credit_utilization_rounding",
+    "test_calculate_credit_utilization_zero_outstanding",
+    "test_calculate_credit_utilization_max_utilization",
+    "test_calculate_credit_utilization_over_limit"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "AOR",
+   "line": 102,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_credit_utilization_normal",
+    "test_calculate_credit_utilization_rounding",
+    "test_calculate_credit_utilization_max_utilization",
+    "test_calculate_credit_utilization_over_limit"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "AOR",
+   "line": 102,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_credit_utilization_normal",
+    "test_calculate_credit_utilization_rounding",
+    "test_calculate_credit_utilization_max_utilization",
+    "test_calculate_credit_utilization_over_limit"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 102,
+   "desc": "'outstanding' -> 'XXoutstandingXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_credit_utilization_normal",
+    "test_calculate_credit_utilization_rounding",
+    "test_calculate_credit_utilization_zero_outstanding",
+    "test_calculate_credit_utilization_max_utilization",
+    "test_calculate_credit_utilization_over_limit"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 102,
+   "desc": "'credit_limit' -> 'XXcredit_limitXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_credit_utilization_normal",
+    "test_calculate_credit_utilization_rounding",
+    "test_calculate_credit_utilization_zero_outstanding",
+    "test_calculate_credit_utilization_max_utilization",
+    "test_calculate_credit_utilization_over_limit"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 102,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_credit_utilization_normal",
+    "test_calculate_credit_utilization_rounding",
+    "test_calculate_credit_utilization_max_utilization",
+    "test_calculate_credit_utilization_over_limit"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 102,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_credit_utilization_normal",
+    "test_calculate_credit_utilization_rounding",
+    "test_calculate_credit_utilization_max_utilization",
+    "test_calculate_credit_utilization_over_limit"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 102,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_credit_utilization_rounding"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 102,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_credit_utilization_rounding"
+   ]
+  }
+ ],
+ "mutants_generated": 28
+}

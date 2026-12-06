@@ -1,0 +1,196 @@
+{
+ "key": "da3748ceca64231e3a053b14c62b1f6858f6c259",
+ "module": "gemini/02_banking_system/test_02_banking_system__loans__calculate_outstanding_balance.py",
+ "target": "02_banking_system__loans__calculate_outstanding_balance",
+ "target_file": "research_projects/02_banking_system/loans.py",
+ "function": "calculate_outstanding_balance",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_normal_case": "passed",
+  "test_fully_paid_loan": "passed",
+  "test_overpaid_loan": "passed",
+  "test_empty_payments_list": "passed",
+  "test_floating_point_precision": "passed",
+  "test_invalid_principal_zero": "passed",
+  "test_invalid_principal_negative": "passed",
+  "test_payments_with_zeros_and_negatives": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 99,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case",
+    "test_fully_paid_loan",
+    "test_overpaid_loan",
+    "test_empty_payments_list",
+    "test_floating_point_precision",
+    "test_invalid_principal_zero",
+    "test_invalid_principal_negative",
+    "test_payments_with_zeros_and_negatives"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 99,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_principal_zero"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 99,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case",
+    "test_fully_paid_loan",
+    "test_overpaid_loan",
+    "test_empty_payments_list",
+    "test_floating_point_precision",
+    "test_invalid_principal_zero",
+    "test_invalid_principal_negative",
+    "test_payments_with_zeros_and_negatives"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 99,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case",
+    "test_fully_paid_loan",
+    "test_overpaid_loan",
+    "test_empty_payments_list",
+    "test_floating_point_precision",
+    "test_invalid_principal_negative",
+    "test_payments_with_zeros_and_negatives"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 99,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_principal_negative"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 99,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case",
+    "test_fully_paid_loan",
+    "test_overpaid_loan",
+    "test_empty_payments_list",
+    "test_floating_point_precision",
+    "test_invalid_principal_zero",
+    "test_payments_with_zeros_and_negatives"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 99,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 99,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_principal_zero"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "RVR",
+   "line": 102,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case",
+    "test_fully_paid_loan",
+    "test_overpaid_loan",
+    "test_empty_payments_list",
+    "test_floating_point_precision",
+    "test_payments_with_zeros_and_negatives"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 102,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_fully_paid_loan",
+    "test_overpaid_loan"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 102,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_overpaid_loan"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "AOR",
+   "line": 102,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case",
+    "test_fully_paid_loan",
+    "test_overpaid_loan",
+    "test_floating_point_precision",
+    "test_payments_with_zeros_and_negatives"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 102,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_floating_point_precision"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 102,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_floating_point_precision"
+   ]
+  }
+ ],
+ "mutants_generated": 14
+}

@@ -1,0 +1,90 @@
+{
+ "key": "fa5cadc094c8f9613b07bd55b1431beba6ba44e5",
+ "module": "gemini/requests/test_requests__requests_utils__from_key_val_list.py",
+ "target": "requests__requests.utils__from_key_val_list",
+ "target_file": "research_projects/requests/src/requests/utils.py",
+ "function": "from_key_val_list",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_from_key_val_list_none": "passed",
+  "test_from_key_val_list_pairs_and_dict": "passed",
+  "test_from_key_val_list_invalid_scalar_types[0]": "passed",
+  "test_from_key_val_list_invalid_scalar_types[1]": "passed",
+  "test_from_key_val_list_invalid_scalar_types[2]": "passed",
+  "test_from_key_val_list_invalid_scalar_types[3]": "passed",
+  "test_from_key_val_list_invalid_scalar_types[4]": "passed",
+  "test_from_key_val_list_invalid_tuple_length": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 361,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_from_key_val_list_none",
+    "test_from_key_val_list_pairs_and_dict",
+    "test_from_key_val_list_invalid_scalar_types[0]",
+    "test_from_key_val_list_invalid_scalar_types[1]",
+    "test_from_key_val_list_invalid_scalar_types[2]",
+    "test_from_key_val_list_invalid_scalar_types[3]",
+    "test_from_key_val_list_invalid_scalar_types[4]",
+    "test_from_key_val_list_invalid_tuple_length"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 361,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": [
+    "test_from_key_val_list_none",
+    "test_from_key_val_list_pairs_and_dict",
+    "test_from_key_val_list_invalid_scalar_types[0]",
+    "test_from_key_val_list_invalid_scalar_types[1]",
+    "test_from_key_val_list_invalid_scalar_types[2]",
+    "test_from_key_val_list_invalid_scalar_types[3]",
+    "test_from_key_val_list_invalid_scalar_types[4]",
+    "test_from_key_val_list_invalid_tuple_length"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 364,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_from_key_val_list_pairs_and_dict",
+    "test_from_key_val_list_invalid_scalar_types[0]",
+    "test_from_key_val_list_invalid_scalar_types[1]",
+    "test_from_key_val_list_invalid_scalar_types[2]",
+    "test_from_key_val_list_invalid_scalar_types[3]",
+    "test_from_key_val_list_invalid_scalar_types[4]"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 365,
+   "desc": "'cannot encode objects that are not 2-tuples' -> 'XXcannot encode objects that a",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 367,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_from_key_val_list_pairs_and_dict",
+    "test_from_key_val_list_invalid_tuple_length"
+   ]
+  }
+ ],
+ "mutants_generated": 5
+}

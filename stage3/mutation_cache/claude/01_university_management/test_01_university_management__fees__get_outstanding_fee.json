@@ -1,0 +1,325 @@
+{
+ "key": "83d1f70eb2c96186a725c44c7444edecf184a7d5",
+ "module": "claude/01_university_management/test_01_university_management__fees__get_outstanding_fee.py",
+ "target": "01_university_management__fees__get_outstanding_fee",
+ "target_file": "research_projects/01_university_management/fees.py",
+ "function": "get_outstanding_fee",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_partial_payment": "passed",
+  "test_no_payment": "passed",
+  "test_full_payment": "passed",
+  "test_overpayment_returns_zero": "passed",
+  "test_zero_fee_zero_paid": "passed",
+  "test_float_rounding": "passed",
+  "test_float_precision_handled": "passed",
+  "test_negative_total_returns_none": "passed",
+  "test_negative_paid_returns_none": "passed",
+  "test_both_negative_returns_none": "passed",
+  "test_never_negative": "passed",
+  "test_none_total_raises_type_error": "passed",
+  "test_string_paid_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 66,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_partial_payment",
+    "test_no_payment",
+    "test_full_payment",
+    "test_overpayment_returns_zero",
+    "test_zero_fee_zero_paid",
+    "test_float_rounding",
+    "test_float_precision_handled",
+    "test_negative_total_returns_none",
+    "test_negative_paid_returns_none",
+    "test_both_negative_returns_none",
+    "test_never_negative"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 66,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_total_returns_none",
+    "test_negative_paid_returns_none"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 66,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_fee_zero_paid"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 66,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_partial_payment",
+    "test_no_payment",
+    "test_full_payment",
+    "test_overpayment_returns_zero",
+    "test_float_rounding",
+    "test_float_precision_handled",
+    "test_negative_total_returns_none",
+    "test_never_negative",
+    "test_string_paid_raises_type_error"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 66,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_partial_payment",
+    "test_no_payment",
+    "test_full_payment",
+    "test_overpayment_returns_zero",
+    "test_zero_fee_zero_paid",
+    "test_float_rounding",
+    "test_float_precision_handled",
+    "test_negative_total_returns_none",
+    "test_never_negative",
+    "test_string_paid_raises_type_error"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 66,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_fee_zero_paid",
+    "test_negative_total_returns_none"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 66,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_partial_payment",
+    "test_no_payment",
+    "test_full_payment",
+    "test_overpayment_returns_zero",
+    "test_float_rounding",
+    "test_float_precision_handled",
+    "test_never_negative",
+    "test_none_total_raises_type_error",
+    "test_string_paid_raises_type_error"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 66,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_fee_zero_paid",
+    "test_float_precision_handled"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 66,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_total_returns_none"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 66,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_no_payment",
+    "test_zero_fee_zero_paid"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 66,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_partial_payment",
+    "test_full_payment",
+    "test_overpayment_returns_zero",
+    "test_float_rounding",
+    "test_float_precision_handled",
+    "test_negative_paid_returns_none",
+    "test_never_negative"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 66,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_partial_payment",
+    "test_no_payment",
+    "test_full_payment",
+    "test_overpayment_returns_zero",
+    "test_zero_fee_zero_paid",
+    "test_float_rounding",
+    "test_float_precision_handled",
+    "test_negative_paid_returns_none",
+    "test_never_negative"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 66,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_no_payment",
+    "test_zero_fee_zero_paid",
+    "test_negative_paid_returns_none"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 66,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_partial_payment",
+    "test_full_payment",
+    "test_overpayment_returns_zero",
+    "test_float_rounding",
+    "test_float_precision_handled",
+    "test_never_negative",
+    "test_string_paid_raises_type_error"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 66,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_no_payment",
+    "test_zero_fee_zero_paid",
+    "test_float_precision_handled"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 66,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_paid_returns_none"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "RVR",
+   "line": 68,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_partial_payment",
+    "test_no_payment",
+    "test_full_payment",
+    "test_overpayment_returns_zero",
+    "test_zero_fee_zero_paid",
+    "test_float_rounding",
+    "test_float_precision_handled",
+    "test_never_negative"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 68,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_full_payment",
+    "test_overpayment_returns_zero",
+    "test_zero_fee_zero_paid",
+    "test_float_precision_handled"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 68,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_overpayment_returns_zero",
+    "test_never_negative"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "AOR",
+   "line": 68,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_partial_payment",
+    "test_full_payment",
+    "test_overpayment_returns_zero",
+    "test_float_rounding",
+    "test_float_precision_handled"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 68,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_float_rounding"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 68,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_float_rounding"
+   ]
+  }
+ ],
+ "mutants_generated": 22
+}

@@ -1,0 +1,299 @@
+{
+ "key": "3d206a6c31775f35bf8031d1e6e0313f55c6d47a",
+ "module": "claude/03_hospital_management/test_03_hospital_management__billing__calculate_total_bill.py",
+ "target": "03_hospital_management__billing__calculate_total_bill",
+ "target_file": "research_projects/03_hospital_management/billing.py",
+ "function": "calculate_total_bill",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_basic_total_without_optional": "passed",
+  "test_total_with_surgery_and_other": "passed",
+  "test_positional_optional_args": "passed",
+  "test_all_zero": "passed",
+  "test_float_values_rounded": "passed",
+  "test_rounding_two_places": "passed",
+  "test_negative_consultation_returns_none": "passed",
+  "test_negative_bed_charge_returns_none": "passed",
+  "test_negative_medicine_returns_none": "passed",
+  "test_negative_lab_tests_returns_none": "passed",
+  "test_negative_surgery_returns_none": "passed",
+  "test_negative_other_returns_none": "passed",
+  "test_none_value_raises_type_error": "passed",
+  "test_missing_required_argument_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 70,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_total_without_optional",
+    "test_all_zero",
+    "test_float_values_rounded",
+    "test_rounding_two_places"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 70,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_total_without_optional",
+    "test_all_zero",
+    "test_float_values_rounded",
+    "test_rounding_two_places"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 70,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_total_without_optional",
+    "test_all_zero",
+    "test_float_values_rounded",
+    "test_rounding_two_places"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 70,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_total_without_optional",
+    "test_all_zero",
+    "test_float_values_rounded",
+    "test_rounding_two_places"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "COI",
+   "line": 72,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_total_without_optional",
+    "test_total_with_surgery_and_other",
+    "test_positional_optional_args",
+    "test_all_zero",
+    "test_float_values_rounded",
+    "test_rounding_two_places",
+    "test_negative_consultation_returns_none",
+    "test_negative_bed_charge_returns_none",
+    "test_negative_medicine_returns_none",
+    "test_negative_lab_tests_returns_none",
+    "test_negative_surgery_returns_none",
+    "test_negative_other_returns_none"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 72,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_total_without_optional",
+    "test_all_zero",
+    "test_float_values_rounded",
+    "test_rounding_two_places"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 72,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_total_without_optional",
+    "test_total_with_surgery_and_other",
+    "test_positional_optional_args",
+    "test_float_values_rounded",
+    "test_rounding_two_places",
+    "test_negative_consultation_returns_none",
+    "test_negative_bed_charge_returns_none",
+    "test_negative_medicine_returns_none",
+    "test_negative_lab_tests_returns_none"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 72,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_total_without_optional",
+    "test_total_with_surgery_and_other",
+    "test_positional_optional_args",
+    "test_all_zero",
+    "test_float_values_rounded",
+    "test_rounding_two_places"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 72,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_total_without_optional",
+    "test_all_zero",
+    "test_float_values_rounded",
+    "test_rounding_two_places",
+    "test_none_value_raises_type_error"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 72,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_total_without_optional",
+    "test_total_with_surgery_and_other",
+    "test_positional_optional_args",
+    "test_float_values_rounded",
+    "test_rounding_two_places",
+    "test_none_value_raises_type_error"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 72,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_total_without_optional",
+    "test_all_zero",
+    "test_float_values_rounded",
+    "test_rounding_two_places"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 72,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_consultation_returns_none",
+    "test_negative_bed_charge_returns_none",
+    "test_negative_medicine_returns_none",
+    "test_negative_lab_tests_returns_none",
+    "test_negative_other_returns_none"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "RVR",
+   "line": 74,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_total_without_optional",
+    "test_total_with_surgery_and_other",
+    "test_positional_optional_args",
+    "test_all_zero",
+    "test_float_values_rounded",
+    "test_rounding_two_places"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "AOR",
+   "line": 74,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_total_with_surgery_and_other",
+    "test_positional_optional_args"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "AOR",
+   "line": 74,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_total_with_surgery_and_other",
+    "test_positional_optional_args"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "AOR",
+   "line": 74,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_total_without_optional",
+    "test_total_with_surgery_and_other",
+    "test_positional_optional_args",
+    "test_float_values_rounded"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "AOR",
+   "line": 74,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_total_without_optional",
+    "test_total_with_surgery_and_other",
+    "test_positional_optional_args",
+    "test_float_values_rounded"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "AOR",
+   "line": 74,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_total_without_optional",
+    "test_total_with_surgery_and_other",
+    "test_positional_optional_args",
+    "test_float_values_rounded"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 74,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_rounding_two_places"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 74,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_rounding_two_places"
+   ]
+  }
+ ],
+ "mutants_generated": 20
+}

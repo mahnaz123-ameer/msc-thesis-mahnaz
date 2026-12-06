@@ -1,0 +1,208 @@
+{
+ "key": "82a1882a79d3cfd85ede1d19a51d22014b2f79ec",
+ "module": "chatgpt/02_banking_system/test_02_banking_system__transactions__add_transaction.py",
+ "target": "02_banking_system__transactions__add_transaction",
+ "target_file": "research_projects/02_banking_system/transactions.py",
+ "function": "add_transaction",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_add_transaction_01_normal_example": "passed",
+  "test_add_transaction_02_empty_history": "passed",
+  "test_add_transaction_03_none_input_history": "passed",
+  "test_add_transaction_04_unmatched_key_history": "passed",
+  "test_add_transaction_05_empty_string_account_id": "passed",
+  "test_add_transaction_06_missing_value_account_id": "passed",
+  "test_add_transaction_07_none_input_account_id": "passed",
+  "test_add_transaction_08_alternate_value_account_id": "passed",
+  "test_add_transaction_09_empty_string_txn_type": "passed",
+  "test_add_transaction_10_missing_value_txn_type": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 7,
+   "desc": "'' -> 'XXXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "COI",
+   "line": 9,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_add_transaction_02_empty_history",
+    "test_add_transaction_04_unmatched_key_history",
+    "test_add_transaction_05_empty_string_account_id",
+    "test_add_transaction_06_missing_value_account_id",
+    "test_add_transaction_07_none_input_account_id",
+    "test_add_transaction_08_alternate_value_account_id"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 9,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_add_transaction_02_empty_history",
+    "test_add_transaction_04_unmatched_key_history",
+    "test_add_transaction_05_empty_string_account_id",
+    "test_add_transaction_06_missing_value_account_id",
+    "test_add_transaction_07_none_input_account_id",
+    "test_add_transaction_08_alternate_value_account_id"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "COI",
+   "line": 11,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 11,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 11,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 11,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 11,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 11,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 11,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 11,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "RVR",
+   "line": 12,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 12,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 12,
+   "desc": "'Amount must be positive' -> 'XXAmount must be positiveXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 14,
+   "desc": "'type' -> 'XXtypeXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 15,
+   "desc": "'amount' -> 'XXamountXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 16,
+   "desc": "'description' -> 'XXdescriptionXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m017",
+   "op": "RVR",
+   "line": 18,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_add_transaction_01_normal_example",
+    "test_add_transaction_02_empty_history",
+    "test_add_transaction_04_unmatched_key_history",
+    "test_add_transaction_05_empty_string_account_id",
+    "test_add_transaction_06_missing_value_account_id",
+    "test_add_transaction_07_none_input_account_id",
+    "test_add_transaction_08_alternate_value_account_id",
+    "test_add_transaction_09_empty_string_txn_type",
+    "test_add_transaction_10_missing_value_txn_type"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 18,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 18,
+   "desc": "'Transaction recorded' -> 'XXTransaction recordedXX'",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 20
+}

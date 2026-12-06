@@ -1,0 +1,184 @@
+{
+ "key": "4957db59c4ff6fc91ae11f71f2aafdf79123c759",
+ "module": "claude/05_ride_sharing/test_05_ride_sharing__rider__get_vip_riders.py",
+ "target": "05_ride_sharing__rider__get_vip_riders",
+ "target_file": "research_projects/05_ride_sharing/rider.py",
+ "function": "get_vip_riders",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_returns_active_riders_with_150_plus": "passed",
+  "test_boundary_150_included": "passed",
+  "test_boundary_149_excluded": "passed",
+  "test_inactive_excluded": "passed",
+  "test_empty_riders": "passed",
+  "test_no_vips": "passed",
+  "test_values_are_same_objects": "passed",
+  "test_truthy_active_values": "passed",
+  "test_input_not_modified": "passed",
+  "test_missing_total_rides_raises": "passed",
+  "test_missing_active_raises": "passed",
+  "test_none_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 139,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_active_riders_with_150_plus",
+    "test_boundary_150_included",
+    "test_boundary_149_excluded",
+    "test_inactive_excluded",
+    "test_empty_riders",
+    "test_no_vips",
+    "test_values_are_same_objects",
+    "test_truthy_active_values",
+    "test_missing_total_rides_raises",
+    "test_missing_active_raises",
+    "test_none_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 140,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_active_riders_with_150_plus",
+    "test_boundary_149_excluded",
+    "test_inactive_excluded",
+    "test_no_vips",
+    "test_truthy_active_values",
+    "test_missing_active_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 140,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_active_riders_with_150_plus",
+    "test_boundary_150_included",
+    "test_boundary_149_excluded",
+    "test_no_vips",
+    "test_values_are_same_objects",
+    "test_truthy_active_values",
+    "test_missing_active_raises"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 140,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_active_riders_with_150_plus",
+    "test_boundary_149_excluded",
+    "test_no_vips",
+    "test_values_are_same_objects",
+    "test_truthy_active_values",
+    "test_missing_active_raises"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 140,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_active_riders_with_150_plus",
+    "test_boundary_150_included"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 140,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_active_riders_with_150_plus",
+    "test_values_are_same_objects",
+    "test_truthy_active_values",
+    "test_missing_active_raises"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 140,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_active_riders_with_150_plus",
+    "test_boundary_150_included",
+    "test_boundary_149_excluded",
+    "test_no_vips"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 140,
+   "desc": "'total_rides' -> 'XXtotal_ridesXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_active_riders_with_150_plus",
+    "test_boundary_150_included",
+    "test_boundary_149_excluded",
+    "test_inactive_excluded",
+    "test_no_vips",
+    "test_values_are_same_objects",
+    "test_truthy_active_values",
+    "test_input_not_modified"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 140,
+   "desc": "150 -> 151",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_active_riders_with_150_plus",
+    "test_boundary_150_included"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 140,
+   "desc": "150 -> 149",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_active_riders_with_150_plus",
+    "test_boundary_149_excluded"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 140,
+   "desc": "'active' -> 'XXactiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_active_riders_with_150_plus",
+    "test_boundary_150_included",
+    "test_boundary_149_excluded",
+    "test_inactive_excluded",
+    "test_values_are_same_objects",
+    "test_truthy_active_values",
+    "test_input_not_modified"
+   ]
+  }
+ ],
+ "mutants_generated": 11
+}

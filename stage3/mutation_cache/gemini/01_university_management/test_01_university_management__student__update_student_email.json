@@ -1,0 +1,229 @@
+{
+ "key": "5412cca34186570cc7a78ca5243d114566c99c5a",
+ "module": "gemini/01_university_management/test_01_university_management__student__update_student_email.py",
+ "target": "01_university_management__student__update_student_email",
+ "target_file": "research_projects/01_university_management/student.py",
+ "function": "update_student_email",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_update_student_email_success": "passed",
+  "test_update_student_email_not_found": "passed",
+  "test_update_student_email_invalid_format[0]": "passed",
+  "test_update_student_email_invalid_format[1]": "passed",
+  "test_update_student_email_invalid_format[2]": "passed",
+  "test_update_student_email_invalid_format[3]": "failed",
+  "test_update_student_email_invalid_format[4]": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 61,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_update_student_email_success",
+    "test_update_student_email_not_found",
+    "test_update_student_email_invalid_format[0]",
+    "test_update_student_email_invalid_format[1]",
+    "test_update_student_email_invalid_format[2]",
+    "test_update_student_email_invalid_format[4]"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 61,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_update_student_email_success",
+    "test_update_student_email_not_found",
+    "test_update_student_email_invalid_format[0]",
+    "test_update_student_email_invalid_format[1]",
+    "test_update_student_email_invalid_format[2]",
+    "test_update_student_email_invalid_format[4]"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 62,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_update_student_email_not_found"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 62,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_update_student_email_not_found"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 62,
+   "desc": "'Student not found' -> 'XXStudent not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_update_student_email_not_found"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 63,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_update_student_email_success",
+    "test_update_student_email_invalid_format[0]",
+    "test_update_student_email_invalid_format[1]",
+    "test_update_student_email_invalid_format[2]",
+    "test_update_student_email_invalid_format[4]"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "LCR",
+   "line": 63,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_update_student_email_invalid_format[0]",
+    "test_update_student_email_invalid_format[1]",
+    "test_update_student_email_invalid_format[4]"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 63,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_update_student_email_success",
+    "test_update_student_email_invalid_format[0]"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 63,
+   "desc": "'@' -> 'XX@XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_update_student_email_success"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 63,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_update_student_email_success",
+    "test_update_student_email_invalid_format[1]",
+    "test_update_student_email_invalid_format[4]"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 63,
+   "desc": "'.' -> 'XX.XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_update_student_email_success"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "RVR",
+   "line": 64,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_update_student_email_invalid_format[0]",
+    "test_update_student_email_invalid_format[1]",
+    "test_update_student_email_invalid_format[2]",
+    "test_update_student_email_invalid_format[4]"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 64,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_update_student_email_invalid_format[0]",
+    "test_update_student_email_invalid_format[1]",
+    "test_update_student_email_invalid_format[2]",
+    "test_update_student_email_invalid_format[4]"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 64,
+   "desc": "'Invalid email address' -> 'XXInvalid email addressXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_update_student_email_invalid_format[0]",
+    "test_update_student_email_invalid_format[1]",
+    "test_update_student_email_invalid_format[2]",
+    "test_update_student_email_invalid_format[4]"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 65,
+   "desc": "'email' -> 'XXemailXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_update_student_email_success"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "RVR",
+   "line": 66,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_update_student_email_success"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 66,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_update_student_email_success"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 66,
+   "desc": "'Email updated' -> 'XXEmail updatedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_update_student_email_success"
+   ]
+  }
+ ],
+ "mutants_generated": 18
+}

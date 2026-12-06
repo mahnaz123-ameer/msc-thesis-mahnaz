@@ -1,0 +1,60 @@
+{
+ "key": "4ac33563522223584d819d74687e5a888a21d26e",
+ "module": "gemini/httpx/test_httpx__httpx__urlparse__PERCENT.py",
+ "target": "httpx__httpx._urlparse__PERCENT",
+ "target_file": "research_projects/httpx/httpx/_urlparse.py",
+ "function": "PERCENT",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_percent_ascii_characters": "passed",
+  "test_percent_special_characters": "passed",
+  "test_percent_unicode_utf8": "passed",
+  "test_percent_empty_string": "passed",
+  "test_percent_already_encoded": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 479,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_percent_ascii_characters",
+    "test_percent_special_characters",
+    "test_percent_unicode_utf8",
+    "test_percent_empty_string",
+    "test_percent_already_encoded"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 479,
+   "desc": "'' -> 'XXXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_percent_ascii_characters",
+    "test_percent_special_characters",
+    "test_percent_unicode_utf8",
+    "test_percent_already_encoded"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 479,
+   "desc": "'utf-8' -> 'XXutf-8XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_percent_ascii_characters",
+    "test_percent_special_characters",
+    "test_percent_unicode_utf8",
+    "test_percent_empty_string",
+    "test_percent_already_encoded"
+   ]
+  }
+ ],
+ "mutants_generated": 3
+}

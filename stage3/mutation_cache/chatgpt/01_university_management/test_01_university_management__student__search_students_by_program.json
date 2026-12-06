@@ -1,0 +1,114 @@
+{
+ "key": "399e18a025c4a4a7351bb3405e389c6493f34954",
+ "module": "chatgpt/01_university_management/test_01_university_management__student__search_students_by_program.py",
+ "target": "01_university_management__student__search_students_by_program",
+ "target_file": "research_projects/01_university_management/student.py",
+ "function": "search_students_by_program",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_search_students_by_program_01_normal_example": "passed",
+  "test_search_students_by_program_02_empty_students": "passed",
+  "test_search_students_by_program_03_none_input_students": "passed",
+  "test_search_students_by_program_04_unmatched_key_students": "passed",
+  "test_search_students_by_program_05_empty_string_program": "passed",
+  "test_search_students_by_program_06_missing_value_program": "passed",
+  "test_search_students_by_program_07_none_input_program": "passed",
+  "test_search_students_by_program_08_alternate_value_program": "passed",
+  "test_search_students_by_program_09_combined_boundary_inputs": "passed",
+  "test_search_students_by_program_10_combined_boundary_inputs": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 93,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_search_students_by_program_01_normal_example",
+    "test_search_students_by_program_02_empty_students",
+    "test_search_students_by_program_03_none_input_students",
+    "test_search_students_by_program_04_unmatched_key_students",
+    "test_search_students_by_program_05_empty_string_program",
+    "test_search_students_by_program_06_missing_value_program",
+    "test_search_students_by_program_07_none_input_program",
+    "test_search_students_by_program_08_alternate_value_program",
+    "test_search_students_by_program_09_combined_boundary_inputs",
+    "test_search_students_by_program_10_combined_boundary_inputs"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 94,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_search_students_by_program_01_normal_example",
+    "test_search_students_by_program_08_alternate_value_program"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 94,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_search_students_by_program_08_alternate_value_program"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 94,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_search_students_by_program_01_normal_example",
+    "test_search_students_by_program_05_empty_string_program",
+    "test_search_students_by_program_06_missing_value_program"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 94,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_search_students_by_program_05_empty_string_program",
+    "test_search_students_by_program_06_missing_value_program"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 94,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_search_students_by_program_01_normal_example",
+    "test_search_students_by_program_05_empty_string_program",
+    "test_search_students_by_program_06_missing_value_program",
+    "test_search_students_by_program_08_alternate_value_program"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 94,
+   "desc": "'program' -> 'XXprogramXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_search_students_by_program_01_normal_example",
+    "test_search_students_by_program_05_empty_string_program",
+    "test_search_students_by_program_06_missing_value_program",
+    "test_search_students_by_program_07_none_input_program",
+    "test_search_students_by_program_08_alternate_value_program"
+   ]
+  }
+ ],
+ "mutants_generated": 7
+}

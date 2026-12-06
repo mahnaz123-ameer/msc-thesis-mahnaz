@@ -1,0 +1,308 @@
+{
+ "key": "1c967f3f78519b193f44b4a598ea04bd13325699",
+ "module": "claude/04_ecommerce_system/test_04_ecommerce_system__order__calculate_refund_amount.py",
+ "target": "04_ecommerce_system__order__calculate_refund_amount",
+ "target_file": "research_projects/04_ecommerce_system/order.py",
+ "function": "calculate_refund_amount",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_refund_default_full": "passed",
+  "test_refund_full_explicit": "passed",
+  "test_refund_partial": "passed",
+  "test_refund_no_shipping": "passed",
+  "test_refund_unknown_policy_defaults_to_full": "passed",
+  "test_refund_policy_case_sensitive_falls_back_to_full": "passed",
+  "test_refund_rounded": "passed",
+  "test_refund_zero_total": "passed",
+  "test_refund_missing_order_returns_none": "passed",
+  "test_refund_empty_orders_returns_none": "passed",
+  "test_refund_order_missing_total_raises": "passed",
+  "test_refund_non_numeric_total_raises": "passed",
+  "test_refund_none_orders_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 60,
+   "desc": "'full' -> 'XXfullXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "COI",
+   "line": 62,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_refund_default_full",
+    "test_refund_full_explicit",
+    "test_refund_partial",
+    "test_refund_no_shipping",
+    "test_refund_unknown_policy_defaults_to_full",
+    "test_refund_policy_case_sensitive_falls_back_to_full",
+    "test_refund_rounded",
+    "test_refund_zero_total",
+    "test_refund_missing_order_returns_none",
+    "test_refund_empty_orders_returns_none",
+    "test_refund_order_missing_total_raises",
+    "test_refund_non_numeric_total_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 62,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_refund_default_full",
+    "test_refund_full_explicit",
+    "test_refund_partial",
+    "test_refund_no_shipping",
+    "test_refund_unknown_policy_defaults_to_full",
+    "test_refund_policy_case_sensitive_falls_back_to_full",
+    "test_refund_rounded",
+    "test_refund_zero_total",
+    "test_refund_missing_order_returns_none",
+    "test_refund_empty_orders_returns_none",
+    "test_refund_order_missing_total_raises",
+    "test_refund_non_numeric_total_raises"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 64,
+   "desc": "'total' -> 'XXtotalXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_refund_default_full",
+    "test_refund_full_explicit",
+    "test_refund_partial",
+    "test_refund_no_shipping",
+    "test_refund_unknown_policy_defaults_to_full",
+    "test_refund_policy_case_sensitive_falls_back_to_full",
+    "test_refund_rounded",
+    "test_refund_zero_total",
+    "test_refund_non_numeric_total_raises"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 65,
+   "desc": "'full' -> 'XXfullXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 65,
+   "desc": "'partial' -> 'XXpartialXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_refund_partial",
+    "test_refund_rounded"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 65,
+   "desc": "'no_shipping' -> 'XXno_shippingXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_refund_no_shipping"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 65,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_refund_default_full",
+    "test_refund_full_explicit"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 65,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_refund_default_full",
+    "test_refund_full_explicit"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 65,
+   "desc": "80 -> 81",
+   "status": "ok",
+   "killed_by": [
+    "test_refund_partial",
+    "test_refund_rounded"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 65,
+   "desc": "80 -> 79",
+   "status": "ok",
+   "killed_by": [
+    "test_refund_partial",
+    "test_refund_rounded"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 65,
+   "desc": "90 -> 91",
+   "status": "ok",
+   "killed_by": [
+    "test_refund_no_shipping"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 65,
+   "desc": "90 -> 89",
+   "status": "ok",
+   "killed_by": [
+    "test_refund_no_shipping"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 66,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_refund_unknown_policy_defaults_to_full",
+    "test_refund_policy_case_sensitive_falls_back_to_full"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 66,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_refund_unknown_policy_defaults_to_full",
+    "test_refund_policy_case_sensitive_falls_back_to_full"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "RVR",
+   "line": 67,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_refund_default_full",
+    "test_refund_full_explicit",
+    "test_refund_partial",
+    "test_refund_no_shipping",
+    "test_refund_unknown_policy_defaults_to_full",
+    "test_refund_policy_case_sensitive_falls_back_to_full",
+    "test_refund_rounded",
+    "test_refund_zero_total",
+    "test_refund_non_numeric_total_raises"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "AOR",
+   "line": 67,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_refund_partial",
+    "test_refund_no_shipping",
+    "test_refund_rounded"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "AOR",
+   "line": 67,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_refund_default_full",
+    "test_refund_full_explicit",
+    "test_refund_partial",
+    "test_refund_no_shipping",
+    "test_refund_unknown_policy_defaults_to_full",
+    "test_refund_policy_case_sensitive_falls_back_to_full",
+    "test_refund_rounded"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 67,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_refund_default_full",
+    "test_refund_full_explicit",
+    "test_refund_partial",
+    "test_refund_no_shipping",
+    "test_refund_unknown_policy_defaults_to_full",
+    "test_refund_policy_case_sensitive_falls_back_to_full",
+    "test_refund_rounded"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 67,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_refund_default_full",
+    "test_refund_full_explicit",
+    "test_refund_partial",
+    "test_refund_no_shipping",
+    "test_refund_unknown_policy_defaults_to_full",
+    "test_refund_policy_case_sensitive_falls_back_to_full",
+    "test_refund_rounded"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 67,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_refund_rounded"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 67,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_refund_rounded"
+   ]
+  }
+ ],
+ "mutants_generated": 22
+}

@@ -1,0 +1,378 @@
+{
+ "key": "9fd13a8ac6d1585d300b02f41943ad69afaa550c",
+ "module": "chatgpt/03_hospital_management/test_03_hospital_management__medicine__calculate_dosage.py",
+ "target": "03_hospital_management__medicine__calculate_dosage",
+ "target_file": "research_projects/03_hospital_management/medicine.py",
+ "function": "calculate_dosage",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_calculate_dosage_01_normal_example": "passed",
+  "test_calculate_dosage_02_zero_weight_kg": "passed",
+  "test_calculate_dosage_03_one_weight_kg": "passed",
+  "test_calculate_dosage_04_weight_kg": "passed",
+  "test_calculate_dosage_05_negative_weight_kg": "passed",
+  "test_calculate_dosage_06_lower_boundary_weight_kg": "passed",
+  "test_calculate_dosage_07_upper_boundary_weight_kg": "passed",
+  "test_calculate_dosage_08_zero_dose_per_kg": "passed",
+  "test_calculate_dosage_09_one_dose_per_kg": "passed",
+  "test_calculate_dosage_10_dose_per_kg": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 87,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_dosage_01_normal_example",
+    "test_calculate_dosage_02_zero_weight_kg",
+    "test_calculate_dosage_03_one_weight_kg",
+    "test_calculate_dosage_04_weight_kg",
+    "test_calculate_dosage_05_negative_weight_kg",
+    "test_calculate_dosage_06_lower_boundary_weight_kg",
+    "test_calculate_dosage_07_upper_boundary_weight_kg",
+    "test_calculate_dosage_08_zero_dose_per_kg",
+    "test_calculate_dosage_09_one_dose_per_kg",
+    "test_calculate_dosage_10_dose_per_kg"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 87,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_dosage_02_zero_weight_kg",
+    "test_calculate_dosage_05_negative_weight_kg",
+    "test_calculate_dosage_08_zero_dose_per_kg"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 87,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_dosage_02_zero_weight_kg"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 87,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_dosage_01_normal_example",
+    "test_calculate_dosage_02_zero_weight_kg",
+    "test_calculate_dosage_03_one_weight_kg",
+    "test_calculate_dosage_04_weight_kg",
+    "test_calculate_dosage_05_negative_weight_kg",
+    "test_calculate_dosage_06_lower_boundary_weight_kg",
+    "test_calculate_dosage_07_upper_boundary_weight_kg",
+    "test_calculate_dosage_09_one_dose_per_kg",
+    "test_calculate_dosage_10_dose_per_kg"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 87,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_dosage_01_normal_example",
+    "test_calculate_dosage_03_one_weight_kg",
+    "test_calculate_dosage_04_weight_kg",
+    "test_calculate_dosage_05_negative_weight_kg",
+    "test_calculate_dosage_06_lower_boundary_weight_kg",
+    "test_calculate_dosage_07_upper_boundary_weight_kg",
+    "test_calculate_dosage_09_one_dose_per_kg",
+    "test_calculate_dosage_10_dose_per_kg"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 87,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_dosage_05_negative_weight_kg"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 87,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_dosage_01_normal_example",
+    "test_calculate_dosage_02_zero_weight_kg",
+    "test_calculate_dosage_03_one_weight_kg",
+    "test_calculate_dosage_04_weight_kg",
+    "test_calculate_dosage_06_lower_boundary_weight_kg",
+    "test_calculate_dosage_07_upper_boundary_weight_kg",
+    "test_calculate_dosage_09_one_dose_per_kg",
+    "test_calculate_dosage_10_dose_per_kg"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 87,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_dosage_03_one_weight_kg"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 87,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_dosage_02_zero_weight_kg"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 87,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_dosage_08_zero_dose_per_kg"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 87,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_dosage_01_normal_example",
+    "test_calculate_dosage_03_one_weight_kg",
+    "test_calculate_dosage_04_weight_kg",
+    "test_calculate_dosage_06_lower_boundary_weight_kg",
+    "test_calculate_dosage_07_upper_boundary_weight_kg",
+    "test_calculate_dosage_08_zero_dose_per_kg",
+    "test_calculate_dosage_09_one_dose_per_kg",
+    "test_calculate_dosage_10_dose_per_kg"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 87,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_dosage_01_normal_example",
+    "test_calculate_dosage_03_one_weight_kg",
+    "test_calculate_dosage_04_weight_kg",
+    "test_calculate_dosage_06_lower_boundary_weight_kg",
+    "test_calculate_dosage_07_upper_boundary_weight_kg",
+    "test_calculate_dosage_09_one_dose_per_kg",
+    "test_calculate_dosage_10_dose_per_kg"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 87,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 87,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_dosage_01_normal_example",
+    "test_calculate_dosage_03_one_weight_kg",
+    "test_calculate_dosage_04_weight_kg",
+    "test_calculate_dosage_06_lower_boundary_weight_kg",
+    "test_calculate_dosage_07_upper_boundary_weight_kg",
+    "test_calculate_dosage_08_zero_dose_per_kg",
+    "test_calculate_dosage_09_one_dose_per_kg",
+    "test_calculate_dosage_10_dose_per_kg"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 87,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_dosage_09_one_dose_per_kg"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 87,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_dosage_08_zero_dose_per_kg"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "ROR",
+   "line": 87,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 87,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_dosage_01_normal_example",
+    "test_calculate_dosage_03_one_weight_kg",
+    "test_calculate_dosage_04_weight_kg",
+    "test_calculate_dosage_06_lower_boundary_weight_kg",
+    "test_calculate_dosage_07_upper_boundary_weight_kg",
+    "test_calculate_dosage_09_one_dose_per_kg",
+    "test_calculate_dosage_10_dose_per_kg"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 87,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_dosage_01_normal_example",
+    "test_calculate_dosage_03_one_weight_kg",
+    "test_calculate_dosage_04_weight_kg",
+    "test_calculate_dosage_06_lower_boundary_weight_kg",
+    "test_calculate_dosage_07_upper_boundary_weight_kg",
+    "test_calculate_dosage_09_one_dose_per_kg",
+    "test_calculate_dosage_10_dose_per_kg"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 87,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 87,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_dosage_01_normal_example",
+    "test_calculate_dosage_03_one_weight_kg",
+    "test_calculate_dosage_04_weight_kg",
+    "test_calculate_dosage_06_lower_boundary_weight_kg",
+    "test_calculate_dosage_07_upper_boundary_weight_kg",
+    "test_calculate_dosage_09_one_dose_per_kg",
+    "test_calculate_dosage_10_dose_per_kg"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 87,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 87,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m023",
+   "op": "AOR",
+   "line": 89,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_dosage_01_normal_example",
+    "test_calculate_dosage_03_one_weight_kg",
+    "test_calculate_dosage_04_weight_kg",
+    "test_calculate_dosage_06_lower_boundary_weight_kg",
+    "test_calculate_dosage_07_upper_boundary_weight_kg",
+    "test_calculate_dosage_10_dose_per_kg"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "AOR",
+   "line": 90,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_dosage_01_normal_example",
+    "test_calculate_dosage_03_one_weight_kg",
+    "test_calculate_dosage_04_weight_kg",
+    "test_calculate_dosage_06_lower_boundary_weight_kg",
+    "test_calculate_dosage_07_upper_boundary_weight_kg",
+    "test_calculate_dosage_09_one_dose_per_kg",
+    "test_calculate_dosage_10_dose_per_kg"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "RVR",
+   "line": 91,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_dosage_01_normal_example",
+    "test_calculate_dosage_03_one_weight_kg",
+    "test_calculate_dosage_04_weight_kg",
+    "test_calculate_dosage_06_lower_boundary_weight_kg",
+    "test_calculate_dosage_07_upper_boundary_weight_kg",
+    "test_calculate_dosage_09_one_dose_per_kg",
+    "test_calculate_dosage_10_dose_per_kg"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 91,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 91,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 28
+}

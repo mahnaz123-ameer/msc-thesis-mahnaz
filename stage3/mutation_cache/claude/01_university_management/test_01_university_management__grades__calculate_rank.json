@@ -1,0 +1,201 @@
+{
+ "key": "06cde809a4df09c449ee099c101423e457fb7836",
+ "module": "claude/01_university_management/test_01_university_management__grades__calculate_rank.py",
+ "target": "01_university_management__grades__calculate_rank",
+ "target_file": "research_projects/01_university_management/grades.py",
+ "function": "calculate_rank",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_top_student_rank_one": "passed",
+  "test_middle_student": "passed",
+  "test_last_student": "passed",
+  "test_single_student": "passed",
+  "test_ties_share_best_rank": "passed",
+  "test_rank_after_ties": "passed",
+  "test_student_not_in_list_returns_none": "passed",
+  "test_empty_list_returns_none": "passed",
+  "test_none_list_returns_none": "passed",
+  "test_float_marks": "passed",
+  "test_int_float_equality": "passed",
+  "test_negative_marks": "passed",
+  "test_does_not_modify_input": "passed",
+  "test_tuple_input": "passed",
+  "test_mixed_types_raises_type_error": "passed",
+  "test_none_student_marks_not_in_list": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 136,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_top_student_rank_one",
+    "test_middle_student",
+    "test_last_student",
+    "test_single_student",
+    "test_ties_share_best_rank",
+    "test_rank_after_ties",
+    "test_student_not_in_list_returns_none",
+    "test_empty_list_returns_none",
+    "test_none_list_returns_none",
+    "test_float_marks",
+    "test_int_float_equality",
+    "test_negative_marks",
+    "test_tuple_input",
+    "test_mixed_types_raises_type_error",
+    "test_none_student_marks_not_in_list"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 136,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_student_not_in_list_returns_none",
+    "test_none_list_returns_none",
+    "test_none_student_marks_not_in_list"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "UOD",
+   "line": 136,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_top_student_rank_one",
+    "test_middle_student",
+    "test_last_student",
+    "test_single_student",
+    "test_ties_share_best_rank",
+    "test_rank_after_ties",
+    "test_none_list_returns_none",
+    "test_float_marks",
+    "test_int_float_equality",
+    "test_negative_marks",
+    "test_tuple_input",
+    "test_mixed_types_raises_type_error"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 136,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_top_student_rank_one",
+    "test_middle_student",
+    "test_last_student",
+    "test_single_student",
+    "test_ties_share_best_rank",
+    "test_rank_after_ties",
+    "test_student_not_in_list_returns_none",
+    "test_float_marks",
+    "test_int_float_equality",
+    "test_negative_marks",
+    "test_tuple_input",
+    "test_mixed_types_raises_type_error",
+    "test_none_student_marks_not_in_list"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 138,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_top_student_rank_one",
+    "test_last_student",
+    "test_ties_share_best_rank",
+    "test_rank_after_ties",
+    "test_int_float_equality",
+    "test_negative_marks",
+    "test_tuple_input"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "RVR",
+   "line": 139,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_top_student_rank_one",
+    "test_middle_student",
+    "test_last_student",
+    "test_single_student",
+    "test_ties_share_best_rank",
+    "test_rank_after_ties",
+    "test_float_marks",
+    "test_int_float_equality",
+    "test_negative_marks",
+    "test_tuple_input"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "AOR",
+   "line": 139,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_top_student_rank_one",
+    "test_middle_student",
+    "test_last_student",
+    "test_single_student",
+    "test_ties_share_best_rank",
+    "test_rank_after_ties",
+    "test_float_marks",
+    "test_int_float_equality",
+    "test_negative_marks",
+    "test_tuple_input"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 139,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_top_student_rank_one",
+    "test_middle_student",
+    "test_last_student",
+    "test_single_student",
+    "test_ties_share_best_rank",
+    "test_rank_after_ties",
+    "test_float_marks",
+    "test_int_float_equality",
+    "test_negative_marks",
+    "test_tuple_input"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 139,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_top_student_rank_one",
+    "test_middle_student",
+    "test_last_student",
+    "test_single_student",
+    "test_ties_share_best_rank",
+    "test_rank_after_ties",
+    "test_float_marks",
+    "test_int_float_equality",
+    "test_negative_marks",
+    "test_tuple_input"
+   ]
+  }
+ ],
+ "mutants_generated": 9
+}

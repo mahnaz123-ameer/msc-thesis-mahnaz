@@ -1,0 +1,125 @@
+{
+ "key": "8fc8fa513705ac5943eda2f6a883df426355b437",
+ "module": "chatgpt/03_hospital_management/test_03_hospital_management__medicine__get_expired_medicines.py",
+ "target": "03_hospital_management__medicine__get_expired_medicines",
+ "target_file": "research_projects/03_hospital_management/medicine.py",
+ "function": "get_expired_medicines",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_get_expired_medicines_01_normal_example": "passed",
+  "test_get_expired_medicines_02_empty_inventory": "passed",
+  "test_get_expired_medicines_03_none_input_inventory": "passed",
+  "test_get_expired_medicines_04_unmatched_key_inventory": "passed",
+  "test_get_expired_medicines_05_zero_today": "passed",
+  "test_get_expired_medicines_06_one_today": "passed",
+  "test_get_expired_medicines_07_today": "passed",
+  "test_get_expired_medicines_08_negative_today": "passed",
+  "test_get_expired_medicines_09_lower_boundary_today": "passed",
+  "test_get_expired_medicines_10_upper_boundary_today": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 71,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_expired_medicines_01_normal_example",
+    "test_get_expired_medicines_02_empty_inventory",
+    "test_get_expired_medicines_03_none_input_inventory",
+    "test_get_expired_medicines_04_unmatched_key_inventory",
+    "test_get_expired_medicines_05_zero_today",
+    "test_get_expired_medicines_06_one_today",
+    "test_get_expired_medicines_07_today",
+    "test_get_expired_medicines_08_negative_today",
+    "test_get_expired_medicines_09_lower_boundary_today",
+    "test_get_expired_medicines_10_upper_boundary_today"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 72,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_get_expired_medicines_01_normal_example"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 72,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_get_expired_medicines_05_zero_today",
+    "test_get_expired_medicines_06_one_today",
+    "test_get_expired_medicines_07_today",
+    "test_get_expired_medicines_08_negative_today",
+    "test_get_expired_medicines_09_lower_boundary_today",
+    "test_get_expired_medicines_10_upper_boundary_today"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 72,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_get_expired_medicines_01_normal_example",
+    "test_get_expired_medicines_05_zero_today",
+    "test_get_expired_medicines_06_one_today",
+    "test_get_expired_medicines_07_today",
+    "test_get_expired_medicines_08_negative_today",
+    "test_get_expired_medicines_09_lower_boundary_today",
+    "test_get_expired_medicines_10_upper_boundary_today"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 72,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_get_expired_medicines_01_normal_example",
+    "test_get_expired_medicines_07_today",
+    "test_get_expired_medicines_10_upper_boundary_today"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 72,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_get_expired_medicines_05_zero_today",
+    "test_get_expired_medicines_06_one_today",
+    "test_get_expired_medicines_08_negative_today",
+    "test_get_expired_medicines_09_lower_boundary_today"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 72,
+   "desc": "'expiry_date' -> 'XXexpiry_dateXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_get_expired_medicines_01_normal_example",
+    "test_get_expired_medicines_05_zero_today",
+    "test_get_expired_medicines_06_one_today",
+    "test_get_expired_medicines_07_today",
+    "test_get_expired_medicines_08_negative_today",
+    "test_get_expired_medicines_09_lower_boundary_today",
+    "test_get_expired_medicines_10_upper_boundary_today"
+   ]
+  }
+ ],
+ "mutants_generated": 7
+}

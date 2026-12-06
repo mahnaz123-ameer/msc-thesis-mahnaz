@@ -1,0 +1,88 @@
+{
+ "key": "4ae042567db230e9aa6a02bec588a678e6f4278c",
+ "module": "claude/02_banking_system/test_02_banking_system__transactions__get_last_n_transactions.py",
+ "target": "02_banking_system__transactions__get_last_n_transactions",
+ "target_file": "research_projects/02_banking_system/transactions.py",
+ "function": "get_last_n_transactions",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_default_returns_last_ten": "passed",
+  "test_fewer_than_n_returns_all": "passed",
+  "test_custom_n": "passed",
+  "test_n_equals_length": "passed",
+  "test_n_one": "passed",
+  "test_n_zero_returns_all_due_to_slicing": "passed",
+  "test_negative_n_slices_from_start": "passed",
+  "test_empty_list": "passed",
+  "test_unknown_account_returns_empty": "passed",
+  "test_empty_history": "passed",
+  "test_returns_new_list": "passed",
+  "test_order_preserved": "passed",
+  "test_non_integer_n_raises_type_error": "passed",
+  "test_float_n_raises_type_error": "passed",
+  "test_history_none_raises_attribute_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 26,
+   "desc": "10 -> 11",
+   "status": "ok",
+   "killed_by": [
+    "test_default_returns_last_ten"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 26,
+   "desc": "10 -> 9",
+   "status": "ok",
+   "killed_by": [
+    "test_default_returns_last_ten"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 29,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_default_returns_last_ten",
+    "test_fewer_than_n_returns_all",
+    "test_custom_n",
+    "test_n_equals_length",
+    "test_n_one",
+    "test_n_zero_returns_all_due_to_slicing",
+    "test_negative_n_slices_from_start",
+    "test_empty_list",
+    "test_unknown_account_returns_empty",
+    "test_empty_history",
+    "test_returns_new_list",
+    "test_order_preserved",
+    "test_non_integer_n_raises_type_error",
+    "test_float_n_raises_type_error"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "UOD",
+   "line": 29,
+   "desc": "remove USub",
+   "status": "ok",
+   "killed_by": [
+    "test_default_returns_last_ten",
+    "test_fewer_than_n_returns_all",
+    "test_custom_n",
+    "test_n_equals_length",
+    "test_n_one",
+    "test_negative_n_slices_from_start",
+    "test_order_preserved"
+   ]
+  }
+ ],
+ "mutants_generated": 4
+}

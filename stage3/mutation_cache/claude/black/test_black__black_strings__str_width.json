@@ -1,0 +1,66 @@
+{
+ "key": "1b5cd9852699019c38b060c41a2cf8d99e3378ba",
+ "module": "claude/black/test_black__black_strings__str_width.py",
+ "target": "black__black.strings__str_width",
+ "target_file": "research_projects/black/src/black/strings.py",
+ "function": "str_width",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_ascii_string_length": "passed",
+  "test_empty_string": "passed",
+  "test_ascii_with_whitespace_and_tabs": "passed",
+  "test_east_asian_wide_characters_count_double": "passed",
+  "test_mixed_ascii_and_wide": "passed",
+  "test_fullwidth_latin": "passed",
+  "test_latin_accented_narrow": "passed",
+  "test_combining_character_zero_width": "failed",
+  "test_emoji_wide": "passed",
+  "test_long_ascii": "passed",
+  "test_non_string_raises": "passed",
+  "test_int_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 479,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_east_asian_wide_characters_count_double",
+    "test_mixed_ascii_and_wide",
+    "test_fullwidth_latin",
+    "test_emoji_wide"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "RVR",
+   "line": 481,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_ascii_string_length",
+    "test_empty_string",
+    "test_ascii_with_whitespace_and_tabs",
+    "test_long_ascii"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 482,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_east_asian_wide_characters_count_double",
+    "test_mixed_ascii_and_wide",
+    "test_fullwidth_latin",
+    "test_latin_accented_narrow",
+    "test_emoji_wide"
+   ]
+  }
+ ],
+ "mutants_generated": 3
+}

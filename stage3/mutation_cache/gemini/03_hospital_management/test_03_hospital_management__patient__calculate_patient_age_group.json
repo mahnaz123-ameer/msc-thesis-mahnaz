@@ -1,0 +1,759 @@
+{
+ "key": "3cf7e2b9b1ddf417c80e547356f9b189802802d3",
+ "module": "gemini/03_hospital_management/test_03_hospital_management__patient__calculate_patient_age_group.py",
+ "target": "03_hospital_management__patient__calculate_patient_age_group",
+ "target_file": "research_projects/03_hospital_management/patient.py",
+ "function": "calculate_patient_age_group",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_age_group_normal_categories": "passed",
+  "test_age_group_boundaries[0]": "passed",
+  "test_age_group_boundaries[1]": "passed",
+  "test_age_group_boundaries[2]": "passed",
+  "test_age_group_boundaries[3]": "passed",
+  "test_age_group_boundaries[4]": "passed",
+  "test_age_group_boundaries[5]": "passed",
+  "test_age_group_boundaries[6]": "passed",
+  "test_age_group_boundaries[7]": "passed",
+  "test_age_group_boundaries[8]": "passed",
+  "test_age_group_boundaries[9]": "passed",
+  "test_age_group_boundaries[10]": "passed",
+  "test_age_group_boundaries[11]": "passed",
+  "test_age_group_boundaries[12]": "passed",
+  "test_age_group_negative_ages": "passed",
+  "test_age_group_invalid_type": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 104,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_age_group_normal_categories",
+    "test_age_group_boundaries[0]",
+    "test_age_group_boundaries[1]",
+    "test_age_group_boundaries[2]",
+    "test_age_group_boundaries[3]",
+    "test_age_group_boundaries[4]",
+    "test_age_group_boundaries[5]",
+    "test_age_group_boundaries[6]",
+    "test_age_group_boundaries[7]",
+    "test_age_group_boundaries[8]",
+    "test_age_group_boundaries[9]",
+    "test_age_group_boundaries[10]",
+    "test_age_group_boundaries[11]",
+    "test_age_group_boundaries[12]",
+    "test_age_group_negative_ages"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 104,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_age_group_boundaries[0]"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 104,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_age_group_normal_categories",
+    "test_age_group_boundaries[1]",
+    "test_age_group_boundaries[2]",
+    "test_age_group_boundaries[3]",
+    "test_age_group_boundaries[4]",
+    "test_age_group_boundaries[5]",
+    "test_age_group_boundaries[6]",
+    "test_age_group_boundaries[7]",
+    "test_age_group_boundaries[8]",
+    "test_age_group_boundaries[9]",
+    "test_age_group_boundaries[10]",
+    "test_age_group_boundaries[11]",
+    "test_age_group_boundaries[12]",
+    "test_age_group_negative_ages"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 104,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_age_group_normal_categories",
+    "test_age_group_boundaries[0]",
+    "test_age_group_boundaries[1]",
+    "test_age_group_boundaries[2]",
+    "test_age_group_boundaries[3]",
+    "test_age_group_boundaries[4]",
+    "test_age_group_boundaries[5]",
+    "test_age_group_boundaries[6]",
+    "test_age_group_boundaries[7]",
+    "test_age_group_boundaries[8]",
+    "test_age_group_boundaries[9]",
+    "test_age_group_boundaries[10]",
+    "test_age_group_boundaries[11]",
+    "test_age_group_boundaries[12]",
+    "test_age_group_negative_ages"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 104,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_age_group_boundaries[0]",
+    "test_age_group_negative_ages"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 104,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_age_group_normal_categories",
+    "test_age_group_boundaries[1]",
+    "test_age_group_boundaries[2]",
+    "test_age_group_boundaries[3]",
+    "test_age_group_boundaries[4]",
+    "test_age_group_boundaries[5]",
+    "test_age_group_boundaries[6]",
+    "test_age_group_boundaries[7]",
+    "test_age_group_boundaries[8]",
+    "test_age_group_boundaries[9]",
+    "test_age_group_boundaries[10]",
+    "test_age_group_boundaries[11]",
+    "test_age_group_boundaries[12]",
+    "test_age_group_invalid_type"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 104,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_age_group_boundaries[0]"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 104,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_age_group_negative_ages"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "COI",
+   "line": 106,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_age_group_normal_categories",
+    "test_age_group_boundaries[0]",
+    "test_age_group_boundaries[1]",
+    "test_age_group_boundaries[2]",
+    "test_age_group_boundaries[3]",
+    "test_age_group_boundaries[4]",
+    "test_age_group_boundaries[5]",
+    "test_age_group_boundaries[6]",
+    "test_age_group_boundaries[7]",
+    "test_age_group_boundaries[8]",
+    "test_age_group_boundaries[9]",
+    "test_age_group_boundaries[10]",
+    "test_age_group_boundaries[11]",
+    "test_age_group_boundaries[12]"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 106,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_age_group_boundaries[2]"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 106,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_age_group_normal_categories",
+    "test_age_group_boundaries[0]",
+    "test_age_group_boundaries[1]",
+    "test_age_group_boundaries[3]",
+    "test_age_group_boundaries[4]",
+    "test_age_group_boundaries[5]",
+    "test_age_group_boundaries[6]",
+    "test_age_group_boundaries[7]",
+    "test_age_group_boundaries[8]",
+    "test_age_group_boundaries[9]",
+    "test_age_group_boundaries[10]",
+    "test_age_group_boundaries[11]",
+    "test_age_group_boundaries[12]"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 106,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_age_group_normal_categories",
+    "test_age_group_boundaries[0]",
+    "test_age_group_boundaries[1]",
+    "test_age_group_boundaries[2]",
+    "test_age_group_boundaries[3]",
+    "test_age_group_boundaries[4]",
+    "test_age_group_boundaries[5]",
+    "test_age_group_boundaries[6]",
+    "test_age_group_boundaries[7]",
+    "test_age_group_boundaries[8]",
+    "test_age_group_boundaries[9]",
+    "test_age_group_boundaries[10]",
+    "test_age_group_boundaries[11]",
+    "test_age_group_boundaries[12]"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 106,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_age_group_normal_categories",
+    "test_age_group_boundaries[0]",
+    "test_age_group_boundaries[1]",
+    "test_age_group_boundaries[2]"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 106,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_age_group_normal_categories",
+    "test_age_group_boundaries[3]",
+    "test_age_group_boundaries[4]",
+    "test_age_group_boundaries[5]",
+    "test_age_group_boundaries[6]",
+    "test_age_group_boundaries[7]",
+    "test_age_group_boundaries[8]",
+    "test_age_group_boundaries[9]",
+    "test_age_group_boundaries[10]",
+    "test_age_group_boundaries[11]",
+    "test_age_group_boundaries[12]"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 106,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_age_group_boundaries[2]"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 106,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_age_group_normal_categories",
+    "test_age_group_boundaries[1]"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "RVR",
+   "line": 107,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_age_group_normal_categories",
+    "test_age_group_boundaries[0]",
+    "test_age_group_boundaries[1]"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 107,
+   "desc": "'Infant' -> 'XXInfantXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_age_group_normal_categories",
+    "test_age_group_boundaries[0]",
+    "test_age_group_boundaries[1]"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "COI",
+   "line": 108,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_age_group_normal_categories",
+    "test_age_group_boundaries[2]",
+    "test_age_group_boundaries[3]",
+    "test_age_group_boundaries[4]",
+    "test_age_group_boundaries[5]",
+    "test_age_group_boundaries[6]",
+    "test_age_group_boundaries[7]",
+    "test_age_group_boundaries[8]",
+    "test_age_group_boundaries[9]",
+    "test_age_group_boundaries[10]",
+    "test_age_group_boundaries[11]",
+    "test_age_group_boundaries[12]"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 108,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_age_group_boundaries[5]"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 108,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_age_group_normal_categories",
+    "test_age_group_boundaries[2]",
+    "test_age_group_boundaries[3]",
+    "test_age_group_boundaries[4]",
+    "test_age_group_boundaries[6]",
+    "test_age_group_boundaries[7]",
+    "test_age_group_boundaries[8]",
+    "test_age_group_boundaries[9]",
+    "test_age_group_boundaries[10]",
+    "test_age_group_boundaries[11]",
+    "test_age_group_boundaries[12]"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 108,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_age_group_normal_categories",
+    "test_age_group_boundaries[2]",
+    "test_age_group_boundaries[3]",
+    "test_age_group_boundaries[4]",
+    "test_age_group_boundaries[5]",
+    "test_age_group_boundaries[6]",
+    "test_age_group_boundaries[7]",
+    "test_age_group_boundaries[8]",
+    "test_age_group_boundaries[9]",
+    "test_age_group_boundaries[10]",
+    "test_age_group_boundaries[11]",
+    "test_age_group_boundaries[12]"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "ROR",
+   "line": 108,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_age_group_normal_categories",
+    "test_age_group_boundaries[2]",
+    "test_age_group_boundaries[3]",
+    "test_age_group_boundaries[4]",
+    "test_age_group_boundaries[5]"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "ROR",
+   "line": 108,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_age_group_normal_categories",
+    "test_age_group_boundaries[6]",
+    "test_age_group_boundaries[7]",
+    "test_age_group_boundaries[8]",
+    "test_age_group_boundaries[9]",
+    "test_age_group_boundaries[10]",
+    "test_age_group_boundaries[11]",
+    "test_age_group_boundaries[12]"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 108,
+   "desc": "13 -> 14",
+   "status": "ok",
+   "killed_by": [
+    "test_age_group_boundaries[5]"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 108,
+   "desc": "13 -> 12",
+   "status": "ok",
+   "killed_by": [
+    "test_age_group_boundaries[3]",
+    "test_age_group_boundaries[4]"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "RVR",
+   "line": 109,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_age_group_normal_categories",
+    "test_age_group_boundaries[2]",
+    "test_age_group_boundaries[3]",
+    "test_age_group_boundaries[4]"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 109,
+   "desc": "'Child' -> 'XXChildXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_age_group_normal_categories",
+    "test_age_group_boundaries[2]",
+    "test_age_group_boundaries[3]",
+    "test_age_group_boundaries[4]"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "COI",
+   "line": 110,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_age_group_normal_categories",
+    "test_age_group_boundaries[5]",
+    "test_age_group_boundaries[6]",
+    "test_age_group_boundaries[7]",
+    "test_age_group_boundaries[8]",
+    "test_age_group_boundaries[9]",
+    "test_age_group_boundaries[10]",
+    "test_age_group_boundaries[11]",
+    "test_age_group_boundaries[12]"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "ROR",
+   "line": 110,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_age_group_boundaries[8]"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "ROR",
+   "line": 110,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_age_group_normal_categories",
+    "test_age_group_boundaries[5]",
+    "test_age_group_boundaries[6]",
+    "test_age_group_boundaries[7]",
+    "test_age_group_boundaries[9]",
+    "test_age_group_boundaries[10]",
+    "test_age_group_boundaries[11]",
+    "test_age_group_boundaries[12]"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "ROR",
+   "line": 110,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_age_group_normal_categories",
+    "test_age_group_boundaries[5]",
+    "test_age_group_boundaries[6]",
+    "test_age_group_boundaries[7]",
+    "test_age_group_boundaries[8]",
+    "test_age_group_boundaries[9]",
+    "test_age_group_boundaries[10]",
+    "test_age_group_boundaries[11]",
+    "test_age_group_boundaries[12]"
+   ]
+  },
+  {
+   "id": "m032",
+   "op": "ROR",
+   "line": 110,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_age_group_normal_categories",
+    "test_age_group_boundaries[5]",
+    "test_age_group_boundaries[6]",
+    "test_age_group_boundaries[7]",
+    "test_age_group_boundaries[8]"
+   ]
+  },
+  {
+   "id": "m033",
+   "op": "ROR",
+   "line": 110,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_age_group_normal_categories",
+    "test_age_group_boundaries[9]",
+    "test_age_group_boundaries[10]",
+    "test_age_group_boundaries[11]",
+    "test_age_group_boundaries[12]"
+   ]
+  },
+  {
+   "id": "m034",
+   "op": "CRP",
+   "line": 110,
+   "desc": "18 -> 19",
+   "status": "ok",
+   "killed_by": [
+    "test_age_group_boundaries[8]"
+   ]
+  },
+  {
+   "id": "m035",
+   "op": "CRP",
+   "line": 110,
+   "desc": "18 -> 17",
+   "status": "ok",
+   "killed_by": [
+    "test_age_group_boundaries[6]",
+    "test_age_group_boundaries[7]"
+   ]
+  },
+  {
+   "id": "m036",
+   "op": "RVR",
+   "line": 111,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_age_group_normal_categories",
+    "test_age_group_boundaries[5]",
+    "test_age_group_boundaries[6]",
+    "test_age_group_boundaries[7]"
+   ]
+  },
+  {
+   "id": "m037",
+   "op": "CRP",
+   "line": 111,
+   "desc": "'Adolescent' -> 'XXAdolescentXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_age_group_normal_categories",
+    "test_age_group_boundaries[5]",
+    "test_age_group_boundaries[6]",
+    "test_age_group_boundaries[7]"
+   ]
+  },
+  {
+   "id": "m038",
+   "op": "COI",
+   "line": 112,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_age_group_normal_categories",
+    "test_age_group_boundaries[8]",
+    "test_age_group_boundaries[9]",
+    "test_age_group_boundaries[10]",
+    "test_age_group_boundaries[11]",
+    "test_age_group_boundaries[12]"
+   ]
+  },
+  {
+   "id": "m039",
+   "op": "ROR",
+   "line": 112,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_age_group_boundaries[11]"
+   ]
+  },
+  {
+   "id": "m040",
+   "op": "ROR",
+   "line": 112,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_age_group_normal_categories",
+    "test_age_group_boundaries[8]",
+    "test_age_group_boundaries[9]",
+    "test_age_group_boundaries[10]",
+    "test_age_group_boundaries[12]"
+   ]
+  },
+  {
+   "id": "m041",
+   "op": "ROR",
+   "line": 112,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_age_group_normal_categories",
+    "test_age_group_boundaries[8]",
+    "test_age_group_boundaries[9]",
+    "test_age_group_boundaries[10]",
+    "test_age_group_boundaries[11]",
+    "test_age_group_boundaries[12]"
+   ]
+  },
+  {
+   "id": "m042",
+   "op": "ROR",
+   "line": 112,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_age_group_normal_categories",
+    "test_age_group_boundaries[8]",
+    "test_age_group_boundaries[9]",
+    "test_age_group_boundaries[10]",
+    "test_age_group_boundaries[11]"
+   ]
+  },
+  {
+   "id": "m043",
+   "op": "ROR",
+   "line": 112,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_age_group_normal_categories",
+    "test_age_group_boundaries[12]"
+   ]
+  },
+  {
+   "id": "m044",
+   "op": "CRP",
+   "line": 112,
+   "desc": "60 -> 61",
+   "status": "ok",
+   "killed_by": [
+    "test_age_group_boundaries[11]"
+   ]
+  },
+  {
+   "id": "m045",
+   "op": "CRP",
+   "line": 112,
+   "desc": "60 -> 59",
+   "status": "ok",
+   "killed_by": [
+    "test_age_group_boundaries[9]",
+    "test_age_group_boundaries[10]"
+   ]
+  },
+  {
+   "id": "m046",
+   "op": "RVR",
+   "line": 113,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_age_group_normal_categories",
+    "test_age_group_boundaries[8]",
+    "test_age_group_boundaries[9]",
+    "test_age_group_boundaries[10]"
+   ]
+  },
+  {
+   "id": "m047",
+   "op": "CRP",
+   "line": 113,
+   "desc": "'Adult' -> 'XXAdultXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_age_group_normal_categories",
+    "test_age_group_boundaries[8]",
+    "test_age_group_boundaries[9]",
+    "test_age_group_boundaries[10]"
+   ]
+  },
+  {
+   "id": "m048",
+   "op": "RVR",
+   "line": 115,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_age_group_normal_categories",
+    "test_age_group_boundaries[11]",
+    "test_age_group_boundaries[12]"
+   ]
+  },
+  {
+   "id": "m049",
+   "op": "CRP",
+   "line": 115,
+   "desc": "'Senior' -> 'XXSeniorXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_age_group_normal_categories",
+    "test_age_group_boundaries[11]",
+    "test_age_group_boundaries[12]"
+   ]
+  }
+ ],
+ "mutants_generated": 50
+}

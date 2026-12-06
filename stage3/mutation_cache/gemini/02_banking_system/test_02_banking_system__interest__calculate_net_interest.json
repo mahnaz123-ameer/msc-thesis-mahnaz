@@ -1,0 +1,115 @@
+{
+ "key": "3df69a730313cabbd3528c2b6105a1711a53001d",
+ "module": "gemini/02_banking_system/test_02_banking_system__interest__calculate_net_interest.py",
+ "target": "02_banking_system__interest__calculate_net_interest",
+ "target_file": "research_projects/02_banking_system/interest.py",
+ "function": "calculate_net_interest",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_calculate_net_interest_standard": "passed",
+  "test_calculate_net_interest_custom_tax_rate": "passed",
+  "test_calculate_net_interest_zero_interest": "passed",
+  "test_calculate_net_interest_zero_tax_rate": "passed",
+  "test_calculate_net_interest_rounding": "passed",
+  "test_calculate_net_interest_negative_interest": "passed",
+  "test_calculate_net_interest_invalid_types": "failed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 82,
+   "desc": "10 -> 11",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_net_interest_standard"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 82,
+   "desc": "10 -> 9",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_net_interest_standard"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 85,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_net_interest_standard",
+    "test_calculate_net_interest_custom_tax_rate",
+    "test_calculate_net_interest_zero_interest",
+    "test_calculate_net_interest_zero_tax_rate",
+    "test_calculate_net_interest_rounding",
+    "test_calculate_net_interest_negative_interest"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 85,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_net_interest_standard",
+    "test_calculate_net_interest_custom_tax_rate",
+    "test_calculate_net_interest_zero_interest",
+    "test_calculate_net_interest_zero_tax_rate",
+    "test_calculate_net_interest_rounding",
+    "test_calculate_net_interest_negative_interest"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 87,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_net_interest_standard",
+    "test_calculate_net_interest_custom_tax_rate",
+    "test_calculate_net_interest_zero_interest",
+    "test_calculate_net_interest_zero_tax_rate",
+    "test_calculate_net_interest_rounding"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "AOR",
+   "line": 87,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_net_interest_standard",
+    "test_calculate_net_interest_custom_tax_rate",
+    "test_calculate_net_interest_rounding"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 87,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_net_interest_rounding"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 87,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 8
+}

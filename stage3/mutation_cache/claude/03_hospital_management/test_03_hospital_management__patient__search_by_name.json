@@ -1,0 +1,83 @@
+{
+ "key": "acb47486b4a31dc2f84b22d06cda46d770d13f52",
+ "module": "claude/03_hospital_management/test_03_hospital_management__patient__search_by_name.py",
+ "target": "03_hospital_management__patient__search_by_name",
+ "target_file": "research_projects/03_hospital_management/patient.py",
+ "function": "search_by_name",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_exact_name": "passed",
+  "test_partial_match": "passed",
+  "test_case_insensitive": "passed",
+  "test_substring_in_middle": "passed",
+  "test_no_match": "passed",
+  "test_empty_query_matches_all": "passed",
+  "test_empty_patients": "passed",
+  "test_whitespace_query": "passed",
+  "test_returns_same_info_objects": "passed",
+  "test_does_not_mutate_names": "passed",
+  "test_none_query_raises": "passed",
+  "test_int_query_raises": "passed",
+  "test_missing_name_key_raises": "passed",
+  "test_none_patients_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 84,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_exact_name",
+    "test_partial_match",
+    "test_case_insensitive",
+    "test_substring_in_middle",
+    "test_no_match",
+    "test_empty_query_matches_all",
+    "test_empty_patients",
+    "test_whitespace_query",
+    "test_returns_same_info_objects",
+    "test_missing_name_key_raises",
+    "test_none_patients_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 84,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_exact_name",
+    "test_partial_match",
+    "test_case_insensitive",
+    "test_substring_in_middle",
+    "test_no_match",
+    "test_empty_query_matches_all",
+    "test_whitespace_query",
+    "test_returns_same_info_objects"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 84,
+   "desc": "'name' -> 'XXnameXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_exact_name",
+    "test_partial_match",
+    "test_case_insensitive",
+    "test_substring_in_middle",
+    "test_no_match",
+    "test_empty_query_matches_all",
+    "test_whitespace_query",
+    "test_returns_same_info_objects",
+    "test_does_not_mutate_names"
+   ]
+  }
+ ],
+ "mutants_generated": 3
+}

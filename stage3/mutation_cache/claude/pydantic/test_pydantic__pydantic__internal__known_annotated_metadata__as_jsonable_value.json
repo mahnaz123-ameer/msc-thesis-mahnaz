@@ -1,0 +1,103 @@
+{
+ "key": "15aad25ff73cb439cbe8a6fc58d05b2566c7c616",
+ "module": "claude/pydantic/test_pydantic__pydantic__internal__known_annotated_metadata__as_jsonable_value.py",
+ "target": "pydantic__pydantic._internal._known_annotated_metadata__as_jsonable_value",
+ "target_file": "research_projects/pydantic/pydantic/_internal/_known_annotated_metadata.py",
+ "function": "as_jsonable_value",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_primitive_values_returned_unchanged[0]": "passed",
+  "test_primitive_values_returned_unchanged[1]": "passed",
+  "test_primitive_values_returned_unchanged[2]": "passed",
+  "test_primitive_values_returned_unchanged[3]": "passed",
+  "test_primitive_values_returned_unchanged[4]": "passed",
+  "test_primitive_values_returned_unchanged[5]": "passed",
+  "test_primitive_values_returned_unchanged[6]": "passed",
+  "test_primitive_values_returned_unchanged[7]": "passed",
+  "test_primitive_values_returned_unchanged[8]": "passed",
+  "test_list_is_converted": "passed",
+  "test_tuple_becomes_list": "passed",
+  "test_dict_is_converted": "passed",
+  "test_date_becomes_iso_string": "passed",
+  "test_decimal_becomes_string": "passed",
+  "test_uuid_becomes_string": "passed",
+  "test_set_becomes_list": "passed",
+  "test_int_subclass_is_serialized": "passed",
+  "test_empty_list": "passed",
+  "test_unserializable_object_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 100,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_primitive_values_returned_unchanged[2]",
+    "test_primitive_values_returned_unchanged[3]",
+    "test_tuple_becomes_list",
+    "test_date_becomes_iso_string",
+    "test_decimal_becomes_string",
+    "test_uuid_becomes_string",
+    "test_set_becomes_list",
+    "test_unserializable_object_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 100,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_primitive_values_returned_unchanged[2]",
+    "test_primitive_values_returned_unchanged[3]",
+    "test_tuple_becomes_list",
+    "test_date_becomes_iso_string",
+    "test_decimal_becomes_string",
+    "test_uuid_becomes_string",
+    "test_set_becomes_list",
+    "test_unserializable_object_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 101,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_list_is_converted",
+    "test_tuple_becomes_list",
+    "test_dict_is_converted",
+    "test_date_becomes_iso_string",
+    "test_decimal_becomes_string",
+    "test_uuid_becomes_string",
+    "test_set_becomes_list",
+    "test_int_subclass_is_serialized",
+    "test_empty_list",
+    "test_unserializable_object_raises"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "RVR",
+   "line": 102,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_primitive_values_returned_unchanged[0]",
+    "test_primitive_values_returned_unchanged[1]",
+    "test_primitive_values_returned_unchanged[2]",
+    "test_primitive_values_returned_unchanged[3]",
+    "test_primitive_values_returned_unchanged[4]",
+    "test_primitive_values_returned_unchanged[5]",
+    "test_primitive_values_returned_unchanged[7]",
+    "test_primitive_values_returned_unchanged[8]"
+   ]
+  }
+ ],
+ "mutants_generated": 4
+}

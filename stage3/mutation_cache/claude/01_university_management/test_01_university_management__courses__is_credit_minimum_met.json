@@ -1,0 +1,159 @@
+{
+ "key": "023e5b1b6b54f270de77eec024575d5ad3bb7a76",
+ "module": "claude/01_university_management/test_01_university_management__courses__is_credit_minimum_met.py",
+ "target": "01_university_management__courses__is_credit_minimum_met",
+ "target_file": "research_projects/01_university_management/courses.py",
+ "function": "is_credit_minimum_met",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_above_default_minimum": "passed",
+  "test_at_default_minimum": "passed",
+  "test_just_below_default_minimum": "passed",
+  "test_zero_credits": "passed",
+  "test_float_just_below_minimum": "passed",
+  "test_custom_minimum_met": "passed",
+  "test_custom_minimum_not_met": "passed",
+  "test_custom_zero_minimum": "passed",
+  "test_negative_credits": "passed",
+  "test_boundaries_parametrized[0]": "passed",
+  "test_boundaries_parametrized[1]": "passed",
+  "test_boundaries_parametrized[2]": "passed",
+  "test_string_credits_raises": "passed",
+  "test_none_credits_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 103,
+   "desc": "12 -> 13",
+   "status": "ok",
+   "killed_by": [
+    "test_at_default_minimum",
+    "test_boundaries_parametrized[1]"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 103,
+   "desc": "12 -> 11",
+   "status": "ok",
+   "killed_by": [
+    "test_just_below_default_minimum",
+    "test_float_just_below_minimum",
+    "test_boundaries_parametrized[0]"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 105,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_above_default_minimum",
+    "test_at_default_minimum",
+    "test_just_below_default_minimum",
+    "test_zero_credits",
+    "test_float_just_below_minimum",
+    "test_custom_minimum_met",
+    "test_custom_minimum_not_met",
+    "test_custom_zero_minimum",
+    "test_negative_credits",
+    "test_boundaries_parametrized[0]",
+    "test_boundaries_parametrized[1]",
+    "test_boundaries_parametrized[2]",
+    "test_string_credits_raises",
+    "test_none_credits_raises"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 105,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_above_default_minimum",
+    "test_at_default_minimum",
+    "test_just_below_default_minimum",
+    "test_zero_credits",
+    "test_float_just_below_minimum",
+    "test_custom_minimum_met",
+    "test_custom_minimum_not_met",
+    "test_custom_zero_minimum",
+    "test_negative_credits",
+    "test_boundaries_parametrized[0]",
+    "test_boundaries_parametrized[1]",
+    "test_boundaries_parametrized[2]"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 105,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_above_default_minimum",
+    "test_just_below_default_minimum",
+    "test_zero_credits",
+    "test_float_just_below_minimum",
+    "test_custom_minimum_not_met",
+    "test_negative_credits",
+    "test_boundaries_parametrized[0]",
+    "test_boundaries_parametrized[2]"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 105,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_at_default_minimum",
+    "test_custom_minimum_met",
+    "test_custom_zero_minimum",
+    "test_boundaries_parametrized[1]"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 105,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_above_default_minimum",
+    "test_boundaries_parametrized[2]",
+    "test_string_credits_raises",
+    "test_none_credits_raises"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 105,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_at_default_minimum",
+    "test_just_below_default_minimum",
+    "test_zero_credits",
+    "test_float_just_below_minimum",
+    "test_custom_minimum_met",
+    "test_custom_minimum_not_met",
+    "test_custom_zero_minimum",
+    "test_negative_credits",
+    "test_boundaries_parametrized[0]",
+    "test_boundaries_parametrized[1]",
+    "test_string_credits_raises",
+    "test_none_credits_raises"
+   ]
+  }
+ ],
+ "mutants_generated": 8
+}

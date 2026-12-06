@@ -1,0 +1,127 @@
+{
+ "key": "8c99df2eea6ac11ad9efd8784eadfc4b6838f9e9",
+ "module": "claude/02_banking_system/test_02_banking_system__transactions__calculate_total_credits.py",
+ "target": "02_banking_system__transactions__calculate_total_credits",
+ "target_file": "research_projects/02_banking_system/transactions.py",
+ "function": "calculate_total_credits",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_sums_all_credit_types": "passed",
+  "test_ignores_debit_types": "passed",
+  "test_only_debits_returns_zero": "passed",
+  "test_type_match_is_case_sensitive": "passed",
+  "test_float_amounts": "passed",
+  "test_unknown_account_returns_zero": "passed",
+  "test_empty_list_returns_zero": "passed",
+  "test_empty_history": "passed",
+  "test_other_accounts_not_counted": "passed",
+  "test_missing_type_key_raises": "passed",
+  "test_missing_amount_key_raises": "passed",
+  "test_none_history_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 35,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_sums_all_credit_types",
+    "test_ignores_debit_types",
+    "test_only_debits_returns_zero",
+    "test_type_match_is_case_sensitive",
+    "test_float_amounts",
+    "test_unknown_account_returns_zero",
+    "test_empty_list_returns_zero",
+    "test_empty_history",
+    "test_other_accounts_not_counted",
+    "test_missing_type_key_raises",
+    "test_missing_amount_key_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 35,
+   "desc": "'amount' -> 'XXamountXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_sums_all_credit_types",
+    "test_ignores_debit_types",
+    "test_type_match_is_case_sensitive",
+    "test_float_amounts",
+    "test_other_accounts_not_counted"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 35,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_sums_all_credit_types",
+    "test_ignores_debit_types",
+    "test_only_debits_returns_zero",
+    "test_type_match_is_case_sensitive",
+    "test_float_amounts",
+    "test_other_accounts_not_counted",
+    "test_missing_amount_key_raises"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 35,
+   "desc": "'type' -> 'XXtypeXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_sums_all_credit_types",
+    "test_ignores_debit_types",
+    "test_only_debits_returns_zero",
+    "test_type_match_is_case_sensitive",
+    "test_float_amounts",
+    "test_other_accounts_not_counted"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 35,
+   "desc": "'deposit' -> 'XXdepositXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_sums_all_credit_types",
+    "test_ignores_debit_types",
+    "test_type_match_is_case_sensitive",
+    "test_float_amounts",
+    "test_other_accounts_not_counted",
+    "test_missing_amount_key_raises"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 35,
+   "desc": "'transfer_in' -> 'XXtransfer_inXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_sums_all_credit_types"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 35,
+   "desc": "'credit' -> 'XXcreditXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_sums_all_credit_types",
+    "test_float_amounts"
+   ]
+  }
+ ],
+ "mutants_generated": 7
+}

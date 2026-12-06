@@ -1,0 +1,283 @@
+{
+ "key": "47750470108a72f392b0a08870918c6458bfde5d",
+ "module": "chatgpt/02_banking_system/test_02_banking_system__loans__calculate_total_repayment.py",
+ "target": "02_banking_system__loans__calculate_total_repayment",
+ "target_file": "research_projects/02_banking_system/loans.py",
+ "function": "calculate_total_repayment",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_calculate_total_repayment_01_normal_example": "passed",
+  "test_calculate_total_repayment_02_zero_emi": "passed",
+  "test_calculate_total_repayment_03_one_emi": "passed",
+  "test_calculate_total_repayment_04_emi": "passed",
+  "test_calculate_total_repayment_05_negative_emi": "passed",
+  "test_calculate_total_repayment_06_lower_boundary_emi": "passed",
+  "test_calculate_total_repayment_07_upper_boundary_emi": "passed",
+  "test_calculate_total_repayment_08_zero_tenure_months": "passed",
+  "test_calculate_total_repayment_09_one_tenure_months": "passed",
+  "test_calculate_total_repayment_10_tenure_months": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 68,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_total_repayment_01_normal_example",
+    "test_calculate_total_repayment_02_zero_emi",
+    "test_calculate_total_repayment_03_one_emi",
+    "test_calculate_total_repayment_04_emi",
+    "test_calculate_total_repayment_05_negative_emi",
+    "test_calculate_total_repayment_06_lower_boundary_emi",
+    "test_calculate_total_repayment_07_upper_boundary_emi",
+    "test_calculate_total_repayment_08_zero_tenure_months",
+    "test_calculate_total_repayment_09_one_tenure_months",
+    "test_calculate_total_repayment_10_tenure_months"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 68,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_total_repayment_02_zero_emi",
+    "test_calculate_total_repayment_05_negative_emi",
+    "test_calculate_total_repayment_08_zero_tenure_months"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 68,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_total_repayment_02_zero_emi"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 68,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_total_repayment_01_normal_example",
+    "test_calculate_total_repayment_02_zero_emi",
+    "test_calculate_total_repayment_03_one_emi",
+    "test_calculate_total_repayment_04_emi",
+    "test_calculate_total_repayment_05_negative_emi",
+    "test_calculate_total_repayment_06_lower_boundary_emi",
+    "test_calculate_total_repayment_07_upper_boundary_emi",
+    "test_calculate_total_repayment_09_one_tenure_months",
+    "test_calculate_total_repayment_10_tenure_months"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 68,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_total_repayment_01_normal_example",
+    "test_calculate_total_repayment_03_one_emi",
+    "test_calculate_total_repayment_04_emi",
+    "test_calculate_total_repayment_05_negative_emi",
+    "test_calculate_total_repayment_06_lower_boundary_emi",
+    "test_calculate_total_repayment_07_upper_boundary_emi",
+    "test_calculate_total_repayment_09_one_tenure_months",
+    "test_calculate_total_repayment_10_tenure_months"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 68,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_total_repayment_05_negative_emi"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 68,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_total_repayment_01_normal_example",
+    "test_calculate_total_repayment_02_zero_emi",
+    "test_calculate_total_repayment_03_one_emi",
+    "test_calculate_total_repayment_04_emi",
+    "test_calculate_total_repayment_06_lower_boundary_emi",
+    "test_calculate_total_repayment_07_upper_boundary_emi",
+    "test_calculate_total_repayment_09_one_tenure_months",
+    "test_calculate_total_repayment_10_tenure_months"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 68,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_total_repayment_03_one_emi"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 68,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_total_repayment_02_zero_emi"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 68,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_total_repayment_08_zero_tenure_months"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 68,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_total_repayment_01_normal_example",
+    "test_calculate_total_repayment_03_one_emi",
+    "test_calculate_total_repayment_04_emi",
+    "test_calculate_total_repayment_06_lower_boundary_emi",
+    "test_calculate_total_repayment_07_upper_boundary_emi",
+    "test_calculate_total_repayment_08_zero_tenure_months",
+    "test_calculate_total_repayment_09_one_tenure_months",
+    "test_calculate_total_repayment_10_tenure_months"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 68,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_total_repayment_01_normal_example",
+    "test_calculate_total_repayment_03_one_emi",
+    "test_calculate_total_repayment_04_emi",
+    "test_calculate_total_repayment_06_lower_boundary_emi",
+    "test_calculate_total_repayment_07_upper_boundary_emi",
+    "test_calculate_total_repayment_09_one_tenure_months",
+    "test_calculate_total_repayment_10_tenure_months"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 68,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 68,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_total_repayment_01_normal_example",
+    "test_calculate_total_repayment_03_one_emi",
+    "test_calculate_total_repayment_04_emi",
+    "test_calculate_total_repayment_06_lower_boundary_emi",
+    "test_calculate_total_repayment_07_upper_boundary_emi",
+    "test_calculate_total_repayment_08_zero_tenure_months",
+    "test_calculate_total_repayment_09_one_tenure_months",
+    "test_calculate_total_repayment_10_tenure_months"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 68,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_total_repayment_09_one_tenure_months"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 68,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_total_repayment_08_zero_tenure_months"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "RVR",
+   "line": 70,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_total_repayment_01_normal_example",
+    "test_calculate_total_repayment_03_one_emi",
+    "test_calculate_total_repayment_04_emi",
+    "test_calculate_total_repayment_06_lower_boundary_emi",
+    "test_calculate_total_repayment_07_upper_boundary_emi",
+    "test_calculate_total_repayment_09_one_tenure_months",
+    "test_calculate_total_repayment_10_tenure_months"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "AOR",
+   "line": 70,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_total_repayment_01_normal_example",
+    "test_calculate_total_repayment_03_one_emi",
+    "test_calculate_total_repayment_04_emi",
+    "test_calculate_total_repayment_06_lower_boundary_emi",
+    "test_calculate_total_repayment_07_upper_boundary_emi",
+    "test_calculate_total_repayment_09_one_tenure_months",
+    "test_calculate_total_repayment_10_tenure_months"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 70,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 70,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 20
+}

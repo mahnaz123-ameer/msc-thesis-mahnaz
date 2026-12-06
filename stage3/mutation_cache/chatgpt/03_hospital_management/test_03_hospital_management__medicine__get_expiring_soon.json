@@ -1,0 +1,305 @@
+{
+ "key": "eb6e6394f095591f38e54aed70f5d9ddcd3e06cc",
+ "module": "chatgpt/03_hospital_management/test_03_hospital_management__medicine__get_expiring_soon.py",
+ "target": "03_hospital_management__medicine__get_expiring_soon",
+ "target_file": "research_projects/03_hospital_management/medicine.py",
+ "function": "get_expiring_soon",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_get_expiring_soon_01_normal_example": "passed",
+  "test_get_expiring_soon_02_empty_inventory": "passed",
+  "test_get_expiring_soon_03_none_input_inventory": "passed",
+  "test_get_expiring_soon_04_unmatched_key_inventory": "passed",
+  "test_get_expiring_soon_05_zero_today": "passed",
+  "test_get_expiring_soon_06_one_today": "passed",
+  "test_get_expiring_soon_07_today": "passed",
+  "test_get_expiring_soon_08_negative_today": "passed",
+  "test_get_expiring_soon_09_lower_boundary_today": "passed",
+  "test_get_expiring_soon_10_upper_boundary_today": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 75,
+   "desc": "30 -> 31",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 75,
+   "desc": "30 -> 29",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 79,
+   "desc": "negate IfExp condition",
+   "status": "ok",
+   "killed_by": [
+    "test_get_expiring_soon_01_normal_example",
+    "test_get_expiring_soon_05_zero_today",
+    "test_get_expiring_soon_06_one_today",
+    "test_get_expiring_soon_07_today",
+    "test_get_expiring_soon_08_negative_today",
+    "test_get_expiring_soon_09_lower_boundary_today",
+    "test_get_expiring_soon_10_upper_boundary_today"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 79,
+   "desc": "'expiry_date' -> 'XXexpiry_dateXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_get_expiring_soon_01_normal_example",
+    "test_get_expiring_soon_05_zero_today",
+    "test_get_expiring_soon_06_one_today",
+    "test_get_expiring_soon_07_today",
+    "test_get_expiring_soon_08_negative_today",
+    "test_get_expiring_soon_09_lower_boundary_today",
+    "test_get_expiring_soon_10_upper_boundary_today"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 79,
+   "desc": "'days' -> 'XXdaysXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "AOR",
+   "line": 79,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 79,
+   "desc": "'expiry_date' -> 'XXexpiry_dateXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 79,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 79,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_get_expiring_soon_01_normal_example",
+    "test_get_expiring_soon_05_zero_today",
+    "test_get_expiring_soon_06_one_today",
+    "test_get_expiring_soon_07_today",
+    "test_get_expiring_soon_08_negative_today",
+    "test_get_expiring_soon_09_lower_boundary_today",
+    "test_get_expiring_soon_10_upper_boundary_today"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "COI",
+   "line": 80,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_get_expiring_soon_01_normal_example",
+    "test_get_expiring_soon_05_zero_today",
+    "test_get_expiring_soon_06_one_today",
+    "test_get_expiring_soon_07_today",
+    "test_get_expiring_soon_08_negative_today",
+    "test_get_expiring_soon_09_lower_boundary_today",
+    "test_get_expiring_soon_10_upper_boundary_today"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 80,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_get_expiring_soon_01_normal_example",
+    "test_get_expiring_soon_05_zero_today",
+    "test_get_expiring_soon_06_one_today",
+    "test_get_expiring_soon_07_today",
+    "test_get_expiring_soon_08_negative_today",
+    "test_get_expiring_soon_09_lower_boundary_today",
+    "test_get_expiring_soon_10_upper_boundary_today"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 80,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_get_expiring_soon_01_normal_example",
+    "test_get_expiring_soon_05_zero_today",
+    "test_get_expiring_soon_06_one_today",
+    "test_get_expiring_soon_07_today",
+    "test_get_expiring_soon_08_negative_today",
+    "test_get_expiring_soon_09_lower_boundary_today",
+    "test_get_expiring_soon_10_upper_boundary_today"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 80,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 80,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 80,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_get_expiring_soon_01_normal_example",
+    "test_get_expiring_soon_05_zero_today",
+    "test_get_expiring_soon_06_one_today",
+    "test_get_expiring_soon_07_today",
+    "test_get_expiring_soon_08_negative_today",
+    "test_get_expiring_soon_09_lower_boundary_today",
+    "test_get_expiring_soon_10_upper_boundary_today"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 80,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "ROR",
+   "line": 80,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_get_expiring_soon_01_normal_example",
+    "test_get_expiring_soon_05_zero_today",
+    "test_get_expiring_soon_06_one_today",
+    "test_get_expiring_soon_07_today",
+    "test_get_expiring_soon_08_negative_today",
+    "test_get_expiring_soon_09_lower_boundary_today",
+    "test_get_expiring_soon_10_upper_boundary_today"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 80,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_get_expiring_soon_01_normal_example",
+    "test_get_expiring_soon_05_zero_today",
+    "test_get_expiring_soon_06_one_today",
+    "test_get_expiring_soon_07_today",
+    "test_get_expiring_soon_08_negative_today",
+    "test_get_expiring_soon_09_lower_boundary_today",
+    "test_get_expiring_soon_10_upper_boundary_today"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 80,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_get_expiring_soon_01_normal_example",
+    "test_get_expiring_soon_05_zero_today",
+    "test_get_expiring_soon_06_one_today",
+    "test_get_expiring_soon_07_today",
+    "test_get_expiring_soon_08_negative_today",
+    "test_get_expiring_soon_09_lower_boundary_today",
+    "test_get_expiring_soon_10_upper_boundary_today"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 80,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 80,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_get_expiring_soon_01_normal_example",
+    "test_get_expiring_soon_05_zero_today",
+    "test_get_expiring_soon_06_one_today",
+    "test_get_expiring_soon_07_today",
+    "test_get_expiring_soon_08_negative_today",
+    "test_get_expiring_soon_09_lower_boundary_today",
+    "test_get_expiring_soon_10_upper_boundary_today"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 80,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m022",
+   "op": "RVR",
+   "line": 82,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_expiring_soon_01_normal_example",
+    "test_get_expiring_soon_02_empty_inventory",
+    "test_get_expiring_soon_05_zero_today",
+    "test_get_expiring_soon_06_one_today",
+    "test_get_expiring_soon_07_today",
+    "test_get_expiring_soon_08_negative_today",
+    "test_get_expiring_soon_09_lower_boundary_today",
+    "test_get_expiring_soon_10_upper_boundary_today"
+   ]
+  }
+ ],
+ "mutants_generated": 23
+}

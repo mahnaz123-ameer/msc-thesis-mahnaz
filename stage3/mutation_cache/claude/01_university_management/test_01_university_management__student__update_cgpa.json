@@ -1,0 +1,401 @@
+{
+ "key": "f372b0166ae3b18ddbb4bb2e9004ea831a17cea8",
+ "module": "claude/01_university_management/test_01_university_management__student__update_cgpa.py",
+ "target": "01_university_management__student__update_cgpa",
+ "target_file": "research_projects/01_university_management/student.py",
+ "function": "update_cgpa",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_update_valid_cgpa": "passed",
+  "test_cgpa_rounded_to_two_decimals": "passed",
+  "test_lower_bound_zero": "passed",
+  "test_upper_bound_four": "passed",
+  "test_integer_cgpa": "passed",
+  "test_does_not_affect_other_students": "passed",
+  "test_below_zero_rejected": "passed",
+  "test_above_four_rejected": "passed",
+  "test_unknown_student": "passed",
+  "test_unknown_student_checked_before_range": "passed",
+  "test_none_cgpa_raises": "passed",
+  "test_string_cgpa_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 137,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_update_valid_cgpa",
+    "test_cgpa_rounded_to_two_decimals",
+    "test_lower_bound_zero",
+    "test_upper_bound_four",
+    "test_integer_cgpa",
+    "test_below_zero_rejected",
+    "test_above_four_rejected",
+    "test_unknown_student",
+    "test_unknown_student_checked_before_range",
+    "test_none_cgpa_raises",
+    "test_string_cgpa_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 137,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_update_valid_cgpa",
+    "test_cgpa_rounded_to_two_decimals",
+    "test_lower_bound_zero",
+    "test_upper_bound_four",
+    "test_integer_cgpa",
+    "test_below_zero_rejected",
+    "test_above_four_rejected",
+    "test_unknown_student",
+    "test_unknown_student_checked_before_range",
+    "test_none_cgpa_raises",
+    "test_string_cgpa_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 138,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_student",
+    "test_unknown_student_checked_before_range"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 138,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_student",
+    "test_unknown_student_checked_before_range"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 138,
+   "desc": "'Student not found' -> 'XXStudent not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_student",
+    "test_unknown_student_checked_before_range"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 139,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_update_valid_cgpa",
+    "test_cgpa_rounded_to_two_decimals",
+    "test_lower_bound_zero",
+    "test_upper_bound_four",
+    "test_integer_cgpa",
+    "test_below_zero_rejected",
+    "test_above_four_rejected"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "LCR",
+   "line": 139,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_below_zero_rejected",
+    "test_above_four_rejected"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 139,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_lower_bound_zero"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 139,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_update_valid_cgpa",
+    "test_cgpa_rounded_to_two_decimals",
+    "test_upper_bound_four",
+    "test_integer_cgpa",
+    "test_below_zero_rejected"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 139,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_update_valid_cgpa",
+    "test_cgpa_rounded_to_two_decimals",
+    "test_lower_bound_zero",
+    "test_upper_bound_four",
+    "test_integer_cgpa",
+    "test_below_zero_rejected"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 139,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_lower_bound_zero",
+    "test_below_zero_rejected"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 139,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_update_valid_cgpa",
+    "test_cgpa_rounded_to_two_decimals",
+    "test_upper_bound_four",
+    "test_integer_cgpa",
+    "test_none_cgpa_raises",
+    "test_string_cgpa_raises"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 139,
+   "desc": "0.0 -> 1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_lower_bound_zero"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 139,
+   "desc": "0.0 -> -1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_below_zero_rejected"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 139,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_update_valid_cgpa",
+    "test_cgpa_rounded_to_two_decimals",
+    "test_lower_bound_zero",
+    "test_integer_cgpa",
+    "test_above_four_rejected"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 139,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_update_valid_cgpa",
+    "test_cgpa_rounded_to_two_decimals",
+    "test_lower_bound_zero",
+    "test_upper_bound_four",
+    "test_integer_cgpa",
+    "test_above_four_rejected"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "ROR",
+   "line": 139,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_upper_bound_four"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 139,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_upper_bound_four",
+    "test_above_four_rejected"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 139,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_update_valid_cgpa",
+    "test_cgpa_rounded_to_two_decimals",
+    "test_lower_bound_zero",
+    "test_integer_cgpa"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 139,
+   "desc": "4.0 -> 5.0",
+   "status": "ok",
+   "killed_by": [
+    "test_above_four_rejected"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 139,
+   "desc": "4.0 -> 3.0",
+   "status": "ok",
+   "killed_by": [
+    "test_update_valid_cgpa",
+    "test_cgpa_rounded_to_two_decimals",
+    "test_upper_bound_four"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "RVR",
+   "line": 140,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_below_zero_rejected",
+    "test_above_four_rejected"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 140,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_below_zero_rejected",
+    "test_above_four_rejected"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 140,
+   "desc": "'CGPA must be between 0.0 and 4.0' -> 'XXCGPA must be between 0.0 and 4.0XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_below_zero_rejected",
+    "test_above_four_rejected"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 141,
+   "desc": "'cgpa' -> 'XXcgpaXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_update_valid_cgpa",
+    "test_cgpa_rounded_to_two_decimals",
+    "test_lower_bound_zero",
+    "test_upper_bound_four"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 141,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_cgpa_rounded_to_two_decimals"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 141,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_cgpa_rounded_to_two_decimals"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "RVR",
+   "line": 142,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_update_valid_cgpa",
+    "test_lower_bound_zero",
+    "test_upper_bound_four",
+    "test_integer_cgpa"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 142,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_update_valid_cgpa",
+    "test_lower_bound_zero",
+    "test_upper_bound_four",
+    "test_integer_cgpa"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "CRP",
+   "line": 142,
+   "desc": "'CGPA updated' -> 'XXCGPA updatedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_update_valid_cgpa",
+    "test_lower_bound_zero",
+    "test_upper_bound_four",
+    "test_integer_cgpa"
+   ]
+  }
+ ],
+ "mutants_generated": 30
+}

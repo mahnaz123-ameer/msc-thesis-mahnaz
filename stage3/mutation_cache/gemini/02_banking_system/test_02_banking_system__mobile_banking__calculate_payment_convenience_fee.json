@@ -1,0 +1,218 @@
+{
+ "key": "0196ba541188a34eb02e5fd9d52b80d702c7d763",
+ "module": "gemini/02_banking_system/test_02_banking_system__mobile_banking__calculate_payment_convenience_fee.py",
+ "target": "02_banking_system__mobile_banking__calculate_payment_convenience_fee",
+ "target_file": "research_projects/02_banking_system/mobile_banking.py",
+ "function": "calculate_payment_convenience_fee",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_calculate_payment_convenience_fee_default_percent": "passed",
+  "test_calculate_payment_convenience_fee_custom_percent": "passed",
+  "test_calculate_payment_convenience_fee_rounding": "passed",
+  "test_calculate_payment_convenience_fee_zero_percent": "passed",
+  "test_calculate_payment_convenience_fee_zero_amount": "passed",
+  "test_calculate_payment_convenience_fee_negative_amount": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 123,
+   "desc": "1.0 -> 2.0",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_payment_convenience_fee_default_percent"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 123,
+   "desc": "1.0 -> 0.0",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_payment_convenience_fee_default_percent"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 125,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_payment_convenience_fee_default_percent",
+    "test_calculate_payment_convenience_fee_custom_percent",
+    "test_calculate_payment_convenience_fee_rounding",
+    "test_calculate_payment_convenience_fee_zero_percent",
+    "test_calculate_payment_convenience_fee_zero_amount",
+    "test_calculate_payment_convenience_fee_negative_amount"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 125,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_payment_convenience_fee_zero_amount"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 125,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_payment_convenience_fee_default_percent",
+    "test_calculate_payment_convenience_fee_custom_percent",
+    "test_calculate_payment_convenience_fee_rounding",
+    "test_calculate_payment_convenience_fee_zero_percent",
+    "test_calculate_payment_convenience_fee_zero_amount",
+    "test_calculate_payment_convenience_fee_negative_amount"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 125,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_payment_convenience_fee_default_percent",
+    "test_calculate_payment_convenience_fee_custom_percent",
+    "test_calculate_payment_convenience_fee_rounding",
+    "test_calculate_payment_convenience_fee_zero_percent",
+    "test_calculate_payment_convenience_fee_negative_amount"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 125,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_payment_convenience_fee_negative_amount"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 125,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_payment_convenience_fee_default_percent",
+    "test_calculate_payment_convenience_fee_custom_percent",
+    "test_calculate_payment_convenience_fee_rounding",
+    "test_calculate_payment_convenience_fee_zero_percent",
+    "test_calculate_payment_convenience_fee_zero_amount"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 125,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 125,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_payment_convenience_fee_zero_amount"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "RVR",
+   "line": 127,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_payment_convenience_fee_default_percent",
+    "test_calculate_payment_convenience_fee_custom_percent",
+    "test_calculate_payment_convenience_fee_rounding",
+    "test_calculate_payment_convenience_fee_zero_percent"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "AOR",
+   "line": 127,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_payment_convenience_fee_default_percent",
+    "test_calculate_payment_convenience_fee_custom_percent",
+    "test_calculate_payment_convenience_fee_rounding",
+    "test_calculate_payment_convenience_fee_zero_percent"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "AOR",
+   "line": 127,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_payment_convenience_fee_default_percent",
+    "test_calculate_payment_convenience_fee_custom_percent",
+    "test_calculate_payment_convenience_fee_rounding"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 127,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_payment_convenience_fee_default_percent",
+    "test_calculate_payment_convenience_fee_custom_percent",
+    "test_calculate_payment_convenience_fee_rounding"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 127,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_payment_convenience_fee_default_percent",
+    "test_calculate_payment_convenience_fee_custom_percent",
+    "test_calculate_payment_convenience_fee_rounding"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 127,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_payment_convenience_fee_rounding"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 127,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_payment_convenience_fee_rounding"
+   ]
+  }
+ ],
+ "mutants_generated": 17
+}

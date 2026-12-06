@@ -1,0 +1,304 @@
+{
+ "key": "a439a0b076d1b3729c3bce5750632ff199239c78",
+ "module": "chatgpt/black/test_black__blackd_middlewares__cors.py",
+ "target": "black__blackd.middlewares__cors",
+ "target_file": "research_projects/black/src/blackd/middlewares.py",
+ "function": "cors",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_request_without_origin_calls_handler": "failed",
+  "test_request_with_empty_origin_calls_handler": "failed",
+  "test_request_with_allowed_origin_adds_cors_headers": "failed",
+  "test_request_with_disallowed_origin_returns_403": "failed",
+  "test_disallowed_origin_does_not_add_cors_headers": "failed",
+  "test_allowed_origin_options_request_adds_cors_headers": "failed",
+  "test_preflight_request_does_not_call_handler": "failed",
+  "test_preflight_request_returns_stream_response": "failed",
+  "test_options_request_without_preflight_header_calls_handler": "failed",
+  "test_non_options_request_does_not_add_allow_headers": "failed",
+  "test_post_request_with_allowed_origin": "failed",
+  "test_expose_headers_empty": "failed",
+  "test_allow_headers_empty": "failed",
+  "test_expose_headers_are_joined_correctly": "failed",
+  "test_allow_headers_are_joined_correctly": "failed",
+  "test_origin_matching_is_exact": "failed",
+  "test_multiple_allowed_origins": "failed",
+  "test_empty_allowed_origins_rejects_any_origin": "failed",
+  "test_empty_allowed_origins_allows_request_without_origin": "failed",
+  "test_response_headers_preserve_existing_headers": "failed",
+  "test_handler_response_status_is_preserved": "failed",
+  "test_handler_exception_is_propagated": "failed",
+  "test_invalid_origin_is_rejected": "failed",
+  "test_origin_with_different_case_is_rejected": "failed",
+  "test_cors_returns_middleware": "passed",
+  "test_cors_accepts_tuple_configuration": "passed",
+  "test_cors_accepts_generator_headers": "passed",
+  "test_cors_requires_keyword_arguments": "passed",
+  "test_cors_missing_required_argument": "passed",
+  "test_cors_rejects_unknown_keyword_argument": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 20,
+   "desc": "'Origin' -> 'XXOriginXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "UOD",
+   "line": 21,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 22,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m003",
+   "op": "COI",
+   "line": 24,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 24,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "RVR",
+   "line": 25,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 25,
+   "desc": "403 -> 404",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 25,
+   "desc": "403 -> 402",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 25,
+   "desc": "'CORS origin is not allowed' -> 'XXCORS origin is not allowedXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 27,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 27,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 27,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 27,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 27,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 27,
+   "desc": "'OPTIONS' -> 'XXOPTIONSXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m015",
+   "op": "LCR",
+   "line": 28,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "ROR",
+   "line": 28,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 28,
+   "desc": "'Access-Control-Request-Method' -> 'XXAccess-Control-Request-MethodXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m018",
+   "op": "COI",
+   "line": 29,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 34,
+   "desc": "'Access-Control-Allow-Origin' -> 'XXAccess-Control-Allow-OriginXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m020",
+   "op": "COI",
+   "line": 35,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 36,
+   "desc": "'Access-Control-Expose-Headers' -> 'XXAccess-Control-Expose-HeadersXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 36,
+   "desc": "', ' -> 'XX, XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m023",
+   "op": "COI",
+   "line": 37,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 38,
+   "desc": "'Access-Control-Allow-Headers' -> 'XXAccess-Control-Allow-HeadersXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 38,
+   "desc": "', ' -> 'XX, XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 39,
+   "desc": "'Access-Control-Allow-Methods' -> 'XXAccess-Control-Allow-MethodsXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 39,
+   "desc": "', ' -> 'XX, XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 40,
+   "desc": "'OPTIONS' -> 'XXOPTIONSXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m029",
+   "op": "CRP",
+   "line": 40,
+   "desc": "'POST' -> 'XXPOSTXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m030",
+   "op": "RVR",
+   "line": 43,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m031",
+   "op": "RVR",
+   "line": 45,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_cors_returns_middleware",
+    "test_cors_accepts_tuple_configuration",
+    "test_cors_accepts_generator_headers"
+   ]
+  }
+ ],
+ "mutants_generated": 32
+}

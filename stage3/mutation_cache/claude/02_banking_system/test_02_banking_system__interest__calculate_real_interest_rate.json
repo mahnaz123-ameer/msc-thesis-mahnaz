@@ -1,0 +1,403 @@
+{
+ "key": "31bd9acea8fd89ae586dc1a1cc6315ae23b6bde7",
+ "module": "claude/02_banking_system/test_02_banking_system__interest__calculate_real_interest_rate.py",
+ "target": "02_banking_system__interest__calculate_real_interest_rate",
+ "target_file": "research_projects/02_banking_system/interest.py",
+ "function": "calculate_real_interest_rate",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_positive_real_rate": "passed",
+  "test_equal_rates_give_zero": "passed",
+  "test_negative_real_rate": "passed",
+  "test_zero_inflation_returns_nominal": "passed",
+  "test_zero_nominal": "passed",
+  "test_deflation_increases_real_rate": "passed",
+  "test_result_rounded_to_four_decimals": "passed",
+  "test_none_nominal_returns_none": "passed",
+  "test_none_inflation_returns_none": "passed",
+  "test_both_none_returns_none": "passed",
+  "test_inflation_minus_100_raises_zero_division": "passed",
+  "test_string_input_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 69,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_positive_real_rate",
+    "test_equal_rates_give_zero",
+    "test_negative_real_rate",
+    "test_zero_inflation_returns_nominal",
+    "test_zero_nominal",
+    "test_deflation_increases_real_rate",
+    "test_result_rounded_to_four_decimals",
+    "test_none_nominal_returns_none",
+    "test_none_inflation_returns_none",
+    "test_both_none_returns_none",
+    "test_inflation_minus_100_raises_zero_division",
+    "test_string_input_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 69,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_none_nominal_returns_none",
+    "test_none_inflation_returns_none"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 69,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": [
+    "test_positive_real_rate",
+    "test_equal_rates_give_zero",
+    "test_negative_real_rate",
+    "test_zero_inflation_returns_nominal",
+    "test_zero_nominal",
+    "test_deflation_increases_real_rate",
+    "test_result_rounded_to_four_decimals",
+    "test_none_nominal_returns_none",
+    "test_inflation_minus_100_raises_zero_division",
+    "test_string_input_raises"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 69,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": [
+    "test_positive_real_rate",
+    "test_equal_rates_give_zero",
+    "test_negative_real_rate",
+    "test_zero_inflation_returns_nominal",
+    "test_zero_nominal",
+    "test_deflation_increases_real_rate",
+    "test_result_rounded_to_four_decimals",
+    "test_none_inflation_returns_none",
+    "test_inflation_minus_100_raises_zero_division",
+    "test_string_input_raises"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "AOR",
+   "line": 71,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_positive_real_rate",
+    "test_negative_real_rate",
+    "test_zero_inflation_returns_nominal",
+    "test_zero_nominal",
+    "test_deflation_increases_real_rate"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "AOR",
+   "line": 71,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_positive_real_rate",
+    "test_equal_rates_give_zero",
+    "test_negative_real_rate",
+    "test_zero_inflation_returns_nominal",
+    "test_zero_nominal"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "AOR",
+   "line": 71,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_positive_real_rate",
+    "test_equal_rates_give_zero",
+    "test_negative_real_rate",
+    "test_zero_nominal",
+    "test_deflation_increases_real_rate",
+    "test_inflation_minus_100_raises_zero_division"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "AOR",
+   "line": 71,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_positive_real_rate",
+    "test_equal_rates_give_zero",
+    "test_negative_real_rate",
+    "test_zero_inflation_returns_nominal",
+    "test_deflation_increases_real_rate"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 71,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_positive_real_rate",
+    "test_equal_rates_give_zero",
+    "test_negative_real_rate",
+    "test_zero_inflation_returns_nominal",
+    "test_zero_nominal"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 71,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_positive_real_rate",
+    "test_equal_rates_give_zero",
+    "test_negative_real_rate",
+    "test_zero_inflation_returns_nominal",
+    "test_zero_nominal",
+    "test_deflation_increases_real_rate"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "AOR",
+   "line": 71,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_positive_real_rate",
+    "test_equal_rates_give_zero",
+    "test_negative_real_rate",
+    "test_zero_inflation_returns_nominal"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 71,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_positive_real_rate",
+    "test_equal_rates_give_zero",
+    "test_negative_real_rate",
+    "test_zero_inflation_returns_nominal"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 71,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_positive_real_rate",
+    "test_equal_rates_give_zero",
+    "test_negative_real_rate",
+    "test_zero_inflation_returns_nominal"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "AOR",
+   "line": 71,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_positive_real_rate",
+    "test_equal_rates_give_zero",
+    "test_negative_real_rate",
+    "test_zero_nominal",
+    "test_deflation_increases_real_rate",
+    "test_inflation_minus_100_raises_zero_division"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 71,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_positive_real_rate",
+    "test_equal_rates_give_zero",
+    "test_negative_real_rate",
+    "test_zero_inflation_returns_nominal",
+    "test_zero_nominal",
+    "test_deflation_increases_real_rate",
+    "test_inflation_minus_100_raises_zero_division"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 71,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_positive_real_rate",
+    "test_equal_rates_give_zero",
+    "test_negative_real_rate",
+    "test_zero_inflation_returns_nominal",
+    "test_zero_nominal",
+    "test_deflation_increases_real_rate",
+    "test_inflation_minus_100_raises_zero_division"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "AOR",
+   "line": 71,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_positive_real_rate",
+    "test_equal_rates_give_zero",
+    "test_negative_real_rate",
+    "test_zero_nominal",
+    "test_deflation_increases_real_rate",
+    "test_inflation_minus_100_raises_zero_division"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 71,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_positive_real_rate",
+    "test_equal_rates_give_zero",
+    "test_negative_real_rate",
+    "test_zero_nominal",
+    "test_inflation_minus_100_raises_zero_division"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 71,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_positive_real_rate",
+    "test_equal_rates_give_zero",
+    "test_negative_real_rate",
+    "test_zero_nominal",
+    "test_inflation_minus_100_raises_zero_division"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 71,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_positive_real_rate",
+    "test_equal_rates_give_zero",
+    "test_negative_real_rate",
+    "test_zero_inflation_returns_nominal",
+    "test_zero_nominal",
+    "test_deflation_increases_real_rate"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 71,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_positive_real_rate",
+    "test_equal_rates_give_zero",
+    "test_negative_real_rate",
+    "test_zero_inflation_returns_nominal",
+    "test_zero_nominal"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 71,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_positive_real_rate",
+    "test_negative_real_rate",
+    "test_zero_inflation_returns_nominal",
+    "test_zero_nominal"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 71,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_positive_real_rate",
+    "test_negative_real_rate",
+    "test_zero_inflation_returns_nominal",
+    "test_zero_nominal"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "RVR",
+   "line": 72,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_positive_real_rate",
+    "test_equal_rates_give_zero",
+    "test_negative_real_rate",
+    "test_zero_inflation_returns_nominal",
+    "test_zero_nominal",
+    "test_deflation_increases_real_rate",
+    "test_result_rounded_to_four_decimals"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 72,
+   "desc": "4 -> 5",
+   "status": "ok",
+   "killed_by": [
+    "test_result_rounded_to_four_decimals"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 72,
+   "desc": "4 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_real_rate",
+    "test_zero_nominal"
+   ]
+  }
+ ],
+ "mutants_generated": 26
+}

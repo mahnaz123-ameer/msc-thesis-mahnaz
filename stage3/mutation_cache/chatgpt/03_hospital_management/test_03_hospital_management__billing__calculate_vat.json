@@ -1,0 +1,371 @@
+{
+ "key": "f63559525afb2cd5d458be48057d932e0d2df1f3",
+ "module": "chatgpt/03_hospital_management/test_03_hospital_management__billing__calculate_vat.py",
+ "target": "03_hospital_management__billing__calculate_vat",
+ "target_file": "research_projects/03_hospital_management/billing.py",
+ "function": "calculate_vat",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_calculate_vat_01_normal_example": "passed",
+  "test_calculate_vat_02_zero_amount": "passed",
+  "test_calculate_vat_03_one_amount": "passed",
+  "test_calculate_vat_04_amount": "passed",
+  "test_calculate_vat_05_amount": "passed",
+  "test_calculate_vat_06_negative_amount": "passed",
+  "test_calculate_vat_07_lower_boundary_amount": "passed",
+  "test_calculate_vat_08_upper_boundary_amount": "passed",
+  "test_calculate_vat_09_vat_percent": "passed",
+  "test_calculate_vat_10_zero_vat_percent": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 85,
+   "desc": "15 -> 16",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_vat_01_normal_example",
+    "test_calculate_vat_03_one_amount",
+    "test_calculate_vat_04_amount",
+    "test_calculate_vat_05_amount",
+    "test_calculate_vat_07_lower_boundary_amount",
+    "test_calculate_vat_08_upper_boundary_amount"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 85,
+   "desc": "15 -> 14",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_vat_01_normal_example",
+    "test_calculate_vat_03_one_amount",
+    "test_calculate_vat_04_amount",
+    "test_calculate_vat_05_amount",
+    "test_calculate_vat_07_lower_boundary_amount",
+    "test_calculate_vat_08_upper_boundary_amount"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 87,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_vat_01_normal_example",
+    "test_calculate_vat_02_zero_amount",
+    "test_calculate_vat_03_one_amount",
+    "test_calculate_vat_04_amount",
+    "test_calculate_vat_05_amount",
+    "test_calculate_vat_06_negative_amount",
+    "test_calculate_vat_07_lower_boundary_amount",
+    "test_calculate_vat_08_upper_boundary_amount",
+    "test_calculate_vat_09_vat_percent",
+    "test_calculate_vat_10_zero_vat_percent"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "LCR",
+   "line": 87,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_vat_06_negative_amount"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 87,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_vat_02_zero_amount"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 87,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_vat_01_normal_example",
+    "test_calculate_vat_03_one_amount",
+    "test_calculate_vat_04_amount",
+    "test_calculate_vat_05_amount",
+    "test_calculate_vat_06_negative_amount",
+    "test_calculate_vat_07_lower_boundary_amount",
+    "test_calculate_vat_08_upper_boundary_amount",
+    "test_calculate_vat_09_vat_percent",
+    "test_calculate_vat_10_zero_vat_percent"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 87,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_vat_01_normal_example",
+    "test_calculate_vat_02_zero_amount",
+    "test_calculate_vat_03_one_amount",
+    "test_calculate_vat_04_amount",
+    "test_calculate_vat_05_amount",
+    "test_calculate_vat_06_negative_amount",
+    "test_calculate_vat_07_lower_boundary_amount",
+    "test_calculate_vat_08_upper_boundary_amount",
+    "test_calculate_vat_09_vat_percent",
+    "test_calculate_vat_10_zero_vat_percent"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 87,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_vat_02_zero_amount",
+    "test_calculate_vat_06_negative_amount"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 87,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_vat_01_normal_example",
+    "test_calculate_vat_03_one_amount",
+    "test_calculate_vat_04_amount",
+    "test_calculate_vat_05_amount",
+    "test_calculate_vat_07_lower_boundary_amount",
+    "test_calculate_vat_08_upper_boundary_amount",
+    "test_calculate_vat_09_vat_percent",
+    "test_calculate_vat_10_zero_vat_percent"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 87,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_vat_02_zero_amount"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 87,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_vat_06_negative_amount"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 87,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_vat_10_zero_vat_percent"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 87,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_vat_01_normal_example",
+    "test_calculate_vat_02_zero_amount",
+    "test_calculate_vat_03_one_amount",
+    "test_calculate_vat_04_amount",
+    "test_calculate_vat_05_amount",
+    "test_calculate_vat_07_lower_boundary_amount",
+    "test_calculate_vat_08_upper_boundary_amount",
+    "test_calculate_vat_09_vat_percent"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 87,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_vat_01_normal_example",
+    "test_calculate_vat_02_zero_amount",
+    "test_calculate_vat_03_one_amount",
+    "test_calculate_vat_04_amount",
+    "test_calculate_vat_05_amount",
+    "test_calculate_vat_07_lower_boundary_amount",
+    "test_calculate_vat_08_upper_boundary_amount",
+    "test_calculate_vat_09_vat_percent",
+    "test_calculate_vat_10_zero_vat_percent"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 87,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_vat_10_zero_vat_percent"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 87,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_vat_01_normal_example",
+    "test_calculate_vat_02_zero_amount",
+    "test_calculate_vat_03_one_amount",
+    "test_calculate_vat_04_amount",
+    "test_calculate_vat_05_amount",
+    "test_calculate_vat_07_lower_boundary_amount",
+    "test_calculate_vat_08_upper_boundary_amount",
+    "test_calculate_vat_09_vat_percent"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 87,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_vat_10_zero_vat_percent"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 87,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m018",
+   "op": "RVR",
+   "line": 89,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_vat_01_normal_example",
+    "test_calculate_vat_02_zero_amount",
+    "test_calculate_vat_03_one_amount",
+    "test_calculate_vat_04_amount",
+    "test_calculate_vat_05_amount",
+    "test_calculate_vat_07_lower_boundary_amount",
+    "test_calculate_vat_08_upper_boundary_amount",
+    "test_calculate_vat_09_vat_percent",
+    "test_calculate_vat_10_zero_vat_percent"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "AOR",
+   "line": 89,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_vat_01_normal_example",
+    "test_calculate_vat_03_one_amount",
+    "test_calculate_vat_04_amount",
+    "test_calculate_vat_05_amount",
+    "test_calculate_vat_07_lower_boundary_amount",
+    "test_calculate_vat_08_upper_boundary_amount",
+    "test_calculate_vat_09_vat_percent",
+    "test_calculate_vat_10_zero_vat_percent"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "AOR",
+   "line": 89,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_vat_01_normal_example",
+    "test_calculate_vat_02_zero_amount",
+    "test_calculate_vat_03_one_amount",
+    "test_calculate_vat_04_amount",
+    "test_calculate_vat_05_amount",
+    "test_calculate_vat_07_lower_boundary_amount",
+    "test_calculate_vat_08_upper_boundary_amount",
+    "test_calculate_vat_09_vat_percent",
+    "test_calculate_vat_10_zero_vat_percent"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 89,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_vat_01_normal_example",
+    "test_calculate_vat_04_amount",
+    "test_calculate_vat_05_amount",
+    "test_calculate_vat_07_lower_boundary_amount",
+    "test_calculate_vat_08_upper_boundary_amount",
+    "test_calculate_vat_09_vat_percent"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 89,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_vat_01_normal_example",
+    "test_calculate_vat_04_amount",
+    "test_calculate_vat_05_amount",
+    "test_calculate_vat_07_lower_boundary_amount",
+    "test_calculate_vat_08_upper_boundary_amount",
+    "test_calculate_vat_09_vat_percent"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 89,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 89,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_vat_03_one_amount",
+    "test_calculate_vat_07_lower_boundary_amount",
+    "test_calculate_vat_08_upper_boundary_amount"
+   ]
+  }
+ ],
+ "mutants_generated": 25
+}

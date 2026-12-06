@@ -1,0 +1,239 @@
+{
+ "key": "2639e4572c71ac3b04c2293b15401fafc90b3b81",
+ "module": "claude/02_banking_system/test_02_banking_system__loans__calculate_outstanding_balance.py",
+ "target": "02_banking_system__loans__calculate_outstanding_balance",
+ "target_file": "research_projects/02_banking_system/loans.py",
+ "function": "calculate_outstanding_balance",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_partial_payments": "passed",
+  "test_no_payments": "passed",
+  "test_fully_paid": "passed",
+  "test_overpaid_clamped_to_zero": "passed",
+  "test_float_rounding": "passed",
+  "test_float_payments_precision": "passed",
+  "test_payments_as_tuple": "passed",
+  "test_payments_as_generator": "passed",
+  "test_negative_payment_increases_balance": "passed",
+  "test_many_small_payments": "passed",
+  "test_zero_principal_returns_none": "passed",
+  "test_negative_principal_returns_none": "passed",
+  "test_payments_none_raises_type_error": "passed",
+  "test_non_numeric_payment_raises_type_error": "passed",
+  "test_principal_none_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 99,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_partial_payments",
+    "test_no_payments",
+    "test_fully_paid",
+    "test_overpaid_clamped_to_zero",
+    "test_float_rounding",
+    "test_float_payments_precision",
+    "test_payments_as_tuple",
+    "test_payments_as_generator",
+    "test_negative_payment_increases_balance",
+    "test_many_small_payments",
+    "test_zero_principal_returns_none",
+    "test_negative_principal_returns_none",
+    "test_payments_none_raises_type_error",
+    "test_non_numeric_payment_raises_type_error"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 99,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_principal_returns_none"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 99,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_partial_payments",
+    "test_no_payments",
+    "test_fully_paid",
+    "test_overpaid_clamped_to_zero",
+    "test_float_rounding",
+    "test_float_payments_precision",
+    "test_payments_as_tuple",
+    "test_payments_as_generator",
+    "test_negative_payment_increases_balance",
+    "test_many_small_payments",
+    "test_zero_principal_returns_none",
+    "test_negative_principal_returns_none",
+    "test_payments_none_raises_type_error",
+    "test_non_numeric_payment_raises_type_error"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 99,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_partial_payments",
+    "test_no_payments",
+    "test_fully_paid",
+    "test_overpaid_clamped_to_zero",
+    "test_float_rounding",
+    "test_float_payments_precision",
+    "test_payments_as_tuple",
+    "test_payments_as_generator",
+    "test_negative_payment_increases_balance",
+    "test_many_small_payments",
+    "test_negative_principal_returns_none",
+    "test_payments_none_raises_type_error",
+    "test_non_numeric_payment_raises_type_error"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 99,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_principal_returns_none"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 99,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_partial_payments",
+    "test_no_payments",
+    "test_fully_paid",
+    "test_overpaid_clamped_to_zero",
+    "test_float_rounding",
+    "test_float_payments_precision",
+    "test_payments_as_tuple",
+    "test_payments_as_generator",
+    "test_negative_payment_increases_balance",
+    "test_many_small_payments",
+    "test_zero_principal_returns_none",
+    "test_payments_none_raises_type_error",
+    "test_non_numeric_payment_raises_type_error",
+    "test_principal_none_raises_type_error"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 99,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_float_payments_precision"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 99,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_principal_returns_none"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "RVR",
+   "line": 102,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_partial_payments",
+    "test_no_payments",
+    "test_fully_paid",
+    "test_overpaid_clamped_to_zero",
+    "test_float_rounding",
+    "test_float_payments_precision",
+    "test_payments_as_tuple",
+    "test_payments_as_generator",
+    "test_negative_payment_increases_balance",
+    "test_many_small_payments"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 102,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_fully_paid",
+    "test_overpaid_clamped_to_zero",
+    "test_float_payments_precision"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 102,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_overpaid_clamped_to_zero"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "AOR",
+   "line": 102,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_partial_payments",
+    "test_fully_paid",
+    "test_overpaid_clamped_to_zero",
+    "test_float_rounding",
+    "test_float_payments_precision",
+    "test_payments_as_tuple",
+    "test_payments_as_generator",
+    "test_negative_payment_increases_balance",
+    "test_many_small_payments"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 102,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_float_rounding"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 102,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_float_rounding"
+   ]
+  }
+ ],
+ "mutants_generated": 14
+}

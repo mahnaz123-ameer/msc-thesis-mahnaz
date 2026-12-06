@@ -1,0 +1,89 @@
+{
+ "key": "583110f7c8fc6d0afe78fe79c4ea1c6a4b323c5b",
+ "module": "claude/03_hospital_management/test_03_hospital_management__lab__get_test_result.py",
+ "target": "03_hospital_management__lab__get_test_result",
+ "target_file": "research_projects/03_hospital_management/lab.py",
+ "function": "get_test_result",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_get_existing_result": "passed",
+  "test_get_numeric_result": "passed",
+  "test_test_not_in_results_returns_none": "passed",
+  "test_order_with_no_results_returns_none": "passed",
+  "test_unknown_order_returns_none": "passed",
+  "test_empty_lab_orders_returns_none": "passed",
+  "test_test_name_is_case_sensitive": "passed",
+  "test_result_stored_as_dict_is_returned": "passed",
+  "test_none_order_id_returns_none": "passed",
+  "test_none_test_name_returns_none": "passed",
+  "test_does_not_modify_orders": "passed",
+  "test_missing_results_key_raises_key_error": "passed",
+  "test_unhashable_order_id_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 90,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_get_existing_result",
+    "test_get_numeric_result",
+    "test_unknown_order_returns_none",
+    "test_empty_lab_orders_returns_none",
+    "test_result_stored_as_dict_is_returned",
+    "test_none_order_id_returns_none",
+    "test_missing_results_key_raises_key_error"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 90,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_get_existing_result",
+    "test_get_numeric_result",
+    "test_unknown_order_returns_none",
+    "test_empty_lab_orders_returns_none",
+    "test_result_stored_as_dict_is_returned",
+    "test_none_order_id_returns_none",
+    "test_missing_results_key_raises_key_error"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 92,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_existing_result",
+    "test_get_numeric_result",
+    "test_result_stored_as_dict_is_returned",
+    "test_missing_results_key_raises_key_error"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 92,
+   "desc": "'results' -> 'XXresultsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_get_existing_result",
+    "test_get_numeric_result",
+    "test_test_not_in_results_returns_none",
+    "test_order_with_no_results_returns_none",
+    "test_test_name_is_case_sensitive",
+    "test_result_stored_as_dict_is_returned",
+    "test_none_test_name_returns_none",
+    "test_does_not_modify_orders"
+   ]
+  }
+ ],
+ "mutants_generated": 4
+}

@@ -1,0 +1,203 @@
+{
+ "key": "dd0c029973a05298c99e382cb853e097dba6d159",
+ "module": "chatgpt/05_ride_sharing/test_05_ride_sharing__ride__calculate_driver_total_earnings.py",
+ "target": "05_ride_sharing__ride__calculate_driver_total_earnings",
+ "target_file": "research_projects/05_ride_sharing/ride.py",
+ "function": "calculate_driver_total_earnings",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_calculate_driver_total_earnings_01_normal_example": "passed",
+  "test_calculate_driver_total_earnings_02_empty_rides": "passed",
+  "test_calculate_driver_total_earnings_03_none_input_rides": "passed",
+  "test_calculate_driver_total_earnings_04_unmatched_key_rides": "passed",
+  "test_calculate_driver_total_earnings_05_empty_string_driver_id": "passed",
+  "test_calculate_driver_total_earnings_06_missing_value_driver_id": "passed",
+  "test_calculate_driver_total_earnings_07_none_input_driver_id": "passed",
+  "test_calculate_driver_total_earnings_08_alternate_value_driver_id": "passed",
+  "test_calculate_driver_total_earnings_09_combined_boundary_inputs": "passed",
+  "test_calculate_driver_total_earnings_10_combined_boundary_inputs": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 98,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_driver_total_earnings_01_normal_example",
+    "test_calculate_driver_total_earnings_02_empty_rides",
+    "test_calculate_driver_total_earnings_03_none_input_rides",
+    "test_calculate_driver_total_earnings_04_unmatched_key_rides",
+    "test_calculate_driver_total_earnings_05_empty_string_driver_id",
+    "test_calculate_driver_total_earnings_06_missing_value_driver_id",
+    "test_calculate_driver_total_earnings_07_none_input_driver_id",
+    "test_calculate_driver_total_earnings_08_alternate_value_driver_id",
+    "test_calculate_driver_total_earnings_09_combined_boundary_inputs",
+    "test_calculate_driver_total_earnings_10_combined_boundary_inputs"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 98,
+   "desc": "'fare' -> 'XXfareXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "LCR",
+   "line": 99,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_driver_total_earnings_01_normal_example"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 99,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_driver_total_earnings_07_none_input_driver_id"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 99,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_driver_total_earnings_07_none_input_driver_id"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 99,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_driver_total_earnings_07_none_input_driver_id"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 99,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_driver_total_earnings_07_none_input_driver_id"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 99,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 99,
+   "desc": "'driver_id' -> 'XXdriver_idXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_driver_total_earnings_01_normal_example",
+    "test_calculate_driver_total_earnings_05_empty_string_driver_id",
+    "test_calculate_driver_total_earnings_06_missing_value_driver_id",
+    "test_calculate_driver_total_earnings_07_none_input_driver_id",
+    "test_calculate_driver_total_earnings_08_alternate_value_driver_id"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 99,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_driver_total_earnings_01_normal_example"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 99,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_driver_total_earnings_01_normal_example"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 99,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 99,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 99,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_driver_total_earnings_01_normal_example"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 99,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_driver_total_earnings_01_normal_example"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 99,
+   "desc": "'completed' -> 'XXcompletedXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 99,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 99,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 18
+}

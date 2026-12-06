@@ -1,0 +1,419 @@
+{
+ "key": "f437c150034fcd71e9d4d32d39c65f74b9e1ad07",
+ "module": "claude/02_banking_system/test_02_banking_system__cards__calculate_credit_utilization.py",
+ "target": "02_banking_system__cards__calculate_credit_utilization",
+ "target_file": "research_projects/02_banking_system/cards.py",
+ "function": "calculate_credit_utilization",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_normal_utilization": "passed",
+  "test_zero_outstanding": "passed",
+  "test_full_utilization": "passed",
+  "test_over_limit_utilization": "passed",
+  "test_rounding_to_two_decimals": "passed",
+  "test_debit_card_returns_none": "passed",
+  "test_zero_limit_returns_none": "passed",
+  "test_unknown_card_returns_none": "passed",
+  "test_negative_limit_gives_negative_utilization": "passed",
+  "test_missing_type_key_raises": "passed",
+  "test_missing_outstanding_raises": "passed",
+  "test_none_cards_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 97,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_utilization",
+    "test_zero_outstanding",
+    "test_full_utilization",
+    "test_over_limit_utilization",
+    "test_rounding_to_two_decimals",
+    "test_unknown_card_returns_none",
+    "test_negative_limit_gives_negative_utilization",
+    "test_missing_type_key_raises",
+    "test_missing_outstanding_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 97,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_utilization",
+    "test_zero_outstanding",
+    "test_full_utilization",
+    "test_over_limit_utilization",
+    "test_rounding_to_two_decimals",
+    "test_unknown_card_returns_none",
+    "test_negative_limit_gives_negative_utilization",
+    "test_missing_type_key_raises",
+    "test_missing_outstanding_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 100,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_utilization",
+    "test_zero_outstanding",
+    "test_full_utilization",
+    "test_over_limit_utilization",
+    "test_rounding_to_two_decimals",
+    "test_debit_card_returns_none",
+    "test_zero_limit_returns_none",
+    "test_negative_limit_gives_negative_utilization",
+    "test_missing_outstanding_raises"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "LCR",
+   "line": 100,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_debit_card_returns_none",
+    "test_zero_limit_returns_none"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 100,
+   "desc": "NotEq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_debit_card_returns_none"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 100,
+   "desc": "NotEq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_utilization",
+    "test_zero_outstanding",
+    "test_full_utilization",
+    "test_over_limit_utilization",
+    "test_rounding_to_two_decimals",
+    "test_debit_card_returns_none",
+    "test_negative_limit_gives_negative_utilization",
+    "test_missing_outstanding_raises"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 100,
+   "desc": "NotEq -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 100,
+   "desc": "NotEq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_utilization",
+    "test_zero_outstanding",
+    "test_full_utilization",
+    "test_over_limit_utilization",
+    "test_rounding_to_two_decimals",
+    "test_negative_limit_gives_negative_utilization",
+    "test_missing_outstanding_raises"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 100,
+   "desc": "NotEq -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_utilization",
+    "test_zero_outstanding",
+    "test_full_utilization",
+    "test_over_limit_utilization",
+    "test_rounding_to_two_decimals",
+    "test_debit_card_returns_none",
+    "test_negative_limit_gives_negative_utilization",
+    "test_missing_outstanding_raises"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 100,
+   "desc": "'type' -> 'XXtypeXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_utilization",
+    "test_zero_outstanding",
+    "test_full_utilization",
+    "test_over_limit_utilization",
+    "test_rounding_to_two_decimals",
+    "test_debit_card_returns_none",
+    "test_zero_limit_returns_none",
+    "test_negative_limit_gives_negative_utilization"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 100,
+   "desc": "'credit' -> 'XXcreditXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_utilization",
+    "test_zero_outstanding",
+    "test_full_utilization",
+    "test_over_limit_utilization",
+    "test_rounding_to_two_decimals",
+    "test_negative_limit_gives_negative_utilization",
+    "test_missing_outstanding_raises"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 100,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_limit_returns_none",
+    "test_negative_limit_gives_negative_utilization"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 100,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_limit_gives_negative_utilization"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 100,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_utilization",
+    "test_zero_outstanding",
+    "test_full_utilization",
+    "test_over_limit_utilization",
+    "test_rounding_to_two_decimals",
+    "test_zero_limit_returns_none",
+    "test_missing_outstanding_raises"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 100,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_utilization",
+    "test_zero_outstanding",
+    "test_full_utilization",
+    "test_over_limit_utilization",
+    "test_rounding_to_two_decimals",
+    "test_missing_outstanding_raises"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 100,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_utilization",
+    "test_zero_outstanding",
+    "test_full_utilization",
+    "test_over_limit_utilization",
+    "test_rounding_to_two_decimals",
+    "test_zero_limit_returns_none",
+    "test_negative_limit_gives_negative_utilization",
+    "test_missing_outstanding_raises"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 100,
+   "desc": "'credit_limit' -> 'XXcredit_limitXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_utilization",
+    "test_zero_outstanding",
+    "test_full_utilization",
+    "test_over_limit_utilization",
+    "test_rounding_to_two_decimals",
+    "test_zero_limit_returns_none",
+    "test_negative_limit_gives_negative_utilization"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 100,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_limit_returns_none"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 100,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_limit_returns_none"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "RVR",
+   "line": 102,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_utilization",
+    "test_zero_outstanding",
+    "test_full_utilization",
+    "test_over_limit_utilization",
+    "test_rounding_to_two_decimals",
+    "test_negative_limit_gives_negative_utilization",
+    "test_missing_outstanding_raises"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "AOR",
+   "line": 102,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_utilization",
+    "test_full_utilization",
+    "test_over_limit_utilization",
+    "test_rounding_to_two_decimals",
+    "test_negative_limit_gives_negative_utilization"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "AOR",
+   "line": 102,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_utilization",
+    "test_full_utilization",
+    "test_over_limit_utilization",
+    "test_rounding_to_two_decimals",
+    "test_negative_limit_gives_negative_utilization"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 102,
+   "desc": "'outstanding' -> 'XXoutstandingXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_utilization",
+    "test_zero_outstanding",
+    "test_full_utilization",
+    "test_over_limit_utilization",
+    "test_rounding_to_two_decimals",
+    "test_negative_limit_gives_negative_utilization"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 102,
+   "desc": "'credit_limit' -> 'XXcredit_limitXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_utilization",
+    "test_zero_outstanding",
+    "test_full_utilization",
+    "test_over_limit_utilization",
+    "test_rounding_to_two_decimals",
+    "test_negative_limit_gives_negative_utilization"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 102,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_utilization",
+    "test_full_utilization",
+    "test_over_limit_utilization",
+    "test_rounding_to_two_decimals",
+    "test_negative_limit_gives_negative_utilization"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 102,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_utilization",
+    "test_full_utilization",
+    "test_over_limit_utilization",
+    "test_rounding_to_two_decimals",
+    "test_negative_limit_gives_negative_utilization"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 102,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_rounding_to_two_decimals"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 102,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_rounding_to_two_decimals"
+   ]
+  }
+ ],
+ "mutants_generated": 28
+}

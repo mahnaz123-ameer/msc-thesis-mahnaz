@@ -1,0 +1,196 @@
+{
+ "key": "cc535914262eef5487f9fdca8992d09d31469dcc",
+ "module": "claude/black/test_black__black_numerics__format_scientific_notation.py",
+ "target": "black__black.numerics__format_scientific_notation",
+ "target_file": "research_projects/black/src/black/numerics.py",
+ "function": "format_scientific_notation",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_simple": "passed",
+  "test_negative_exponent_kept": "passed",
+  "test_positive_sign_removed": "passed",
+  "test_trailing_dot_mantissa": "passed",
+  "test_leading_dot_mantissa": "passed",
+  "test_float_mantissa_unchanged": "passed",
+  "test_dot_and_negative_exponent": "passed",
+  "test_dot_and_positive_exponent": "passed",
+  "test_zero_exponent": "passed",
+  "test_underscores_in_mantissa": "passed",
+  "test_only_sign_after_e": "passed",
+  "test_uppercase_e_not_supported": "passed",
+  "test_no_e_raises": "passed",
+  "test_multiple_e_raises": "passed",
+  "test_non_string_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 18,
+   "desc": "'e' -> 'XXeXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_simple",
+    "test_negative_exponent_kept",
+    "test_positive_sign_removed",
+    "test_trailing_dot_mantissa",
+    "test_leading_dot_mantissa",
+    "test_float_mantissa_unchanged",
+    "test_dot_and_negative_exponent",
+    "test_dot_and_positive_exponent",
+    "test_zero_exponent",
+    "test_underscores_in_mantissa",
+    "test_only_sign_after_e"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 19,
+   "desc": "'' -> 'XXXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_simple",
+    "test_positive_sign_removed",
+    "test_trailing_dot_mantissa",
+    "test_leading_dot_mantissa",
+    "test_float_mantissa_unchanged",
+    "test_dot_and_positive_exponent",
+    "test_zero_exponent",
+    "test_underscores_in_mantissa"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 20,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_simple",
+    "test_positive_sign_removed",
+    "test_trailing_dot_mantissa",
+    "test_leading_dot_mantissa",
+    "test_float_mantissa_unchanged",
+    "test_dot_and_positive_exponent",
+    "test_zero_exponent",
+    "test_underscores_in_mantissa"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 20,
+   "desc": "'-' -> 'XX-XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 21,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_exponent_kept",
+    "test_dot_and_negative_exponent"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 21,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_exponent_kept",
+    "test_dot_and_negative_exponent",
+    "test_only_sign_after_e"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 22,
+   "desc": "'-' -> 'XX-XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_exponent_kept",
+    "test_dot_and_negative_exponent",
+    "test_only_sign_after_e"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "COI",
+   "line": 23,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_simple",
+    "test_positive_sign_removed",
+    "test_trailing_dot_mantissa",
+    "test_leading_dot_mantissa",
+    "test_float_mantissa_unchanged",
+    "test_dot_and_positive_exponent",
+    "test_zero_exponent",
+    "test_underscores_in_mantissa"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 23,
+   "desc": "'+' -> 'XX+XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_positive_sign_removed",
+    "test_dot_and_positive_exponent"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 24,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_positive_sign_removed",
+    "test_dot_and_positive_exponent"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 24,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_positive_sign_removed",
+    "test_dot_and_positive_exponent"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "RVR",
+   "line": 26,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_simple",
+    "test_negative_exponent_kept",
+    "test_positive_sign_removed",
+    "test_trailing_dot_mantissa",
+    "test_leading_dot_mantissa",
+    "test_float_mantissa_unchanged",
+    "test_dot_and_negative_exponent",
+    "test_dot_and_positive_exponent",
+    "test_zero_exponent",
+    "test_underscores_in_mantissa",
+    "test_only_sign_after_e"
+   ]
+  }
+ ],
+ "mutants_generated": 12
+}

@@ -1,0 +1,119 @@
+{
+ "key": "8f1c534fb8b5c7d4f078c3065028e1abc0cde715",
+ "module": "chatgpt/03_hospital_management/test_03_hospital_management__lab__get_patient_lab_history.py",
+ "target": "03_hospital_management__lab__get_patient_lab_history",
+ "target_file": "research_projects/03_hospital_management/lab.py",
+ "function": "get_patient_lab_history",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_get_patient_lab_history_01_normal_example": "passed",
+  "test_get_patient_lab_history_02_empty_lab_orders": "passed",
+  "test_get_patient_lab_history_03_none_input_lab_orders": "passed",
+  "test_get_patient_lab_history_04_unmatched_key_lab_orders": "passed",
+  "test_get_patient_lab_history_05_empty_string_patient_id": "passed",
+  "test_get_patient_lab_history_06_missing_value_patient_id": "passed",
+  "test_get_patient_lab_history_07_none_input_patient_id": "passed",
+  "test_get_patient_lab_history_08_alternate_value_patient_id": "passed",
+  "test_get_patient_lab_history_09_combined_boundary_inputs": "passed",
+  "test_get_patient_lab_history_10_combined_boundary_inputs": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 73,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_patient_lab_history_01_normal_example",
+    "test_get_patient_lab_history_02_empty_lab_orders",
+    "test_get_patient_lab_history_03_none_input_lab_orders",
+    "test_get_patient_lab_history_04_unmatched_key_lab_orders",
+    "test_get_patient_lab_history_05_empty_string_patient_id",
+    "test_get_patient_lab_history_06_missing_value_patient_id",
+    "test_get_patient_lab_history_07_none_input_patient_id",
+    "test_get_patient_lab_history_08_alternate_value_patient_id",
+    "test_get_patient_lab_history_09_combined_boundary_inputs",
+    "test_get_patient_lab_history_10_combined_boundary_inputs"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 73,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_get_patient_lab_history_01_normal_example",
+    "test_get_patient_lab_history_06_missing_value_patient_id",
+    "test_get_patient_lab_history_07_none_input_patient_id",
+    "test_get_patient_lab_history_08_alternate_value_patient_id"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 73,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_get_patient_lab_history_06_missing_value_patient_id",
+    "test_get_patient_lab_history_07_none_input_patient_id",
+    "test_get_patient_lab_history_08_alternate_value_patient_id"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 73,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_get_patient_lab_history_01_normal_example",
+    "test_get_patient_lab_history_05_empty_string_patient_id",
+    "test_get_patient_lab_history_07_none_input_patient_id"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 73,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_get_patient_lab_history_05_empty_string_patient_id",
+    "test_get_patient_lab_history_07_none_input_patient_id"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 73,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_get_patient_lab_history_01_normal_example",
+    "test_get_patient_lab_history_05_empty_string_patient_id",
+    "test_get_patient_lab_history_06_missing_value_patient_id",
+    "test_get_patient_lab_history_07_none_input_patient_id",
+    "test_get_patient_lab_history_08_alternate_value_patient_id"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 73,
+   "desc": "'patient_id' -> 'XXpatient_idXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_get_patient_lab_history_01_normal_example",
+    "test_get_patient_lab_history_05_empty_string_patient_id",
+    "test_get_patient_lab_history_06_missing_value_patient_id",
+    "test_get_patient_lab_history_07_none_input_patient_id",
+    "test_get_patient_lab_history_08_alternate_value_patient_id"
+   ]
+  }
+ ],
+ "mutants_generated": 7
+}

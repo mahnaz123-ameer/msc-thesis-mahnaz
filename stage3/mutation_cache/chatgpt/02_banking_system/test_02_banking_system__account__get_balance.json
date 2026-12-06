@@ -1,0 +1,98 @@
+{
+ "key": "0adf1b0bf4ebcd2e36278372be75cee674fcbcc4",
+ "module": "chatgpt/02_banking_system/test_02_banking_system__account__get_balance.py",
+ "target": "02_banking_system__account__get_balance",
+ "target_file": "research_projects/02_banking_system/account.py",
+ "function": "get_balance",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_get_balance_01_normal_example": "passed",
+  "test_get_balance_02_empty_accounts": "passed",
+  "test_get_balance_03_none_input_accounts": "passed",
+  "test_get_balance_04_unmatched_key_accounts": "passed",
+  "test_get_balance_05_empty_string_account_id": "passed",
+  "test_get_balance_06_missing_value_account_id": "passed",
+  "test_get_balance_07_none_input_account_id": "passed",
+  "test_get_balance_08_alternate_value_account_id": "passed",
+  "test_get_balance_09_combined_boundary_inputs": "passed",
+  "test_get_balance_10_combined_boundary_inputs": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 64,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_get_balance_01_normal_example",
+    "test_get_balance_02_empty_accounts",
+    "test_get_balance_04_unmatched_key_accounts",
+    "test_get_balance_05_empty_string_account_id",
+    "test_get_balance_06_missing_value_account_id",
+    "test_get_balance_07_none_input_account_id",
+    "test_get_balance_08_alternate_value_account_id",
+    "test_get_balance_09_combined_boundary_inputs"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 64,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_get_balance_01_normal_example",
+    "test_get_balance_02_empty_accounts",
+    "test_get_balance_04_unmatched_key_accounts",
+    "test_get_balance_05_empty_string_account_id",
+    "test_get_balance_06_missing_value_account_id",
+    "test_get_balance_07_none_input_account_id",
+    "test_get_balance_08_alternate_value_account_id",
+    "test_get_balance_09_combined_boundary_inputs"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "UOD",
+   "line": 66,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_get_balance_01_normal_example"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 66,
+   "desc": "'active' -> 'XXactiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_get_balance_01_normal_example"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 68,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_balance_01_normal_example"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 68,
+   "desc": "'balance' -> 'XXbalanceXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_get_balance_01_normal_example"
+   ]
+  }
+ ],
+ "mutants_generated": 6
+}

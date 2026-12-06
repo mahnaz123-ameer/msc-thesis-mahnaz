@@ -1,0 +1,99 @@
+{
+ "key": "d9c6c32b017bd60212b4dca9999d9c46ed729a8c",
+ "module": "claude/02_banking_system/test_02_banking_system__account__get_account_type.py",
+ "target": "02_banking_system__account__get_account_type",
+ "target_file": "research_projects/02_banking_system/account.py",
+ "function": "get_account_type",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_returns_savings_type": "passed",
+  "test_returns_current_type": "passed",
+  "test_returns_fixed_deposit_type": "passed",
+  "test_missing_account_returns_none": "passed",
+  "test_empty_accounts_returns_none": "passed",
+  "test_account_id_is_case_sensitive": "passed",
+  "test_none_account_id_returns_none": "passed",
+  "test_integer_account_id": "passed",
+  "test_empty_string_type_returned_as_is": "passed",
+  "test_none_type_value_returned": "passed",
+  "test_does_not_modify_accounts": "passed",
+  "test_missing_type_key_raises_key_error": "passed",
+  "test_accounts_none_raises_type_error": "passed",
+  "test_unhashable_account_id_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 154,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_savings_type",
+    "test_returns_current_type",
+    "test_returns_fixed_deposit_type",
+    "test_missing_account_returns_none",
+    "test_empty_accounts_returns_none",
+    "test_account_id_is_case_sensitive",
+    "test_none_account_id_returns_none",
+    "test_integer_account_id",
+    "test_empty_string_type_returned_as_is",
+    "test_does_not_modify_accounts",
+    "test_missing_type_key_raises_key_error"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 154,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_savings_type",
+    "test_returns_current_type",
+    "test_returns_fixed_deposit_type",
+    "test_missing_account_returns_none",
+    "test_empty_accounts_returns_none",
+    "test_account_id_is_case_sensitive",
+    "test_none_account_id_returns_none",
+    "test_integer_account_id",
+    "test_empty_string_type_returned_as_is",
+    "test_does_not_modify_accounts",
+    "test_missing_type_key_raises_key_error"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 156,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_savings_type",
+    "test_returns_current_type",
+    "test_returns_fixed_deposit_type",
+    "test_integer_account_id",
+    "test_empty_string_type_returned_as_is",
+    "test_missing_type_key_raises_key_error"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 156,
+   "desc": "'type' -> 'XXtypeXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_savings_type",
+    "test_returns_current_type",
+    "test_returns_fixed_deposit_type",
+    "test_integer_account_id",
+    "test_empty_string_type_returned_as_is",
+    "test_none_type_value_returned",
+    "test_does_not_modify_accounts"
+   ]
+  }
+ ],
+ "mutants_generated": 4
+}

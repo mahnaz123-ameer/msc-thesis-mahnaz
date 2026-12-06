@@ -1,0 +1,97 @@
+{
+ "key": "49ac0b21e7a34e234260ec7823d18502127005f9",
+ "module": "chatgpt/02_banking_system/test_02_banking_system__transactions__calculate_monthly_spending.py",
+ "target": "02_banking_system__transactions__calculate_monthly_spending",
+ "target_file": "research_projects/02_banking_system/transactions.py",
+ "function": "calculate_monthly_spending",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_calculate_monthly_spending_01_normal_example": "passed",
+  "test_calculate_monthly_spending_02_empty_history": "passed",
+  "test_calculate_monthly_spending_03_none_input_history": "passed",
+  "test_calculate_monthly_spending_04_unmatched_key_history": "passed",
+  "test_calculate_monthly_spending_05_empty_string_account_id": "passed",
+  "test_calculate_monthly_spending_06_missing_value_account_id": "passed",
+  "test_calculate_monthly_spending_07_none_input_account_id": "passed",
+  "test_calculate_monthly_spending_08_alternate_value_account_id": "passed",
+  "test_calculate_monthly_spending_09_combined_boundary_inputs": "passed",
+  "test_calculate_monthly_spending_10_combined_boundary_inputs": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 88,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_monthly_spending_01_normal_example",
+    "test_calculate_monthly_spending_02_empty_history",
+    "test_calculate_monthly_spending_04_unmatched_key_history",
+    "test_calculate_monthly_spending_05_empty_string_account_id",
+    "test_calculate_monthly_spending_06_missing_value_account_id",
+    "test_calculate_monthly_spending_07_none_input_account_id",
+    "test_calculate_monthly_spending_08_alternate_value_account_id",
+    "test_calculate_monthly_spending_09_combined_boundary_inputs"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 88,
+   "desc": "'amount' -> 'XXamountXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_monthly_spending_01_normal_example"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 88,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_monthly_spending_01_normal_example"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 88,
+   "desc": "'type' -> 'XXtypeXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_monthly_spending_01_normal_example"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 88,
+   "desc": "'withdrawal' -> 'XXwithdrawalXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_monthly_spending_01_normal_example"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 88,
+   "desc": "'transfer_out' -> 'XXtransfer_outXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 88,
+   "desc": "'debit' -> 'XXdebitXX'",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 7
+}

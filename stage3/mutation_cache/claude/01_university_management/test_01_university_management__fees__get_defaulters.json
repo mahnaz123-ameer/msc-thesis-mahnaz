@@ -1,0 +1,188 @@
+{
+ "key": "f8b9989408ede7a382c4a8f5ae5ffae41c8a5b73",
+ "module": "claude/01_university_management/test_01_university_management__fees__get_defaulters.py",
+ "target": "01_university_management__fees__get_defaulters",
+ "target_file": "research_projects/01_university_management/fees.py",
+ "function": "get_defaulters",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_partial_payer_is_defaulter": "passed",
+  "test_full_payer_not_defaulter": "passed",
+  "test_overpayment_not_defaulter": "passed",
+  "test_paid_other_semester_only": "passed",
+  "test_student_with_no_payments": "passed",
+  "test_mixed_students_order_preserved": "passed",
+  "test_empty_students_list": "passed",
+  "test_empty_payments_all_default": "passed",
+  "test_zero_required_amount_no_defaulters": "passed",
+  "test_students_as_dict_iterates_keys": "passed",
+  "test_does_not_modify_payments": "passed",
+  "test_float_amounts": "passed",
+  "test_none_payments_raises_attribute_error": "passed",
+  "test_none_students_raises_type_error": "passed",
+  "test_string_required_amount_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 138,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_paid_other_semester_only",
+    "test_student_with_no_payments",
+    "test_mixed_students_order_preserved",
+    "test_empty_payments_all_default"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 138,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_paid_other_semester_only",
+    "test_student_with_no_payments",
+    "test_mixed_students_order_preserved",
+    "test_empty_payments_all_default",
+    "test_zero_required_amount_no_defaulters"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 139,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_partial_payer_is_defaulter",
+    "test_full_payer_not_defaulter",
+    "test_overpayment_not_defaulter",
+    "test_paid_other_semester_only",
+    "test_student_with_no_payments",
+    "test_mixed_students_order_preserved",
+    "test_empty_payments_all_default",
+    "test_zero_required_amount_no_defaulters",
+    "test_students_as_dict_iterates_keys",
+    "test_float_amounts"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 139,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_full_payer_not_defaulter",
+    "test_mixed_students_order_preserved",
+    "test_zero_required_amount_no_defaulters",
+    "test_students_as_dict_iterates_keys"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 139,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_partial_payer_is_defaulter",
+    "test_overpayment_not_defaulter",
+    "test_paid_other_semester_only",
+    "test_student_with_no_payments",
+    "test_mixed_students_order_preserved",
+    "test_empty_payments_all_default",
+    "test_zero_required_amount_no_defaulters",
+    "test_students_as_dict_iterates_keys",
+    "test_float_amounts"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 139,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_partial_payer_is_defaulter",
+    "test_full_payer_not_defaulter",
+    "test_overpayment_not_defaulter",
+    "test_paid_other_semester_only",
+    "test_student_with_no_payments",
+    "test_mixed_students_order_preserved",
+    "test_empty_payments_all_default",
+    "test_zero_required_amount_no_defaulters",
+    "test_students_as_dict_iterates_keys",
+    "test_float_amounts"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 139,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_partial_payer_is_defaulter",
+    "test_full_payer_not_defaulter",
+    "test_paid_other_semester_only",
+    "test_student_with_no_payments",
+    "test_mixed_students_order_preserved",
+    "test_empty_payments_all_default",
+    "test_zero_required_amount_no_defaulters",
+    "test_students_as_dict_iterates_keys",
+    "test_float_amounts",
+    "test_string_required_amount_raises_type_error"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 139,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_overpayment_not_defaulter",
+    "test_zero_required_amount_no_defaulters"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "AOR",
+   "line": 140,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_partial_payer_is_defaulter",
+    "test_mixed_students_order_preserved",
+    "test_students_as_dict_iterates_keys",
+    "test_float_amounts"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "RVR",
+   "line": 141,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_partial_payer_is_defaulter",
+    "test_full_payer_not_defaulter",
+    "test_overpayment_not_defaulter",
+    "test_paid_other_semester_only",
+    "test_student_with_no_payments",
+    "test_mixed_students_order_preserved",
+    "test_empty_students_list",
+    "test_empty_payments_all_default",
+    "test_zero_required_amount_no_defaulters",
+    "test_students_as_dict_iterates_keys",
+    "test_float_amounts"
+   ]
+  }
+ ],
+ "mutants_generated": 10
+}

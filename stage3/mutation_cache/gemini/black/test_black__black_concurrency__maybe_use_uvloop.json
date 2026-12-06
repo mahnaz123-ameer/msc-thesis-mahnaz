@@ -1,0 +1,118 @@
+{
+ "key": "5d78b02d0747b1f1d5fcd2bfa491818f1c010a16",
+ "module": "gemini/black/test_black__black_concurrency__maybe_use_uvloop.py",
+ "target": "black__black.concurrency__maybe_use_uvloop",
+ "target_file": "research_projects/black/src/black/concurrency.py",
+ "function": "maybe_use_uvloop",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_maybe_use_uvloop_fallback_asyncio": "passed",
+  "test_maybe_use_uvloop_non_win32_uses_uvloop": "passed",
+  "test_maybe_use_uvloop_win32_uses_winloop": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 40,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_maybe_use_uvloop_non_win32_uses_uvloop",
+    "test_maybe_use_uvloop_win32_uses_winloop"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 40,
+   "desc": "NotEq -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 40,
+   "desc": "NotEq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_maybe_use_uvloop_win32_uses_winloop"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 40,
+   "desc": "NotEq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_maybe_use_uvloop_non_win32_uses_uvloop"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 40,
+   "desc": "NotEq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_maybe_use_uvloop_non_win32_uses_uvloop",
+    "test_maybe_use_uvloop_win32_uses_winloop"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 40,
+   "desc": "NotEq -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_maybe_use_uvloop_non_win32_uses_uvloop",
+    "test_maybe_use_uvloop_win32_uses_winloop"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 40,
+   "desc": "'win32' -> 'XXwin32XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_maybe_use_uvloop_win32_uses_winloop"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 43,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_maybe_use_uvloop_non_win32_uses_uvloop"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "RVR",
+   "line": 47,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_maybe_use_uvloop_win32_uses_winloop"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "RVR",
+   "line": 49,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_maybe_use_uvloop_fallback_asyncio"
+   ]
+  }
+ ],
+ "mutants_generated": 10
+}

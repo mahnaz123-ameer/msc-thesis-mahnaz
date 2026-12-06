@@ -1,0 +1,61 @@
+{
+ "key": "4093c1ff571770d7cf8ab4c559b34b0d90eb434d",
+ "module": "claude/01_university_management/test_01_university_management__courses__has_time_conflict.py",
+ "target": "01_university_management__courses__has_time_conflict",
+ "target_file": "research_projects/01_university_management/courses.py",
+ "function": "has_time_conflict",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_overlapping_courses_conflict": "passed",
+  "test_non_overlapping_courses_no_conflict": "passed",
+  "test_conflict_is_symmetric": "passed",
+  "test_same_course_with_slots_conflicts_with_itself": "passed",
+  "test_course_with_no_slots_never_conflicts": "passed",
+  "test_identical_slot_sets_conflict": "passed",
+  "test_unknown_first_course_no_conflict": "passed",
+  "test_unknown_second_course_no_conflict": "passed",
+  "test_both_unknown_courses_no_conflict": "passed",
+  "test_empty_schedule_no_conflict": "passed",
+  "test_returns_bool_type": "passed",
+  "test_does_not_modify_schedule": "passed",
+  "test_list_slots_raise_type_error": "passed",
+  "test_none_schedule_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 115,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_overlapping_courses_conflict",
+    "test_non_overlapping_courses_no_conflict",
+    "test_same_course_with_slots_conflicts_with_itself",
+    "test_course_with_no_slots_never_conflicts",
+    "test_identical_slot_sets_conflict",
+    "test_unknown_first_course_no_conflict",
+    "test_unknown_second_course_no_conflict",
+    "test_both_unknown_courses_no_conflict",
+    "test_empty_schedule_no_conflict",
+    "test_returns_bool_type",
+    "test_list_slots_raise_type_error"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "AOR",
+   "line": 115,
+   "desc": "BitAnd -> BitOr",
+   "status": "ok",
+   "killed_by": [
+    "test_non_overlapping_courses_no_conflict",
+    "test_course_with_no_slots_never_conflicts",
+    "test_unknown_first_course_no_conflict",
+    "test_unknown_second_course_no_conflict"
+   ]
+  }
+ ],
+ "mutants_generated": 2
+}

@@ -1,0 +1,294 @@
+{
+ "key": "735f218f1ccca8a1631e8d6827d4e23a5c08161b",
+ "module": "gemini/03_hospital_management/test_03_hospital_management__billing__calculate_refund.py",
+ "target": "03_hospital_management__billing__calculate_refund",
+ "target_file": "research_projects/03_hospital_management/billing.py",
+ "function": "calculate_refund",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_advance_greater_than_services": "passed",
+  "test_advance_equal_to_services": "passed",
+  "test_advance_less_than_services_returns_zero": "passed",
+  "test_zero_values": "passed",
+  "test_zero_services_rendered": "passed",
+  "test_float_rounding": "passed",
+  "test_negative_advance_returns_none": "passed",
+  "test_negative_services_returns_none": "passed",
+  "test_both_negative_returns_none": "passed",
+  "test_invalid_none_input_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 101,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_advance_greater_than_services",
+    "test_advance_equal_to_services",
+    "test_advance_less_than_services_returns_zero",
+    "test_zero_values",
+    "test_zero_services_rendered",
+    "test_float_rounding",
+    "test_negative_advance_returns_none",
+    "test_negative_services_returns_none",
+    "test_both_negative_returns_none"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 101,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_advance_returns_none",
+    "test_negative_services_returns_none"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 101,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_values"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 101,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_advance_greater_than_services",
+    "test_advance_equal_to_services",
+    "test_advance_less_than_services_returns_zero",
+    "test_zero_services_rendered",
+    "test_float_rounding",
+    "test_negative_advance_returns_none"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 101,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_advance_greater_than_services",
+    "test_advance_equal_to_services",
+    "test_advance_less_than_services_returns_zero",
+    "test_zero_values",
+    "test_zero_services_rendered",
+    "test_float_rounding",
+    "test_negative_advance_returns_none"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 101,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_values",
+    "test_negative_advance_returns_none"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 101,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_advance_greater_than_services",
+    "test_advance_equal_to_services",
+    "test_advance_less_than_services_returns_zero",
+    "test_zero_services_rendered",
+    "test_float_rounding",
+    "test_invalid_none_input_raises_type_error"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 101,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_values"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 101,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 101,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_values",
+    "test_zero_services_rendered"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 101,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_advance_greater_than_services",
+    "test_advance_equal_to_services",
+    "test_advance_less_than_services_returns_zero",
+    "test_float_rounding",
+    "test_negative_services_returns_none"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 101,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_advance_greater_than_services",
+    "test_advance_equal_to_services",
+    "test_advance_less_than_services_returns_zero",
+    "test_zero_values",
+    "test_zero_services_rendered",
+    "test_float_rounding",
+    "test_negative_services_returns_none"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 101,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_values",
+    "test_zero_services_rendered",
+    "test_negative_services_returns_none"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 101,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_advance_greater_than_services",
+    "test_advance_equal_to_services",
+    "test_advance_less_than_services_returns_zero",
+    "test_float_rounding"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 101,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_values",
+    "test_zero_services_rendered",
+    "test_float_rounding"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 101,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "RVR",
+   "line": 103,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_advance_greater_than_services",
+    "test_advance_equal_to_services",
+    "test_advance_less_than_services_returns_zero",
+    "test_zero_values",
+    "test_zero_services_rendered",
+    "test_float_rounding"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 103,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_advance_equal_to_services",
+    "test_advance_less_than_services_returns_zero",
+    "test_zero_values"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 103,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_advance_less_than_services_returns_zero"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "AOR",
+   "line": 103,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_advance_greater_than_services",
+    "test_advance_equal_to_services",
+    "test_advance_less_than_services_returns_zero",
+    "test_float_rounding"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 103,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_float_rounding"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 103,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_float_rounding"
+   ]
+  }
+ ],
+ "mutants_generated": 22
+}

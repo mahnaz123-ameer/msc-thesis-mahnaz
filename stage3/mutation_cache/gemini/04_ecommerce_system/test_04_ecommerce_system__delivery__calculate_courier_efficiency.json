@@ -1,0 +1,455 @@
+{
+ "key": "815a0d39dd5a33b6e11d891eb11e1afb2f6d6d87",
+ "module": "gemini/04_ecommerce_system/test_04_ecommerce_system__delivery__calculate_courier_efficiency.py",
+ "target": "04_ecommerce_system__delivery__calculate_courier_efficiency",
+ "target_file": "research_projects/04_ecommerce_system/delivery.py",
+ "function": "calculate_courier_efficiency",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_all_deliveries_delivered": "passed",
+  "test_partial_deliveries_delivered": "passed",
+  "test_no_deliveries_delivered": "passed",
+  "test_rounding_two_decimal_places": "passed",
+  "test_filters_by_courier_id": "passed",
+  "test_empty_deliveries": "passed",
+  "test_courier_with_no_matching_deliveries": "passed",
+  "test_single_delivery_delivered": "passed",
+  "test_single_delivery_not_delivered": "passed",
+  "test_unused_couriers_argument": "passed",
+  "test_status_is_case_sensitive": "passed",
+  "test_courier_id_none_matches_missing_or_none_courier_id": "passed",
+  "test_integer_courier_id": "passed",
+  "test_missing_status_key_raises_key_error": "passed",
+  "test_deliveries_none_raises_attribute_error": "passed",
+  "test_deliveries_list_raises_attribute_error": "passed",
+  "test_delivery_entry_not_dict_raises_attribute_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "ROR",
+   "line": 83,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_all_deliveries_delivered",
+    "test_partial_deliveries_delivered",
+    "test_rounding_two_decimal_places",
+    "test_filters_by_courier_id",
+    "test_single_delivery_delivered",
+    "test_unused_couriers_argument",
+    "test_status_is_case_sensitive",
+    "test_courier_id_none_matches_missing_or_none_courier_id",
+    "test_integer_courier_id",
+    "test_missing_status_key_raises_key_error"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 83,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_filters_by_courier_id",
+    "test_courier_id_none_matches_missing_or_none_courier_id",
+    "test_integer_courier_id"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 83,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_all_deliveries_delivered",
+    "test_partial_deliveries_delivered",
+    "test_rounding_two_decimal_places",
+    "test_filters_by_courier_id",
+    "test_courier_with_no_matching_deliveries",
+    "test_single_delivery_delivered",
+    "test_unused_couriers_argument",
+    "test_status_is_case_sensitive",
+    "test_courier_id_none_matches_missing_or_none_courier_id",
+    "test_integer_courier_id",
+    "test_missing_status_key_raises_key_error"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 83,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_filters_by_courier_id",
+    "test_courier_with_no_matching_deliveries",
+    "test_courier_id_none_matches_missing_or_none_courier_id",
+    "test_integer_courier_id"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 83,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_all_deliveries_delivered",
+    "test_partial_deliveries_delivered",
+    "test_rounding_two_decimal_places",
+    "test_filters_by_courier_id",
+    "test_courier_with_no_matching_deliveries",
+    "test_single_delivery_delivered",
+    "test_unused_couriers_argument",
+    "test_status_is_case_sensitive",
+    "test_courier_id_none_matches_missing_or_none_courier_id",
+    "test_integer_courier_id",
+    "test_missing_status_key_raises_key_error"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 83,
+   "desc": "'courier_id' -> 'XXcourier_idXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_all_deliveries_delivered",
+    "test_partial_deliveries_delivered",
+    "test_rounding_two_decimal_places",
+    "test_filters_by_courier_id",
+    "test_single_delivery_delivered",
+    "test_unused_couriers_argument",
+    "test_status_is_case_sensitive",
+    "test_courier_id_none_matches_missing_or_none_courier_id",
+    "test_integer_courier_id",
+    "test_missing_status_key_raises_key_error"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "UOD",
+   "line": 84,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_all_deliveries_delivered",
+    "test_partial_deliveries_delivered",
+    "test_rounding_two_decimal_places",
+    "test_filters_by_courier_id",
+    "test_empty_deliveries",
+    "test_courier_with_no_matching_deliveries",
+    "test_single_delivery_delivered",
+    "test_unused_couriers_argument",
+    "test_status_is_case_sensitive",
+    "test_courier_id_none_matches_missing_or_none_courier_id",
+    "test_integer_courier_id",
+    "test_missing_status_key_raises_key_error"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 85,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_deliveries",
+    "test_courier_with_no_matching_deliveries"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 85,
+   "desc": "0.0 -> 1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_deliveries",
+    "test_courier_with_no_matching_deliveries"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 85,
+   "desc": "0.0 -> -1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_deliveries",
+    "test_courier_with_no_matching_deliveries"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 86,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_all_deliveries_delivered",
+    "test_partial_deliveries_delivered",
+    "test_rounding_two_decimal_places",
+    "test_filters_by_courier_id",
+    "test_single_delivery_delivered",
+    "test_unused_couriers_argument",
+    "test_status_is_case_sensitive",
+    "test_courier_id_none_matches_missing_or_none_courier_id",
+    "test_integer_courier_id"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 86,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_all_deliveries_delivered",
+    "test_partial_deliveries_delivered",
+    "test_rounding_two_decimal_places",
+    "test_filters_by_courier_id",
+    "test_single_delivery_delivered",
+    "test_unused_couriers_argument",
+    "test_status_is_case_sensitive",
+    "test_courier_id_none_matches_missing_or_none_courier_id",
+    "test_integer_courier_id"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 86,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_all_deliveries_delivered",
+    "test_partial_deliveries_delivered",
+    "test_no_deliveries_delivered",
+    "test_rounding_two_decimal_places",
+    "test_filters_by_courier_id",
+    "test_single_delivery_delivered",
+    "test_unused_couriers_argument",
+    "test_status_is_case_sensitive",
+    "test_courier_id_none_matches_missing_or_none_courier_id",
+    "test_integer_courier_id"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 86,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_no_deliveries_delivered",
+    "test_status_is_case_sensitive"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 86,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_all_deliveries_delivered",
+    "test_no_deliveries_delivered",
+    "test_rounding_two_decimal_places",
+    "test_filters_by_courier_id",
+    "test_single_delivery_delivered",
+    "test_single_delivery_not_delivered",
+    "test_unused_couriers_argument",
+    "test_status_is_case_sensitive",
+    "test_integer_courier_id"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 86,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_partial_deliveries_delivered",
+    "test_no_deliveries_delivered",
+    "test_rounding_two_decimal_places",
+    "test_filters_by_courier_id",
+    "test_single_delivery_not_delivered",
+    "test_courier_id_none_matches_missing_or_none_courier_id"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "ROR",
+   "line": 86,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_all_deliveries_delivered",
+    "test_no_deliveries_delivered",
+    "test_rounding_two_decimal_places",
+    "test_filters_by_courier_id",
+    "test_single_delivery_delivered",
+    "test_single_delivery_not_delivered",
+    "test_unused_couriers_argument",
+    "test_status_is_case_sensitive",
+    "test_integer_courier_id"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 86,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_all_deliveries_delivered",
+    "test_partial_deliveries_delivered",
+    "test_no_deliveries_delivered",
+    "test_rounding_two_decimal_places",
+    "test_filters_by_courier_id",
+    "test_single_delivery_delivered",
+    "test_single_delivery_not_delivered",
+    "test_unused_couriers_argument",
+    "test_status_is_case_sensitive",
+    "test_courier_id_none_matches_missing_or_none_courier_id",
+    "test_integer_courier_id"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 86,
+   "desc": "'delivered' -> 'XXdeliveredXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_all_deliveries_delivered",
+    "test_partial_deliveries_delivered",
+    "test_rounding_two_decimal_places",
+    "test_filters_by_courier_id",
+    "test_single_delivery_delivered",
+    "test_unused_couriers_argument",
+    "test_status_is_case_sensitive",
+    "test_courier_id_none_matches_missing_or_none_courier_id",
+    "test_integer_courier_id"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "RVR",
+   "line": 87,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_all_deliveries_delivered",
+    "test_partial_deliveries_delivered",
+    "test_no_deliveries_delivered",
+    "test_rounding_two_decimal_places",
+    "test_filters_by_courier_id",
+    "test_single_delivery_delivered",
+    "test_single_delivery_not_delivered",
+    "test_unused_couriers_argument",
+    "test_status_is_case_sensitive",
+    "test_courier_id_none_matches_missing_or_none_courier_id",
+    "test_integer_courier_id"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "AOR",
+   "line": 87,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_all_deliveries_delivered",
+    "test_partial_deliveries_delivered",
+    "test_rounding_two_decimal_places",
+    "test_filters_by_courier_id",
+    "test_single_delivery_delivered",
+    "test_unused_couriers_argument",
+    "test_status_is_case_sensitive",
+    "test_courier_id_none_matches_missing_or_none_courier_id",
+    "test_integer_courier_id"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "AOR",
+   "line": 87,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_all_deliveries_delivered",
+    "test_partial_deliveries_delivered",
+    "test_rounding_two_decimal_places",
+    "test_filters_by_courier_id",
+    "test_status_is_case_sensitive",
+    "test_courier_id_none_matches_missing_or_none_courier_id",
+    "test_integer_courier_id"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 87,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_all_deliveries_delivered",
+    "test_partial_deliveries_delivered",
+    "test_rounding_two_decimal_places",
+    "test_filters_by_courier_id",
+    "test_single_delivery_delivered",
+    "test_unused_couriers_argument",
+    "test_status_is_case_sensitive",
+    "test_courier_id_none_matches_missing_or_none_courier_id",
+    "test_integer_courier_id"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 87,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_all_deliveries_delivered",
+    "test_partial_deliveries_delivered",
+    "test_rounding_two_decimal_places",
+    "test_filters_by_courier_id",
+    "test_single_delivery_delivered",
+    "test_unused_couriers_argument",
+    "test_status_is_case_sensitive",
+    "test_courier_id_none_matches_missing_or_none_courier_id",
+    "test_integer_courier_id"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 87,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_rounding_two_decimal_places",
+    "test_status_is_case_sensitive"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 87,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_rounding_two_decimal_places",
+    "test_status_is_case_sensitive"
+   ]
+  }
+ ],
+ "mutants_generated": 26
+}

@@ -1,0 +1,255 @@
+{
+ "key": "2afc1148f1f53df96219b819a73ab00f495ee782",
+ "module": "claude/arrow/test_arrow__arrow_util__validate_ordinal.py",
+ "target": "arrow__arrow.util__validate_ordinal",
+ "target_file": "research_projects/arrow/arrow/util.py",
+ "function": "validate_ordinal",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_valid_ordinals_return_none[0]": "passed",
+  "test_valid_ordinals_return_none[1]": "passed",
+  "test_valid_ordinals_return_none[2]": "passed",
+  "test_valid_ordinals_return_none[3]": "passed",
+  "test_today_ordinal_valid": "passed",
+  "test_min_ordinal_boundary": "passed",
+  "test_below_min_raises_value_error[0]": "passed",
+  "test_below_min_raises_value_error[1]": "passed",
+  "test_below_min_raises_value_error[2]": "passed",
+  "test_above_max_raises_value_error": "passed",
+  "test_huge_value_raises_value_error": "passed",
+  "test_bool_raises_type_error[0]": "passed",
+  "test_bool_raises_type_error[1]": "passed",
+  "test_non_int_raises_type_error[0]": "passed",
+  "test_non_int_raises_type_error[1]": "passed",
+  "test_non_int_raises_type_error[2]": "passed",
+  "test_non_int_raises_type_error[3]": "passed",
+  "test_non_int_raises_type_error[4]": "passed",
+  "test_non_int_raises_type_error[5]": "passed",
+  "test_non_int_raises_type_error[6]": "passed",
+  "test_type_error_message_contains_type": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 64,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_ordinals_return_none[0]",
+    "test_valid_ordinals_return_none[1]",
+    "test_valid_ordinals_return_none[2]",
+    "test_valid_ordinals_return_none[3]",
+    "test_today_ordinal_valid",
+    "test_min_ordinal_boundary",
+    "test_below_min_raises_value_error[0]",
+    "test_below_min_raises_value_error[1]",
+    "test_below_min_raises_value_error[2]",
+    "test_above_max_raises_value_error",
+    "test_huge_value_raises_value_error",
+    "test_bool_raises_type_error[0]",
+    "test_bool_raises_type_error[1]",
+    "test_non_int_raises_type_error[0]",
+    "test_non_int_raises_type_error[1]"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 64,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_bool_raises_type_error[0]",
+    "test_bool_raises_type_error[1]",
+    "test_non_int_raises_type_error[0]",
+    "test_non_int_raises_type_error[1]"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "UOD",
+   "line": 64,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_ordinals_return_none[0]",
+    "test_valid_ordinals_return_none[1]",
+    "test_valid_ordinals_return_none[2]",
+    "test_valid_ordinals_return_none[3]",
+    "test_today_ordinal_valid",
+    "test_min_ordinal_boundary",
+    "test_below_min_raises_value_error[0]",
+    "test_below_min_raises_value_error[1]",
+    "test_below_min_raises_value_error[2]",
+    "test_above_max_raises_value_error",
+    "test_huge_value_raises_value_error",
+    "test_non_int_raises_type_error[0]",
+    "test_non_int_raises_type_error[1]"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "UOD",
+   "line": 66,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_ordinals_return_none[0]",
+    "test_valid_ordinals_return_none[1]",
+    "test_valid_ordinals_return_none[2]",
+    "test_valid_ordinals_return_none[3]",
+    "test_today_ordinal_valid",
+    "test_min_ordinal_boundary",
+    "test_below_min_raises_value_error[0]",
+    "test_below_min_raises_value_error[1]",
+    "test_below_min_raises_value_error[2]",
+    "test_above_max_raises_value_error",
+    "test_huge_value_raises_value_error"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 66,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_ordinals_return_none[0]",
+    "test_min_ordinal_boundary"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 66,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_ordinals_return_none[0]",
+    "test_valid_ordinals_return_none[1]",
+    "test_valid_ordinals_return_none[2]",
+    "test_valid_ordinals_return_none[3]",
+    "test_today_ordinal_valid",
+    "test_min_ordinal_boundary",
+    "test_below_min_raises_value_error[0]",
+    "test_below_min_raises_value_error[1]",
+    "test_below_min_raises_value_error[2]"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 66,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_ordinals_return_none[1]",
+    "test_valid_ordinals_return_none[2]",
+    "test_valid_ordinals_return_none[3]",
+    "test_today_ordinal_valid",
+    "test_below_min_raises_value_error[0]",
+    "test_below_min_raises_value_error[1]",
+    "test_below_min_raises_value_error[2]"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 66,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_ordinals_return_none[1]",
+    "test_valid_ordinals_return_none[2]",
+    "test_valid_ordinals_return_none[3]",
+    "test_today_ordinal_valid"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 66,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_ordinals_return_none[0]",
+    "test_min_ordinal_boundary",
+    "test_below_min_raises_value_error[0]",
+    "test_below_min_raises_value_error[1]",
+    "test_below_min_raises_value_error[2]"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 66,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_ordinals_return_none[3]"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 66,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_ordinals_return_none[0]",
+    "test_valid_ordinals_return_none[1]",
+    "test_valid_ordinals_return_none[2]",
+    "test_valid_ordinals_return_none[3]",
+    "test_today_ordinal_valid",
+    "test_min_ordinal_boundary",
+    "test_above_max_raises_value_error",
+    "test_huge_value_raises_value_error"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 66,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_ordinals_return_none[0]",
+    "test_valid_ordinals_return_none[1]",
+    "test_valid_ordinals_return_none[2]",
+    "test_today_ordinal_valid",
+    "test_min_ordinal_boundary",
+    "test_above_max_raises_value_error",
+    "test_huge_value_raises_value_error"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 66,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_ordinals_return_none[0]",
+    "test_valid_ordinals_return_none[1]",
+    "test_valid_ordinals_return_none[2]",
+    "test_today_ordinal_valid",
+    "test_min_ordinal_boundary"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 66,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_ordinals_return_none[3]",
+    "test_above_max_raises_value_error",
+    "test_huge_value_raises_value_error"
+   ]
+  }
+ ],
+ "mutants_generated": 14
+}

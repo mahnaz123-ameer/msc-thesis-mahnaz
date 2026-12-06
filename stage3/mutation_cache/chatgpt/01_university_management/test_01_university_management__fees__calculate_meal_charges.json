@@ -1,0 +1,308 @@
+{
+ "key": "ef0cea26317694f98d1794b39f95a713729c0220",
+ "module": "chatgpt/01_university_management/test_01_university_management__fees__calculate_meal_charges.py",
+ "target": "01_university_management__fees__calculate_meal_charges",
+ "target_file": "research_projects/01_university_management/fees.py",
+ "function": "calculate_meal_charges",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_calculate_meal_charges_01_normal_example": "passed",
+  "test_calculate_meal_charges_02_zero_days": "passed",
+  "test_calculate_meal_charges_03_one_days": "passed",
+  "test_calculate_meal_charges_04_days": "passed",
+  "test_calculate_meal_charges_05_days": "passed",
+  "test_calculate_meal_charges_06_negative_days": "passed",
+  "test_calculate_meal_charges_07_lower_boundary_days": "passed",
+  "test_calculate_meal_charges_08_upper_boundary_days": "passed",
+  "test_calculate_meal_charges_09_empty_string_plan": "passed",
+  "test_calculate_meal_charges_10_missing_value_plan": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 89,
+   "desc": "'full' -> 'XXfullXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_meal_charges_01_normal_example",
+    "test_calculate_meal_charges_02_zero_days",
+    "test_calculate_meal_charges_03_one_days",
+    "test_calculate_meal_charges_04_days",
+    "test_calculate_meal_charges_05_days",
+    "test_calculate_meal_charges_07_lower_boundary_days",
+    "test_calculate_meal_charges_08_upper_boundary_days"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 91,
+   "desc": "'full' -> 'XXfullXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_meal_charges_01_normal_example",
+    "test_calculate_meal_charges_02_zero_days",
+    "test_calculate_meal_charges_03_one_days",
+    "test_calculate_meal_charges_04_days",
+    "test_calculate_meal_charges_05_days",
+    "test_calculate_meal_charges_07_lower_boundary_days",
+    "test_calculate_meal_charges_08_upper_boundary_days"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 91,
+   "desc": "'half' -> 'XXhalfXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 91,
+   "desc": "'dinner_only' -> 'XXdinner_onlyXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 91,
+   "desc": "150 -> 151",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_meal_charges_01_normal_example",
+    "test_calculate_meal_charges_03_one_days",
+    "test_calculate_meal_charges_04_days",
+    "test_calculate_meal_charges_05_days",
+    "test_calculate_meal_charges_07_lower_boundary_days",
+    "test_calculate_meal_charges_08_upper_boundary_days"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 91,
+   "desc": "150 -> 149",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_meal_charges_01_normal_example",
+    "test_calculate_meal_charges_03_one_days",
+    "test_calculate_meal_charges_04_days",
+    "test_calculate_meal_charges_05_days",
+    "test_calculate_meal_charges_07_lower_boundary_days",
+    "test_calculate_meal_charges_08_upper_boundary_days"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 91,
+   "desc": "80 -> 81",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 91,
+   "desc": "80 -> 79",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 91,
+   "desc": "50 -> 51",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 91,
+   "desc": "50 -> 49",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "COI",
+   "line": 92,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_meal_charges_01_normal_example",
+    "test_calculate_meal_charges_02_zero_days",
+    "test_calculate_meal_charges_03_one_days",
+    "test_calculate_meal_charges_04_days",
+    "test_calculate_meal_charges_05_days",
+    "test_calculate_meal_charges_06_negative_days",
+    "test_calculate_meal_charges_07_lower_boundary_days",
+    "test_calculate_meal_charges_08_upper_boundary_days"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 92,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_meal_charges_02_zero_days"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 92,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_meal_charges_01_normal_example",
+    "test_calculate_meal_charges_03_one_days",
+    "test_calculate_meal_charges_04_days",
+    "test_calculate_meal_charges_05_days",
+    "test_calculate_meal_charges_06_negative_days",
+    "test_calculate_meal_charges_07_lower_boundary_days",
+    "test_calculate_meal_charges_08_upper_boundary_days"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 92,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_meal_charges_01_normal_example",
+    "test_calculate_meal_charges_02_zero_days",
+    "test_calculate_meal_charges_03_one_days",
+    "test_calculate_meal_charges_04_days",
+    "test_calculate_meal_charges_05_days",
+    "test_calculate_meal_charges_06_negative_days",
+    "test_calculate_meal_charges_07_lower_boundary_days",
+    "test_calculate_meal_charges_08_upper_boundary_days"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 92,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_meal_charges_02_zero_days",
+    "test_calculate_meal_charges_06_negative_days"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 92,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_meal_charges_01_normal_example",
+    "test_calculate_meal_charges_03_one_days",
+    "test_calculate_meal_charges_04_days",
+    "test_calculate_meal_charges_05_days",
+    "test_calculate_meal_charges_07_lower_boundary_days",
+    "test_calculate_meal_charges_08_upper_boundary_days"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 92,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_meal_charges_02_zero_days"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 92,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_meal_charges_06_negative_days"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "COI",
+   "line": 94,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_meal_charges_01_normal_example",
+    "test_calculate_meal_charges_02_zero_days",
+    "test_calculate_meal_charges_03_one_days",
+    "test_calculate_meal_charges_04_days",
+    "test_calculate_meal_charges_05_days",
+    "test_calculate_meal_charges_07_lower_boundary_days",
+    "test_calculate_meal_charges_08_upper_boundary_days",
+    "test_calculate_meal_charges_09_empty_string_plan",
+    "test_calculate_meal_charges_10_missing_value_plan"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 94,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_meal_charges_01_normal_example",
+    "test_calculate_meal_charges_02_zero_days",
+    "test_calculate_meal_charges_03_one_days",
+    "test_calculate_meal_charges_04_days",
+    "test_calculate_meal_charges_05_days",
+    "test_calculate_meal_charges_07_lower_boundary_days",
+    "test_calculate_meal_charges_08_upper_boundary_days",
+    "test_calculate_meal_charges_09_empty_string_plan",
+    "test_calculate_meal_charges_10_missing_value_plan"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "RVR",
+   "line": 96,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_meal_charges_01_normal_example",
+    "test_calculate_meal_charges_02_zero_days",
+    "test_calculate_meal_charges_03_one_days",
+    "test_calculate_meal_charges_04_days",
+    "test_calculate_meal_charges_05_days",
+    "test_calculate_meal_charges_07_lower_boundary_days",
+    "test_calculate_meal_charges_08_upper_boundary_days"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "AOR",
+   "line": 96,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_meal_charges_01_normal_example",
+    "test_calculate_meal_charges_02_zero_days",
+    "test_calculate_meal_charges_03_one_days",
+    "test_calculate_meal_charges_04_days",
+    "test_calculate_meal_charges_05_days",
+    "test_calculate_meal_charges_07_lower_boundary_days",
+    "test_calculate_meal_charges_08_upper_boundary_days"
+   ]
+  }
+ ],
+ "mutants_generated": 22
+}

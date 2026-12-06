@@ -1,0 +1,89 @@
+{
+ "key": "7acb2e2cff0edb1a5ede006ec386fa8bf402af15",
+ "module": "chatgpt/04_ecommerce_system/test_04_ecommerce_system__order__get_pending_orders.py",
+ "target": "04_ecommerce_system__order__get_pending_orders",
+ "target_file": "research_projects/04_ecommerce_system/order.py",
+ "function": "get_pending_orders",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_get_pending_orders_01_normal_example": "passed",
+  "test_get_pending_orders_02_empty_orders": "passed",
+  "test_get_pending_orders_03_none_input_orders": "passed",
+  "test_get_pending_orders_04_unmatched_key_orders": "passed",
+  "test_get_pending_orders_additional_05_alternate_mapping_orders": "passed",
+  "test_get_pending_orders_additional_06_alternate_mapping_orders": "passed",
+  "test_get_pending_orders_additional_07_alternate_mapping_orders": "passed",
+  "test_get_pending_orders_additional_08_alternate_mapping_orders": "passed",
+  "test_get_pending_orders_additional_09_alternate_mapping_orders": "passed",
+  "test_get_pending_orders_additional_10_alternate_mapping_orders": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 139,
+   "desc": "'placed' -> 'XXplacedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_get_pending_orders_01_normal_example"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 139,
+   "desc": "'confirmed' -> 'XXconfirmedXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 139,
+   "desc": "'packed' -> 'XXpackedXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m003",
+   "op": "RVR",
+   "line": 140,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_pending_orders_01_normal_example",
+    "test_get_pending_orders_02_empty_orders",
+    "test_get_pending_orders_03_none_input_orders",
+    "test_get_pending_orders_04_unmatched_key_orders",
+    "test_get_pending_orders_additional_05_alternate_mapping_orders",
+    "test_get_pending_orders_additional_06_alternate_mapping_orders",
+    "test_get_pending_orders_additional_07_alternate_mapping_orders",
+    "test_get_pending_orders_additional_08_alternate_mapping_orders",
+    "test_get_pending_orders_additional_09_alternate_mapping_orders",
+    "test_get_pending_orders_additional_10_alternate_mapping_orders"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 140,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_get_pending_orders_01_normal_example"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 140,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_get_pending_orders_01_normal_example"
+   ]
+  }
+ ],
+ "mutants_generated": 6
+}

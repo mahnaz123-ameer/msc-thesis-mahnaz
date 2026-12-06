@@ -1,0 +1,370 @@
+{
+ "key": "7cc04104852198b22febfb9acc0d6f804bf90738",
+ "module": "claude/01_university_management/test_01_university_management__attendance__get_overall_attendance.py",
+ "target": "01_university_management__attendance__get_overall_attendance",
+ "target_file": "research_projects/01_university_management/attendance.py",
+ "function": "get_overall_attendance",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_overall_across_courses": "passed",
+  "test_weighted_not_averaged": "passed",
+  "test_single_course_full": "passed",
+  "test_all_absent": "passed",
+  "test_unknown_student": "passed",
+  "test_student_with_no_courses": "passed",
+  "test_student_with_empty_course": "passed",
+  "test_empty_records": "passed",
+  "test_returns_float": "passed",
+  "test_none_records_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 110,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_overall_across_courses",
+    "test_weighted_not_averaged",
+    "test_single_course_full",
+    "test_unknown_student",
+    "test_empty_records"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 110,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_overall_across_courses",
+    "test_weighted_not_averaged",
+    "test_single_course_full",
+    "test_unknown_student",
+    "test_empty_records"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 111,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_student",
+    "test_empty_records"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 111,
+   "desc": "0.0 -> 1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_student",
+    "test_empty_records"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 111,
+   "desc": "0.0 -> -1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_student",
+    "test_empty_records"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 112,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_overall_across_courses",
+    "test_weighted_not_averaged",
+    "test_single_course_full"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 112,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_overall_across_courses",
+    "test_weighted_not_averaged",
+    "test_single_course_full"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 113,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_overall_across_courses",
+    "test_weighted_not_averaged",
+    "test_single_course_full",
+    "test_all_absent"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 113,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_overall_across_courses",
+    "test_weighted_not_averaged",
+    "test_single_course_full",
+    "test_all_absent"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ASR",
+   "line": 115,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_overall_across_courses",
+    "test_weighted_not_averaged",
+    "test_single_course_full"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ASR",
+   "line": 116,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_overall_across_courses",
+    "test_weighted_not_averaged",
+    "test_single_course_full"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "COI",
+   "line": 117,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_overall_across_courses",
+    "test_weighted_not_averaged",
+    "test_single_course_full",
+    "test_student_with_no_courses",
+    "test_student_with_empty_course"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 117,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_student_with_no_courses",
+    "test_student_with_empty_course"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 117,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 117,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_overall_across_courses",
+    "test_weighted_not_averaged",
+    "test_single_course_full",
+    "test_student_with_no_courses",
+    "test_student_with_empty_course"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 117,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_overall_across_courses",
+    "test_weighted_not_averaged",
+    "test_single_course_full"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "ROR",
+   "line": 117,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_overall_across_courses",
+    "test_weighted_not_averaged",
+    "test_single_course_full",
+    "test_student_with_no_courses",
+    "test_student_with_empty_course"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 117,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_student_with_no_courses",
+    "test_student_with_empty_course"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 117,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_student_with_no_courses",
+    "test_student_with_empty_course"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "RVR",
+   "line": 118,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_student_with_no_courses",
+    "test_student_with_empty_course"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 118,
+   "desc": "0.0 -> 1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_student_with_no_courses",
+    "test_student_with_empty_course"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 118,
+   "desc": "0.0 -> -1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_student_with_no_courses",
+    "test_student_with_empty_course"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "RVR",
+   "line": 119,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_overall_across_courses",
+    "test_weighted_not_averaged",
+    "test_single_course_full",
+    "test_all_absent",
+    "test_returns_float"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "AOR",
+   "line": 119,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_overall_across_courses",
+    "test_weighted_not_averaged",
+    "test_single_course_full"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "AOR",
+   "line": 119,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_overall_across_courses",
+    "test_weighted_not_averaged",
+    "test_single_course_full",
+    "test_returns_float"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 119,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_overall_across_courses",
+    "test_weighted_not_averaged",
+    "test_single_course_full"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 119,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_overall_across_courses",
+    "test_weighted_not_averaged",
+    "test_single_course_full"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 119,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_overall_across_courses"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 119,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_overall_across_courses"
+   ]
+  }
+ ],
+ "mutants_generated": 29
+}

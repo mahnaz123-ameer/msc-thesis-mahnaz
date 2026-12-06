@@ -1,0 +1,317 @@
+{
+ "key": "d74ae8afbee4b5273511fd2364e16084c4da6248",
+ "module": "claude/httpx/test_httpx__httpx__urlparse__encode_host.py",
+ "target": "httpx__httpx._urlparse__encode_host",
+ "target_file": "research_projects/httpx/httpx/_urlparse.py",
+ "function": "encode_host",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_empty_host": "passed",
+  "test_simple_ascii_host": "passed",
+  "test_ascii_lowercased": "passed",
+  "test_valid_ipv4": "passed",
+  "test_invalid_ipv4_octet": "passed",
+  "test_ipv6_brackets_stripped": "passed",
+  "test_invalid_ipv6": "passed",
+  "test_idna_host": "passed",
+  "test_idna_uppercase_lowercased": "passed",
+  "test_ascii_with_space_percent_encoded": "passed",
+  "test_sub_delims_kept": "passed",
+  "test_whatwg_safe_chars_kept": "passed",
+  "test_localhost": "passed",
+  "test_invalid_idna_raises": "passed",
+  "test_idna_disallowed_char_raises": "passed",
+  "test_ipv4_like_with_too_few_octets_is_regular_host": "passed",
+  "test_none_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "UOD",
+   "line": 349,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_simple_ascii_host",
+    "test_ascii_lowercased",
+    "test_valid_ipv4",
+    "test_invalid_ipv4_octet",
+    "test_ipv6_brackets_stripped",
+    "test_invalid_ipv6",
+    "test_idna_host",
+    "test_idna_uppercase_lowercased",
+    "test_ascii_with_space_percent_encoded",
+    "test_sub_delims_kept",
+    "test_whatwg_safe_chars_kept",
+    "test_localhost",
+    "test_invalid_idna_raises",
+    "test_idna_disallowed_char_raises",
+    "test_ipv4_like_with_too_few_octets_is_regular_host",
+    "test_none_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "RVR",
+   "line": 350,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_host"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 350,
+   "desc": "'' -> 'XXXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_host"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "COI",
+   "line": 352,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_simple_ascii_host",
+    "test_ascii_lowercased",
+    "test_invalid_ipv4_octet",
+    "test_ipv6_brackets_stripped",
+    "test_invalid_ipv6",
+    "test_idna_host",
+    "test_idna_uppercase_lowercased",
+    "test_ascii_with_space_percent_encoded",
+    "test_sub_delims_kept",
+    "test_whatwg_safe_chars_kept",
+    "test_localhost",
+    "test_invalid_idna_raises",
+    "test_ipv4_like_with_too_few_octets_is_regular_host"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 362,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_ipv4"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 364,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_simple_ascii_host",
+    "test_ascii_lowercased",
+    "test_ipv6_brackets_stripped",
+    "test_invalid_ipv6",
+    "test_idna_host",
+    "test_idna_uppercase_lowercased",
+    "test_ascii_with_space_percent_encoded",
+    "test_sub_delims_kept",
+    "test_whatwg_safe_chars_kept",
+    "test_localhost",
+    "test_invalid_idna_raises",
+    "test_ipv4_like_with_too_few_octets_is_regular_host"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 374,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_ipv6_brackets_stripped"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 374,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_ipv6_brackets_stripped"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "UOD",
+   "line": 374,
+   "desc": "remove USub",
+   "status": "ok",
+   "killed_by": [
+    "test_ipv6_brackets_stripped"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 374,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 374,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_ipv6_brackets_stripped"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "RVR",
+   "line": 377,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_ipv6_brackets_stripped"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 377,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_ipv6_brackets_stripped"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 377,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_ipv6_brackets_stripped"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "UOD",
+   "line": 377,
+   "desc": "remove USub",
+   "status": "ok",
+   "killed_by": [
+    "test_ipv6_brackets_stripped"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 377,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_ipv6_brackets_stripped"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 377,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_ipv6_brackets_stripped"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "COI",
+   "line": 379,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_idna_host",
+    "test_idna_uppercase_lowercased",
+    "test_ascii_with_space_percent_encoded",
+    "test_sub_delims_kept",
+    "test_whatwg_safe_chars_kept",
+    "test_invalid_idna_raises",
+    "test_idna_disallowed_char_raises"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 385,
+   "desc": "'\"`{}%|\\\\' -> 'XX\"`{}%|\\\\XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m019",
+   "op": "RVR",
+   "line": 386,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_simple_ascii_host",
+    "test_ascii_lowercased",
+    "test_ascii_with_space_percent_encoded",
+    "test_sub_delims_kept",
+    "test_whatwg_safe_chars_kept",
+    "test_localhost",
+    "test_ipv4_like_with_too_few_octets_is_regular_host"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "AOR",
+   "line": 386,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_simple_ascii_host",
+    "test_ascii_lowercased",
+    "test_ascii_with_space_percent_encoded",
+    "test_sub_delims_kept",
+    "test_whatwg_safe_chars_kept",
+    "test_localhost",
+    "test_ipv4_like_with_too_few_octets_is_regular_host"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "RVR",
+   "line": 390,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_idna_host",
+    "test_idna_uppercase_lowercased",
+    "test_invalid_idna_raises",
+    "test_idna_disallowed_char_raises"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 390,
+   "desc": "'ascii' -> 'XXasciiXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_idna_host",
+    "test_idna_uppercase_lowercased"
+   ]
+  }
+ ],
+ "mutants_generated": 23
+}

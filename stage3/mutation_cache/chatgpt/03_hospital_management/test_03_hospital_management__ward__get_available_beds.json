@@ -1,0 +1,108 @@
+{
+ "key": "feb497eb7d84a6c7c0c5a1a47c9ad6e080fedfaa",
+ "module": "chatgpt/03_hospital_management/test_03_hospital_management__ward__get_available_beds.py",
+ "target": "03_hospital_management__ward__get_available_beds",
+ "target_file": "research_projects/03_hospital_management/ward.py",
+ "function": "get_available_beds",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_get_available_beds_case_1": "passed",
+  "test_get_available_beds_case_2": "passed",
+  "test_get_available_beds_case_3": "passed",
+  "test_get_available_beds_case_4": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 62,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_get_available_beds_case_2",
+    "test_get_available_beds_case_3",
+    "test_get_available_beds_case_4"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 62,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_get_available_beds_case_2",
+    "test_get_available_beds_case_3",
+    "test_get_available_beds_case_4"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 63,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_available_beds_case_2",
+    "test_get_available_beds_case_3",
+    "test_get_available_beds_case_4"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 63,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 63,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "RVR",
+   "line": 64,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_available_beds_case_1"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "AOR",
+   "line": 64,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 64,
+   "desc": "'total_beds' -> 'XXtotal_bedsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_get_available_beds_case_1"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 64,
+   "desc": "'occupied_beds' -> 'XXoccupied_bedsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_get_available_beds_case_1"
+   ]
+  }
+ ],
+ "mutants_generated": 9
+}

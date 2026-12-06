@@ -1,0 +1,113 @@
+{
+ "key": "5e44e191590c7fbab12865133d1bdffd2092352b",
+ "module": "gemini/black/test_black__black_comments__contains_pragma_comment.py",
+ "target": "black__black.comments__contains_pragma_comment",
+ "target_file": "research_projects/black/src/black/comments.py",
+ "function": "contains_pragma_comment",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_contains_pragma_comment_empty": "passed",
+  "test_contains_pragma_comment_type_ignore": "passed",
+  "test_contains_pragma_comment_noqa": "passed",
+  "test_contains_pragma_comment_pylint": "passed",
+  "test_contains_pragma_comment_mixed_comments": "passed",
+  "test_contains_pragma_comment_non_pragma": "passed",
+  "test_contains_pragma_comment_invalid_input": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 1222,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_contains_pragma_comment_type_ignore",
+    "test_contains_pragma_comment_noqa",
+    "test_contains_pragma_comment_pylint",
+    "test_contains_pragma_comment_non_pragma"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 1222,
+   "desc": "'# type:' -> 'XX# type:XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_contains_pragma_comment_type_ignore"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 1222,
+   "desc": "'# noqa' -> 'XX# noqaXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_contains_pragma_comment_noqa",
+    "test_contains_pragma_comment_mixed_comments"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 1222,
+   "desc": "'# pylint:' -> 'XX# pylint:XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_contains_pragma_comment_pylint"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 1223,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_contains_pragma_comment_type_ignore",
+    "test_contains_pragma_comment_noqa",
+    "test_contains_pragma_comment_pylint",
+    "test_contains_pragma_comment_mixed_comments"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 1223,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_contains_pragma_comment_type_ignore",
+    "test_contains_pragma_comment_noqa",
+    "test_contains_pragma_comment_pylint",
+    "test_contains_pragma_comment_mixed_comments"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "RVR",
+   "line": 1225,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_contains_pragma_comment_empty",
+    "test_contains_pragma_comment_non_pragma"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 1225,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_contains_pragma_comment_empty",
+    "test_contains_pragma_comment_non_pragma"
+   ]
+  }
+ ],
+ "mutants_generated": 8
+}

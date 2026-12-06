@@ -1,0 +1,997 @@
+{
+ "key": "dc8b85fc84ed9ba36749829b9d6d361ba5ee0995",
+ "module": "chatgpt/02_banking_system/test_02_banking_system__mobile_banking__send_money.py",
+ "target": "02_banking_system__mobile_banking__send_money",
+ "target_file": "research_projects/02_banking_system/mobile_banking.py",
+ "function": "send_money",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_send_money_successfully": "passed",
+  "test_send_money_updates_sender_balance": "passed",
+  "test_send_money_updates_receiver_balance": "passed",
+  "test_send_money_wallet_not_found": "passed",
+  "test_send_money_receiver_wallet_not_found": "passed",
+  "test_send_money_both_wallets_not_found": "passed",
+  "test_send_money_with_empty_wallets": "passed",
+  "test_send_money_with_zero_amount": "passed",
+  "test_send_money_with_negative_amount[0]": "passed",
+  "test_send_money_with_negative_amount[1]": "passed",
+  "test_send_money_with_negative_amount[2]": "passed",
+  "test_send_money_exceeds_transaction_limit": "passed",
+  "test_send_money_at_transaction_limit": "passed",
+  "test_send_money_insufficient_balance": "passed",
+  "test_send_money_insufficient_balance_including_fee": "failed",
+  "test_send_money_with_exact_total_deduction": "failed",
+  "test_send_money_does_not_modify_balances_on_failure": "passed",
+  "test_send_money_with_small_amount": "passed",
+  "test_send_money_with_decimal_amount": "passed",
+  "test_send_money_preserves_other_wallets": "passed",
+  "test_send_money_between_same_wallet": "failed",
+  "test_send_money_multiple_transactions": "passed",
+  "test_send_money_total_money_conservation": "passed",
+  "test_send_money_with_invalid_amount_type[0]": "passed",
+  "test_send_money_with_invalid_amount_type[1]": "passed",
+  "test_send_money_with_invalid_amount_type[2]": "passed",
+  "test_send_money_with_invalid_amount_type[3]": "passed",
+  "test_send_money_with_invalid_amount_type[4]": "passed",
+  "test_send_money_with_boolean_amount": "passed",
+  "test_send_money_with_integer_wallet_ids": "passed",
+  "test_send_money_with_string_wallet_ids": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 9,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_successfully",
+    "test_send_money_updates_sender_balance",
+    "test_send_money_updates_receiver_balance",
+    "test_send_money_wallet_not_found",
+    "test_send_money_receiver_wallet_not_found",
+    "test_send_money_both_wallets_not_found",
+    "test_send_money_with_empty_wallets",
+    "test_send_money_with_zero_amount",
+    "test_send_money_with_negative_amount[0]",
+    "test_send_money_with_negative_amount[1]",
+    "test_send_money_with_negative_amount[2]",
+    "test_send_money_exceeds_transaction_limit",
+    "test_send_money_at_transaction_limit",
+    "test_send_money_insufficient_balance",
+    "test_send_money_with_small_amount",
+    "test_send_money_with_decimal_amount",
+    "test_send_money_preserves_other_wallets",
+    "test_send_money_multiple_transactions",
+    "test_send_money_total_money_conservation",
+    "test_send_money_with_invalid_amount_type[0]",
+    "test_send_money_with_invalid_amount_type[1]",
+    "test_send_money_with_invalid_amount_type[2]",
+    "test_send_money_with_invalid_amount_type[3]",
+    "test_send_money_with_invalid_amount_type[4]",
+    "test_send_money_with_boolean_amount",
+    "test_send_money_with_integer_wallet_ids",
+    "test_send_money_with_string_wallet_ids"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 9,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_wallet_not_found",
+    "test_send_money_receiver_wallet_not_found"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 9,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_successfully",
+    "test_send_money_updates_sender_balance",
+    "test_send_money_updates_receiver_balance",
+    "test_send_money_wallet_not_found",
+    "test_send_money_with_zero_amount",
+    "test_send_money_with_negative_amount[0]",
+    "test_send_money_with_negative_amount[1]",
+    "test_send_money_with_negative_amount[2]",
+    "test_send_money_exceeds_transaction_limit",
+    "test_send_money_at_transaction_limit",
+    "test_send_money_insufficient_balance",
+    "test_send_money_with_small_amount",
+    "test_send_money_with_decimal_amount",
+    "test_send_money_preserves_other_wallets",
+    "test_send_money_multiple_transactions",
+    "test_send_money_total_money_conservation",
+    "test_send_money_with_invalid_amount_type[0]",
+    "test_send_money_with_invalid_amount_type[1]",
+    "test_send_money_with_invalid_amount_type[2]",
+    "test_send_money_with_invalid_amount_type[3]",
+    "test_send_money_with_invalid_amount_type[4]",
+    "test_send_money_with_boolean_amount",
+    "test_send_money_with_integer_wallet_ids",
+    "test_send_money_with_string_wallet_ids"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 9,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_successfully",
+    "test_send_money_updates_sender_balance",
+    "test_send_money_updates_receiver_balance",
+    "test_send_money_receiver_wallet_not_found",
+    "test_send_money_with_zero_amount",
+    "test_send_money_with_negative_amount[0]",
+    "test_send_money_with_negative_amount[1]",
+    "test_send_money_with_negative_amount[2]",
+    "test_send_money_exceeds_transaction_limit",
+    "test_send_money_at_transaction_limit",
+    "test_send_money_insufficient_balance",
+    "test_send_money_with_small_amount",
+    "test_send_money_with_decimal_amount",
+    "test_send_money_preserves_other_wallets",
+    "test_send_money_multiple_transactions",
+    "test_send_money_total_money_conservation",
+    "test_send_money_with_invalid_amount_type[0]",
+    "test_send_money_with_invalid_amount_type[1]",
+    "test_send_money_with_invalid_amount_type[2]",
+    "test_send_money_with_invalid_amount_type[3]",
+    "test_send_money_with_invalid_amount_type[4]",
+    "test_send_money_with_boolean_amount",
+    "test_send_money_with_integer_wallet_ids",
+    "test_send_money_with_string_wallet_ids"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 10,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_wallet_not_found",
+    "test_send_money_receiver_wallet_not_found",
+    "test_send_money_both_wallets_not_found",
+    "test_send_money_with_empty_wallets"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 10,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_wallet_not_found",
+    "test_send_money_receiver_wallet_not_found",
+    "test_send_money_both_wallets_not_found",
+    "test_send_money_with_empty_wallets"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 10,
+   "desc": "'Wallet not found' -> 'XXWallet not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_wallet_not_found",
+    "test_send_money_receiver_wallet_not_found",
+    "test_send_money_both_wallets_not_found",
+    "test_send_money_with_empty_wallets"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "COI",
+   "line": 11,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_successfully",
+    "test_send_money_updates_sender_balance",
+    "test_send_money_updates_receiver_balance",
+    "test_send_money_with_zero_amount",
+    "test_send_money_with_negative_amount[0]",
+    "test_send_money_with_negative_amount[1]",
+    "test_send_money_with_negative_amount[2]",
+    "test_send_money_exceeds_transaction_limit",
+    "test_send_money_at_transaction_limit",
+    "test_send_money_insufficient_balance",
+    "test_send_money_with_small_amount",
+    "test_send_money_with_decimal_amount",
+    "test_send_money_preserves_other_wallets",
+    "test_send_money_multiple_transactions",
+    "test_send_money_total_money_conservation",
+    "test_send_money_with_boolean_amount",
+    "test_send_money_with_integer_wallet_ids",
+    "test_send_money_with_string_wallet_ids"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 11,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 11,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_successfully",
+    "test_send_money_updates_sender_balance",
+    "test_send_money_updates_receiver_balance",
+    "test_send_money_with_zero_amount",
+    "test_send_money_with_negative_amount[0]",
+    "test_send_money_with_negative_amount[1]",
+    "test_send_money_with_negative_amount[2]",
+    "test_send_money_exceeds_transaction_limit",
+    "test_send_money_at_transaction_limit",
+    "test_send_money_insufficient_balance",
+    "test_send_money_with_small_amount",
+    "test_send_money_with_decimal_amount",
+    "test_send_money_preserves_other_wallets",
+    "test_send_money_multiple_transactions",
+    "test_send_money_total_money_conservation",
+    "test_send_money_with_boolean_amount",
+    "test_send_money_with_integer_wallet_ids",
+    "test_send_money_with_string_wallet_ids"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 11,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_successfully",
+    "test_send_money_updates_sender_balance",
+    "test_send_money_updates_receiver_balance",
+    "test_send_money_with_zero_amount",
+    "test_send_money_with_negative_amount[0]",
+    "test_send_money_with_negative_amount[1]",
+    "test_send_money_with_negative_amount[2]",
+    "test_send_money_exceeds_transaction_limit",
+    "test_send_money_at_transaction_limit",
+    "test_send_money_insufficient_balance",
+    "test_send_money_with_small_amount",
+    "test_send_money_with_decimal_amount",
+    "test_send_money_preserves_other_wallets",
+    "test_send_money_multiple_transactions",
+    "test_send_money_total_money_conservation",
+    "test_send_money_with_boolean_amount",
+    "test_send_money_with_integer_wallet_ids",
+    "test_send_money_with_string_wallet_ids"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 11,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_insufficient_balance"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 11,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_successfully",
+    "test_send_money_updates_sender_balance",
+    "test_send_money_updates_receiver_balance",
+    "test_send_money_with_zero_amount",
+    "test_send_money_with_negative_amount[0]",
+    "test_send_money_with_negative_amount[1]",
+    "test_send_money_with_negative_amount[2]",
+    "test_send_money_exceeds_transaction_limit",
+    "test_send_money_at_transaction_limit",
+    "test_send_money_with_small_amount",
+    "test_send_money_with_decimal_amount",
+    "test_send_money_preserves_other_wallets",
+    "test_send_money_multiple_transactions",
+    "test_send_money_total_money_conservation",
+    "test_send_money_with_invalid_amount_type[0]",
+    "test_send_money_with_invalid_amount_type[1]",
+    "test_send_money_with_invalid_amount_type[2]",
+    "test_send_money_with_invalid_amount_type[3]",
+    "test_send_money_with_invalid_amount_type[4]",
+    "test_send_money_with_boolean_amount",
+    "test_send_money_with_integer_wallet_ids",
+    "test_send_money_with_string_wallet_ids"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 11,
+   "desc": "'balance' -> 'XXbalanceXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_successfully",
+    "test_send_money_updates_sender_balance",
+    "test_send_money_updates_receiver_balance",
+    "test_send_money_with_zero_amount",
+    "test_send_money_with_negative_amount[0]",
+    "test_send_money_with_negative_amount[1]",
+    "test_send_money_with_negative_amount[2]",
+    "test_send_money_exceeds_transaction_limit",
+    "test_send_money_at_transaction_limit",
+    "test_send_money_insufficient_balance",
+    "test_send_money_does_not_modify_balances_on_failure",
+    "test_send_money_with_small_amount",
+    "test_send_money_with_decimal_amount",
+    "test_send_money_preserves_other_wallets",
+    "test_send_money_multiple_transactions",
+    "test_send_money_total_money_conservation",
+    "test_send_money_with_invalid_amount_type[0]",
+    "test_send_money_with_invalid_amount_type[1]",
+    "test_send_money_with_invalid_amount_type[2]",
+    "test_send_money_with_invalid_amount_type[3]",
+    "test_send_money_with_invalid_amount_type[4]",
+    "test_send_money_with_boolean_amount",
+    "test_send_money_with_integer_wallet_ids",
+    "test_send_money_with_string_wallet_ids"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "RVR",
+   "line": 12,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_insufficient_balance"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 12,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_insufficient_balance"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 12,
+   "desc": "'Insufficient balance' -> 'XXInsufficient balanceXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_insufficient_balance"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "COI",
+   "line": 13,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_successfully",
+    "test_send_money_updates_sender_balance",
+    "test_send_money_updates_receiver_balance",
+    "test_send_money_with_zero_amount",
+    "test_send_money_with_negative_amount[0]",
+    "test_send_money_with_negative_amount[1]",
+    "test_send_money_with_negative_amount[2]",
+    "test_send_money_exceeds_transaction_limit",
+    "test_send_money_at_transaction_limit",
+    "test_send_money_with_small_amount",
+    "test_send_money_with_decimal_amount",
+    "test_send_money_preserves_other_wallets",
+    "test_send_money_multiple_transactions",
+    "test_send_money_total_money_conservation",
+    "test_send_money_with_boolean_amount",
+    "test_send_money_with_integer_wallet_ids",
+    "test_send_money_with_string_wallet_ids"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 13,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_with_zero_amount"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 13,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_successfully",
+    "test_send_money_updates_sender_balance",
+    "test_send_money_updates_receiver_balance",
+    "test_send_money_with_zero_amount",
+    "test_send_money_with_negative_amount[0]",
+    "test_send_money_with_negative_amount[1]",
+    "test_send_money_with_negative_amount[2]",
+    "test_send_money_exceeds_transaction_limit",
+    "test_send_money_at_transaction_limit",
+    "test_send_money_with_small_amount",
+    "test_send_money_with_decimal_amount",
+    "test_send_money_preserves_other_wallets",
+    "test_send_money_multiple_transactions",
+    "test_send_money_total_money_conservation",
+    "test_send_money_with_boolean_amount",
+    "test_send_money_with_integer_wallet_ids",
+    "test_send_money_with_string_wallet_ids"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 13,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_successfully",
+    "test_send_money_updates_sender_balance",
+    "test_send_money_updates_receiver_balance",
+    "test_send_money_with_negative_amount[0]",
+    "test_send_money_with_negative_amount[1]",
+    "test_send_money_with_negative_amount[2]",
+    "test_send_money_exceeds_transaction_limit",
+    "test_send_money_at_transaction_limit",
+    "test_send_money_with_small_amount",
+    "test_send_money_with_decimal_amount",
+    "test_send_money_preserves_other_wallets",
+    "test_send_money_multiple_transactions",
+    "test_send_money_total_money_conservation",
+    "test_send_money_with_boolean_amount",
+    "test_send_money_with_integer_wallet_ids",
+    "test_send_money_with_string_wallet_ids"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 13,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_with_negative_amount[0]",
+    "test_send_money_with_negative_amount[1]",
+    "test_send_money_with_negative_amount[2]"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "ROR",
+   "line": 13,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_successfully",
+    "test_send_money_updates_sender_balance",
+    "test_send_money_updates_receiver_balance",
+    "test_send_money_with_zero_amount",
+    "test_send_money_exceeds_transaction_limit",
+    "test_send_money_at_transaction_limit",
+    "test_send_money_with_small_amount",
+    "test_send_money_with_decimal_amount",
+    "test_send_money_preserves_other_wallets",
+    "test_send_money_multiple_transactions",
+    "test_send_money_total_money_conservation",
+    "test_send_money_with_boolean_amount",
+    "test_send_money_with_integer_wallet_ids",
+    "test_send_money_with_string_wallet_ids"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 13,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_with_small_amount",
+    "test_send_money_with_boolean_amount"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 13,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_with_zero_amount",
+    "test_send_money_with_negative_amount[2]"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "RVR",
+   "line": 14,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_with_zero_amount",
+    "test_send_money_with_negative_amount[0]",
+    "test_send_money_with_negative_amount[1]",
+    "test_send_money_with_negative_amount[2]"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 14,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_with_zero_amount",
+    "test_send_money_with_negative_amount[0]",
+    "test_send_money_with_negative_amount[1]",
+    "test_send_money_with_negative_amount[2]"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 14,
+   "desc": "'Amount must be positive' -> 'XXAmount must be positiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_with_zero_amount",
+    "test_send_money_with_negative_amount[0]",
+    "test_send_money_with_negative_amount[1]",
+    "test_send_money_with_negative_amount[2]"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "COI",
+   "line": 15,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_successfully",
+    "test_send_money_updates_sender_balance",
+    "test_send_money_updates_receiver_balance",
+    "test_send_money_exceeds_transaction_limit",
+    "test_send_money_at_transaction_limit",
+    "test_send_money_with_small_amount",
+    "test_send_money_with_decimal_amount",
+    "test_send_money_preserves_other_wallets",
+    "test_send_money_multiple_transactions",
+    "test_send_money_total_money_conservation",
+    "test_send_money_with_boolean_amount",
+    "test_send_money_with_integer_wallet_ids",
+    "test_send_money_with_string_wallet_ids"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "ROR",
+   "line": 15,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_successfully",
+    "test_send_money_updates_sender_balance",
+    "test_send_money_updates_receiver_balance",
+    "test_send_money_exceeds_transaction_limit",
+    "test_send_money_with_small_amount",
+    "test_send_money_with_decimal_amount",
+    "test_send_money_preserves_other_wallets",
+    "test_send_money_multiple_transactions",
+    "test_send_money_total_money_conservation",
+    "test_send_money_with_boolean_amount",
+    "test_send_money_with_integer_wallet_ids",
+    "test_send_money_with_string_wallet_ids"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "ROR",
+   "line": 15,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_successfully",
+    "test_send_money_updates_sender_balance",
+    "test_send_money_updates_receiver_balance",
+    "test_send_money_exceeds_transaction_limit",
+    "test_send_money_at_transaction_limit",
+    "test_send_money_with_small_amount",
+    "test_send_money_with_decimal_amount",
+    "test_send_money_preserves_other_wallets",
+    "test_send_money_multiple_transactions",
+    "test_send_money_total_money_conservation",
+    "test_send_money_with_boolean_amount",
+    "test_send_money_with_integer_wallet_ids",
+    "test_send_money_with_string_wallet_ids"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "ROR",
+   "line": 15,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_at_transaction_limit"
+   ]
+  },
+  {
+   "id": "m032",
+   "op": "ROR",
+   "line": 15,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_exceeds_transaction_limit",
+    "test_send_money_at_transaction_limit"
+   ]
+  },
+  {
+   "id": "m033",
+   "op": "ROR",
+   "line": 15,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_successfully",
+    "test_send_money_updates_sender_balance",
+    "test_send_money_updates_receiver_balance",
+    "test_send_money_with_small_amount",
+    "test_send_money_with_decimal_amount",
+    "test_send_money_preserves_other_wallets",
+    "test_send_money_multiple_transactions",
+    "test_send_money_total_money_conservation",
+    "test_send_money_with_boolean_amount",
+    "test_send_money_with_integer_wallet_ids",
+    "test_send_money_with_string_wallet_ids"
+   ]
+  },
+  {
+   "id": "m034",
+   "op": "CRP",
+   "line": 15,
+   "desc": "25000 -> 25001",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_exceeds_transaction_limit"
+   ]
+  },
+  {
+   "id": "m035",
+   "op": "CRP",
+   "line": 15,
+   "desc": "25000 -> 24999",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_at_transaction_limit"
+   ]
+  },
+  {
+   "id": "m036",
+   "op": "RVR",
+   "line": 16,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_exceeds_transaction_limit"
+   ]
+  },
+  {
+   "id": "m037",
+   "op": "CRP",
+   "line": 16,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_exceeds_transaction_limit"
+   ]
+  },
+  {
+   "id": "m038",
+   "op": "CRP",
+   "line": 16,
+   "desc": "'Exceeds single transaction limit of 25,000' -> 'XXExceeds single transaction li",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_exceeds_transaction_limit"
+   ]
+  },
+  {
+   "id": "m039",
+   "op": "AOR",
+   "line": 18,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_updates_sender_balance",
+    "test_send_money_total_money_conservation"
+   ]
+  },
+  {
+   "id": "m040",
+   "op": "COI",
+   "line": 19,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_successfully",
+    "test_send_money_updates_sender_balance",
+    "test_send_money_updates_receiver_balance",
+    "test_send_money_at_transaction_limit",
+    "test_send_money_with_small_amount",
+    "test_send_money_with_decimal_amount",
+    "test_send_money_preserves_other_wallets",
+    "test_send_money_multiple_transactions",
+    "test_send_money_total_money_conservation",
+    "test_send_money_with_boolean_amount",
+    "test_send_money_with_integer_wallet_ids",
+    "test_send_money_with_string_wallet_ids"
+   ]
+  },
+  {
+   "id": "m041",
+   "op": "ROR",
+   "line": 19,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m042",
+   "op": "ROR",
+   "line": 19,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_successfully",
+    "test_send_money_updates_sender_balance",
+    "test_send_money_updates_receiver_balance",
+    "test_send_money_at_transaction_limit",
+    "test_send_money_with_small_amount",
+    "test_send_money_with_decimal_amount",
+    "test_send_money_preserves_other_wallets",
+    "test_send_money_multiple_transactions",
+    "test_send_money_total_money_conservation",
+    "test_send_money_with_boolean_amount",
+    "test_send_money_with_integer_wallet_ids",
+    "test_send_money_with_string_wallet_ids"
+   ]
+  },
+  {
+   "id": "m043",
+   "op": "ROR",
+   "line": 19,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_successfully",
+    "test_send_money_updates_sender_balance",
+    "test_send_money_updates_receiver_balance",
+    "test_send_money_at_transaction_limit",
+    "test_send_money_with_small_amount",
+    "test_send_money_with_decimal_amount",
+    "test_send_money_preserves_other_wallets",
+    "test_send_money_multiple_transactions",
+    "test_send_money_total_money_conservation",
+    "test_send_money_with_boolean_amount",
+    "test_send_money_with_integer_wallet_ids",
+    "test_send_money_with_string_wallet_ids"
+   ]
+  },
+  {
+   "id": "m044",
+   "op": "ROR",
+   "line": 19,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m045",
+   "op": "ROR",
+   "line": 19,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_successfully",
+    "test_send_money_updates_sender_balance",
+    "test_send_money_updates_receiver_balance",
+    "test_send_money_at_transaction_limit",
+    "test_send_money_with_small_amount",
+    "test_send_money_with_decimal_amount",
+    "test_send_money_preserves_other_wallets",
+    "test_send_money_multiple_transactions",
+    "test_send_money_total_money_conservation",
+    "test_send_money_with_boolean_amount",
+    "test_send_money_with_integer_wallet_ids",
+    "test_send_money_with_string_wallet_ids"
+   ]
+  },
+  {
+   "id": "m046",
+   "op": "CRP",
+   "line": 19,
+   "desc": "'balance' -> 'XXbalanceXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_successfully",
+    "test_send_money_updates_sender_balance",
+    "test_send_money_updates_receiver_balance",
+    "test_send_money_at_transaction_limit",
+    "test_send_money_with_small_amount",
+    "test_send_money_with_decimal_amount",
+    "test_send_money_preserves_other_wallets",
+    "test_send_money_multiple_transactions",
+    "test_send_money_total_money_conservation",
+    "test_send_money_with_boolean_amount",
+    "test_send_money_with_integer_wallet_ids",
+    "test_send_money_with_string_wallet_ids"
+   ]
+  },
+  {
+   "id": "m047",
+   "op": "RVR",
+   "line": 20,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m048",
+   "op": "CRP",
+   "line": 20,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m049",
+   "op": "CRP",
+   "line": 20,
+   "desc": "'Insufficient balance including fee' -> 'XXInsufficient balance including feeXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m050",
+   "op": "ASR",
+   "line": 21,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_successfully",
+    "test_send_money_updates_sender_balance",
+    "test_send_money_total_money_conservation"
+   ]
+  },
+  {
+   "id": "m051",
+   "op": "CRP",
+   "line": 21,
+   "desc": "'balance' -> 'XXbalanceXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_successfully",
+    "test_send_money_updates_sender_balance",
+    "test_send_money_updates_receiver_balance",
+    "test_send_money_at_transaction_limit",
+    "test_send_money_with_small_amount",
+    "test_send_money_with_decimal_amount",
+    "test_send_money_preserves_other_wallets",
+    "test_send_money_multiple_transactions",
+    "test_send_money_total_money_conservation",
+    "test_send_money_with_boolean_amount",
+    "test_send_money_with_integer_wallet_ids",
+    "test_send_money_with_string_wallet_ids"
+   ]
+  },
+  {
+   "id": "m052",
+   "op": "ASR",
+   "line": 22,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_successfully",
+    "test_send_money_updates_receiver_balance",
+    "test_send_money_with_small_amount",
+    "test_send_money_with_decimal_amount",
+    "test_send_money_multiple_transactions",
+    "test_send_money_with_boolean_amount",
+    "test_send_money_with_string_wallet_ids"
+   ]
+  },
+  {
+   "id": "m053",
+   "op": "CRP",
+   "line": 22,
+   "desc": "'balance' -> 'XXbalanceXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_successfully",
+    "test_send_money_updates_sender_balance",
+    "test_send_money_updates_receiver_balance",
+    "test_send_money_at_transaction_limit",
+    "test_send_money_with_small_amount",
+    "test_send_money_with_decimal_amount",
+    "test_send_money_preserves_other_wallets",
+    "test_send_money_multiple_transactions",
+    "test_send_money_total_money_conservation",
+    "test_send_money_with_boolean_amount",
+    "test_send_money_with_integer_wallet_ids",
+    "test_send_money_with_string_wallet_ids"
+   ]
+  },
+  {
+   "id": "m054",
+   "op": "RVR",
+   "line": 23,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_successfully",
+    "test_send_money_updates_sender_balance",
+    "test_send_money_updates_receiver_balance",
+    "test_send_money_at_transaction_limit",
+    "test_send_money_with_small_amount",
+    "test_send_money_with_decimal_amount",
+    "test_send_money_preserves_other_wallets",
+    "test_send_money_multiple_transactions",
+    "test_send_money_total_money_conservation",
+    "test_send_money_with_boolean_amount",
+    "test_send_money_with_integer_wallet_ids",
+    "test_send_money_with_string_wallet_ids"
+   ]
+  },
+  {
+   "id": "m055",
+   "op": "CRP",
+   "line": 23,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_send_money_successfully",
+    "test_send_money_updates_sender_balance",
+    "test_send_money_updates_receiver_balance",
+    "test_send_money_at_transaction_limit",
+    "test_send_money_with_small_amount",
+    "test_send_money_with_decimal_amount",
+    "test_send_money_preserves_other_wallets",
+    "test_send_money_multiple_transactions",
+    "test_send_money_total_money_conservation",
+    "test_send_money_with_boolean_amount",
+    "test_send_money_with_integer_wallet_ids",
+    "test_send_money_with_string_wallet_ids"
+   ]
+  }
+ ],
+ "mutants_generated": 56
+}

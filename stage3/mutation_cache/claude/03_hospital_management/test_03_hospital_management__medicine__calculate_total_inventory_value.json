@@ -1,0 +1,123 @@
+{
+ "key": "43952ebbc7c3cc72d77c9c48b4faad7f4d4bd199",
+ "module": "claude/03_hospital_management/test_03_hospital_management__medicine__calculate_total_inventory_value.py",
+ "target": "03_hospital_management__medicine__calculate_total_inventory_value",
+ "target_file": "research_projects/03_hospital_management/medicine.py",
+ "function": "calculate_total_inventory_value",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_single_item_value": "passed",
+  "test_multiple_items_value": "passed",
+  "test_empty_inventory_returns_zero": "passed",
+  "test_zero_stock_item_contributes_nothing": "passed",
+  "test_zero_price_item_contributes_nothing": "passed",
+  "test_result_rounded_to_two_decimals": "passed",
+  "test_float_precision_is_rounded": "passed",
+  "test_large_values": "passed",
+  "test_negative_stock_not_validated": "passed",
+  "test_does_not_modify_inventory": "passed",
+  "test_missing_stock_key_raises_key_error": "passed",
+  "test_missing_unit_price_key_raises_key_error": "passed",
+  "test_none_inventory_raises_attribute_error": "passed",
+  "test_none_price_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 119,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_single_item_value",
+    "test_multiple_items_value",
+    "test_empty_inventory_returns_zero",
+    "test_zero_stock_item_contributes_nothing",
+    "test_zero_price_item_contributes_nothing",
+    "test_result_rounded_to_two_decimals",
+    "test_float_precision_is_rounded",
+    "test_large_values",
+    "test_negative_stock_not_validated",
+    "test_missing_stock_key_raises_key_error",
+    "test_missing_unit_price_key_raises_key_error",
+    "test_none_inventory_raises_attribute_error",
+    "test_none_price_raises_type_error"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "AOR",
+   "line": 119,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_single_item_value",
+    "test_multiple_items_value",
+    "test_zero_stock_item_contributes_nothing",
+    "test_zero_price_item_contributes_nothing",
+    "test_result_rounded_to_two_decimals",
+    "test_float_precision_is_rounded",
+    "test_large_values",
+    "test_negative_stock_not_validated"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 119,
+   "desc": "'stock' -> 'XXstockXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_single_item_value",
+    "test_multiple_items_value",
+    "test_zero_stock_item_contributes_nothing",
+    "test_zero_price_item_contributes_nothing",
+    "test_result_rounded_to_two_decimals",
+    "test_float_precision_is_rounded",
+    "test_large_values",
+    "test_negative_stock_not_validated",
+    "test_does_not_modify_inventory",
+    "test_none_price_raises_type_error"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 119,
+   "desc": "'unit_price' -> 'XXunit_priceXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_single_item_value",
+    "test_multiple_items_value",
+    "test_zero_stock_item_contributes_nothing",
+    "test_zero_price_item_contributes_nothing",
+    "test_result_rounded_to_two_decimals",
+    "test_float_precision_is_rounded",
+    "test_large_values",
+    "test_negative_stock_not_validated",
+    "test_does_not_modify_inventory",
+    "test_none_price_raises_type_error"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 119,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_result_rounded_to_two_decimals"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 119,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 6
+}

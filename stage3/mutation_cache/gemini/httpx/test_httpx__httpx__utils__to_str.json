@@ -1,0 +1,63 @@
+{
+ "key": "2527cbabfbd605f2a02d1664dd26ec2f00c81b34",
+ "module": "gemini/httpx/test_httpx__httpx__utils__to_str.py",
+ "target": "httpx__httpx._utils__to_str",
+ "target_file": "research_projects/httpx/httpx/_utils.py",
+ "function": "to_str",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_to_str_with_string_input": "passed",
+  "test_to_str_with_bytes_input_default_encoding": "passed",
+  "test_to_str_with_bytes_input_custom_encoding": "passed",
+  "test_to_str_with_empty_string": "passed",
+  "test_to_str_with_empty_bytes": "passed",
+  "test_to_str_with_invalid_encoding": "passed",
+  "test_to_str_with_invalid_type": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 83,
+   "desc": "'utf-8' -> 'XXutf-8XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_to_str_with_bytes_input_default_encoding"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "RVR",
+   "line": 84,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_to_str_with_string_input",
+    "test_to_str_with_bytes_input_default_encoding",
+    "test_to_str_with_bytes_input_custom_encoding",
+    "test_to_str_with_empty_string",
+    "test_to_str_with_empty_bytes",
+    "test_to_str_with_invalid_encoding",
+    "test_to_str_with_invalid_type"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 84,
+   "desc": "negate IfExp condition",
+   "status": "ok",
+   "killed_by": [
+    "test_to_str_with_string_input",
+    "test_to_str_with_bytes_input_default_encoding",
+    "test_to_str_with_bytes_input_custom_encoding",
+    "test_to_str_with_empty_string",
+    "test_to_str_with_empty_bytes",
+    "test_to_str_with_invalid_encoding",
+    "test_to_str_with_invalid_type"
+   ]
+  }
+ ],
+ "mutants_generated": 3
+}

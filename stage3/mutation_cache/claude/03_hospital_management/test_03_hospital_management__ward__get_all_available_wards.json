@@ -1,0 +1,179 @@
+{
+ "key": "00914f73ee27953d9c0629c4a4041449cc1b6459",
+ "module": "claude/03_hospital_management/test_03_hospital_management__ward__get_all_available_wards.py",
+ "target": "03_hospital_management__ward__get_all_available_wards",
+ "target_file": "research_projects/03_hospital_management/ward.py",
+ "function": "get_all_available_wards",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_returns_available_wards": "passed",
+  "test_full_ward_excluded": "passed",
+  "test_inactive_excluded": "passed",
+  "test_empty_wards": "passed",
+  "test_none_available": "passed",
+  "test_over_capacity_excluded": "passed",
+  "test_zero_bed_ward_excluded": "passed",
+  "test_returns_same_objects": "passed",
+  "test_does_not_mutate": "passed",
+  "test_missing_key_raises": "passed",
+  "test_inactive_short_circuits_missing_keys": "passed",
+  "test_none_input_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 94,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_available_wards",
+    "test_full_ward_excluded",
+    "test_inactive_excluded",
+    "test_empty_wards",
+    "test_none_available",
+    "test_over_capacity_excluded",
+    "test_zero_bed_ward_excluded",
+    "test_returns_same_objects",
+    "test_missing_key_raises",
+    "test_inactive_short_circuits_missing_keys",
+    "test_none_input_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 95,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_available_wards",
+    "test_full_ward_excluded",
+    "test_inactive_excluded",
+    "test_none_available",
+    "test_over_capacity_excluded",
+    "test_zero_bed_ward_excluded",
+    "test_missing_key_raises",
+    "test_inactive_short_circuits_missing_keys"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 95,
+   "desc": "'active' -> 'XXactiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_available_wards",
+    "test_full_ward_excluded",
+    "test_inactive_excluded",
+    "test_none_available",
+    "test_over_capacity_excluded",
+    "test_zero_bed_ward_excluded",
+    "test_returns_same_objects",
+    "test_does_not_mutate",
+    "test_inactive_short_circuits_missing_keys"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 95,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_available_wards",
+    "test_full_ward_excluded",
+    "test_none_available",
+    "test_zero_bed_ward_excluded"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 95,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_available_wards",
+    "test_over_capacity_excluded",
+    "test_returns_same_objects"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 95,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_available_wards",
+    "test_full_ward_excluded",
+    "test_none_available",
+    "test_over_capacity_excluded",
+    "test_zero_bed_ward_excluded",
+    "test_returns_same_objects"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 95,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_available_wards",
+    "test_full_ward_excluded",
+    "test_none_available",
+    "test_zero_bed_ward_excluded",
+    "test_returns_same_objects"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 95,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_over_capacity_excluded"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 95,
+   "desc": "'occupied_beds' -> 'XXoccupied_bedsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_available_wards",
+    "test_full_ward_excluded",
+    "test_inactive_excluded",
+    "test_none_available",
+    "test_over_capacity_excluded",
+    "test_zero_bed_ward_excluded",
+    "test_returns_same_objects",
+    "test_does_not_mutate"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 95,
+   "desc": "'total_beds' -> 'XXtotal_bedsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_available_wards",
+    "test_full_ward_excluded",
+    "test_inactive_excluded",
+    "test_none_available",
+    "test_over_capacity_excluded",
+    "test_zero_bed_ward_excluded",
+    "test_returns_same_objects",
+    "test_does_not_mutate"
+   ]
+  }
+ ],
+ "mutants_generated": 10
+}

@@ -1,0 +1,832 @@
+{
+ "key": "704e83e186a77b429c10dbc7365ec8105453cce2",
+ "module": "claude/05_ride_sharing/test_05_ride_sharing__fare__calculate_surge_multiplier.py",
+ "target": "05_ride_sharing__fare__calculate_surge_multiplier",
+ "target_file": "research_projects/05_ride_sharing/fare.py",
+ "function": "calculate_surge_multiplier",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_ratio_tiers[0]": "passed",
+  "test_ratio_tiers[1]": "passed",
+  "test_ratio_tiers[2]": "passed",
+  "test_ratio_tiers[3]": "passed",
+  "test_ratio_tiers[4]": "passed",
+  "test_ratio_tiers[5]": "passed",
+  "test_ratio_tiers[6]": "passed",
+  "test_ratio_tiers[7]": "passed",
+  "test_ratio_tiers[8]": "passed",
+  "test_ratio_tiers[9]": "passed",
+  "test_ratio_tiers[10]": "passed",
+  "test_zero_drivers_max_surge": "passed",
+  "test_zero_drivers_zero_rides": "passed",
+  "test_negative_drivers_max_surge": "passed",
+  "test_float_inputs": "passed",
+  "test_negative_rides_no_surge": "passed",
+  "test_none_drivers_raises": "passed",
+  "test_string_rides_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 44,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_ratio_tiers[0]",
+    "test_ratio_tiers[1]",
+    "test_ratio_tiers[2]",
+    "test_ratio_tiers[3]",
+    "test_ratio_tiers[4]",
+    "test_ratio_tiers[5]",
+    "test_ratio_tiers[6]",
+    "test_ratio_tiers[7]",
+    "test_ratio_tiers[8]",
+    "test_zero_drivers_max_surge",
+    "test_zero_drivers_zero_rides",
+    "test_negative_drivers_max_surge",
+    "test_float_inputs",
+    "test_negative_rides_no_surge",
+    "test_string_rides_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 44,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_drivers_max_surge",
+    "test_zero_drivers_zero_rides"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 44,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_ratio_tiers[0]",
+    "test_ratio_tiers[1]",
+    "test_ratio_tiers[2]",
+    "test_ratio_tiers[3]",
+    "test_ratio_tiers[4]",
+    "test_ratio_tiers[5]",
+    "test_ratio_tiers[6]",
+    "test_ratio_tiers[7]",
+    "test_ratio_tiers[8]",
+    "test_zero_drivers_max_surge",
+    "test_zero_drivers_zero_rides",
+    "test_negative_drivers_max_surge",
+    "test_float_inputs",
+    "test_negative_rides_no_surge",
+    "test_string_rides_raises"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 44,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_ratio_tiers[0]",
+    "test_ratio_tiers[1]",
+    "test_ratio_tiers[2]",
+    "test_ratio_tiers[3]",
+    "test_ratio_tiers[4]",
+    "test_ratio_tiers[5]",
+    "test_ratio_tiers[6]",
+    "test_ratio_tiers[7]",
+    "test_ratio_tiers[8]",
+    "test_negative_drivers_max_surge",
+    "test_float_inputs",
+    "test_negative_rides_no_surge",
+    "test_string_rides_raises"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 44,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_drivers_max_surge"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 44,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_ratio_tiers[0]",
+    "test_ratio_tiers[1]",
+    "test_ratio_tiers[2]",
+    "test_ratio_tiers[3]",
+    "test_ratio_tiers[4]",
+    "test_ratio_tiers[5]",
+    "test_ratio_tiers[6]",
+    "test_ratio_tiers[7]",
+    "test_ratio_tiers[8]",
+    "test_zero_drivers_max_surge",
+    "test_zero_drivers_zero_rides",
+    "test_float_inputs",
+    "test_negative_rides_no_surge",
+    "test_none_drivers_raises",
+    "test_string_rides_raises"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 44,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_float_inputs"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 44,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_drivers_max_surge",
+    "test_zero_drivers_zero_rides"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "RVR",
+   "line": 45,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_drivers_max_surge",
+    "test_zero_drivers_zero_rides",
+    "test_negative_drivers_max_surge"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 45,
+   "desc": "2.5 -> 3.5",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_drivers_max_surge",
+    "test_zero_drivers_zero_rides",
+    "test_negative_drivers_max_surge"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 45,
+   "desc": "2.5 -> 1.5",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_drivers_max_surge",
+    "test_zero_drivers_zero_rides",
+    "test_negative_drivers_max_surge"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "AOR",
+   "line": 46,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_ratio_tiers[1]",
+    "test_ratio_tiers[2]",
+    "test_ratio_tiers[3]",
+    "test_ratio_tiers[4]",
+    "test_ratio_tiers[5]",
+    "test_ratio_tiers[6]",
+    "test_ratio_tiers[7]",
+    "test_ratio_tiers[8]"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "COI",
+   "line": 47,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_ratio_tiers[0]",
+    "test_ratio_tiers[1]",
+    "test_ratio_tiers[2]",
+    "test_ratio_tiers[3]",
+    "test_ratio_tiers[4]",
+    "test_ratio_tiers[5]",
+    "test_ratio_tiers[6]",
+    "test_ratio_tiers[7]",
+    "test_ratio_tiers[8]",
+    "test_ratio_tiers[9]",
+    "test_ratio_tiers[10]",
+    "test_float_inputs",
+    "test_negative_rides_no_surge"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 47,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_ratio_tiers[3]"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 47,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_ratio_tiers[0]",
+    "test_ratio_tiers[1]",
+    "test_ratio_tiers[2]",
+    "test_ratio_tiers[4]",
+    "test_ratio_tiers[5]",
+    "test_ratio_tiers[6]",
+    "test_ratio_tiers[7]",
+    "test_ratio_tiers[8]",
+    "test_ratio_tiers[9]",
+    "test_ratio_tiers[10]",
+    "test_float_inputs",
+    "test_negative_rides_no_surge"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 47,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_ratio_tiers[0]",
+    "test_ratio_tiers[1]",
+    "test_ratio_tiers[2]",
+    "test_ratio_tiers[3]",
+    "test_ratio_tiers[4]",
+    "test_ratio_tiers[5]",
+    "test_ratio_tiers[6]",
+    "test_ratio_tiers[7]",
+    "test_ratio_tiers[8]",
+    "test_ratio_tiers[9]",
+    "test_ratio_tiers[10]",
+    "test_float_inputs",
+    "test_negative_rides_no_surge"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "ROR",
+   "line": 47,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_ratio_tiers[0]",
+    "test_ratio_tiers[1]",
+    "test_ratio_tiers[2]",
+    "test_ratio_tiers[3]",
+    "test_negative_rides_no_surge"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 47,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_ratio_tiers[4]",
+    "test_ratio_tiers[5]",
+    "test_ratio_tiers[6]",
+    "test_ratio_tiers[7]",
+    "test_ratio_tiers[8]",
+    "test_ratio_tiers[9]",
+    "test_ratio_tiers[10]",
+    "test_float_inputs"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 47,
+   "desc": "1.0 -> 2.0",
+   "status": "ok",
+   "killed_by": [
+    "test_ratio_tiers[3]",
+    "test_ratio_tiers[4]",
+    "test_ratio_tiers[5]",
+    "test_ratio_tiers[6]",
+    "test_float_inputs"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 47,
+   "desc": "1.0 -> 0.0",
+   "status": "ok",
+   "killed_by": [
+    "test_ratio_tiers[0]",
+    "test_ratio_tiers[1]",
+    "test_ratio_tiers[2]"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "RVR",
+   "line": 48,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_ratio_tiers[0]",
+    "test_ratio_tiers[1]",
+    "test_ratio_tiers[2]",
+    "test_negative_rides_no_surge"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 48,
+   "desc": "1.0 -> 2.0",
+   "status": "ok",
+   "killed_by": [
+    "test_ratio_tiers[0]",
+    "test_ratio_tiers[1]",
+    "test_ratio_tiers[2]",
+    "test_negative_rides_no_surge"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 48,
+   "desc": "1.0 -> 0.0",
+   "status": "ok",
+   "killed_by": [
+    "test_ratio_tiers[0]",
+    "test_ratio_tiers[1]",
+    "test_ratio_tiers[2]",
+    "test_negative_rides_no_surge"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "COI",
+   "line": 49,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_ratio_tiers[3]",
+    "test_ratio_tiers[4]",
+    "test_ratio_tiers[5]",
+    "test_ratio_tiers[6]",
+    "test_ratio_tiers[7]",
+    "test_ratio_tiers[8]",
+    "test_ratio_tiers[9]",
+    "test_ratio_tiers[10]",
+    "test_float_inputs"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "ROR",
+   "line": 49,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_ratio_tiers[5]"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "ROR",
+   "line": 49,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_ratio_tiers[3]",
+    "test_ratio_tiers[4]",
+    "test_ratio_tiers[6]",
+    "test_ratio_tiers[7]",
+    "test_ratio_tiers[8]",
+    "test_ratio_tiers[9]",
+    "test_ratio_tiers[10]",
+    "test_float_inputs"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "ROR",
+   "line": 49,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_ratio_tiers[3]",
+    "test_ratio_tiers[4]",
+    "test_ratio_tiers[5]",
+    "test_ratio_tiers[6]",
+    "test_ratio_tiers[7]",
+    "test_ratio_tiers[8]",
+    "test_ratio_tiers[9]",
+    "test_ratio_tiers[10]",
+    "test_float_inputs"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "ROR",
+   "line": 49,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_ratio_tiers[3]",
+    "test_ratio_tiers[4]",
+    "test_ratio_tiers[5]",
+    "test_float_inputs"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "ROR",
+   "line": 49,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_ratio_tiers[6]",
+    "test_ratio_tiers[7]",
+    "test_ratio_tiers[8]",
+    "test_ratio_tiers[9]",
+    "test_ratio_tiers[10]"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "CRP",
+   "line": 49,
+   "desc": "1.5 -> 2.5",
+   "status": "ok",
+   "killed_by": [
+    "test_ratio_tiers[5]",
+    "test_ratio_tiers[6]",
+    "test_ratio_tiers[7]"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "CRP",
+   "line": 49,
+   "desc": "1.5 -> 0.5",
+   "status": "ok",
+   "killed_by": [
+    "test_ratio_tiers[3]",
+    "test_ratio_tiers[4]",
+    "test_float_inputs"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "RVR",
+   "line": 50,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_ratio_tiers[3]",
+    "test_ratio_tiers[4]",
+    "test_float_inputs"
+   ]
+  },
+  {
+   "id": "m032",
+   "op": "CRP",
+   "line": 50,
+   "desc": "1.2 -> 2.2",
+   "status": "ok",
+   "killed_by": [
+    "test_ratio_tiers[3]",
+    "test_ratio_tiers[4]",
+    "test_float_inputs"
+   ]
+  },
+  {
+   "id": "m033",
+   "op": "CRP",
+   "line": 50,
+   "desc": "1.2 -> 0.19999999999999996",
+   "status": "ok",
+   "killed_by": [
+    "test_ratio_tiers[3]",
+    "test_ratio_tiers[4]",
+    "test_float_inputs"
+   ]
+  },
+  {
+   "id": "m034",
+   "op": "COI",
+   "line": 51,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_ratio_tiers[5]",
+    "test_ratio_tiers[6]",
+    "test_ratio_tiers[7]",
+    "test_ratio_tiers[8]",
+    "test_ratio_tiers[9]",
+    "test_ratio_tiers[10]"
+   ]
+  },
+  {
+   "id": "m035",
+   "op": "ROR",
+   "line": 51,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_ratio_tiers[7]"
+   ]
+  },
+  {
+   "id": "m036",
+   "op": "ROR",
+   "line": 51,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_ratio_tiers[5]",
+    "test_ratio_tiers[6]",
+    "test_ratio_tiers[8]",
+    "test_ratio_tiers[9]",
+    "test_ratio_tiers[10]"
+   ]
+  },
+  {
+   "id": "m037",
+   "op": "ROR",
+   "line": 51,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_ratio_tiers[5]",
+    "test_ratio_tiers[6]",
+    "test_ratio_tiers[7]",
+    "test_ratio_tiers[8]",
+    "test_ratio_tiers[9]",
+    "test_ratio_tiers[10]"
+   ]
+  },
+  {
+   "id": "m038",
+   "op": "ROR",
+   "line": 51,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_ratio_tiers[5]",
+    "test_ratio_tiers[6]",
+    "test_ratio_tiers[7]"
+   ]
+  },
+  {
+   "id": "m039",
+   "op": "ROR",
+   "line": 51,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_ratio_tiers[8]",
+    "test_ratio_tiers[9]",
+    "test_ratio_tiers[10]"
+   ]
+  },
+  {
+   "id": "m040",
+   "op": "CRP",
+   "line": 51,
+   "desc": "2.0 -> 3.0",
+   "status": "ok",
+   "killed_by": [
+    "test_ratio_tiers[7]",
+    "test_ratio_tiers[8]"
+   ]
+  },
+  {
+   "id": "m041",
+   "op": "CRP",
+   "line": 51,
+   "desc": "2.0 -> 1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_ratio_tiers[5]",
+    "test_ratio_tiers[6]"
+   ]
+  },
+  {
+   "id": "m042",
+   "op": "RVR",
+   "line": 52,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_ratio_tiers[5]",
+    "test_ratio_tiers[6]"
+   ]
+  },
+  {
+   "id": "m043",
+   "op": "CRP",
+   "line": 52,
+   "desc": "1.5 -> 2.5",
+   "status": "ok",
+   "killed_by": [
+    "test_ratio_tiers[5]",
+    "test_ratio_tiers[6]"
+   ]
+  },
+  {
+   "id": "m044",
+   "op": "CRP",
+   "line": 52,
+   "desc": "1.5 -> 0.5",
+   "status": "ok",
+   "killed_by": [
+    "test_ratio_tiers[5]",
+    "test_ratio_tiers[6]"
+   ]
+  },
+  {
+   "id": "m045",
+   "op": "COI",
+   "line": 53,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_ratio_tiers[7]",
+    "test_ratio_tiers[8]",
+    "test_ratio_tiers[9]",
+    "test_ratio_tiers[10]"
+   ]
+  },
+  {
+   "id": "m046",
+   "op": "ROR",
+   "line": 53,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_ratio_tiers[9]"
+   ]
+  },
+  {
+   "id": "m047",
+   "op": "ROR",
+   "line": 53,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_ratio_tiers[7]",
+    "test_ratio_tiers[8]",
+    "test_ratio_tiers[10]"
+   ]
+  },
+  {
+   "id": "m048",
+   "op": "ROR",
+   "line": 53,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_ratio_tiers[7]",
+    "test_ratio_tiers[8]",
+    "test_ratio_tiers[9]",
+    "test_ratio_tiers[10]"
+   ]
+  },
+  {
+   "id": "m049",
+   "op": "ROR",
+   "line": 53,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_ratio_tiers[7]",
+    "test_ratio_tiers[8]",
+    "test_ratio_tiers[9]"
+   ]
+  },
+  {
+   "id": "m050",
+   "op": "ROR",
+   "line": 53,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_ratio_tiers[10]"
+   ]
+  },
+  {
+   "id": "m051",
+   "op": "CRP",
+   "line": 53,
+   "desc": "3.0 -> 4.0",
+   "status": "ok",
+   "killed_by": [
+    "test_ratio_tiers[9]"
+   ]
+  },
+  {
+   "id": "m052",
+   "op": "CRP",
+   "line": 53,
+   "desc": "3.0 -> 2.0",
+   "status": "ok",
+   "killed_by": [
+    "test_ratio_tiers[7]",
+    "test_ratio_tiers[8]"
+   ]
+  },
+  {
+   "id": "m053",
+   "op": "RVR",
+   "line": 54,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_ratio_tiers[7]",
+    "test_ratio_tiers[8]"
+   ]
+  },
+  {
+   "id": "m054",
+   "op": "CRP",
+   "line": 54,
+   "desc": "2.0 -> 3.0",
+   "status": "ok",
+   "killed_by": [
+    "test_ratio_tiers[7]",
+    "test_ratio_tiers[8]"
+   ]
+  },
+  {
+   "id": "m055",
+   "op": "CRP",
+   "line": 54,
+   "desc": "2.0 -> 1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_ratio_tiers[7]",
+    "test_ratio_tiers[8]"
+   ]
+  },
+  {
+   "id": "m056",
+   "op": "RVR",
+   "line": 56,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_ratio_tiers[9]",
+    "test_ratio_tiers[10]"
+   ]
+  },
+  {
+   "id": "m057",
+   "op": "CRP",
+   "line": 56,
+   "desc": "2.5 -> 3.5",
+   "status": "ok",
+   "killed_by": [
+    "test_ratio_tiers[9]",
+    "test_ratio_tiers[10]"
+   ]
+  },
+  {
+   "id": "m058",
+   "op": "CRP",
+   "line": 56,
+   "desc": "2.5 -> 1.5",
+   "status": "ok",
+   "killed_by": [
+    "test_ratio_tiers[9]",
+    "test_ratio_tiers[10]"
+   ]
+  }
+ ],
+ "mutants_generated": 59
+}

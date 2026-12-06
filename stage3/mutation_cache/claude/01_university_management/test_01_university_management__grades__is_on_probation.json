@@ -1,0 +1,153 @@
+{
+ "key": "3b16ca89d6654ef6adfc0f33ff7770e326f1e2bf",
+ "module": "claude/01_university_management/test_01_university_management__grades__is_on_probation.py",
+ "target": "01_university_management__grades__is_on_probation",
+ "target_file": "research_projects/01_university_management/grades.py",
+ "function": "is_on_probation",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_low_cgpa_on_probation": "passed",
+  "test_just_below_threshold_on_probation": "passed",
+  "test_at_threshold_not_on_probation": "passed",
+  "test_high_cgpa_not_on_probation": "passed",
+  "test_zero_cgpa_on_probation": "passed",
+  "test_integer_cgpa": "passed",
+  "test_boundaries[0]": "passed",
+  "test_boundaries[1]": "passed",
+  "test_boundaries[2]": "passed",
+  "test_negative_cgpa_on_probation": "passed",
+  "test_none_raises": "passed",
+  "test_string_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 159,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_low_cgpa_on_probation",
+    "test_just_below_threshold_on_probation",
+    "test_at_threshold_not_on_probation",
+    "test_high_cgpa_not_on_probation",
+    "test_zero_cgpa_on_probation",
+    "test_integer_cgpa",
+    "test_boundaries[0]",
+    "test_boundaries[1]",
+    "test_boundaries[2]",
+    "test_negative_cgpa_on_probation",
+    "test_none_raises",
+    "test_string_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 159,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_at_threshold_not_on_probation",
+    "test_integer_cgpa",
+    "test_boundaries[1]"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 159,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_low_cgpa_on_probation",
+    "test_just_below_threshold_on_probation",
+    "test_high_cgpa_not_on_probation",
+    "test_zero_cgpa_on_probation",
+    "test_integer_cgpa",
+    "test_boundaries[0]",
+    "test_boundaries[2]",
+    "test_negative_cgpa_on_probation"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 159,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_low_cgpa_on_probation",
+    "test_just_below_threshold_on_probation",
+    "test_at_threshold_not_on_probation",
+    "test_high_cgpa_not_on_probation",
+    "test_zero_cgpa_on_probation",
+    "test_integer_cgpa",
+    "test_boundaries[0]",
+    "test_boundaries[1]",
+    "test_boundaries[2]",
+    "test_negative_cgpa_on_probation"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 159,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_low_cgpa_on_probation",
+    "test_just_below_threshold_on_probation",
+    "test_at_threshold_not_on_probation",
+    "test_zero_cgpa_on_probation",
+    "test_integer_cgpa",
+    "test_boundaries[0]",
+    "test_boundaries[1]",
+    "test_negative_cgpa_on_probation",
+    "test_none_raises",
+    "test_string_raises"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 159,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_high_cgpa_not_on_probation",
+    "test_boundaries[2]",
+    "test_none_raises",
+    "test_string_raises"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 159,
+   "desc": "2.0 -> 3.0",
+   "status": "ok",
+   "killed_by": [
+    "test_at_threshold_not_on_probation",
+    "test_integer_cgpa",
+    "test_boundaries[1]",
+    "test_boundaries[2]"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 159,
+   "desc": "2.0 -> 1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_low_cgpa_on_probation",
+    "test_just_below_threshold_on_probation",
+    "test_integer_cgpa",
+    "test_boundaries[0]"
+   ]
+  }
+ ],
+ "mutants_generated": 8
+}

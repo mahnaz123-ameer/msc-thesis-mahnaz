@@ -1,0 +1,101 @@
+{
+ "key": "898b7013e4819adf14bcbe5c9f98b260fa5ef7dd",
+ "module": "claude/click/test_click__click__compat__get_text_stdin.py",
+ "target": "click__click._compat__get_text_stdin",
+ "target_file": "research_projects/click/src/click/_compat.py",
+ "function": "get_text_stdin",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_returns_readable_stream": "passed",
+  "test_reads_text_from_stdin": "passed",
+  "test_readline": "passed",
+  "test_reads_utf8_characters": "passed",
+  "test_explicit_encoding_is_used": "passed",
+  "test_compatible_stream_is_reused": "passed",
+  "test_errors_replace_on_invalid_bytes": "passed",
+  "test_empty_stdin": "passed",
+  "test_string_io_stdin_without_buffer": "passed",
+  "test_unknown_encoding_raises_lookup_error": "passed",
+  "test_strict_errors_raise_on_invalid_bytes": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 342,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_readable_stream",
+    "test_reads_text_from_stdin",
+    "test_readline",
+    "test_reads_utf8_characters",
+    "test_explicit_encoding_is_used",
+    "test_compatible_stream_is_reused",
+    "test_errors_replace_on_invalid_bytes",
+    "test_empty_stdin",
+    "test_string_io_stdin_without_buffer",
+    "test_unknown_encoding_raises_lookup_error",
+    "test_strict_errors_raise_on_invalid_bytes"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 342,
+   "desc": "IsNot -> Is",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_readable_stream",
+    "test_reads_text_from_stdin",
+    "test_readline",
+    "test_reads_utf8_characters",
+    "test_explicit_encoding_is_used",
+    "test_compatible_stream_is_reused",
+    "test_errors_replace_on_invalid_bytes",
+    "test_empty_stdin",
+    "test_string_io_stdin_without_buffer",
+    "test_unknown_encoding_raises_lookup_error",
+    "test_strict_errors_raise_on_invalid_bytes"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 343,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m003",
+   "op": "RVR",
+   "line": 344,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_readable_stream",
+    "test_reads_text_from_stdin",
+    "test_readline",
+    "test_reads_utf8_characters",
+    "test_explicit_encoding_is_used",
+    "test_compatible_stream_is_reused",
+    "test_errors_replace_on_invalid_bytes",
+    "test_empty_stdin",
+    "test_string_io_stdin_without_buffer",
+    "test_unknown_encoding_raises_lookup_error",
+    "test_strict_errors_raise_on_invalid_bytes"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 344,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 5
+}

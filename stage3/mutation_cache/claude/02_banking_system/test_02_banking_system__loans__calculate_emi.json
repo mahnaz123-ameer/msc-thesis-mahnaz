@@ -1,0 +1,701 @@
+{
+ "key": "0c421b687be858c5c1677664923247035f6a2c34",
+ "module": "claude/02_banking_system/test_02_banking_system__loans__calculate_emi.py",
+ "target": "02_banking_system__loans__calculate_emi",
+ "target_file": "research_projects/02_banking_system/loans.py",
+ "function": "calculate_emi",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_standard_emi": "passed",
+  "test_emi_matches_formula": "passed",
+  "test_zero_rate_divides_evenly": "passed",
+  "test_zero_rate_rounding": "passed",
+  "test_single_month_tenure": "passed",
+  "test_emi_times_tenure_exceeds_principal": "passed",
+  "test_higher_rate_gives_higher_emi": "passed",
+  "test_longer_tenure_gives_lower_emi": "passed",
+  "test_zero_principal_returns_none": "passed",
+  "test_negative_principal_returns_none": "passed",
+  "test_zero_tenure_returns_none": "passed",
+  "test_negative_tenure_returns_none": "passed",
+  "test_none_principal_raises": "passed",
+  "test_string_rate_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 56,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_emi",
+    "test_emi_matches_formula",
+    "test_zero_rate_divides_evenly",
+    "test_zero_rate_rounding",
+    "test_single_month_tenure",
+    "test_emi_times_tenure_exceeds_principal",
+    "test_higher_rate_gives_higher_emi",
+    "test_longer_tenure_gives_lower_emi",
+    "test_zero_principal_returns_none",
+    "test_negative_principal_returns_none",
+    "test_zero_tenure_returns_none",
+    "test_negative_tenure_returns_none",
+    "test_string_rate_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 56,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_principal_returns_none",
+    "test_negative_principal_returns_none",
+    "test_zero_tenure_returns_none",
+    "test_negative_tenure_returns_none"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 56,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_principal_returns_none"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 56,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_emi",
+    "test_emi_matches_formula",
+    "test_zero_rate_divides_evenly",
+    "test_zero_rate_rounding",
+    "test_single_month_tenure",
+    "test_emi_times_tenure_exceeds_principal",
+    "test_higher_rate_gives_higher_emi",
+    "test_longer_tenure_gives_lower_emi",
+    "test_zero_principal_returns_none",
+    "test_negative_principal_returns_none",
+    "test_string_rate_raises"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 56,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_emi",
+    "test_emi_matches_formula",
+    "test_zero_rate_divides_evenly",
+    "test_zero_rate_rounding",
+    "test_single_month_tenure",
+    "test_emi_times_tenure_exceeds_principal",
+    "test_higher_rate_gives_higher_emi",
+    "test_longer_tenure_gives_lower_emi",
+    "test_negative_principal_returns_none",
+    "test_string_rate_raises"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 56,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_principal_returns_none"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 56,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_emi",
+    "test_emi_matches_formula",
+    "test_zero_rate_divides_evenly",
+    "test_zero_rate_rounding",
+    "test_single_month_tenure",
+    "test_emi_times_tenure_exceeds_principal",
+    "test_higher_rate_gives_higher_emi",
+    "test_longer_tenure_gives_lower_emi",
+    "test_zero_principal_returns_none",
+    "test_none_principal_raises",
+    "test_string_rate_raises"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 56,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 56,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_principal_returns_none"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 56,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_tenure_returns_none"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 56,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_emi",
+    "test_emi_matches_formula",
+    "test_zero_rate_divides_evenly",
+    "test_zero_rate_rounding",
+    "test_single_month_tenure",
+    "test_emi_times_tenure_exceeds_principal",
+    "test_higher_rate_gives_higher_emi",
+    "test_longer_tenure_gives_lower_emi",
+    "test_zero_tenure_returns_none",
+    "test_negative_tenure_returns_none",
+    "test_string_rate_raises"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 56,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_emi",
+    "test_emi_matches_formula",
+    "test_zero_rate_divides_evenly",
+    "test_zero_rate_rounding",
+    "test_single_month_tenure",
+    "test_emi_times_tenure_exceeds_principal",
+    "test_higher_rate_gives_higher_emi",
+    "test_longer_tenure_gives_lower_emi",
+    "test_negative_tenure_returns_none",
+    "test_string_rate_raises"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 56,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_tenure_returns_none"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 56,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_emi",
+    "test_emi_matches_formula",
+    "test_zero_rate_divides_evenly",
+    "test_zero_rate_rounding",
+    "test_single_month_tenure",
+    "test_emi_times_tenure_exceeds_principal",
+    "test_higher_rate_gives_higher_emi",
+    "test_longer_tenure_gives_lower_emi",
+    "test_zero_tenure_returns_none",
+    "test_string_rate_raises"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 56,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_single_month_tenure"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 56,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_tenure_returns_none"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "COI",
+   "line": 58,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_emi",
+    "test_emi_matches_formula",
+    "test_zero_rate_divides_evenly",
+    "test_zero_rate_rounding",
+    "test_single_month_tenure",
+    "test_higher_rate_gives_higher_emi",
+    "test_string_rate_raises"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 58,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_rate_divides_evenly",
+    "test_zero_rate_rounding"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 58,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 58,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_emi",
+    "test_emi_matches_formula",
+    "test_zero_rate_divides_evenly",
+    "test_zero_rate_rounding",
+    "test_single_month_tenure",
+    "test_higher_rate_gives_higher_emi"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 58,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_emi",
+    "test_emi_matches_formula",
+    "test_single_month_tenure",
+    "test_higher_rate_gives_higher_emi"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 58,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_emi",
+    "test_emi_matches_formula",
+    "test_zero_rate_divides_evenly",
+    "test_zero_rate_rounding",
+    "test_single_month_tenure",
+    "test_higher_rate_gives_higher_emi",
+    "test_string_rate_raises"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 58,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_rate_divides_evenly",
+    "test_zero_rate_rounding"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 58,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_rate_divides_evenly",
+    "test_zero_rate_rounding"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "RVR",
+   "line": 59,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_rate_divides_evenly",
+    "test_zero_rate_rounding"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "AOR",
+   "line": 59,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_rate_divides_evenly",
+    "test_zero_rate_rounding"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 59,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_rate_rounding"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 59,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_rate_rounding"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "AOR",
+   "line": 60,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_emi",
+    "test_emi_matches_formula",
+    "test_single_month_tenure"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "AOR",
+   "line": 60,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_emi",
+    "test_emi_matches_formula",
+    "test_single_month_tenure",
+    "test_longer_tenure_gives_lower_emi"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "CRP",
+   "line": 60,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_emi",
+    "test_emi_matches_formula",
+    "test_single_month_tenure"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "CRP",
+   "line": 60,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_emi",
+    "test_emi_matches_formula",
+    "test_single_month_tenure"
+   ]
+  },
+  {
+   "id": "m032",
+   "op": "CRP",
+   "line": 60,
+   "desc": "12 -> 13",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_emi",
+    "test_emi_matches_formula",
+    "test_single_month_tenure"
+   ]
+  },
+  {
+   "id": "m033",
+   "op": "CRP",
+   "line": 60,
+   "desc": "12 -> 11",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_emi",
+    "test_emi_matches_formula",
+    "test_single_month_tenure"
+   ]
+  },
+  {
+   "id": "m034",
+   "op": "AOR",
+   "line": 61,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_emi",
+    "test_emi_matches_formula",
+    "test_single_month_tenure",
+    "test_emi_times_tenure_exceeds_principal",
+    "test_higher_rate_gives_higher_emi"
+   ]
+  },
+  {
+   "id": "m035",
+   "op": "AOR",
+   "line": 61,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_emi",
+    "test_emi_matches_formula",
+    "test_single_month_tenure",
+    "test_higher_rate_gives_higher_emi"
+   ]
+  },
+  {
+   "id": "m036",
+   "op": "AOR",
+   "line": 61,
+   "desc": "Pow -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_emi",
+    "test_emi_matches_formula",
+    "test_higher_rate_gives_higher_emi"
+   ]
+  },
+  {
+   "id": "m037",
+   "op": "AOR",
+   "line": 61,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_emi",
+    "test_emi_matches_formula",
+    "test_single_month_tenure",
+    "test_emi_times_tenure_exceeds_principal",
+    "test_higher_rate_gives_higher_emi"
+   ]
+  },
+  {
+   "id": "m038",
+   "op": "CRP",
+   "line": 61,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_emi",
+    "test_emi_matches_formula",
+    "test_single_month_tenure",
+    "test_higher_rate_gives_higher_emi",
+    "test_longer_tenure_gives_lower_emi"
+   ]
+  },
+  {
+   "id": "m039",
+   "op": "CRP",
+   "line": 61,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_emi",
+    "test_emi_matches_formula",
+    "test_single_month_tenure",
+    "test_emi_times_tenure_exceeds_principal",
+    "test_higher_rate_gives_higher_emi",
+    "test_longer_tenure_gives_lower_emi"
+   ]
+  },
+  {
+   "id": "m040",
+   "op": "ASR",
+   "line": 62,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_emi",
+    "test_emi_matches_formula",
+    "test_single_month_tenure",
+    "test_emi_times_tenure_exceeds_principal",
+    "test_longer_tenure_gives_lower_emi"
+   ]
+  },
+  {
+   "id": "m041",
+   "op": "AOR",
+   "line": 62,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_emi",
+    "test_emi_matches_formula",
+    "test_single_month_tenure",
+    "test_emi_times_tenure_exceeds_principal",
+    "test_longer_tenure_gives_lower_emi"
+   ]
+  },
+  {
+   "id": "m042",
+   "op": "AOR",
+   "line": 62,
+   "desc": "Pow -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_emi",
+    "test_emi_matches_formula",
+    "test_emi_times_tenure_exceeds_principal"
+   ]
+  },
+  {
+   "id": "m043",
+   "op": "AOR",
+   "line": 62,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_emi",
+    "test_emi_matches_formula",
+    "test_single_month_tenure",
+    "test_emi_times_tenure_exceeds_principal",
+    "test_higher_rate_gives_higher_emi",
+    "test_longer_tenure_gives_lower_emi"
+   ]
+  },
+  {
+   "id": "m044",
+   "op": "CRP",
+   "line": 62,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_emi",
+    "test_emi_matches_formula",
+    "test_single_month_tenure",
+    "test_emi_times_tenure_exceeds_principal",
+    "test_higher_rate_gives_higher_emi"
+   ]
+  },
+  {
+   "id": "m045",
+   "op": "CRP",
+   "line": 62,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_emi",
+    "test_emi_matches_formula",
+    "test_single_month_tenure",
+    "test_emi_times_tenure_exceeds_principal",
+    "test_higher_rate_gives_higher_emi"
+   ]
+  },
+  {
+   "id": "m046",
+   "op": "CRP",
+   "line": 62,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_emi",
+    "test_emi_matches_formula",
+    "test_single_month_tenure",
+    "test_emi_times_tenure_exceeds_principal",
+    "test_higher_rate_gives_higher_emi"
+   ]
+  },
+  {
+   "id": "m047",
+   "op": "CRP",
+   "line": 62,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_emi",
+    "test_emi_matches_formula",
+    "test_single_month_tenure",
+    "test_emi_times_tenure_exceeds_principal",
+    "test_longer_tenure_gives_lower_emi"
+   ]
+  },
+  {
+   "id": "m048",
+   "op": "RVR",
+   "line": 63,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_emi",
+    "test_emi_matches_formula",
+    "test_single_month_tenure",
+    "test_emi_times_tenure_exceeds_principal",
+    "test_higher_rate_gives_higher_emi",
+    "test_longer_tenure_gives_lower_emi"
+   ]
+  },
+  {
+   "id": "m049",
+   "op": "CRP",
+   "line": 63,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m050",
+   "op": "CRP",
+   "line": 63,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_emi",
+    "test_emi_matches_formula"
+   ]
+  }
+ ],
+ "mutants_generated": 51
+}

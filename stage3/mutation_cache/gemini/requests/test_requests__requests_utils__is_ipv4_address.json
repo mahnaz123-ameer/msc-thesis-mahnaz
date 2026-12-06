@@ -1,0 +1,64 @@
+{
+ "key": "cedd19f323d0aa51b711d4e49f73f79e6d52fa5e",
+ "module": "gemini/requests/test_requests__requests_utils__is_ipv4_address.py",
+ "target": "requests__requests.utils__is_ipv4_address",
+ "target_file": "research_projects/requests/src/requests/utils.py",
+ "function": "is_ipv4_address",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_valid_ipv4_addresses": "passed",
+  "test_invalid_ipv4_addresses_out_of_range": "passed",
+  "test_invalid_ipv4_addresses_wrong_format": "failed",
+  "test_invalid_ipv4_non_numeric_strings": "passed",
+  "test_ipv6_addresses_return_false": "passed",
+  "test_edge_cases_socket_inet_aton_quirks": "failed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 759,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_ipv4_addresses_out_of_range",
+    "test_invalid_ipv4_non_numeric_strings",
+    "test_ipv6_addresses_return_false"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 759,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_ipv4_addresses_out_of_range",
+    "test_invalid_ipv4_non_numeric_strings",
+    "test_ipv6_addresses_return_false"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 760,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_ipv4_addresses"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 760,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_ipv4_addresses"
+   ]
+  }
+ ],
+ "mutants_generated": 4
+}

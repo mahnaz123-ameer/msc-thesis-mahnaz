@@ -1,0 +1,91 @@
+{
+ "key": "c1b307606466ee84d7d11d4cee8a8ad804e18abb",
+ "module": "claude/rich/test_rich__rich_protocol__is_renderable.py",
+ "target": "rich__rich.protocol__is_renderable",
+ "target_file": "research_projects/rich/rich/protocol.py",
+ "function": "is_renderable",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_str_is_renderable": "passed",
+  "test_empty_str_is_renderable": "passed",
+  "test_rich_text_is_renderable": "passed",
+  "test_object_with_rich_method": "passed",
+  "test_object_with_rich_console_method": "passed",
+  "test_class_with_rich_method_also_true": "passed",
+  "test_non_renderables[0]": "passed",
+  "test_non_renderables[1]": "passed",
+  "test_non_renderables[2]": "passed",
+  "test_non_renderables[3]": "passed",
+  "test_non_renderables[4]": "passed",
+  "test_non_renderables[5]": "passed",
+  "test_non_renderables[6]": "passed",
+  "test_non_renderables[7]": "passed",
+  "test_str_subclass": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 11,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_str_is_renderable",
+    "test_empty_str_is_renderable",
+    "test_rich_text_is_renderable",
+    "test_object_with_rich_method",
+    "test_object_with_rich_console_method",
+    "test_class_with_rich_method_also_true",
+    "test_non_renderables[0]",
+    "test_non_renderables[1]",
+    "test_non_renderables[2]",
+    "test_non_renderables[3]",
+    "test_non_renderables[4]",
+    "test_non_renderables[5]",
+    "test_non_renderables[6]",
+    "test_non_renderables[7]",
+    "test_str_subclass"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 12,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_str_is_renderable",
+    "test_empty_str_is_renderable",
+    "test_rich_text_is_renderable",
+    "test_object_with_rich_method",
+    "test_object_with_rich_console_method",
+    "test_class_with_rich_method_also_true",
+    "test_str_subclass"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 13,
+   "desc": "'__rich__' -> 'XX__rich__XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_object_with_rich_method",
+    "test_class_with_rich_method_also_true"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 14,
+   "desc": "'__rich_console__' -> 'XX__rich_console__XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_rich_text_is_renderable",
+    "test_object_with_rich_console_method"
+   ]
+  }
+ ],
+ "mutants_generated": 4
+}

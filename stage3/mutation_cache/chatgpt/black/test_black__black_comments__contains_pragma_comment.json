@@ -1,0 +1,92 @@
+{
+ "key": "1d0bca27782073c54c919a3936115524a348389b",
+ "module": "chatgpt/black/test_black__black_comments__contains_pragma_comment.py",
+ "target": "black__black.comments__contains_pragma_comment",
+ "target_file": "research_projects/black/src/black/comments.py",
+ "function": "contains_pragma_comment",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_contains_pragma_comment_01_normal_example": "passed",
+  "test_contains_pragma_comment_02_list_of_numbers_comment_list": "passed",
+  "test_contains_pragma_comment_03_list_of_texts_comment_list": "passed",
+  "test_contains_pragma_comment_04_none_input_comment_list": "passed",
+  "test_contains_pragma_comment_05_single_element_comment_list": "passed",
+  "test_contains_pragma_comment_06_duplicate_elements_comment_list": "passed",
+  "test_contains_pragma_comment_additional_07_edge_collection_comment_list": "passed",
+  "test_contains_pragma_comment_additional_08_edge_collection_comment_list": "passed",
+  "test_contains_pragma_comment_additional_09_edge_collection_comment_list": "passed",
+  "test_contains_pragma_comment_additional_10_edge_collection_comment_list": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 1222,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 1222,
+   "desc": "'# type:' -> 'XX# type:XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 1222,
+   "desc": "'# noqa' -> 'XX# noqaXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 1222,
+   "desc": "'# pylint:' -> 'XX# pylint:XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 1223,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 1223,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "RVR",
+   "line": 1225,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_contains_pragma_comment_01_normal_example"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 1225,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_contains_pragma_comment_01_normal_example"
+   ]
+  }
+ ],
+ "mutants_generated": 8
+}

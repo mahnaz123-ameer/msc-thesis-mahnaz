@@ -1,0 +1,136 @@
+{
+ "key": "93ed9d053729f9219d7917c9de68626b2d910fec",
+ "module": "claude/05_ride_sharing/test_05_ride_sharing__driver__is_driver_eligible_for_ride.py",
+ "target": "05_ride_sharing__driver__is_driver_eligible_for_ride",
+ "target_file": "research_projects/05_ride_sharing/driver.py",
+ "function": "is_driver_eligible_for_ride",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_eligible": "passed",
+  "test_not_eligible[0]": "passed",
+  "test_not_eligible[1]": "passed",
+  "test_not_eligible[2]": "passed",
+  "test_not_eligible[3]": "passed",
+  "test_unknown_driver": "passed",
+  "test_empty_drivers": "passed",
+  "test_does_not_mutate": "passed",
+  "test_missing_key_raises": "passed",
+  "test_none_drivers_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 97,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_eligible",
+    "test_unknown_driver",
+    "test_empty_drivers",
+    "test_missing_key_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 97,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_eligible",
+    "test_unknown_driver",
+    "test_empty_drivers",
+    "test_missing_key_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 98,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_driver",
+    "test_empty_drivers"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 98,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_driver",
+    "test_empty_drivers"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 100,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_eligible",
+    "test_missing_key_raises"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "LCR",
+   "line": 100,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_not_eligible[0]",
+    "test_not_eligible[1]",
+    "test_not_eligible[2]",
+    "test_missing_key_raises"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 100,
+   "desc": "'verified' -> 'XXverifiedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_eligible",
+    "test_not_eligible[0]",
+    "test_not_eligible[1]",
+    "test_not_eligible[2]",
+    "test_not_eligible[3]",
+    "test_does_not_mutate"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 100,
+   "desc": "'active' -> 'XXactiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_eligible",
+    "test_not_eligible[1]",
+    "test_not_eligible[2]",
+    "test_does_not_mutate"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 100,
+   "desc": "'online' -> 'XXonlineXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_eligible",
+    "test_not_eligible[2]",
+    "test_does_not_mutate"
+   ]
+  }
+ ],
+ "mutants_generated": 9
+}

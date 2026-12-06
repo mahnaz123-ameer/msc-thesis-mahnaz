@@ -1,0 +1,80 @@
+{
+ "key": "8c7ac98796213c59fae12608d265233b9c029dee",
+ "module": "claude/black/test_black__black_handle_ipynb_magics__replace_cell_magics.py",
+ "target": "black__black.handle_ipynb_magics__replace_cell_magics",
+ "target_file": "research_projects/black/src/black/handle_ipynb_magics.py",
+ "function": "replace_cell_magics",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_no_cell_magic_returns_source_unchanged": "passed",
+  "test_empty_source": "passed",
+  "test_cell_magic_replaced_with_token": "passed",
+  "test_mask_not_present_in_original_source": "passed",
+  "test_cell_magic_without_params": "passed",
+  "test_regular_line_magic_not_treated_as_cell_magic": "passed",
+  "test_returns_tuple_of_str_and_list": "passed",
+  "test_invalid_python_raises_syntax_error": "passed",
+  "test_non_string_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 260,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_no_cell_magic_returns_source_unchanged",
+    "test_empty_source",
+    "test_cell_magic_replaced_with_token",
+    "test_mask_not_present_in_original_source",
+    "test_cell_magic_without_params",
+    "test_regular_line_magic_not_treated_as_cell_magic",
+    "test_returns_tuple_of_str_and_list"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 260,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": [
+    "test_no_cell_magic_returns_source_unchanged",
+    "test_empty_source",
+    "test_cell_magic_replaced_with_token",
+    "test_mask_not_present_in_original_source",
+    "test_cell_magic_without_params",
+    "test_regular_line_magic_not_treated_as_cell_magic",
+    "test_returns_tuple_of_str_and_list"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 261,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_no_cell_magic_returns_source_unchanged",
+    "test_empty_source",
+    "test_regular_line_magic_not_treated_as_cell_magic",
+    "test_returns_tuple_of_str_and_list"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "RVR",
+   "line": 265,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_cell_magic_replaced_with_token",
+    "test_mask_not_present_in_original_source",
+    "test_cell_magic_without_params"
+   ]
+  }
+ ],
+ "mutants_generated": 4
+}

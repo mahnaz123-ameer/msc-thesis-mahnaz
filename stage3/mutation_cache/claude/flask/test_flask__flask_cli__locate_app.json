@@ -1,0 +1,166 @@
+{
+ "key": "4ef4eeb76959b88c82ada32de23b6d22ee80251e",
+ "module": "claude/flask/test_flask__flask_cli__locate_app.py",
+ "target": "flask__flask.cli__locate_app",
+ "target_file": "research_projects/flask/src/flask/cli.py",
+ "function": "locate_app",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_finds_app_attribute": "passed",
+  "test_finds_application_attribute": "passed",
+  "test_finds_single_flask_instance_any_name": "passed",
+  "test_multiple_instances_raise": "passed",
+  "test_factory_create_app": "passed",
+  "test_factory_make_app": "passed",
+  "test_explicit_app_name": "passed",
+  "test_explicit_factory_call": "passed",
+  "test_explicit_factory_call_with_args": "passed",
+  "test_explicit_name_not_found": "passed",
+  "test_explicit_name_not_flask": "passed",
+  "test_explicit_invalid_syntax": "passed",
+  "test_explicit_non_literal_args": "passed",
+  "test_no_app_in_module_raises": "passed",
+  "test_module_not_found_raises": "passed",
+  "test_module_not_found_no_raise_returns_none": "passed",
+  "test_module_not_found_no_raise_keyword": "passed",
+  "test_factory_with_wrong_signature_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 242,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_module_not_found_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "COI",
+   "line": 249,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_module_not_found_no_raise_returns_none",
+    "test_module_not_found_no_raise_keyword"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 249,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_module_not_found_raises",
+    "test_module_not_found_no_raise_returns_none",
+    "test_module_not_found_no_raise_keyword"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 249,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_module_not_found_raises",
+    "test_module_not_found_no_raise_returns_none",
+    "test_module_not_found_no_raise_keyword"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "COI",
+   "line": 254,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_module_not_found_raises",
+    "test_module_not_found_no_raise_returns_none",
+    "test_module_not_found_no_raise_keyword"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 261,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_finds_app_attribute",
+    "test_finds_application_attribute",
+    "test_finds_single_flask_instance_any_name",
+    "test_multiple_instances_raise",
+    "test_factory_create_app",
+    "test_factory_make_app",
+    "test_explicit_app_name",
+    "test_explicit_factory_call",
+    "test_explicit_factory_call_with_args",
+    "test_explicit_name_not_found",
+    "test_explicit_invalid_syntax",
+    "test_no_app_in_module_raises",
+    "test_factory_with_wrong_signature_raises"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 261,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": [
+    "test_finds_app_attribute",
+    "test_finds_application_attribute",
+    "test_finds_single_flask_instance_any_name",
+    "test_multiple_instances_raise",
+    "test_factory_create_app",
+    "test_factory_make_app",
+    "test_explicit_app_name",
+    "test_explicit_factory_call",
+    "test_explicit_factory_call_with_args",
+    "test_explicit_name_not_found",
+    "test_explicit_invalid_syntax",
+    "test_no_app_in_module_raises",
+    "test_factory_with_wrong_signature_raises"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 262,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_finds_app_attribute",
+    "test_finds_application_attribute",
+    "test_finds_single_flask_instance_any_name",
+    "test_multiple_instances_raise",
+    "test_factory_create_app",
+    "test_factory_make_app",
+    "test_no_app_in_module_raises",
+    "test_factory_with_wrong_signature_raises"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "RVR",
+   "line": 264,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_explicit_app_name",
+    "test_explicit_factory_call",
+    "test_explicit_factory_call_with_args",
+    "test_explicit_name_not_found",
+    "test_explicit_name_not_flask",
+    "test_explicit_invalid_syntax",
+    "test_explicit_non_literal_args"
+   ]
+  }
+ ],
+ "mutants_generated": 9
+}

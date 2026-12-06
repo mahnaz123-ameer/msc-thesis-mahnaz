@@ -1,0 +1,65 @@
+{
+ "key": "2bfc10a0e0537a5e1c26c3a3f32d02d265c2d3b3",
+ "module": "chatgpt/httpx/test_httpx__httpx__content__encode_html.py",
+ "target": "httpx__httpx._content__encode_html",
+ "target_file": "research_projects/httpx/httpx/_content.py",
+ "function": "encode_html",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_encode_html_case_1": "passed",
+  "test_encode_html_case_2": "passed",
+  "test_encode_html_case_3": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 169,
+   "desc": "'utf-8' -> 'XXutf-8XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_encode_html_case_1",
+    "test_encode_html_case_2",
+    "test_encode_html_case_3"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 171,
+   "desc": "'text/html; charset=utf-8' -> 'XXtext/html; charset=utf-8XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 172,
+   "desc": "'Content-Length' -> 'XXContent-LengthXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 172,
+   "desc": "'Content-Type' -> 'XXContent-TypeXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 173,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_encode_html_case_1",
+    "test_encode_html_case_2",
+    "test_encode_html_case_3"
+   ]
+  }
+ ],
+ "mutants_generated": 5
+}

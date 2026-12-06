@@ -1,0 +1,196 @@
+{
+ "key": "6c620958badc91c841c1b997a15260576316e35a",
+ "module": "claude/01_university_management/test_01_university_management__fees__calculate_tuition_fee.py",
+ "target": "01_university_management__fees__calculate_tuition_fee",
+ "target_file": "research_projects/01_university_management/fees.py",
+ "function": "calculate_tuition_fee",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_default_fee_per_credit": "passed",
+  "test_single_credit": "passed",
+  "test_zero_credits": "passed",
+  "test_custom_fee_per_credit": "passed",
+  "test_zero_fee_per_credit": "passed",
+  "test_fractional_credit_hours": "passed",
+  "test_large_credit_hours": "passed",
+  "test_negative_credit_hours_returns_none": "passed",
+  "test_small_negative_credit_hours_returns_none": "passed",
+  "test_none_credit_hours_raises": "passed",
+  "test_string_credit_hours_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 7,
+   "desc": "5000 -> 5001",
+   "status": "ok",
+   "killed_by": [
+    "test_default_fee_per_credit",
+    "test_single_credit",
+    "test_fractional_credit_hours",
+    "test_large_credit_hours"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 7,
+   "desc": "5000 -> 4999",
+   "status": "ok",
+   "killed_by": [
+    "test_default_fee_per_credit",
+    "test_single_credit",
+    "test_fractional_credit_hours",
+    "test_large_credit_hours"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 9,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_default_fee_per_credit",
+    "test_single_credit",
+    "test_zero_credits",
+    "test_custom_fee_per_credit",
+    "test_zero_fee_per_credit",
+    "test_fractional_credit_hours",
+    "test_large_credit_hours",
+    "test_negative_credit_hours_returns_none",
+    "test_small_negative_credit_hours_returns_none"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 9,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_credits"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 9,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_default_fee_per_credit",
+    "test_single_credit",
+    "test_custom_fee_per_credit",
+    "test_zero_fee_per_credit",
+    "test_fractional_credit_hours",
+    "test_large_credit_hours",
+    "test_negative_credit_hours_returns_none",
+    "test_small_negative_credit_hours_returns_none"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 9,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_default_fee_per_credit",
+    "test_single_credit",
+    "test_zero_credits",
+    "test_custom_fee_per_credit",
+    "test_zero_fee_per_credit",
+    "test_fractional_credit_hours",
+    "test_large_credit_hours",
+    "test_negative_credit_hours_returns_none",
+    "test_small_negative_credit_hours_returns_none"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 9,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_credits",
+    "test_negative_credit_hours_returns_none",
+    "test_small_negative_credit_hours_returns_none",
+    "test_string_credit_hours_raises"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 9,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_default_fee_per_credit",
+    "test_single_credit",
+    "test_custom_fee_per_credit",
+    "test_zero_fee_per_credit",
+    "test_fractional_credit_hours",
+    "test_large_credit_hours",
+    "test_none_credit_hours_raises",
+    "test_string_credit_hours_raises"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 9,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_credits"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 9,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_credit_hours_returns_none",
+    "test_small_negative_credit_hours_returns_none"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "RVR",
+   "line": 11,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_default_fee_per_credit",
+    "test_single_credit",
+    "test_zero_credits",
+    "test_custom_fee_per_credit",
+    "test_zero_fee_per_credit",
+    "test_fractional_credit_hours",
+    "test_large_credit_hours"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "AOR",
+   "line": 11,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_default_fee_per_credit",
+    "test_single_credit",
+    "test_custom_fee_per_credit",
+    "test_zero_fee_per_credit",
+    "test_fractional_credit_hours",
+    "test_large_credit_hours"
+   ]
+  }
+ ],
+ "mutants_generated": 12
+}

@@ -1,0 +1,120 @@
+{
+ "key": "fda598a814caf401558b5aa5a9f089f475e4c662",
+ "module": "chatgpt/02_banking_system/test_02_banking_system__fraud__unflag_account.py",
+ "target": "02_banking_system__fraud__unflag_account",
+ "target_file": "research_projects/02_banking_system/fraud.py",
+ "function": "unflag_account",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_unflag_account_case_1": "passed",
+  "test_unflag_account_case_2": "passed",
+  "test_unflag_account_case_3": "passed",
+  "test_unflag_account_case_4": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 59,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_unflag_account_case_2",
+    "test_unflag_account_case_3",
+    "test_unflag_account_case_4"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 59,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_unflag_account_case_2",
+    "test_unflag_account_case_3",
+    "test_unflag_account_case_4"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 60,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_unflag_account_case_2",
+    "test_unflag_account_case_3",
+    "test_unflag_account_case_4"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 60,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 60,
+   "desc": "'Account not found' -> 'XXAccount not foundXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 61,
+   "desc": "'flagged' -> 'XXflaggedXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 61,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 62,
+   "desc": "'flag_reason' -> 'XXflag_reasonXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "RVR",
+   "line": 63,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_unflag_account_case_1"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 63,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 63,
+   "desc": "'Account unflagged' -> 'XXAccount unflaggedXX'",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 11
+}

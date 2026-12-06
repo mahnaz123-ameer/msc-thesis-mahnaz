@@ -1,0 +1,322 @@
+{
+ "key": "c556e81067fcfe0424f552c15651323e944c0e2f",
+ "module": "gemini/05_ride_sharing/test_05_ride_sharing__fare__calculate_cancellation_fee.py",
+ "target": "05_ride_sharing__fare__calculate_cancellation_fee",
+ "target_file": "research_projects/05_ride_sharing/fare.py",
+ "function": "calculate_cancellation_fee",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_standard_policy": "passed",
+  "test_none_policy": "passed",
+  "test_after_accept_policy": "passed",
+  "test_after_start_policy": "passed",
+  "test_invalid_policy": "passed",
+  "test_zero_fare": "passed",
+  "test_negative_fare": "passed",
+  "test_float_fare": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 96,
+   "desc": "'standard' -> 'XXstandardXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_policy"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "COI",
+   "line": 98,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_policy",
+    "test_after_accept_policy",
+    "test_after_start_policy",
+    "test_zero_fare",
+    "test_negative_fare",
+    "test_float_fare"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 98,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_fare"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 98,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_policy",
+    "test_after_accept_policy",
+    "test_after_start_policy",
+    "test_zero_fare",
+    "test_negative_fare",
+    "test_float_fare"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 98,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_policy",
+    "test_after_accept_policy",
+    "test_after_start_policy",
+    "test_negative_fare",
+    "test_float_fare"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 98,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_fare"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 98,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_policy",
+    "test_after_accept_policy",
+    "test_after_start_policy",
+    "test_zero_fare",
+    "test_float_fare"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 98,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_float_fare"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 98,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_fare"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "RVR",
+   "line": 99,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_fare",
+    "test_negative_fare"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 99,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_fare",
+    "test_negative_fare"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 99,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_fare",
+    "test_negative_fare"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 100,
+   "desc": "'none' -> 'XXnoneXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 100,
+   "desc": "'standard' -> 'XXstandardXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_policy",
+    "test_float_fare"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 100,
+   "desc": "'after_accept' -> 'XXafter_acceptXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_after_accept_policy"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 100,
+   "desc": "'after_start' -> 'XXafter_startXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_after_start_policy",
+    "test_float_fare"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 100,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_none_policy"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 100,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_none_policy"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 100,
+   "desc": "20 -> 21",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_policy",
+    "test_float_fare"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 100,
+   "desc": "20 -> 19",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_policy",
+    "test_float_fare"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 100,
+   "desc": "30 -> 31",
+   "status": "ok",
+   "killed_by": [
+    "test_after_accept_policy"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 100,
+   "desc": "30 -> 29",
+   "status": "ok",
+   "killed_by": [
+    "test_after_accept_policy"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 100,
+   "desc": "50 -> 51",
+   "status": "ok",
+   "killed_by": [
+    "test_after_start_policy",
+    "test_float_fare"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 100,
+   "desc": "50 -> 49",
+   "status": "ok",
+   "killed_by": [
+    "test_after_start_policy",
+    "test_float_fare"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "RVR",
+   "line": 101,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_standard_policy",
+    "test_none_policy",
+    "test_after_accept_policy",
+    "test_after_start_policy",
+    "test_invalid_policy",
+    "test_float_fare"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 101,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_policy"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 101,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_policy"
+   ]
+  }
+ ],
+ "mutants_generated": 27
+}

@@ -1,0 +1,128 @@
+{
+ "key": "d7fb5ff518080dfa518aed07bad2a1e5cc31216f",
+ "module": "gemini/04_ecommerce_system/test_04_ecommerce_system__inventory__calculate_total_inventory_value.py",
+ "target": "04_ecommerce_system__inventory__calculate_total_inventory_value",
+ "target_file": "research_projects/04_ecommerce_system/inventory.py",
+ "function": "calculate_total_inventory_value",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_normal_inventory_value": "passed",
+  "test_missing_cost_defaults_to_zero": "passed",
+  "test_empty_inventory": "passed",
+  "test_empty_costs": "passed",
+  "test_zero_stock": "passed",
+  "test_floating_point_precision": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 87,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_inventory_value",
+    "test_missing_cost_defaults_to_zero",
+    "test_empty_inventory",
+    "test_empty_costs",
+    "test_zero_stock",
+    "test_floating_point_precision"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 87,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_inventory_value",
+    "test_missing_cost_defaults_to_zero",
+    "test_empty_inventory",
+    "test_empty_costs",
+    "test_zero_stock",
+    "test_floating_point_precision"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 89,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_missing_cost_defaults_to_zero",
+    "test_empty_costs"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 89,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_missing_cost_defaults_to_zero",
+    "test_empty_costs"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ASR",
+   "line": 90,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_inventory_value",
+    "test_missing_cost_defaults_to_zero",
+    "test_floating_point_precision"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "AOR",
+   "line": 90,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_inventory_value",
+    "test_missing_cost_defaults_to_zero",
+    "test_empty_costs",
+    "test_floating_point_precision"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "RVR",
+   "line": 91,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_inventory_value",
+    "test_missing_cost_defaults_to_zero",
+    "test_empty_inventory",
+    "test_empty_costs",
+    "test_zero_stock",
+    "test_floating_point_precision"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 91,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 91,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 9
+}

@@ -1,0 +1,316 @@
+{
+ "key": "906de5e7c1de467f084b612c7ea9b5614056136d",
+ "module": "chatgpt/03_hospital_management/test_03_hospital_management__billing__calculate_refund.py",
+ "target": "03_hospital_management__billing__calculate_refund",
+ "target_file": "research_projects/03_hospital_management/billing.py",
+ "function": "calculate_refund",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_calculate_refund_01_normal_example": "passed",
+  "test_calculate_refund_02_zero_advance_paid": "passed",
+  "test_calculate_refund_03_one_advance_paid": "passed",
+  "test_calculate_refund_04_advance_paid": "passed",
+  "test_calculate_refund_05_negative_advance_paid": "passed",
+  "test_calculate_refund_06_lower_boundary_advance_paid": "passed",
+  "test_calculate_refund_07_upper_boundary_advance_paid": "passed",
+  "test_calculate_refund_08_zero_services_rendered": "passed",
+  "test_calculate_refund_09_one_services_rendered": "passed",
+  "test_calculate_refund_10_services_rendered": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 101,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_refund_01_normal_example",
+    "test_calculate_refund_02_zero_advance_paid",
+    "test_calculate_refund_03_one_advance_paid",
+    "test_calculate_refund_04_advance_paid",
+    "test_calculate_refund_05_negative_advance_paid",
+    "test_calculate_refund_06_lower_boundary_advance_paid",
+    "test_calculate_refund_07_upper_boundary_advance_paid",
+    "test_calculate_refund_08_zero_services_rendered",
+    "test_calculate_refund_09_one_services_rendered",
+    "test_calculate_refund_10_services_rendered"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 101,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_refund_05_negative_advance_paid"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 101,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_refund_02_zero_advance_paid"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 101,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_refund_01_normal_example",
+    "test_calculate_refund_03_one_advance_paid",
+    "test_calculate_refund_04_advance_paid",
+    "test_calculate_refund_05_negative_advance_paid",
+    "test_calculate_refund_06_lower_boundary_advance_paid",
+    "test_calculate_refund_07_upper_boundary_advance_paid",
+    "test_calculate_refund_08_zero_services_rendered",
+    "test_calculate_refund_09_one_services_rendered",
+    "test_calculate_refund_10_services_rendered"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 101,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_refund_01_normal_example",
+    "test_calculate_refund_02_zero_advance_paid",
+    "test_calculate_refund_03_one_advance_paid",
+    "test_calculate_refund_04_advance_paid",
+    "test_calculate_refund_05_negative_advance_paid",
+    "test_calculate_refund_06_lower_boundary_advance_paid",
+    "test_calculate_refund_07_upper_boundary_advance_paid",
+    "test_calculate_refund_08_zero_services_rendered",
+    "test_calculate_refund_09_one_services_rendered",
+    "test_calculate_refund_10_services_rendered"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 101,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_refund_02_zero_advance_paid",
+    "test_calculate_refund_05_negative_advance_paid"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 101,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_refund_01_normal_example",
+    "test_calculate_refund_03_one_advance_paid",
+    "test_calculate_refund_04_advance_paid",
+    "test_calculate_refund_06_lower_boundary_advance_paid",
+    "test_calculate_refund_07_upper_boundary_advance_paid",
+    "test_calculate_refund_08_zero_services_rendered",
+    "test_calculate_refund_09_one_services_rendered",
+    "test_calculate_refund_10_services_rendered"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 101,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_refund_02_zero_advance_paid"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 101,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_refund_05_negative_advance_paid"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 101,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_refund_08_zero_services_rendered"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 101,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_refund_01_normal_example",
+    "test_calculate_refund_02_zero_advance_paid",
+    "test_calculate_refund_03_one_advance_paid",
+    "test_calculate_refund_04_advance_paid",
+    "test_calculate_refund_06_lower_boundary_advance_paid",
+    "test_calculate_refund_07_upper_boundary_advance_paid",
+    "test_calculate_refund_09_one_services_rendered",
+    "test_calculate_refund_10_services_rendered"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 101,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_refund_01_normal_example",
+    "test_calculate_refund_02_zero_advance_paid",
+    "test_calculate_refund_03_one_advance_paid",
+    "test_calculate_refund_04_advance_paid",
+    "test_calculate_refund_06_lower_boundary_advance_paid",
+    "test_calculate_refund_07_upper_boundary_advance_paid",
+    "test_calculate_refund_08_zero_services_rendered",
+    "test_calculate_refund_09_one_services_rendered",
+    "test_calculate_refund_10_services_rendered"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 101,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_refund_08_zero_services_rendered"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 101,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_refund_01_normal_example",
+    "test_calculate_refund_02_zero_advance_paid",
+    "test_calculate_refund_03_one_advance_paid",
+    "test_calculate_refund_04_advance_paid",
+    "test_calculate_refund_06_lower_boundary_advance_paid",
+    "test_calculate_refund_07_upper_boundary_advance_paid",
+    "test_calculate_refund_09_one_services_rendered",
+    "test_calculate_refund_10_services_rendered"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 101,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_refund_08_zero_services_rendered"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 101,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "RVR",
+   "line": 103,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_refund_01_normal_example",
+    "test_calculate_refund_02_zero_advance_paid",
+    "test_calculate_refund_03_one_advance_paid",
+    "test_calculate_refund_04_advance_paid",
+    "test_calculate_refund_06_lower_boundary_advance_paid",
+    "test_calculate_refund_07_upper_boundary_advance_paid",
+    "test_calculate_refund_08_zero_services_rendered",
+    "test_calculate_refund_09_one_services_rendered",
+    "test_calculate_refund_10_services_rendered"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 103,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_refund_01_normal_example",
+    "test_calculate_refund_02_zero_advance_paid",
+    "test_calculate_refund_03_one_advance_paid",
+    "test_calculate_refund_06_lower_boundary_advance_paid",
+    "test_calculate_refund_10_services_rendered"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 103,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_refund_02_zero_advance_paid",
+    "test_calculate_refund_03_one_advance_paid",
+    "test_calculate_refund_06_lower_boundary_advance_paid",
+    "test_calculate_refund_10_services_rendered"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "AOR",
+   "line": 103,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_refund_01_normal_example",
+    "test_calculate_refund_02_zero_advance_paid",
+    "test_calculate_refund_03_one_advance_paid",
+    "test_calculate_refund_04_advance_paid",
+    "test_calculate_refund_06_lower_boundary_advance_paid",
+    "test_calculate_refund_07_upper_boundary_advance_paid",
+    "test_calculate_refund_09_one_services_rendered",
+    "test_calculate_refund_10_services_rendered"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 103,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 103,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 22
+}

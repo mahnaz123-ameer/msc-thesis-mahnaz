@@ -1,0 +1,144 @@
+{
+ "key": "2da293c19d8d4d9ade52f76e0b81a6eee185da33",
+ "module": "chatgpt/03_hospital_management/test_03_hospital_management__billing__is_insurance_valid.py",
+ "target": "03_hospital_management__billing__is_insurance_valid",
+ "target_file": "research_projects/03_hospital_management/billing.py",
+ "function": "is_insurance_valid",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_is_insurance_valid_01_normal_example": "passed",
+  "test_is_insurance_valid_02_empty_insurance": "passed",
+  "test_is_insurance_valid_03_none_input_insurance": "passed",
+  "test_is_insurance_valid_04_unmatched_key_insurance": "passed",
+  "test_is_insurance_valid_05_empty_string_patient_id": "passed",
+  "test_is_insurance_valid_06_missing_value_patient_id": "passed",
+  "test_is_insurance_valid_07_none_input_patient_id": "passed",
+  "test_is_insurance_valid_08_alternate_value_patient_id": "passed",
+  "test_is_insurance_valid_09_empty_string_treatment_type": "passed",
+  "test_is_insurance_valid_10_missing_value_treatment_type": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 108,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_is_insurance_valid_02_empty_insurance",
+    "test_is_insurance_valid_04_unmatched_key_insurance",
+    "test_is_insurance_valid_05_empty_string_patient_id",
+    "test_is_insurance_valid_06_missing_value_patient_id",
+    "test_is_insurance_valid_07_none_input_patient_id",
+    "test_is_insurance_valid_08_alternate_value_patient_id"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 108,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_is_insurance_valid_02_empty_insurance",
+    "test_is_insurance_valid_04_unmatched_key_insurance",
+    "test_is_insurance_valid_05_empty_string_patient_id",
+    "test_is_insurance_valid_06_missing_value_patient_id",
+    "test_is_insurance_valid_07_none_input_patient_id",
+    "test_is_insurance_valid_08_alternate_value_patient_id"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 109,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_is_insurance_valid_02_empty_insurance",
+    "test_is_insurance_valid_04_unmatched_key_insurance",
+    "test_is_insurance_valid_05_empty_string_patient_id",
+    "test_is_insurance_valid_06_missing_value_patient_id",
+    "test_is_insurance_valid_07_none_input_patient_id",
+    "test_is_insurance_valid_08_alternate_value_patient_id"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 109,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_is_insurance_valid_02_empty_insurance",
+    "test_is_insurance_valid_04_unmatched_key_insurance",
+    "test_is_insurance_valid_05_empty_string_patient_id",
+    "test_is_insurance_valid_06_missing_value_patient_id",
+    "test_is_insurance_valid_07_none_input_patient_id",
+    "test_is_insurance_valid_08_alternate_value_patient_id"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 111,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_is_insurance_valid_01_normal_example",
+    "test_is_insurance_valid_09_empty_string_treatment_type",
+    "test_is_insurance_valid_10_missing_value_treatment_type"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "LCR",
+   "line": 111,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_is_insurance_valid_01_normal_example",
+    "test_is_insurance_valid_09_empty_string_treatment_type",
+    "test_is_insurance_valid_10_missing_value_treatment_type"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 111,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_is_insurance_valid_01_normal_example",
+    "test_is_insurance_valid_09_empty_string_treatment_type",
+    "test_is_insurance_valid_10_missing_value_treatment_type"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 111,
+   "desc": "'covered_treatments' -> 'XXcovered_treatmentsXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 111,
+   "desc": "'active' -> 'XXactiveXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 111,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 10
+}

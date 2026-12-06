@@ -1,0 +1,82 @@
+{
+ "key": "98113a5f9c98e24c9af896f6db77563433212714",
+ "module": "claude/02_banking_system/test_02_banking_system__account__calculate_total_deposits.py",
+ "target": "02_banking_system__account__calculate_total_deposits",
+ "target_file": "research_projects/02_banking_system/account.py",
+ "function": "calculate_total_deposits",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_sums_active_accounts_only": "passed",
+  "test_single_active_account": "passed",
+  "test_all_inactive_returns_zero": "passed",
+  "test_empty_accounts_returns_zero": "passed",
+  "test_zero_balances": "passed",
+  "test_float_balances": "passed",
+  "test_negative_balance_is_included": "passed",
+  "test_does_not_mutate_input": "passed",
+  "test_missing_balance_key_on_active_raises": "passed",
+  "test_missing_balance_key_on_inactive_is_ignored": "passed",
+  "test_missing_active_key_raises": "passed",
+  "test_non_numeric_balance_raises": "passed",
+  "test_none_accounts_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 166,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_sums_active_accounts_only",
+    "test_single_active_account",
+    "test_all_inactive_returns_zero",
+    "test_empty_accounts_returns_zero",
+    "test_zero_balances",
+    "test_float_balances",
+    "test_negative_balance_is_included",
+    "test_missing_balance_key_on_active_raises",
+    "test_missing_balance_key_on_inactive_is_ignored",
+    "test_missing_active_key_raises",
+    "test_non_numeric_balance_raises",
+    "test_none_accounts_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 166,
+   "desc": "'balance' -> 'XXbalanceXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_sums_active_accounts_only",
+    "test_single_active_account",
+    "test_zero_balances",
+    "test_float_balances",
+    "test_negative_balance_is_included",
+    "test_does_not_mutate_input",
+    "test_non_numeric_balance_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 166,
+   "desc": "'active' -> 'XXactiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_sums_active_accounts_only",
+    "test_single_active_account",
+    "test_all_inactive_returns_zero",
+    "test_zero_balances",
+    "test_float_balances",
+    "test_negative_balance_is_included",
+    "test_does_not_mutate_input",
+    "test_missing_balance_key_on_inactive_is_ignored",
+    "test_non_numeric_balance_raises"
+   ]
+  }
+ ],
+ "mutants_generated": 3
+}

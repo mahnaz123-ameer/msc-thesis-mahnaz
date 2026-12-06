@@ -1,0 +1,431 @@
+{
+ "key": "ba35bd199eb0bd25c125c399ccf25593727d30c9",
+ "module": "claude/black/test_black__black_ranges__sanitized_lines.py",
+ "target": "black__black.ranges__sanitized_lines",
+ "target_file": "research_projects/black/src/black/ranges.py",
+ "function": "sanitized_lines",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_empty_source_returns_empty": "passed",
+  "test_empty_lines_returns_empty": "passed",
+  "test_valid_range_unchanged": "passed",
+  "test_end_clamped_to_line_count": "passed",
+  "test_start_clamped_to_one": "passed",
+  "test_zero_start_clamped": "passed",
+  "test_start_beyond_end_of_source_removed": "passed",
+  "test_start_equal_to_line_count_kept": "passed",
+  "test_end_less_than_start_removed": "passed",
+  "test_end_less_than_one_removed": "passed",
+  "test_no_trailing_newline_counts_last_line": "passed",
+  "test_single_line_no_newline": "passed",
+  "test_single_line_with_newline": "passed",
+  "test_multiple_ranges_mixed": "passed",
+  "test_order_preserved": "passed",
+  "test_only_newline_source": "passed",
+  "test_invalid_range_shape_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "UOD",
+   "line": 69,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_source_returns_empty",
+    "test_valid_range_unchanged",
+    "test_end_clamped_to_line_count",
+    "test_start_clamped_to_one",
+    "test_zero_start_clamped",
+    "test_start_equal_to_line_count_kept",
+    "test_no_trailing_newline_counts_last_line",
+    "test_single_line_no_newline",
+    "test_single_line_with_newline",
+    "test_multiple_ranges_mixed",
+    "test_order_preserved",
+    "test_only_newline_source",
+    "test_invalid_range_shape_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "RVR",
+   "line": 70,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_source_returns_empty"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 72,
+   "desc": "'\\n' -> 'XX\\nXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_range_unchanged",
+    "test_end_clamped_to_line_count",
+    "test_start_clamped_to_one",
+    "test_zero_start_clamped",
+    "test_start_equal_to_line_count_kept",
+    "test_no_trailing_newline_counts_last_line",
+    "test_single_line_with_newline",
+    "test_multiple_ranges_mixed",
+    "test_order_preserved",
+    "test_only_newline_source"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "UOD",
+   "line": 73,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_end_clamped_to_line_count",
+    "test_start_beyond_end_of_source_removed",
+    "test_no_trailing_newline_counts_last_line",
+    "test_single_line_no_newline",
+    "test_single_line_with_newline",
+    "test_multiple_ranges_mixed",
+    "test_only_newline_source"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 73,
+   "desc": "'\\n' -> 'XX\\nXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_end_clamped_to_line_count",
+    "test_start_beyond_end_of_source_removed",
+    "test_single_line_with_newline",
+    "test_multiple_ranges_mixed",
+    "test_only_newline_source"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ASR",
+   "line": 74,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_no_trailing_newline_counts_last_line",
+    "test_single_line_no_newline"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 74,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_no_trailing_newline_counts_last_line"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 74,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_no_trailing_newline_counts_last_line",
+    "test_single_line_no_newline"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "COI",
+   "line": 76,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_range_unchanged",
+    "test_end_clamped_to_line_count",
+    "test_start_clamped_to_one",
+    "test_zero_start_clamped",
+    "test_start_beyond_end_of_source_removed",
+    "test_start_equal_to_line_count_kept",
+    "test_no_trailing_newline_counts_last_line",
+    "test_single_line_no_newline",
+    "test_single_line_with_newline",
+    "test_multiple_ranges_mixed",
+    "test_order_preserved",
+    "test_only_newline_source"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 76,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_range_unchanged",
+    "test_end_clamped_to_line_count",
+    "test_start_clamped_to_one",
+    "test_zero_start_clamped",
+    "test_start_beyond_end_of_source_removed",
+    "test_no_trailing_newline_counts_last_line",
+    "test_single_line_with_newline",
+    "test_multiple_ranges_mixed",
+    "test_order_preserved",
+    "test_only_newline_source"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 76,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_range_unchanged",
+    "test_end_clamped_to_line_count",
+    "test_start_clamped_to_one",
+    "test_zero_start_clamped",
+    "test_start_beyond_end_of_source_removed",
+    "test_start_equal_to_line_count_kept",
+    "test_no_trailing_newline_counts_last_line",
+    "test_single_line_no_newline",
+    "test_single_line_with_newline",
+    "test_multiple_ranges_mixed",
+    "test_order_preserved",
+    "test_only_newline_source"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 76,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_start_equal_to_line_count_kept",
+    "test_single_line_no_newline",
+    "test_single_line_with_newline",
+    "test_order_preserved",
+    "test_only_newline_source"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 76,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_start_beyond_end_of_source_removed",
+    "test_start_equal_to_line_count_kept",
+    "test_single_line_no_newline",
+    "test_single_line_with_newline",
+    "test_multiple_ranges_mixed",
+    "test_order_preserved",
+    "test_only_newline_source"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 76,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_range_unchanged",
+    "test_end_clamped_to_line_count",
+    "test_start_clamped_to_one",
+    "test_zero_start_clamped",
+    "test_no_trailing_newline_counts_last_line",
+    "test_multiple_ranges_mixed",
+    "test_order_preserved"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "BCR",
+   "line": 77,
+   "desc": "Continue -> Break",
+   "status": "ok",
+   "killed_by": [
+    "test_multiple_ranges_mixed"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 79,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_range_unchanged",
+    "test_start_clamped_to_one",
+    "test_zero_start_clamped",
+    "test_no_trailing_newline_counts_last_line",
+    "test_single_line_no_newline",
+    "test_single_line_with_newline",
+    "test_multiple_ranges_mixed",
+    "test_order_preserved",
+    "test_only_newline_source"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 79,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_start_clamped_to_one",
+    "test_zero_start_clamped",
+    "test_end_less_than_one_removed"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "COI",
+   "line": 80,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_range_unchanged",
+    "test_end_clamped_to_line_count",
+    "test_start_clamped_to_one",
+    "test_zero_start_clamped",
+    "test_start_equal_to_line_count_kept",
+    "test_end_less_than_start_removed",
+    "test_end_less_than_one_removed",
+    "test_no_trailing_newline_counts_last_line",
+    "test_single_line_no_newline",
+    "test_single_line_with_newline",
+    "test_multiple_ranges_mixed",
+    "test_order_preserved",
+    "test_only_newline_source"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 80,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_start_clamped",
+    "test_start_equal_to_line_count_kept",
+    "test_single_line_no_newline",
+    "test_multiple_ranges_mixed",
+    "test_order_preserved",
+    "test_only_newline_source"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 80,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_range_unchanged",
+    "test_end_clamped_to_line_count",
+    "test_start_clamped_to_one",
+    "test_end_less_than_start_removed",
+    "test_end_less_than_one_removed",
+    "test_no_trailing_newline_counts_last_line",
+    "test_single_line_with_newline",
+    "test_multiple_ranges_mixed"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 80,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_range_unchanged",
+    "test_end_clamped_to_line_count",
+    "test_start_clamped_to_one",
+    "test_zero_start_clamped",
+    "test_start_equal_to_line_count_kept",
+    "test_end_less_than_start_removed",
+    "test_end_less_than_one_removed",
+    "test_no_trailing_newline_counts_last_line",
+    "test_single_line_no_newline",
+    "test_single_line_with_newline",
+    "test_multiple_ranges_mixed",
+    "test_order_preserved",
+    "test_only_newline_source"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 80,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_start_clamped",
+    "test_start_equal_to_line_count_kept",
+    "test_end_less_than_start_removed",
+    "test_end_less_than_one_removed",
+    "test_single_line_no_newline",
+    "test_multiple_ranges_mixed",
+    "test_order_preserved",
+    "test_only_newline_source"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "ROR",
+   "line": 80,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_range_unchanged",
+    "test_end_clamped_to_line_count",
+    "test_start_clamped_to_one",
+    "test_no_trailing_newline_counts_last_line",
+    "test_single_line_with_newline",
+    "test_multiple_ranges_mixed"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "BCR",
+   "line": 81,
+   "desc": "Continue -> Break",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m024",
+   "op": "RVR",
+   "line": 84,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_lines_returns_empty",
+    "test_valid_range_unchanged",
+    "test_end_clamped_to_line_count",
+    "test_start_clamped_to_one",
+    "test_zero_start_clamped",
+    "test_start_beyond_end_of_source_removed",
+    "test_start_equal_to_line_count_kept",
+    "test_end_less_than_start_removed",
+    "test_end_less_than_one_removed",
+    "test_no_trailing_newline_counts_last_line",
+    "test_single_line_no_newline",
+    "test_single_line_with_newline",
+    "test_multiple_ranges_mixed",
+    "test_order_preserved",
+    "test_only_newline_source"
+   ]
+  }
+ ],
+ "mutants_generated": 25
+}

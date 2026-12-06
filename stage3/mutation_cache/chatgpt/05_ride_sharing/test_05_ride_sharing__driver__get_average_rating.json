@@ -1,0 +1,142 @@
+{
+ "key": "cc08c582da160b15222bffa109f0719ba96fd1c7",
+ "module": "chatgpt/05_ride_sharing/test_05_ride_sharing__driver__get_average_rating.py",
+ "target": "05_ride_sharing__driver__get_average_rating",
+ "target_file": "research_projects/05_ride_sharing/driver.py",
+ "function": "get_average_rating",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_get_average_rating_01_normal_example": "passed",
+  "test_get_average_rating_02_empty_drivers": "passed",
+  "test_get_average_rating_03_none_input_drivers": "passed",
+  "test_get_average_rating_04_unmatched_key_drivers": "passed",
+  "test_get_average_rating_05_empty_string_driver_id": "passed",
+  "test_get_average_rating_06_missing_value_driver_id": "passed",
+  "test_get_average_rating_07_none_input_driver_id": "passed",
+  "test_get_average_rating_08_alternate_value_driver_id": "passed",
+  "test_get_average_rating_09_combined_boundary_inputs": "passed",
+  "test_get_average_rating_10_combined_boundary_inputs": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 87,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_get_average_rating_01_normal_example",
+    "test_get_average_rating_02_empty_drivers",
+    "test_get_average_rating_04_unmatched_key_drivers",
+    "test_get_average_rating_05_empty_string_driver_id",
+    "test_get_average_rating_06_missing_value_driver_id",
+    "test_get_average_rating_07_none_input_driver_id",
+    "test_get_average_rating_08_alternate_value_driver_id",
+    "test_get_average_rating_09_combined_boundary_inputs"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 87,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_get_average_rating_01_normal_example",
+    "test_get_average_rating_02_empty_drivers",
+    "test_get_average_rating_04_unmatched_key_drivers",
+    "test_get_average_rating_05_empty_string_driver_id",
+    "test_get_average_rating_06_missing_value_driver_id",
+    "test_get_average_rating_07_none_input_driver_id",
+    "test_get_average_rating_08_alternate_value_driver_id",
+    "test_get_average_rating_09_combined_boundary_inputs"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 89,
+   "desc": "'rating' -> 'XXratingXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_get_average_rating_01_normal_example"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "UOD",
+   "line": 90,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_get_average_rating_01_normal_example"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 91,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 91,
+   "desc": "5.0 -> 6.0",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 91,
+   "desc": "5.0 -> 4.0",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 92,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_average_rating_01_normal_example"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "AOR",
+   "line": 92,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_get_average_rating_01_normal_example"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 92,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_get_average_rating_01_normal_example"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 92,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_get_average_rating_01_normal_example"
+   ]
+  }
+ ],
+ "mutants_generated": 11
+}

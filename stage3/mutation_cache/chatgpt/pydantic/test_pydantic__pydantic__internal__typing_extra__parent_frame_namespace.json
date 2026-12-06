@@ -1,0 +1,178 @@
+{
+ "key": "10209c111a295484d17e4ba04eb1e477101c1312",
+ "module": "chatgpt/pydantic/test_pydantic__pydantic__internal__typing_extra__parent_frame_namespace.py",
+ "target": "pydantic__pydantic._internal._typing_extra__parent_frame_namespace",
+ "target_file": "research_projects/pydantic/pydantic/_internal/_typing_extra.py",
+ "function": "parent_frame_namespace",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_parent_depth_one_returns_callers_locals": "passed",
+  "test_parent_depth_zero_returns_a_mapping": "passed",
+  "test_default_depth_returns_namespace_or_none": "passed",
+  "test_force_true_returns_namespace_or_none": "passed",
+  "test_force_false_returns_namespace_or_none": "passed",
+  "test_none_force_value_is_treated_as_false": "passed",
+  "test_depth_two_returns_namespace_or_none": "passed",
+  "test_depth_three_returns_namespace_or_none": "passed",
+  "test_unreachable_frame_depth_raises_value_error": "passed",
+  "test_negative_frame_depth_returns_namespace_or_none": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 134,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 134,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 134,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m003",
+   "op": "COI",
+   "line": 175,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 175,
+   "desc": "'<generic parameters of' -> 'XX<generic parameters ofXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 186,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "RVR",
+   "line": 187,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "COI",
+   "line": 192,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_parent_depth_one_returns_callers_locals",
+    "test_parent_depth_zero_returns_a_mapping"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "LCR",
+   "line": 192,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 192,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": [
+    "test_parent_depth_one_returns_callers_locals",
+    "test_parent_depth_zero_returns_a_mapping"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 192,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 192,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 192,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_parent_depth_one_returns_callers_locals",
+    "test_parent_depth_zero_returns_a_mapping"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 192,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_parent_depth_one_returns_callers_locals",
+    "test_parent_depth_zero_returns_a_mapping"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 192,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_parent_depth_one_returns_callers_locals",
+    "test_parent_depth_zero_returns_a_mapping"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 192,
+   "desc": "'<module>' -> 'XX<module>XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "RVR",
+   "line": 195,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_parent_depth_one_returns_callers_locals",
+    "test_parent_depth_zero_returns_a_mapping"
+   ]
+  }
+ ],
+ "mutants_generated": 17
+}

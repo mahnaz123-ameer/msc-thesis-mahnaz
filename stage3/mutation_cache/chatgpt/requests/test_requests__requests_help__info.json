@@ -1,0 +1,479 @@
+{
+ "key": "f5012b11b6c17788b46e0b4391b536b91067b5e0",
+ "module": "chatgpt/requests/test_requests__requests_help__info.py",
+ "target": "requests__requests.help__info",
+ "target_file": "research_projects/requests/src/requests/help.py",
+ "function": "info",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_returns_expected_top_level_sections": "passed",
+  "test_platform_section_contains_system_and_release": "passed",
+  "test_implementation_has_name_and_version": "passed",
+  "test_urllib3_version_is_a_string": "passed",
+  "test_requests_version_is_reported": "passed",
+  "test_ssl_version_is_hex_string": "passed",
+  "test_platform_lookup_oserror_uses_unknown_values": "passed",
+  "test_platform_values_are_taken_from_platform_module": "passed",
+  "test_optional_dependency_sections_are_present": "passed",
+  "test_optional_dependency_versions_are_strings_or_none": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 71,
+   "desc": "'system' -> 'XXsystemXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_platform_section_contains_system_and_release",
+    "test_platform_values_are_taken_from_platform_module"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 72,
+   "desc": "'release' -> 'XXreleaseXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_platform_section_contains_system_and_release",
+    "test_platform_values_are_taken_from_platform_module"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 76,
+   "desc": "'system' -> 'XXsystemXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_platform_lookup_oserror_uses_unknown_values"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 77,
+   "desc": "'release' -> 'XXreleaseXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_platform_lookup_oserror_uses_unknown_values"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 76,
+   "desc": "'Unknown' -> 'XXUnknownXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_platform_lookup_oserror_uses_unknown_values"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 77,
+   "desc": "'Unknown' -> 'XXUnknownXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_platform_lookup_oserror_uses_unknown_values"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 81,
+   "desc": "'version' -> 'XXversionXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_urllib3_version_is_a_string"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 82,
+   "desc": "'version' -> 'XXversionXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 83,
+   "desc": "'version' -> 'XXversionXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_optional_dependency_versions_are_strings_or_none"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "COI",
+   "line": 84,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 85,
+   "desc": "'version' -> 'XXversionXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_optional_dependency_versions_are_strings_or_none"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "COI",
+   "line": 86,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_expected_top_level_sections",
+    "test_platform_section_contains_system_and_release",
+    "test_implementation_has_name_and_version",
+    "test_urllib3_version_is_a_string",
+    "test_requests_version_is_reported",
+    "test_ssl_version_is_hex_string",
+    "test_platform_lookup_oserror_uses_unknown_values",
+    "test_platform_values_are_taken_from_platform_module",
+    "test_optional_dependency_sections_are_present",
+    "test_optional_dependency_versions_are_strings_or_none"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 87,
+   "desc": "'version' -> 'XXversionXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 90,
+   "desc": "'version' -> 'XXversionXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_optional_dependency_versions_are_strings_or_none"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 91,
+   "desc": "'openssl_version' -> 'XXopenssl_versionXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 91,
+   "desc": "'' -> 'XXXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "COI",
+   "line": 93,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_expected_top_level_sections",
+    "test_platform_section_contains_system_and_release",
+    "test_implementation_has_name_and_version",
+    "test_urllib3_version_is_a_string",
+    "test_requests_version_is_reported",
+    "test_ssl_version_is_hex_string",
+    "test_platform_lookup_oserror_uses_unknown_values",
+    "test_platform_values_are_taken_from_platform_module",
+    "test_optional_dependency_sections_are_present",
+    "test_optional_dependency_versions_are_strings_or_none"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 95,
+   "desc": "'version' -> 'XXversionXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 96,
+   "desc": "'openssl_version' -> 'XXopenssl_versionXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 99,
+   "desc": "'version' -> 'XXversionXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_optional_dependency_versions_are_strings_or_none"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 99,
+   "desc": "'__version__' -> 'XX__version__XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 99,
+   "desc": "'' -> 'XXXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 102,
+   "desc": "'version' -> 'XXversionXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_optional_dependency_versions_are_strings_or_none"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 102,
+   "desc": "'__version__' -> 'XX__version__XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 102,
+   "desc": "'' -> 'XXXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 106,
+   "desc": "'version' -> 'XXversionXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_ssl_version_is_hex_string"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "COI",
+   "line": 106,
+   "desc": "negate IfExp condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m027",
+   "op": "ROR",
+   "line": 106,
+   "desc": "IsNot -> Is",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 106,
+   "desc": "'' -> 'XXXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m029",
+   "op": "RVR",
+   "line": 108,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_expected_top_level_sections",
+    "test_platform_section_contains_system_and_release",
+    "test_implementation_has_name_and_version",
+    "test_urllib3_version_is_a_string",
+    "test_requests_version_is_reported",
+    "test_ssl_version_is_hex_string",
+    "test_platform_lookup_oserror_uses_unknown_values",
+    "test_platform_values_are_taken_from_platform_module",
+    "test_optional_dependency_sections_are_present",
+    "test_optional_dependency_versions_are_strings_or_none"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "CRP",
+   "line": 109,
+   "desc": "'platform' -> 'XXplatformXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_expected_top_level_sections",
+    "test_platform_section_contains_system_and_release",
+    "test_platform_lookup_oserror_uses_unknown_values",
+    "test_platform_values_are_taken_from_platform_module"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "CRP",
+   "line": 110,
+   "desc": "'implementation' -> 'XXimplementationXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_expected_top_level_sections",
+    "test_implementation_has_name_and_version"
+   ]
+  },
+  {
+   "id": "m032",
+   "op": "CRP",
+   "line": 111,
+   "desc": "'system_ssl' -> 'XXsystem_sslXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_expected_top_level_sections",
+    "test_ssl_version_is_hex_string"
+   ]
+  },
+  {
+   "id": "m033",
+   "op": "CRP",
+   "line": 112,
+   "desc": "'using_pyopenssl' -> 'XXusing_pyopensslXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m034",
+   "op": "CRP",
+   "line": 113,
+   "desc": "'using_charset_normalizer' -> 'XXusing_charset_normalizerXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m035",
+   "op": "CRP",
+   "line": 114,
+   "desc": "'pyOpenSSL' -> 'XXpyOpenSSLXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_optional_dependency_sections_are_present",
+    "test_optional_dependency_versions_are_strings_or_none"
+   ]
+  },
+  {
+   "id": "m036",
+   "op": "CRP",
+   "line": 115,
+   "desc": "'urllib3' -> 'XXurllib3XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_expected_top_level_sections",
+    "test_urllib3_version_is_a_string"
+   ]
+  },
+  {
+   "id": "m037",
+   "op": "CRP",
+   "line": 116,
+   "desc": "'chardet' -> 'XXchardetXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_optional_dependency_sections_are_present",
+    "test_optional_dependency_versions_are_strings_or_none"
+   ]
+  },
+  {
+   "id": "m038",
+   "op": "CRP",
+   "line": 117,
+   "desc": "'charset_normalizer' -> 'XXcharset_normalizerXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_optional_dependency_sections_are_present",
+    "test_optional_dependency_versions_are_strings_or_none"
+   ]
+  },
+  {
+   "id": "m039",
+   "op": "CRP",
+   "line": 118,
+   "desc": "'cryptography' -> 'XXcryptographyXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_optional_dependency_sections_are_present",
+    "test_optional_dependency_versions_are_strings_or_none"
+   ]
+  },
+  {
+   "id": "m040",
+   "op": "CRP",
+   "line": 119,
+   "desc": "'idna' -> 'XXidnaXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_optional_dependency_sections_are_present",
+    "test_optional_dependency_versions_are_strings_or_none"
+   ]
+  },
+  {
+   "id": "m041",
+   "op": "CRP",
+   "line": 120,
+   "desc": "'requests' -> 'XXrequestsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_expected_top_level_sections",
+    "test_requests_version_is_reported"
+   ]
+  },
+  {
+   "id": "m042",
+   "op": "ROR",
+   "line": 112,
+   "desc": "IsNot -> Is",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m043",
+   "op": "ROR",
+   "line": 113,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m044",
+   "op": "CRP",
+   "line": 121,
+   "desc": "'version' -> 'XXversionXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_requests_version_is_reported"
+   ]
+  }
+ ],
+ "mutants_generated": 45
+}

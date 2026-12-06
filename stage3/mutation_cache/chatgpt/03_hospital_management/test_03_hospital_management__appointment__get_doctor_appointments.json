@@ -1,0 +1,185 @@
+{
+ "key": "38484e7eb67238900b5843e4f925be2467af856e",
+ "module": "chatgpt/03_hospital_management/test_03_hospital_management__appointment__get_doctor_appointments.py",
+ "target": "03_hospital_management__appointment__get_doctor_appointments",
+ "target_file": "research_projects/03_hospital_management/appointment.py",
+ "function": "get_doctor_appointments",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_get_doctor_appointments_01_normal_example": "passed",
+  "test_get_doctor_appointments_02_empty_appointments": "passed",
+  "test_get_doctor_appointments_03_none_input_appointments": "passed",
+  "test_get_doctor_appointments_04_unmatched_key_appointments": "passed",
+  "test_get_doctor_appointments_05_empty_string_doctor_id": "passed",
+  "test_get_doctor_appointments_06_missing_value_doctor_id": "passed",
+  "test_get_doctor_appointments_07_none_input_doctor_id": "passed",
+  "test_get_doctor_appointments_08_alternate_value_doctor_id": "passed",
+  "test_get_doctor_appointments_09_default_date": "passed",
+  "test_get_doctor_appointments_10_empty_string_date": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "ROR",
+   "line": 75,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_get_doctor_appointments_01_normal_example",
+    "test_get_doctor_appointments_06_missing_value_doctor_id",
+    "test_get_doctor_appointments_07_none_input_doctor_id",
+    "test_get_doctor_appointments_08_alternate_value_doctor_id",
+    "test_get_doctor_appointments_09_default_date",
+    "test_get_doctor_appointments_10_empty_string_date"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 75,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_get_doctor_appointments_06_missing_value_doctor_id",
+    "test_get_doctor_appointments_07_none_input_doctor_id",
+    "test_get_doctor_appointments_08_alternate_value_doctor_id"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 75,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_get_doctor_appointments_01_normal_example",
+    "test_get_doctor_appointments_05_empty_string_doctor_id",
+    "test_get_doctor_appointments_07_none_input_doctor_id",
+    "test_get_doctor_appointments_09_default_date",
+    "test_get_doctor_appointments_10_empty_string_date"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 75,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_get_doctor_appointments_05_empty_string_doctor_id",
+    "test_get_doctor_appointments_07_none_input_doctor_id"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 75,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_get_doctor_appointments_01_normal_example",
+    "test_get_doctor_appointments_05_empty_string_doctor_id",
+    "test_get_doctor_appointments_06_missing_value_doctor_id",
+    "test_get_doctor_appointments_07_none_input_doctor_id",
+    "test_get_doctor_appointments_08_alternate_value_doctor_id",
+    "test_get_doctor_appointments_09_default_date",
+    "test_get_doctor_appointments_10_empty_string_date"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 75,
+   "desc": "'doctor_id' -> 'XXdoctor_idXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_get_doctor_appointments_01_normal_example",
+    "test_get_doctor_appointments_05_empty_string_doctor_id",
+    "test_get_doctor_appointments_06_missing_value_doctor_id",
+    "test_get_doctor_appointments_07_none_input_doctor_id",
+    "test_get_doctor_appointments_08_alternate_value_doctor_id",
+    "test_get_doctor_appointments_09_default_date",
+    "test_get_doctor_appointments_10_empty_string_date"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "COI",
+   "line": 76,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_get_doctor_appointments_01_normal_example",
+    "test_get_doctor_appointments_09_default_date",
+    "test_get_doctor_appointments_10_empty_string_date"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 77,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 77,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 77,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 77,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 77,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 77,
+   "desc": "'date' -> 'XXdateXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "RVR",
+   "line": 78,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_doctor_appointments_01_normal_example",
+    "test_get_doctor_appointments_02_empty_appointments",
+    "test_get_doctor_appointments_05_empty_string_doctor_id",
+    "test_get_doctor_appointments_06_missing_value_doctor_id",
+    "test_get_doctor_appointments_07_none_input_doctor_id",
+    "test_get_doctor_appointments_08_alternate_value_doctor_id",
+    "test_get_doctor_appointments_09_default_date",
+    "test_get_doctor_appointments_10_empty_string_date"
+   ]
+  }
+ ],
+ "mutants_generated": 14
+}

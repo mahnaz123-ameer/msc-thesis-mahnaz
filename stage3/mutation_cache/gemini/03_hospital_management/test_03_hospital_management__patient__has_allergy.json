@@ -1,0 +1,107 @@
+{
+ "key": "477d8e187d46a3b2649521a431882f84de5f507d",
+ "module": "gemini/03_hospital_management/test_03_hospital_management__patient__has_allergy.py",
+ "target": "03_hospital_management__patient__has_allergy",
+ "target_file": "research_projects/03_hospital_management/patient.py",
+ "function": "has_allergy",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_has_allergy_true": "passed",
+  "test_has_allergy_false_substance_not_present": "passed",
+  "test_has_allergy_patient_not_found": "passed",
+  "test_has_allergy_empty_patients": "passed",
+  "test_has_allergy_empty_allergies_list": "passed",
+  "test_has_allergy_case_sensitivity": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 71,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_has_allergy_true",
+    "test_has_allergy_patient_not_found",
+    "test_has_allergy_empty_patients",
+    "test_has_allergy_case_sensitivity"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 71,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_has_allergy_true",
+    "test_has_allergy_patient_not_found",
+    "test_has_allergy_empty_patients",
+    "test_has_allergy_case_sensitivity"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 72,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_has_allergy_patient_not_found",
+    "test_has_allergy_empty_patients"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 72,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_has_allergy_patient_not_found",
+    "test_has_allergy_empty_patients"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 73,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_has_allergy_true",
+    "test_has_allergy_false_substance_not_present",
+    "test_has_allergy_empty_allergies_list",
+    "test_has_allergy_case_sensitivity"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 73,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_has_allergy_true",
+    "test_has_allergy_false_substance_not_present",
+    "test_has_allergy_empty_allergies_list",
+    "test_has_allergy_case_sensitivity"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 73,
+   "desc": "'allergies' -> 'XXallergiesXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_has_allergy_true",
+    "test_has_allergy_false_substance_not_present",
+    "test_has_allergy_empty_allergies_list",
+    "test_has_allergy_case_sensitivity"
+   ]
+  }
+ ],
+ "mutants_generated": 7
+}

@@ -1,0 +1,209 @@
+{
+ "key": "f71238e669195f497b54c145aae35bd6c17aa876",
+ "module": "chatgpt/01_university_management/test_01_university_management__attendance__calculate_shortage.py",
+ "target": "01_university_management__attendance__calculate_shortage",
+ "target_file": "research_projects/01_university_management/attendance.py",
+ "function": "calculate_shortage",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_calculate_shortage_01_normal_example": "passed",
+  "test_calculate_shortage_02_empty_records": "passed",
+  "test_calculate_shortage_03_none_input_records": "passed",
+  "test_calculate_shortage_04_unmatched_key_records": "passed",
+  "test_calculate_shortage_05_empty_string_student_id": "passed",
+  "test_calculate_shortage_06_missing_value_student_id": "passed",
+  "test_calculate_shortage_07_none_input_student_id": "passed",
+  "test_calculate_shortage_08_alternate_value_student_id": "passed",
+  "test_calculate_shortage_09_empty_string_course_id": "passed",
+  "test_calculate_shortage_10_missing_value_course_id": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 87,
+   "desc": "75 -> 76",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 87,
+   "desc": "75 -> 74",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 89,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m003",
+   "op": "LCR",
+   "line": 89,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_shortage_02_empty_records",
+    "test_calculate_shortage_04_unmatched_key_records",
+    "test_calculate_shortage_05_empty_string_student_id",
+    "test_calculate_shortage_06_missing_value_student_id",
+    "test_calculate_shortage_07_none_input_student_id",
+    "test_calculate_shortage_08_alternate_value_student_id"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 89,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_shortage_02_empty_records",
+    "test_calculate_shortage_04_unmatched_key_records",
+    "test_calculate_shortage_05_empty_string_student_id",
+    "test_calculate_shortage_06_missing_value_student_id",
+    "test_calculate_shortage_07_none_input_student_id",
+    "test_calculate_shortage_08_alternate_value_student_id"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 89,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "RVR",
+   "line": 90,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_shortage_02_empty_records",
+    "test_calculate_shortage_04_unmatched_key_records",
+    "test_calculate_shortage_05_empty_string_student_id",
+    "test_calculate_shortage_06_missing_value_student_id",
+    "test_calculate_shortage_07_none_input_student_id",
+    "test_calculate_shortage_08_alternate_value_student_id",
+    "test_calculate_shortage_09_empty_string_course_id",
+    "test_calculate_shortage_10_missing_value_course_id"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 90,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_shortage_02_empty_records",
+    "test_calculate_shortage_04_unmatched_key_records",
+    "test_calculate_shortage_05_empty_string_student_id",
+    "test_calculate_shortage_06_missing_value_student_id",
+    "test_calculate_shortage_07_none_input_student_id",
+    "test_calculate_shortage_08_alternate_value_student_id",
+    "test_calculate_shortage_09_empty_string_course_id",
+    "test_calculate_shortage_10_missing_value_course_id"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 90,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_shortage_02_empty_records",
+    "test_calculate_shortage_04_unmatched_key_records",
+    "test_calculate_shortage_05_empty_string_student_id",
+    "test_calculate_shortage_06_missing_value_student_id",
+    "test_calculate_shortage_07_none_input_student_id",
+    "test_calculate_shortage_08_alternate_value_student_id",
+    "test_calculate_shortage_09_empty_string_course_id",
+    "test_calculate_shortage_10_missing_value_course_id"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "AOR",
+   "line": 93,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "AOR",
+   "line": 93,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_shortage_01_normal_example"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 93,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 93,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "AOR",
+   "line": 94,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_shortage_01_normal_example"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "RVR",
+   "line": 95,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_shortage_01_normal_example"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 95,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_shortage_01_normal_example"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 95,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 17
+}

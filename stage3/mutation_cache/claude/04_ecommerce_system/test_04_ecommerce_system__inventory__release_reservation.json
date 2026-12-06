@@ -1,0 +1,150 @@
+{
+ "key": "b3adc64dbc05f2b652083b9c9dc73499494dd151",
+ "module": "claude/04_ecommerce_system/test_04_ecommerce_system__inventory__release_reservation.py",
+ "target": "04_ecommerce_system__inventory__release_reservation",
+ "target_file": "research_projects/04_ecommerce_system/inventory.py",
+ "function": "release_reservation",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_release_existing_reservation": "passed",
+  "test_release_last_reservation_leaves_empty_product_entry": "passed",
+  "test_unknown_product": "passed",
+  "test_unknown_order": "passed",
+  "test_empty_reservations": "passed",
+  "test_release_twice_second_fails": "passed",
+  "test_other_products_untouched": "passed",
+  "test_none_reservations_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 106,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_release_existing_reservation",
+    "test_release_last_reservation_leaves_empty_product_entry",
+    "test_unknown_product",
+    "test_unknown_order",
+    "test_empty_reservations",
+    "test_release_twice_second_fails"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 106,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_product",
+    "test_unknown_order",
+    "test_empty_reservations",
+    "test_release_twice_second_fails"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 106,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_release_existing_reservation",
+    "test_release_last_reservation_leaves_empty_product_entry",
+    "test_unknown_product",
+    "test_empty_reservations",
+    "test_release_twice_second_fails"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 106,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_release_existing_reservation",
+    "test_release_last_reservation_leaves_empty_product_entry",
+    "test_unknown_order",
+    "test_release_twice_second_fails"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 107,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_product",
+    "test_unknown_order",
+    "test_empty_reservations",
+    "test_release_twice_second_fails"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 107,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_product",
+    "test_unknown_order",
+    "test_empty_reservations",
+    "test_release_twice_second_fails"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 107,
+   "desc": "'Reservation not found' -> 'XXReservation not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_product",
+    "test_unknown_order",
+    "test_empty_reservations",
+    "test_release_twice_second_fails"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 109,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_release_existing_reservation",
+    "test_release_last_reservation_leaves_empty_product_entry",
+    "test_release_twice_second_fails"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 109,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_release_existing_reservation",
+    "test_release_last_reservation_leaves_empty_product_entry",
+    "test_release_twice_second_fails"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 109,
+   "desc": "'Reservation released' -> 'XXReservation releasedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_release_existing_reservation"
+   ]
+  }
+ ],
+ "mutants_generated": 10
+}

@@ -1,0 +1,1458 @@
+{
+ "key": "869f253417afdc32663aed114643a61eb8998f90",
+ "module": "chatgpt/rich/test_rich__rich_cells__split_graphemes.py",
+ "target": "rich__rich.cells__split_graphemes",
+ "target_file": "research_projects/rich/rich/cells.py",
+ "function": "split_graphemes",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_empty_string_returns_empty_spans_and_zero_width": "passed",
+  "test_single_ascii_character": "passed",
+  "test_multiple_ascii_characters": "passed",
+  "test_ascii_text_with_spaces": "passed",
+  "test_cjk_characters_have_two_cells_each": "passed",
+  "test_mixed_ascii_and_cjk_characters": "passed",
+  "test_combining_mark_is_attached_to_previous_character": "passed",
+  "test_multiple_combining_marks_are_attached_to_previous_character": "passed",
+  "test_combining_mark_at_start_has_zero_width": "passed",
+  "test_multiple_leading_combining_marks": "failed",
+  "test_zero_width_joiner_combines_adjacent_characters": "passed",
+  "test_zero_width_joiner_at_start_has_zero_width": "passed",
+  "test_zero_width_joiner_at_end_extends_previous_span": "passed",
+  "test_consecutive_zero_width_joiners": "failed",
+  "test_variation_selector_at_start_has_zero_width": "passed",
+  "test_variation_selector_is_attached_to_previous_character": "failed",
+  "test_variation_selector_changes_narrow_character_to_wide": "passed",
+  "test_variation_selector_does_not_change_wide_character": "passed",
+  "test_multiple_variation_selectors": "failed",
+  "test_emoji_sequence_with_zero_width_joiner": "passed",
+  "test_family_emoji_sequence": "passed",
+  "test_multiple_independent_graphemes": "passed",
+  "test_control_characters_have_zero_width": "failed",
+  "test_consecutive_zero_width_characters_are_attached_to_previous_span": "passed",
+  "test_all_zero_width_text": "failed",
+  "test_unicode_version_latest": "passed",
+  "test_unicode_version_auto": "passed",
+  "test_explicit_unicode_version": "passed",
+  "test_invalid_unicode_version_raises_error": "failed",
+  "test_none_text_raises_type_error": "passed",
+  "test_non_string_text_raises_type_error": "passed",
+  "test_non_string_unicode_version_raises_error": "passed",
+  "test_spans_cover_all_string_indices_without_gaps": "passed",
+  "test_total_width_equals_sum_of_span_widths": "passed",
+  "test_each_span_has_valid_start_end_and_width": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 162,
+   "desc": "'auto' -> 'XXautoXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 181,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_single_ascii_character",
+    "test_multiple_ascii_characters",
+    "test_ascii_text_with_spaces",
+    "test_cjk_characters_have_two_cells_each",
+    "test_mixed_ascii_and_cjk_characters",
+    "test_combining_mark_is_attached_to_previous_character",
+    "test_multiple_combining_marks_are_attached_to_previous_character",
+    "test_combining_mark_at_start_has_zero_width",
+    "test_zero_width_joiner_combines_adjacent_characters",
+    "test_zero_width_joiner_at_start_has_zero_width",
+    "test_zero_width_joiner_at_end_extends_previous_span",
+    "test_variation_selector_at_start_has_zero_width",
+    "test_variation_selector_changes_narrow_character_to_wide",
+    "test_variation_selector_does_not_change_wide_character",
+    "test_emoji_sequence_with_zero_width_joiner",
+    "test_family_emoji_sequence",
+    "test_multiple_independent_graphemes",
+    "test_consecutive_zero_width_characters_are_attached_to_previous_span",
+    "test_unicode_version_latest",
+    "test_unicode_version_auto",
+    "test_explicit_unicode_version",
+    "test_spans_cover_all_string_indices_without_gaps"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 181,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_string_returns_empty_spans_and_zero_width",
+    "test_single_ascii_character",
+    "test_multiple_ascii_characters",
+    "test_ascii_text_with_spaces",
+    "test_cjk_characters_have_two_cells_each",
+    "test_mixed_ascii_and_cjk_characters",
+    "test_combining_mark_is_attached_to_previous_character",
+    "test_multiple_combining_marks_are_attached_to_previous_character",
+    "test_combining_mark_at_start_has_zero_width",
+    "test_zero_width_joiner_combines_adjacent_characters",
+    "test_zero_width_joiner_at_start_has_zero_width",
+    "test_zero_width_joiner_at_end_extends_previous_span",
+    "test_variation_selector_at_start_has_zero_width",
+    "test_variation_selector_changes_narrow_character_to_wide",
+    "test_variation_selector_does_not_change_wide_character",
+    "test_emoji_sequence_with_zero_width_joiner",
+    "test_family_emoji_sequence",
+    "test_multiple_independent_graphemes",
+    "test_consecutive_zero_width_characters_are_attached_to_previous_span",
+    "test_unicode_version_latest",
+    "test_unicode_version_auto",
+    "test_explicit_unicode_version",
+    "test_spans_cover_all_string_indices_without_gaps",
+    "test_each_span_has_valid_start_end_and_width"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 184,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_string_returns_empty_spans_and_zero_width",
+    "test_single_ascii_character",
+    "test_multiple_ascii_characters",
+    "test_ascii_text_with_spaces",
+    "test_cjk_characters_have_two_cells_each",
+    "test_mixed_ascii_and_cjk_characters",
+    "test_combining_mark_is_attached_to_previous_character",
+    "test_multiple_combining_marks_are_attached_to_previous_character",
+    "test_combining_mark_at_start_has_zero_width",
+    "test_zero_width_joiner_combines_adjacent_characters",
+    "test_zero_width_joiner_at_start_has_zero_width",
+    "test_zero_width_joiner_at_end_extends_previous_span",
+    "test_variation_selector_at_start_has_zero_width",
+    "test_variation_selector_changes_narrow_character_to_wide",
+    "test_variation_selector_does_not_change_wide_character",
+    "test_emoji_sequence_with_zero_width_joiner",
+    "test_family_emoji_sequence",
+    "test_multiple_independent_graphemes",
+    "test_consecutive_zero_width_characters_are_attached_to_previous_span",
+    "test_unicode_version_latest",
+    "test_unicode_version_auto",
+    "test_explicit_unicode_version",
+    "test_total_width_equals_sum_of_span_widths"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 184,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_string_returns_empty_spans_and_zero_width",
+    "test_single_ascii_character",
+    "test_multiple_ascii_characters",
+    "test_ascii_text_with_spaces",
+    "test_cjk_characters_have_two_cells_each",
+    "test_mixed_ascii_and_cjk_characters",
+    "test_combining_mark_is_attached_to_previous_character",
+    "test_multiple_combining_marks_are_attached_to_previous_character",
+    "test_combining_mark_at_start_has_zero_width",
+    "test_zero_width_joiner_combines_adjacent_characters",
+    "test_zero_width_joiner_at_start_has_zero_width",
+    "test_zero_width_joiner_at_end_extends_previous_span",
+    "test_variation_selector_at_start_has_zero_width",
+    "test_variation_selector_changes_narrow_character_to_wide",
+    "test_variation_selector_does_not_change_wide_character",
+    "test_emoji_sequence_with_zero_width_joiner",
+    "test_family_emoji_sequence",
+    "test_multiple_independent_graphemes",
+    "test_consecutive_zero_width_characters_are_attached_to_previous_span",
+    "test_unicode_version_latest",
+    "test_unicode_version_auto",
+    "test_explicit_unicode_version",
+    "test_total_width_equals_sum_of_span_widths"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 186,
+   "desc": "'\\u200d' -> 'XX\\u200dXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_width_joiner_combines_adjacent_characters",
+    "test_emoji_sequence_with_zero_width_joiner",
+    "test_family_emoji_sequence"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 186,
+   "desc": "'\ufe0f' -> 'XX\ufe0fXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_variation_selector_changes_narrow_character_to_wide"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "COI",
+   "line": 187,
+   "desc": "negate While condition",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_string_returns_empty_spans_and_zero_width",
+    "test_single_ascii_character",
+    "test_multiple_ascii_characters",
+    "test_ascii_text_with_spaces",
+    "test_cjk_characters_have_two_cells_each",
+    "test_mixed_ascii_and_cjk_characters",
+    "test_combining_mark_is_attached_to_previous_character",
+    "test_multiple_combining_marks_are_attached_to_previous_character",
+    "test_combining_mark_at_start_has_zero_width",
+    "test_zero_width_joiner_combines_adjacent_characters",
+    "test_zero_width_joiner_at_start_has_zero_width",
+    "test_zero_width_joiner_at_end_extends_previous_span",
+    "test_variation_selector_at_start_has_zero_width",
+    "test_variation_selector_changes_narrow_character_to_wide",
+    "test_variation_selector_does_not_change_wide_character",
+    "test_emoji_sequence_with_zero_width_joiner",
+    "test_family_emoji_sequence",
+    "test_multiple_independent_graphemes",
+    "test_consecutive_zero_width_characters_are_attached_to_previous_span",
+    "test_unicode_version_latest",
+    "test_unicode_version_auto",
+    "test_explicit_unicode_version",
+    "test_spans_cover_all_string_indices_without_gaps"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 187,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_string_returns_empty_spans_and_zero_width",
+    "test_single_ascii_character",
+    "test_multiple_ascii_characters",
+    "test_ascii_text_with_spaces",
+    "test_cjk_characters_have_two_cells_each",
+    "test_mixed_ascii_and_cjk_characters",
+    "test_combining_mark_is_attached_to_previous_character",
+    "test_multiple_combining_marks_are_attached_to_previous_character",
+    "test_combining_mark_at_start_has_zero_width",
+    "test_zero_width_joiner_combines_adjacent_characters",
+    "test_zero_width_joiner_at_start_has_zero_width",
+    "test_zero_width_joiner_at_end_extends_previous_span",
+    "test_variation_selector_at_start_has_zero_width",
+    "test_variation_selector_changes_narrow_character_to_wide",
+    "test_variation_selector_does_not_change_wide_character",
+    "test_emoji_sequence_with_zero_width_joiner",
+    "test_family_emoji_sequence",
+    "test_multiple_independent_graphemes",
+    "test_consecutive_zero_width_characters_are_attached_to_previous_span",
+    "test_unicode_version_latest",
+    "test_unicode_version_auto",
+    "test_explicit_unicode_version",
+    "test_spans_cover_all_string_indices_without_gaps",
+    "test_total_width_equals_sum_of_span_widths",
+    "test_each_span_has_valid_start_end_and_width"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 187,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_single_ascii_character",
+    "test_multiple_ascii_characters",
+    "test_ascii_text_with_spaces",
+    "test_cjk_characters_have_two_cells_each",
+    "test_mixed_ascii_and_cjk_characters",
+    "test_combining_mark_is_attached_to_previous_character",
+    "test_multiple_combining_marks_are_attached_to_previous_character",
+    "test_combining_mark_at_start_has_zero_width",
+    "test_zero_width_joiner_combines_adjacent_characters",
+    "test_zero_width_joiner_at_start_has_zero_width",
+    "test_zero_width_joiner_at_end_extends_previous_span",
+    "test_variation_selector_at_start_has_zero_width",
+    "test_variation_selector_changes_narrow_character_to_wide",
+    "test_variation_selector_does_not_change_wide_character",
+    "test_emoji_sequence_with_zero_width_joiner",
+    "test_family_emoji_sequence",
+    "test_multiple_independent_graphemes",
+    "test_consecutive_zero_width_characters_are_attached_to_previous_span",
+    "test_unicode_version_latest",
+    "test_unicode_version_auto",
+    "test_explicit_unicode_version",
+    "test_spans_cover_all_string_indices_without_gaps"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 187,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_string_returns_empty_spans_and_zero_width",
+    "test_single_ascii_character",
+    "test_multiple_ascii_characters",
+    "test_ascii_text_with_spaces",
+    "test_cjk_characters_have_two_cells_each",
+    "test_mixed_ascii_and_cjk_characters",
+    "test_combining_mark_is_attached_to_previous_character",
+    "test_multiple_combining_marks_are_attached_to_previous_character",
+    "test_combining_mark_at_start_has_zero_width",
+    "test_zero_width_joiner_combines_adjacent_characters",
+    "test_zero_width_joiner_at_start_has_zero_width",
+    "test_zero_width_joiner_at_end_extends_previous_span",
+    "test_variation_selector_at_start_has_zero_width",
+    "test_variation_selector_changes_narrow_character_to_wide",
+    "test_variation_selector_does_not_change_wide_character",
+    "test_emoji_sequence_with_zero_width_joiner",
+    "test_family_emoji_sequence",
+    "test_multiple_independent_graphemes",
+    "test_consecutive_zero_width_characters_are_attached_to_previous_span",
+    "test_unicode_version_latest",
+    "test_unicode_version_auto",
+    "test_explicit_unicode_version",
+    "test_spans_cover_all_string_indices_without_gaps"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 187,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_string_returns_empty_spans_and_zero_width",
+    "test_single_ascii_character",
+    "test_multiple_ascii_characters",
+    "test_ascii_text_with_spaces",
+    "test_cjk_characters_have_two_cells_each",
+    "test_mixed_ascii_and_cjk_characters",
+    "test_combining_mark_is_attached_to_previous_character",
+    "test_multiple_combining_marks_are_attached_to_previous_character",
+    "test_combining_mark_at_start_has_zero_width",
+    "test_zero_width_joiner_combines_adjacent_characters",
+    "test_zero_width_joiner_at_start_has_zero_width",
+    "test_zero_width_joiner_at_end_extends_previous_span",
+    "test_variation_selector_at_start_has_zero_width",
+    "test_variation_selector_changes_narrow_character_to_wide",
+    "test_variation_selector_does_not_change_wide_character",
+    "test_emoji_sequence_with_zero_width_joiner",
+    "test_family_emoji_sequence",
+    "test_multiple_independent_graphemes",
+    "test_consecutive_zero_width_characters_are_attached_to_previous_span",
+    "test_unicode_version_latest",
+    "test_unicode_version_auto",
+    "test_explicit_unicode_version",
+    "test_spans_cover_all_string_indices_without_gaps"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 187,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "COI",
+   "line": 188,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_single_ascii_character",
+    "test_multiple_ascii_characters",
+    "test_ascii_text_with_spaces",
+    "test_cjk_characters_have_two_cells_each",
+    "test_mixed_ascii_and_cjk_characters",
+    "test_combining_mark_is_attached_to_previous_character",
+    "test_multiple_combining_marks_are_attached_to_previous_character",
+    "test_combining_mark_at_start_has_zero_width",
+    "test_zero_width_joiner_combines_adjacent_characters",
+    "test_zero_width_joiner_at_start_has_zero_width",
+    "test_zero_width_joiner_at_end_extends_previous_span",
+    "test_variation_selector_at_start_has_zero_width",
+    "test_variation_selector_changes_narrow_character_to_wide",
+    "test_variation_selector_does_not_change_wide_character",
+    "test_emoji_sequence_with_zero_width_joiner",
+    "test_family_emoji_sequence",
+    "test_multiple_independent_graphemes",
+    "test_consecutive_zero_width_characters_are_attached_to_previous_span",
+    "test_unicode_version_latest",
+    "test_unicode_version_auto",
+    "test_explicit_unicode_version"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 188,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_single_ascii_character",
+    "test_multiple_ascii_characters",
+    "test_ascii_text_with_spaces",
+    "test_cjk_characters_have_two_cells_each",
+    "test_mixed_ascii_and_cjk_characters",
+    "test_combining_mark_is_attached_to_previous_character",
+    "test_multiple_combining_marks_are_attached_to_previous_character",
+    "test_combining_mark_at_start_has_zero_width",
+    "test_zero_width_joiner_combines_adjacent_characters",
+    "test_zero_width_joiner_at_start_has_zero_width",
+    "test_zero_width_joiner_at_end_extends_previous_span",
+    "test_variation_selector_at_start_has_zero_width",
+    "test_variation_selector_changes_narrow_character_to_wide",
+    "test_variation_selector_does_not_change_wide_character",
+    "test_emoji_sequence_with_zero_width_joiner",
+    "test_family_emoji_sequence",
+    "test_multiple_independent_graphemes",
+    "test_consecutive_zero_width_characters_are_attached_to_previous_span",
+    "test_unicode_version_latest",
+    "test_unicode_version_auto",
+    "test_explicit_unicode_version"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "UOD",
+   "line": 189,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_width_joiner_combines_adjacent_characters",
+    "test_zero_width_joiner_at_start_has_zero_width",
+    "test_zero_width_joiner_at_end_extends_previous_span",
+    "test_variation_selector_at_start_has_zero_width",
+    "test_variation_selector_changes_narrow_character_to_wide",
+    "test_variation_selector_does_not_change_wide_character",
+    "test_emoji_sequence_with_zero_width_joiner",
+    "test_family_emoji_sequence"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "AOR",
+   "line": 192,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_width_joiner_at_start_has_zero_width",
+    "test_variation_selector_at_start_has_zero_width"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 192,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_width_joiner_at_start_has_zero_width",
+    "test_variation_selector_at_start_has_zero_width"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 192,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_width_joiner_at_start_has_zero_width"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 192,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_width_joiner_at_start_has_zero_width",
+    "test_variation_selector_at_start_has_zero_width"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 192,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_width_joiner_at_start_has_zero_width",
+    "test_variation_selector_at_start_has_zero_width"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "BCR",
+   "line": 193,
+   "desc": "Continue -> Break",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_width_joiner_at_start_has_zero_width",
+    "test_variation_selector_at_start_has_zero_width"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "COI",
+   "line": 194,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_width_joiner_combines_adjacent_characters",
+    "test_variation_selector_changes_narrow_character_to_wide",
+    "test_emoji_sequence_with_zero_width_joiner",
+    "test_family_emoji_sequence"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "ROR",
+   "line": 194,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_width_joiner_combines_adjacent_characters",
+    "test_emoji_sequence_with_zero_width_joiner",
+    "test_family_emoji_sequence"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "ROR",
+   "line": 194,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m025",
+   "op": "ROR",
+   "line": 194,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_width_joiner_combines_adjacent_characters",
+    "test_variation_selector_changes_narrow_character_to_wide",
+    "test_emoji_sequence_with_zero_width_joiner",
+    "test_family_emoji_sequence"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "ROR",
+   "line": 194,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_variation_selector_changes_narrow_character_to_wide"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "ROR",
+   "line": 194,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_width_joiner_combines_adjacent_characters",
+    "test_variation_selector_changes_narrow_character_to_wide",
+    "test_emoji_sequence_with_zero_width_joiner",
+    "test_family_emoji_sequence"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 194,
+   "desc": "'\\u200d' -> 'XX\\u200dXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_width_joiner_combines_adjacent_characters",
+    "test_emoji_sequence_with_zero_width_joiner",
+    "test_family_emoji_sequence"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "ASR",
+   "line": 197,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_width_joiner_combines_adjacent_characters",
+    "test_zero_width_joiner_at_end_extends_previous_span",
+    "test_emoji_sequence_with_zero_width_joiner",
+    "test_family_emoji_sequence",
+    "test_spans_cover_all_string_indices_without_gaps",
+    "test_total_width_equals_sum_of_span_widths"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "COI",
+   "line": 197,
+   "desc": "negate IfExp condition",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_width_joiner_combines_adjacent_characters",
+    "test_zero_width_joiner_at_end_extends_previous_span",
+    "test_emoji_sequence_with_zero_width_joiner",
+    "test_family_emoji_sequence"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "ROR",
+   "line": 197,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_width_joiner_at_end_extends_previous_span"
+   ]
+  },
+  {
+   "id": "m032",
+   "op": "ROR",
+   "line": 197,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_width_joiner_combines_adjacent_characters",
+    "test_emoji_sequence_with_zero_width_joiner",
+    "test_family_emoji_sequence"
+   ]
+  },
+  {
+   "id": "m033",
+   "op": "ROR",
+   "line": 197,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_width_joiner_combines_adjacent_characters",
+    "test_zero_width_joiner_at_end_extends_previous_span",
+    "test_emoji_sequence_with_zero_width_joiner",
+    "test_family_emoji_sequence"
+   ]
+  },
+  {
+   "id": "m034",
+   "op": "ROR",
+   "line": 197,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_width_joiner_combines_adjacent_characters",
+    "test_zero_width_joiner_at_end_extends_previous_span",
+    "test_emoji_sequence_with_zero_width_joiner",
+    "test_family_emoji_sequence"
+   ]
+  },
+  {
+   "id": "m035",
+   "op": "ROR",
+   "line": 197,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m036",
+   "op": "AOR",
+   "line": 197,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_width_joiner_at_end_extends_previous_span"
+   ]
+  },
+  {
+   "id": "m037",
+   "op": "CRP",
+   "line": 197,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_width_joiner_combines_adjacent_characters",
+    "test_emoji_sequence_with_zero_width_joiner",
+    "test_family_emoji_sequence"
+   ]
+  },
+  {
+   "id": "m038",
+   "op": "CRP",
+   "line": 197,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_width_joiner_at_end_extends_previous_span"
+   ]
+  },
+  {
+   "id": "m039",
+   "op": "CRP",
+   "line": 197,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_width_joiner_combines_adjacent_characters",
+    "test_emoji_sequence_with_zero_width_joiner",
+    "test_family_emoji_sequence",
+    "test_spans_cover_all_string_indices_without_gaps"
+   ]
+  },
+  {
+   "id": "m040",
+   "op": "CRP",
+   "line": 197,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_width_joiner_combines_adjacent_characters",
+    "test_emoji_sequence_with_zero_width_joiner",
+    "test_family_emoji_sequence"
+   ]
+  },
+  {
+   "id": "m041",
+   "op": "CRP",
+   "line": 197,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_width_joiner_at_end_extends_previous_span"
+   ]
+  },
+  {
+   "id": "m042",
+   "op": "CRP",
+   "line": 197,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_width_joiner_at_end_extends_previous_span"
+   ]
+  },
+  {
+   "id": "m043",
+   "op": "UOD",
+   "line": 198,
+   "desc": "remove USub",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_width_joiner_combines_adjacent_characters",
+    "test_zero_width_joiner_at_end_extends_previous_span",
+    "test_emoji_sequence_with_zero_width_joiner",
+    "test_family_emoji_sequence",
+    "test_spans_cover_all_string_indices_without_gaps",
+    "test_total_width_equals_sum_of_span_widths"
+   ]
+  },
+  {
+   "id": "m044",
+   "op": "CRP",
+   "line": 198,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_width_joiner_combines_adjacent_characters",
+    "test_zero_width_joiner_at_end_extends_previous_span",
+    "test_emoji_sequence_with_zero_width_joiner",
+    "test_family_emoji_sequence",
+    "test_spans_cover_all_string_indices_without_gaps",
+    "test_total_width_equals_sum_of_span_widths"
+   ]
+  },
+  {
+   "id": "m045",
+   "op": "CRP",
+   "line": 198,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_spans_cover_all_string_indices_without_gaps",
+    "test_total_width_equals_sum_of_span_widths"
+   ]
+  },
+  {
+   "id": "m046",
+   "op": "UOD",
+   "line": 199,
+   "desc": "remove USub",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_width_joiner_combines_adjacent_characters",
+    "test_zero_width_joiner_at_end_extends_previous_span",
+    "test_emoji_sequence_with_zero_width_joiner",
+    "test_family_emoji_sequence",
+    "test_spans_cover_all_string_indices_without_gaps",
+    "test_total_width_equals_sum_of_span_widths"
+   ]
+  },
+  {
+   "id": "m047",
+   "op": "CRP",
+   "line": 199,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_width_joiner_combines_adjacent_characters",
+    "test_zero_width_joiner_at_end_extends_previous_span",
+    "test_emoji_sequence_with_zero_width_joiner",
+    "test_family_emoji_sequence",
+    "test_spans_cover_all_string_indices_without_gaps",
+    "test_total_width_equals_sum_of_span_widths"
+   ]
+  },
+  {
+   "id": "m048",
+   "op": "CRP",
+   "line": 199,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_spans_cover_all_string_indices_without_gaps",
+    "test_total_width_equals_sum_of_span_widths"
+   ]
+  },
+  {
+   "id": "m049",
+   "op": "ASR",
+   "line": 202,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_variation_selector_changes_narrow_character_to_wide",
+    "test_variation_selector_does_not_change_wide_character"
+   ]
+  },
+  {
+   "id": "m050",
+   "op": "CRP",
+   "line": 202,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_variation_selector_changes_narrow_character_to_wide",
+    "test_variation_selector_does_not_change_wide_character"
+   ]
+  },
+  {
+   "id": "m051",
+   "op": "CRP",
+   "line": 202,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_variation_selector_changes_narrow_character_to_wide",
+    "test_variation_selector_does_not_change_wide_character"
+   ]
+  },
+  {
+   "id": "m052",
+   "op": "COI",
+   "line": 203,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_variation_selector_changes_narrow_character_to_wide"
+   ]
+  },
+  {
+   "id": "m053",
+   "op": "UOD",
+   "line": 204,
+   "desc": "remove USub",
+   "status": "ok",
+   "killed_by": [
+    "test_variation_selector_changes_narrow_character_to_wide",
+    "test_variation_selector_does_not_change_wide_character"
+   ]
+  },
+  {
+   "id": "m054",
+   "op": "CRP",
+   "line": 204,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_variation_selector_changes_narrow_character_to_wide",
+    "test_variation_selector_does_not_change_wide_character"
+   ]
+  },
+  {
+   "id": "m055",
+   "op": "CRP",
+   "line": 204,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m056",
+   "op": "COI",
+   "line": 205,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_variation_selector_changes_narrow_character_to_wide",
+    "test_variation_selector_does_not_change_wide_character"
+   ]
+  },
+  {
+   "id": "m057",
+   "op": "ROR",
+   "line": 205,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_variation_selector_changes_narrow_character_to_wide",
+    "test_variation_selector_does_not_change_wide_character"
+   ]
+  },
+  {
+   "id": "m058",
+   "op": "ASR",
+   "line": 207,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_variation_selector_changes_narrow_character_to_wide"
+   ]
+  },
+  {
+   "id": "m059",
+   "op": "CRP",
+   "line": 207,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_variation_selector_changes_narrow_character_to_wide"
+   ]
+  },
+  {
+   "id": "m060",
+   "op": "CRP",
+   "line": 207,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_variation_selector_changes_narrow_character_to_wide"
+   ]
+  },
+  {
+   "id": "m061",
+   "op": "ASR",
+   "line": 208,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_variation_selector_changes_narrow_character_to_wide"
+   ]
+  },
+  {
+   "id": "m062",
+   "op": "CRP",
+   "line": 208,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_variation_selector_changes_narrow_character_to_wide"
+   ]
+  },
+  {
+   "id": "m063",
+   "op": "CRP",
+   "line": 208,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_variation_selector_changes_narrow_character_to_wide"
+   ]
+  },
+  {
+   "id": "m064",
+   "op": "UOD",
+   "line": 209,
+   "desc": "remove USub",
+   "status": "ok",
+   "killed_by": [
+    "test_variation_selector_changes_narrow_character_to_wide",
+    "test_variation_selector_does_not_change_wide_character"
+   ]
+  },
+  {
+   "id": "m065",
+   "op": "CRP",
+   "line": 209,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_variation_selector_changes_narrow_character_to_wide",
+    "test_variation_selector_does_not_change_wide_character"
+   ]
+  },
+  {
+   "id": "m066",
+   "op": "CRP",
+   "line": 209,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m067",
+   "op": "UOD",
+   "line": 214,
+   "desc": "remove USub",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m068",
+   "op": "CRP",
+   "line": 214,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m069",
+   "op": "CRP",
+   "line": 214,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m070",
+   "op": "UOD",
+   "line": 215,
+   "desc": "remove USub",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m071",
+   "op": "CRP",
+   "line": 215,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m072",
+   "op": "CRP",
+   "line": 215,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m073",
+   "op": "BCR",
+   "line": 216,
+   "desc": "Continue -> Break",
+   "status": "ok",
+   "killed_by": [
+    "test_family_emoji_sequence"
+   ]
+  },
+  {
+   "id": "m074",
+   "op": "COI",
+   "line": 218,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_single_ascii_character",
+    "test_multiple_ascii_characters",
+    "test_ascii_text_with_spaces",
+    "test_cjk_characters_have_two_cells_each",
+    "test_mixed_ascii_and_cjk_characters",
+    "test_combining_mark_is_attached_to_previous_character",
+    "test_multiple_combining_marks_are_attached_to_previous_character",
+    "test_combining_mark_at_start_has_zero_width",
+    "test_zero_width_joiner_combines_adjacent_characters",
+    "test_zero_width_joiner_at_start_has_zero_width",
+    "test_zero_width_joiner_at_end_extends_previous_span",
+    "test_variation_selector_at_start_has_zero_width",
+    "test_variation_selector_changes_narrow_character_to_wide",
+    "test_variation_selector_does_not_change_wide_character",
+    "test_emoji_sequence_with_zero_width_joiner",
+    "test_family_emoji_sequence",
+    "test_multiple_independent_graphemes",
+    "test_consecutive_zero_width_characters_are_attached_to_previous_span",
+    "test_unicode_version_latest",
+    "test_unicode_version_auto",
+    "test_explicit_unicode_version"
+   ]
+  },
+  {
+   "id": "m075",
+   "op": "AOR",
+   "line": 220,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_single_ascii_character",
+    "test_multiple_ascii_characters",
+    "test_ascii_text_with_spaces",
+    "test_cjk_characters_have_two_cells_each",
+    "test_mixed_ascii_and_cjk_characters",
+    "test_combining_mark_is_attached_to_previous_character",
+    "test_multiple_combining_marks_are_attached_to_previous_character",
+    "test_combining_mark_at_start_has_zero_width",
+    "test_zero_width_joiner_combines_adjacent_characters",
+    "test_variation_selector_at_start_has_zero_width",
+    "test_variation_selector_changes_narrow_character_to_wide",
+    "test_variation_selector_does_not_change_wide_character",
+    "test_emoji_sequence_with_zero_width_joiner",
+    "test_family_emoji_sequence",
+    "test_multiple_independent_graphemes",
+    "test_consecutive_zero_width_characters_are_attached_to_previous_span",
+    "test_unicode_version_latest",
+    "test_unicode_version_auto",
+    "test_explicit_unicode_version",
+    "test_none_text_raises_type_error",
+    "test_non_string_text_raises_type_error",
+    "test_non_string_unicode_version_raises_error",
+    "test_spans_cover_all_string_indices_without_gaps",
+    "test_total_width_equals_sum_of_span_widths",
+    "test_each_span_has_valid_start_end_and_width"
+   ]
+  },
+  {
+   "id": "m076",
+   "op": "CRP",
+   "line": 220,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_single_ascii_character",
+    "test_multiple_ascii_characters",
+    "test_ascii_text_with_spaces",
+    "test_cjk_characters_have_two_cells_each",
+    "test_mixed_ascii_and_cjk_characters",
+    "test_combining_mark_at_start_has_zero_width",
+    "test_zero_width_joiner_combines_adjacent_characters",
+    "test_zero_width_joiner_at_start_has_zero_width",
+    "test_variation_selector_at_start_has_zero_width",
+    "test_variation_selector_changes_narrow_character_to_wide",
+    "test_emoji_sequence_with_zero_width_joiner",
+    "test_family_emoji_sequence",
+    "test_multiple_independent_graphemes",
+    "test_consecutive_zero_width_characters_are_attached_to_previous_span",
+    "test_unicode_version_latest",
+    "test_unicode_version_auto",
+    "test_explicit_unicode_version",
+    "test_spans_cover_all_string_indices_without_gaps"
+   ]
+  },
+  {
+   "id": "m077",
+   "op": "CRP",
+   "line": 220,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_single_ascii_character",
+    "test_multiple_ascii_characters",
+    "test_ascii_text_with_spaces",
+    "test_cjk_characters_have_two_cells_each",
+    "test_mixed_ascii_and_cjk_characters",
+    "test_combining_mark_is_attached_to_previous_character",
+    "test_multiple_combining_marks_are_attached_to_previous_character",
+    "test_combining_mark_at_start_has_zero_width",
+    "test_zero_width_joiner_combines_adjacent_characters",
+    "test_zero_width_joiner_at_start_has_zero_width",
+    "test_zero_width_joiner_at_end_extends_previous_span",
+    "test_variation_selector_at_start_has_zero_width",
+    "test_variation_selector_changes_narrow_character_to_wide",
+    "test_variation_selector_does_not_change_wide_character",
+    "test_emoji_sequence_with_zero_width_joiner",
+    "test_family_emoji_sequence",
+    "test_multiple_independent_graphemes",
+    "test_consecutive_zero_width_characters_are_attached_to_previous_span",
+    "test_unicode_version_latest",
+    "test_unicode_version_auto",
+    "test_explicit_unicode_version",
+    "test_spans_cover_all_string_indices_without_gaps",
+    "test_total_width_equals_sum_of_span_widths",
+    "test_each_span_has_valid_start_end_and_width"
+   ]
+  },
+  {
+   "id": "m078",
+   "op": "ASR",
+   "line": 221,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_single_ascii_character",
+    "test_multiple_ascii_characters",
+    "test_ascii_text_with_spaces",
+    "test_cjk_characters_have_two_cells_each",
+    "test_mixed_ascii_and_cjk_characters",
+    "test_combining_mark_is_attached_to_previous_character",
+    "test_multiple_combining_marks_are_attached_to_previous_character",
+    "test_combining_mark_at_start_has_zero_width",
+    "test_zero_width_joiner_combines_adjacent_characters",
+    "test_zero_width_joiner_at_start_has_zero_width",
+    "test_zero_width_joiner_at_end_extends_previous_span",
+    "test_variation_selector_at_start_has_zero_width",
+    "test_variation_selector_changes_narrow_character_to_wide",
+    "test_variation_selector_does_not_change_wide_character",
+    "test_emoji_sequence_with_zero_width_joiner",
+    "test_family_emoji_sequence",
+    "test_multiple_independent_graphemes",
+    "test_consecutive_zero_width_characters_are_attached_to_previous_span",
+    "test_unicode_version_latest",
+    "test_unicode_version_auto",
+    "test_explicit_unicode_version",
+    "test_total_width_equals_sum_of_span_widths"
+   ]
+  },
+  {
+   "id": "m079",
+   "op": "COI",
+   "line": 224,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_combining_mark_is_attached_to_previous_character",
+    "test_multiple_combining_marks_are_attached_to_previous_character",
+    "test_combining_mark_at_start_has_zero_width",
+    "test_multiple_independent_graphemes",
+    "test_consecutive_zero_width_characters_are_attached_to_previous_span"
+   ]
+  },
+  {
+   "id": "m080",
+   "op": "UOD",
+   "line": 226,
+   "desc": "remove USub",
+   "status": "ok",
+   "killed_by": [
+    "test_combining_mark_is_attached_to_previous_character",
+    "test_multiple_combining_marks_are_attached_to_previous_character",
+    "test_multiple_independent_graphemes",
+    "test_consecutive_zero_width_characters_are_attached_to_previous_span",
+    "test_spans_cover_all_string_indices_without_gaps"
+   ]
+  },
+  {
+   "id": "m081",
+   "op": "CRP",
+   "line": 226,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_combining_mark_is_attached_to_previous_character",
+    "test_multiple_combining_marks_are_attached_to_previous_character",
+    "test_multiple_independent_graphemes",
+    "test_consecutive_zero_width_characters_are_attached_to_previous_span",
+    "test_spans_cover_all_string_indices_without_gaps"
+   ]
+  },
+  {
+   "id": "m082",
+   "op": "CRP",
+   "line": 226,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_multiple_independent_graphemes",
+    "test_spans_cover_all_string_indices_without_gaps"
+   ]
+  },
+  {
+   "id": "m083",
+   "op": "UOD",
+   "line": 227,
+   "desc": "remove USub",
+   "status": "ok",
+   "killed_by": [
+    "test_combining_mark_is_attached_to_previous_character",
+    "test_multiple_combining_marks_are_attached_to_previous_character",
+    "test_multiple_independent_graphemes",
+    "test_consecutive_zero_width_characters_are_attached_to_previous_span",
+    "test_spans_cover_all_string_indices_without_gaps"
+   ]
+  },
+  {
+   "id": "m084",
+   "op": "CRP",
+   "line": 227,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_combining_mark_is_attached_to_previous_character",
+    "test_multiple_combining_marks_are_attached_to_previous_character",
+    "test_multiple_independent_graphemes",
+    "test_consecutive_zero_width_characters_are_attached_to_previous_span",
+    "test_spans_cover_all_string_indices_without_gaps"
+   ]
+  },
+  {
+   "id": "m085",
+   "op": "CRP",
+   "line": 227,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_multiple_independent_graphemes",
+    "test_spans_cover_all_string_indices_without_gaps"
+   ]
+  },
+  {
+   "id": "m086",
+   "op": "AOR",
+   "line": 227,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_combining_mark_is_attached_to_previous_character",
+    "test_multiple_combining_marks_are_attached_to_previous_character",
+    "test_multiple_independent_graphemes",
+    "test_consecutive_zero_width_characters_are_attached_to_previous_span",
+    "test_spans_cover_all_string_indices_without_gaps",
+    "test_total_width_equals_sum_of_span_widths",
+    "test_each_span_has_valid_start_end_and_width"
+   ]
+  },
+  {
+   "id": "m087",
+   "op": "CRP",
+   "line": 227,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_combining_mark_is_attached_to_previous_character",
+    "test_multiple_independent_graphemes",
+    "test_each_span_has_valid_start_end_and_width"
+   ]
+  },
+  {
+   "id": "m088",
+   "op": "CRP",
+   "line": 227,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_combining_mark_is_attached_to_previous_character",
+    "test_multiple_combining_marks_are_attached_to_previous_character",
+    "test_multiple_independent_graphemes",
+    "test_consecutive_zero_width_characters_are_attached_to_previous_span",
+    "test_spans_cover_all_string_indices_without_gaps",
+    "test_total_width_equals_sum_of_span_widths",
+    "test_each_span_has_valid_start_end_and_width"
+   ]
+  },
+  {
+   "id": "m089",
+   "op": "AOR",
+   "line": 230,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_combining_mark_at_start_has_zero_width"
+   ]
+  },
+  {
+   "id": "m090",
+   "op": "CRP",
+   "line": 230,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_combining_mark_at_start_has_zero_width"
+   ]
+  },
+  {
+   "id": "m091",
+   "op": "CRP",
+   "line": 230,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m092",
+   "op": "CRP",
+   "line": 230,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_combining_mark_at_start_has_zero_width"
+   ]
+  },
+  {
+   "id": "m093",
+   "op": "CRP",
+   "line": 230,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_combining_mark_at_start_has_zero_width"
+   ]
+  },
+  {
+   "id": "m094",
+   "op": "RVR",
+   "line": 232,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_string_returns_empty_spans_and_zero_width",
+    "test_single_ascii_character",
+    "test_multiple_ascii_characters",
+    "test_ascii_text_with_spaces",
+    "test_cjk_characters_have_two_cells_each",
+    "test_mixed_ascii_and_cjk_characters",
+    "test_combining_mark_is_attached_to_previous_character",
+    "test_multiple_combining_marks_are_attached_to_previous_character",
+    "test_combining_mark_at_start_has_zero_width",
+    "test_zero_width_joiner_combines_adjacent_characters",
+    "test_zero_width_joiner_at_start_has_zero_width",
+    "test_zero_width_joiner_at_end_extends_previous_span",
+    "test_variation_selector_at_start_has_zero_width",
+    "test_variation_selector_changes_narrow_character_to_wide",
+    "test_variation_selector_does_not_change_wide_character",
+    "test_emoji_sequence_with_zero_width_joiner",
+    "test_family_emoji_sequence",
+    "test_multiple_independent_graphemes",
+    "test_consecutive_zero_width_characters_are_attached_to_previous_span",
+    "test_unicode_version_latest",
+    "test_unicode_version_auto",
+    "test_explicit_unicode_version",
+    "test_spans_cover_all_string_indices_without_gaps",
+    "test_total_width_equals_sum_of_span_widths",
+    "test_each_span_has_valid_start_end_and_width"
+   ]
+  }
+ ],
+ "mutants_generated": 95
+}

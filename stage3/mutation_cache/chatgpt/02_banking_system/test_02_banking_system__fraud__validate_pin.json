@@ -1,0 +1,152 @@
+{
+ "key": "2f82b7bf51c1e8094e43dcd942f7fd683fca4953",
+ "module": "chatgpt/02_banking_system/test_02_banking_system__fraud__validate_pin.py",
+ "target": "02_banking_system__fraud__validate_pin",
+ "target_file": "research_projects/02_banking_system/fraud.py",
+ "function": "validate_pin",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_validate_pin_01_normal_example": "passed",
+  "test_validate_pin_02_no_stored_pin": "passed",
+  "test_validate_pin_03_none_input_stored_pin": "passed",
+  "test_validate_pin_04_no_entered_pin": "passed",
+  "test_validate_pin_05_none_input_entered_pin": "passed",
+  "test_validate_pin_06_combined_boundary_inputs": "passed",
+  "test_validate_pin_07_combined_boundary_inputs": "passed",
+  "test_validate_pin_additional_08_combined_edge_values": "passed",
+  "test_validate_pin_edge_09": "passed",
+  "test_validate_pin_edge_10": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 85,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_validate_pin_01_normal_example",
+    "test_validate_pin_07_combined_boundary_inputs"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 85,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "UOD",
+   "line": 85,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_validate_pin_01_normal_example"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "UOD",
+   "line": 85,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_validate_pin_01_normal_example"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 86,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_validate_pin_02_no_stored_pin",
+    "test_validate_pin_03_none_input_stored_pin",
+    "test_validate_pin_04_no_entered_pin",
+    "test_validate_pin_05_none_input_entered_pin",
+    "test_validate_pin_06_combined_boundary_inputs",
+    "test_validate_pin_07_combined_boundary_inputs",
+    "test_validate_pin_additional_08_combined_edge_values",
+    "test_validate_pin_edge_09"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 86,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_validate_pin_02_no_stored_pin",
+    "test_validate_pin_03_none_input_stored_pin",
+    "test_validate_pin_04_no_entered_pin",
+    "test_validate_pin_05_none_input_entered_pin",
+    "test_validate_pin_06_combined_boundary_inputs",
+    "test_validate_pin_07_combined_boundary_inputs"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "RVR",
+   "line": 87,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_validate_pin_01_normal_example",
+    "test_validate_pin_edge_10"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 87,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_validate_pin_01_normal_example"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 87,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 87,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_validate_pin_01_normal_example"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 87,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 87,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_validate_pin_01_normal_example"
+   ]
+  }
+ ],
+ "mutants_generated": 12
+}

@@ -1,0 +1,394 @@
+{
+ "key": "73eb6f1400307822bf778d5eaf9635b6e376f6ea",
+ "module": "claude/03_hospital_management/test_03_hospital_management__doctor__add_rating.py",
+ "target": "03_hospital_management__doctor__add_rating",
+ "target_file": "research_projects/03_hospital_management/doctor.py",
+ "function": "add_rating",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_add_valid_rating": "passed",
+  "test_append_to_existing_ratings": "passed",
+  "test_minimum_rating_boundary": "passed",
+  "test_maximum_rating_boundary": "passed",
+  "test_float_rating_within_range": "passed",
+  "test_rating_below_range": "passed",
+  "test_rating_above_range": "passed",
+  "test_negative_rating": "passed",
+  "test_doctor_not_found": "passed",
+  "test_doctor_not_found_checked_before_rating": "passed",
+  "test_other_doctor_unaffected": "passed",
+  "test_string_rating_raises_type_error": "passed",
+  "test_missing_rating_key_raises_key_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 44,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_add_valid_rating",
+    "test_append_to_existing_ratings",
+    "test_minimum_rating_boundary",
+    "test_maximum_rating_boundary",
+    "test_float_rating_within_range",
+    "test_rating_below_range",
+    "test_rating_above_range",
+    "test_doctor_not_found",
+    "test_doctor_not_found_checked_before_rating",
+    "test_string_rating_raises_type_error",
+    "test_missing_rating_key_raises_key_error"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 44,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_add_valid_rating",
+    "test_append_to_existing_ratings",
+    "test_minimum_rating_boundary",
+    "test_maximum_rating_boundary",
+    "test_float_rating_within_range",
+    "test_rating_below_range",
+    "test_rating_above_range",
+    "test_doctor_not_found",
+    "test_doctor_not_found_checked_before_rating",
+    "test_string_rating_raises_type_error",
+    "test_missing_rating_key_raises_key_error"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 45,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_doctor_not_found",
+    "test_doctor_not_found_checked_before_rating"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 45,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_doctor_not_found",
+    "test_doctor_not_found_checked_before_rating"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 45,
+   "desc": "'Doctor not found' -> 'XXDoctor not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_doctor_not_found",
+    "test_doctor_not_found_checked_before_rating"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 46,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_add_valid_rating",
+    "test_append_to_existing_ratings",
+    "test_minimum_rating_boundary",
+    "test_maximum_rating_boundary",
+    "test_float_rating_within_range",
+    "test_rating_below_range",
+    "test_rating_above_range",
+    "test_negative_rating",
+    "test_missing_rating_key_raises_key_error"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "LCR",
+   "line": 46,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_rating_below_range",
+    "test_rating_above_range",
+    "test_negative_rating"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 46,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_minimum_rating_boundary"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 46,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_add_valid_rating",
+    "test_append_to_existing_ratings",
+    "test_maximum_rating_boundary",
+    "test_float_rating_within_range",
+    "test_rating_below_range",
+    "test_negative_rating",
+    "test_missing_rating_key_raises_key_error"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 46,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_add_valid_rating",
+    "test_append_to_existing_ratings",
+    "test_minimum_rating_boundary",
+    "test_maximum_rating_boundary",
+    "test_float_rating_within_range",
+    "test_rating_below_range",
+    "test_negative_rating",
+    "test_missing_rating_key_raises_key_error"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 46,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_minimum_rating_boundary",
+    "test_rating_below_range",
+    "test_negative_rating"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 46,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_add_valid_rating",
+    "test_append_to_existing_ratings",
+    "test_maximum_rating_boundary",
+    "test_float_rating_within_range",
+    "test_string_rating_raises_type_error",
+    "test_missing_rating_key_raises_key_error"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 46,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_minimum_rating_boundary"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 46,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_rating_below_range"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 46,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_add_valid_rating",
+    "test_append_to_existing_ratings",
+    "test_minimum_rating_boundary",
+    "test_float_rating_within_range",
+    "test_rating_above_range",
+    "test_missing_rating_key_raises_key_error"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 46,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_add_valid_rating",
+    "test_append_to_existing_ratings",
+    "test_minimum_rating_boundary",
+    "test_maximum_rating_boundary",
+    "test_float_rating_within_range",
+    "test_rating_above_range",
+    "test_missing_rating_key_raises_key_error"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "ROR",
+   "line": 46,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_maximum_rating_boundary"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 46,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_maximum_rating_boundary",
+    "test_rating_above_range"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 46,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_add_valid_rating",
+    "test_append_to_existing_ratings",
+    "test_minimum_rating_boundary",
+    "test_float_rating_within_range",
+    "test_missing_rating_key_raises_key_error"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 46,
+   "desc": "5 -> 6",
+   "status": "ok",
+   "killed_by": [
+    "test_rating_above_range"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 46,
+   "desc": "5 -> 4",
+   "status": "ok",
+   "killed_by": [
+    "test_maximum_rating_boundary"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "RVR",
+   "line": 47,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_rating_below_range",
+    "test_rating_above_range",
+    "test_negative_rating"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 47,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_rating_below_range",
+    "test_rating_above_range",
+    "test_negative_rating"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 47,
+   "desc": "'Rating must be between 1 and 5' -> 'XXRating must be between 1 and 5XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_rating_below_range",
+    "test_rating_above_range"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 48,
+   "desc": "'rating' -> 'XXratingXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_add_valid_rating",
+    "test_append_to_existing_ratings",
+    "test_minimum_rating_boundary",
+    "test_maximum_rating_boundary",
+    "test_float_rating_within_range",
+    "test_other_doctor_unaffected"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "RVR",
+   "line": 49,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_add_valid_rating",
+    "test_minimum_rating_boundary",
+    "test_maximum_rating_boundary",
+    "test_float_rating_within_range"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 49,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_add_valid_rating",
+    "test_minimum_rating_boundary",
+    "test_maximum_rating_boundary",
+    "test_float_rating_within_range"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 49,
+   "desc": "'Rating added' -> 'XXRating addedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_add_valid_rating",
+    "test_minimum_rating_boundary",
+    "test_maximum_rating_boundary"
+   ]
+  }
+ ],
+ "mutants_generated": 28
+}

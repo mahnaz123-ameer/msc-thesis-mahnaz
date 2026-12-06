@@ -1,0 +1,89 @@
+{
+ "key": "78094dfcdcb714ad633853bf1a059e68325f0890",
+ "module": "chatgpt/04_ecommerce_system/test_04_ecommerce_system__delivery__get_active_deliveries.py",
+ "target": "04_ecommerce_system__delivery__get_active_deliveries",
+ "target_file": "research_projects/04_ecommerce_system/delivery.py",
+ "function": "get_active_deliveries",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_get_active_deliveries_01_normal_example": "passed",
+  "test_get_active_deliveries_02_empty_deliveries": "passed",
+  "test_get_active_deliveries_03_none_input_deliveries": "passed",
+  "test_get_active_deliveries_04_unmatched_key_deliveries": "passed",
+  "test_get_active_deliveries_additional_05_alternate_mapping_deliveries": "passed",
+  "test_get_active_deliveries_additional_06_alternate_mapping_deliveries": "passed",
+  "test_get_active_deliveries_additional_07_alternate_mapping_deliveries": "passed",
+  "test_get_active_deliveries_additional_08_alternate_mapping_deliveries": "passed",
+  "test_get_active_deliveries_additional_09_alternate_mapping_deliveries": "passed",
+  "test_get_active_deliveries_additional_10_alternate_mapping_deliveries": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 72,
+   "desc": "'dispatched' -> 'XXdispatchedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_get_active_deliveries_01_normal_example"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 72,
+   "desc": "'in_transit' -> 'XXin_transitXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 72,
+   "desc": "'out_for_delivery' -> 'XXout_for_deliveryXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m003",
+   "op": "RVR",
+   "line": 73,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_active_deliveries_01_normal_example",
+    "test_get_active_deliveries_02_empty_deliveries",
+    "test_get_active_deliveries_03_none_input_deliveries",
+    "test_get_active_deliveries_04_unmatched_key_deliveries",
+    "test_get_active_deliveries_additional_05_alternate_mapping_deliveries",
+    "test_get_active_deliveries_additional_06_alternate_mapping_deliveries",
+    "test_get_active_deliveries_additional_07_alternate_mapping_deliveries",
+    "test_get_active_deliveries_additional_08_alternate_mapping_deliveries",
+    "test_get_active_deliveries_additional_09_alternate_mapping_deliveries",
+    "test_get_active_deliveries_additional_10_alternate_mapping_deliveries"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 73,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_get_active_deliveries_01_normal_example"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 73,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_get_active_deliveries_01_normal_example"
+   ]
+  }
+ ],
+ "mutants_generated": 6
+}

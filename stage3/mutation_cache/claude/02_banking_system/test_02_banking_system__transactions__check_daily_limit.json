@@ -1,0 +1,231 @@
+{
+ "key": "8ab40cb0a57a34f40adbb7f2fc624c0fea46bbd2",
+ "module": "claude/02_banking_system/test_02_banking_system__transactions__check_daily_limit.py",
+ "target": "02_banking_system__transactions__check_daily_limit",
+ "target_file": "research_projects/02_banking_system/transactions.py",
+ "function": "check_daily_limit",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_within_limit_no_history": "passed",
+  "test_exactly_at_limit": "passed",
+  "test_exceeds_limit": "passed",
+  "test_transfer_out_counted": "passed",
+  "test_deposits_and_debits_not_counted": "passed",
+  "test_custom_limit": "passed",
+  "test_new_amount_alone_exceeds_limit": "passed",
+  "test_zero_new_amount": "passed",
+  "test_zero_limit": "passed",
+  "test_negative_new_amount_not_validated": "passed",
+  "test_unknown_account_uses_empty_history": "passed",
+  "test_none_amount_raises": "passed",
+  "test_none_history_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 71,
+   "desc": "50000 -> 50001",
+   "status": "ok",
+   "killed_by": [
+    "test_exceeds_limit",
+    "test_new_amount_alone_exceeds_limit"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 71,
+   "desc": "50000 -> 49999",
+   "status": "ok",
+   "killed_by": [
+    "test_exactly_at_limit",
+    "test_deposits_and_debits_not_counted",
+    "test_zero_new_amount",
+    "test_unknown_account_uses_empty_history"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 74,
+   "desc": "'amount' -> 'XXamountXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_exactly_at_limit",
+    "test_exceeds_limit",
+    "test_transfer_out_counted",
+    "test_custom_limit",
+    "test_zero_new_amount",
+    "test_negative_new_amount_not_validated"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 74,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_exceeds_limit",
+    "test_transfer_out_counted",
+    "test_deposits_and_debits_not_counted",
+    "test_custom_limit"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 74,
+   "desc": "'type' -> 'XXtypeXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_exactly_at_limit",
+    "test_exceeds_limit",
+    "test_transfer_out_counted",
+    "test_deposits_and_debits_not_counted",
+    "test_custom_limit",
+    "test_zero_new_amount",
+    "test_negative_new_amount_not_validated"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 74,
+   "desc": "'withdrawal' -> 'XXwithdrawalXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_exceeds_limit",
+    "test_custom_limit"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 74,
+   "desc": "'transfer_out' -> 'XXtransfer_outXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_transfer_out_counted"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 75,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_within_limit_no_history",
+    "test_exactly_at_limit",
+    "test_exceeds_limit",
+    "test_transfer_out_counted",
+    "test_deposits_and_debits_not_counted",
+    "test_custom_limit",
+    "test_new_amount_alone_exceeds_limit",
+    "test_zero_new_amount",
+    "test_zero_limit",
+    "test_negative_new_amount_not_validated",
+    "test_unknown_account_uses_empty_history",
+    "test_none_amount_raises"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 75,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_exactly_at_limit",
+    "test_deposits_and_debits_not_counted",
+    "test_custom_limit",
+    "test_zero_new_amount",
+    "test_unknown_account_uses_empty_history"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 75,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_within_limit_no_history",
+    "test_exactly_at_limit",
+    "test_exceeds_limit",
+    "test_transfer_out_counted",
+    "test_deposits_and_debits_not_counted",
+    "test_custom_limit",
+    "test_new_amount_alone_exceeds_limit",
+    "test_zero_new_amount",
+    "test_zero_limit",
+    "test_negative_new_amount_not_validated",
+    "test_unknown_account_uses_empty_history"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 75,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_within_limit_no_history",
+    "test_exceeds_limit",
+    "test_transfer_out_counted",
+    "test_custom_limit",
+    "test_new_amount_alone_exceeds_limit",
+    "test_zero_limit",
+    "test_negative_new_amount_not_validated"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 75,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_within_limit_no_history",
+    "test_negative_new_amount_not_validated"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 75,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_exactly_at_limit",
+    "test_exceeds_limit",
+    "test_transfer_out_counted",
+    "test_deposits_and_debits_not_counted",
+    "test_custom_limit",
+    "test_new_amount_alone_exceeds_limit",
+    "test_zero_new_amount",
+    "test_zero_limit",
+    "test_unknown_account_uses_empty_history"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "AOR",
+   "line": 75,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_exceeds_limit",
+    "test_transfer_out_counted",
+    "test_custom_limit",
+    "test_new_amount_alone_exceeds_limit",
+    "test_zero_limit",
+    "test_negative_new_amount_not_validated"
+   ]
+  }
+ ],
+ "mutants_generated": 14
+}

@@ -1,0 +1,1279 @@
+{
+ "key": "c26f0b341a059d0a90be1ccea0a316a9d3092aba",
+ "module": "chatgpt/rich/test_rich__rich_cells__get_character_cell_size.py",
+ "target": "rich__rich.cells__get_character_cell_size",
+ "target_file": "research_projects/rich/rich/cells.py",
+ "function": "get_character_cell_size",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_ascii_letter_has_one_cell": "passed",
+  "test_ascii_digit_has_one_cell": "passed",
+  "test_ascii_punctuation_has_one_cell": "passed",
+  "test_space_has_one_cell": "passed",
+  "test_ascii_control_characters_have_zero_width": "passed",
+  "test_null_character_has_zero_width": "passed",
+  "test_delete_character_has_zero_width": "passed",
+  "test_c1_control_characters_have_zero_width": "passed",
+  "test_latin_extended_character_has_one_cell": "passed",
+  "test_cjk_character_has_two_cells": "passed",
+  "test_fullwidth_character_has_two_cells": "passed",
+  "test_hiragana_character_has_two_cells": "passed",
+  "test_katakana_character_has_two_cells": "passed",
+  "test_hangul_character_has_two_cells": "passed",
+  "test_emoji_has_two_cells": "passed",
+  "test_emoji_with_variation_selector_has_two_cell_base_character": "passed",
+  "test_variation_selector_has_zero_width": "passed",
+  "test_combining_acute_accent_has_zero_width": "passed",
+  "test_combining_grave_accent_has_zero_width": "passed",
+  "test_zero_width_joiner_has_zero_width": "passed",
+  "test_character_above_unicode_table_has_one_cell": "passed",
+  "test_character_outside_table_range_has_one_cell": "passed",
+  "test_latest_unicode_version_returns_integer": "passed",
+  "test_auto_unicode_version_returns_integer": "passed",
+  "test_explicit_unicode_version_returns_integer": "passed",
+  "test_same_character_and_version_return_same_result": "passed",
+  "test_empty_string_raises_type_error": "passed",
+  "test_multiple_characters_raise_type_error": "passed",
+  "test_none_character_raises_type_error": "passed",
+  "test_integer_character_raises_type_error": "passed",
+  "test_non_string_unicode_version_raises_error": "passed",
+  "test_none_unicode_version_raises_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 47,
+   "desc": "'auto' -> 'XXautoXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "COI",
+   "line": 58,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_ascii_letter_has_one_cell",
+    "test_ascii_digit_has_one_cell",
+    "test_ascii_punctuation_has_one_cell",
+    "test_space_has_one_cell",
+    "test_ascii_control_characters_have_zero_width",
+    "test_delete_character_has_zero_width",
+    "test_c1_control_characters_have_zero_width",
+    "test_latin_extended_character_has_one_cell",
+    "test_cjk_character_has_two_cells",
+    "test_fullwidth_character_has_two_cells",
+    "test_hiragana_character_has_two_cells",
+    "test_katakana_character_has_two_cells",
+    "test_hangul_character_has_two_cells",
+    "test_emoji_has_two_cells",
+    "test_emoji_with_variation_selector_has_two_cell_base_character",
+    "test_character_above_unicode_table_has_one_cell",
+    "test_character_outside_table_range_has_one_cell",
+    "test_non_string_unicode_version_raises_error",
+    "test_none_unicode_version_raises_error"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "LCR",
+   "line": 58,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_ascii_control_characters_have_zero_width",
+    "test_delete_character_has_zero_width",
+    "test_c1_control_characters_have_zero_width"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "LCR",
+   "line": 58,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_ascii_letter_has_one_cell",
+    "test_ascii_digit_has_one_cell",
+    "test_ascii_punctuation_has_one_cell",
+    "test_space_has_one_cell",
+    "test_latin_extended_character_has_one_cell",
+    "test_cjk_character_has_two_cells",
+    "test_fullwidth_character_has_two_cells",
+    "test_hiragana_character_has_two_cells",
+    "test_katakana_character_has_two_cells",
+    "test_hangul_character_has_two_cells",
+    "test_emoji_has_two_cells",
+    "test_emoji_with_variation_selector_has_two_cell_base_character",
+    "test_character_above_unicode_table_has_one_cell",
+    "test_character_outside_table_range_has_one_cell",
+    "test_non_string_unicode_version_raises_error",
+    "test_none_unicode_version_raises_error"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 58,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_space_has_one_cell"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 58,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_ascii_letter_has_one_cell",
+    "test_ascii_digit_has_one_cell",
+    "test_ascii_punctuation_has_one_cell",
+    "test_ascii_control_characters_have_zero_width",
+    "test_latin_extended_character_has_one_cell",
+    "test_cjk_character_has_two_cells",
+    "test_fullwidth_character_has_two_cells",
+    "test_hiragana_character_has_two_cells",
+    "test_katakana_character_has_two_cells",
+    "test_hangul_character_has_two_cells",
+    "test_emoji_has_two_cells",
+    "test_emoji_with_variation_selector_has_two_cell_base_character",
+    "test_character_above_unicode_table_has_one_cell",
+    "test_character_outside_table_range_has_one_cell",
+    "test_non_string_unicode_version_raises_error",
+    "test_none_unicode_version_raises_error"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 58,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_ascii_letter_has_one_cell",
+    "test_ascii_digit_has_one_cell",
+    "test_ascii_punctuation_has_one_cell",
+    "test_space_has_one_cell",
+    "test_ascii_control_characters_have_zero_width",
+    "test_latin_extended_character_has_one_cell",
+    "test_cjk_character_has_two_cells",
+    "test_fullwidth_character_has_two_cells",
+    "test_hiragana_character_has_two_cells",
+    "test_katakana_character_has_two_cells",
+    "test_hangul_character_has_two_cells",
+    "test_emoji_has_two_cells",
+    "test_emoji_with_variation_selector_has_two_cell_base_character",
+    "test_character_above_unicode_table_has_one_cell",
+    "test_character_outside_table_range_has_one_cell",
+    "test_non_string_unicode_version_raises_error",
+    "test_none_unicode_version_raises_error"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 58,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_space_has_one_cell",
+    "test_ascii_control_characters_have_zero_width"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 58,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_ascii_letter_has_one_cell",
+    "test_ascii_digit_has_one_cell",
+    "test_ascii_punctuation_has_one_cell",
+    "test_latin_extended_character_has_one_cell",
+    "test_cjk_character_has_two_cells",
+    "test_fullwidth_character_has_two_cells",
+    "test_hiragana_character_has_two_cells",
+    "test_katakana_character_has_two_cells",
+    "test_hangul_character_has_two_cells",
+    "test_emoji_has_two_cells",
+    "test_emoji_with_variation_selector_has_two_cell_base_character",
+    "test_character_above_unicode_table_has_one_cell",
+    "test_character_outside_table_range_has_one_cell",
+    "test_non_string_unicode_version_raises_error",
+    "test_none_unicode_version_raises_error"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 58,
+   "desc": "32 -> 33",
+   "status": "ok",
+   "killed_by": [
+    "test_space_has_one_cell"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 58,
+   "desc": "32 -> 31",
+   "status": "ok",
+   "killed_by": [
+    "test_ascii_control_characters_have_zero_width"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 58,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_delete_character_has_zero_width"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 58,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_ascii_letter_has_one_cell",
+    "test_ascii_digit_has_one_cell",
+    "test_ascii_punctuation_has_one_cell",
+    "test_space_has_one_cell",
+    "test_delete_character_has_zero_width",
+    "test_c1_control_characters_have_zero_width",
+    "test_non_string_unicode_version_raises_error",
+    "test_none_unicode_version_raises_error"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 58,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_ascii_letter_has_one_cell",
+    "test_ascii_digit_has_one_cell",
+    "test_ascii_punctuation_has_one_cell",
+    "test_space_has_one_cell",
+    "test_c1_control_characters_have_zero_width",
+    "test_non_string_unicode_version_raises_error",
+    "test_none_unicode_version_raises_error"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 58,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_c1_control_characters_have_zero_width"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 58,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_ascii_letter_has_one_cell",
+    "test_ascii_digit_has_one_cell",
+    "test_ascii_punctuation_has_one_cell",
+    "test_space_has_one_cell",
+    "test_delete_character_has_zero_width",
+    "test_non_string_unicode_version_raises_error",
+    "test_none_unicode_version_raises_error"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "ROR",
+   "line": 58,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 58,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_delete_character_has_zero_width",
+    "test_c1_control_characters_have_zero_width",
+    "test_latin_extended_character_has_one_cell",
+    "test_cjk_character_has_two_cells",
+    "test_fullwidth_character_has_two_cells",
+    "test_hiragana_character_has_two_cells",
+    "test_katakana_character_has_two_cells",
+    "test_hangul_character_has_two_cells",
+    "test_emoji_has_two_cells",
+    "test_emoji_with_variation_selector_has_two_cell_base_character",
+    "test_character_above_unicode_table_has_one_cell",
+    "test_character_outside_table_range_has_one_cell"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 58,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_delete_character_has_zero_width",
+    "test_c1_control_characters_have_zero_width",
+    "test_latin_extended_character_has_one_cell",
+    "test_cjk_character_has_two_cells",
+    "test_fullwidth_character_has_two_cells",
+    "test_hiragana_character_has_two_cells",
+    "test_katakana_character_has_two_cells",
+    "test_hangul_character_has_two_cells",
+    "test_emoji_has_two_cells",
+    "test_emoji_with_variation_selector_has_two_cell_base_character",
+    "test_character_above_unicode_table_has_one_cell",
+    "test_character_outside_table_range_has_one_cell"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 58,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_delete_character_has_zero_width",
+    "test_c1_control_characters_have_zero_width"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 58,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_latin_extended_character_has_one_cell",
+    "test_cjk_character_has_two_cells",
+    "test_fullwidth_character_has_two_cells",
+    "test_hiragana_character_has_two_cells",
+    "test_katakana_character_has_two_cells",
+    "test_hangul_character_has_two_cells",
+    "test_emoji_has_two_cells",
+    "test_emoji_with_variation_selector_has_two_cell_base_character",
+    "test_character_above_unicode_table_has_one_cell",
+    "test_character_outside_table_range_has_one_cell"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 58,
+   "desc": "127 -> 128",
+   "status": "ok",
+   "killed_by": [
+    "test_delete_character_has_zero_width"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 58,
+   "desc": "127 -> 126",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 58,
+   "desc": "160 -> 161",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 58,
+   "desc": "160 -> 159",
+   "status": "ok",
+   "killed_by": [
+    "test_c1_control_characters_have_zero_width"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "RVR",
+   "line": 59,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_ascii_control_characters_have_zero_width",
+    "test_delete_character_has_zero_width",
+    "test_c1_control_characters_have_zero_width"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 59,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_ascii_control_characters_have_zero_width",
+    "test_delete_character_has_zero_width",
+    "test_c1_control_characters_have_zero_width"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 59,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_ascii_control_characters_have_zero_width",
+    "test_delete_character_has_zero_width",
+    "test_c1_control_characters_have_zero_width"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "UOD",
+   "line": 62,
+   "desc": "remove USub",
+   "status": "ok",
+   "killed_by": [
+    "test_cjk_character_has_two_cells",
+    "test_fullwidth_character_has_two_cells",
+    "test_hiragana_character_has_two_cells",
+    "test_katakana_character_has_two_cells",
+    "test_hangul_character_has_two_cells",
+    "test_emoji_has_two_cells",
+    "test_variation_selector_has_zero_width",
+    "test_zero_width_joiner_has_zero_width"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "CRP",
+   "line": 62,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m030",
+   "op": "CRP",
+   "line": 62,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_cjk_character_has_two_cells",
+    "test_fullwidth_character_has_two_cells",
+    "test_hiragana_character_has_two_cells",
+    "test_katakana_character_has_two_cells",
+    "test_hangul_character_has_two_cells",
+    "test_emoji_has_two_cells",
+    "test_variation_selector_has_zero_width",
+    "test_combining_acute_accent_has_zero_width",
+    "test_combining_grave_accent_has_zero_width",
+    "test_zero_width_joiner_has_zero_width"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "COI",
+   "line": 63,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_null_character_has_zero_width",
+    "test_cjk_character_has_two_cells",
+    "test_fullwidth_character_has_two_cells",
+    "test_hiragana_character_has_two_cells",
+    "test_katakana_character_has_two_cells",
+    "test_hangul_character_has_two_cells",
+    "test_emoji_has_two_cells",
+    "test_variation_selector_has_zero_width",
+    "test_combining_acute_accent_has_zero_width",
+    "test_combining_grave_accent_has_zero_width",
+    "test_zero_width_joiner_has_zero_width"
+   ]
+  },
+  {
+   "id": "m032",
+   "op": "ROR",
+   "line": 63,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_null_character_has_zero_width",
+    "test_cjk_character_has_two_cells",
+    "test_fullwidth_character_has_two_cells",
+    "test_hiragana_character_has_two_cells",
+    "test_katakana_character_has_two_cells",
+    "test_hangul_character_has_two_cells",
+    "test_emoji_has_two_cells",
+    "test_variation_selector_has_zero_width",
+    "test_combining_acute_accent_has_zero_width",
+    "test_combining_grave_accent_has_zero_width",
+    "test_zero_width_joiner_has_zero_width"
+   ]
+  },
+  {
+   "id": "m033",
+   "op": "ROR",
+   "line": 63,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_null_character_has_zero_width",
+    "test_cjk_character_has_two_cells",
+    "test_fullwidth_character_has_two_cells",
+    "test_hiragana_character_has_two_cells",
+    "test_katakana_character_has_two_cells",
+    "test_hangul_character_has_two_cells",
+    "test_emoji_has_two_cells",
+    "test_variation_selector_has_zero_width",
+    "test_combining_acute_accent_has_zero_width",
+    "test_combining_grave_accent_has_zero_width",
+    "test_zero_width_joiner_has_zero_width"
+   ]
+  },
+  {
+   "id": "m034",
+   "op": "ROR",
+   "line": 63,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m035",
+   "op": "ROR",
+   "line": 63,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m036",
+   "op": "ROR",
+   "line": 63,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_null_character_has_zero_width",
+    "test_cjk_character_has_two_cells",
+    "test_fullwidth_character_has_two_cells",
+    "test_hiragana_character_has_two_cells",
+    "test_katakana_character_has_two_cells",
+    "test_hangul_character_has_two_cells",
+    "test_emoji_has_two_cells",
+    "test_variation_selector_has_zero_width",
+    "test_combining_acute_accent_has_zero_width",
+    "test_combining_grave_accent_has_zero_width",
+    "test_zero_width_joiner_has_zero_width"
+   ]
+  },
+  {
+   "id": "m037",
+   "op": "CRP",
+   "line": 63,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_cjk_character_has_two_cells",
+    "test_fullwidth_character_has_two_cells",
+    "test_hiragana_character_has_two_cells",
+    "test_katakana_character_has_two_cells",
+    "test_hangul_character_has_two_cells",
+    "test_emoji_has_two_cells",
+    "test_variation_selector_has_zero_width",
+    "test_combining_acute_accent_has_zero_width",
+    "test_combining_grave_accent_has_zero_width",
+    "test_zero_width_joiner_has_zero_width"
+   ]
+  },
+  {
+   "id": "m038",
+   "op": "CRP",
+   "line": 63,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m039",
+   "op": "RVR",
+   "line": 64,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_character_above_unicode_table_has_one_cell"
+   ]
+  },
+  {
+   "id": "m040",
+   "op": "CRP",
+   "line": 64,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_character_above_unicode_table_has_one_cell"
+   ]
+  },
+  {
+   "id": "m041",
+   "op": "CRP",
+   "line": 64,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_character_above_unicode_table_has_one_cell"
+   ]
+  },
+  {
+   "id": "m042",
+   "op": "CRP",
+   "line": 66,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_null_character_has_zero_width"
+   ]
+  },
+  {
+   "id": "m043",
+   "op": "CRP",
+   "line": 66,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_null_character_has_zero_width"
+   ]
+  },
+  {
+   "id": "m044",
+   "op": "AOR",
+   "line": 67,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m045",
+   "op": "CRP",
+   "line": 67,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m046",
+   "op": "CRP",
+   "line": 67,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m047",
+   "op": "COI",
+   "line": 69,
+   "desc": "negate While condition",
+   "status": "ok",
+   "killed_by": [
+    "test_null_character_has_zero_width",
+    "test_cjk_character_has_two_cells",
+    "test_fullwidth_character_has_two_cells",
+    "test_hiragana_character_has_two_cells",
+    "test_katakana_character_has_two_cells",
+    "test_hangul_character_has_two_cells",
+    "test_emoji_has_two_cells",
+    "test_variation_selector_has_zero_width",
+    "test_combining_acute_accent_has_zero_width",
+    "test_combining_grave_accent_has_zero_width",
+    "test_zero_width_joiner_has_zero_width"
+   ]
+  },
+  {
+   "id": "m048",
+   "op": "ROR",
+   "line": 69,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_cjk_character_has_two_cells",
+    "test_hangul_character_has_two_cells",
+    "test_variation_selector_has_zero_width",
+    "test_combining_acute_accent_has_zero_width",
+    "test_combining_grave_accent_has_zero_width"
+   ]
+  },
+  {
+   "id": "m049",
+   "op": "ROR",
+   "line": 69,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_null_character_has_zero_width",
+    "test_cjk_character_has_two_cells",
+    "test_fullwidth_character_has_two_cells",
+    "test_hiragana_character_has_two_cells",
+    "test_katakana_character_has_two_cells",
+    "test_hangul_character_has_two_cells",
+    "test_emoji_has_two_cells",
+    "test_variation_selector_has_zero_width",
+    "test_combining_acute_accent_has_zero_width",
+    "test_combining_grave_accent_has_zero_width",
+    "test_zero_width_joiner_has_zero_width"
+   ]
+  },
+  {
+   "id": "m050",
+   "op": "ROR",
+   "line": 69,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_null_character_has_zero_width",
+    "test_cjk_character_has_two_cells",
+    "test_fullwidth_character_has_two_cells",
+    "test_hiragana_character_has_two_cells",
+    "test_katakana_character_has_two_cells",
+    "test_hangul_character_has_two_cells",
+    "test_emoji_has_two_cells",
+    "test_variation_selector_has_zero_width",
+    "test_combining_acute_accent_has_zero_width",
+    "test_combining_grave_accent_has_zero_width",
+    "test_zero_width_joiner_has_zero_width"
+   ]
+  },
+  {
+   "id": "m051",
+   "op": "ROR",
+   "line": 69,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_null_character_has_zero_width",
+    "test_cjk_character_has_two_cells",
+    "test_fullwidth_character_has_two_cells",
+    "test_hiragana_character_has_two_cells",
+    "test_katakana_character_has_two_cells",
+    "test_hangul_character_has_two_cells",
+    "test_emoji_has_two_cells",
+    "test_variation_selector_has_zero_width",
+    "test_combining_acute_accent_has_zero_width",
+    "test_combining_grave_accent_has_zero_width",
+    "test_zero_width_joiner_has_zero_width"
+   ]
+  },
+  {
+   "id": "m052",
+   "op": "ROR",
+   "line": 69,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_cjk_character_has_two_cells",
+    "test_hangul_character_has_two_cells",
+    "test_emoji_with_variation_selector_has_two_cell_base_character",
+    "test_variation_selector_has_zero_width",
+    "test_combining_acute_accent_has_zero_width",
+    "test_combining_grave_accent_has_zero_width"
+   ]
+  },
+  {
+   "id": "m053",
+   "op": "AOR",
+   "line": 70,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_null_character_has_zero_width",
+    "test_cjk_character_has_two_cells",
+    "test_fullwidth_character_has_two_cells",
+    "test_hiragana_character_has_two_cells",
+    "test_katakana_character_has_two_cells",
+    "test_hangul_character_has_two_cells",
+    "test_emoji_has_two_cells",
+    "test_variation_selector_has_zero_width",
+    "test_combining_acute_accent_has_zero_width",
+    "test_combining_grave_accent_has_zero_width",
+    "test_zero_width_joiner_has_zero_width",
+    "test_character_outside_table_range_has_one_cell"
+   ]
+  },
+  {
+   "id": "m054",
+   "op": "CRP",
+   "line": 70,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_cjk_character_has_two_cells",
+    "test_fullwidth_character_has_two_cells",
+    "test_hiragana_character_has_two_cells",
+    "test_katakana_character_has_two_cells",
+    "test_hangul_character_has_two_cells",
+    "test_emoji_has_two_cells",
+    "test_emoji_with_variation_selector_has_two_cell_base_character",
+    "test_variation_selector_has_zero_width",
+    "test_character_outside_table_range_has_one_cell",
+    "test_same_character_and_version_return_same_result"
+   ]
+  },
+  {
+   "id": "m055",
+   "op": "CRP",
+   "line": 70,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m056",
+   "op": "COI",
+   "line": 72,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_ascii_letter_has_one_cell",
+    "test_ascii_digit_has_one_cell",
+    "test_ascii_punctuation_has_one_cell",
+    "test_space_has_one_cell",
+    "test_latin_extended_character_has_one_cell",
+    "test_cjk_character_has_two_cells",
+    "test_fullwidth_character_has_two_cells",
+    "test_hiragana_character_has_two_cells",
+    "test_katakana_character_has_two_cells",
+    "test_hangul_character_has_two_cells",
+    "test_emoji_has_two_cells",
+    "test_emoji_with_variation_selector_has_two_cell_base_character",
+    "test_variation_selector_has_zero_width"
+   ]
+  },
+  {
+   "id": "m057",
+   "op": "ROR",
+   "line": 72,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_null_character_has_zero_width",
+    "test_combining_grave_accent_has_zero_width"
+   ]
+  },
+  {
+   "id": "m058",
+   "op": "ROR",
+   "line": 72,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_ascii_letter_has_one_cell",
+    "test_ascii_digit_has_one_cell",
+    "test_ascii_punctuation_has_one_cell",
+    "test_space_has_one_cell",
+    "test_latin_extended_character_has_one_cell",
+    "test_cjk_character_has_two_cells",
+    "test_fullwidth_character_has_two_cells",
+    "test_hiragana_character_has_two_cells",
+    "test_katakana_character_has_two_cells",
+    "test_hangul_character_has_two_cells",
+    "test_emoji_has_two_cells",
+    "test_emoji_with_variation_selector_has_two_cell_base_character",
+    "test_variation_selector_has_zero_width"
+   ]
+  },
+  {
+   "id": "m059",
+   "op": "ROR",
+   "line": 72,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_ascii_letter_has_one_cell",
+    "test_ascii_digit_has_one_cell",
+    "test_ascii_punctuation_has_one_cell",
+    "test_space_has_one_cell",
+    "test_latin_extended_character_has_one_cell",
+    "test_cjk_character_has_two_cells",
+    "test_fullwidth_character_has_two_cells",
+    "test_hiragana_character_has_two_cells",
+    "test_katakana_character_has_two_cells",
+    "test_hangul_character_has_two_cells",
+    "test_emoji_has_two_cells",
+    "test_emoji_with_variation_selector_has_two_cell_base_character",
+    "test_variation_selector_has_zero_width"
+   ]
+  },
+  {
+   "id": "m060",
+   "op": "ROR",
+   "line": 72,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_ascii_letter_has_one_cell",
+    "test_ascii_digit_has_one_cell",
+    "test_ascii_punctuation_has_one_cell",
+    "test_space_has_one_cell",
+    "test_latin_extended_character_has_one_cell",
+    "test_cjk_character_has_two_cells",
+    "test_fullwidth_character_has_two_cells",
+    "test_hiragana_character_has_two_cells",
+    "test_katakana_character_has_two_cells",
+    "test_hangul_character_has_two_cells",
+    "test_emoji_with_variation_selector_has_two_cell_base_character",
+    "test_character_outside_table_range_has_one_cell"
+   ]
+  },
+  {
+   "id": "m061",
+   "op": "ROR",
+   "line": 72,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_cjk_character_has_two_cells",
+    "test_fullwidth_character_has_two_cells",
+    "test_hiragana_character_has_two_cells",
+    "test_katakana_character_has_two_cells",
+    "test_hangul_character_has_two_cells",
+    "test_emoji_has_two_cells",
+    "test_variation_selector_has_zero_width",
+    "test_combining_acute_accent_has_zero_width",
+    "test_combining_grave_accent_has_zero_width",
+    "test_zero_width_joiner_has_zero_width"
+   ]
+  },
+  {
+   "id": "m062",
+   "op": "AOR",
+   "line": 73,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_ascii_letter_has_one_cell",
+    "test_ascii_digit_has_one_cell",
+    "test_ascii_punctuation_has_one_cell",
+    "test_space_has_one_cell",
+    "test_null_character_has_zero_width",
+    "test_latin_extended_character_has_one_cell",
+    "test_emoji_with_variation_selector_has_two_cell_base_character",
+    "test_variation_selector_has_zero_width",
+    "test_character_outside_table_range_has_one_cell",
+    "test_latest_unicode_version_returns_integer",
+    "test_auto_unicode_version_returns_integer",
+    "test_explicit_unicode_version_returns_integer"
+   ]
+  },
+  {
+   "id": "m063",
+   "op": "CRP",
+   "line": 73,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_null_character_has_zero_width",
+    "test_fullwidth_character_has_two_cells"
+   ]
+  },
+  {
+   "id": "m064",
+   "op": "CRP",
+   "line": 73,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_ascii_letter_has_one_cell",
+    "test_ascii_digit_has_one_cell",
+    "test_ascii_punctuation_has_one_cell",
+    "test_space_has_one_cell",
+    "test_latin_extended_character_has_one_cell",
+    "test_emoji_with_variation_selector_has_two_cell_base_character",
+    "test_character_outside_table_range_has_one_cell",
+    "test_latest_unicode_version_returns_integer",
+    "test_auto_unicode_version_returns_integer",
+    "test_explicit_unicode_version_returns_integer"
+   ]
+  },
+  {
+   "id": "m065",
+   "op": "COI",
+   "line": 74,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_ascii_letter_has_one_cell",
+    "test_ascii_digit_has_one_cell",
+    "test_ascii_punctuation_has_one_cell",
+    "test_space_has_one_cell",
+    "test_null_character_has_zero_width",
+    "test_latin_extended_character_has_one_cell",
+    "test_cjk_character_has_two_cells",
+    "test_fullwidth_character_has_two_cells",
+    "test_hiragana_character_has_two_cells",
+    "test_katakana_character_has_two_cells",
+    "test_hangul_character_has_two_cells",
+    "test_emoji_has_two_cells",
+    "test_emoji_with_variation_selector_has_two_cell_base_character",
+    "test_character_outside_table_range_has_one_cell"
+   ]
+  },
+  {
+   "id": "m066",
+   "op": "ROR",
+   "line": 74,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_ascii_letter_has_one_cell",
+    "test_ascii_digit_has_one_cell",
+    "test_ascii_punctuation_has_one_cell",
+    "test_space_has_one_cell",
+    "test_latin_extended_character_has_one_cell",
+    "test_cjk_character_has_two_cells",
+    "test_fullwidth_character_has_two_cells",
+    "test_hiragana_character_has_two_cells",
+    "test_katakana_character_has_two_cells",
+    "test_hangul_character_has_two_cells",
+    "test_emoji_has_two_cells",
+    "test_emoji_with_variation_selector_has_two_cell_base_character",
+    "test_character_outside_table_range_has_one_cell"
+   ]
+  },
+  {
+   "id": "m067",
+   "op": "ROR",
+   "line": 74,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_ascii_letter_has_one_cell",
+    "test_ascii_digit_has_one_cell",
+    "test_ascii_punctuation_has_one_cell",
+    "test_space_has_one_cell",
+    "test_null_character_has_zero_width",
+    "test_latin_extended_character_has_one_cell",
+    "test_cjk_character_has_two_cells",
+    "test_fullwidth_character_has_two_cells",
+    "test_hiragana_character_has_two_cells",
+    "test_katakana_character_has_two_cells",
+    "test_hangul_character_has_two_cells",
+    "test_emoji_has_two_cells",
+    "test_emoji_with_variation_selector_has_two_cell_base_character",
+    "test_character_outside_table_range_has_one_cell"
+   ]
+  },
+  {
+   "id": "m068",
+   "op": "ROR",
+   "line": 74,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_null_character_has_zero_width",
+    "test_variation_selector_has_zero_width"
+   ]
+  },
+  {
+   "id": "m069",
+   "op": "ROR",
+   "line": 74,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_ascii_letter_has_one_cell",
+    "test_ascii_digit_has_one_cell",
+    "test_ascii_punctuation_has_one_cell",
+    "test_space_has_one_cell",
+    "test_null_character_has_zero_width",
+    "test_latin_extended_character_has_one_cell",
+    "test_cjk_character_has_two_cells",
+    "test_fullwidth_character_has_two_cells",
+    "test_hiragana_character_has_two_cells",
+    "test_katakana_character_has_two_cells",
+    "test_hangul_character_has_two_cells",
+    "test_emoji_has_two_cells",
+    "test_emoji_with_variation_selector_has_two_cell_base_character",
+    "test_character_outside_table_range_has_one_cell"
+   ]
+  },
+  {
+   "id": "m070",
+   "op": "ROR",
+   "line": 74,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_cjk_character_has_two_cells",
+    "test_fullwidth_character_has_two_cells",
+    "test_hiragana_character_has_two_cells",
+    "test_katakana_character_has_two_cells",
+    "test_hangul_character_has_two_cells",
+    "test_emoji_has_two_cells",
+    "test_combining_acute_accent_has_zero_width",
+    "test_combining_grave_accent_has_zero_width",
+    "test_zero_width_joiner_has_zero_width"
+   ]
+  },
+  {
+   "id": "m071",
+   "op": "AOR",
+   "line": 75,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_ascii_letter_has_one_cell",
+    "test_ascii_digit_has_one_cell",
+    "test_ascii_punctuation_has_one_cell",
+    "test_space_has_one_cell",
+    "test_latin_extended_character_has_one_cell",
+    "test_cjk_character_has_two_cells",
+    "test_katakana_character_has_two_cells",
+    "test_hangul_character_has_two_cells",
+    "test_emoji_has_two_cells",
+    "test_emoji_with_variation_selector_has_two_cell_base_character",
+    "test_variation_selector_has_zero_width",
+    "test_combining_acute_accent_has_zero_width",
+    "test_combining_grave_accent_has_zero_width",
+    "test_zero_width_joiner_has_zero_width",
+    "test_character_outside_table_range_has_one_cell",
+    "test_latest_unicode_version_returns_integer",
+    "test_auto_unicode_version_returns_integer",
+    "test_explicit_unicode_version_returns_integer",
+    "test_same_character_and_version_return_same_result"
+   ]
+  },
+  {
+   "id": "m072",
+   "op": "CRP",
+   "line": 75,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_cjk_character_has_two_cells",
+    "test_hiragana_character_has_two_cells",
+    "test_katakana_character_has_two_cells",
+    "test_hangul_character_has_two_cells",
+    "test_variation_selector_has_zero_width",
+    "test_combining_acute_accent_has_zero_width",
+    "test_combining_grave_accent_has_zero_width"
+   ]
+  },
+  {
+   "id": "m073",
+   "op": "CRP",
+   "line": 75,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_ascii_letter_has_one_cell",
+    "test_ascii_digit_has_one_cell",
+    "test_ascii_punctuation_has_one_cell",
+    "test_space_has_one_cell",
+    "test_latin_extended_character_has_one_cell",
+    "test_fullwidth_character_has_two_cells",
+    "test_emoji_with_variation_selector_has_two_cell_base_character",
+    "test_combining_acute_accent_has_zero_width",
+    "test_combining_grave_accent_has_zero_width",
+    "test_character_outside_table_range_has_one_cell",
+    "test_latest_unicode_version_returns_integer",
+    "test_auto_unicode_version_returns_integer",
+    "test_explicit_unicode_version_returns_integer"
+   ]
+  },
+  {
+   "id": "m074",
+   "op": "RVR",
+   "line": 77,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_null_character_has_zero_width",
+    "test_cjk_character_has_two_cells",
+    "test_fullwidth_character_has_two_cells",
+    "test_hiragana_character_has_two_cells",
+    "test_katakana_character_has_two_cells",
+    "test_hangul_character_has_two_cells",
+    "test_emoji_has_two_cells",
+    "test_variation_selector_has_zero_width",
+    "test_combining_acute_accent_has_zero_width",
+    "test_combining_grave_accent_has_zero_width",
+    "test_zero_width_joiner_has_zero_width"
+   ]
+  },
+  {
+   "id": "m075",
+   "op": "RVR",
+   "line": 78,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_ascii_letter_has_one_cell",
+    "test_ascii_digit_has_one_cell",
+    "test_ascii_punctuation_has_one_cell",
+    "test_space_has_one_cell",
+    "test_latin_extended_character_has_one_cell",
+    "test_emoji_with_variation_selector_has_two_cell_base_character",
+    "test_character_outside_table_range_has_one_cell",
+    "test_latest_unicode_version_returns_integer",
+    "test_auto_unicode_version_returns_integer",
+    "test_explicit_unicode_version_returns_integer"
+   ]
+  },
+  {
+   "id": "m076",
+   "op": "CRP",
+   "line": 78,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_ascii_letter_has_one_cell",
+    "test_ascii_digit_has_one_cell",
+    "test_ascii_punctuation_has_one_cell",
+    "test_space_has_one_cell",
+    "test_latin_extended_character_has_one_cell",
+    "test_emoji_with_variation_selector_has_two_cell_base_character",
+    "test_character_outside_table_range_has_one_cell"
+   ]
+  },
+  {
+   "id": "m077",
+   "op": "CRP",
+   "line": 78,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_ascii_letter_has_one_cell",
+    "test_ascii_digit_has_one_cell",
+    "test_ascii_punctuation_has_one_cell",
+    "test_space_has_one_cell",
+    "test_latin_extended_character_has_one_cell",
+    "test_emoji_with_variation_selector_has_two_cell_base_character",
+    "test_character_outside_table_range_has_one_cell"
+   ]
+  }
+ ],
+ "mutants_generated": 78
+}

@@ -1,0 +1,370 @@
+{
+ "key": "b31f7bf99e2878cd4e0a36f5e8f07f80fbeb61cc",
+ "module": "chatgpt/01_university_management/test_01_university_management__attendance__calculate_attendance_percentage.py",
+ "target": "01_university_management__attendance__calculate_attendance_percentage",
+ "target_file": "research_projects/01_university_management/attendance.py",
+ "function": "calculate_attendance_percentage",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_calculate_attendance_percentage_01_normal_example": "passed",
+  "test_calculate_attendance_percentage_02_empty_records": "passed",
+  "test_calculate_attendance_percentage_03_none_input_records": "passed",
+  "test_calculate_attendance_percentage_04_unmatched_key_records": "passed",
+  "test_calculate_attendance_percentage_05_empty_string_student_id": "passed",
+  "test_calculate_attendance_percentage_06_missing_value_student_id": "passed",
+  "test_calculate_attendance_percentage_07_none_input_student_id": "passed",
+  "test_calculate_attendance_percentage_08_alternate_value_student_id": "passed",
+  "test_calculate_attendance_percentage_09_empty_string_course_id": "passed",
+  "test_calculate_attendance_percentage_10_missing_value_course_id": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 39,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_attendance_percentage_01_normal_example",
+    "test_calculate_attendance_percentage_02_empty_records",
+    "test_calculate_attendance_percentage_04_unmatched_key_records",
+    "test_calculate_attendance_percentage_05_empty_string_student_id",
+    "test_calculate_attendance_percentage_06_missing_value_student_id",
+    "test_calculate_attendance_percentage_07_none_input_student_id",
+    "test_calculate_attendance_percentage_08_alternate_value_student_id"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 39,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_attendance_percentage_01_normal_example",
+    "test_calculate_attendance_percentage_02_empty_records",
+    "test_calculate_attendance_percentage_04_unmatched_key_records",
+    "test_calculate_attendance_percentage_05_empty_string_student_id",
+    "test_calculate_attendance_percentage_06_missing_value_student_id",
+    "test_calculate_attendance_percentage_07_none_input_student_id",
+    "test_calculate_attendance_percentage_08_alternate_value_student_id"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 40,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_attendance_percentage_02_empty_records",
+    "test_calculate_attendance_percentage_04_unmatched_key_records",
+    "test_calculate_attendance_percentage_05_empty_string_student_id",
+    "test_calculate_attendance_percentage_06_missing_value_student_id",
+    "test_calculate_attendance_percentage_07_none_input_student_id",
+    "test_calculate_attendance_percentage_08_alternate_value_student_id"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 40,
+   "desc": "0.0 -> 1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_attendance_percentage_02_empty_records",
+    "test_calculate_attendance_percentage_04_unmatched_key_records",
+    "test_calculate_attendance_percentage_05_empty_string_student_id",
+    "test_calculate_attendance_percentage_06_missing_value_student_id",
+    "test_calculate_attendance_percentage_07_none_input_student_id",
+    "test_calculate_attendance_percentage_08_alternate_value_student_id"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 40,
+   "desc": "0.0 -> -1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_attendance_percentage_02_empty_records",
+    "test_calculate_attendance_percentage_04_unmatched_key_records",
+    "test_calculate_attendance_percentage_05_empty_string_student_id",
+    "test_calculate_attendance_percentage_06_missing_value_student_id",
+    "test_calculate_attendance_percentage_07_none_input_student_id",
+    "test_calculate_attendance_percentage_08_alternate_value_student_id"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 41,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_attendance_percentage_01_normal_example",
+    "test_calculate_attendance_percentage_09_empty_string_course_id",
+    "test_calculate_attendance_percentage_10_missing_value_course_id"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 41,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_attendance_percentage_01_normal_example",
+    "test_calculate_attendance_percentage_09_empty_string_course_id",
+    "test_calculate_attendance_percentage_10_missing_value_course_id"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 42,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_attendance_percentage_09_empty_string_course_id",
+    "test_calculate_attendance_percentage_10_missing_value_course_id"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 42,
+   "desc": "0.0 -> 1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_attendance_percentage_09_empty_string_course_id",
+    "test_calculate_attendance_percentage_10_missing_value_course_id"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 42,
+   "desc": "0.0 -> -1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_attendance_percentage_09_empty_string_course_id",
+    "test_calculate_attendance_percentage_10_missing_value_course_id"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "COI",
+   "line": 45,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_attendance_percentage_01_normal_example"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 45,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 45,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 45,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_attendance_percentage_01_normal_example"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 45,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_attendance_percentage_01_normal_example"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 45,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_attendance_percentage_01_normal_example"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 45,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_attendance_percentage_01_normal_example"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 45,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m018",
+   "op": "RVR",
+   "line": 46,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 46,
+   "desc": "0.0 -> 1.0",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 46,
+   "desc": "0.0 -> -1.0",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 47,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_attendance_percentage_01_normal_example"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 47,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_attendance_percentage_01_normal_example"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "ROR",
+   "line": 47,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_attendance_percentage_01_normal_example"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 47,
+   "desc": "'present' -> 'XXpresentXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_attendance_percentage_01_normal_example"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 47,
+   "desc": "'late' -> 'XXlateXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m026",
+   "op": "RVR",
+   "line": 48,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_attendance_percentage_01_normal_example"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "AOR",
+   "line": 48,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_attendance_percentage_01_normal_example"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "AOR",
+   "line": 48,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_attendance_percentage_01_normal_example"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "CRP",
+   "line": 48,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_attendance_percentage_01_normal_example"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "CRP",
+   "line": 48,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_attendance_percentage_01_normal_example"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "CRP",
+   "line": 48,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m032",
+   "op": "CRP",
+   "line": 48,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 33
+}

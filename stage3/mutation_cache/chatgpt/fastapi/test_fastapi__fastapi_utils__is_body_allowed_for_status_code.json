@@ -1,0 +1,351 @@
+{
+ "key": "2173766f2230fdaf69b0ff59fedc0f8b4477bf5a",
+ "module": "chatgpt/fastapi/test_fastapi__fastapi_utils__is_body_allowed_for_status_code.py",
+ "target": "fastapi__fastapi.utils__is_body_allowed_for_status_code",
+ "target_file": "research_projects/fastapi/fastapi/utils.py",
+ "function": "is_body_allowed_for_status_code",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_is_body_allowed_for_status_code_01_normal_example": "passed",
+  "test_is_body_allowed_for_status_code_02_nothing_none_status_code": "passed",
+  "test_is_body_allowed_for_status_code_03_zero_status_code": "passed",
+  "test_is_body_allowed_for_status_code_04_status_code": "passed",
+  "test_is_body_allowed_for_status_code_05_status_code": "passed",
+  "test_is_body_allowed_for_status_code_06_negative_status_code": "passed",
+  "test_is_body_allowed_for_status_code_07_upper_boundary_status_code": "passed",
+  "test_is_body_allowed_for_status_code_additional_08_boundary_value_status_code": "passed",
+  "test_is_body_allowed_for_status_code_additional_09_boundary_value_status_code": "passed",
+  "test_is_body_allowed_for_status_code_additional_10_boundary_value_status_code": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 27,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_is_body_allowed_for_status_code_01_normal_example",
+    "test_is_body_allowed_for_status_code_02_nothing_none_status_code",
+    "test_is_body_allowed_for_status_code_03_zero_status_code",
+    "test_is_body_allowed_for_status_code_04_status_code",
+    "test_is_body_allowed_for_status_code_05_status_code",
+    "test_is_body_allowed_for_status_code_06_negative_status_code",
+    "test_is_body_allowed_for_status_code_07_upper_boundary_status_code"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 27,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": [
+    "test_is_body_allowed_for_status_code_01_normal_example",
+    "test_is_body_allowed_for_status_code_02_nothing_none_status_code",
+    "test_is_body_allowed_for_status_code_03_zero_status_code",
+    "test_is_body_allowed_for_status_code_04_status_code",
+    "test_is_body_allowed_for_status_code_05_status_code",
+    "test_is_body_allowed_for_status_code_06_negative_status_code",
+    "test_is_body_allowed_for_status_code_07_upper_boundary_status_code"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 28,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_is_body_allowed_for_status_code_02_nothing_none_status_code"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 28,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_is_body_allowed_for_status_code_02_nothing_none_status_code"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "COI",
+   "line": 30,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_is_body_allowed_for_status_code_01_normal_example",
+    "test_is_body_allowed_for_status_code_03_zero_status_code",
+    "test_is_body_allowed_for_status_code_04_status_code",
+    "test_is_body_allowed_for_status_code_05_status_code",
+    "test_is_body_allowed_for_status_code_06_negative_status_code",
+    "test_is_body_allowed_for_status_code_07_upper_boundary_status_code"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 30,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_is_body_allowed_for_status_code_01_normal_example",
+    "test_is_body_allowed_for_status_code_03_zero_status_code",
+    "test_is_body_allowed_for_status_code_04_status_code",
+    "test_is_body_allowed_for_status_code_05_status_code",
+    "test_is_body_allowed_for_status_code_06_negative_status_code",
+    "test_is_body_allowed_for_status_code_07_upper_boundary_status_code"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 31,
+   "desc": "'default' -> 'XXdefaultXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 32,
+   "desc": "'1XX' -> 'XX1XXXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 33,
+   "desc": "'2XX' -> 'XX2XXXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 34,
+   "desc": "'3XX' -> 'XX3XXXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 35,
+   "desc": "'4XX' -> 'XX4XXXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 36,
+   "desc": "'5XX' -> 'XX5XXXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "RVR",
+   "line": 38,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 38,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m014",
+   "op": "RVR",
+   "line": 40,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_is_body_allowed_for_status_code_01_normal_example",
+    "test_is_body_allowed_for_status_code_03_zero_status_code",
+    "test_is_body_allowed_for_status_code_04_status_code",
+    "test_is_body_allowed_for_status_code_05_status_code",
+    "test_is_body_allowed_for_status_code_06_negative_status_code",
+    "test_is_body_allowed_for_status_code_07_upper_boundary_status_code",
+    "test_is_body_allowed_for_status_code_additional_08_boundary_value_status_code",
+    "test_is_body_allowed_for_status_code_additional_09_boundary_value_status_code",
+    "test_is_body_allowed_for_status_code_additional_10_boundary_value_status_code"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "UOD",
+   "line": 40,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_is_body_allowed_for_status_code_01_normal_example",
+    "test_is_body_allowed_for_status_code_03_zero_status_code",
+    "test_is_body_allowed_for_status_code_04_status_code",
+    "test_is_body_allowed_for_status_code_05_status_code",
+    "test_is_body_allowed_for_status_code_06_negative_status_code",
+    "test_is_body_allowed_for_status_code_07_upper_boundary_status_code"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "LCR",
+   "line": 40,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_is_body_allowed_for_status_code_01_normal_example",
+    "test_is_body_allowed_for_status_code_03_zero_status_code",
+    "test_is_body_allowed_for_status_code_04_status_code",
+    "test_is_body_allowed_for_status_code_05_status_code",
+    "test_is_body_allowed_for_status_code_06_negative_status_code",
+    "test_is_body_allowed_for_status_code_07_upper_boundary_status_code"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 40,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 40,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_is_body_allowed_for_status_code_01_normal_example",
+    "test_is_body_allowed_for_status_code_03_zero_status_code",
+    "test_is_body_allowed_for_status_code_04_status_code",
+    "test_is_body_allowed_for_status_code_05_status_code",
+    "test_is_body_allowed_for_status_code_06_negative_status_code",
+    "test_is_body_allowed_for_status_code_07_upper_boundary_status_code"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 40,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_is_body_allowed_for_status_code_01_normal_example",
+    "test_is_body_allowed_for_status_code_03_zero_status_code",
+    "test_is_body_allowed_for_status_code_04_status_code",
+    "test_is_body_allowed_for_status_code_05_status_code",
+    "test_is_body_allowed_for_status_code_06_negative_status_code",
+    "test_is_body_allowed_for_status_code_07_upper_boundary_status_code"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 40,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_is_body_allowed_for_status_code_01_normal_example",
+    "test_is_body_allowed_for_status_code_03_zero_status_code",
+    "test_is_body_allowed_for_status_code_04_status_code",
+    "test_is_body_allowed_for_status_code_05_status_code",
+    "test_is_body_allowed_for_status_code_06_negative_status_code",
+    "test_is_body_allowed_for_status_code_07_upper_boundary_status_code"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 40,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 40,
+   "desc": "200 -> 201",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 40,
+   "desc": "200 -> 199",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m024",
+   "op": "ROR",
+   "line": 40,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 40,
+   "desc": "204 -> 205",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 40,
+   "desc": "204 -> 203",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 40,
+   "desc": "205 -> 206",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 40,
+   "desc": "205 -> 204",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m029",
+   "op": "CRP",
+   "line": 40,
+   "desc": "304 -> 305",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m030",
+   "op": "CRP",
+   "line": 40,
+   "desc": "304 -> 303",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 31
+}

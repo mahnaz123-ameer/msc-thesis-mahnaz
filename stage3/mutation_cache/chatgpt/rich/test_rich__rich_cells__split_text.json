@@ -1,0 +1,59 @@
+{
+ "key": "d19262e83a2464f7562987941950f1332946269a",
+ "module": "chatgpt/rich/test_rich__rich_cells__split_text.py",
+ "target": "rich__rich.cells__split_text",
+ "target_file": "research_projects/rich/rich/cells.py",
+ "function": "split_text",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_split_text_case_1": "passed",
+  "test_split_text_case_2": "passed",
+  "test_split_text_case_3": "passed",
+  "test_split_text_case_4": "passed",
+  "test_split_text_case_5": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 280,
+   "desc": "'auto' -> 'XXautoXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "COI",
+   "line": 294,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_split_text_case_4"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 295,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_split_text_case_1",
+    "test_split_text_case_2",
+    "test_split_text_case_3",
+    "test_split_text_case_4",
+    "test_split_text_case_5"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "RVR",
+   "line": 296,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 4
+}

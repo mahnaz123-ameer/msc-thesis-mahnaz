@@ -1,0 +1,342 @@
+{
+ "key": "64aef91130c3b032b996f5dcffc39a7a21954ced",
+ "module": "chatgpt/03_hospital_management/test_03_hospital_management__billing__calculate_consultation_fee.py",
+ "target": "03_hospital_management__billing__calculate_consultation_fee",
+ "target_file": "research_projects/03_hospital_management/billing.py",
+ "function": "calculate_consultation_fee",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_calculate_consultation_fee_01_normal_example": "passed",
+  "test_calculate_consultation_fee_02_empty_string_doctor_type": "passed",
+  "test_calculate_consultation_fee_03_missing_value_doctor_type": "passed",
+  "test_calculate_consultation_fee_04_none_input_doctor_type": "passed",
+  "test_calculate_consultation_fee_05_alternate_value_doctor_type": "passed",
+  "test_calculate_consultation_fee_06_zero_duration_mins": "passed",
+  "test_calculate_consultation_fee_07_one_duration_mins": "passed",
+  "test_calculate_consultation_fee_08_duration_mins": "passed",
+  "test_calculate_consultation_fee_09_duration_mins": "passed",
+  "test_calculate_consultation_fee_10_negative_duration_mins": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 7,
+   "desc": "30 -> 31",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 7,
+   "desc": "30 -> 29",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 9,
+   "desc": "'general' -> 'XXgeneralXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 9,
+   "desc": "'specialist' -> 'XXspecialistXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 9,
+   "desc": "'senior_specialist' -> 'XXsenior_specialistXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 9,
+   "desc": "'professor' -> 'XXprofessorXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 9,
+   "desc": "500 -> 501",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 9,
+   "desc": "500 -> 499",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 9,
+   "desc": "1500 -> 1501",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 9,
+   "desc": "1500 -> 1499",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 9,
+   "desc": "3000 -> 3001",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 9,
+   "desc": "3000 -> 2999",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 9,
+   "desc": "5000 -> 5001",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 9,
+   "desc": "5000 -> 4999",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m014",
+   "op": "COI",
+   "line": 10,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_consultation_fee_01_normal_example",
+    "test_calculate_consultation_fee_02_empty_string_doctor_type",
+    "test_calculate_consultation_fee_03_missing_value_doctor_type",
+    "test_calculate_consultation_fee_04_none_input_doctor_type",
+    "test_calculate_consultation_fee_05_alternate_value_doctor_type",
+    "test_calculate_consultation_fee_06_zero_duration_mins",
+    "test_calculate_consultation_fee_07_one_duration_mins",
+    "test_calculate_consultation_fee_08_duration_mins",
+    "test_calculate_consultation_fee_09_duration_mins",
+    "test_calculate_consultation_fee_10_negative_duration_mins"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 10,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_consultation_fee_01_normal_example",
+    "test_calculate_consultation_fee_02_empty_string_doctor_type",
+    "test_calculate_consultation_fee_03_missing_value_doctor_type",
+    "test_calculate_consultation_fee_04_none_input_doctor_type",
+    "test_calculate_consultation_fee_05_alternate_value_doctor_type",
+    "test_calculate_consultation_fee_06_zero_duration_mins",
+    "test_calculate_consultation_fee_07_one_duration_mins",
+    "test_calculate_consultation_fee_08_duration_mins",
+    "test_calculate_consultation_fee_09_duration_mins",
+    "test_calculate_consultation_fee_10_negative_duration_mins"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "COI",
+   "line": 13,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 13,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 13,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 13,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 13,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 13,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 13,
+   "desc": "30 -> 31",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 13,
+   "desc": "30 -> 29",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m024",
+   "op": "AOR",
+   "line": 14,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m025",
+   "op": "AOR",
+   "line": 14,
+   "desc": "FloorDiv -> Div",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m026",
+   "op": "AOR",
+   "line": 14,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 14,
+   "desc": "30 -> 31",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 14,
+   "desc": "30 -> 29",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m029",
+   "op": "CRP",
+   "line": 14,
+   "desc": "15 -> 16",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m030",
+   "op": "CRP",
+   "line": 14,
+   "desc": "15 -> 14",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m031",
+   "op": "AOR",
+   "line": 14,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m032",
+   "op": "CRP",
+   "line": 14,
+   "desc": "0.25 -> 1.25",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m033",
+   "op": "CRP",
+   "line": 14,
+   "desc": "0.25 -> -0.75",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m034",
+   "op": "RVR",
+   "line": 15,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m035",
+   "op": "AOR",
+   "line": 15,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m036",
+   "op": "RVR",
+   "line": 16,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 37
+}

@@ -1,0 +1,40 @@
+{
+ "key": "c8692288e362d39e0697545062d60a1f86397fd5",
+ "module": "gemini/attrs/test_attrs__attr_validators__get_disabled.py",
+ "target": "attrs__attr.validators__get_disabled",
+ "target_file": "research_projects/attrs/src/attr/validators.py",
+ "function": "get_disabled",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_get_disabled_returns_bool": "passed",
+  "test_get_disabled_when_validators_are_enabled": "passed",
+  "test_get_disabled_when_validators_are_disabled": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 70,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_disabled_returns_bool",
+    "test_get_disabled_when_validators_are_enabled",
+    "test_get_disabled_when_validators_are_disabled"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "UOD",
+   "line": 70,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_get_disabled_when_validators_are_enabled",
+    "test_get_disabled_when_validators_are_disabled"
+   ]
+  }
+ ],
+ "mutants_generated": 2
+}

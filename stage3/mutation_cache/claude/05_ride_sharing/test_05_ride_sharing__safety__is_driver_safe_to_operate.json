@@ -1,0 +1,142 @@
+{
+ "key": "2de4ccdc3d1cbb25c7cac58e695e0138c78ffe48",
+ "module": "claude/05_ride_sharing/test_05_ride_sharing__safety__is_driver_safe_to_operate.py",
+ "target": "05_ride_sharing__safety__is_driver_safe_to_operate",
+ "target_file": "research_projects/05_ride_sharing/safety.py",
+ "function": "is_driver_safe_to_operate",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_high_score_is_safe": "passed",
+  "test_score_at_default_minimum_is_safe": "passed",
+  "test_score_just_below_default_minimum_is_unsafe": "passed",
+  "test_low_score_is_unsafe": "passed",
+  "test_max_score": "passed",
+  "test_zero_score": "passed",
+  "test_custom_min_score": "passed",
+  "test_zero_min_score": "passed",
+  "test_negative_score": "passed",
+  "test_none_score_raises_type_error": "passed",
+  "test_string_score_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 87,
+   "desc": "70 -> 71",
+   "status": "ok",
+   "killed_by": [
+    "test_score_at_default_minimum_is_safe"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 87,
+   "desc": "70 -> 69",
+   "status": "ok",
+   "killed_by": [
+    "test_score_just_below_default_minimum_is_unsafe"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 89,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_high_score_is_safe",
+    "test_score_at_default_minimum_is_safe",
+    "test_score_just_below_default_minimum_is_unsafe",
+    "test_low_score_is_unsafe",
+    "test_max_score",
+    "test_zero_score",
+    "test_custom_min_score",
+    "test_zero_min_score",
+    "test_negative_score",
+    "test_none_score_raises_type_error",
+    "test_string_score_raises_type_error"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 89,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_high_score_is_safe",
+    "test_score_at_default_minimum_is_safe",
+    "test_score_just_below_default_minimum_is_unsafe",
+    "test_low_score_is_unsafe",
+    "test_max_score",
+    "test_zero_score",
+    "test_custom_min_score",
+    "test_zero_min_score",
+    "test_negative_score"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 89,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_high_score_is_safe",
+    "test_score_just_below_default_minimum_is_unsafe",
+    "test_low_score_is_unsafe",
+    "test_max_score",
+    "test_zero_score",
+    "test_custom_min_score",
+    "test_negative_score"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 89,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_score_at_default_minimum_is_safe",
+    "test_custom_min_score",
+    "test_zero_min_score"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 89,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_high_score_is_safe",
+    "test_max_score",
+    "test_none_score_raises_type_error",
+    "test_string_score_raises_type_error"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 89,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_score_at_default_minimum_is_safe",
+    "test_score_just_below_default_minimum_is_unsafe",
+    "test_low_score_is_unsafe",
+    "test_zero_score",
+    "test_custom_min_score",
+    "test_zero_min_score",
+    "test_negative_score",
+    "test_none_score_raises_type_error",
+    "test_string_score_raises_type_error"
+   ]
+  }
+ ],
+ "mutants_generated": 8
+}

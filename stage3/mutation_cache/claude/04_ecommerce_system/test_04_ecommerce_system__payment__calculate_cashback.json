@@ -1,0 +1,370 @@
+{
+ "key": "fd4e3ad43e2e6120c476ec1bbbb5dabcfbb56951",
+ "module": "claude/04_ecommerce_system/test_04_ecommerce_system__payment__calculate_cashback.py",
+ "target": "04_ecommerce_system__payment__calculate_cashback",
+ "target_file": "research_projects/04_ecommerce_system/payment.py",
+ "function": "calculate_cashback",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_basic_cashback": "passed",
+  "test_cashback_capped_by_default_max": "passed",
+  "test_cashback_exactly_at_cap": "passed",
+  "test_custom_max_cashback": "passed",
+  "test_rounding": "passed",
+  "test_zero_amount": "passed",
+  "test_negative_amount": "passed",
+  "test_zero_percent": "passed",
+  "test_negative_percent": "passed",
+  "test_max_cashback_zero": "passed",
+  "test_hundred_percent_under_cap": "passed",
+  "test_non_numeric_amount_raises": "passed",
+  "test_none_percent_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 92,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_cashback_capped_by_default_max"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 92,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_cashback_capped_by_default_max",
+    "test_cashback_exactly_at_cap"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 94,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_cashback",
+    "test_cashback_capped_by_default_max",
+    "test_cashback_exactly_at_cap",
+    "test_custom_max_cashback",
+    "test_rounding",
+    "test_negative_amount",
+    "test_negative_percent",
+    "test_hundred_percent_under_cap"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "LCR",
+   "line": 94,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_amount",
+    "test_negative_percent"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 94,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 94,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_cashback",
+    "test_cashback_capped_by_default_max",
+    "test_cashback_exactly_at_cap",
+    "test_custom_max_cashback",
+    "test_rounding",
+    "test_negative_amount",
+    "test_hundred_percent_under_cap",
+    "test_none_percent_raises"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 94,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_cashback",
+    "test_cashback_capped_by_default_max",
+    "test_cashback_exactly_at_cap",
+    "test_custom_max_cashback",
+    "test_rounding",
+    "test_negative_amount",
+    "test_hundred_percent_under_cap",
+    "test_none_percent_raises"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 94,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_amount"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 94,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_cashback",
+    "test_cashback_capped_by_default_max",
+    "test_cashback_exactly_at_cap",
+    "test_custom_max_cashback",
+    "test_rounding",
+    "test_hundred_percent_under_cap",
+    "test_non_numeric_amount_raises",
+    "test_none_percent_raises"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 94,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 94,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 94,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 94,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_cashback",
+    "test_cashback_capped_by_default_max",
+    "test_cashback_exactly_at_cap",
+    "test_custom_max_cashback",
+    "test_rounding",
+    "test_negative_percent",
+    "test_hundred_percent_under_cap"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 94,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_cashback",
+    "test_cashback_capped_by_default_max",
+    "test_cashback_exactly_at_cap",
+    "test_custom_max_cashback",
+    "test_rounding",
+    "test_negative_percent",
+    "test_hundred_percent_under_cap"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 94,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_percent"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 94,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_cashback",
+    "test_cashback_capped_by_default_max",
+    "test_cashback_exactly_at_cap",
+    "test_custom_max_cashback",
+    "test_rounding",
+    "test_hundred_percent_under_cap",
+    "test_none_percent_raises"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 94,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 94,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m018",
+   "op": "RVR",
+   "line": 95,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_amount",
+    "test_negative_amount",
+    "test_zero_percent",
+    "test_negative_percent"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 95,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_amount",
+    "test_negative_amount",
+    "test_zero_percent",
+    "test_negative_percent"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 95,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_amount",
+    "test_negative_amount",
+    "test_zero_percent",
+    "test_negative_percent"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "AOR",
+   "line": 96,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_cashback",
+    "test_custom_max_cashback",
+    "test_rounding"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "AOR",
+   "line": 96,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_cashback",
+    "test_custom_max_cashback",
+    "test_rounding",
+    "test_hundred_percent_under_cap"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 96,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_cashback",
+    "test_cashback_exactly_at_cap",
+    "test_custom_max_cashback",
+    "test_rounding",
+    "test_hundred_percent_under_cap"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 96,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_cashback",
+    "test_custom_max_cashback",
+    "test_rounding",
+    "test_hundred_percent_under_cap"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "RVR",
+   "line": 97,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_cashback",
+    "test_cashback_capped_by_default_max",
+    "test_cashback_exactly_at_cap",
+    "test_custom_max_cashback",
+    "test_rounding",
+    "test_max_cashback_zero",
+    "test_hundred_percent_under_cap"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 97,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_rounding"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 97,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_rounding"
+   ]
+  }
+ ],
+ "mutants_generated": 28
+}

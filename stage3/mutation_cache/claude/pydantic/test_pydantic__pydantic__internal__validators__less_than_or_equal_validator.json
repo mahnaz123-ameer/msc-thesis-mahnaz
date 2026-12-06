@@ -1,0 +1,184 @@
+{
+ "key": "018c95f2f3b1864ca5c2aefc8da48db3042088c1",
+ "module": "claude/pydantic/test_pydantic__pydantic__internal__validators__less_than_or_equal_validator.py",
+ "target": "pydantic__pydantic._internal._validators__less_than_or_equal_validator",
+ "target_file": "research_projects/pydantic/pydantic/_internal/_validators.py",
+ "function": "less_than_or_equal_validator",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_less_returns_value": "passed",
+  "test_equal_returns_value": "passed",
+  "test_returns_same_object": "passed",
+  "test_greater_raises_known_error": "passed",
+  "test_error_message": "passed",
+  "test_floats": "passed",
+  "test_negative_numbers": "passed",
+  "test_mixed_numeric_types": "passed",
+  "test_strings": "passed",
+  "test_datetimes": "passed",
+  "test_nan_fails": "passed",
+  "test_negative_infinity": "passed",
+  "test_incompatible_types_raise_type_error": "passed",
+  "test_none_raises_type_error": "passed",
+  "test_list_compare": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "UOD",
+   "line": 296,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_less_returns_value",
+    "test_equal_returns_value",
+    "test_returns_same_object",
+    "test_greater_raises_known_error",
+    "test_error_message",
+    "test_floats",
+    "test_negative_numbers",
+    "test_mixed_numeric_types",
+    "test_strings",
+    "test_datetimes",
+    "test_nan_fails",
+    "test_negative_infinity",
+    "test_list_compare"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 296,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_equal_returns_value",
+    "test_floats",
+    "test_mixed_numeric_types"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 296,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_less_returns_value",
+    "test_equal_returns_value",
+    "test_returns_same_object",
+    "test_greater_raises_known_error",
+    "test_error_message",
+    "test_floats",
+    "test_negative_numbers",
+    "test_mixed_numeric_types",
+    "test_strings",
+    "test_datetimes",
+    "test_negative_infinity",
+    "test_list_compare"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 296,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_less_returns_value",
+    "test_returns_same_object",
+    "test_greater_raises_known_error",
+    "test_error_message",
+    "test_floats",
+    "test_negative_numbers",
+    "test_mixed_numeric_types",
+    "test_strings",
+    "test_datetimes",
+    "test_negative_infinity",
+    "test_list_compare"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 296,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_less_returns_value",
+    "test_returns_same_object",
+    "test_negative_numbers",
+    "test_mixed_numeric_types",
+    "test_strings",
+    "test_datetimes",
+    "test_negative_infinity",
+    "test_incompatible_types_raise_type_error",
+    "test_none_raises_type_error",
+    "test_list_compare"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 296,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_equal_returns_value",
+    "test_greater_raises_known_error",
+    "test_error_message",
+    "test_floats",
+    "test_negative_numbers",
+    "test_mixed_numeric_types",
+    "test_strings",
+    "test_nan_fails",
+    "test_incompatible_types_raise_type_error",
+    "test_none_raises_type_error"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 297,
+   "desc": "'less_than_equal' -> 'XXless_than_equalXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_greater_raises_known_error",
+    "test_error_message"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 297,
+   "desc": "'le' -> 'XXleXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_greater_raises_known_error",
+    "test_error_message",
+    "test_nan_fails"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "RVR",
+   "line": 298,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_less_returns_value",
+    "test_equal_returns_value",
+    "test_returns_same_object",
+    "test_floats",
+    "test_negative_numbers",
+    "test_mixed_numeric_types",
+    "test_strings",
+    "test_datetimes",
+    "test_negative_infinity",
+    "test_list_compare"
+   ]
+  }
+ ],
+ "mutants_generated": 9
+}

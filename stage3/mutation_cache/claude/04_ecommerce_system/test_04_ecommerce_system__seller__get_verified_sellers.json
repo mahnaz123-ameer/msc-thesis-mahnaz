@@ -1,0 +1,70 @@
+{
+ "key": "a93712503d27458a96e677fe2dcc97efa66aad3e",
+ "module": "claude/04_ecommerce_system/test_04_ecommerce_system__seller__get_verified_sellers.py",
+ "target": "04_ecommerce_system__seller__get_verified_sellers",
+ "target_file": "research_projects/04_ecommerce_system/seller.py",
+ "function": "get_verified_sellers",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_only_verified_and_active": "passed",
+  "test_all_qualify": "passed",
+  "test_none_qualify": "passed",
+  "test_empty": "passed",
+  "test_missing_active_on_verified_raises": "passed",
+  "test_missing_verified_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 126,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_only_verified_and_active",
+    "test_all_qualify",
+    "test_none_qualify",
+    "test_empty",
+    "test_missing_active_on_verified_raises",
+    "test_missing_verified_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 126,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_only_verified_and_active",
+    "test_none_qualify",
+    "test_missing_active_on_verified_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 126,
+   "desc": "'verified' -> 'XXverifiedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_only_verified_and_active",
+    "test_all_qualify",
+    "test_none_qualify"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 126,
+   "desc": "'active' -> 'XXactiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_only_verified_and_active",
+    "test_all_qualify"
+   ]
+  }
+ ],
+ "mutants_generated": 4
+}

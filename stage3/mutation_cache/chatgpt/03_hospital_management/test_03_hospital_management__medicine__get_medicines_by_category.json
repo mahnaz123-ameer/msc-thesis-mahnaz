@@ -1,0 +1,114 @@
+{
+ "key": "67887f9404fdbf5c8941b304d98b4235dd9ff7b9",
+ "module": "chatgpt/03_hospital_management/test_03_hospital_management__medicine__get_medicines_by_category.py",
+ "target": "03_hospital_management__medicine__get_medicines_by_category",
+ "target_file": "research_projects/03_hospital_management/medicine.py",
+ "function": "get_medicines_by_category",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_get_medicines_by_category_01_normal_example": "passed",
+  "test_get_medicines_by_category_02_empty_inventory": "passed",
+  "test_get_medicines_by_category_03_none_input_inventory": "passed",
+  "test_get_medicines_by_category_04_unmatched_key_inventory": "passed",
+  "test_get_medicines_by_category_05_empty_string_category": "passed",
+  "test_get_medicines_by_category_06_missing_value_category": "passed",
+  "test_get_medicines_by_category_07_none_input_category": "passed",
+  "test_get_medicines_by_category_08_alternate_value_category": "passed",
+  "test_get_medicines_by_category_09_combined_boundary_inputs": "passed",
+  "test_get_medicines_by_category_10_combined_boundary_inputs": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 131,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_medicines_by_category_01_normal_example",
+    "test_get_medicines_by_category_02_empty_inventory",
+    "test_get_medicines_by_category_03_none_input_inventory",
+    "test_get_medicines_by_category_04_unmatched_key_inventory",
+    "test_get_medicines_by_category_05_empty_string_category",
+    "test_get_medicines_by_category_06_missing_value_category",
+    "test_get_medicines_by_category_07_none_input_category",
+    "test_get_medicines_by_category_08_alternate_value_category",
+    "test_get_medicines_by_category_09_combined_boundary_inputs",
+    "test_get_medicines_by_category_10_combined_boundary_inputs"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 132,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_get_medicines_by_category_01_normal_example",
+    "test_get_medicines_by_category_08_alternate_value_category"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 132,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_get_medicines_by_category_08_alternate_value_category"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 132,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_get_medicines_by_category_01_normal_example",
+    "test_get_medicines_by_category_05_empty_string_category",
+    "test_get_medicines_by_category_06_missing_value_category"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 132,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_get_medicines_by_category_05_empty_string_category",
+    "test_get_medicines_by_category_06_missing_value_category"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 132,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_get_medicines_by_category_01_normal_example",
+    "test_get_medicines_by_category_05_empty_string_category",
+    "test_get_medicines_by_category_06_missing_value_category",
+    "test_get_medicines_by_category_08_alternate_value_category"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 132,
+   "desc": "'category' -> 'XXcategoryXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_get_medicines_by_category_01_normal_example",
+    "test_get_medicines_by_category_05_empty_string_category",
+    "test_get_medicines_by_category_06_missing_value_category",
+    "test_get_medicines_by_category_07_none_input_category",
+    "test_get_medicines_by_category_08_alternate_value_category"
+   ]
+  }
+ ],
+ "mutants_generated": 7
+}

@@ -1,0 +1,145 @@
+{
+ "key": "dde8fb6d8e42883a90123171dbb44b523988fcec",
+ "module": "claude/black/test_black__black_files__infer_target_version.py",
+ "target": "black__black.files__infer_target_version",
+ "target_file": "research_projects/black/src/black/files.py",
+ "function": "infer_target_version",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_empty_dict_returns_none": "passed",
+  "test_project_without_requires_python_returns_none": "passed",
+  "test_other_sections_ignored": "passed",
+  "test_greater_equal_includes_minimum_and_later": "passed",
+  "test_greater_equal_includes_all_later_versions": "passed",
+  "test_exact_version": "passed",
+  "test_bare_version": "passed",
+  "test_range_specifier": "passed",
+  "test_compatible_release": "passed",
+  "test_wildcard_version": "passed",
+  "test_not_equal_excludes": "passed",
+  "test_python_2_only_returns_empty_or_none": "passed",
+  "test_invalid_specifier_returns_none": "passed",
+  "test_garbage_operator_returns_none": "passed",
+  "test_empty_string_returns_none_or_list": "passed",
+  "test_result_elements_are_target_versions": "passed",
+  "test_project_not_dict_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 163,
+   "desc": "'project' -> 'XXprojectXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_greater_equal_includes_minimum_and_later",
+    "test_greater_equal_includes_all_later_versions",
+    "test_exact_version",
+    "test_bare_version",
+    "test_range_specifier",
+    "test_compatible_release",
+    "test_wildcard_version",
+    "test_not_equal_excludes",
+    "test_result_elements_are_target_versions",
+    "test_project_not_dict_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 164,
+   "desc": "'requires-python' -> 'XXrequires-pythonXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_greater_equal_includes_minimum_and_later",
+    "test_greater_equal_includes_all_later_versions",
+    "test_exact_version",
+    "test_bare_version",
+    "test_range_specifier",
+    "test_compatible_release",
+    "test_wildcard_version",
+    "test_not_equal_excludes",
+    "test_result_elements_are_target_versions"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 165,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_dict_returns_none",
+    "test_project_without_requires_python_returns_none",
+    "test_other_sections_ignored",
+    "test_greater_equal_includes_minimum_and_later",
+    "test_greater_equal_includes_all_later_versions",
+    "test_exact_version",
+    "test_bare_version",
+    "test_range_specifier",
+    "test_compatible_release",
+    "test_wildcard_version",
+    "test_not_equal_excludes",
+    "test_result_elements_are_target_versions"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 165,
+   "desc": "IsNot -> Is",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_dict_returns_none",
+    "test_project_without_requires_python_returns_none",
+    "test_other_sections_ignored",
+    "test_greater_equal_includes_minimum_and_later",
+    "test_greater_equal_includes_all_later_versions",
+    "test_exact_version",
+    "test_bare_version",
+    "test_range_specifier",
+    "test_compatible_release",
+    "test_wildcard_version",
+    "test_not_equal_excludes",
+    "test_result_elements_are_target_versions"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 167,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_greater_equal_includes_minimum_and_later",
+    "test_greater_equal_includes_all_later_versions",
+    "test_exact_version",
+    "test_bare_version",
+    "test_range_specifier",
+    "test_compatible_release",
+    "test_wildcard_version",
+    "test_not_equal_excludes",
+    "test_result_elements_are_target_versions"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "RVR",
+   "line": 171,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_greater_equal_includes_minimum_and_later",
+    "test_greater_equal_includes_all_later_versions",
+    "test_exact_version",
+    "test_range_specifier",
+    "test_compatible_release",
+    "test_wildcard_version",
+    "test_not_equal_excludes",
+    "test_result_elements_are_target_versions"
+   ]
+  }
+ ],
+ "mutants_generated": 6
+}

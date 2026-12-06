@@ -1,0 +1,238 @@
+{
+ "key": "ac68b237aaf08a65db858abc6529d9ba049bf3f4",
+ "module": "gemini/rich/test_rich__rich__ratio__ratio_reduce.py",
+ "target": "rich__rich._ratio__ratio_reduce",
+ "target_file": "research_projects/rich/rich/_ratio.py",
+ "function": "ratio_reduce",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_ratio_reduce_equal_ratios_and_maximums": "passed",
+  "test_ratio_reduce_caps_reduction_at_maximums": "passed",
+  "test_ratio_reduce_zero_maximum_zeros_ratio_and_keeps_value": "passed",
+  "test_ratio_reduce_zero_total_ratio_returns_shallow_copy_of_values": "passed",
+  "test_ratio_reduce_empty_lists_and_zero_total_edge_cases": "passed",
+  "test_ratio_reduce_invalid_inputs_raise_expected_exceptions": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 89,
+   "desc": "negate IfExp condition",
+   "status": "ok",
+   "killed_by": [
+    "test_ratio_reduce_equal_ratios_and_maximums",
+    "test_ratio_reduce_caps_reduction_at_maximums",
+    "test_ratio_reduce_zero_maximum_zeros_ratio_and_keeps_value",
+    "test_ratio_reduce_invalid_inputs_raise_expected_exceptions"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 89,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 89,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_ratio_reduce_zero_maximum_zeros_ratio_and_keeps_value"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "UOD",
+   "line": 91,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_ratio_reduce_equal_ratios_and_maximums",
+    "test_ratio_reduce_caps_reduction_at_maximums",
+    "test_ratio_reduce_zero_maximum_zeros_ratio_and_keeps_value",
+    "test_ratio_reduce_invalid_inputs_raise_expected_exceptions"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 92,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_ratio_reduce_zero_total_ratio_returns_shallow_copy_of_values",
+    "test_ratio_reduce_empty_lists_and_zero_total_edge_cases"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 97,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_ratio_reduce_equal_ratios_and_maximums",
+    "test_ratio_reduce_caps_reduction_at_maximums",
+    "test_ratio_reduce_zero_maximum_zeros_ratio_and_keeps_value",
+    "test_ratio_reduce_invalid_inputs_raise_expected_exceptions"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "LCR",
+   "line": 97,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 97,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_ratio_reduce_equal_ratios_and_maximums",
+    "test_ratio_reduce_caps_reduction_at_maximums",
+    "test_ratio_reduce_zero_maximum_zeros_ratio_and_keeps_value",
+    "test_ratio_reduce_invalid_inputs_raise_expected_exceptions"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 97,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_ratio_reduce_equal_ratios_and_maximums",
+    "test_ratio_reduce_caps_reduction_at_maximums",
+    "test_ratio_reduce_zero_maximum_zeros_ratio_and_keeps_value",
+    "test_ratio_reduce_invalid_inputs_raise_expected_exceptions"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 97,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 97,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_ratio_reduce_equal_ratios_and_maximums",
+    "test_ratio_reduce_caps_reduction_at_maximums",
+    "test_ratio_reduce_zero_maximum_zeros_ratio_and_keeps_value",
+    "test_ratio_reduce_invalid_inputs_raise_expected_exceptions"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 97,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 97,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_ratio_reduce_equal_ratios_and_maximums",
+    "test_ratio_reduce_caps_reduction_at_maximums"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 97,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m014",
+   "op": "AOR",
+   "line": 98,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_ratio_reduce_equal_ratios_and_maximums"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "AOR",
+   "line": 98,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_ratio_reduce_equal_ratios_and_maximums",
+    "test_ratio_reduce_caps_reduction_at_maximums",
+    "test_ratio_reduce_zero_maximum_zeros_ratio_and_keeps_value",
+    "test_ratio_reduce_empty_lists_and_zero_total_edge_cases"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "AOR",
+   "line": 99,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_ratio_reduce_equal_ratios_and_maximums",
+    "test_ratio_reduce_caps_reduction_at_maximums",
+    "test_ratio_reduce_zero_maximum_zeros_ratio_and_keeps_value"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ASR",
+   "line": 100,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_ratio_reduce_equal_ratios_and_maximums"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ASR",
+   "line": 101,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_ratio_reduce_equal_ratios_and_maximums"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "RVR",
+   "line": 104,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_ratio_reduce_equal_ratios_and_maximums",
+    "test_ratio_reduce_caps_reduction_at_maximums",
+    "test_ratio_reduce_zero_maximum_zeros_ratio_and_keeps_value",
+    "test_ratio_reduce_empty_lists_and_zero_total_edge_cases"
+   ]
+  }
+ ],
+ "mutants_generated": 20
+}

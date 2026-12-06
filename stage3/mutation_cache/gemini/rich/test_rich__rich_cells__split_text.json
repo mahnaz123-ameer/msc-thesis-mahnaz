@@ -1,0 +1,64 @@
+{
+ "key": "afb80e45537ae84aca74590efc411708dd2ad682",
+ "module": "gemini/rich/test_rich__rich_cells__split_text.py",
+ "target": "rich__rich.cells__split_text",
+ "target_file": "research_projects/rich/rich/cells.py",
+ "function": "split_text",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_split_text_normal_ascii": "passed",
+  "test_split_text_zero_position": "passed",
+  "test_split_text_end_position": "passed",
+  "test_split_text_out_of_bounds_high": "passed",
+  "test_split_text_empty_string": "passed",
+  "test_split_text_double_width_character": "passed",
+  "test_split_text_with_unicode_version": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 280,
+   "desc": "'auto' -> 'XXautoXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "COI",
+   "line": 294,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_split_text_out_of_bounds_high"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 295,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_split_text_normal_ascii",
+    "test_split_text_zero_position",
+    "test_split_text_end_position",
+    "test_split_text_out_of_bounds_high",
+    "test_split_text_empty_string",
+    "test_split_text_with_unicode_version"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "RVR",
+   "line": 296,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_split_text_double_width_character"
+   ]
+  }
+ ],
+ "mutants_generated": 4
+}

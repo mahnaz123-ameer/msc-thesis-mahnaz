@@ -1,0 +1,404 @@
+{
+ "key": "e237d655bfaefba339c95268abe45d4caaa48f6a",
+ "module": "claude/04_ecommerce_system/test_04_ecommerce_system__payment__confirm_cod_payment.py",
+ "target": "04_ecommerce_system__payment__confirm_cod_payment",
+ "target_file": "research_projects/04_ecommerce_system/payment.py",
+ "function": "confirm_cod_payment",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_confirm_pending_cod": "passed",
+  "test_payment_not_found": "passed",
+  "test_non_cod_payment": "passed",
+  "test_already_confirmed": "passed",
+  "test_confirm_twice": "passed",
+  "test_failed_cod_can_be_confirmed": "passed",
+  "test_method_case_sensitive": "passed",
+  "test_other_payments_untouched": "passed",
+  "test_missing_method_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 54,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_confirm_pending_cod",
+    "test_payment_not_found",
+    "test_non_cod_payment",
+    "test_already_confirmed",
+    "test_confirm_twice",
+    "test_failed_cod_can_be_confirmed",
+    "test_method_case_sensitive",
+    "test_missing_method_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 54,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_confirm_pending_cod",
+    "test_payment_not_found",
+    "test_non_cod_payment",
+    "test_already_confirmed",
+    "test_confirm_twice",
+    "test_failed_cod_can_be_confirmed",
+    "test_method_case_sensitive",
+    "test_missing_method_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 55,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_payment_not_found"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 55,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_payment_not_found"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 55,
+   "desc": "'Payment not found' -> 'XXPayment not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_payment_not_found"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 56,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_confirm_pending_cod",
+    "test_non_cod_payment",
+    "test_already_confirmed",
+    "test_confirm_twice",
+    "test_failed_cod_can_be_confirmed",
+    "test_method_case_sensitive"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 56,
+   "desc": "NotEq -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 56,
+   "desc": "NotEq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_confirm_pending_cod",
+    "test_already_confirmed",
+    "test_confirm_twice",
+    "test_failed_cod_can_be_confirmed"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 56,
+   "desc": "NotEq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_non_cod_payment",
+    "test_method_case_sensitive"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 56,
+   "desc": "NotEq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_confirm_pending_cod",
+    "test_non_cod_payment",
+    "test_already_confirmed",
+    "test_confirm_twice",
+    "test_failed_cod_can_be_confirmed",
+    "test_method_case_sensitive"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 56,
+   "desc": "NotEq -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_confirm_pending_cod",
+    "test_non_cod_payment",
+    "test_already_confirmed",
+    "test_confirm_twice",
+    "test_failed_cod_can_be_confirmed",
+    "test_method_case_sensitive"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 56,
+   "desc": "'method' -> 'XXmethodXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_confirm_pending_cod",
+    "test_non_cod_payment",
+    "test_already_confirmed",
+    "test_confirm_twice",
+    "test_failed_cod_can_be_confirmed",
+    "test_method_case_sensitive",
+    "test_other_payments_untouched"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 56,
+   "desc": "'cod' -> 'XXcodXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_confirm_pending_cod",
+    "test_already_confirmed",
+    "test_confirm_twice",
+    "test_failed_cod_can_be_confirmed"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "RVR",
+   "line": 57,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_non_cod_payment",
+    "test_method_case_sensitive"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 57,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_non_cod_payment",
+    "test_method_case_sensitive"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 57,
+   "desc": "'Not a COD payment' -> 'XXNot a COD paymentXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_non_cod_payment",
+    "test_method_case_sensitive"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "COI",
+   "line": 58,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_confirm_pending_cod",
+    "test_already_confirmed",
+    "test_failed_cod_can_be_confirmed"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 58,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_already_confirmed",
+    "test_confirm_twice"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 58,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 58,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_confirm_pending_cod",
+    "test_already_confirmed",
+    "test_failed_cod_can_be_confirmed"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 58,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_confirm_pending_cod",
+    "test_failed_cod_can_be_confirmed"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 58,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_confirm_pending_cod",
+    "test_already_confirmed",
+    "test_failed_cod_can_be_confirmed"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 58,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_confirm_pending_cod",
+    "test_already_confirmed",
+    "test_confirm_twice",
+    "test_failed_cod_can_be_confirmed",
+    "test_other_payments_untouched"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 58,
+   "desc": "'completed' -> 'XXcompletedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_already_confirmed",
+    "test_confirm_twice"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "RVR",
+   "line": 59,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_already_confirmed",
+    "test_confirm_twice"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 59,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_already_confirmed",
+    "test_confirm_twice"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 59,
+   "desc": "'Already confirmed' -> 'XXAlready confirmedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_already_confirmed",
+    "test_confirm_twice"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 60,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_confirm_pending_cod",
+    "test_confirm_twice"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 60,
+   "desc": "'completed' -> 'XXcompletedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_confirm_pending_cod",
+    "test_confirm_twice"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "RVR",
+   "line": 61,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_confirm_pending_cod",
+    "test_failed_cod_can_be_confirmed"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "CRP",
+   "line": 61,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_confirm_pending_cod",
+    "test_failed_cod_can_be_confirmed"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "CRP",
+   "line": 61,
+   "desc": "'COD payment confirmed' -> 'XXCOD payment confirmedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_confirm_pending_cod"
+   ]
+  }
+ ],
+ "mutants_generated": 32
+}

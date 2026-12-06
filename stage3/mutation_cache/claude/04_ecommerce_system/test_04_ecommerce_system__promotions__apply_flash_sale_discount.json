@@ -1,0 +1,444 @@
+{
+ "key": "6c99d9b0016dbddad7c9df70bde37cbbc50d3f50",
+ "module": "claude/04_ecommerce_system/test_04_ecommerce_system__promotions__apply_flash_sale_discount.py",
+ "target": "04_ecommerce_system__promotions__apply_flash_sale_discount",
+ "target_file": "research_projects/04_ecommerce_system/promotions.py",
+ "function": "apply_flash_sale_discount",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_discount_applied": "passed",
+  "test_rounding": "passed",
+  "test_zero_discount": "passed",
+  "test_hundred_percent_discount": "passed",
+  "test_one_left_in_stock": "passed",
+  "test_sale_not_found": "passed",
+  "test_inactive_sale": "passed",
+  "test_stock_exhausted_exactly": "passed",
+  "test_stock_oversold": "passed",
+  "test_inactive_checked_before_stock": "passed",
+  "test_does_not_modify_sale": "passed",
+  "test_non_numeric_price_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 67,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_discount_applied",
+    "test_rounding",
+    "test_zero_discount",
+    "test_hundred_percent_discount",
+    "test_one_left_in_stock",
+    "test_sale_not_found",
+    "test_inactive_sale",
+    "test_stock_exhausted_exactly",
+    "test_stock_oversold",
+    "test_inactive_checked_before_stock",
+    "test_non_numeric_price_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 67,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_discount_applied",
+    "test_rounding",
+    "test_zero_discount",
+    "test_hundred_percent_discount",
+    "test_one_left_in_stock",
+    "test_sale_not_found",
+    "test_inactive_sale",
+    "test_stock_exhausted_exactly",
+    "test_stock_oversold",
+    "test_inactive_checked_before_stock",
+    "test_non_numeric_price_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 68,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_sale_not_found"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 68,
+   "desc": "'Sale not found' -> 'XXSale not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_sale_not_found"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "UOD",
+   "line": 70,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_discount_applied",
+    "test_rounding",
+    "test_zero_discount",
+    "test_hundred_percent_discount",
+    "test_one_left_in_stock",
+    "test_inactive_sale",
+    "test_stock_exhausted_exactly",
+    "test_stock_oversold",
+    "test_inactive_checked_before_stock",
+    "test_non_numeric_price_raises"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 70,
+   "desc": "'active' -> 'XXactiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_discount_applied",
+    "test_rounding",
+    "test_zero_discount",
+    "test_hundred_percent_discount",
+    "test_one_left_in_stock",
+    "test_inactive_sale",
+    "test_stock_exhausted_exactly",
+    "test_stock_oversold",
+    "test_inactive_checked_before_stock",
+    "test_does_not_modify_sale",
+    "test_non_numeric_price_raises"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "RVR",
+   "line": 71,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_inactive_sale",
+    "test_inactive_checked_before_stock"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 71,
+   "desc": "'Sale ended' -> 'XXSale endedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_inactive_sale",
+    "test_inactive_checked_before_stock"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "COI",
+   "line": 72,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_discount_applied",
+    "test_rounding",
+    "test_zero_discount",
+    "test_hundred_percent_discount",
+    "test_one_left_in_stock",
+    "test_stock_exhausted_exactly",
+    "test_stock_oversold",
+    "test_non_numeric_price_raises"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 72,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_discount_applied",
+    "test_rounding",
+    "test_zero_discount",
+    "test_hundred_percent_discount",
+    "test_one_left_in_stock",
+    "test_stock_exhausted_exactly",
+    "test_stock_oversold",
+    "test_non_numeric_price_raises"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 72,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_discount_applied",
+    "test_rounding",
+    "test_zero_discount",
+    "test_hundred_percent_discount",
+    "test_one_left_in_stock",
+    "test_stock_oversold",
+    "test_non_numeric_price_raises"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 72,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_stock_exhausted_exactly"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 72,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_stock_oversold"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 72,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_discount_applied",
+    "test_rounding",
+    "test_zero_discount",
+    "test_hundred_percent_discount",
+    "test_one_left_in_stock",
+    "test_stock_exhausted_exactly",
+    "test_non_numeric_price_raises"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 72,
+   "desc": "'sold' -> 'XXsoldXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_discount_applied",
+    "test_rounding",
+    "test_zero_discount",
+    "test_hundred_percent_discount",
+    "test_one_left_in_stock",
+    "test_stock_exhausted_exactly",
+    "test_stock_oversold",
+    "test_does_not_modify_sale",
+    "test_non_numeric_price_raises"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 72,
+   "desc": "'stock_limit' -> 'XXstock_limitXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_discount_applied",
+    "test_rounding",
+    "test_zero_discount",
+    "test_hundred_percent_discount",
+    "test_one_left_in_stock",
+    "test_stock_exhausted_exactly",
+    "test_stock_oversold",
+    "test_does_not_modify_sale",
+    "test_non_numeric_price_raises"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "RVR",
+   "line": 73,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_stock_exhausted_exactly",
+    "test_stock_oversold"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 73,
+   "desc": "'Sale stock exhausted' -> 'XXSale stock exhaustedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_stock_exhausted_exactly",
+    "test_stock_oversold"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "AOR",
+   "line": 74,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_discount_applied",
+    "test_rounding",
+    "test_hundred_percent_discount",
+    "test_one_left_in_stock"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "AOR",
+   "line": 74,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_discount_applied",
+    "test_rounding",
+    "test_hundred_percent_discount",
+    "test_one_left_in_stock"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 74,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_discount_applied",
+    "test_rounding",
+    "test_zero_discount",
+    "test_hundred_percent_discount",
+    "test_one_left_in_stock"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 74,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_discount_applied",
+    "test_rounding",
+    "test_zero_discount",
+    "test_hundred_percent_discount",
+    "test_one_left_in_stock"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "AOR",
+   "line": 74,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_discount_applied",
+    "test_rounding",
+    "test_hundred_percent_discount",
+    "test_one_left_in_stock"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 74,
+   "desc": "'discount' -> 'XXdiscountXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_discount_applied",
+    "test_rounding",
+    "test_zero_discount",
+    "test_hundred_percent_discount",
+    "test_one_left_in_stock",
+    "test_does_not_modify_sale",
+    "test_non_numeric_price_raises"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 74,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_discount_applied",
+    "test_rounding",
+    "test_hundred_percent_discount",
+    "test_one_left_in_stock"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 74,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_discount_applied",
+    "test_rounding",
+    "test_hundred_percent_discount",
+    "test_one_left_in_stock"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "RVR",
+   "line": 75,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_discount_applied",
+    "test_rounding",
+    "test_zero_discount",
+    "test_hundred_percent_discount",
+    "test_one_left_in_stock"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 75,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_rounding"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 75,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_rounding"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "CRP",
+   "line": 75,
+   "desc": "'Flash sale price applied' -> 'XXFlash sale price appliedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_discount_applied"
+   ]
+  }
+ ],
+ "mutants_generated": 30
+}

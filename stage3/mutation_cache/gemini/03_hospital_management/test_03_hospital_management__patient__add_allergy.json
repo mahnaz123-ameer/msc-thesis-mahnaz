@@ -1,0 +1,187 @@
+{
+ "key": "a15ca15d587922264deb04d859ee16b10769638a",
+ "module": "gemini/03_hospital_management/test_03_hospital_management__patient__add_allergy.py",
+ "target": "03_hospital_management__patient__add_allergy",
+ "target_file": "research_projects/03_hospital_management/patient.py",
+ "function": "add_allergy",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_add_allergy_normal": "passed",
+  "test_add_allergy_duplicate": "passed",
+  "test_add_allergy_case_sensitive_distinct": "passed",
+  "test_add_allergy_patient_not_found": "passed",
+  "test_add_allergy_invalid_inputs": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 61,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_add_allergy_normal",
+    "test_add_allergy_duplicate",
+    "test_add_allergy_case_sensitive_distinct",
+    "test_add_allergy_patient_not_found",
+    "test_add_allergy_invalid_inputs"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 61,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_add_allergy_normal",
+    "test_add_allergy_duplicate",
+    "test_add_allergy_case_sensitive_distinct",
+    "test_add_allergy_patient_not_found",
+    "test_add_allergy_invalid_inputs"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 62,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_add_allergy_patient_not_found"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 62,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_add_allergy_patient_not_found"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 62,
+   "desc": "'Patient not found' -> 'XXPatient not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_add_allergy_patient_not_found"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 63,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_add_allergy_normal",
+    "test_add_allergy_duplicate",
+    "test_add_allergy_case_sensitive_distinct"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 63,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_add_allergy_normal",
+    "test_add_allergy_duplicate",
+    "test_add_allergy_case_sensitive_distinct"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 63,
+   "desc": "'allergies' -> 'XXallergiesXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_add_allergy_normal",
+    "test_add_allergy_duplicate",
+    "test_add_allergy_case_sensitive_distinct"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "RVR",
+   "line": 64,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_add_allergy_duplicate"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 64,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_add_allergy_duplicate"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 64,
+   "desc": "'Allergy already recorded' -> 'XXAllergy already recordedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_add_allergy_duplicate"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 65,
+   "desc": "'allergies' -> 'XXallergiesXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_add_allergy_normal",
+    "test_add_allergy_case_sensitive_distinct"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "RVR",
+   "line": 66,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_add_allergy_normal",
+    "test_add_allergy_case_sensitive_distinct"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 66,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_add_allergy_normal",
+    "test_add_allergy_case_sensitive_distinct"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 66,
+   "desc": "'Allergy recorded' -> 'XXAllergy recordedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_add_allergy_normal",
+    "test_add_allergy_case_sensitive_distinct"
+   ]
+  }
+ ],
+ "mutants_generated": 15
+}

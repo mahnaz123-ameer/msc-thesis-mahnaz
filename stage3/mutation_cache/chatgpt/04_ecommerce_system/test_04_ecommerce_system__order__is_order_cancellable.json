@@ -1,0 +1,114 @@
+{
+ "key": "ec4757d0774fde64a5bcea94920911e4560f8e52",
+ "module": "chatgpt/04_ecommerce_system/test_04_ecommerce_system__order__is_order_cancellable.py",
+ "target": "04_ecommerce_system__order__is_order_cancellable",
+ "target_file": "research_projects/04_ecommerce_system/order.py",
+ "function": "is_order_cancellable",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_is_order_cancellable_case_1": "passed",
+  "test_is_order_cancellable_case_2": "passed",
+  "test_is_order_cancellable_case_3": "passed",
+  "test_is_order_cancellable_case_4": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 94,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_is_order_cancellable_case_2",
+    "test_is_order_cancellable_case_3",
+    "test_is_order_cancellable_case_4"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 94,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_is_order_cancellable_case_2",
+    "test_is_order_cancellable_case_3",
+    "test_is_order_cancellable_case_4"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 95,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_is_order_cancellable_case_2",
+    "test_is_order_cancellable_case_3",
+    "test_is_order_cancellable_case_4"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 95,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 96,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_is_order_cancellable_case_1"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 96,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 96,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_is_order_cancellable_case_1"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 96,
+   "desc": "'shipped' -> 'XXshippedXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 96,
+   "desc": "'delivered' -> 'XXdeliveredXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 96,
+   "desc": "'cancelled' -> 'XXcancelledXX'",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 10
+}

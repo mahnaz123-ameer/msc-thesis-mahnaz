@@ -1,0 +1,323 @@
+{
+ "key": "06afe08aecd075cb1449c48602aa3c0dc77341de",
+ "module": "chatgpt/05_ride_sharing/test_05_ride_sharing__rider__redeem_loyalty_points.py",
+ "target": "05_ride_sharing__rider__redeem_loyalty_points",
+ "target_file": "research_projects/05_ride_sharing/rider.py",
+ "function": "redeem_loyalty_points",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_redeem_loyalty_points_01_normal_example": "passed",
+  "test_redeem_loyalty_points_02_empty_riders": "passed",
+  "test_redeem_loyalty_points_03_none_input_riders": "passed",
+  "test_redeem_loyalty_points_04_unmatched_key_riders": "passed",
+  "test_redeem_loyalty_points_05_empty_string_rider_id": "passed",
+  "test_redeem_loyalty_points_06_missing_value_rider_id": "passed",
+  "test_redeem_loyalty_points_07_none_input_rider_id": "passed",
+  "test_redeem_loyalty_points_08_alternate_value_rider_id": "passed",
+  "test_redeem_loyalty_points_09_zero_points": "passed",
+  "test_redeem_loyalty_points_10_one_points": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 69,
+   "desc": "0.5 -> 1.5",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 69,
+   "desc": "0.5 -> -0.5",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 71,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_redeem_loyalty_points_02_empty_riders",
+    "test_redeem_loyalty_points_04_unmatched_key_riders",
+    "test_redeem_loyalty_points_05_empty_string_rider_id",
+    "test_redeem_loyalty_points_06_missing_value_rider_id",
+    "test_redeem_loyalty_points_07_none_input_rider_id",
+    "test_redeem_loyalty_points_08_alternate_value_rider_id"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 71,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_redeem_loyalty_points_02_empty_riders",
+    "test_redeem_loyalty_points_04_unmatched_key_riders",
+    "test_redeem_loyalty_points_05_empty_string_rider_id",
+    "test_redeem_loyalty_points_06_missing_value_rider_id",
+    "test_redeem_loyalty_points_07_none_input_rider_id",
+    "test_redeem_loyalty_points_08_alternate_value_rider_id"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 72,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_redeem_loyalty_points_02_empty_riders",
+    "test_redeem_loyalty_points_04_unmatched_key_riders",
+    "test_redeem_loyalty_points_05_empty_string_rider_id",
+    "test_redeem_loyalty_points_06_missing_value_rider_id",
+    "test_redeem_loyalty_points_07_none_input_rider_id",
+    "test_redeem_loyalty_points_08_alternate_value_rider_id"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 72,
+   "desc": "'Rider not found' -> 'XXRider not foundXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "COI",
+   "line": 73,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 73,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 73,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 73,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 73,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 73,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 73,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 73,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m014",
+   "op": "RVR",
+   "line": 74,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_redeem_loyalty_points_09_zero_points"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 74,
+   "desc": "'Invalid points' -> 'XXInvalid pointsXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "COI",
+   "line": 75,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 75,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 75,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 75,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 75,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 75,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 75,
+   "desc": "'loyalty_points' -> 'XXloyalty_pointsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_redeem_loyalty_points_01_normal_example",
+    "test_redeem_loyalty_points_10_one_points"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "RVR",
+   "line": 76,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 76,
+   "desc": "'Insufficient points' -> 'XXInsufficient pointsXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m025",
+   "op": "ASR",
+   "line": 77,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 77,
+   "desc": "'loyalty_points' -> 'XXloyalty_pointsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_redeem_loyalty_points_01_normal_example",
+    "test_redeem_loyalty_points_10_one_points"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "AOR",
+   "line": 78,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 78,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m029",
+   "op": "CRP",
+   "line": 78,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m030",
+   "op": "ASR",
+   "line": 79,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m031",
+   "op": "CRP",
+   "line": 79,
+   "desc": "'wallet_balance' -> 'XXwallet_balanceXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_redeem_loyalty_points_01_normal_example",
+    "test_redeem_loyalty_points_10_one_points"
+   ]
+  },
+  {
+   "id": "m032",
+   "op": "RVR",
+   "line": 80,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_redeem_loyalty_points_01_normal_example",
+    "test_redeem_loyalty_points_10_one_points"
+   ]
+  }
+ ],
+ "mutants_generated": 33
+}

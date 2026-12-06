@@ -1,0 +1,64 @@
+{
+ "key": "c371f19d17006fb86babadbfeb98d5897e438db2",
+ "module": "chatgpt/02_banking_system/test_02_banking_system__account__get_account_type.py",
+ "target": "02_banking_system__account__get_account_type",
+ "target_file": "research_projects/02_banking_system/account.py",
+ "function": "get_account_type",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_get_account_type_case_1": "passed",
+  "test_get_account_type_case_2": "passed",
+  "test_get_account_type_case_3": "passed",
+  "test_get_account_type_case_4": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 154,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_get_account_type_case_1",
+    "test_get_account_type_case_2",
+    "test_get_account_type_case_3",
+    "test_get_account_type_case_4"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 154,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_get_account_type_case_1",
+    "test_get_account_type_case_2",
+    "test_get_account_type_case_3",
+    "test_get_account_type_case_4"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 156,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_account_type_case_1"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 156,
+   "desc": "'type' -> 'XXtypeXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_get_account_type_case_1"
+   ]
+  }
+ ],
+ "mutants_generated": 4
+}

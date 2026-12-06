@@ -1,0 +1,178 @@
+{
+ "key": "6712ffb83f6fa2687a485dfdb3d99ce21cf73f11",
+ "module": "claude/black/test_black__black_concurrency__cap_process_pool_workers.py",
+ "target": "black__black.concurrency__cap_process_pool_workers",
+ "target_file": "research_projects/black/src/black/concurrency.py",
+ "function": "cap_process_pool_workers",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_non_windows_unchanged[0]": "passed",
+  "test_non_windows_unchanged[1]": "passed",
+  "test_non_windows_unchanged[2]": "passed",
+  "test_non_windows_unchanged[3]": "passed",
+  "test_non_windows_unchanged[4]": "passed",
+  "test_darwin_unchanged": "passed",
+  "test_windows_below_or_at_cap_unchanged[0]": "passed",
+  "test_windows_below_or_at_cap_unchanged[1]": "passed",
+  "test_windows_below_or_at_cap_unchanged[2]": "passed",
+  "test_windows_below_or_at_cap_unchanged[3]": "passed",
+  "test_windows_capped_at_60[0]": "passed",
+  "test_windows_capped_at_60[1]": "passed",
+  "test_windows_capped_at_60[2]": "passed",
+  "test_zero_and_negative": "passed",
+  "test_windows_non_number_raises": "passed",
+  "test_non_windows_returns_input_as_is": "passed",
+  "test_missing_argument_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 80,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_non_windows_unchanged[3]",
+    "test_non_windows_unchanged[4]",
+    "test_darwin_unchanged",
+    "test_windows_capped_at_60[0]",
+    "test_windows_capped_at_60[1]",
+    "test_windows_capped_at_60[2]",
+    "test_windows_non_number_raises",
+    "test_non_windows_returns_input_as_is"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 80,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_non_windows_unchanged[3]",
+    "test_non_windows_unchanged[4]",
+    "test_darwin_unchanged",
+    "test_windows_capped_at_60[0]",
+    "test_windows_capped_at_60[1]",
+    "test_windows_capped_at_60[2]",
+    "test_windows_non_number_raises",
+    "test_non_windows_returns_input_as_is"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 80,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_non_windows_unchanged[3]",
+    "test_non_windows_unchanged[4]",
+    "test_darwin_unchanged",
+    "test_non_windows_returns_input_as_is"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 80,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_windows_capped_at_60[0]",
+    "test_windows_capped_at_60[1]",
+    "test_windows_capped_at_60[2]",
+    "test_windows_non_number_raises"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 80,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 80,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_non_windows_unchanged[3]",
+    "test_non_windows_unchanged[4]",
+    "test_darwin_unchanged",
+    "test_windows_capped_at_60[0]",
+    "test_windows_capped_at_60[1]",
+    "test_windows_capped_at_60[2]",
+    "test_windows_non_number_raises",
+    "test_non_windows_returns_input_as_is"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 80,
+   "desc": "'win32' -> 'XXwin32XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_windows_capped_at_60[0]",
+    "test_windows_capped_at_60[1]",
+    "test_windows_capped_at_60[2]",
+    "test_windows_non_number_raises"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 82,
+   "desc": "60 -> 61",
+   "status": "ok",
+   "killed_by": [
+    "test_windows_capped_at_60[0]",
+    "test_windows_capped_at_60[1]",
+    "test_windows_capped_at_60[2]"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 82,
+   "desc": "60 -> 59",
+   "status": "ok",
+   "killed_by": [
+    "test_windows_below_or_at_cap_unchanged[3]",
+    "test_windows_capped_at_60[0]",
+    "test_windows_capped_at_60[1]",
+    "test_windows_capped_at_60[2]"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "RVR",
+   "line": 83,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_non_windows_unchanged[0]",
+    "test_non_windows_unchanged[1]",
+    "test_non_windows_unchanged[2]",
+    "test_non_windows_unchanged[3]",
+    "test_non_windows_unchanged[4]",
+    "test_darwin_unchanged",
+    "test_windows_below_or_at_cap_unchanged[0]",
+    "test_windows_below_or_at_cap_unchanged[1]",
+    "test_windows_below_or_at_cap_unchanged[2]",
+    "test_windows_below_or_at_cap_unchanged[3]",
+    "test_windows_capped_at_60[0]",
+    "test_windows_capped_at_60[1]",
+    "test_windows_capped_at_60[2]",
+    "test_zero_and_negative",
+    "test_non_windows_returns_input_as_is"
+   ]
+  }
+ ],
+ "mutants_generated": 10
+}

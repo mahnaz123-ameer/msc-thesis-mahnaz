@@ -1,0 +1,75 @@
+{
+ "key": "558a531dac5f748da0f5f5e1439ca6e2739046e9",
+ "module": "gemini/pydantic/test_pydantic__pydantic__internal__fields__is_valid_privateattr_name.py",
+ "target": "pydantic__pydantic._internal._fields__is_valid_privateattr_name",
+ "target_file": "research_projects/pydantic/pydantic/_internal/_fields.py",
+ "function": "is_valid_privateattr_name",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_valid_privateattr_name": "passed",
+  "test_double_underscore_invalid": "passed",
+  "test_no_underscore_invalid": "passed",
+  "test_single_underscore_only": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 800,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_privateattr_name",
+    "test_double_underscore_invalid",
+    "test_no_underscore_invalid",
+    "test_single_underscore_only"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 800,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_double_underscore_invalid",
+    "test_no_underscore_invalid"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 800,
+   "desc": "'_' -> 'XX_XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_privateattr_name",
+    "test_single_underscore_only"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "UOD",
+   "line": 800,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_privateattr_name",
+    "test_double_underscore_invalid",
+    "test_single_underscore_only"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 800,
+   "desc": "'__' -> 'XX__XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_double_underscore_invalid"
+   ]
+  }
+ ],
+ "mutants_generated": 5
+}

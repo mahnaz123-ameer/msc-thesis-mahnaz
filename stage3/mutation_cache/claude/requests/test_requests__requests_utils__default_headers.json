@@ -1,0 +1,123 @@
+{
+ "key": "891b45bd7050e91d162b89b51501d14d1b10e9b2",
+ "module": "claude/requests/test_requests__requests_utils__default_headers.py",
+ "target": "requests__requests.utils__default_headers",
+ "target_file": "research_projects/requests/src/requests/utils.py",
+ "function": "default_headers",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_contains_expected_keys": "passed",
+  "test_exactly_four_headers": "passed",
+  "test_accept_value": "passed",
+  "test_connection_value": "passed",
+  "test_user_agent_starts_with_python_requests": "passed",
+  "test_accept_encoding_includes_gzip_and_deflate": "passed",
+  "test_keys_are_case_insensitive": "passed",
+  "test_original_key_casing_preserved": "passed",
+  "test_all_values_are_strings": "passed",
+  "test_each_call_returns_new_object": "passed",
+  "test_modifying_result_does_not_affect_future_calls": "passed",
+  "test_missing_header_raises_key_error": "passed",
+  "test_takes_no_arguments": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 955,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_contains_expected_keys",
+    "test_exactly_four_headers",
+    "test_accept_value",
+    "test_connection_value",
+    "test_user_agent_starts_with_python_requests",
+    "test_accept_encoding_includes_gzip_and_deflate",
+    "test_keys_are_case_insensitive",
+    "test_original_key_casing_preserved",
+    "test_all_values_are_strings",
+    "test_each_call_returns_new_object",
+    "test_modifying_result_does_not_affect_future_calls",
+    "test_missing_header_raises_key_error"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 957,
+   "desc": "'User-Agent' -> 'XXUser-AgentXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_contains_expected_keys",
+    "test_user_agent_starts_with_python_requests",
+    "test_keys_are_case_insensitive",
+    "test_original_key_casing_preserved"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 958,
+   "desc": "'Accept-Encoding' -> 'XXAccept-EncodingXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_contains_expected_keys",
+    "test_accept_encoding_includes_gzip_and_deflate",
+    "test_original_key_casing_preserved"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 959,
+   "desc": "'Accept' -> 'XXAcceptXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_contains_expected_keys",
+    "test_accept_value",
+    "test_keys_are_case_insensitive",
+    "test_original_key_casing_preserved",
+    "test_modifying_result_does_not_affect_future_calls"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 960,
+   "desc": "'Connection' -> 'XXConnectionXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_contains_expected_keys",
+    "test_connection_value",
+    "test_keys_are_case_insensitive",
+    "test_original_key_casing_preserved",
+    "test_modifying_result_does_not_affect_future_calls"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 959,
+   "desc": "'*/*' -> 'XX*/*XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_accept_value",
+    "test_keys_are_case_insensitive",
+    "test_modifying_result_does_not_affect_future_calls"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 960,
+   "desc": "'keep-alive' -> 'XXkeep-aliveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_connection_value"
+   ]
+  }
+ ],
+ "mutants_generated": 7
+}

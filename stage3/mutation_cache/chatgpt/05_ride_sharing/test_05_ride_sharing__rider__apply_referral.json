@@ -1,0 +1,176 @@
+{
+ "key": "c5fd5ea209d18579ca228c2fe1ac8c0c46156a2c",
+ "module": "chatgpt/05_ride_sharing/test_05_ride_sharing__rider__apply_referral.py",
+ "target": "05_ride_sharing__rider__apply_referral",
+ "target_file": "research_projects/05_ride_sharing/rider.py",
+ "function": "apply_referral",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_apply_referral_01_normal_example": "passed",
+  "test_apply_referral_02_empty_riders": "passed",
+  "test_apply_referral_03_none_input_riders": "passed",
+  "test_apply_referral_04_unmatched_key_riders": "passed",
+  "test_apply_referral_05_empty_string_referrer_id": "passed",
+  "test_apply_referral_06_missing_value_referrer_id": "passed",
+  "test_apply_referral_07_none_input_referrer_id": "passed",
+  "test_apply_referral_08_alternate_value_referrer_id": "passed",
+  "test_apply_referral_09_empty_string_new_rider_id": "passed",
+  "test_apply_referral_10_missing_value_new_rider_id": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 113,
+   "desc": "50 -> 51",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 113,
+   "desc": "50 -> 49",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 115,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_referral_01_normal_example",
+    "test_apply_referral_02_empty_riders",
+    "test_apply_referral_04_unmatched_key_riders",
+    "test_apply_referral_05_empty_string_referrer_id",
+    "test_apply_referral_06_missing_value_referrer_id",
+    "test_apply_referral_07_none_input_referrer_id",
+    "test_apply_referral_08_alternate_value_referrer_id",
+    "test_apply_referral_09_empty_string_new_rider_id",
+    "test_apply_referral_10_missing_value_new_rider_id"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "LCR",
+   "line": 115,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_referral_01_normal_example",
+    "test_apply_referral_05_empty_string_referrer_id",
+    "test_apply_referral_06_missing_value_referrer_id",
+    "test_apply_referral_07_none_input_referrer_id",
+    "test_apply_referral_08_alternate_value_referrer_id"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 115,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_referral_01_normal_example",
+    "test_apply_referral_05_empty_string_referrer_id",
+    "test_apply_referral_06_missing_value_referrer_id",
+    "test_apply_referral_07_none_input_referrer_id",
+    "test_apply_referral_08_alternate_value_referrer_id"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 115,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "RVR",
+   "line": 116,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_referral_01_normal_example",
+    "test_apply_referral_02_empty_riders",
+    "test_apply_referral_04_unmatched_key_riders",
+    "test_apply_referral_05_empty_string_referrer_id",
+    "test_apply_referral_06_missing_value_referrer_id",
+    "test_apply_referral_07_none_input_referrer_id",
+    "test_apply_referral_08_alternate_value_referrer_id",
+    "test_apply_referral_09_empty_string_new_rider_id",
+    "test_apply_referral_10_missing_value_new_rider_id"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 116,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 116,
+   "desc": "'Rider not found' -> 'XXRider not foundXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "ASR",
+   "line": 117,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 117,
+   "desc": "'wallet_balance' -> 'XXwallet_balanceXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "ASR",
+   "line": 118,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 118,
+   "desc": "'wallet_balance' -> 'XXwallet_balanceXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "RVR",
+   "line": 119,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 119,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 15
+}

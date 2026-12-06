@@ -1,0 +1,471 @@
+{
+ "key": "123c8558597bf3628abf7dd83d9e75dc9e4ae101",
+ "module": "claude/01_university_management/test_01_university_management__attendance__calculate_attendance_percentage.py",
+ "target": "01_university_management__attendance__calculate_attendance_percentage",
+ "target_file": "research_projects/01_university_management/attendance.py",
+ "function": "calculate_attendance_percentage",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_mixed_statuses": "passed",
+  "test_all_absent": "passed",
+  "test_all_present": "passed",
+  "test_late_counts_as_present": "passed",
+  "test_rounding_to_two_decimals": "passed",
+  "test_rounding_two_thirds": "passed",
+  "test_unknown_student": "passed",
+  "test_unknown_course": "passed",
+  "test_empty_course_records": "passed",
+  "test_empty_records": "passed",
+  "test_unknown_status_not_counted": "passed",
+  "test_status_case_sensitive": "passed",
+  "test_returns_float": "passed",
+  "test_does_not_mutate_records": "passed",
+  "test_none_records_raises": "passed",
+  "test_course_value_not_dict_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 39,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_mixed_statuses",
+    "test_all_present",
+    "test_late_counts_as_present",
+    "test_rounding_to_two_decimals",
+    "test_rounding_two_thirds",
+    "test_unknown_student",
+    "test_empty_records",
+    "test_unknown_status_not_counted",
+    "test_course_value_not_dict_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 39,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_mixed_statuses",
+    "test_all_present",
+    "test_late_counts_as_present",
+    "test_rounding_to_two_decimals",
+    "test_rounding_two_thirds",
+    "test_unknown_student",
+    "test_empty_records",
+    "test_unknown_status_not_counted",
+    "test_course_value_not_dict_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 40,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_student",
+    "test_empty_records"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 40,
+   "desc": "0.0 -> 1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_student",
+    "test_empty_records"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 40,
+   "desc": "0.0 -> -1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_student",
+    "test_empty_records"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 41,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_mixed_statuses",
+    "test_all_present",
+    "test_late_counts_as_present",
+    "test_rounding_to_two_decimals",
+    "test_rounding_two_thirds",
+    "test_unknown_course",
+    "test_unknown_status_not_counted",
+    "test_course_value_not_dict_raises"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 41,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_mixed_statuses",
+    "test_all_present",
+    "test_late_counts_as_present",
+    "test_rounding_to_two_decimals",
+    "test_rounding_two_thirds",
+    "test_unknown_course",
+    "test_unknown_status_not_counted",
+    "test_course_value_not_dict_raises"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 42,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_course"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 42,
+   "desc": "0.0 -> 1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_course"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 42,
+   "desc": "0.0 -> -1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_course"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "COI",
+   "line": 45,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_mixed_statuses",
+    "test_all_present",
+    "test_late_counts_as_present",
+    "test_rounding_to_two_decimals",
+    "test_rounding_two_thirds",
+    "test_empty_course_records",
+    "test_unknown_status_not_counted",
+    "test_course_value_not_dict_raises"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 45,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_course_records"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 45,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 45,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_mixed_statuses",
+    "test_all_present",
+    "test_late_counts_as_present",
+    "test_rounding_to_two_decimals",
+    "test_rounding_two_thirds",
+    "test_empty_course_records",
+    "test_unknown_status_not_counted",
+    "test_course_value_not_dict_raises"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 45,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_mixed_statuses",
+    "test_all_present",
+    "test_late_counts_as_present",
+    "test_rounding_to_two_decimals",
+    "test_rounding_two_thirds",
+    "test_unknown_status_not_counted",
+    "test_course_value_not_dict_raises"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 45,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_mixed_statuses",
+    "test_all_present",
+    "test_late_counts_as_present",
+    "test_rounding_to_two_decimals",
+    "test_rounding_two_thirds",
+    "test_empty_course_records",
+    "test_unknown_status_not_counted",
+    "test_course_value_not_dict_raises"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 45,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_course_records",
+    "test_course_value_not_dict_raises"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 45,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_course_records"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "RVR",
+   "line": 46,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_course_records"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 46,
+   "desc": "0.0 -> 1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_course_records"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 46,
+   "desc": "0.0 -> -1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_course_records"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 47,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_mixed_statuses",
+    "test_all_present",
+    "test_late_counts_as_present",
+    "test_rounding_to_two_decimals",
+    "test_rounding_two_thirds",
+    "test_unknown_status_not_counted"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 47,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_mixed_statuses",
+    "test_all_present",
+    "test_late_counts_as_present",
+    "test_rounding_to_two_decimals",
+    "test_rounding_two_thirds",
+    "test_unknown_status_not_counted"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "ROR",
+   "line": 47,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_mixed_statuses",
+    "test_all_absent",
+    "test_all_present",
+    "test_late_counts_as_present",
+    "test_rounding_to_two_decimals",
+    "test_rounding_two_thirds",
+    "test_status_case_sensitive"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 47,
+   "desc": "'present' -> 'XXpresentXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_mixed_statuses",
+    "test_all_present",
+    "test_rounding_to_two_decimals",
+    "test_rounding_two_thirds",
+    "test_unknown_status_not_counted"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 47,
+   "desc": "'late' -> 'XXlateXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_mixed_statuses",
+    "test_late_counts_as_present"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "RVR",
+   "line": 48,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_mixed_statuses",
+    "test_all_absent",
+    "test_all_present",
+    "test_late_counts_as_present",
+    "test_rounding_to_two_decimals",
+    "test_rounding_two_thirds",
+    "test_unknown_status_not_counted",
+    "test_status_case_sensitive",
+    "test_returns_float"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "AOR",
+   "line": 48,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_mixed_statuses",
+    "test_all_present",
+    "test_late_counts_as_present",
+    "test_rounding_to_two_decimals",
+    "test_rounding_two_thirds",
+    "test_unknown_status_not_counted"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "AOR",
+   "line": 48,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_mixed_statuses",
+    "test_all_present",
+    "test_late_counts_as_present",
+    "test_rounding_to_two_decimals",
+    "test_rounding_two_thirds",
+    "test_unknown_status_not_counted",
+    "test_returns_float"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "CRP",
+   "line": 48,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_mixed_statuses",
+    "test_all_present",
+    "test_late_counts_as_present",
+    "test_rounding_to_two_decimals",
+    "test_rounding_two_thirds",
+    "test_unknown_status_not_counted"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "CRP",
+   "line": 48,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_mixed_statuses",
+    "test_all_present",
+    "test_late_counts_as_present",
+    "test_rounding_to_two_decimals",
+    "test_rounding_two_thirds",
+    "test_unknown_status_not_counted"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "CRP",
+   "line": 48,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_rounding_to_two_decimals",
+    "test_rounding_two_thirds"
+   ]
+  },
+  {
+   "id": "m032",
+   "op": "CRP",
+   "line": 48,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_rounding_to_two_decimals",
+    "test_rounding_two_thirds"
+   ]
+  }
+ ],
+ "mutants_generated": 33
+}

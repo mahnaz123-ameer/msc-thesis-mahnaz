@@ -1,0 +1,313 @@
+{
+ "key": "db62c7e6cb85b9e8e45c3ecf6005a43b37d33560",
+ "module": "claude/click/test_click__click_utils__get_app_dir.py",
+ "target": "click__click.utils__get_app_dir",
+ "target_file": "research_projects/click/src/click/utils.py",
+ "function": "get_app_dir",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_returns_string": "passed",
+  "test_force_posix": "passed",
+  "test_darwin": "passed",
+  "test_linux_default_config": "passed",
+  "test_linux_xdg_config_home": "passed",
+  "test_windows_roaming": "passed",
+  "test_windows_not_roaming": "passed",
+  "test_windows_missing_env_falls_back_to_home": "passed",
+  "test_roaming_ignored_on_posix": "passed",
+  "test_force_posix_lowercases_and_dashes": "passed",
+  "test_empty_app_name_posix": "passed",
+  "test_none_app_name_raises": "passed",
+  "test_does_not_create_directory": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 468,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_windows_roaming"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 468,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_darwin",
+    "test_linux_default_config",
+    "test_linux_xdg_config_home",
+    "test_empty_app_name_posix",
+    "test_none_app_name_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 499,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_force_posix",
+    "test_darwin",
+    "test_linux_default_config",
+    "test_linux_xdg_config_home",
+    "test_windows_roaming",
+    "test_windows_not_roaming",
+    "test_windows_missing_env_falls_back_to_home",
+    "test_force_posix_lowercases_and_dashes",
+    "test_empty_app_name_posix"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "COI",
+   "line": 500,
+   "desc": "negate IfExp condition",
+   "status": "ok",
+   "killed_by": [
+    "test_windows_roaming",
+    "test_windows_not_roaming"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 500,
+   "desc": "'APPDATA' -> 'XXAPPDATAXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_windows_roaming"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 500,
+   "desc": "'LOCALAPPDATA' -> 'XXLOCALAPPDATAXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_windows_not_roaming"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "COI",
+   "line": 502,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_windows_roaming",
+    "test_windows_not_roaming",
+    "test_windows_missing_env_falls_back_to_home"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 502,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": [
+    "test_windows_roaming",
+    "test_windows_not_roaming",
+    "test_windows_missing_env_falls_back_to_home"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 503,
+   "desc": "'~' -> 'XX~XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_windows_missing_env_falls_back_to_home"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "RVR",
+   "line": 504,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_windows_roaming",
+    "test_windows_not_roaming",
+    "test_windows_missing_env_falls_back_to_home"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "COI",
+   "line": 505,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_force_posix",
+    "test_darwin",
+    "test_linux_default_config",
+    "test_linux_xdg_config_home",
+    "test_force_posix_lowercases_and_dashes",
+    "test_empty_app_name_posix",
+    "test_none_app_name_raises"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "RVR",
+   "line": 506,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_force_posix",
+    "test_force_posix_lowercases_and_dashes",
+    "test_does_not_create_directory"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "COI",
+   "line": 507,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_darwin",
+    "test_linux_default_config",
+    "test_linux_xdg_config_home",
+    "test_empty_app_name_posix",
+    "test_none_app_name_raises"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 507,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_darwin",
+    "test_none_app_name_raises"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 507,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 507,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_darwin",
+    "test_linux_default_config",
+    "test_linux_xdg_config_home",
+    "test_empty_app_name_posix",
+    "test_none_app_name_raises"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "ROR",
+   "line": 507,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_linux_default_config",
+    "test_linux_xdg_config_home",
+    "test_empty_app_name_posix"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 507,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_darwin",
+    "test_linux_default_config",
+    "test_linux_xdg_config_home",
+    "test_empty_app_name_posix",
+    "test_none_app_name_raises"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 507,
+   "desc": "'darwin' -> 'XXdarwinXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_darwin",
+    "test_none_app_name_raises"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "RVR",
+   "line": 508,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_string",
+    "test_darwin",
+    "test_none_app_name_raises"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 509,
+   "desc": "'~/Library/Application Support' -> 'XX~/Library/Application SupportXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_darwin"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "RVR",
+   "line": 511,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_linux_default_config",
+    "test_linux_xdg_config_home",
+    "test_empty_app_name_posix"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 512,
+   "desc": "'XDG_CONFIG_HOME' -> 'XXXDG_CONFIG_HOMEXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_linux_xdg_config_home",
+    "test_empty_app_name_posix"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 512,
+   "desc": "'~/.config' -> 'XX~/.configXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_linux_default_config"
+   ]
+  }
+ ],
+ "mutants_generated": 24
+}

@@ -1,0 +1,206 @@
+{
+ "key": "1dcf13ff36403db788bfee2e49a684aab9e9601e",
+ "module": "gemini/02_banking_system/test_02_banking_system__mobile_banking__check_monthly_transaction_limit.py",
+ "target": "02_banking_system__mobile_banking__check_monthly_transaction_limit",
+ "target_file": "research_projects/02_banking_system/mobile_banking.py",
+ "function": "check_monthly_transaction_limit",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_wallet_not_found": "passed",
+  "test_within_default_limit": "passed",
+  "test_exactly_at_default_limit": "passed",
+  "test_exceeds_default_limit": "passed",
+  "test_custom_limit_within": "passed",
+  "test_custom_limit_exceeded": "passed",
+  "test_missing_monthly_total_key": "passed",
+  "test_zero_monthly_total": "passed",
+  "test_negative_monthly_total": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 116,
+   "desc": "200000 -> 200001",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 116,
+   "desc": "200000 -> 199999",
+   "status": "ok",
+   "killed_by": [
+    "test_exactly_at_default_limit"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 118,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_wallet_not_found",
+    "test_within_default_limit",
+    "test_exactly_at_default_limit",
+    "test_custom_limit_within",
+    "test_missing_monthly_total_key",
+    "test_zero_monthly_total",
+    "test_negative_monthly_total"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 118,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_wallet_not_found",
+    "test_within_default_limit",
+    "test_exactly_at_default_limit",
+    "test_custom_limit_within",
+    "test_missing_monthly_total_key",
+    "test_zero_monthly_total",
+    "test_negative_monthly_total"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 119,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_wallet_not_found"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 119,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_wallet_not_found"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "RVR",
+   "line": 120,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_within_default_limit",
+    "test_exactly_at_default_limit",
+    "test_exceeds_default_limit",
+    "test_custom_limit_within",
+    "test_custom_limit_exceeded",
+    "test_missing_monthly_total_key",
+    "test_zero_monthly_total",
+    "test_negative_monthly_total"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 120,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_exactly_at_default_limit"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 120,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_within_default_limit",
+    "test_exactly_at_default_limit",
+    "test_exceeds_default_limit",
+    "test_custom_limit_within",
+    "test_custom_limit_exceeded",
+    "test_missing_monthly_total_key",
+    "test_zero_monthly_total",
+    "test_negative_monthly_total"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 120,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_within_default_limit",
+    "test_exceeds_default_limit",
+    "test_custom_limit_within",
+    "test_custom_limit_exceeded",
+    "test_missing_monthly_total_key",
+    "test_zero_monthly_total",
+    "test_negative_monthly_total"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 120,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_within_default_limit",
+    "test_custom_limit_within",
+    "test_missing_monthly_total_key",
+    "test_zero_monthly_total",
+    "test_negative_monthly_total"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 120,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_exactly_at_default_limit",
+    "test_exceeds_default_limit",
+    "test_custom_limit_exceeded"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 120,
+   "desc": "'monthly_total' -> 'XXmonthly_totalXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_exceeds_default_limit",
+    "test_custom_limit_exceeded"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 120,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 120,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 15
+}

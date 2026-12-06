@@ -1,0 +1,97 @@
+{
+ "key": "8c40675d290cdede16138669d50b3d24389c7a95",
+ "module": "chatgpt/03_hospital_management/test_03_hospital_management__doctor__remove_doctor.py",
+ "target": "03_hospital_management__doctor__remove_doctor",
+ "target_file": "research_projects/03_hospital_management/doctor.py",
+ "function": "remove_doctor",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_remove_doctor_case_1": "passed",
+  "test_remove_doctor_case_2": "passed",
+  "test_remove_doctor_case_3": "passed",
+  "test_remove_doctor_case_4": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 26,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_remove_doctor_case_1",
+    "test_remove_doctor_case_2",
+    "test_remove_doctor_case_3",
+    "test_remove_doctor_case_4"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 26,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_remove_doctor_case_1",
+    "test_remove_doctor_case_2",
+    "test_remove_doctor_case_3",
+    "test_remove_doctor_case_4"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 27,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_remove_doctor_case_1",
+    "test_remove_doctor_case_2",
+    "test_remove_doctor_case_3",
+    "test_remove_doctor_case_4"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 27,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 27,
+   "desc": "'Doctor not found' -> 'XXDoctor not foundXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "RVR",
+   "line": 29,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 29,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 29,
+   "desc": "'Doctor removed' -> 'XXDoctor removedXX'",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 8
+}

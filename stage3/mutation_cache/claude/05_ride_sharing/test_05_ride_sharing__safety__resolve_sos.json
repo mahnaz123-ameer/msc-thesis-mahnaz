@@ -1,0 +1,197 @@
+{
+ "key": "63f7ba1f0ed29e157d549b526c8d7a521fbc4ae9",
+ "module": "claude/05_ride_sharing/test_05_ride_sharing__safety__resolve_sos.py",
+ "target": "05_ride_sharing__safety__resolve_sos",
+ "target_file": "research_projects/05_ride_sharing/safety.py",
+ "function": "resolve_sos",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_resolve_returns_success": "passed",
+  "test_resolve_updates_fields": "passed",
+  "test_resolve_default_note_is_empty": "passed",
+  "test_resolve_keeps_other_fields": "passed",
+  "test_resolve_does_not_affect_other_alerts": "passed",
+  "test_resolve_twice_overwrites_note": "passed",
+  "test_resolve_alert_with_empty_record": "passed",
+  "test_resolve_with_none_note": "passed",
+  "test_resolve_unknown_alert_returns_failure": "passed",
+  "test_resolve_unknown_alert_does_not_modify": "passed",
+  "test_resolve_empty_alerts": "passed",
+  "test_resolve_none_alerts_raises_type_error": "passed",
+  "test_resolve_unhashable_id_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 20,
+   "desc": "'' -> 'XXXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_resolve_default_note_is_empty"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "COI",
+   "line": 22,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_resolve_returns_success",
+    "test_resolve_updates_fields",
+    "test_resolve_default_note_is_empty",
+    "test_resolve_twice_overwrites_note",
+    "test_resolve_alert_with_empty_record",
+    "test_resolve_with_none_note",
+    "test_resolve_unknown_alert_returns_failure",
+    "test_resolve_unknown_alert_does_not_modify",
+    "test_resolve_empty_alerts"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 22,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_resolve_returns_success",
+    "test_resolve_updates_fields",
+    "test_resolve_default_note_is_empty",
+    "test_resolve_twice_overwrites_note",
+    "test_resolve_alert_with_empty_record",
+    "test_resolve_with_none_note",
+    "test_resolve_unknown_alert_returns_failure",
+    "test_resolve_unknown_alert_does_not_modify",
+    "test_resolve_empty_alerts"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "RVR",
+   "line": 23,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_resolve_unknown_alert_returns_failure",
+    "test_resolve_empty_alerts"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 23,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_resolve_unknown_alert_returns_failure",
+    "test_resolve_empty_alerts"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 23,
+   "desc": "'Alert not found' -> 'XXAlert not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_resolve_unknown_alert_returns_failure",
+    "test_resolve_empty_alerts"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 24,
+   "desc": "'resolved' -> 'XXresolvedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_resolve_updates_fields",
+    "test_resolve_alert_with_empty_record"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 24,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_resolve_updates_fields",
+    "test_resolve_alert_with_empty_record"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 25,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_resolve_updates_fields",
+    "test_resolve_alert_with_empty_record"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 25,
+   "desc": "'resolved' -> 'XXresolvedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_resolve_updates_fields",
+    "test_resolve_alert_with_empty_record"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 26,
+   "desc": "'resolution' -> 'XXresolutionXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_resolve_updates_fields",
+    "test_resolve_default_note_is_empty",
+    "test_resolve_twice_overwrites_note",
+    "test_resolve_alert_with_empty_record",
+    "test_resolve_with_none_note"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "RVR",
+   "line": 27,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_resolve_returns_success",
+    "test_resolve_twice_overwrites_note"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 27,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_resolve_returns_success",
+    "test_resolve_twice_overwrites_note"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 27,
+   "desc": "'SOS resolved' -> 'XXSOS resolvedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_resolve_returns_success",
+    "test_resolve_twice_overwrites_note"
+   ]
+  }
+ ],
+ "mutants_generated": 14
+}

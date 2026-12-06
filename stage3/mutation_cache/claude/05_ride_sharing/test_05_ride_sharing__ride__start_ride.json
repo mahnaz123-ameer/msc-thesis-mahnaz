@@ -1,0 +1,287 @@
+{
+ "key": "9bf08d889b56c6485c521176167faa46a68ae1bf",
+ "module": "claude/05_ride_sharing/test_05_ride_sharing__ride__start_ride.py",
+ "target": "05_ride_sharing__ride__start_ride",
+ "target_file": "research_projects/05_ride_sharing/ride.py",
+ "function": "start_ride",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_start_accepted_ride": "passed",
+  "test_ride_not_found": "passed",
+  "test_empty_rides": "passed",
+  "test_cannot_start_in_wrong_state[0]": "passed",
+  "test_cannot_start_in_wrong_state[1]": "passed",
+  "test_cannot_start_in_wrong_state[2]": "passed",
+  "test_cannot_start_in_wrong_state[3]": "passed",
+  "test_start_twice_second_fails": "passed",
+  "test_other_fields_preserved": "passed",
+  "test_missing_status_raises": "passed",
+  "test_none_rides_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 36,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_start_accepted_ride",
+    "test_ride_not_found",
+    "test_empty_rides",
+    "test_cannot_start_in_wrong_state[0]",
+    "test_cannot_start_in_wrong_state[1]",
+    "test_cannot_start_in_wrong_state[2]",
+    "test_cannot_start_in_wrong_state[3]",
+    "test_start_twice_second_fails",
+    "test_missing_status_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 36,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_start_accepted_ride",
+    "test_ride_not_found",
+    "test_empty_rides",
+    "test_cannot_start_in_wrong_state[0]",
+    "test_cannot_start_in_wrong_state[1]",
+    "test_cannot_start_in_wrong_state[2]",
+    "test_cannot_start_in_wrong_state[3]",
+    "test_start_twice_second_fails",
+    "test_missing_status_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 37,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_ride_not_found",
+    "test_empty_rides"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 37,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_ride_not_found",
+    "test_empty_rides"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 37,
+   "desc": "'Ride not found' -> 'XXRide not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_ride_not_found",
+    "test_empty_rides"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 38,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_start_accepted_ride",
+    "test_cannot_start_in_wrong_state[0]",
+    "test_cannot_start_in_wrong_state[1]",
+    "test_cannot_start_in_wrong_state[2]",
+    "test_cannot_start_in_wrong_state[3]"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 38,
+   "desc": "NotEq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_cannot_start_in_wrong_state[0]",
+    "test_cannot_start_in_wrong_state[1]",
+    "test_cannot_start_in_wrong_state[2]",
+    "test_cannot_start_in_wrong_state[3]",
+    "test_start_twice_second_fails"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 38,
+   "desc": "NotEq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_start_accepted_ride",
+    "test_cannot_start_in_wrong_state[0]",
+    "test_cannot_start_in_wrong_state[1]",
+    "test_cannot_start_in_wrong_state[2]",
+    "test_cannot_start_in_wrong_state[3]"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 38,
+   "desc": "NotEq -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 38,
+   "desc": "NotEq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_start_accepted_ride"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 38,
+   "desc": "NotEq -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_start_accepted_ride",
+    "test_cannot_start_in_wrong_state[0]",
+    "test_cannot_start_in_wrong_state[1]",
+    "test_cannot_start_in_wrong_state[2]",
+    "test_cannot_start_in_wrong_state[3]"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 38,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_start_accepted_ride",
+    "test_cannot_start_in_wrong_state[0]",
+    "test_cannot_start_in_wrong_state[1]",
+    "test_cannot_start_in_wrong_state[2]",
+    "test_cannot_start_in_wrong_state[3]",
+    "test_start_twice_second_fails",
+    "test_other_fields_preserved"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 38,
+   "desc": "'accepted' -> 'XXacceptedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_start_accepted_ride"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "RVR",
+   "line": 39,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_cannot_start_in_wrong_state[0]",
+    "test_cannot_start_in_wrong_state[1]",
+    "test_cannot_start_in_wrong_state[2]",
+    "test_cannot_start_in_wrong_state[3]",
+    "test_start_twice_second_fails"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 39,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_cannot_start_in_wrong_state[0]",
+    "test_cannot_start_in_wrong_state[1]",
+    "test_cannot_start_in_wrong_state[2]",
+    "test_cannot_start_in_wrong_state[3]",
+    "test_start_twice_second_fails"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 39,
+   "desc": "'Cannot start ride in current state' -> 'XXCannot start ride in current stateXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_cannot_start_in_wrong_state[0]",
+    "test_cannot_start_in_wrong_state[1]",
+    "test_cannot_start_in_wrong_state[2]",
+    "test_cannot_start_in_wrong_state[3]",
+    "test_start_twice_second_fails"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 40,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_start_accepted_ride",
+    "test_start_twice_second_fails"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 40,
+   "desc": "'in_progress' -> 'XXin_progressXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_start_accepted_ride"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "RVR",
+   "line": 41,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_start_accepted_ride"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 41,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_start_accepted_ride"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 41,
+   "desc": "'Ride started' -> 'XXRide startedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_start_accepted_ride"
+   ]
+  }
+ ],
+ "mutants_generated": 21
+}

@@ -1,0 +1,55 @@
+{
+ "key": "2d31b2f9f087460a3323081ea45027a2d5702b3e",
+ "module": "chatgpt/requests/test_requests__requests__internal_utils__to_native_string.py",
+ "target": "requests__requests._internal_utils__to_native_string",
+ "target_file": "research_projects/requests/src/requests/_internal_utils.py",
+ "function": "to_native_string",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_to_native_string_case_1": "passed",
+  "test_to_native_string_case_2": "passed",
+  "test_to_native_string_case_3": "passed",
+  "test_to_native_string_case_4": "passed",
+  "test_to_native_string_case_5": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 26,
+   "desc": "'ascii' -> 'XXasciiXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "COI",
+   "line": 31,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_to_native_string_case_1",
+    "test_to_native_string_case_2",
+    "test_to_native_string_case_3",
+    "test_to_native_string_case_4",
+    "test_to_native_string_case_5"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 36,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_to_native_string_case_1",
+    "test_to_native_string_case_2",
+    "test_to_native_string_case_3",
+    "test_to_native_string_case_4",
+    "test_to_native_string_case_5"
+   ]
+  }
+ ],
+ "mutants_generated": 3
+}

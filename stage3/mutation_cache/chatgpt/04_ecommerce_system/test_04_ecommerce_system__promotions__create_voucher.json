@@ -1,0 +1,339 @@
+{
+ "key": "f7702027cddc1ee80f268d53acdeefd5d3847304",
+ "module": "chatgpt/04_ecommerce_system/test_04_ecommerce_system__promotions__create_voucher.py",
+ "target": "04_ecommerce_system__promotions__create_voucher",
+ "target_file": "research_projects/04_ecommerce_system/promotions.py",
+ "function": "create_voucher",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_create_voucher_01_normal_example": "passed",
+  "test_create_voucher_02_none_input_vouchers": "passed",
+  "test_create_voucher_03_unmatched_key_vouchers": "passed",
+  "test_create_voucher_04_empty_string_code": "passed",
+  "test_create_voucher_05_missing_value_code": "passed",
+  "test_create_voucher_06_none_input_code": "passed",
+  "test_create_voucher_07_alternate_value_code": "passed",
+  "test_create_voucher_08_allowed_value_discount_type": "passed",
+  "test_create_voucher_09_empty_string_discount_type": "passed",
+  "test_create_voucher_10_missing_value_discount_type": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 7,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 7,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 9,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 9,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 10,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 10,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 10,
+   "desc": "'Voucher code already exists' -> 'XXVoucher code already existsXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "COI",
+   "line": 11,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 11,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 11,
+   "desc": "'percent' -> 'XXpercentXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 11,
+   "desc": "'fixed' -> 'XXfixedXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "RVR",
+   "line": 12,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_create_voucher_09_empty_string_discount_type",
+    "test_create_voucher_10_missing_value_discount_type"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 12,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 12,
+   "desc": "'Invalid discount type' -> 'XXInvalid discount typeXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m014",
+   "op": "COI",
+   "line": 13,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 13,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "ROR",
+   "line": 13,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 13,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 13,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 13,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 13,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 13,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m022",
+   "op": "RVR",
+   "line": 14,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 14,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 14,
+   "desc": "'Discount value must be positive' -> 'XXDiscount value must be positiveXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 16,
+   "desc": "'type' -> 'XXtypeXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 16,
+   "desc": "'value' -> 'XXvalueXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 17,
+   "desc": "'min_order' -> 'XXmin_orderXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 17,
+   "desc": "'max_discount' -> 'XXmax_discountXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m029",
+   "op": "CRP",
+   "line": 18,
+   "desc": "'max_uses' -> 'XXmax_usesXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m030",
+   "op": "CRP",
+   "line": 18,
+   "desc": "'used_count' -> 'XXused_countXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m031",
+   "op": "CRP",
+   "line": 18,
+   "desc": "'active' -> 'XXactiveXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m032",
+   "op": "CRP",
+   "line": 18,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m033",
+   "op": "CRP",
+   "line": 18,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m034",
+   "op": "CRP",
+   "line": 18,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m035",
+   "op": "RVR",
+   "line": 20,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_create_voucher_01_normal_example",
+    "test_create_voucher_03_unmatched_key_vouchers",
+    "test_create_voucher_04_empty_string_code",
+    "test_create_voucher_05_missing_value_code",
+    "test_create_voucher_06_none_input_code",
+    "test_create_voucher_07_alternate_value_code",
+    "test_create_voucher_08_allowed_value_discount_type"
+   ]
+  },
+  {
+   "id": "m036",
+   "op": "CRP",
+   "line": 20,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m037",
+   "op": "CRP",
+   "line": 20,
+   "desc": "'Voucher created' -> 'XXVoucher createdXX'",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 38
+}

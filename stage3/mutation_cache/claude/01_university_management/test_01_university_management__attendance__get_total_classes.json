@@ -1,0 +1,132 @@
+{
+ "key": "0249743364dd700864f545b60b1ddc7b174c2718",
+ "module": "claude/01_university_management/test_01_university_management__attendance__get_total_classes.py",
+ "target": "01_university_management__attendance__get_total_classes",
+ "target_file": "research_projects/01_university_management/attendance.py",
+ "function": "get_total_classes",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_counts_all_statuses": "passed",
+  "test_empty_course": "passed",
+  "test_unknown_student": "passed",
+  "test_unknown_course": "passed",
+  "test_empty_records": "passed",
+  "test_unknown_statuses_still_counted": "passed",
+  "test_large_number": "passed",
+  "test_returns_int": "passed",
+  "test_none_records_raises": "passed",
+  "test_course_value_none_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 73,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_counts_all_statuses",
+    "test_unknown_student",
+    "test_unknown_course",
+    "test_empty_records",
+    "test_unknown_statuses_still_counted",
+    "test_large_number",
+    "test_course_value_none_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 73,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_student",
+    "test_unknown_course",
+    "test_empty_records"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 73,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_counts_all_statuses",
+    "test_unknown_student",
+    "test_empty_records",
+    "test_unknown_statuses_still_counted",
+    "test_large_number",
+    "test_course_value_none_raises"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 73,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_counts_all_statuses",
+    "test_unknown_course",
+    "test_unknown_statuses_still_counted",
+    "test_large_number",
+    "test_course_value_none_raises"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 74,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_student",
+    "test_unknown_course",
+    "test_empty_records"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 74,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_student",
+    "test_unknown_course",
+    "test_empty_records"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 74,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_student",
+    "test_unknown_course",
+    "test_empty_records"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 75,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_counts_all_statuses",
+    "test_empty_course",
+    "test_unknown_statuses_still_counted",
+    "test_large_number",
+    "test_returns_int",
+    "test_course_value_none_raises"
+   ]
+  }
+ ],
+ "mutants_generated": 8
+}

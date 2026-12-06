@@ -1,0 +1,87 @@
+{
+ "key": "30581573fca0574e7d4ec0d5f707ffa1a05211bf",
+ "module": "chatgpt/01_university_management/test_01_university_management__grades__calculate_cgpa.py",
+ "target": "01_university_management__grades__calculate_cgpa",
+ "target_file": "research_projects/01_university_management/grades.py",
+ "function": "calculate_cgpa",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_calculate_cgpa_01_normal_example": "passed",
+  "test_calculate_cgpa_02_empty_all_semesters": "passed",
+  "test_calculate_cgpa_03_none_input_all_semesters": "passed",
+  "test_calculate_cgpa_04_single_element_all_semesters": "passed",
+  "test_calculate_cgpa_05_duplicate_elements_all_semesters": "passed",
+  "test_calculate_cgpa_additional_06_edge_collection_all_semester": "passed",
+  "test_calculate_cgpa_additional_07_edge_collection_all_semester": "passed",
+  "test_calculate_cgpa_additional_08_edge_collection_all_semester": "passed",
+  "test_calculate_cgpa_additional_09_edge_collection_all_semester": "passed",
+  "test_calculate_cgpa_additional_10_edge_collection_all_semester": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "UOD",
+   "line": 78,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_cgpa_03_none_input_all_semesters",
+    "test_calculate_cgpa_04_single_element_all_semesters",
+    "test_calculate_cgpa_05_duplicate_elements_all_semesters",
+    "test_calculate_cgpa_additional_06_edge_collection_all_semester",
+    "test_calculate_cgpa_additional_07_edge_collection_all_semester",
+    "test_calculate_cgpa_additional_08_edge_collection_all_semester",
+    "test_calculate_cgpa_additional_09_edge_collection_all_semester",
+    "test_calculate_cgpa_additional_10_edge_collection_all_semester"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "RVR",
+   "line": 79,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_cgpa_02_empty_all_semesters",
+    "test_calculate_cgpa_03_none_input_all_semesters"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 79,
+   "desc": "0.0 -> 1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_cgpa_02_empty_all_semesters",
+    "test_calculate_cgpa_03_none_input_all_semesters"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 79,
+   "desc": "0.0 -> -1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_cgpa_02_empty_all_semesters",
+    "test_calculate_cgpa_03_none_input_all_semesters"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 81,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_cgpa_01_normal_example",
+    "test_calculate_cgpa_additional_07_edge_collection_all_semester",
+    "test_calculate_cgpa_additional_08_edge_collection_all_semester",
+    "test_calculate_cgpa_additional_10_edge_collection_all_semester"
+   ]
+  }
+ ],
+ "mutants_generated": 5
+}

@@ -1,0 +1,115 @@
+{
+ "key": "83d438ff06ad2ede4e944a1f0b075f7c73464aa9",
+ "module": "claude/01_university_management/test_01_university_management__fees__get_total_collected.py",
+ "target": "01_university_management__fees__get_total_collected",
+ "target_file": "research_projects/01_university_management/fees.py",
+ "function": "get_total_collected",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_total_for_semester": "passed",
+  "test_total_for_other_semester": "passed",
+  "test_semester_with_no_payments": "passed",
+  "test_empty_payments_returns_zero": "passed",
+  "test_single_student": "passed",
+  "test_float_amounts": "passed",
+  "test_zero_payments_counted": "passed",
+  "test_does_not_modify_payments": "passed",
+  "test_none_semester_returns_zero": "passed",
+  "test_invalid_student_payment_type_raises": "passed",
+  "test_none_payments_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 128,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_total_for_semester",
+    "test_total_for_other_semester",
+    "test_semester_with_no_payments",
+    "test_empty_payments_returns_zero",
+    "test_single_student",
+    "test_float_amounts",
+    "test_zero_payments_counted",
+    "test_none_semester_returns_zero"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 128,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_total_for_semester",
+    "test_total_for_other_semester",
+    "test_semester_with_no_payments",
+    "test_empty_payments_returns_zero",
+    "test_single_student",
+    "test_float_amounts",
+    "test_zero_payments_counted",
+    "test_none_semester_returns_zero"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ASR",
+   "line": 130,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_total_for_semester",
+    "test_total_for_other_semester",
+    "test_single_student",
+    "test_float_amounts"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 130,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_total_for_semester",
+    "test_total_for_other_semester",
+    "test_semester_with_no_payments",
+    "test_none_semester_returns_zero"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 130,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_total_for_semester",
+    "test_total_for_other_semester",
+    "test_semester_with_no_payments",
+    "test_none_semester_returns_zero"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "RVR",
+   "line": 131,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_total_for_semester",
+    "test_total_for_other_semester",
+    "test_semester_with_no_payments",
+    "test_empty_payments_returns_zero",
+    "test_single_student",
+    "test_float_amounts",
+    "test_zero_payments_counted",
+    "test_none_semester_returns_zero"
+   ]
+  }
+ ],
+ "mutants_generated": 6
+}

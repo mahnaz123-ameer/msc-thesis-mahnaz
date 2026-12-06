@@ -1,0 +1,152 @@
+{
+ "key": "f939299635c3d09a46abca15a1b66897a02a6210",
+ "module": "claude/fastapi/test_fastapi__fastapi_openapi_docs__get_redoc_html.py",
+ "target": "fastapi__fastapi.openapi.docs__get_redoc_html",
+ "target_file": "research_projects/fastapi/fastapi/openapi/docs.py",
+ "function": "get_redoc_html",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_returns_html_response": "passed",
+  "test_title_included": "passed",
+  "test_openapi_url_in_redoc_tag": "passed",
+  "test_default_js_url": "passed",
+  "test_custom_js_url": "passed",
+  "test_default_favicon": "passed",
+  "test_custom_favicon": "passed",
+  "test_google_fonts_included_by_default": "passed",
+  "test_google_fonts_can_be_disabled": "passed",
+  "test_html_structure": "passed",
+  "test_css_braces_rendered_single": "passed",
+  "test_empty_title": "passed",
+  "test_title_with_unicode": "passed",
+  "test_title_not_escaped": "passed",
+  "test_content_length_header_matches_body": "passed",
+  "test_arguments_are_keyword_only": "passed",
+  "test_missing_openapi_url_raises": "passed",
+  "test_missing_title_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 236,
+   "desc": "'https://cdn.jsdelivr.net/npm/redoc@2/bundles/redoc.standalone.js' -> 'XXhttps:/",
+   "status": "ok",
+   "killed_by": [
+    "test_default_js_url"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 244,
+   "desc": "'https://fastapi.tiangolo.com/img/favicon.png' -> 'XXhttps://fastapi.tiangolo.co",
+   "status": "ok",
+   "killed_by": [
+    "test_default_favicon"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 252,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_google_fonts_included_by_default"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "COI",
+   "line": 273,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_google_fonts_included_by_default",
+    "test_google_fonts_can_be_disabled"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ASR",
+   "line": 274,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_html_response",
+    "test_title_included",
+    "test_openapi_url_in_redoc_tag",
+    "test_default_js_url",
+    "test_custom_js_url",
+    "test_default_favicon",
+    "test_custom_favicon",
+    "test_google_fonts_included_by_default",
+    "test_html_structure",
+    "test_css_braces_rendered_single",
+    "test_empty_title",
+    "test_title_with_unicode",
+    "test_title_not_escaped",
+    "test_content_length_header_matches_body"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 274,
+   "desc": "'\\n    <link href=\"https://fonts.googleapis.com/css?family=Montserrat:300,400,70",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "ASR",
+   "line": 277,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_html_response",
+    "test_title_included",
+    "test_openapi_url_in_redoc_tag",
+    "test_default_js_url",
+    "test_custom_js_url",
+    "test_default_favicon",
+    "test_custom_favicon",
+    "test_google_fonts_included_by_default",
+    "test_google_fonts_can_be_disabled",
+    "test_html_structure",
+    "test_css_braces_rendered_single",
+    "test_empty_title",
+    "test_title_with_unicode",
+    "test_title_not_escaped",
+    "test_content_length_header_matches_body"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 298,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_html_response",
+    "test_title_included",
+    "test_openapi_url_in_redoc_tag",
+    "test_default_js_url",
+    "test_custom_js_url",
+    "test_default_favicon",
+    "test_custom_favicon",
+    "test_google_fonts_included_by_default",
+    "test_google_fonts_can_be_disabled",
+    "test_html_structure",
+    "test_css_braces_rendered_single",
+    "test_empty_title",
+    "test_title_with_unicode",
+    "test_title_not_escaped",
+    "test_content_length_header_matches_body"
+   ]
+  }
+ ],
+ "mutants_generated": 8
+}

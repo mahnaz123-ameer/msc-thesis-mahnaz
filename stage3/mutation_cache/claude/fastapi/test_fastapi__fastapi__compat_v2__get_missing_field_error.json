@@ -1,0 +1,163 @@
+{
+ "key": "797a2bad93aa27e1a54f32f6040c0be8e6aa7cec",
+ "module": "claude/fastapi/test_fastapi__fastapi__compat_v2__get_missing_field_error.py",
+ "target": "fastapi__fastapi._compat.v2__get_missing_field_error",
+ "target_file": "research_projects/fastapi/fastapi/_compat/v2.py",
+ "function": "get_missing_field_error",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_returns_dict": "passed",
+  "test_type_is_missing": "passed",
+  "test_message_is_field_required": "passed",
+  "test_loc_is_preserved": "passed",
+  "test_integer_loc_items": "passed",
+  "test_single_element_loc": "passed",
+  "test_empty_loc": "passed",
+  "test_input_is_none": "passed",
+  "test_no_url_included": "passed",
+  "test_expected_keys": "passed",
+  "test_each_call_returns_new_dict": "passed",
+  "test_missing_argument_raises": "passed",
+  "test_invalid_loc_item_type_raises": "failed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 408,
+   "desc": "'Field required' -> 'XXField requiredXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 408,
+   "desc": "'type' -> 'XXtypeXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_dict",
+    "test_type_is_missing",
+    "test_message_is_field_required",
+    "test_loc_is_preserved",
+    "test_integer_loc_items",
+    "test_single_element_loc",
+    "test_empty_loc",
+    "test_input_is_none",
+    "test_no_url_included",
+    "test_expected_keys",
+    "test_each_call_returns_new_dict"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 408,
+   "desc": "'loc' -> 'XXlocXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_loc_is_preserved",
+    "test_integer_loc_items",
+    "test_single_element_loc"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 408,
+   "desc": "'input' -> 'XXinputXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 408,
+   "desc": "'missing' -> 'XXmissingXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_dict",
+    "test_type_is_missing",
+    "test_message_is_field_required",
+    "test_loc_is_preserved",
+    "test_integer_loc_items",
+    "test_single_element_loc",
+    "test_empty_loc",
+    "test_input_is_none",
+    "test_no_url_included",
+    "test_expected_keys",
+    "test_each_call_returns_new_dict"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 409,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_no_url_included"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 409,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_dict",
+    "test_type_is_missing",
+    "test_message_is_field_required",
+    "test_loc_is_preserved",
+    "test_integer_loc_items",
+    "test_single_element_loc",
+    "test_empty_loc",
+    "test_input_is_none",
+    "test_no_url_included",
+    "test_expected_keys",
+    "test_each_call_returns_new_dict"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 409,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 410,
+   "desc": "'input' -> 'XXinputXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_input_is_none"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "RVR",
+   "line": 411,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_dict",
+    "test_type_is_missing",
+    "test_message_is_field_required",
+    "test_loc_is_preserved",
+    "test_integer_loc_items",
+    "test_single_element_loc",
+    "test_empty_loc",
+    "test_input_is_none",
+    "test_no_url_included",
+    "test_expected_keys",
+    "test_each_call_returns_new_dict"
+   ]
+  }
+ ],
+ "mutants_generated": 10
+}

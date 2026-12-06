@@ -1,0 +1,379 @@
+{
+ "key": "eb0a799f74f0ff23f6d48698623ce039f4e7638f",
+ "module": "claude/pydantic/test_pydantic__pydantic_plugin__loader__get_plugins.py",
+ "target": "pydantic__pydantic.plugin._loader__get_plugins",
+ "target_file": "research_projects/pydantic/pydantic/plugin/_loader.py",
+ "function": "get_plugins",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_no_entry_points_returns_empty": "passed",
+  "test_loads_plugins": "passed",
+  "test_duplicate_values_loaded_once": "passed",
+  "test_results_are_cached": "passed",
+  "test_disable_all_plugins[0]": "passed",
+  "test_disable_all_plugins[1]": "passed",
+  "test_disable_all_plugins[2]": "passed",
+  "test_disable_specific_plugins": "passed",
+  "test_disable_value_false_does_not_disable": "passed",
+  "test_import_error_warns_and_skips": "passed",
+  "test_attribute_error_warns": "passed",
+  "test_other_exception_propagates": "passed",
+  "test_loading_flag_reset_after_exception": "passed",
+  "test_returns_empty_while_loading": "passed",
+  "test_recursive_call_during_load_returns_empty": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 28,
+   "desc": "'PYDANTIC_DISABLE_PLUGINS' -> 'XXPYDANTIC_DISABLE_PLUGINSXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_disable_all_plugins[0]",
+    "test_disable_all_plugins[1]",
+    "test_disable_all_plugins[2]",
+    "test_disable_specific_plugins"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "COI",
+   "line": 30,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_loads_plugins",
+    "test_duplicate_values_loaded_once",
+    "test_disable_specific_plugins",
+    "test_disable_value_false_does_not_disable",
+    "test_import_error_warns_and_skips",
+    "test_attribute_error_warns",
+    "test_other_exception_propagates",
+    "test_loading_flag_reset_after_exception",
+    "test_returns_empty_while_loading",
+    "test_recursive_call_during_load_returns_empty"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 32,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_empty_while_loading",
+    "test_recursive_call_during_load_returns_empty"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "COI",
+   "line": 33,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_loads_plugins",
+    "test_duplicate_values_loaded_once",
+    "test_disable_all_plugins[0]",
+    "test_disable_all_plugins[1]",
+    "test_disable_all_plugins[2]",
+    "test_disable_specific_plugins",
+    "test_disable_value_false_does_not_disable",
+    "test_import_error_warns_and_skips",
+    "test_attribute_error_warns",
+    "test_other_exception_propagates",
+    "test_loading_flag_reset_after_exception",
+    "test_recursive_call_during_load_returns_empty"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 33,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_loads_plugins",
+    "test_duplicate_values_loaded_once",
+    "test_disable_all_plugins[0]",
+    "test_disable_all_plugins[1]",
+    "test_disable_all_plugins[2]",
+    "test_disable_specific_plugins",
+    "test_disable_value_false_does_not_disable",
+    "test_import_error_warns_and_skips",
+    "test_attribute_error_warns",
+    "test_other_exception_propagates",
+    "test_loading_flag_reset_after_exception",
+    "test_recursive_call_during_load_returns_empty"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 33,
+   "desc": "'__all__' -> 'XX__all__XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_disable_all_plugins[0]"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 33,
+   "desc": "'1' -> 'XX1XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_disable_all_plugins[1]"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 33,
+   "desc": "'true' -> 'XXtrueXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_disable_all_plugins[2]"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "RVR",
+   "line": 34,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_disable_all_plugins[0]",
+    "test_disable_all_plugins[1]",
+    "test_disable_all_plugins[2]"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "COI",
+   "line": 35,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_no_entry_points_returns_empty",
+    "test_loads_plugins",
+    "test_duplicate_values_loaded_once",
+    "test_results_are_cached",
+    "test_disable_specific_plugins",
+    "test_disable_value_false_does_not_disable",
+    "test_import_error_warns_and_skips",
+    "test_attribute_error_warns",
+    "test_other_exception_propagates",
+    "test_loading_flag_reset_after_exception",
+    "test_recursive_call_during_load_returns_empty"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 35,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": [
+    "test_no_entry_points_returns_empty",
+    "test_loads_plugins",
+    "test_duplicate_values_loaded_once",
+    "test_results_are_cached",
+    "test_disable_specific_plugins",
+    "test_disable_value_false_does_not_disable",
+    "test_import_error_warns_and_skips",
+    "test_attribute_error_warns",
+    "test_other_exception_propagates",
+    "test_loading_flag_reset_after_exception",
+    "test_recursive_call_during_load_returns_empty"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 38,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "COI",
+   "line": 41,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_loads_plugins",
+    "test_duplicate_values_loaded_once",
+    "test_disable_specific_plugins",
+    "test_disable_value_false_does_not_disable",
+    "test_import_error_warns_and_skips",
+    "test_attribute_error_warns",
+    "test_other_exception_propagates",
+    "test_loading_flag_reset_after_exception",
+    "test_recursive_call_during_load_returns_empty"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 41,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_loads_plugins",
+    "test_duplicate_values_loaded_once",
+    "test_disable_specific_plugins",
+    "test_disable_value_false_does_not_disable",
+    "test_import_error_warns_and_skips",
+    "test_attribute_error_warns",
+    "test_other_exception_propagates",
+    "test_loading_flag_reset_after_exception",
+    "test_recursive_call_during_load_returns_empty"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "BCR",
+   "line": 42,
+   "desc": "Continue -> Break",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m015",
+   "op": "COI",
+   "line": 43,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_loads_plugins",
+    "test_duplicate_values_loaded_once",
+    "test_disable_specific_plugins",
+    "test_disable_value_false_does_not_disable",
+    "test_import_error_warns_and_skips",
+    "test_attribute_error_warns",
+    "test_other_exception_propagates",
+    "test_loading_flag_reset_after_exception",
+    "test_recursive_call_during_load_returns_empty"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "LCR",
+   "line": 43,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_loads_plugins",
+    "test_duplicate_values_loaded_once",
+    "test_results_are_cached",
+    "test_disable_specific_plugins",
+    "test_disable_value_false_does_not_disable",
+    "test_import_error_warns_and_skips",
+    "test_attribute_error_warns",
+    "test_other_exception_propagates",
+    "test_loading_flag_reset_after_exception",
+    "test_recursive_call_during_load_returns_empty"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 43,
+   "desc": "IsNot -> Is",
+   "status": "ok",
+   "killed_by": [
+    "test_loads_plugins",
+    "test_duplicate_values_loaded_once",
+    "test_results_are_cached",
+    "test_disable_specific_plugins",
+    "test_import_error_warns_and_skips",
+    "test_attribute_error_warns",
+    "test_other_exception_propagates",
+    "test_loading_flag_reset_after_exception",
+    "test_recursive_call_during_load_returns_empty"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 43,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_disable_specific_plugins",
+    "test_disable_value_false_does_not_disable"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 43,
+   "desc": "',' -> 'XX,XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_disable_specific_plugins"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "BCR",
+   "line": 44,
+   "desc": "Continue -> Break",
+   "status": "ok",
+   "killed_by": [
+    "test_disable_specific_plugins"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 51,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 51,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 54,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_results_are_cached",
+    "test_loading_flag_reset_after_exception"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "RVR",
+   "line": 56,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_no_entry_points_returns_empty",
+    "test_loads_plugins",
+    "test_duplicate_values_loaded_once",
+    "test_results_are_cached",
+    "test_disable_specific_plugins",
+    "test_disable_value_false_does_not_disable",
+    "test_import_error_warns_and_skips",
+    "test_attribute_error_warns",
+    "test_recursive_call_during_load_returns_empty"
+   ]
+  }
+ ],
+ "mutants_generated": 25
+}

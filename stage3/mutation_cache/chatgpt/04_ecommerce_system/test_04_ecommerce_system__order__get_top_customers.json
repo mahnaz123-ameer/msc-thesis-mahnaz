@@ -1,0 +1,225 @@
+{
+ "key": "5d8cd1ed151452eed5893694b76de5794bfbd2a6",
+ "module": "chatgpt/04_ecommerce_system/test_04_ecommerce_system__order__get_top_customers.py",
+ "target": "04_ecommerce_system__order__get_top_customers",
+ "target_file": "research_projects/04_ecommerce_system/order.py",
+ "function": "get_top_customers",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_get_top_customers_01_normal_example": "passed",
+  "test_get_top_customers_02_empty_orders": "passed",
+  "test_get_top_customers_03_none_input_orders": "passed",
+  "test_get_top_customers_04_unmatched_key_orders": "passed",
+  "test_get_top_customers_05_top_n": "passed",
+  "test_get_top_customers_06_zero_top_n": "passed",
+  "test_get_top_customers_07_one_top_n": "passed",
+  "test_get_top_customers_08_top_n": "passed",
+  "test_get_top_customers_09_negative_top_n": "passed",
+  "test_get_top_customers_10_lower_boundary_top_n": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 112,
+   "desc": "10 -> 11",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 112,
+   "desc": "10 -> 9",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 116,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_get_top_customers_01_normal_example",
+    "test_get_top_customers_05_top_n",
+    "test_get_top_customers_07_one_top_n",
+    "test_get_top_customers_08_top_n",
+    "test_get_top_customers_10_lower_boundary_top_n"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 116,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_get_top_customers_01_normal_example",
+    "test_get_top_customers_05_top_n",
+    "test_get_top_customers_07_one_top_n",
+    "test_get_top_customers_08_top_n",
+    "test_get_top_customers_10_lower_boundary_top_n"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 116,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_get_top_customers_01_normal_example",
+    "test_get_top_customers_05_top_n",
+    "test_get_top_customers_07_one_top_n",
+    "test_get_top_customers_08_top_n",
+    "test_get_top_customers_10_lower_boundary_top_n"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 116,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 116,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 116,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_get_top_customers_01_normal_example",
+    "test_get_top_customers_05_top_n",
+    "test_get_top_customers_07_one_top_n",
+    "test_get_top_customers_08_top_n",
+    "test_get_top_customers_10_lower_boundary_top_n"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 116,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_get_top_customers_01_normal_example",
+    "test_get_top_customers_05_top_n",
+    "test_get_top_customers_06_zero_top_n",
+    "test_get_top_customers_07_one_top_n",
+    "test_get_top_customers_08_top_n",
+    "test_get_top_customers_09_negative_top_n",
+    "test_get_top_customers_10_lower_boundary_top_n"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 116,
+   "desc": "'delivered' -> 'XXdeliveredXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 117,
+   "desc": "'user_id' -> 'XXuser_idXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "AOR",
+   "line": 117,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 117,
+   "desc": "'user_id' -> 'XXuser_idXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 117,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 117,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 117,
+   "desc": "'total' -> 'XXtotalXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "RVR",
+   "line": 118,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_top_customers_01_normal_example",
+    "test_get_top_customers_02_empty_orders",
+    "test_get_top_customers_05_top_n",
+    "test_get_top_customers_06_zero_top_n",
+    "test_get_top_customers_07_one_top_n",
+    "test_get_top_customers_08_top_n",
+    "test_get_top_customers_09_negative_top_n",
+    "test_get_top_customers_10_lower_boundary_top_n"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 118,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 118,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 118,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 20
+}

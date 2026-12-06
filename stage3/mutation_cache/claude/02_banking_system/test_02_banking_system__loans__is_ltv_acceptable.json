@@ -1,0 +1,270 @@
+{
+ "key": "06f89f94520f2664aa7dd126f264199a916c6cc5",
+ "module": "claude/02_banking_system/test_02_banking_system__loans__is_ltv_acceptable.py",
+ "target": "02_banking_system__loans__is_ltv_acceptable",
+ "target_file": "research_projects/02_banking_system/loans.py",
+ "function": "is_ltv_acceptable",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_home_default_within_limit": "passed",
+  "test_home_default_at_limit": "passed",
+  "test_home_default_above_limit": "passed",
+  "test_explicit_home_type": "passed",
+  "test_car_at_limit": "passed",
+  "test_car_above_limit": "passed",
+  "test_car_allows_more_than_home": "passed",
+  "test_personal_at_limit": "passed",
+  "test_personal_above_limit": "passed",
+  "test_unknown_type_defaults_to_80": "passed",
+  "test_loan_type_case_sensitive_falls_back_to_default": "passed",
+  "test_none_loan_type_defaults_to_80": "passed",
+  "test_zero_ltv_acceptable": "passed",
+  "test_negative_ltv_acceptable": "passed",
+  "test_none_ltv_raises_type_error": "passed",
+  "test_string_ltv_raises_type_error": "passed",
+  "test_unhashable_loan_type_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 148,
+   "desc": "'home' -> 'XXhomeXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 150,
+   "desc": "'home' -> 'XXhomeXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 150,
+   "desc": "'car' -> 'XXcarXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_car_at_limit",
+    "test_car_allows_more_than_home"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 150,
+   "desc": "'personal' -> 'XXpersonalXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_personal_at_limit"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 150,
+   "desc": "80 -> 81",
+   "status": "ok",
+   "killed_by": [
+    "test_home_default_above_limit",
+    "test_explicit_home_type"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 150,
+   "desc": "80 -> 79",
+   "status": "ok",
+   "killed_by": [
+    "test_home_default_at_limit",
+    "test_explicit_home_type"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 150,
+   "desc": "85 -> 86",
+   "status": "ok",
+   "killed_by": [
+    "test_car_above_limit"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 150,
+   "desc": "85 -> 84",
+   "status": "ok",
+   "killed_by": [
+    "test_car_at_limit"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 150,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_personal_above_limit"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 150,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_personal_at_limit"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 151,
+   "desc": "80 -> 81",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_type_defaults_to_80"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 151,
+   "desc": "80 -> 79",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_type_defaults_to_80",
+    "test_none_loan_type_defaults_to_80"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "RVR",
+   "line": 152,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_home_default_within_limit",
+    "test_home_default_at_limit",
+    "test_home_default_above_limit",
+    "test_explicit_home_type",
+    "test_car_at_limit",
+    "test_car_above_limit",
+    "test_car_allows_more_than_home",
+    "test_personal_at_limit",
+    "test_personal_above_limit",
+    "test_unknown_type_defaults_to_80",
+    "test_loan_type_case_sensitive_falls_back_to_default",
+    "test_none_loan_type_defaults_to_80",
+    "test_zero_ltv_acceptable",
+    "test_negative_ltv_acceptable",
+    "test_none_ltv_raises_type_error",
+    "test_string_ltv_raises_type_error"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 152,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_home_default_at_limit",
+    "test_explicit_home_type",
+    "test_car_at_limit",
+    "test_personal_at_limit",
+    "test_unknown_type_defaults_to_80",
+    "test_none_loan_type_defaults_to_80"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 152,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_home_default_within_limit",
+    "test_home_default_at_limit",
+    "test_home_default_above_limit",
+    "test_explicit_home_type",
+    "test_car_at_limit",
+    "test_car_above_limit",
+    "test_car_allows_more_than_home",
+    "test_personal_at_limit",
+    "test_personal_above_limit",
+    "test_unknown_type_defaults_to_80",
+    "test_loan_type_case_sensitive_falls_back_to_default",
+    "test_none_loan_type_defaults_to_80",
+    "test_zero_ltv_acceptable",
+    "test_negative_ltv_acceptable"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 152,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_home_default_within_limit",
+    "test_home_default_above_limit",
+    "test_explicit_home_type",
+    "test_car_above_limit",
+    "test_car_allows_more_than_home",
+    "test_personal_above_limit",
+    "test_unknown_type_defaults_to_80",
+    "test_loan_type_case_sensitive_falls_back_to_default",
+    "test_zero_ltv_acceptable",
+    "test_negative_ltv_acceptable"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "ROR",
+   "line": 152,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_home_default_within_limit",
+    "test_car_allows_more_than_home",
+    "test_zero_ltv_acceptable",
+    "test_negative_ltv_acceptable",
+    "test_none_ltv_raises_type_error",
+    "test_string_ltv_raises_type_error"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 152,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_home_default_at_limit",
+    "test_home_default_above_limit",
+    "test_explicit_home_type",
+    "test_car_at_limit",
+    "test_car_above_limit",
+    "test_car_allows_more_than_home",
+    "test_personal_at_limit",
+    "test_personal_above_limit",
+    "test_unknown_type_defaults_to_80",
+    "test_loan_type_case_sensitive_falls_back_to_default",
+    "test_none_loan_type_defaults_to_80",
+    "test_none_ltv_raises_type_error",
+    "test_string_ltv_raises_type_error"
+   ]
+  }
+ ],
+ "mutants_generated": 18
+}

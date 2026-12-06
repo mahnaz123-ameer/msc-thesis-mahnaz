@@ -1,0 +1,910 @@
+{
+ "key": "d1233ea3e124f8968ec29870d6ab4ee416ccf05a",
+ "module": "gemini/black/test_black__black_strings__normalize_fstring_quotes.py",
+ "target": "black__black.strings__normalize_fstring_quotes",
+ "target_file": "research_projects/black/src/black/strings.py",
+ "function": "normalize_fstring_quotes",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_normalize_fstring_quotes_triple_double_already_preferred": "passed",
+  "test_normalize_fstring_quotes_single_to_double_without_extra_escapes": "passed",
+  "test_normalize_fstring_quotes_double_with_unescaped_double_keeps_quote": "passed",
+  "test_normalize_fstring_quotes_triple_single_to_triple_double": "passed",
+  "test_normalize_fstring_quotes_triple_double_ending_with_unescaped_quote": "failed",
+  "test_normalize_fstring_quotes_raw_fstring_with_and_without_unescaped_new_quote": "passed",
+  "test_normalize_fstring_quotes_empty_middles_edge_case": "passed",
+  "test_normalize_fstring_quotes_invalid_inputs_raise_expected_exceptions": "failed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 294,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_normalize_fstring_quotes_triple_double_already_preferred",
+    "test_normalize_fstring_quotes_single_to_double_without_extra_escapes",
+    "test_normalize_fstring_quotes_triple_single_to_triple_double",
+    "test_normalize_fstring_quotes_raw_fstring_with_and_without_unescaped_new_quote",
+    "test_normalize_fstring_quotes_empty_middles_edge_case"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 294,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_normalize_fstring_quotes_triple_double_already_preferred"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 294,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 294,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_normalize_fstring_quotes_triple_double_already_preferred",
+    "test_normalize_fstring_quotes_single_to_double_without_extra_escapes",
+    "test_normalize_fstring_quotes_triple_single_to_triple_double",
+    "test_normalize_fstring_quotes_raw_fstring_with_and_without_unescaped_new_quote",
+    "test_normalize_fstring_quotes_empty_middles_edge_case"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 294,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_normalize_fstring_quotes_single_to_double_without_extra_escapes",
+    "test_normalize_fstring_quotes_triple_single_to_triple_double",
+    "test_normalize_fstring_quotes_raw_fstring_with_and_without_unescaped_new_quote",
+    "test_normalize_fstring_quotes_empty_middles_edge_case"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 294,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_normalize_fstring_quotes_triple_double_already_preferred",
+    "test_normalize_fstring_quotes_single_to_double_without_extra_escapes",
+    "test_normalize_fstring_quotes_triple_single_to_triple_double",
+    "test_normalize_fstring_quotes_raw_fstring_with_and_without_unescaped_new_quote",
+    "test_normalize_fstring_quotes_empty_middles_edge_case"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 294,
+   "desc": "'\"\"\"' -> 'XX\"\"\"XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_normalize_fstring_quotes_triple_double_already_preferred"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 295,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_normalize_fstring_quotes_triple_double_already_preferred"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "COI",
+   "line": 297,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_normalize_fstring_quotes_single_to_double_without_extra_escapes",
+    "test_normalize_fstring_quotes_triple_single_to_triple_double",
+    "test_normalize_fstring_quotes_raw_fstring_with_and_without_unescaped_new_quote",
+    "test_normalize_fstring_quotes_empty_middles_edge_case"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 297,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_normalize_fstring_quotes_single_to_double_without_extra_escapes",
+    "test_normalize_fstring_quotes_triple_single_to_triple_double",
+    "test_normalize_fstring_quotes_raw_fstring_with_and_without_unescaped_new_quote",
+    "test_normalize_fstring_quotes_empty_middles_edge_case"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 297,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_normalize_fstring_quotes_single_to_double_without_extra_escapes",
+    "test_normalize_fstring_quotes_raw_fstring_with_and_without_unescaped_new_quote",
+    "test_normalize_fstring_quotes_empty_middles_edge_case"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 297,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_normalize_fstring_quotes_triple_single_to_triple_double"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 297,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 297,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_normalize_fstring_quotes_single_to_double_without_extra_escapes",
+    "test_normalize_fstring_quotes_triple_single_to_triple_double",
+    "test_normalize_fstring_quotes_raw_fstring_with_and_without_unescaped_new_quote",
+    "test_normalize_fstring_quotes_empty_middles_edge_case"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 297,
+   "desc": "\"'''\" -> \"XX'''XX\"",
+   "status": "ok",
+   "killed_by": [
+    "test_normalize_fstring_quotes_triple_single_to_triple_double"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 298,
+   "desc": "'\"\"\"' -> 'XX\"\"\"XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_normalize_fstring_quotes_triple_single_to_triple_double"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "COI",
+   "line": 299,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_normalize_fstring_quotes_single_to_double_without_extra_escapes",
+    "test_normalize_fstring_quotes_raw_fstring_with_and_without_unescaped_new_quote",
+    "test_normalize_fstring_quotes_empty_middles_edge_case"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 299,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 299,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 299,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_normalize_fstring_quotes_single_to_double_without_extra_escapes",
+    "test_normalize_fstring_quotes_raw_fstring_with_and_without_unescaped_new_quote",
+    "test_normalize_fstring_quotes_empty_middles_edge_case"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 299,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_normalize_fstring_quotes_single_to_double_without_extra_escapes",
+    "test_normalize_fstring_quotes_raw_fstring_with_and_without_unescaped_new_quote",
+    "test_normalize_fstring_quotes_empty_middles_edge_case"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 299,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_normalize_fstring_quotes_single_to_double_without_extra_escapes",
+    "test_normalize_fstring_quotes_raw_fstring_with_and_without_unescaped_new_quote",
+    "test_normalize_fstring_quotes_empty_middles_edge_case"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 299,
+   "desc": "'\"' -> 'XX\"XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 300,
+   "desc": "\"'\" -> \"XX'XX\"",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 302,
+   "desc": "'\"' -> 'XX\"XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_normalize_fstring_quotes_single_to_double_without_extra_escapes",
+    "test_normalize_fstring_quotes_raw_fstring_with_and_without_unescaped_new_quote",
+    "test_normalize_fstring_quotes_empty_middles_edge_case"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "COI",
+   "line": 307,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_normalize_fstring_quotes_triple_single_to_triple_double"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "COI",
+   "line": 309,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_normalize_fstring_quotes_raw_fstring_with_and_without_unescaped_new_quote"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "RVR",
+   "line": 312,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_normalize_fstring_quotes_raw_fstring_with_and_without_unescaped_new_quote"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "RVR",
+   "line": 315,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_normalize_fstring_quotes_raw_fstring_with_and_without_unescaped_new_quote"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "CRP",
+   "line": 315,
+   "desc": "'\"' -> 'XX\"XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_normalize_fstring_quotes_raw_fstring_with_and_without_unescaped_new_quote"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "COI",
+   "line": 322,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m031",
+   "op": "ROR",
+   "line": 322,
+   "desc": "NotEq -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m032",
+   "op": "ROR",
+   "line": 322,
+   "desc": "NotEq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m033",
+   "op": "ROR",
+   "line": 322,
+   "desc": "NotEq -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m034",
+   "op": "ROR",
+   "line": 322,
+   "desc": "NotEq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m035",
+   "op": "ROR",
+   "line": 322,
+   "desc": "NotEq -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m036",
+   "op": "COI",
+   "line": 330,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_normalize_fstring_quotes_single_to_double_without_extra_escapes",
+    "test_normalize_fstring_quotes_triple_single_to_triple_double",
+    "test_normalize_fstring_quotes_empty_middles_edge_case"
+   ]
+  },
+  {
+   "id": "m037",
+   "op": "LCR",
+   "line": 330,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_normalize_fstring_quotes_triple_single_to_triple_double",
+    "test_normalize_fstring_quotes_empty_middles_edge_case"
+   ]
+  },
+  {
+   "id": "m038",
+   "op": "ROR",
+   "line": 330,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_normalize_fstring_quotes_empty_middles_edge_case"
+   ]
+  },
+  {
+   "id": "m039",
+   "op": "ROR",
+   "line": 330,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_normalize_fstring_quotes_empty_middles_edge_case"
+   ]
+  },
+  {
+   "id": "m040",
+   "op": "ROR",
+   "line": 330,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m041",
+   "op": "ROR",
+   "line": 330,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m042",
+   "op": "ROR",
+   "line": 330,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_normalize_fstring_quotes_empty_middles_edge_case"
+   ]
+  },
+  {
+   "id": "m043",
+   "op": "CRP",
+   "line": 330,
+   "desc": "'\"\"\"' -> 'XX\"\"\"XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m044",
+   "op": "UOD",
+   "line": 330,
+   "desc": "remove USub",
+   "status": "ok",
+   "killed_by": [
+    "test_normalize_fstring_quotes_triple_single_to_triple_double"
+   ]
+  },
+  {
+   "id": "m045",
+   "op": "CRP",
+   "line": 330,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_normalize_fstring_quotes_triple_single_to_triple_double"
+   ]
+  },
+  {
+   "id": "m046",
+   "op": "CRP",
+   "line": 330,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m047",
+   "op": "UOD",
+   "line": 332,
+   "desc": "remove USub",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m048",
+   "op": "CRP",
+   "line": 332,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m049",
+   "op": "CRP",
+   "line": 332,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m050",
+   "op": "AOR",
+   "line": 332,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m051",
+   "op": "UOD",
+   "line": 332,
+   "desc": "remove USub",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m052",
+   "op": "CRP",
+   "line": 332,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m053",
+   "op": "CRP",
+   "line": 332,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m054",
+   "op": "UOD",
+   "line": 332,
+   "desc": "remove USub",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m055",
+   "op": "CRP",
+   "line": 332,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m056",
+   "op": "CRP",
+   "line": 332,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m057",
+   "op": "CRP",
+   "line": 332,
+   "desc": "'\\\\\"' -> 'XX\\\\\"XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m058",
+   "op": "CRP",
+   "line": 334,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_normalize_fstring_quotes_double_with_unescaped_double_keeps_quote"
+   ]
+  },
+  {
+   "id": "m059",
+   "op": "CRP",
+   "line": 334,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_normalize_fstring_quotes_single_to_double_without_extra_escapes",
+    "test_normalize_fstring_quotes_triple_single_to_triple_double",
+    "test_normalize_fstring_quotes_empty_middles_edge_case"
+   ]
+  },
+  {
+   "id": "m060",
+   "op": "CRP",
+   "line": 335,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_normalize_fstring_quotes_single_to_double_without_extra_escapes",
+    "test_normalize_fstring_quotes_triple_single_to_triple_double",
+    "test_normalize_fstring_quotes_empty_middles_edge_case"
+   ]
+  },
+  {
+   "id": "m061",
+   "op": "CRP",
+   "line": 335,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_normalize_fstring_quotes_double_with_unescaped_double_keeps_quote"
+   ]
+  },
+  {
+   "id": "m062",
+   "op": "CRP",
+   "line": 336,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m063",
+   "op": "ASR",
+   "line": 337,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m064",
+   "op": "CRP",
+   "line": 337,
+   "desc": "'\\\\' -> 'XX\\\\XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m065",
+   "op": "ASR",
+   "line": 338,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m066",
+   "op": "CRP",
+   "line": 338,
+   "desc": "'\\\\' -> 'XX\\\\XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m067",
+   "op": "COI",
+   "line": 340,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_normalize_fstring_quotes_single_to_double_without_extra_escapes",
+    "test_normalize_fstring_quotes_triple_single_to_triple_double",
+    "test_normalize_fstring_quotes_empty_middles_edge_case"
+   ]
+  },
+  {
+   "id": "m068",
+   "op": "ROR",
+   "line": 340,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m069",
+   "op": "ROR",
+   "line": 340,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_normalize_fstring_quotes_single_to_double_without_extra_escapes",
+    "test_normalize_fstring_quotes_triple_single_to_triple_double",
+    "test_normalize_fstring_quotes_empty_middles_edge_case"
+   ]
+  },
+  {
+   "id": "m070",
+   "op": "ROR",
+   "line": 340,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_normalize_fstring_quotes_single_to_double_without_extra_escapes",
+    "test_normalize_fstring_quotes_triple_single_to_triple_double",
+    "test_normalize_fstring_quotes_empty_middles_edge_case"
+   ]
+  },
+  {
+   "id": "m071",
+   "op": "ROR",
+   "line": 340,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_normalize_fstring_quotes_single_to_double_without_extra_escapes",
+    "test_normalize_fstring_quotes_triple_single_to_triple_double",
+    "test_normalize_fstring_quotes_empty_middles_edge_case"
+   ]
+  },
+  {
+   "id": "m072",
+   "op": "ROR",
+   "line": 340,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m073",
+   "op": "RVR",
+   "line": 341,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m074",
+   "op": "COI",
+   "line": 343,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_normalize_fstring_quotes_single_to_double_without_extra_escapes",
+    "test_normalize_fstring_quotes_double_with_unescaped_double_keeps_quote",
+    "test_normalize_fstring_quotes_triple_single_to_triple_double",
+    "test_normalize_fstring_quotes_empty_middles_edge_case"
+   ]
+  },
+  {
+   "id": "m075",
+   "op": "LCR",
+   "line": 343,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_normalize_fstring_quotes_single_to_double_without_extra_escapes",
+    "test_normalize_fstring_quotes_triple_single_to_triple_double",
+    "test_normalize_fstring_quotes_empty_middles_edge_case"
+   ]
+  },
+  {
+   "id": "m076",
+   "op": "ROR",
+   "line": 343,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_normalize_fstring_quotes_double_with_unescaped_double_keeps_quote"
+   ]
+  },
+  {
+   "id": "m077",
+   "op": "ROR",
+   "line": 343,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m078",
+   "op": "ROR",
+   "line": 343,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_normalize_fstring_quotes_double_with_unescaped_double_keeps_quote"
+   ]
+  },
+  {
+   "id": "m079",
+   "op": "ROR",
+   "line": 343,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m080",
+   "op": "ROR",
+   "line": 343,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_normalize_fstring_quotes_double_with_unescaped_double_keeps_quote"
+   ]
+  },
+  {
+   "id": "m081",
+   "op": "ROR",
+   "line": 343,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_normalize_fstring_quotes_double_with_unescaped_double_keeps_quote"
+   ]
+  },
+  {
+   "id": "m082",
+   "op": "ROR",
+   "line": 343,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m083",
+   "op": "ROR",
+   "line": 343,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_normalize_fstring_quotes_single_to_double_without_extra_escapes",
+    "test_normalize_fstring_quotes_double_with_unescaped_double_keeps_quote",
+    "test_normalize_fstring_quotes_triple_single_to_triple_double",
+    "test_normalize_fstring_quotes_empty_middles_edge_case"
+   ]
+  },
+  {
+   "id": "m084",
+   "op": "ROR",
+   "line": 343,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_normalize_fstring_quotes_single_to_double_without_extra_escapes",
+    "test_normalize_fstring_quotes_triple_single_to_triple_double",
+    "test_normalize_fstring_quotes_empty_middles_edge_case"
+   ]
+  },
+  {
+   "id": "m085",
+   "op": "ROR",
+   "line": 343,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_normalize_fstring_quotes_single_to_double_without_extra_escapes",
+    "test_normalize_fstring_quotes_double_with_unescaped_double_keeps_quote",
+    "test_normalize_fstring_quotes_triple_single_to_triple_double",
+    "test_normalize_fstring_quotes_empty_middles_edge_case"
+   ]
+  },
+  {
+   "id": "m086",
+   "op": "CRP",
+   "line": 343,
+   "desc": "'\"' -> 'XX\"XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_normalize_fstring_quotes_double_with_unescaped_double_keeps_quote"
+   ]
+  },
+  {
+   "id": "m087",
+   "op": "RVR",
+   "line": 344,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_normalize_fstring_quotes_double_with_unescaped_double_keeps_quote"
+   ]
+  },
+  {
+   "id": "m088",
+   "op": "CRP",
+   "line": 346,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m089",
+   "op": "RVR",
+   "line": 349,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_normalize_fstring_quotes_single_to_double_without_extra_escapes",
+    "test_normalize_fstring_quotes_triple_single_to_triple_double",
+    "test_normalize_fstring_quotes_empty_middles_edge_case"
+   ]
+  }
+ ],
+ "mutants_generated": 90
+}

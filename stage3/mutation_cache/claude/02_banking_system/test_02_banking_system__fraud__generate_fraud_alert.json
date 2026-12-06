@@ -1,0 +1,738 @@
+{
+ "key": "4a0cf78e67fd6a81bfc23c4e358b146a2dd88669",
+ "module": "claude/02_banking_system/test_02_banking_system__fraud__generate_fraud_alert.py",
+ "target": "02_banking_system__fraud__generate_fraud_alert",
+ "target_file": "research_projects/02_banking_system/fraud.py",
+ "function": "generate_fraud_alert",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_high_severity_alert": "passed",
+  "test_medium_severity_alert": "passed",
+  "test_low_severity_alert": "passed",
+  "test_severity_boundaries[0]": "passed",
+  "test_severity_boundaries[1]": "passed",
+  "test_severity_boundaries[2]": "passed",
+  "test_severity_boundaries[3]": "passed",
+  "test_severity_boundaries[4]": "passed",
+  "test_severity_boundaries[5]": "passed",
+  "test_severity_boundaries[6]": "passed",
+  "test_severity_boundaries[7]": "passed",
+  "test_reason_and_account_passed_through": "passed",
+  "test_negative_score_returns_none": "passed",
+  "test_score_above_100_returns_none": "passed",
+  "test_none_score_raises": "passed",
+  "test_string_score_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 118,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_high_severity_alert",
+    "test_medium_severity_alert",
+    "test_low_severity_alert",
+    "test_severity_boundaries[0]",
+    "test_severity_boundaries[1]",
+    "test_severity_boundaries[2]",
+    "test_severity_boundaries[3]",
+    "test_severity_boundaries[4]",
+    "test_severity_boundaries[5]",
+    "test_severity_boundaries[6]",
+    "test_severity_boundaries[7]",
+    "test_reason_and_account_passed_through",
+    "test_negative_score_returns_none",
+    "test_score_above_100_returns_none"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 118,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_score_returns_none",
+    "test_score_above_100_returns_none"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 118,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_severity_boundaries[0]"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 118,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_high_severity_alert",
+    "test_medium_severity_alert",
+    "test_low_severity_alert",
+    "test_severity_boundaries[1]",
+    "test_severity_boundaries[2]",
+    "test_severity_boundaries[3]",
+    "test_severity_boundaries[4]",
+    "test_severity_boundaries[5]",
+    "test_severity_boundaries[6]",
+    "test_severity_boundaries[7]",
+    "test_reason_and_account_passed_through",
+    "test_negative_score_returns_none"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 118,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_high_severity_alert",
+    "test_medium_severity_alert",
+    "test_low_severity_alert",
+    "test_severity_boundaries[0]",
+    "test_severity_boundaries[1]",
+    "test_severity_boundaries[2]",
+    "test_severity_boundaries[3]",
+    "test_severity_boundaries[4]",
+    "test_severity_boundaries[5]",
+    "test_severity_boundaries[6]",
+    "test_severity_boundaries[7]",
+    "test_reason_and_account_passed_through",
+    "test_negative_score_returns_none"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 118,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_severity_boundaries[0]",
+    "test_negative_score_returns_none"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 118,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_high_severity_alert",
+    "test_medium_severity_alert",
+    "test_low_severity_alert",
+    "test_severity_boundaries[1]",
+    "test_severity_boundaries[2]",
+    "test_severity_boundaries[3]",
+    "test_severity_boundaries[4]",
+    "test_severity_boundaries[5]",
+    "test_severity_boundaries[6]",
+    "test_severity_boundaries[7]",
+    "test_reason_and_account_passed_through",
+    "test_none_score_raises",
+    "test_string_score_raises"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 118,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_severity_boundaries[0]"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 118,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_score_returns_none"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 118,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_high_severity_alert",
+    "test_medium_severity_alert",
+    "test_low_severity_alert",
+    "test_severity_boundaries[0]",
+    "test_severity_boundaries[1]",
+    "test_severity_boundaries[2]",
+    "test_severity_boundaries[3]",
+    "test_severity_boundaries[4]",
+    "test_severity_boundaries[5]",
+    "test_severity_boundaries[6]",
+    "test_reason_and_account_passed_through",
+    "test_score_above_100_returns_none"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 118,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_high_severity_alert",
+    "test_medium_severity_alert",
+    "test_low_severity_alert",
+    "test_severity_boundaries[0]",
+    "test_severity_boundaries[1]",
+    "test_severity_boundaries[2]",
+    "test_severity_boundaries[3]",
+    "test_severity_boundaries[4]",
+    "test_severity_boundaries[5]",
+    "test_severity_boundaries[6]",
+    "test_severity_boundaries[7]",
+    "test_reason_and_account_passed_through",
+    "test_score_above_100_returns_none"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 118,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_severity_boundaries[7]"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 118,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_severity_boundaries[7]",
+    "test_score_above_100_returns_none"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 118,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_high_severity_alert",
+    "test_medium_severity_alert",
+    "test_low_severity_alert",
+    "test_severity_boundaries[0]",
+    "test_severity_boundaries[1]",
+    "test_severity_boundaries[2]",
+    "test_severity_boundaries[3]",
+    "test_severity_boundaries[4]",
+    "test_severity_boundaries[5]",
+    "test_severity_boundaries[6]",
+    "test_reason_and_account_passed_through"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 118,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_score_above_100_returns_none"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 118,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_severity_boundaries[7]"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "COI",
+   "line": 120,
+   "desc": "negate IfExp condition",
+   "status": "ok",
+   "killed_by": [
+    "test_high_severity_alert",
+    "test_medium_severity_alert",
+    "test_low_severity_alert",
+    "test_severity_boundaries[0]",
+    "test_severity_boundaries[1]",
+    "test_severity_boundaries[2]",
+    "test_severity_boundaries[3]",
+    "test_severity_boundaries[4]",
+    "test_severity_boundaries[5]",
+    "test_severity_boundaries[6]",
+    "test_severity_boundaries[7]"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 120,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_high_severity_alert",
+    "test_medium_severity_alert",
+    "test_low_severity_alert",
+    "test_severity_boundaries[0]",
+    "test_severity_boundaries[1]",
+    "test_severity_boundaries[2]",
+    "test_severity_boundaries[3]",
+    "test_severity_boundaries[4]",
+    "test_severity_boundaries[5]",
+    "test_severity_boundaries[6]",
+    "test_severity_boundaries[7]"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 120,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_high_severity_alert",
+    "test_medium_severity_alert",
+    "test_low_severity_alert",
+    "test_severity_boundaries[0]",
+    "test_severity_boundaries[1]",
+    "test_severity_boundaries[2]",
+    "test_severity_boundaries[3]",
+    "test_severity_boundaries[4]",
+    "test_severity_boundaries[5]",
+    "test_severity_boundaries[7]"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 120,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_severity_boundaries[6]"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 120,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_high_severity_alert",
+    "test_severity_boundaries[7]"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 120,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_medium_severity_alert",
+    "test_low_severity_alert",
+    "test_severity_boundaries[0]",
+    "test_severity_boundaries[1]",
+    "test_severity_boundaries[2]",
+    "test_severity_boundaries[3]",
+    "test_severity_boundaries[4]",
+    "test_severity_boundaries[5]",
+    "test_severity_boundaries[6]"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 120,
+   "desc": "70 -> 71",
+   "status": "ok",
+   "killed_by": [
+    "test_severity_boundaries[6]"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 120,
+   "desc": "70 -> 69",
+   "status": "ok",
+   "killed_by": [
+    "test_severity_boundaries[4]",
+    "test_severity_boundaries[5]"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 120,
+   "desc": "'HIGH' -> 'XXHIGHXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_high_severity_alert",
+    "test_severity_boundaries[6]",
+    "test_severity_boundaries[7]"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "COI",
+   "line": 120,
+   "desc": "negate IfExp condition",
+   "status": "ok",
+   "killed_by": [
+    "test_medium_severity_alert",
+    "test_low_severity_alert",
+    "test_severity_boundaries[0]",
+    "test_severity_boundaries[1]",
+    "test_severity_boundaries[2]",
+    "test_severity_boundaries[3]",
+    "test_severity_boundaries[4]",
+    "test_severity_boundaries[5]"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "ROR",
+   "line": 120,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_medium_severity_alert",
+    "test_low_severity_alert",
+    "test_severity_boundaries[0]",
+    "test_severity_boundaries[1]",
+    "test_severity_boundaries[2]",
+    "test_severity_boundaries[3]",
+    "test_severity_boundaries[4]",
+    "test_severity_boundaries[5]"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "ROR",
+   "line": 120,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_medium_severity_alert",
+    "test_low_severity_alert",
+    "test_severity_boundaries[0]",
+    "test_severity_boundaries[1]",
+    "test_severity_boundaries[2]",
+    "test_severity_boundaries[4]",
+    "test_severity_boundaries[5]"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "ROR",
+   "line": 120,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_severity_boundaries[3]"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "ROR",
+   "line": 120,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_medium_severity_alert",
+    "test_severity_boundaries[4]",
+    "test_severity_boundaries[5]"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "ROR",
+   "line": 120,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_low_severity_alert",
+    "test_severity_boundaries[0]",
+    "test_severity_boundaries[1]",
+    "test_severity_boundaries[2]",
+    "test_severity_boundaries[3]"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "CRP",
+   "line": 120,
+   "desc": "40 -> 41",
+   "status": "ok",
+   "killed_by": [
+    "test_severity_boundaries[3]"
+   ]
+  },
+  {
+   "id": "m032",
+   "op": "CRP",
+   "line": 120,
+   "desc": "40 -> 39",
+   "status": "ok",
+   "killed_by": [
+    "test_severity_boundaries[1]",
+    "test_severity_boundaries[2]"
+   ]
+  },
+  {
+   "id": "m033",
+   "op": "CRP",
+   "line": 120,
+   "desc": "'MEDIUM' -> 'XXMEDIUMXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_medium_severity_alert",
+    "test_severity_boundaries[3]",
+    "test_severity_boundaries[4]",
+    "test_severity_boundaries[5]"
+   ]
+  },
+  {
+   "id": "m034",
+   "op": "CRP",
+   "line": 120,
+   "desc": "'LOW' -> 'XXLOWXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_low_severity_alert",
+    "test_severity_boundaries[0]",
+    "test_severity_boundaries[1]",
+    "test_severity_boundaries[2]"
+   ]
+  },
+  {
+   "id": "m035",
+   "op": "RVR",
+   "line": 121,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_high_severity_alert",
+    "test_medium_severity_alert",
+    "test_low_severity_alert",
+    "test_severity_boundaries[0]",
+    "test_severity_boundaries[1]",
+    "test_severity_boundaries[2]",
+    "test_severity_boundaries[3]",
+    "test_severity_boundaries[4]",
+    "test_severity_boundaries[5]",
+    "test_severity_boundaries[6]",
+    "test_severity_boundaries[7]",
+    "test_reason_and_account_passed_through"
+   ]
+  },
+  {
+   "id": "m036",
+   "op": "CRP",
+   "line": 122,
+   "desc": "'account_id' -> 'XXaccount_idXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_high_severity_alert",
+    "test_reason_and_account_passed_through"
+   ]
+  },
+  {
+   "id": "m037",
+   "op": "CRP",
+   "line": 123,
+   "desc": "'risk_score' -> 'XXrisk_scoreXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_high_severity_alert",
+    "test_severity_boundaries[0]",
+    "test_severity_boundaries[1]",
+    "test_severity_boundaries[2]",
+    "test_severity_boundaries[3]",
+    "test_severity_boundaries[4]",
+    "test_severity_boundaries[5]",
+    "test_severity_boundaries[6]",
+    "test_severity_boundaries[7]"
+   ]
+  },
+  {
+   "id": "m038",
+   "op": "CRP",
+   "line": 124,
+   "desc": "'severity' -> 'XXseverityXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_high_severity_alert",
+    "test_medium_severity_alert",
+    "test_low_severity_alert",
+    "test_severity_boundaries[0]",
+    "test_severity_boundaries[1]",
+    "test_severity_boundaries[2]",
+    "test_severity_boundaries[3]",
+    "test_severity_boundaries[4]",
+    "test_severity_boundaries[5]",
+    "test_severity_boundaries[6]",
+    "test_severity_boundaries[7]"
+   ]
+  },
+  {
+   "id": "m039",
+   "op": "CRP",
+   "line": 125,
+   "desc": "'reason' -> 'XXreasonXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_high_severity_alert",
+    "test_reason_and_account_passed_through"
+   ]
+  },
+  {
+   "id": "m040",
+   "op": "CRP",
+   "line": 126,
+   "desc": "'action_required' -> 'XXaction_requiredXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_high_severity_alert",
+    "test_medium_severity_alert",
+    "test_low_severity_alert",
+    "test_severity_boundaries[0]",
+    "test_severity_boundaries[1]",
+    "test_severity_boundaries[2]",
+    "test_severity_boundaries[3]",
+    "test_severity_boundaries[4]",
+    "test_severity_boundaries[5]",
+    "test_severity_boundaries[6]",
+    "test_severity_boundaries[7]"
+   ]
+  },
+  {
+   "id": "m041",
+   "op": "ROR",
+   "line": 126,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_high_severity_alert",
+    "test_medium_severity_alert",
+    "test_low_severity_alert",
+    "test_severity_boundaries[0]",
+    "test_severity_boundaries[1]",
+    "test_severity_boundaries[2]",
+    "test_severity_boundaries[3]",
+    "test_severity_boundaries[4]",
+    "test_severity_boundaries[5]",
+    "test_severity_boundaries[6]",
+    "test_severity_boundaries[7]"
+   ]
+  },
+  {
+   "id": "m042",
+   "op": "ROR",
+   "line": 126,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_high_severity_alert",
+    "test_medium_severity_alert",
+    "test_low_severity_alert",
+    "test_severity_boundaries[0]",
+    "test_severity_boundaries[1]",
+    "test_severity_boundaries[2]",
+    "test_severity_boundaries[3]",
+    "test_severity_boundaries[4]",
+    "test_severity_boundaries[5]",
+    "test_severity_boundaries[7]"
+   ]
+  },
+  {
+   "id": "m043",
+   "op": "ROR",
+   "line": 126,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_severity_boundaries[6]"
+   ]
+  },
+  {
+   "id": "m044",
+   "op": "ROR",
+   "line": 126,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_high_severity_alert",
+    "test_severity_boundaries[7]"
+   ]
+  },
+  {
+   "id": "m045",
+   "op": "ROR",
+   "line": 126,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_medium_severity_alert",
+    "test_low_severity_alert",
+    "test_severity_boundaries[0]",
+    "test_severity_boundaries[1]",
+    "test_severity_boundaries[2]",
+    "test_severity_boundaries[3]",
+    "test_severity_boundaries[4]",
+    "test_severity_boundaries[5]",
+    "test_severity_boundaries[6]"
+   ]
+  },
+  {
+   "id": "m046",
+   "op": "CRP",
+   "line": 126,
+   "desc": "70 -> 71",
+   "status": "ok",
+   "killed_by": [
+    "test_severity_boundaries[6]"
+   ]
+  },
+  {
+   "id": "m047",
+   "op": "CRP",
+   "line": 126,
+   "desc": "70 -> 69",
+   "status": "ok",
+   "killed_by": [
+    "test_severity_boundaries[4]",
+    "test_severity_boundaries[5]"
+   ]
+  }
+ ],
+ "mutants_generated": 48
+}

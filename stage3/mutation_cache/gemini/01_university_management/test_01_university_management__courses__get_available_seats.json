@@ -1,0 +1,171 @@
+{
+ "key": "77df80da6a1308824252e8c02716913770ebc6e1",
+ "module": "gemini/01_university_management/test_01_university_management__courses__get_available_seats.py",
+ "target": "01_university_management__courses__get_available_seats",
+ "target_file": "research_projects/01_university_management/courses.py",
+ "function": "get_available_seats",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_course_not_found_returns_zero": "passed",
+  "test_course_not_found_in_empty_catalog": "passed",
+  "test_empty_course_all_seats_available": "passed",
+  "test_partially_enrolled_course": "passed",
+  "test_fully_enrolled_course": "passed",
+  "test_over_enrolled_course_returns_negative": "passed",
+  "test_zero_capacity_course": "passed",
+  "test_course_id_with_integer_keys": "passed",
+  "test_enrolled_as_set_or_tuple": "passed",
+  "test_missing_max_students_key_raises_key_error": "passed",
+  "test_missing_enrolled_key_raises_key_error": "passed",
+  "test_invalid_enrolled_type_raises_type_error": "passed",
+  "test_none_courses_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 86,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_course_not_found_returns_zero",
+    "test_course_not_found_in_empty_catalog",
+    "test_empty_course_all_seats_available",
+    "test_partially_enrolled_course",
+    "test_over_enrolled_course_returns_negative",
+    "test_zero_capacity_course",
+    "test_course_id_with_integer_keys",
+    "test_enrolled_as_set_or_tuple",
+    "test_missing_max_students_key_raises_key_error",
+    "test_missing_enrolled_key_raises_key_error",
+    "test_invalid_enrolled_type_raises_type_error"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 86,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_course_not_found_returns_zero",
+    "test_course_not_found_in_empty_catalog",
+    "test_empty_course_all_seats_available",
+    "test_partially_enrolled_course",
+    "test_over_enrolled_course_returns_negative",
+    "test_zero_capacity_course",
+    "test_course_id_with_integer_keys",
+    "test_enrolled_as_set_or_tuple",
+    "test_missing_max_students_key_raises_key_error",
+    "test_missing_enrolled_key_raises_key_error",
+    "test_invalid_enrolled_type_raises_type_error"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 87,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_course_not_found_returns_zero",
+    "test_course_not_found_in_empty_catalog",
+    "test_course_id_with_integer_keys"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 87,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_course_not_found_returns_zero",
+    "test_course_not_found_in_empty_catalog",
+    "test_course_id_with_integer_keys"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 87,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_course_not_found_returns_zero",
+    "test_course_not_found_in_empty_catalog",
+    "test_course_id_with_integer_keys"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "RVR",
+   "line": 89,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_course_all_seats_available",
+    "test_partially_enrolled_course",
+    "test_fully_enrolled_course",
+    "test_over_enrolled_course_returns_negative",
+    "test_zero_capacity_course",
+    "test_course_id_with_integer_keys",
+    "test_enrolled_as_set_or_tuple",
+    "test_missing_max_students_key_raises_key_error",
+    "test_missing_enrolled_key_raises_key_error",
+    "test_invalid_enrolled_type_raises_type_error"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "AOR",
+   "line": 89,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_partially_enrolled_course",
+    "test_fully_enrolled_course",
+    "test_over_enrolled_course_returns_negative",
+    "test_zero_capacity_course",
+    "test_course_id_with_integer_keys",
+    "test_enrolled_as_set_or_tuple"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 89,
+   "desc": "'max_students' -> 'XXmax_studentsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_course_all_seats_available",
+    "test_partially_enrolled_course",
+    "test_fully_enrolled_course",
+    "test_over_enrolled_course_returns_negative",
+    "test_zero_capacity_course",
+    "test_course_id_with_integer_keys",
+    "test_enrolled_as_set_or_tuple",
+    "test_invalid_enrolled_type_raises_type_error"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 89,
+   "desc": "'enrolled' -> 'XXenrolledXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_course_all_seats_available",
+    "test_partially_enrolled_course",
+    "test_fully_enrolled_course",
+    "test_over_enrolled_course_returns_negative",
+    "test_zero_capacity_course",
+    "test_course_id_with_integer_keys",
+    "test_enrolled_as_set_or_tuple",
+    "test_invalid_enrolled_type_raises_type_error"
+   ]
+  }
+ ],
+ "mutants_generated": 9
+}

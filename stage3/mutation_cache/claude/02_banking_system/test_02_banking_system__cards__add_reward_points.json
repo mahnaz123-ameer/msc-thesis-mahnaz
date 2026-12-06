@@ -1,0 +1,382 @@
+{
+ "key": "7640778b6f3b36d8785537364ef2ce47dd890a93",
+ "module": "claude/02_banking_system/test_02_banking_system__cards__add_reward_points.py",
+ "target": "02_banking_system__cards__add_reward_points",
+ "target_file": "research_projects/02_banking_system/cards.py",
+ "function": "add_reward_points",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_default_rate": "passed",
+  "test_custom_rate": "passed",
+  "test_points_accumulate": "passed",
+  "test_partial_hundred_truncated": "passed",
+  "test_spend_below_100_gives_zero_points": "passed",
+  "test_exactly_100": "passed",
+  "test_zero_points_per_100": "passed",
+  "test_zero_spend_rejected": "passed",
+  "test_negative_spend_rejected": "passed",
+  "test_unknown_card": "passed",
+  "test_none_spend_raises": "passed",
+  "test_missing_reward_points_key_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 105,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_default_rate",
+    "test_points_accumulate",
+    "test_partial_hundred_truncated",
+    "test_exactly_100"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 105,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_default_rate",
+    "test_points_accumulate",
+    "test_partial_hundred_truncated",
+    "test_exactly_100"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 107,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_default_rate",
+    "test_custom_rate",
+    "test_points_accumulate",
+    "test_partial_hundred_truncated",
+    "test_spend_below_100_gives_zero_points",
+    "test_exactly_100",
+    "test_zero_points_per_100",
+    "test_zero_spend_rejected",
+    "test_negative_spend_rejected",
+    "test_unknown_card",
+    "test_none_spend_raises",
+    "test_missing_reward_points_key_raises"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 107,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_default_rate",
+    "test_custom_rate",
+    "test_points_accumulate",
+    "test_partial_hundred_truncated",
+    "test_spend_below_100_gives_zero_points",
+    "test_exactly_100",
+    "test_zero_points_per_100",
+    "test_zero_spend_rejected",
+    "test_negative_spend_rejected",
+    "test_unknown_card",
+    "test_none_spend_raises",
+    "test_missing_reward_points_key_raises"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 108,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_card"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 108,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_card"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 108,
+   "desc": "'Card not found' -> 'XXCard not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_card"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "COI",
+   "line": 109,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_default_rate",
+    "test_custom_rate",
+    "test_points_accumulate",
+    "test_partial_hundred_truncated",
+    "test_spend_below_100_gives_zero_points",
+    "test_exactly_100",
+    "test_zero_points_per_100",
+    "test_zero_spend_rejected",
+    "test_negative_spend_rejected",
+    "test_missing_reward_points_key_raises"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 109,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_spend_rejected"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 109,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_default_rate",
+    "test_custom_rate",
+    "test_points_accumulate",
+    "test_partial_hundred_truncated",
+    "test_spend_below_100_gives_zero_points",
+    "test_exactly_100",
+    "test_zero_points_per_100",
+    "test_zero_spend_rejected",
+    "test_negative_spend_rejected",
+    "test_missing_reward_points_key_raises"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 109,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_default_rate",
+    "test_custom_rate",
+    "test_points_accumulate",
+    "test_partial_hundred_truncated",
+    "test_spend_below_100_gives_zero_points",
+    "test_exactly_100",
+    "test_zero_points_per_100",
+    "test_negative_spend_rejected",
+    "test_missing_reward_points_key_raises"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 109,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_spend_rejected"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 109,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_default_rate",
+    "test_custom_rate",
+    "test_points_accumulate",
+    "test_partial_hundred_truncated",
+    "test_spend_below_100_gives_zero_points",
+    "test_exactly_100",
+    "test_zero_points_per_100",
+    "test_zero_spend_rejected",
+    "test_none_spend_raises",
+    "test_missing_reward_points_key_raises"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 109,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 109,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_spend_rejected"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "RVR",
+   "line": 110,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_spend_rejected",
+    "test_negative_spend_rejected"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 110,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_spend_rejected",
+    "test_negative_spend_rejected"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 110,
+   "desc": "'Invalid spend amount' -> 'XXInvalid spend amountXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_spend_rejected",
+    "test_negative_spend_rejected"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "AOR",
+   "line": 111,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_default_rate",
+    "test_custom_rate",
+    "test_partial_hundred_truncated",
+    "test_spend_below_100_gives_zero_points",
+    "test_exactly_100",
+    "test_zero_points_per_100"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "AOR",
+   "line": 111,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_default_rate",
+    "test_custom_rate",
+    "test_points_accumulate",
+    "test_partial_hundred_truncated",
+    "test_spend_below_100_gives_zero_points",
+    "test_exactly_100"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 111,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_default_rate",
+    "test_custom_rate",
+    "test_exactly_100"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 111,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_partial_hundred_truncated",
+    "test_spend_below_100_gives_zero_points"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "ASR",
+   "line": 112,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_default_rate",
+    "test_custom_rate",
+    "test_points_accumulate",
+    "test_partial_hundred_truncated"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 112,
+   "desc": "'reward_points' -> 'XXreward_pointsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_default_rate",
+    "test_custom_rate",
+    "test_points_accumulate",
+    "test_partial_hundred_truncated",
+    "test_spend_below_100_gives_zero_points",
+    "test_exactly_100",
+    "test_zero_points_per_100"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "RVR",
+   "line": 113,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_default_rate",
+    "test_custom_rate",
+    "test_partial_hundred_truncated",
+    "test_spend_below_100_gives_zero_points",
+    "test_exactly_100",
+    "test_zero_points_per_100"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 113,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_default_rate",
+    "test_custom_rate",
+    "test_partial_hundred_truncated",
+    "test_spend_below_100_gives_zero_points",
+    "test_exactly_100",
+    "test_zero_points_per_100"
+   ]
+  }
+ ],
+ "mutants_generated": 26
+}

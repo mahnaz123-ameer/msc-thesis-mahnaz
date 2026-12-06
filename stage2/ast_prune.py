@@ -39,6 +39,14 @@ L3 structural L2 with every literal replaced by its type (1 -> <int>). Shown
               extract_path_signature roughly measures); it merges tests that
               use different inputs, so it is NOT used to remove anything.
 
+Structure-only (L3) groups
+--------------------------
+Tests of one module that share an L3 signature but have more than one L2
+signature: same test shape, different inputs. Whether such near-duplicates
+are really redundant cannot be decided from the AST, so each group is listed
+in stage2_l3_groups.json and handed to Stage 3 (stage3/mutation_prune.py),
+which decides with mutation testing.
+
 Usage
 -----
     python stage2/ast_prune.py                 # analyze + write pruned suite
@@ -54,6 +62,7 @@ import csv
 import hashlib
 import itertools
 import json
+import re
 import sys
 import warnings
 from collections import Counter, defaultdict
@@ -373,7 +382,12 @@ def test_functions(tree: ast.Module):
                     yield node.name, sub
 
 
-def analyze_module(path: Path, tool: str, project: str):
+def module_plan(path: Path, tool: str, project: str):
+    """
+    Parse one test module into (source, cases, plan) without deciding anything.
+    plan: one (cases of fn, fn node, prunable parametrize elements) per test fn,
+    in the form prune_source() expects. Also used by Stage 3.
+    """
     rel = str(path.relative_to(TESTS_DIR))
     src = path.read_text()
     tree = ast.parse(src)
@@ -398,6 +412,15 @@ def analyze_module(path: Path, tool: str, project: str):
             fn_cases.append(tc)
         cases.extend(fn_cases)
         plan.append((fn_cases, fn, elements))
+    return src, cases, plan
+
+
+def analyze_module(path: Path, tool: str, project: str, also_remove: dict | None = None):
+    """
+    also_remove: {test id: reason} of extra tests to cut (Stage 3 decisions);
+    they get status "redundant" with duplicate_of set to the reason.
+    """
+    src, cases, plan = module_plan(path, tool, project)
 
     # first occurrence wins, in file order
     first: dict[str, TestCase] = {}
@@ -407,6 +430,9 @@ def analyze_module(path: Path, tool: str, project: str):
             tc.status, tc.duplicate_of = "redundant", first[key].id
         else:
             first[key] = tc
+    for tc in cases:
+        if also_remove and tc.status == "unique" and tc.id in also_remove:
+            tc.status, tc.duplicate_of = "redundant", also_remove[tc.id]
 
     # level-wise counts (how many would be redundant at each level)
     level_red = {}
@@ -455,6 +481,56 @@ def prune_source(src: str, plan) -> str:
     for s, e in sorted(cuts, reverse=True):
         out = out[:s] + out[e:]
     return out
+
+
+# --------------------------------------------------------------------------- #
+# Structure-only (L3) groups -> input of Stage 3
+# --------------------------------------------------------------------------- #
+def target_ids() -> dict[str, str]:
+    """Test file stem -> function id in stage1/dataset.json (Stage 1 replaced
+    every character outside [A-Za-z0-9_] in the id by '_' to name the file)."""
+    dataset = ROOT / "stage1" / "dataset.json"
+    if not dataset.exists():
+        return {}
+    ids = [f["id"] for f in json.loads(dataset.read_text())["functions"]]
+    return {"test_" + re.sub(r"[^A-Za-z0-9_]", "_", i): i for i in ids}
+
+
+def l3_groups(all_cases: list[TestCase]) -> list[dict]:
+    """
+    Groups of tests in one module with the same L3 (structural) signature but
+    more than one L2 (semantic) signature, i.e. same shape with different
+    inputs. Groups that collapse to one L2 signature are plain L2 duplicates
+    and are already pruned, so they are not listed. Members keep their Stage 2
+    status: only members with status "unique" are still in the pruned suite.
+    """
+    by_key = defaultdict(list)
+    for tc in all_cases:
+        if tc.sig["L3"].startswith("opaque:"):
+            continue
+        by_key[(tc.module, tc.sig["L3"])].append(tc)
+    targets = target_ids()
+    groups = []
+    for (module, sig3), members in by_key.items():
+        if len(members) < 2 or len({tc.sig["L2"] for tc in members}) < 2:
+            continue
+        first = members[0]
+        groups.append({
+            "module": module, "tool": first.tool, "project": first.project,
+            "target": targets.get(Path(module).stem, Path(module).stem[len("test_"):]),
+            "L3": sig3,
+            "size": len(members),
+            "distinct_L2": len({tc.sig["L2"] for tc in members}),
+            "members": [{
+                "id": tc.id, "func": tc.func, "case": tc.case, "line": tc.lineno,
+                "L2": tc.sig["L2"], "status": tc.status, "duplicate_of": tc.duplicate_of,
+                "prunable": tc.prunable,
+            } for tc in members],
+        })
+    groups.sort(key=lambda g: (g["module"], g["members"][0]["line"], g["members"][0]["id"]))
+    for i, g in enumerate(groups, 1):
+        g["group_id"] = f"L3-{i:05d}"
+    return [{"group_id": g.pop("group_id"), **g} for g in groups]
 
 
 # --------------------------------------------------------------------------- #
@@ -560,6 +636,22 @@ def main():
     }
     (args.out / "stage2_redundancy_report.json").write_text(json.dumps(report, indent=1))
 
+    # ---- structure-only groups for Stage 3 ------------------------------- #
+    groups3 = l3_groups(all_cases)
+    g3_tool = Counter(g["tool"] for g in groups3)
+    g3_members = Counter()
+    for g in groups3:
+        g3_members[g["tool"]] += sum(m["status"] == "unique" for m in g["members"])
+    (args.out / "stage2_l3_groups.json").write_text(json.dumps({
+        "description": "Structure-only near-duplicate groups (same L3, more than one L2 signature), "
+                       "one per module and L3 signature. Input of Stage 3 mutation testing.",
+        "totals": {"groups": len(groups3), "modules": len({g["module"] for g in groups3}),
+                   "members_kept_by_stage2": sum(g3_members.values())},
+        "per_tool": {t: {"groups": g3_tool[t], "members_kept_by_stage2": g3_members[t]}
+                     for t in sorted(g3_tool)},
+        "groups": groups3,
+    }, indent=1))
+
     # ---- markdown --------------------------------------------------------- #
     md = ["# Stage 2 — AST semantic redundancy", "",
           "| Tool | Tests | L1 exact | L2 semantic (removed) | Kept | Reduction | L3 structural (reference) |",
@@ -572,6 +664,13 @@ def main():
            "| Tool | Project | Tests | Removed | Reduction |", "|---|---|---:|---:|---:|"]
     for r in rows:
         md.append(f"| {r['tool']} | {r['project']} | {r['tests']:,} | {r['removed']:,} | {r['reduction_pct']}% |")
+    md += ["", "## Structure-only (L3) groups for Stage 3", "",
+           "Same test shape, different inputs. Nothing removed here; Stage 3 checks each group "
+           "with mutation testing. Listed in `stage2_l3_groups.json`.", "",
+           "| Tool | Groups | Tests in groups (kept by Stage 2) |", "|---|---:|---:|"]
+    for t in sorted(g3_tool):
+        md.append(f"| {t} | {g3_tool[t]:,} | {g3_members[t]:,} |")
+    md.append(f"| ALL | {len(groups3):,} | {sum(g3_members.values()):,} |")
     md += ["", "## Cross-tool overlap (same function, same L2 signature; nothing removed)", ""]
     md += [f"- {k}: {v:,}" for k, v in cross.most_common()] or ["- none"]
     (args.out / "stage2_summary.md").write_text("\n".join(md) + "\n")
@@ -580,8 +679,11 @@ def main():
     print("\n".join(md[:4 + len(tool_rows) + 1]))
     print(f"\nModules: {total['modules']:,}   parse errors: {len(parse_errors)}   "
           f"redundant but not cut (stacked parametrize): {total['not_prunable']}")
+    print(f"Structure-only (L3) groups for Stage 3: {len(groups3):,} "
+          f"in {len({g['module'] for g in groups3}):,} modules")
     print(f"Outputs in {args.out.relative_to(ROOT)}/: stage2_summary.md, stage2_summary.csv, "
-          f"stage2_redundancy_report.json" + ("" if args.no_write else ", pruned_tests/"))
+          f"stage2_redundancy_report.json, stage2_l3_groups.json"
+          + ("" if args.no_write else ", pruned_tests/"))
 
 
 if __name__ == "__main__":

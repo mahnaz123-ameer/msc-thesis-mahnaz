@@ -1,0 +1,51 @@
+{
+ "key": "04ff3280dee0cd41f739aff162ebdfffb4fcbf12",
+ "module": "gemini/04_ecommerce_system/test_04_ecommerce_system__promotions__generate_referral_code.py",
+ "target": "04_ecommerce_system__promotions__generate_referral_code",
+ "target_file": "research_projects/04_ecommerce_system/promotions.py",
+ "function": "generate_referral_code",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_generate_referral_code_normal_integer": "passed",
+  "test_generate_referral_code_normal_string": "passed",
+  "test_generate_referral_code_lowercase_string": "failed",
+  "test_generate_referral_code_long_input": "failed",
+  "test_generate_referral_code_short_input": "passed",
+  "test_generate_referral_code_empty_string": "passed",
+  "test_generate_referral_code_special_characters": "failed",
+  "test_generate_referral_code_none_raises_error": "failed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 96,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_generate_referral_code_normal_integer",
+    "test_generate_referral_code_normal_string",
+    "test_generate_referral_code_short_input",
+    "test_generate_referral_code_empty_string"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 96,
+   "desc": "6 -> 7",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 96,
+   "desc": "6 -> 5",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 3
+}

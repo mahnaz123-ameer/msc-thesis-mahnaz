@@ -1,0 +1,236 @@
+{
+ "key": "dd36ad1ced97a4993ea0408e24460e9881d74475",
+ "module": "claude/05_ride_sharing/test_05_ride_sharing__fare__calculate_base_fare.py",
+ "target": "05_ride_sharing__fare__calculate_base_fare",
+ "target_file": "research_projects/05_ride_sharing/fare.py",
+ "function": "calculate_base_fare",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_base_fare_known_ride_types[0]": "passed",
+  "test_base_fare_known_ride_types[1]": "passed",
+  "test_base_fare_known_ride_types[2]": "passed",
+  "test_base_fare_known_ride_types[3]": "passed",
+  "test_base_fare_known_ride_types[4]": "passed",
+  "test_base_fare_bike": "passed",
+  "test_base_fare_premium_is_highest": "passed",
+  "test_base_fare_unknown_type_defaults_to_40": "passed",
+  "test_base_fare_empty_string_defaults": "passed",
+  "test_base_fare_is_case_sensitive": "passed",
+  "test_base_fare_whitespace_not_stripped": "passed",
+  "test_base_fare_none_defaults": "passed",
+  "test_base_fare_integer_defaults": "passed",
+  "test_base_fare_returns_int": "passed",
+  "test_base_fare_unhashable_raises_type_error": "passed",
+  "test_base_fare_missing_argument_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 9,
+   "desc": "'bike' -> 'XXbikeXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_base_fare_known_ride_types[0]",
+    "test_base_fare_bike"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 9,
+   "desc": "'cng' -> 'XXcngXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 9,
+   "desc": "'auto' -> 'XXautoXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_base_fare_known_ride_types[2]"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 9,
+   "desc": "'car' -> 'XXcarXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_base_fare_known_ride_types[3]"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 9,
+   "desc": "'premium' -> 'XXpremiumXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_base_fare_known_ride_types[4]",
+    "test_base_fare_premium_is_highest"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 9,
+   "desc": "25 -> 26",
+   "status": "ok",
+   "killed_by": [
+    "test_base_fare_known_ride_types[0]",
+    "test_base_fare_bike"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 9,
+   "desc": "25 -> 24",
+   "status": "ok",
+   "killed_by": [
+    "test_base_fare_known_ride_types[0]",
+    "test_base_fare_bike"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 9,
+   "desc": "40 -> 41",
+   "status": "ok",
+   "killed_by": [
+    "test_base_fare_known_ride_types[1]"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 9,
+   "desc": "40 -> 39",
+   "status": "ok",
+   "killed_by": [
+    "test_base_fare_known_ride_types[1]"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 9,
+   "desc": "35 -> 36",
+   "status": "ok",
+   "killed_by": [
+    "test_base_fare_known_ride_types[2]"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 9,
+   "desc": "35 -> 34",
+   "status": "ok",
+   "killed_by": [
+    "test_base_fare_known_ride_types[2]"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 9,
+   "desc": "80 -> 81",
+   "status": "ok",
+   "killed_by": [
+    "test_base_fare_known_ride_types[3]"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 9,
+   "desc": "80 -> 79",
+   "status": "ok",
+   "killed_by": [
+    "test_base_fare_known_ride_types[3]"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 9,
+   "desc": "150 -> 151",
+   "status": "ok",
+   "killed_by": [
+    "test_base_fare_known_ride_types[4]"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 9,
+   "desc": "150 -> 149",
+   "status": "ok",
+   "killed_by": [
+    "test_base_fare_known_ride_types[4]"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "RVR",
+   "line": 10,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_base_fare_known_ride_types[0]",
+    "test_base_fare_known_ride_types[1]",
+    "test_base_fare_known_ride_types[2]",
+    "test_base_fare_known_ride_types[3]",
+    "test_base_fare_known_ride_types[4]",
+    "test_base_fare_bike",
+    "test_base_fare_premium_is_highest",
+    "test_base_fare_unknown_type_defaults_to_40",
+    "test_base_fare_empty_string_defaults",
+    "test_base_fare_is_case_sensitive",
+    "test_base_fare_whitespace_not_stripped",
+    "test_base_fare_none_defaults",
+    "test_base_fare_integer_defaults",
+    "test_base_fare_returns_int",
+    "test_base_fare_unhashable_raises_type_error"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 10,
+   "desc": "40 -> 41",
+   "status": "ok",
+   "killed_by": [
+    "test_base_fare_unknown_type_defaults_to_40",
+    "test_base_fare_empty_string_defaults",
+    "test_base_fare_is_case_sensitive",
+    "test_base_fare_whitespace_not_stripped",
+    "test_base_fare_none_defaults",
+    "test_base_fare_integer_defaults"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 10,
+   "desc": "40 -> 39",
+   "status": "ok",
+   "killed_by": [
+    "test_base_fare_unknown_type_defaults_to_40",
+    "test_base_fare_empty_string_defaults",
+    "test_base_fare_is_case_sensitive",
+    "test_base_fare_whitespace_not_stripped",
+    "test_base_fare_none_defaults",
+    "test_base_fare_integer_defaults"
+   ]
+  }
+ ],
+ "mutants_generated": 18
+}

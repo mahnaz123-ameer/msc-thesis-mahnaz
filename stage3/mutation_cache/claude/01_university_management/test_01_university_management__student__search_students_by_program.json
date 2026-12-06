@@ -1,0 +1,128 @@
+{
+ "key": "e02c942bffb997129d47aab45e32f327837a3c3e",
+ "module": "claude/01_university_management/test_01_university_management__student__search_students_by_program.py",
+ "target": "01_university_management__student__search_students_by_program",
+ "target_file": "research_projects/01_university_management/student.py",
+ "function": "search_students_by_program",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_exact_program_match": "passed",
+  "test_case_insensitive": "passed",
+  "test_partial_program_does_not_match": "passed",
+  "test_no_match_returns_empty": "passed",
+  "test_empty_program_returns_empty": "passed",
+  "test_whitespace_is_not_stripped": "passed",
+  "test_empty_students": "passed",
+  "test_values_are_original_records": "passed",
+  "test_none_program_raises": "passed",
+  "test_missing_program_key_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 93,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_exact_program_match",
+    "test_case_insensitive",
+    "test_partial_program_does_not_match",
+    "test_no_match_returns_empty",
+    "test_empty_program_returns_empty",
+    "test_whitespace_is_not_stripped",
+    "test_empty_students",
+    "test_values_are_original_records",
+    "test_none_program_raises",
+    "test_missing_program_key_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 94,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_exact_program_match",
+    "test_case_insensitive",
+    "test_no_match_returns_empty",
+    "test_values_are_original_records"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 94,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_case_insensitive",
+    "test_no_match_returns_empty"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 94,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_exact_program_match",
+    "test_case_insensitive",
+    "test_partial_program_does_not_match",
+    "test_empty_program_returns_empty",
+    "test_whitespace_is_not_stripped",
+    "test_values_are_original_records"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 94,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_exact_program_match",
+    "test_partial_program_does_not_match",
+    "test_empty_program_returns_empty",
+    "test_whitespace_is_not_stripped"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 94,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_exact_program_match",
+    "test_case_insensitive",
+    "test_partial_program_does_not_match",
+    "test_no_match_returns_empty",
+    "test_empty_program_returns_empty",
+    "test_whitespace_is_not_stripped",
+    "test_values_are_original_records"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 94,
+   "desc": "'program' -> 'XXprogramXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_exact_program_match",
+    "test_case_insensitive",
+    "test_partial_program_does_not_match",
+    "test_no_match_returns_empty",
+    "test_empty_program_returns_empty",
+    "test_whitespace_is_not_stripped",
+    "test_values_are_original_records",
+    "test_none_program_raises"
+   ]
+  }
+ ],
+ "mutants_generated": 7
+}

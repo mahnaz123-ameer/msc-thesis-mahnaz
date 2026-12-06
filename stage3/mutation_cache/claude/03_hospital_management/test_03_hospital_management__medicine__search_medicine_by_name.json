@@ -1,0 +1,74 @@
+{
+ "key": "5100c08d31fc04a2dfa45010c0b6a4e4b903368c",
+ "module": "claude/03_hospital_management/test_03_hospital_management__medicine__search_medicine_by_name.py",
+ "target": "03_hospital_management__medicine__search_medicine_by_name",
+ "target_file": "research_projects/03_hospital_management/medicine.py",
+ "function": "search_medicine_by_name",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_keyword_matches_multiple": "passed",
+  "test_case_insensitive": "passed",
+  "test_partial_keyword": "passed",
+  "test_no_match": "passed",
+  "test_empty_keyword_matches_all": "passed",
+  "test_keyword_with_space": "passed",
+  "test_empty_inventory": "passed",
+  "test_values_are_original": "passed",
+  "test_none_keyword_raises": "passed",
+  "test_missing_name_key_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 125,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_keyword_matches_multiple",
+    "test_case_insensitive",
+    "test_partial_keyword",
+    "test_no_match",
+    "test_empty_keyword_matches_all",
+    "test_keyword_with_space",
+    "test_empty_inventory",
+    "test_values_are_original",
+    "test_missing_name_key_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 126,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_keyword_matches_multiple",
+    "test_case_insensitive",
+    "test_partial_keyword",
+    "test_no_match",
+    "test_empty_keyword_matches_all",
+    "test_keyword_with_space",
+    "test_values_are_original"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 126,
+   "desc": "'name' -> 'XXnameXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_keyword_matches_multiple",
+    "test_case_insensitive",
+    "test_partial_keyword",
+    "test_no_match",
+    "test_empty_keyword_matches_all",
+    "test_keyword_with_space",
+    "test_values_are_original"
+   ]
+  }
+ ],
+ "mutants_generated": 3
+}

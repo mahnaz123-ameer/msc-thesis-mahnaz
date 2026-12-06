@@ -1,0 +1,121 @@
+{
+ "key": "4e8349e2046f1e25b690762f129ef51f57d6d620",
+ "module": "chatgpt/04_ecommerce_system/test_04_ecommerce_system__seller__get_top_sellers.py",
+ "target": "04_ecommerce_system__seller__get_top_sellers",
+ "target_file": "research_projects/04_ecommerce_system/seller.py",
+ "function": "get_top_sellers",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_get_top_sellers_01_normal_example": "passed",
+  "test_get_top_sellers_02_empty_sellers": "passed",
+  "test_get_top_sellers_03_none_input_sellers": "passed",
+  "test_get_top_sellers_04_unmatched_key_sellers": "passed",
+  "test_get_top_sellers_05_top_n": "passed",
+  "test_get_top_sellers_06_zero_top_n": "passed",
+  "test_get_top_sellers_07_one_top_n": "passed",
+  "test_get_top_sellers_08_top_n": "passed",
+  "test_get_top_sellers_09_negative_top_n": "passed",
+  "test_get_top_sellers_10_lower_boundary_top_n": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 118,
+   "desc": "10 -> 11",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 118,
+   "desc": "10 -> 9",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 120,
+   "desc": "'total_revenue' -> 'XXtotal_revenueXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_get_top_sellers_01_normal_example",
+    "test_get_top_sellers_05_top_n",
+    "test_get_top_sellers_06_zero_top_n",
+    "test_get_top_sellers_07_one_top_n",
+    "test_get_top_sellers_08_top_n",
+    "test_get_top_sellers_09_negative_top_n",
+    "test_get_top_sellers_10_lower_boundary_top_n"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 120,
+   "desc": "'active' -> 'XXactiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_get_top_sellers_01_normal_example",
+    "test_get_top_sellers_05_top_n",
+    "test_get_top_sellers_06_zero_top_n",
+    "test_get_top_sellers_07_one_top_n",
+    "test_get_top_sellers_08_top_n",
+    "test_get_top_sellers_09_negative_top_n",
+    "test_get_top_sellers_10_lower_boundary_top_n"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 121,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_top_sellers_01_normal_example",
+    "test_get_top_sellers_02_empty_sellers",
+    "test_get_top_sellers_05_top_n",
+    "test_get_top_sellers_06_zero_top_n",
+    "test_get_top_sellers_07_one_top_n",
+    "test_get_top_sellers_08_top_n",
+    "test_get_top_sellers_09_negative_top_n",
+    "test_get_top_sellers_10_lower_boundary_top_n"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 121,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_get_top_sellers_01_normal_example",
+    "test_get_top_sellers_05_top_n",
+    "test_get_top_sellers_06_zero_top_n",
+    "test_get_top_sellers_07_one_top_n",
+    "test_get_top_sellers_08_top_n",
+    "test_get_top_sellers_09_negative_top_n",
+    "test_get_top_sellers_10_lower_boundary_top_n"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 121,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 121,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 8
+}

@@ -1,0 +1,153 @@
+{
+ "key": "460e4f727594c593c5bb333a7c19df4fe31d58fe",
+ "module": "claude/05_ride_sharing/test_05_ride_sharing__safety__stop_trip_sharing.py",
+ "target": "05_ride_sharing__safety__stop_trip_sharing",
+ "target_file": "research_projects/05_ride_sharing/safety.py",
+ "function": "stop_trip_sharing",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_stop_sharing_returns_success": "passed",
+  "test_stop_sharing_sets_active_false": "passed",
+  "test_stop_sharing_keeps_entry_and_other_fields": "passed",
+  "test_stop_sharing_does_not_affect_other_trips": "passed",
+  "test_stop_sharing_already_stopped": "passed",
+  "test_stop_sharing_empty_record": "passed",
+  "test_stop_sharing_unknown_ride_returns_failure": "passed",
+  "test_stop_sharing_unknown_ride_does_not_modify": "passed",
+  "test_stop_sharing_empty_dict": "passed",
+  "test_stop_sharing_none_ride_id": "passed",
+  "test_stop_sharing_none_container_raises_type_error": "passed",
+  "test_stop_sharing_unhashable_id_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 66,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_stop_sharing_returns_success",
+    "test_stop_sharing_sets_active_false",
+    "test_stop_sharing_already_stopped",
+    "test_stop_sharing_empty_record",
+    "test_stop_sharing_unknown_ride_returns_failure",
+    "test_stop_sharing_unknown_ride_does_not_modify",
+    "test_stop_sharing_empty_dict",
+    "test_stop_sharing_none_ride_id"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 66,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_stop_sharing_returns_success",
+    "test_stop_sharing_sets_active_false",
+    "test_stop_sharing_already_stopped",
+    "test_stop_sharing_empty_record",
+    "test_stop_sharing_unknown_ride_returns_failure",
+    "test_stop_sharing_unknown_ride_does_not_modify",
+    "test_stop_sharing_empty_dict",
+    "test_stop_sharing_none_ride_id"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 67,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_stop_sharing_unknown_ride_returns_failure",
+    "test_stop_sharing_empty_dict",
+    "test_stop_sharing_none_ride_id"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 67,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_stop_sharing_unknown_ride_returns_failure",
+    "test_stop_sharing_empty_dict",
+    "test_stop_sharing_none_ride_id"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 67,
+   "desc": "'No active trip sharing' -> 'XXNo active trip sharingXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_stop_sharing_unknown_ride_returns_failure",
+    "test_stop_sharing_empty_dict",
+    "test_stop_sharing_none_ride_id"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 68,
+   "desc": "'active' -> 'XXactiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_stop_sharing_sets_active_false",
+    "test_stop_sharing_already_stopped",
+    "test_stop_sharing_empty_record"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 68,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_stop_sharing_sets_active_false",
+    "test_stop_sharing_already_stopped",
+    "test_stop_sharing_empty_record"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 69,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_stop_sharing_returns_success",
+    "test_stop_sharing_already_stopped"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 69,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_stop_sharing_returns_success",
+    "test_stop_sharing_already_stopped"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 69,
+   "desc": "'Trip sharing stopped' -> 'XXTrip sharing stoppedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_stop_sharing_returns_success",
+    "test_stop_sharing_already_stopped"
+   ]
+  }
+ ],
+ "mutants_generated": 10
+}

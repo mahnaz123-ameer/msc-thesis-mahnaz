@@ -1,0 +1,79 @@
+{
+ "key": "c4f194867f1cfd97b15741cc78d5280d84dfec96",
+ "module": "gemini/pydantic/test_pydantic__pydantic_version__parse_mypy_version.py",
+ "target": "pydantic__pydantic.version__parse_mypy_version",
+ "target_file": "research_projects/pydantic/pydantic/version.py",
+ "function": "parse_mypy_version",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_parse_mypy_version_normal": "passed",
+  "test_parse_mypy_version_with_plus": "passed",
+  "test_parse_mypy_version_two_parts": "passed",
+  "test_parse_mypy_version_invalid_non_numeric": "passed",
+  "test_parse_mypy_version_invalid_empty": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 113,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_parse_mypy_version_normal",
+    "test_parse_mypy_version_with_plus",
+    "test_parse_mypy_version_two_parts",
+    "test_parse_mypy_version_invalid_non_numeric",
+    "test_parse_mypy_version_invalid_empty"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 113,
+   "desc": "'+' -> 'XX+XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_parse_mypy_version_with_plus"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 113,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_parse_mypy_version_normal",
+    "test_parse_mypy_version_with_plus",
+    "test_parse_mypy_version_two_parts"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 113,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_parse_mypy_version_normal",
+    "test_parse_mypy_version_with_plus",
+    "test_parse_mypy_version_two_parts"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 113,
+   "desc": "'.' -> 'XX.XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_parse_mypy_version_normal",
+    "test_parse_mypy_version_with_plus",
+    "test_parse_mypy_version_two_parts"
+   ]
+  }
+ ],
+ "mutants_generated": 5
+}

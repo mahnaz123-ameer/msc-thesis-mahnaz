@@ -1,0 +1,101 @@
+{
+ "key": "e738272a58bf3a575cf3c65e51a1f842abce1f58",
+ "module": "claude/click/test_click__click_shell_completion__split_arg_string.py",
+ "target": "click__click.shell_completion__split_arg_string",
+ "target_file": "research_projects/click/src/click/shell_completion.py",
+ "function": "split_arg_string",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_simple_split": "passed",
+  "test_empty_string": "passed",
+  "test_whitespace_only": "passed",
+  "test_multiple_spaces_collapsed": "passed",
+  "test_double_quoted_token": "passed",
+  "test_single_quoted_token": "passed",
+  "test_escaped_space": "passed",
+  "test_missing_closing_single_quote": "passed",
+  "test_missing_closing_double_quote": "passed",
+  "test_incomplete_escape_at_end": "passed",
+  "test_hash_is_not_comment": "passed",
+  "test_options_preserved": "passed",
+  "test_adjacent_quotes_concatenated": "passed",
+  "test_empty_quoted_string": "passed",
+  "test_newlines_and_tabs_as_separators": "passed",
+  "test_unicode_tokens": "passed",
+  "test_only_open_quote": "passed",
+  "test_matches_shlex_for_complete_input": "passed",
+  "test_returns_list": "passed",
+  "test_non_string_input_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 618,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_double_quoted_token",
+    "test_single_quoted_token",
+    "test_escaped_space",
+    "test_missing_closing_single_quote",
+    "test_missing_closing_double_quote",
+    "test_incomplete_escape_at_end",
+    "test_adjacent_quotes_concatenated",
+    "test_empty_quoted_string",
+    "test_only_open_quote",
+    "test_matches_shlex_for_complete_input"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 619,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_hash_is_not_comment",
+    "test_options_preserved",
+    "test_matches_shlex_for_complete_input"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 620,
+   "desc": "'' -> 'XXXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m003",
+   "op": "RVR",
+   "line": 631,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_simple_split",
+    "test_empty_string",
+    "test_whitespace_only",
+    "test_multiple_spaces_collapsed",
+    "test_double_quoted_token",
+    "test_single_quoted_token",
+    "test_escaped_space",
+    "test_missing_closing_single_quote",
+    "test_missing_closing_double_quote",
+    "test_incomplete_escape_at_end",
+    "test_hash_is_not_comment",
+    "test_options_preserved",
+    "test_adjacent_quotes_concatenated",
+    "test_empty_quoted_string",
+    "test_newlines_and_tabs_as_separators",
+    "test_unicode_tokens",
+    "test_only_open_quote",
+    "test_matches_shlex_for_complete_input",
+    "test_returns_list"
+   ]
+  }
+ ],
+ "mutants_generated": 4
+}

@@ -1,0 +1,91 @@
+{
+ "key": "93f9a70119b6a30da7518c3f038c91e8c4f253c9",
+ "module": "gemini/01_university_management/test_01_university_management__student__is_student_active.py",
+ "target": "01_university_management__student__is_student_active",
+ "target_file": "research_projects/01_university_management/student.py",
+ "function": "is_student_active",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_student_active_true": "passed",
+  "test_student_active_false": "passed",
+  "test_student_not_found": "passed",
+  "test_empty_students_dictionary": "passed",
+  "test_invalid_student_id_type": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 130,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_student_active_true",
+    "test_student_not_found",
+    "test_empty_students_dictionary",
+    "test_invalid_student_id_type"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 130,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_student_active_true",
+    "test_student_not_found",
+    "test_empty_students_dictionary",
+    "test_invalid_student_id_type"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 131,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_student_not_found",
+    "test_empty_students_dictionary",
+    "test_invalid_student_id_type"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 131,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_student_not_found",
+    "test_empty_students_dictionary",
+    "test_invalid_student_id_type"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 132,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_student_active_true",
+    "test_student_active_false"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 132,
+   "desc": "'active' -> 'XXactiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_student_active_true",
+    "test_student_active_false"
+   ]
+  }
+ ],
+ "mutants_generated": 6
+}

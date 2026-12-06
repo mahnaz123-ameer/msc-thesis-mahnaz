@@ -57,6 +57,17 @@
 | gemini | requests | 192 | 0 | 0.0% |
 | gemini | rich | 262 | 0 | 0.0% |
 
+## Structure-only (L3) groups for Stage 3
+
+Same test shape, different inputs. Nothing removed here; Stage 3 checks each group with mutation testing. Listed in `stage2_l3_groups.json`.
+
+| Tool | Groups | Tests in groups (kept by Stage 2) |
+|---|---:|---:|
+| chatgpt | 1,245 | 4,989 |
+| claude | 1,132 | 4,388 |
+| gemini | 622 | 2,083 |
+| ALL | 2,999 | 11,460 |
+
 ## Cross-tool overlap (same function, same L2 signature; nothing removed)
 
 - claude & gemini: 591

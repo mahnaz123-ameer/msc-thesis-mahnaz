@@ -1,0 +1,172 @@
+{
+ "key": "b4a4f5f50470c2b89f7db22367135585d1bbccdc",
+ "module": "chatgpt/04_ecommerce_system/test_04_ecommerce_system__order__calculate_average_order_value.py",
+ "target": "04_ecommerce_system__order__calculate_average_order_value",
+ "target_file": "research_projects/04_ecommerce_system/order.py",
+ "function": "calculate_average_order_value",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_calculate_average_order_value_01_normal_example": "passed",
+  "test_calculate_average_order_value_02_empty_orders": "passed",
+  "test_calculate_average_order_value_03_none_input_orders": "passed",
+  "test_calculate_average_order_value_04_unmatched_key_orders": "passed",
+  "test_calculate_average_order_value_additional_05_alternate_mapping_orders": "passed",
+  "test_calculate_average_order_value_additional_06_alternate_mapping_orders": "passed",
+  "test_calculate_average_order_value_additional_07_alternate_mapping_orders": "passed",
+  "test_calculate_average_order_value_additional_08_alternate_mapping_orders": "passed",
+  "test_calculate_average_order_value_additional_09_alternate_mapping_orders": "passed",
+  "test_calculate_average_order_value_additional_10_alternate_mapping_orders": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 106,
+   "desc": "'total' -> 'XXtotalXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 106,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_average_order_value_01_normal_example"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 106,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_average_order_value_01_normal_example"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 106,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 106,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 106,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_average_order_value_01_normal_example"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 106,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_average_order_value_01_normal_example"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 106,
+   "desc": "'delivered' -> 'XXdeliveredXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "UOD",
+   "line": 107,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_average_order_value_01_normal_example",
+    "test_calculate_average_order_value_02_empty_orders"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "RVR",
+   "line": 108,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_average_order_value_01_normal_example",
+    "test_calculate_average_order_value_02_empty_orders"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 108,
+   "desc": "0.0 -> 1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_average_order_value_01_normal_example",
+    "test_calculate_average_order_value_02_empty_orders"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 108,
+   "desc": "0.0 -> -1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_average_order_value_01_normal_example",
+    "test_calculate_average_order_value_02_empty_orders"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "RVR",
+   "line": 109,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "AOR",
+   "line": 109,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 109,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 109,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 16
+}

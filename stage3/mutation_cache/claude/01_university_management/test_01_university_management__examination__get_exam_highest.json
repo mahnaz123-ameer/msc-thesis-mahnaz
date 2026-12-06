@@ -1,0 +1,57 @@
+{
+ "key": "82c5b04871f4af89f01e372447592885010b3c6c",
+ "module": "claude/01_university_management/test_01_university_management__examination__get_exam_highest.py",
+ "target": "01_university_management__examination__get_exam_highest",
+ "target_file": "research_projects/01_university_management/examination.py",
+ "function": "get_exam_highest",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_highest_of_several": "passed",
+  "test_single_result": "passed",
+  "test_tied_highest": "passed",
+  "test_all_zero_returns_zero_not_none": "passed",
+  "test_float_marks": "passed",
+  "test_no_results_returns_none": "passed",
+  "test_unknown_exam_returns_none": "passed",
+  "test_empty_exams_returns_none": "passed",
+  "test_mixed_incomparable_marks_raise": "passed",
+  "test_none_exams_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "UOD",
+   "line": 66,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_highest_of_several",
+    "test_single_result",
+    "test_tied_highest",
+    "test_all_zero_returns_zero_not_none",
+    "test_float_marks",
+    "test_no_results_returns_none",
+    "test_unknown_exam_returns_none",
+    "test_empty_exams_returns_none",
+    "test_mixed_incomparable_marks_raise"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "RVR",
+   "line": 68,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_highest_of_several",
+    "test_single_result",
+    "test_tied_highest",
+    "test_all_zero_returns_zero_not_none",
+    "test_float_marks",
+    "test_mixed_incomparable_marks_raise"
+   ]
+  }
+ ],
+ "mutants_generated": 2
+}

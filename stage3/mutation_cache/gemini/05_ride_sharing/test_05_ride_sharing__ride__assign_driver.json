@@ -1,0 +1,276 @@
+{
+ "key": "535b21dfd3425b501d68cd51e995dd5a5611083a",
+ "module": "gemini/05_ride_sharing/test_05_ride_sharing__ride__assign_driver.py",
+ "target": "05_ride_sharing__ride__assign_driver",
+ "target_file": "research_projects/05_ride_sharing/ride.py",
+ "function": "assign_driver",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_assign_driver_normal": "passed",
+  "test_assign_driver_not_found": "passed",
+  "test_assign_driver_invalid_status[0]": "passed",
+  "test_assign_driver_invalid_status[1]": "passed",
+  "test_assign_driver_invalid_status[2]": "passed",
+  "test_assign_driver_invalid_status[3]": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 25,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_driver_normal",
+    "test_assign_driver_not_found",
+    "test_assign_driver_invalid_status[0]",
+    "test_assign_driver_invalid_status[1]",
+    "test_assign_driver_invalid_status[2]",
+    "test_assign_driver_invalid_status[3]"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 25,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_driver_normal",
+    "test_assign_driver_not_found",
+    "test_assign_driver_invalid_status[0]",
+    "test_assign_driver_invalid_status[1]",
+    "test_assign_driver_invalid_status[2]",
+    "test_assign_driver_invalid_status[3]"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 26,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_driver_not_found"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 26,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_driver_not_found"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 26,
+   "desc": "'Ride not found' -> 'XXRide not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_driver_not_found"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 27,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_driver_normal",
+    "test_assign_driver_invalid_status[0]",
+    "test_assign_driver_invalid_status[1]",
+    "test_assign_driver_invalid_status[2]",
+    "test_assign_driver_invalid_status[3]"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 27,
+   "desc": "NotEq -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 27,
+   "desc": "NotEq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_driver_normal"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 27,
+   "desc": "NotEq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_driver_invalid_status[0]",
+    "test_assign_driver_invalid_status[1]",
+    "test_assign_driver_invalid_status[2]",
+    "test_assign_driver_invalid_status[3]"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 27,
+   "desc": "NotEq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_driver_normal",
+    "test_assign_driver_invalid_status[0]",
+    "test_assign_driver_invalid_status[1]",
+    "test_assign_driver_invalid_status[2]",
+    "test_assign_driver_invalid_status[3]"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 27,
+   "desc": "NotEq -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_driver_normal",
+    "test_assign_driver_invalid_status[0]",
+    "test_assign_driver_invalid_status[1]",
+    "test_assign_driver_invalid_status[2]",
+    "test_assign_driver_invalid_status[3]"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 27,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_driver_normal",
+    "test_assign_driver_invalid_status[0]",
+    "test_assign_driver_invalid_status[1]",
+    "test_assign_driver_invalid_status[2]",
+    "test_assign_driver_invalid_status[3]"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 27,
+   "desc": "'requested' -> 'XXrequestedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_driver_normal"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "RVR",
+   "line": 28,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_driver_invalid_status[0]",
+    "test_assign_driver_invalid_status[1]",
+    "test_assign_driver_invalid_status[2]",
+    "test_assign_driver_invalid_status[3]"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 28,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_driver_invalid_status[0]",
+    "test_assign_driver_invalid_status[1]",
+    "test_assign_driver_invalid_status[2]",
+    "test_assign_driver_invalid_status[3]"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 28,
+   "desc": "'Ride not available for assignment' -> 'XXRide not available for assignmentXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_driver_invalid_status[0]",
+    "test_assign_driver_invalid_status[1]",
+    "test_assign_driver_invalid_status[2]",
+    "test_assign_driver_invalid_status[3]"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 29,
+   "desc": "'driver_id' -> 'XXdriver_idXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_driver_normal"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 30,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_driver_normal"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 30,
+   "desc": "'accepted' -> 'XXacceptedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_driver_normal"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "RVR",
+   "line": 31,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_driver_normal"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 31,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_driver_normal"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 31,
+   "desc": "'Driver assigned' -> 'XXDriver assignedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_driver_normal"
+   ]
+  }
+ ],
+ "mutants_generated": 22
+}

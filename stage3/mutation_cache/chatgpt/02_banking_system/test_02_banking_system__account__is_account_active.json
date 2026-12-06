@@ -1,0 +1,84 @@
+{
+ "key": "ccc46578432545489972e280faf588c4600e15d1",
+ "module": "chatgpt/02_banking_system/test_02_banking_system__account__is_account_active.py",
+ "target": "02_banking_system__account__is_account_active",
+ "target_file": "research_projects/02_banking_system/account.py",
+ "function": "is_account_active",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_is_account_active_case_1": "passed",
+  "test_is_account_active_case_2": "passed",
+  "test_is_account_active_case_3": "passed",
+  "test_is_account_active_case_4": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 133,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_is_account_active_case_1",
+    "test_is_account_active_case_2",
+    "test_is_account_active_case_3",
+    "test_is_account_active_case_4"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 133,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_is_account_active_case_1",
+    "test_is_account_active_case_2",
+    "test_is_account_active_case_3",
+    "test_is_account_active_case_4"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 134,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_is_account_active_case_2",
+    "test_is_account_active_case_3",
+    "test_is_account_active_case_4"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 134,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 135,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_is_account_active_case_1"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 135,
+   "desc": "'active' -> 'XXactiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_is_account_active_case_1"
+   ]
+  }
+ ],
+ "mutants_generated": 6
+}

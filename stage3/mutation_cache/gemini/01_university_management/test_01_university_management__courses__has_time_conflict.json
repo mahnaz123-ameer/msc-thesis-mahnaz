@@ -1,0 +1,62 @@
+{
+ "key": "0bad2cecfa021b6052f5453375194d082073eb55",
+ "module": "gemini/01_university_management/test_01_university_management__courses__has_time_conflict.py",
+ "target": "01_university_management__courses__has_time_conflict",
+ "target_file": "research_projects/01_university_management/courses.py",
+ "function": "has_time_conflict",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_has_time_conflict_with_single_overlap": "passed",
+  "test_has_time_conflict_with_multiple_overlaps": "passed",
+  "test_has_time_conflict_no_overlap": "passed",
+  "test_has_time_conflict_empty_schedule": "passed",
+  "test_has_time_conflict_course_1_missing": "passed",
+  "test_has_time_conflict_course_2_missing": "passed",
+  "test_has_time_conflict_both_courses_missing": "passed",
+  "test_has_time_conflict_empty_slot_sets": "passed",
+  "test_has_time_conflict_same_course_with_slots": "passed",
+  "test_has_time_conflict_same_course_with_empty_slots": "passed",
+  "test_has_time_conflict_same_course_not_in_schedule": "passed",
+  "test_has_time_conflict_complex_slot_types": "passed",
+  "test_has_time_conflict_none_schedule": "passed",
+  "test_has_time_conflict_invalid_slot_type_lists": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 115,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_has_time_conflict_with_single_overlap",
+    "test_has_time_conflict_with_multiple_overlaps",
+    "test_has_time_conflict_no_overlap",
+    "test_has_time_conflict_empty_schedule",
+    "test_has_time_conflict_course_1_missing",
+    "test_has_time_conflict_course_2_missing",
+    "test_has_time_conflict_both_courses_missing",
+    "test_has_time_conflict_empty_slot_sets",
+    "test_has_time_conflict_same_course_with_slots",
+    "test_has_time_conflict_same_course_with_empty_slots",
+    "test_has_time_conflict_same_course_not_in_schedule",
+    "test_has_time_conflict_complex_slot_types",
+    "test_has_time_conflict_invalid_slot_type_lists"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "AOR",
+   "line": 115,
+   "desc": "BitAnd -> BitOr",
+   "status": "ok",
+   "killed_by": [
+    "test_has_time_conflict_no_overlap",
+    "test_has_time_conflict_course_1_missing",
+    "test_has_time_conflict_course_2_missing"
+   ]
+  }
+ ],
+ "mutants_generated": 2
+}

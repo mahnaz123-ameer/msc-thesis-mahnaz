@@ -1,0 +1,313 @@
+{
+ "key": "52e39dc020b0ff5def0324ed0c17bc4d1b60bd46",
+ "module": "claude/02_banking_system/test_02_banking_system__cards__calculate_cash_advance_fee.py",
+ "target": "02_banking_system__cards__calculate_cash_advance_fee",
+ "target_file": "research_projects/02_banking_system/cards.py",
+ "function": "calculate_cash_advance_fee",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_percentage_fee_above_minimum": "passed",
+  "test_minimum_fee_applies_for_small_amount": "passed",
+  "test_fee_exactly_equals_minimum": "passed",
+  "test_just_above_minimum_threshold": "passed",
+  "test_very_small_positive_amount_gets_minimum": "passed",
+  "test_custom_fee_percent": "passed",
+  "test_custom_min_fee": "passed",
+  "test_custom_fee_and_min_fee": "passed",
+  "test_zero_fee_percent_returns_min_fee": "passed",
+  "test_zero_min_fee_returns_percentage": "passed",
+  "test_float_amount": "passed",
+  "test_large_amount": "passed",
+  "test_zero_amount_returns_none": "passed",
+  "test_negative_amount_returns_none": "passed",
+  "test_none_amount_raises_type_error": "passed",
+  "test_string_amount_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 144,
+   "desc": "3 -> 4",
+   "status": "ok",
+   "killed_by": [
+    "test_percentage_fee_above_minimum",
+    "test_fee_exactly_equals_minimum",
+    "test_just_above_minimum_threshold",
+    "test_custom_min_fee",
+    "test_zero_min_fee_returns_percentage",
+    "test_float_amount",
+    "test_large_amount"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 144,
+   "desc": "3 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_percentage_fee_above_minimum",
+    "test_just_above_minimum_threshold",
+    "test_custom_min_fee",
+    "test_zero_min_fee_returns_percentage",
+    "test_float_amount",
+    "test_large_amount"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 144,
+   "desc": "250 -> 251",
+   "status": "ok",
+   "killed_by": [
+    "test_minimum_fee_applies_for_small_amount",
+    "test_fee_exactly_equals_minimum",
+    "test_very_small_positive_amount_gets_minimum",
+    "test_zero_fee_percent_returns_min_fee"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 144,
+   "desc": "250 -> 249",
+   "status": "ok",
+   "killed_by": [
+    "test_minimum_fee_applies_for_small_amount",
+    "test_very_small_positive_amount_gets_minimum",
+    "test_zero_fee_percent_returns_min_fee"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "COI",
+   "line": 146,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_percentage_fee_above_minimum",
+    "test_minimum_fee_applies_for_small_amount",
+    "test_fee_exactly_equals_minimum",
+    "test_just_above_minimum_threshold",
+    "test_very_small_positive_amount_gets_minimum",
+    "test_custom_fee_percent",
+    "test_custom_min_fee",
+    "test_custom_fee_and_min_fee",
+    "test_zero_fee_percent_returns_min_fee",
+    "test_zero_min_fee_returns_percentage",
+    "test_float_amount",
+    "test_large_amount",
+    "test_zero_amount_returns_none",
+    "test_negative_amount_returns_none"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 146,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_amount_returns_none"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 146,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_percentage_fee_above_minimum",
+    "test_minimum_fee_applies_for_small_amount",
+    "test_fee_exactly_equals_minimum",
+    "test_just_above_minimum_threshold",
+    "test_very_small_positive_amount_gets_minimum",
+    "test_custom_fee_percent",
+    "test_custom_min_fee",
+    "test_custom_fee_and_min_fee",
+    "test_zero_fee_percent_returns_min_fee",
+    "test_zero_min_fee_returns_percentage",
+    "test_float_amount",
+    "test_large_amount",
+    "test_zero_amount_returns_none",
+    "test_negative_amount_returns_none"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 146,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_percentage_fee_above_minimum",
+    "test_minimum_fee_applies_for_small_amount",
+    "test_fee_exactly_equals_minimum",
+    "test_just_above_minimum_threshold",
+    "test_very_small_positive_amount_gets_minimum",
+    "test_custom_fee_percent",
+    "test_custom_min_fee",
+    "test_custom_fee_and_min_fee",
+    "test_zero_fee_percent_returns_min_fee",
+    "test_zero_min_fee_returns_percentage",
+    "test_float_amount",
+    "test_large_amount",
+    "test_negative_amount_returns_none"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 146,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_amount_returns_none"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 146,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_percentage_fee_above_minimum",
+    "test_minimum_fee_applies_for_small_amount",
+    "test_fee_exactly_equals_minimum",
+    "test_just_above_minimum_threshold",
+    "test_very_small_positive_amount_gets_minimum",
+    "test_custom_fee_percent",
+    "test_custom_min_fee",
+    "test_custom_fee_and_min_fee",
+    "test_zero_fee_percent_returns_min_fee",
+    "test_zero_min_fee_returns_percentage",
+    "test_float_amount",
+    "test_large_amount",
+    "test_zero_amount_returns_none",
+    "test_none_amount_raises_type_error",
+    "test_string_amount_raises_type_error"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 146,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_very_small_positive_amount_gets_minimum"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 146,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_amount_returns_none"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "AOR",
+   "line": 148,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_percentage_fee_above_minimum",
+    "test_minimum_fee_applies_for_small_amount",
+    "test_fee_exactly_equals_minimum",
+    "test_just_above_minimum_threshold",
+    "test_custom_fee_percent",
+    "test_custom_min_fee",
+    "test_custom_fee_and_min_fee",
+    "test_zero_fee_percent_returns_min_fee",
+    "test_zero_min_fee_returns_percentage",
+    "test_float_amount",
+    "test_large_amount"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "AOR",
+   "line": 148,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_percentage_fee_above_minimum",
+    "test_minimum_fee_applies_for_small_amount",
+    "test_fee_exactly_equals_minimum",
+    "test_just_above_minimum_threshold",
+    "test_custom_fee_percent",
+    "test_custom_min_fee",
+    "test_custom_fee_and_min_fee",
+    "test_zero_min_fee_returns_percentage",
+    "test_float_amount",
+    "test_large_amount"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 148,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_percentage_fee_above_minimum",
+    "test_just_above_minimum_threshold",
+    "test_custom_fee_percent",
+    "test_custom_min_fee",
+    "test_custom_fee_and_min_fee",
+    "test_zero_min_fee_returns_percentage",
+    "test_float_amount",
+    "test_large_amount"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 148,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_percentage_fee_above_minimum",
+    "test_fee_exactly_equals_minimum",
+    "test_just_above_minimum_threshold",
+    "test_custom_fee_percent",
+    "test_custom_min_fee",
+    "test_custom_fee_and_min_fee",
+    "test_zero_min_fee_returns_percentage",
+    "test_float_amount",
+    "test_large_amount"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "RVR",
+   "line": 149,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_percentage_fee_above_minimum",
+    "test_minimum_fee_applies_for_small_amount",
+    "test_fee_exactly_equals_minimum",
+    "test_just_above_minimum_threshold",
+    "test_very_small_positive_amount_gets_minimum",
+    "test_custom_fee_percent",
+    "test_custom_min_fee",
+    "test_custom_fee_and_min_fee",
+    "test_zero_fee_percent_returns_min_fee",
+    "test_zero_min_fee_returns_percentage",
+    "test_float_amount",
+    "test_large_amount"
+   ]
+  }
+ ],
+ "mutants_generated": 17
+}

@@ -1,0 +1,213 @@
+{
+ "key": "fc6c4f49785b4dcd2baad00bccbd8ec9862a4ddc",
+ "module": "claude/05_ride_sharing/test_05_ride_sharing__rider__calculate_loyalty_points_earned.py",
+ "target": "05_ride_sharing__rider__calculate_loyalty_points_earned",
+ "target_file": "research_projects/05_ride_sharing/rider.py",
+ "function": "calculate_loyalty_points_earned",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_points_for_round_fare": "passed",
+  "test_points_truncate_not_round": "passed",
+  "test_points_for_fare_below_ten": "passed",
+  "test_points_for_exactly_ten": "passed",
+  "test_points_for_float_fare": "passed",
+  "test_points_for_large_fare": "passed",
+  "test_points_returns_int": "passed",
+  "test_points_small_positive_fare": "passed",
+  "test_points_zero_fare": "passed",
+  "test_points_negative_fare": "passed",
+  "test_points_none_fare_raises_type_error": "passed",
+  "test_points_string_fare_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 85,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_points_for_round_fare",
+    "test_points_truncate_not_round",
+    "test_points_for_exactly_ten",
+    "test_points_for_float_fare",
+    "test_points_for_large_fare",
+    "test_points_negative_fare"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 85,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 85,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_points_for_round_fare",
+    "test_points_truncate_not_round",
+    "test_points_for_exactly_ten",
+    "test_points_for_float_fare",
+    "test_points_for_large_fare",
+    "test_points_negative_fare"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 85,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_points_for_round_fare",
+    "test_points_truncate_not_round",
+    "test_points_for_exactly_ten",
+    "test_points_for_float_fare",
+    "test_points_for_large_fare",
+    "test_points_negative_fare"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 85,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_points_negative_fare"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 85,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_points_for_round_fare",
+    "test_points_truncate_not_round",
+    "test_points_for_exactly_ten",
+    "test_points_for_float_fare",
+    "test_points_for_large_fare",
+    "test_points_none_fare_raises_type_error",
+    "test_points_string_fare_raises_type_error"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 85,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 85,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "RVR",
+   "line": 86,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_points_zero_fare",
+    "test_points_negative_fare"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 86,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_points_zero_fare",
+    "test_points_negative_fare"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 86,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_points_zero_fare",
+    "test_points_negative_fare"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "RVR",
+   "line": 87,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_points_for_round_fare",
+    "test_points_truncate_not_round",
+    "test_points_for_fare_below_ten",
+    "test_points_for_exactly_ten",
+    "test_points_for_float_fare",
+    "test_points_for_large_fare",
+    "test_points_returns_int",
+    "test_points_small_positive_fare"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "AOR",
+   "line": 87,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_points_for_round_fare",
+    "test_points_truncate_not_round",
+    "test_points_for_fare_below_ten",
+    "test_points_for_exactly_ten",
+    "test_points_for_float_fare",
+    "test_points_for_large_fare"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 87,
+   "desc": "10 -> 11",
+   "status": "ok",
+   "killed_by": [
+    "test_points_for_round_fare",
+    "test_points_for_exactly_ten",
+    "test_points_for_float_fare",
+    "test_points_for_large_fare"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 87,
+   "desc": "10 -> 9",
+   "status": "ok",
+   "killed_by": [
+    "test_points_for_round_fare",
+    "test_points_truncate_not_round",
+    "test_points_for_fare_below_ten",
+    "test_points_for_float_fare",
+    "test_points_for_large_fare"
+   ]
+  }
+ ],
+ "mutants_generated": 15
+}

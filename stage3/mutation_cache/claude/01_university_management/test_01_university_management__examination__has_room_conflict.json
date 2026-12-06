@@ -1,0 +1,285 @@
+{
+ "key": "8c0263ff66b1b67889f3c4c3e055e63d1c347b53",
+ "module": "claude/01_university_management/test_01_university_management__examination__has_room_conflict.py",
+ "target": "01_university_management__examination__has_room_conflict",
+ "target_file": "research_projects/01_university_management/examination.py",
+ "function": "has_room_conflict",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_conflict_same_room_same_date": "passed",
+  "test_no_conflict_same_room_different_date": "passed",
+  "test_no_conflict_different_room_same_date": "passed",
+  "test_no_conflict_unknown_room": "passed",
+  "test_empty_exams_no_conflict": "passed",
+  "test_second_exam_conflict_detected": "passed",
+  "test_duration_is_ignored": "passed",
+  "test_room_case_sensitive": "passed",
+  "test_date_must_match_exactly": "passed",
+  "test_does_not_modify_exams": "passed",
+  "test_return_type_bool": "passed",
+  "test_missing_room_key_raises_keyerror": "passed",
+  "test_none_exams_raises_attribute_error": "passed",
+  "test_missing_date_key_only_checked_when_room_matches": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 119,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_no_conflict_same_room_different_date",
+    "test_no_conflict_different_room_same_date",
+    "test_no_conflict_unknown_room",
+    "test_room_case_sensitive",
+    "test_date_must_match_exactly",
+    "test_missing_date_key_only_checked_when_room_matches"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 119,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_no_conflict_same_room_different_date",
+    "test_no_conflict_different_room_same_date",
+    "test_no_conflict_unknown_room",
+    "test_room_case_sensitive",
+    "test_date_must_match_exactly",
+    "test_missing_date_key_only_checked_when_room_matches"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 119,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_conflict_same_room_same_date",
+    "test_no_conflict_different_room_same_date",
+    "test_no_conflict_unknown_room",
+    "test_second_exam_conflict_detected",
+    "test_duration_is_ignored",
+    "test_room_case_sensitive"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 119,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_no_conflict_different_room_same_date",
+    "test_no_conflict_unknown_room",
+    "test_room_case_sensitive"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 119,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_conflict_same_room_same_date",
+    "test_no_conflict_same_room_different_date",
+    "test_second_exam_conflict_detected",
+    "test_duration_is_ignored",
+    "test_missing_date_key_only_checked_when_room_matches"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 119,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_no_conflict_same_room_different_date",
+    "test_missing_date_key_only_checked_when_room_matches"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 119,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_conflict_same_room_same_date",
+    "test_no_conflict_same_room_different_date",
+    "test_no_conflict_different_room_same_date",
+    "test_no_conflict_unknown_room",
+    "test_second_exam_conflict_detected",
+    "test_duration_is_ignored",
+    "test_room_case_sensitive",
+    "test_missing_date_key_only_checked_when_room_matches"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 119,
+   "desc": "'room' -> 'XXroomXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_conflict_same_room_same_date",
+    "test_no_conflict_same_room_different_date",
+    "test_no_conflict_different_room_same_date",
+    "test_no_conflict_unknown_room",
+    "test_second_exam_conflict_detected",
+    "test_duration_is_ignored",
+    "test_room_case_sensitive",
+    "test_date_must_match_exactly",
+    "test_does_not_modify_exams",
+    "test_return_type_bool",
+    "test_missing_date_key_only_checked_when_room_matches"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 119,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_conflict_same_room_same_date",
+    "test_no_conflict_same_room_different_date",
+    "test_second_exam_conflict_detected",
+    "test_duration_is_ignored",
+    "test_date_must_match_exactly"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 119,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_no_conflict_same_room_different_date",
+    "test_date_must_match_exactly"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 119,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_conflict_same_room_same_date",
+    "test_no_conflict_different_room_same_date",
+    "test_second_exam_conflict_detected",
+    "test_duration_is_ignored"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 119,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_no_conflict_different_room_same_date"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 119,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_conflict_same_room_same_date",
+    "test_no_conflict_same_room_different_date",
+    "test_no_conflict_different_room_same_date",
+    "test_second_exam_conflict_detected",
+    "test_duration_is_ignored",
+    "test_date_must_match_exactly"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 119,
+   "desc": "'date' -> 'XXdateXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_conflict_same_room_same_date",
+    "test_no_conflict_same_room_different_date",
+    "test_no_conflict_different_room_same_date",
+    "test_second_exam_conflict_detected",
+    "test_duration_is_ignored",
+    "test_date_must_match_exactly",
+    "test_does_not_modify_exams",
+    "test_return_type_bool"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "RVR",
+   "line": 120,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_conflict_same_room_same_date",
+    "test_second_exam_conflict_detected",
+    "test_duration_is_ignored",
+    "test_return_type_bool"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 120,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_conflict_same_room_same_date",
+    "test_second_exam_conflict_detected",
+    "test_duration_is_ignored"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "RVR",
+   "line": 121,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_no_conflict_same_room_different_date",
+    "test_no_conflict_different_room_same_date",
+    "test_no_conflict_unknown_room",
+    "test_empty_exams_no_conflict",
+    "test_room_case_sensitive",
+    "test_date_must_match_exactly",
+    "test_return_type_bool",
+    "test_missing_date_key_only_checked_when_room_matches"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 121,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_no_conflict_same_room_different_date",
+    "test_no_conflict_different_room_same_date",
+    "test_no_conflict_unknown_room",
+    "test_empty_exams_no_conflict",
+    "test_room_case_sensitive",
+    "test_date_must_match_exactly",
+    "test_missing_date_key_only_checked_when_room_matches"
+   ]
+  }
+ ],
+ "mutants_generated": 18
+}

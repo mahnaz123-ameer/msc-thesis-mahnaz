@@ -1,0 +1,183 @@
+{
+ "key": "888e42eadc0d07a3b426c76ae5cf76082c900136",
+ "module": "gemini/04_ecommerce_system/test_04_ecommerce_system__inventory__calculate_reorder_quantity.py",
+ "target": "04_ecommerce_system__inventory__calculate_reorder_quantity",
+ "target_file": "research_projects/04_ecommerce_system/inventory.py",
+ "function": "calculate_reorder_quantity",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_stock_above_reorder_point": "passed",
+  "test_stock_equal_to_reorder_point": "passed",
+  "test_stock_below_reorder_point_normal": "passed",
+  "test_stock_zero": "passed",
+  "test_negative_current_stock": "passed",
+  "test_current_stock_greater_than_max_stock": "passed",
+  "test_max_stock_equal_to_current_stock": "passed",
+  "test_invalid_types_raise_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 69,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_stock_above_reorder_point",
+    "test_stock_equal_to_reorder_point",
+    "test_stock_below_reorder_point_normal",
+    "test_stock_zero",
+    "test_negative_current_stock",
+    "test_invalid_types_raise_error"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 69,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_stock_above_reorder_point",
+    "test_stock_equal_to_reorder_point",
+    "test_stock_below_reorder_point_normal",
+    "test_stock_zero",
+    "test_negative_current_stock",
+    "test_invalid_types_raise_error"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 69,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_stock_above_reorder_point",
+    "test_stock_below_reorder_point_normal",
+    "test_stock_zero",
+    "test_negative_current_stock",
+    "test_invalid_types_raise_error"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 69,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_stock_equal_to_reorder_point"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 69,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_stock_above_reorder_point",
+    "test_invalid_types_raise_error"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 69,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_stock_equal_to_reorder_point",
+    "test_stock_below_reorder_point_normal",
+    "test_stock_zero",
+    "test_negative_current_stock",
+    "test_invalid_types_raise_error"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "RVR",
+   "line": 70,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_stock_above_reorder_point",
+    "test_stock_equal_to_reorder_point"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 70,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_stock_above_reorder_point",
+    "test_stock_equal_to_reorder_point"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 70,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_stock_above_reorder_point",
+    "test_stock_equal_to_reorder_point"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "RVR",
+   "line": 71,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_stock_below_reorder_point_normal",
+    "test_stock_zero",
+    "test_negative_current_stock",
+    "test_current_stock_greater_than_max_stock",
+    "test_max_stock_equal_to_current_stock",
+    "test_invalid_types_raise_error"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 71,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_current_stock_greater_than_max_stock",
+    "test_max_stock_equal_to_current_stock"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 71,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_current_stock_greater_than_max_stock"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "AOR",
+   "line": 71,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_stock_below_reorder_point_normal",
+    "test_negative_current_stock",
+    "test_current_stock_greater_than_max_stock",
+    "test_max_stock_equal_to_current_stock"
+   ]
+  }
+ ],
+ "mutants_generated": 13
+}

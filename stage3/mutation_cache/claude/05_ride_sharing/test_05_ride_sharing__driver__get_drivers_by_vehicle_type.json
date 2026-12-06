@@ -1,0 +1,158 @@
+{
+ "key": "d1dc745c68fa19cdee75dc85e2af310d7a63f95d",
+ "module": "claude/05_ride_sharing/test_05_ride_sharing__driver__get_drivers_by_vehicle_type.py",
+ "target": "05_ride_sharing__driver__get_drivers_by_vehicle_type",
+ "target_file": "research_projects/05_ride_sharing/driver.py",
+ "function": "get_drivers_by_vehicle_type",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_filters_by_type_and_online": "passed",
+  "test_other_type": "passed",
+  "test_no_matching_type": "passed",
+  "test_offline_excluded": "passed",
+  "test_empty_drivers": "passed",
+  "test_case_sensitive_type": "passed",
+  "test_values_are_original_records": "passed",
+  "test_truthy_online_value": "passed",
+  "test_missing_vehicle_type_raises": "passed",
+  "test_missing_online_key_raises_for_matching_type": "passed",
+  "test_none_drivers_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 117,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_filters_by_type_and_online",
+    "test_other_type",
+    "test_no_matching_type",
+    "test_offline_excluded",
+    "test_empty_drivers",
+    "test_case_sensitive_type",
+    "test_values_are_original_records",
+    "test_truthy_online_value",
+    "test_missing_vehicle_type_raises",
+    "test_missing_online_key_raises_for_matching_type",
+    "test_none_drivers_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 118,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_filters_by_type_and_online",
+    "test_other_type",
+    "test_no_matching_type",
+    "test_offline_excluded",
+    "test_case_sensitive_type",
+    "test_missing_online_key_raises_for_matching_type"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 118,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_filters_by_type_and_online",
+    "test_other_type",
+    "test_values_are_original_records",
+    "test_truthy_online_value",
+    "test_missing_online_key_raises_for_matching_type"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 118,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_other_type"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 118,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_filters_by_type_and_online",
+    "test_other_type",
+    "test_no_matching_type",
+    "test_case_sensitive_type",
+    "test_values_are_original_records",
+    "test_truthy_online_value",
+    "test_missing_online_key_raises_for_matching_type"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 118,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_filters_by_type_and_online",
+    "test_no_matching_type",
+    "test_case_sensitive_type"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 118,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_filters_by_type_and_online",
+    "test_other_type",
+    "test_no_matching_type",
+    "test_case_sensitive_type",
+    "test_values_are_original_records",
+    "test_truthy_online_value",
+    "test_missing_online_key_raises_for_matching_type"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 118,
+   "desc": "'vehicle_type' -> 'XXvehicle_typeXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_filters_by_type_and_online",
+    "test_other_type",
+    "test_no_matching_type",
+    "test_offline_excluded",
+    "test_case_sensitive_type",
+    "test_values_are_original_records",
+    "test_truthy_online_value"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 118,
+   "desc": "'online' -> 'XXonlineXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_filters_by_type_and_online",
+    "test_other_type",
+    "test_offline_excluded",
+    "test_values_are_original_records",
+    "test_truthy_online_value"
+   ]
+  }
+ ],
+ "mutants_generated": 9
+}

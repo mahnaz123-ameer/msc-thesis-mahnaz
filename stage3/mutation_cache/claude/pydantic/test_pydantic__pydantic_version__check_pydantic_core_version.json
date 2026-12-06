@@ -1,0 +1,105 @@
+{
+ "key": "8e96cb0107e33924d0be3b062626537a2efce891",
+ "module": "claude/pydantic/test_pydantic__pydantic_version__check_pydantic_core_version.py",
+ "target": "pydantic__pydantic.version__check_pydantic_core_version",
+ "target_file": "research_projects/pydantic/pydantic/version.py",
+ "function": "check_pydantic_core_version",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_returns_bool": "passed",
+  "test_installed_versions_are_compatible": "passed",
+  "test_returns_true_when_versions_match": "passed",
+  "test_returns_false_when_versions_differ": "passed",
+  "test_comparison_is_exact_string_match": "passed",
+  "test_empty_installed_version_is_incompatible": "passed",
+  "test_arguments_raise_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 79,
+   "desc": "return None",
+   "status": "collect_error",
+   "killed_by": [
+    "test_returns_bool",
+    "test_installed_versions_are_compatible",
+    "test_returns_true_when_versions_match",
+    "test_returns_false_when_versions_differ",
+    "test_comparison_is_exact_string_match",
+    "test_empty_installed_version_is_incompatible",
+    "test_arguments_raise_type_error"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 79,
+   "desc": "Eq -> Lt",
+   "status": "collect_error",
+   "killed_by": [
+    "test_returns_bool",
+    "test_installed_versions_are_compatible",
+    "test_returns_true_when_versions_match",
+    "test_returns_false_when_versions_differ",
+    "test_comparison_is_exact_string_match",
+    "test_empty_installed_version_is_incompatible",
+    "test_arguments_raise_type_error"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 79,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_false_when_versions_differ",
+    "test_comparison_is_exact_string_match",
+    "test_empty_installed_version_is_incompatible"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 79,
+   "desc": "Eq -> Gt",
+   "status": "collect_error",
+   "killed_by": [
+    "test_returns_bool",
+    "test_installed_versions_are_compatible",
+    "test_returns_true_when_versions_match",
+    "test_returns_false_when_versions_differ",
+    "test_comparison_is_exact_string_match",
+    "test_empty_installed_version_is_incompatible",
+    "test_arguments_raise_type_error"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 79,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 79,
+   "desc": "Eq -> NotEq",
+   "status": "collect_error",
+   "killed_by": [
+    "test_returns_bool",
+    "test_installed_versions_are_compatible",
+    "test_returns_true_when_versions_match",
+    "test_returns_false_when_versions_differ",
+    "test_comparison_is_exact_string_match",
+    "test_empty_installed_version_is_incompatible",
+    "test_arguments_raise_type_error"
+   ]
+  }
+ ],
+ "mutants_generated": 6
+}

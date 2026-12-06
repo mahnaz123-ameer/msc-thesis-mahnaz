@@ -1,0 +1,149 @@
+{
+ "key": "9f9c53886ca8e670d8ff706f5fb47cbc42ff0921",
+ "module": "gemini/httpx/test_httpx__httpx__utils__is_ipv6_hostname.py",
+ "target": "httpx__httpx._utils__is_ipv6_hostname",
+ "target_file": "research_projects/httpx/httpx/_utils.py",
+ "function": "is_ipv6_hostname",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_valid_ipv6_hostnames[0]": "passed",
+  "test_valid_ipv6_hostnames[1]": "passed",
+  "test_valid_ipv6_hostnames[2]": "passed",
+  "test_valid_ipv6_hostnames[3]": "passed",
+  "test_valid_ipv6_hostnames[4]": "passed",
+  "test_valid_ipv6_hostnames[5]": "failed",
+  "test_valid_ipv6_hostnames_with_subnet[0]": "passed",
+  "test_valid_ipv6_hostnames_with_subnet[1]": "passed",
+  "test_valid_ipv6_hostnames_with_subnet[2]": "passed",
+  "test_invalid_ipv6_hostnames[0]": "passed",
+  "test_invalid_ipv6_hostnames[1]": "passed",
+  "test_invalid_ipv6_hostnames[2]": "passed",
+  "test_invalid_ipv6_hostnames[3]": "passed",
+  "test_invalid_ipv6_hostnames[4]": "passed",
+  "test_invalid_ipv6_hostnames[5]": "passed",
+  "test_invalid_ipv6_hostnames[6]": "passed",
+  "test_invalid_ipv6_hostnames[7]": "passed",
+  "test_invalid_ipv6_hostnames[8]": "passed",
+  "test_invalid_ipv4_and_domains_with_subnet[0]": "passed",
+  "test_invalid_ipv4_and_domains_with_subnet[1]": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 239,
+   "desc": "'/' -> 'XX/XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_ipv6_hostnames_with_subnet[0]",
+    "test_valid_ipv6_hostnames_with_subnet[1]",
+    "test_valid_ipv6_hostnames_with_subnet[2]"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 239,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_ipv6_hostnames[0]",
+    "test_valid_ipv6_hostnames[1]",
+    "test_valid_ipv6_hostnames[2]",
+    "test_valid_ipv6_hostnames[3]",
+    "test_valid_ipv6_hostnames[4]",
+    "test_valid_ipv6_hostnames_with_subnet[0]",
+    "test_valid_ipv6_hostnames_with_subnet[1]",
+    "test_valid_ipv6_hostnames_with_subnet[2]"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 239,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_ipv6_hostnames_with_subnet[0]",
+    "test_valid_ipv6_hostnames_with_subnet[1]",
+    "test_valid_ipv6_hostnames_with_subnet[2]"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "RVR",
+   "line": 241,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_ipv6_hostnames[0]",
+    "test_invalid_ipv6_hostnames[1]",
+    "test_invalid_ipv6_hostnames[2]",
+    "test_invalid_ipv6_hostnames[3]",
+    "test_invalid_ipv6_hostnames[4]",
+    "test_invalid_ipv6_hostnames[5]",
+    "test_invalid_ipv6_hostnames[6]",
+    "test_invalid_ipv6_hostnames[7]",
+    "test_invalid_ipv6_hostnames[8]",
+    "test_invalid_ipv4_and_domains_with_subnet[0]",
+    "test_invalid_ipv4_and_domains_with_subnet[1]"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 241,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_ipv6_hostnames[0]",
+    "test_invalid_ipv6_hostnames[1]",
+    "test_invalid_ipv6_hostnames[2]",
+    "test_invalid_ipv6_hostnames[3]",
+    "test_invalid_ipv6_hostnames[4]",
+    "test_invalid_ipv6_hostnames[5]",
+    "test_invalid_ipv6_hostnames[6]",
+    "test_invalid_ipv6_hostnames[7]",
+    "test_invalid_ipv6_hostnames[8]",
+    "test_invalid_ipv4_and_domains_with_subnet[0]",
+    "test_invalid_ipv4_and_domains_with_subnet[1]"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "RVR",
+   "line": 242,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_ipv6_hostnames[0]",
+    "test_valid_ipv6_hostnames[1]",
+    "test_valid_ipv6_hostnames[2]",
+    "test_valid_ipv6_hostnames[3]",
+    "test_valid_ipv6_hostnames[4]",
+    "test_valid_ipv6_hostnames_with_subnet[0]",
+    "test_valid_ipv6_hostnames_with_subnet[1]",
+    "test_valid_ipv6_hostnames_with_subnet[2]"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 242,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_ipv6_hostnames[0]",
+    "test_valid_ipv6_hostnames[1]",
+    "test_valid_ipv6_hostnames[2]",
+    "test_valid_ipv6_hostnames[3]",
+    "test_valid_ipv6_hostnames[4]",
+    "test_valid_ipv6_hostnames_with_subnet[0]",
+    "test_valid_ipv6_hostnames_with_subnet[1]",
+    "test_valid_ipv6_hostnames_with_subnet[2]"
+   ]
+  }
+ ],
+ "mutants_generated": 7
+}

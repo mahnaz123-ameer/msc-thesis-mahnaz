@@ -1,0 +1,194 @@
+{
+ "key": "fee8feb6d8702a44a77a5d1f282f8f969c8ff033",
+ "module": "gemini/01_university_management/test_01_university_management__fees__calculate_library_fine.py",
+ "target": "01_university_management__fees__calculate_library_fine",
+ "target_file": "research_projects/01_university_management/fees.py",
+ "function": "calculate_library_fine",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_zero_days_overdue": "passed",
+  "test_normal_days_overdue": "passed",
+  "test_custom_fine_per_day": "passed",
+  "test_fine_reaches_maximum_cap": "passed",
+  "test_fine_exceeds_maximum_cap": "passed",
+  "test_custom_maximum_cap": "passed",
+  "test_negative_days_overdue": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 99,
+   "desc": "10 -> 11",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_days_overdue"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 99,
+   "desc": "10 -> 9",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_days_overdue",
+    "test_fine_reaches_maximum_cap"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 99,
+   "desc": "500 -> 501",
+   "status": "ok",
+   "killed_by": [
+    "test_fine_exceeds_maximum_cap"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 99,
+   "desc": "500 -> 499",
+   "status": "ok",
+   "killed_by": [
+    "test_fine_reaches_maximum_cap",
+    "test_fine_exceeds_maximum_cap"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "COI",
+   "line": 101,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_days_overdue",
+    "test_normal_days_overdue",
+    "test_custom_fine_per_day",
+    "test_fine_reaches_maximum_cap",
+    "test_fine_exceeds_maximum_cap",
+    "test_custom_maximum_cap",
+    "test_negative_days_overdue"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 101,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_days_overdue"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 101,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_days_overdue",
+    "test_custom_fine_per_day",
+    "test_fine_reaches_maximum_cap",
+    "test_fine_exceeds_maximum_cap",
+    "test_custom_maximum_cap",
+    "test_negative_days_overdue"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 101,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_days_overdue",
+    "test_normal_days_overdue",
+    "test_custom_fine_per_day",
+    "test_fine_reaches_maximum_cap",
+    "test_fine_exceeds_maximum_cap",
+    "test_custom_maximum_cap",
+    "test_negative_days_overdue"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 101,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_days_overdue",
+    "test_negative_days_overdue"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 101,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_days_overdue",
+    "test_custom_fine_per_day",
+    "test_fine_reaches_maximum_cap",
+    "test_fine_exceeds_maximum_cap",
+    "test_custom_maximum_cap"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 101,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_days_overdue"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 101,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_days_overdue"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "RVR",
+   "line": 103,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_days_overdue",
+    "test_normal_days_overdue",
+    "test_custom_fine_per_day",
+    "test_fine_reaches_maximum_cap",
+    "test_fine_exceeds_maximum_cap",
+    "test_custom_maximum_cap"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "AOR",
+   "line": 103,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_days_overdue",
+    "test_custom_fine_per_day",
+    "test_fine_reaches_maximum_cap",
+    "test_fine_exceeds_maximum_cap",
+    "test_custom_maximum_cap"
+   ]
+  }
+ ],
+ "mutants_generated": 14
+}

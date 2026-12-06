@@ -1,0 +1,113 @@
+{
+ "key": "cc7e13efb97a4e004c9694ee7d22cef589cf651b",
+ "module": "gemini/01_university_management/test_01_university_management__grades__is_on_probation.py",
+ "target": "01_university_management__grades__is_on_probation",
+ "target_file": "research_projects/01_university_management/grades.py",
+ "function": "is_on_probation",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_is_on_probation_below_threshold": "passed",
+  "test_is_on_probation_at_threshold": "passed",
+  "test_is_on_probation_above_threshold": "passed",
+  "test_is_on_probation_edge_negative": "passed",
+  "test_is_on_probation_invalid_types": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 159,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_is_on_probation_below_threshold",
+    "test_is_on_probation_at_threshold",
+    "test_is_on_probation_above_threshold",
+    "test_is_on_probation_edge_negative",
+    "test_is_on_probation_invalid_types"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 159,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_is_on_probation_at_threshold"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 159,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_is_on_probation_below_threshold",
+    "test_is_on_probation_above_threshold",
+    "test_is_on_probation_edge_negative"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 159,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_is_on_probation_below_threshold",
+    "test_is_on_probation_at_threshold",
+    "test_is_on_probation_above_threshold",
+    "test_is_on_probation_edge_negative"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 159,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_is_on_probation_below_threshold",
+    "test_is_on_probation_at_threshold",
+    "test_is_on_probation_edge_negative",
+    "test_is_on_probation_invalid_types"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 159,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_is_on_probation_above_threshold",
+    "test_is_on_probation_invalid_types"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 159,
+   "desc": "2.0 -> 3.0",
+   "status": "ok",
+   "killed_by": [
+    "test_is_on_probation_at_threshold",
+    "test_is_on_probation_above_threshold"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 159,
+   "desc": "2.0 -> 1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_is_on_probation_below_threshold"
+   ]
+  }
+ ],
+ "mutants_generated": 8
+}

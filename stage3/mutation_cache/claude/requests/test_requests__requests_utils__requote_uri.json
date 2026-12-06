@@ -1,0 +1,77 @@
+{
+ "key": "78b27b40f668f641863a9d9cd423abb929fa34d9",
+ "module": "claude/requests/test_requests__requests_utils__requote_uri.py",
+ "target": "requests__requests.utils__requote_uri",
+ "target_file": "research_projects/requests/src/requests/utils.py",
+ "function": "requote_uri",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_simple_uri_unchanged": "passed",
+  "test_space_is_quoted": "passed",
+  "test_already_quoted_not_double_quoted": "passed",
+  "test_idempotent": "passed",
+  "test_unreserved_percent_escape_is_unquoted": "passed",
+  "test_unreserved_letter_escape_is_unquoted": "passed",
+  "test_reserved_percent_escape_preserved": "passed",
+  "test_reserved_characters_not_quoted": "passed",
+  "test_non_ascii_is_utf8_quoted": "passed",
+  "test_invalid_percent_escape_is_quoted": "passed",
+  "test_trailing_percent_quoted_when_invalid": "passed",
+  "test_empty_string": "passed",
+  "test_returns_str": "passed",
+  "test_none_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 712,
+   "desc": "\"!#$%&'()*+,/:;=?@[]~\" -> \"XX!#$%&'()*+,/:;=?@[]~XX\"",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 713,
+   "desc": "\"!#$&'()*+,/:;=?@[]~\" -> \"XX!#$&'()*+,/:;=?@[]~XX\"",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 718,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_simple_uri_unchanged",
+    "test_space_is_quoted",
+    "test_already_quoted_not_double_quoted",
+    "test_unreserved_percent_escape_is_unquoted",
+    "test_unreserved_letter_escape_is_unquoted",
+    "test_reserved_percent_escape_preserved",
+    "test_reserved_characters_not_quoted",
+    "test_non_ascii_is_utf8_quoted",
+    "test_invalid_percent_escape_is_quoted",
+    "test_trailing_percent_quoted_when_invalid",
+    "test_empty_string",
+    "test_returns_str",
+    "test_none_raises"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "RVR",
+   "line": 723,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_percent_escape_is_quoted",
+    "test_trailing_percent_quoted_when_invalid"
+   ]
+  }
+ ],
+ "mutants_generated": 4
+}

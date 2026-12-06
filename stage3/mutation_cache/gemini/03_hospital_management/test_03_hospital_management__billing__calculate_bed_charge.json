@@ -1,0 +1,342 @@
+{
+ "key": "2da7d8f6d3a2e2a5fe693ee365e9457f831d89b5",
+ "module": "gemini/03_hospital_management/test_03_hospital_management__billing__calculate_bed_charge.py",
+ "target": "03_hospital_management__billing__calculate_bed_charge",
+ "target_file": "research_projects/03_hospital_management/billing.py",
+ "function": "calculate_bed_charge",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_calculate_bed_charge_normal[0]": "passed",
+  "test_calculate_bed_charge_normal[1]": "passed",
+  "test_calculate_bed_charge_normal[2]": "passed",
+  "test_calculate_bed_charge_normal[3]": "passed",
+  "test_calculate_bed_charge_normal[4]": "passed",
+  "test_calculate_bed_charge_zero_days": "passed",
+  "test_calculate_bed_charge_negative_days": "passed",
+  "test_calculate_bed_charge_invalid_ward": "passed",
+  "test_calculate_bed_charge_invalid_types": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 21,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_bed_charge_normal[0]",
+    "test_calculate_bed_charge_normal[1]",
+    "test_calculate_bed_charge_normal[2]",
+    "test_calculate_bed_charge_normal[3]",
+    "test_calculate_bed_charge_normal[4]",
+    "test_calculate_bed_charge_zero_days",
+    "test_calculate_bed_charge_negative_days",
+    "test_calculate_bed_charge_invalid_types"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 21,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_bed_charge_zero_days"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 21,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_bed_charge_normal[0]",
+    "test_calculate_bed_charge_normal[1]",
+    "test_calculate_bed_charge_normal[2]",
+    "test_calculate_bed_charge_normal[3]",
+    "test_calculate_bed_charge_normal[4]",
+    "test_calculate_bed_charge_negative_days",
+    "test_calculate_bed_charge_invalid_types"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 21,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_bed_charge_normal[0]",
+    "test_calculate_bed_charge_normal[1]",
+    "test_calculate_bed_charge_normal[2]",
+    "test_calculate_bed_charge_normal[3]",
+    "test_calculate_bed_charge_normal[4]",
+    "test_calculate_bed_charge_zero_days",
+    "test_calculate_bed_charge_negative_days",
+    "test_calculate_bed_charge_invalid_types"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 21,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_bed_charge_zero_days",
+    "test_calculate_bed_charge_negative_days",
+    "test_calculate_bed_charge_invalid_types"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 21,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_bed_charge_normal[0]",
+    "test_calculate_bed_charge_normal[1]",
+    "test_calculate_bed_charge_normal[2]",
+    "test_calculate_bed_charge_normal[3]",
+    "test_calculate_bed_charge_normal[4]"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 21,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_bed_charge_zero_days"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 21,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_bed_charge_negative_days"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 23,
+   "desc": "'general' -> 'XXgeneralXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_bed_charge_normal[0]",
+    "test_calculate_bed_charge_zero_days"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 23,
+   "desc": "'semi_private' -> 'XXsemi_privateXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_bed_charge_normal[1]"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 23,
+   "desc": "'private' -> 'XXprivateXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_bed_charge_normal[2]"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 23,
+   "desc": "'icu' -> 'XXicuXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_bed_charge_normal[3]",
+    "test_calculate_bed_charge_zero_days"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 23,
+   "desc": "'nicu' -> 'XXnicuXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_bed_charge_normal[4]"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 23,
+   "desc": "1000 -> 1001",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_bed_charge_normal[0]"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 23,
+   "desc": "1000 -> 999",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_bed_charge_normal[0]"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 23,
+   "desc": "2500 -> 2501",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_bed_charge_normal[1]"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 23,
+   "desc": "2500 -> 2499",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_bed_charge_normal[1]"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 23,
+   "desc": "5000 -> 5001",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_bed_charge_normal[2]"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 23,
+   "desc": "5000 -> 4999",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_bed_charge_normal[2]"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 23,
+   "desc": "15000 -> 15001",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_bed_charge_normal[3]"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 23,
+   "desc": "15000 -> 14999",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_bed_charge_normal[3]"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 23,
+   "desc": "20000 -> 20001",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_bed_charge_normal[4]"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 23,
+   "desc": "20000 -> 19999",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_bed_charge_normal[4]"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "COI",
+   "line": 24,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_bed_charge_normal[0]",
+    "test_calculate_bed_charge_normal[1]",
+    "test_calculate_bed_charge_normal[2]",
+    "test_calculate_bed_charge_normal[3]",
+    "test_calculate_bed_charge_normal[4]",
+    "test_calculate_bed_charge_zero_days",
+    "test_calculate_bed_charge_invalid_ward"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "ROR",
+   "line": 24,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_bed_charge_normal[0]",
+    "test_calculate_bed_charge_normal[1]",
+    "test_calculate_bed_charge_normal[2]",
+    "test_calculate_bed_charge_normal[3]",
+    "test_calculate_bed_charge_normal[4]",
+    "test_calculate_bed_charge_zero_days",
+    "test_calculate_bed_charge_invalid_ward"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "RVR",
+   "line": 26,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_bed_charge_normal[0]",
+    "test_calculate_bed_charge_normal[1]",
+    "test_calculate_bed_charge_normal[2]",
+    "test_calculate_bed_charge_normal[3]",
+    "test_calculate_bed_charge_normal[4]",
+    "test_calculate_bed_charge_zero_days"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "AOR",
+   "line": 26,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_bed_charge_normal[0]",
+    "test_calculate_bed_charge_normal[1]",
+    "test_calculate_bed_charge_normal[2]",
+    "test_calculate_bed_charge_normal[4]",
+    "test_calculate_bed_charge_zero_days"
+   ]
+  }
+ ],
+ "mutants_generated": 27
+}

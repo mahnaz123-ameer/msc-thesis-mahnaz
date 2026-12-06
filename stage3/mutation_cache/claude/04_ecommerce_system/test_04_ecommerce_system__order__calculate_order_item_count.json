@@ -1,0 +1,198 @@
+{
+ "key": "719b12731103e25d8cb97b180bdc27bf11192f52",
+ "module": "claude/04_ecommerce_system/test_04_ecommerce_system__order__calculate_order_item_count.py",
+ "target": "04_ecommerce_system__order__calculate_order_item_count",
+ "target_file": "research_projects/04_ecommerce_system/order.py",
+ "function": "calculate_order_item_count",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_sums_quantities": "passed",
+  "test_missing_quantity_defaults_to_one": "passed",
+  "test_empty_items_returns_zero": "passed",
+  "test_none_order_returns_zero": "passed",
+  "test_empty_order_returns_zero": "passed",
+  "test_order_without_items_key_returns_zero": "passed",
+  "test_zero_quantity_items": "passed",
+  "test_single_item": "passed",
+  "test_items_not_dict_raises": "passed",
+  "test_non_numeric_quantity_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 87,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_sums_quantities",
+    "test_missing_quantity_defaults_to_one",
+    "test_none_order_returns_zero",
+    "test_empty_order_returns_zero",
+    "test_order_without_items_key_returns_zero",
+    "test_single_item",
+    "test_items_not_dict_raises",
+    "test_non_numeric_quantity_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 87,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_none_order_returns_zero",
+    "test_order_without_items_key_returns_zero"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "UOD",
+   "line": 87,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_sums_quantities",
+    "test_missing_quantity_defaults_to_one",
+    "test_none_order_returns_zero",
+    "test_single_item",
+    "test_items_not_dict_raises",
+    "test_non_numeric_quantity_raises"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 87,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_sums_quantities",
+    "test_missing_quantity_defaults_to_one",
+    "test_order_without_items_key_returns_zero",
+    "test_single_item",
+    "test_items_not_dict_raises",
+    "test_non_numeric_quantity_raises"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 87,
+   "desc": "'items' -> 'XXitemsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_sums_quantities",
+    "test_missing_quantity_defaults_to_one",
+    "test_single_item",
+    "test_items_not_dict_raises",
+    "test_non_numeric_quantity_raises"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "RVR",
+   "line": 88,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_none_order_returns_zero",
+    "test_empty_order_returns_zero",
+    "test_order_without_items_key_returns_zero"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 88,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_none_order_returns_zero",
+    "test_empty_order_returns_zero",
+    "test_order_without_items_key_returns_zero"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 88,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_none_order_returns_zero",
+    "test_empty_order_returns_zero",
+    "test_order_without_items_key_returns_zero"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "RVR",
+   "line": 89,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_sums_quantities",
+    "test_missing_quantity_defaults_to_one",
+    "test_empty_items_returns_zero",
+    "test_zero_quantity_items",
+    "test_single_item",
+    "test_items_not_dict_raises",
+    "test_non_numeric_quantity_raises"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 89,
+   "desc": "'quantity' -> 'XXquantityXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_sums_quantities",
+    "test_missing_quantity_defaults_to_one",
+    "test_zero_quantity_items",
+    "test_single_item",
+    "test_non_numeric_quantity_raises"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 89,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_missing_quantity_defaults_to_one"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 89,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_missing_quantity_defaults_to_one"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 89,
+   "desc": "'items' -> 'XXitemsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_sums_quantities",
+    "test_missing_quantity_defaults_to_one",
+    "test_empty_items_returns_zero",
+    "test_zero_quantity_items",
+    "test_single_item",
+    "test_items_not_dict_raises",
+    "test_non_numeric_quantity_raises"
+   ]
+  }
+ ],
+ "mutants_generated": 13
+}

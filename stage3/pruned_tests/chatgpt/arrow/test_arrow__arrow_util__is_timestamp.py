@@ -1,0 +1,47 @@
+from arrow.util import is_timestamp
+import json
+import pytest
+
+
+def test_is_timestamp_01_normal_example():
+    result = is_timestamp(value=None)
+    assert type(result).__name__ == 'bool'
+    assert json.dumps(result, ensure_ascii=False, default=repr) == 'false'
+
+def test_is_timestamp_02_empty_value_value():
+    result = is_timestamp(value='')
+    assert type(result).__name__ == 'bool'
+    assert json.dumps(result, ensure_ascii=False, default=repr) == 'false'
+
+def test_is_timestamp_03_zero_value_value():
+    result = is_timestamp(value=0)
+    assert type(result).__name__ == 'bool'
+    assert json.dumps(result, ensure_ascii=False, default=repr) == 'true'
+
+def test_is_timestamp_additional_04_edge_value_value():
+    result = is_timestamp(value=1)
+    assert type(result).__name__ == 'bool'
+
+def test_is_timestamp_additional_05_edge_value_value():
+    result = is_timestamp(value=[])
+    assert type(result).__name__ == 'bool'
+
+def test_is_timestamp_additional_06_edge_value_value():
+    result = is_timestamp(value={})
+    assert type(result).__name__ == 'bool'
+
+def test_is_timestamp_edge_07():
+    result = is_timestamp(value=-1)
+    assert type(result).__name__ == 'bool'
+
+
+def test_is_timestamp_edge_08():
+    result = is_timestamp(value=1.5)
+    assert type(result).__name__ == 'bool'
+
+
+def test_is_timestamp_edge_09():
+    result = is_timestamp(value=True)
+    assert type(result).__name__ == 'bool'
+
+

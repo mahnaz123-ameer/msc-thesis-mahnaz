@@ -1,0 +1,108 @@
+{
+ "key": "c61797438d6e2f293920ad1c24db5fa64a3bd759",
+ "module": "claude/pydantic/test_pydantic__pydantic__internal__fields__is_valid_privateattr_name.py",
+ "target": "pydantic__pydantic._internal._fields__is_valid_privateattr_name",
+ "target_file": "research_projects/pydantic/pydantic/_internal/_fields.py",
+ "function": "is_valid_privateattr_name",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_single_underscore_prefix_is_valid": "passed",
+  "test_single_underscore_with_trailing_underscore_is_valid": "passed",
+  "test_lone_underscore_is_valid": "passed",
+  "test_double_underscore_prefix_is_invalid": "passed",
+  "test_dunder_name_is_invalid": "passed",
+  "test_double_underscore_only_is_invalid": "passed",
+  "test_triple_underscore_is_invalid": "passed",
+  "test_public_name_is_invalid": "passed",
+  "test_trailing_underscore_only_is_invalid": "passed",
+  "test_empty_string_is_invalid": "passed",
+  "test_non_string_raises_attribute_error[0]": "passed",
+  "test_non_string_raises_attribute_error[1]": "passed",
+  "test_non_string_raises_attribute_error[2]": "passed",
+  "test_non_string_raises_attribute_error[3]": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 800,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_single_underscore_prefix_is_valid",
+    "test_single_underscore_with_trailing_underscore_is_valid",
+    "test_lone_underscore_is_valid",
+    "test_double_underscore_prefix_is_invalid",
+    "test_dunder_name_is_invalid",
+    "test_double_underscore_only_is_invalid",
+    "test_triple_underscore_is_invalid",
+    "test_public_name_is_invalid",
+    "test_trailing_underscore_only_is_invalid",
+    "test_empty_string_is_invalid",
+    "test_non_string_raises_attribute_error[0]",
+    "test_non_string_raises_attribute_error[1]",
+    "test_non_string_raises_attribute_error[2]",
+    "test_non_string_raises_attribute_error[3]"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 800,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_double_underscore_prefix_is_invalid",
+    "test_dunder_name_is_invalid",
+    "test_double_underscore_only_is_invalid",
+    "test_triple_underscore_is_invalid",
+    "test_public_name_is_invalid",
+    "test_trailing_underscore_only_is_invalid",
+    "test_empty_string_is_invalid"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 800,
+   "desc": "'_' -> 'XX_XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_single_underscore_prefix_is_valid",
+    "test_single_underscore_with_trailing_underscore_is_valid",
+    "test_lone_underscore_is_valid"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "UOD",
+   "line": 800,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_single_underscore_prefix_is_valid",
+    "test_single_underscore_with_trailing_underscore_is_valid",
+    "test_lone_underscore_is_valid",
+    "test_double_underscore_prefix_is_invalid",
+    "test_dunder_name_is_invalid",
+    "test_double_underscore_only_is_invalid",
+    "test_triple_underscore_is_invalid"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 800,
+   "desc": "'__' -> 'XX__XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_double_underscore_prefix_is_invalid",
+    "test_dunder_name_is_invalid",
+    "test_double_underscore_only_is_invalid",
+    "test_triple_underscore_is_invalid"
+   ]
+  }
+ ],
+ "mutants_generated": 5
+}

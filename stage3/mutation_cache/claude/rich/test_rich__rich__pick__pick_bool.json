@@ -1,0 +1,87 @@
+{
+ "key": "280406b46d34007da3bb9bcb11d6c3b0c59105d3",
+ "module": "claude/rich/test_rich__rich__pick__pick_bool.py",
+ "target": "rich__rich._pick__pick_bool",
+ "target_file": "research_projects/rich/rich/_pick.py",
+ "function": "pick_bool",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_single_true": "passed",
+  "test_single_false": "passed",
+  "test_first_non_none_true": "passed",
+  "test_first_non_none_false": "passed",
+  "test_first_value_wins": "passed",
+  "test_all_none_returns_false": "passed",
+  "test_single_none_returns_false": "passed",
+  "test_many_nones_then_value": "passed",
+  "test_no_values_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 10,
+   "desc": "'1 or more values required' -> 'XX1 or more values requiredXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "COI",
+   "line": 12,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_first_non_none_true",
+    "test_first_non_none_false",
+    "test_first_value_wins",
+    "test_all_none_returns_false",
+    "test_single_none_returns_false",
+    "test_many_nones_then_value"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 12,
+   "desc": "IsNot -> Is",
+   "status": "ok",
+   "killed_by": [
+    "test_first_non_none_true",
+    "test_first_non_none_false",
+    "test_first_value_wins",
+    "test_all_none_returns_false",
+    "test_single_none_returns_false",
+    "test_many_nones_then_value"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "RVR",
+   "line": 13,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_single_true",
+    "test_single_false",
+    "test_first_non_none_true",
+    "test_first_non_none_false",
+    "test_first_value_wins",
+    "test_many_nones_then_value"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 14,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_all_none_returns_false",
+    "test_single_none_returns_false"
+   ]
+  }
+ ],
+ "mutants_generated": 5
+}

@@ -1,0 +1,200 @@
+{
+ "key": "54b8a19b5518fb2703f3ccd123a6398e18865288",
+ "module": "claude/05_ride_sharing/test_05_ride_sharing__driver__is_rating_below_threshold.py",
+ "target": "05_ride_sharing__driver__is_rating_below_threshold",
+ "target_file": "research_projects/05_ride_sharing/driver.py",
+ "function": "is_rating_below_threshold",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_rating_below_default_threshold_returns_true": "passed",
+  "test_rating_above_default_threshold_returns_false": "passed",
+  "test_rating_equal_to_default_threshold_returns_false": "passed",
+  "test_rating_just_below_threshold_returns_true": "passed",
+  "test_custom_threshold_higher": "passed",
+  "test_custom_threshold_lower": "passed",
+  "test_custom_threshold_equal": "passed",
+  "test_no_rating_returns_false": "passed",
+  "test_no_rating_returns_false_even_with_high_threshold": "passed",
+  "test_zero_average_is_below_threshold": "passed",
+  "test_zero_average_with_zero_threshold": "passed",
+  "test_passes_arguments_to_get_average_rating": "passed",
+  "test_non_numeric_threshold_raises_type_error": "passed",
+  "test_real_helper_unknown_driver_returns_false": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 143,
+   "desc": "3.5 -> 4.5",
+   "status": "ok",
+   "killed_by": [
+    "test_rating_equal_to_default_threshold_returns_false"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 143,
+   "desc": "3.5 -> 2.5",
+   "status": "ok",
+   "killed_by": [
+    "test_rating_below_default_threshold_returns_true",
+    "test_rating_just_below_threshold_returns_true"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 146,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_rating_below_default_threshold_returns_true",
+    "test_rating_just_below_threshold_returns_true",
+    "test_custom_threshold_higher",
+    "test_no_rating_returns_false",
+    "test_no_rating_returns_false_even_with_high_threshold",
+    "test_zero_average_is_below_threshold",
+    "test_non_numeric_threshold_raises_type_error",
+    "test_real_helper_unknown_driver_returns_false"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 146,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": [
+    "test_rating_below_default_threshold_returns_true",
+    "test_rating_just_below_threshold_returns_true",
+    "test_custom_threshold_higher",
+    "test_no_rating_returns_false",
+    "test_no_rating_returns_false_even_with_high_threshold",
+    "test_zero_average_is_below_threshold",
+    "test_non_numeric_threshold_raises_type_error",
+    "test_real_helper_unknown_driver_returns_false"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 147,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_no_rating_returns_false",
+    "test_no_rating_returns_false_even_with_high_threshold",
+    "test_real_helper_unknown_driver_returns_false"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 147,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_no_rating_returns_false",
+    "test_no_rating_returns_false_even_with_high_threshold",
+    "test_real_helper_unknown_driver_returns_false"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "RVR",
+   "line": 148,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_rating_below_default_threshold_returns_true",
+    "test_rating_above_default_threshold_returns_false",
+    "test_rating_equal_to_default_threshold_returns_false",
+    "test_rating_just_below_threshold_returns_true",
+    "test_custom_threshold_higher",
+    "test_custom_threshold_lower",
+    "test_custom_threshold_equal",
+    "test_zero_average_is_below_threshold",
+    "test_zero_average_with_zero_threshold",
+    "test_non_numeric_threshold_raises_type_error"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 148,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_rating_equal_to_default_threshold_returns_false",
+    "test_custom_threshold_equal",
+    "test_zero_average_with_zero_threshold"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 148,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_rating_below_default_threshold_returns_true",
+    "test_rating_above_default_threshold_returns_false",
+    "test_rating_just_below_threshold_returns_true",
+    "test_custom_threshold_higher",
+    "test_custom_threshold_lower",
+    "test_zero_average_is_below_threshold"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 148,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_rating_below_default_threshold_returns_true",
+    "test_rating_above_default_threshold_returns_false",
+    "test_rating_equal_to_default_threshold_returns_false",
+    "test_rating_just_below_threshold_returns_true",
+    "test_custom_threshold_higher",
+    "test_custom_threshold_lower",
+    "test_custom_threshold_equal",
+    "test_zero_average_is_below_threshold",
+    "test_zero_average_with_zero_threshold"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 148,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_rating_below_default_threshold_returns_true",
+    "test_rating_equal_to_default_threshold_returns_false",
+    "test_rating_just_below_threshold_returns_true",
+    "test_custom_threshold_higher",
+    "test_custom_threshold_equal",
+    "test_zero_average_is_below_threshold",
+    "test_zero_average_with_zero_threshold",
+    "test_non_numeric_threshold_raises_type_error"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 148,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_rating_above_default_threshold_returns_false",
+    "test_custom_threshold_lower",
+    "test_non_numeric_threshold_raises_type_error"
+   ]
+  }
+ ],
+ "mutants_generated": 12
+}

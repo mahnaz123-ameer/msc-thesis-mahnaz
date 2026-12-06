@@ -1,0 +1,260 @@
+{
+ "key": "308f46b6a5ac3a6e80df6829f5e0919ac42c1b94",
+ "module": "claude/04_ecommerce_system/test_04_ecommerce_system__delivery__calculate_cod_charge.py",
+ "target": "04_ecommerce_system__delivery__calculate_cod_charge",
+ "target_file": "research_projects/04_ecommerce_system/delivery.py",
+ "function": "calculate_cod_charge",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_cod_default_percent": "passed",
+  "test_cod_default_percent_small_order": "passed",
+  "test_cod_custom_percent": "passed",
+  "test_cod_custom_percent_keyword": "passed",
+  "test_cod_zero_percent": "passed",
+  "test_cod_tiny_order_rounds_to_zero": "passed",
+  "test_cod_rounded_to_two_decimals": "passed",
+  "test_cod_zero_total_returns_none": "passed",
+  "test_cod_negative_total_returns_none": "passed",
+  "test_cod_string_total_raises": "passed",
+  "test_cod_none_total_raises": "passed",
+  "test_cod_string_percent_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 63,
+   "desc": "1.5 -> 2.5",
+   "status": "ok",
+   "killed_by": [
+    "test_cod_default_percent",
+    "test_cod_default_percent_small_order",
+    "test_cod_rounded_to_two_decimals"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 63,
+   "desc": "1.5 -> 0.5",
+   "status": "ok",
+   "killed_by": [
+    "test_cod_default_percent",
+    "test_cod_default_percent_small_order",
+    "test_cod_rounded_to_two_decimals"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 65,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_cod_default_percent",
+    "test_cod_default_percent_small_order",
+    "test_cod_custom_percent",
+    "test_cod_custom_percent_keyword",
+    "test_cod_zero_percent",
+    "test_cod_tiny_order_rounds_to_zero",
+    "test_cod_rounded_to_two_decimals",
+    "test_cod_zero_total_returns_none",
+    "test_cod_negative_total_returns_none",
+    "test_cod_string_percent_raises"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 65,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_cod_zero_total_returns_none"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 65,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_cod_default_percent",
+    "test_cod_default_percent_small_order",
+    "test_cod_custom_percent",
+    "test_cod_custom_percent_keyword",
+    "test_cod_zero_percent",
+    "test_cod_tiny_order_rounds_to_zero",
+    "test_cod_rounded_to_two_decimals",
+    "test_cod_zero_total_returns_none",
+    "test_cod_negative_total_returns_none",
+    "test_cod_string_percent_raises"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 65,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_cod_default_percent",
+    "test_cod_default_percent_small_order",
+    "test_cod_custom_percent",
+    "test_cod_custom_percent_keyword",
+    "test_cod_zero_percent",
+    "test_cod_tiny_order_rounds_to_zero",
+    "test_cod_rounded_to_two_decimals",
+    "test_cod_negative_total_returns_none",
+    "test_cod_string_percent_raises"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 65,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_cod_negative_total_returns_none"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 65,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_cod_default_percent",
+    "test_cod_default_percent_small_order",
+    "test_cod_custom_percent",
+    "test_cod_custom_percent_keyword",
+    "test_cod_zero_percent",
+    "test_cod_tiny_order_rounds_to_zero",
+    "test_cod_rounded_to_two_decimals",
+    "test_cod_zero_total_returns_none",
+    "test_cod_string_total_raises",
+    "test_cod_none_total_raises",
+    "test_cod_string_percent_raises"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 65,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_cod_tiny_order_rounds_to_zero"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 65,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_cod_zero_total_returns_none"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "RVR",
+   "line": 67,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_cod_default_percent",
+    "test_cod_default_percent_small_order",
+    "test_cod_custom_percent",
+    "test_cod_custom_percent_keyword",
+    "test_cod_zero_percent",
+    "test_cod_tiny_order_rounds_to_zero",
+    "test_cod_rounded_to_two_decimals",
+    "test_cod_string_percent_raises"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "AOR",
+   "line": 67,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_cod_default_percent",
+    "test_cod_default_percent_small_order",
+    "test_cod_custom_percent",
+    "test_cod_custom_percent_keyword",
+    "test_cod_zero_percent",
+    "test_cod_tiny_order_rounds_to_zero",
+    "test_cod_rounded_to_two_decimals"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "AOR",
+   "line": 67,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_cod_default_percent",
+    "test_cod_default_percent_small_order",
+    "test_cod_custom_percent",
+    "test_cod_custom_percent_keyword",
+    "test_cod_tiny_order_rounds_to_zero",
+    "test_cod_rounded_to_two_decimals"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 67,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_cod_default_percent",
+    "test_cod_default_percent_small_order",
+    "test_cod_custom_percent",
+    "test_cod_custom_percent_keyword",
+    "test_cod_rounded_to_two_decimals"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 67,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_cod_default_percent",
+    "test_cod_default_percent_small_order",
+    "test_cod_custom_percent",
+    "test_cod_custom_percent_keyword",
+    "test_cod_rounded_to_two_decimals"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 67,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_cod_rounded_to_two_decimals"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 67,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 17
+}

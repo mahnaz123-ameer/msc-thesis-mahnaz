@@ -1,0 +1,221 @@
+{
+ "key": "9b0c3acafc523fef29840b17755d0a04b923de82",
+ "module": "chatgpt/04_ecommerce_system/test_04_ecommerce_system__product__update_stock.py",
+ "target": "04_ecommerce_system__product__update_stock",
+ "target_file": "research_projects/04_ecommerce_system/product.py",
+ "function": "update_stock",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_update_stock_01_normal_example": "passed",
+  "test_update_stock_02_empty_products": "passed",
+  "test_update_stock_03_none_input_products": "passed",
+  "test_update_stock_04_unmatched_key_products": "passed",
+  "test_update_stock_05_empty_string_product_id": "passed",
+  "test_update_stock_06_missing_value_product_id": "passed",
+  "test_update_stock_07_none_input_product_id": "passed",
+  "test_update_stock_08_alternate_value_product_id": "passed",
+  "test_update_stock_09_zero_quantity_change": "passed",
+  "test_update_stock_10_one_quantity_change": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 103,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_update_stock_02_empty_products",
+    "test_update_stock_04_unmatched_key_products",
+    "test_update_stock_05_empty_string_product_id",
+    "test_update_stock_06_missing_value_product_id",
+    "test_update_stock_07_none_input_product_id",
+    "test_update_stock_08_alternate_value_product_id"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 103,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_update_stock_02_empty_products",
+    "test_update_stock_04_unmatched_key_products",
+    "test_update_stock_05_empty_string_product_id",
+    "test_update_stock_06_missing_value_product_id",
+    "test_update_stock_07_none_input_product_id",
+    "test_update_stock_08_alternate_value_product_id"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 104,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_update_stock_02_empty_products",
+    "test_update_stock_04_unmatched_key_products",
+    "test_update_stock_05_empty_string_product_id",
+    "test_update_stock_06_missing_value_product_id",
+    "test_update_stock_07_none_input_product_id",
+    "test_update_stock_08_alternate_value_product_id"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 104,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 104,
+   "desc": "'Product not found' -> 'XXProduct not foundXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "AOR",
+   "line": 105,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 105,
+   "desc": "'stock' -> 'XXstockXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_update_stock_01_normal_example",
+    "test_update_stock_09_zero_quantity_change",
+    "test_update_stock_10_one_quantity_change"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "COI",
+   "line": 106,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 106,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 106,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 106,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 106,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 106,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 106,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 106,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m015",
+   "op": "RVR",
+   "line": 107,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 107,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 107,
+   "desc": "'Insufficient stock' -> 'XXInsufficient stockXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 108,
+   "desc": "'stock' -> 'XXstockXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m019",
+   "op": "RVR",
+   "line": 109,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_update_stock_01_normal_example",
+    "test_update_stock_09_zero_quantity_change",
+    "test_update_stock_10_one_quantity_change"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 109,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 21
+}

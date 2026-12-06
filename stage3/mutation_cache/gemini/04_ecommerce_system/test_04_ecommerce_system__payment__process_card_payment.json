@@ -1,0 +1,597 @@
+{
+ "key": "3511ddce63f1ca5c4f3cfe02a05c7b0257202e6d",
+ "module": "gemini/04_ecommerce_system/test_04_ecommerce_system__payment__process_card_payment.py",
+ "target": "04_ecommerce_system__payment__process_card_payment",
+ "target_file": "research_projects/04_ecommerce_system/payment.py",
+ "function": "process_card_payment",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_process_card_payment_success_string_card": "passed",
+  "test_process_card_payment_success_float_amount_and_int_card": "passed",
+  "test_process_card_payment_preserves_existing_payments": "passed",
+  "test_process_card_payment_small_positive_amount": "passed",
+  "test_process_card_payment_duplicate_payment_id": "passed",
+  "test_process_card_payment_invalid_amount[0]": "passed",
+  "test_process_card_payment_invalid_amount[1]": "passed",
+  "test_process_card_payment_invalid_amount[2]": "passed",
+  "test_process_card_payment_invalid_amount[3]": "passed",
+  "test_process_card_payment_invalid_amount[4]": "passed",
+  "test_process_card_payment_invalid_card_digits[0]": "passed",
+  "test_process_card_payment_invalid_card_digits[1]": "passed",
+  "test_process_card_payment_invalid_card_digits[2]": "passed",
+  "test_process_card_payment_invalid_card_digits[3]": "passed",
+  "test_process_card_payment_invalid_card_digits[4]": "passed",
+  "test_process_card_payment_invalid_card_digits[5]": "passed",
+  "test_process_card_payment_duplicate_id_checked_before_amount_and_card": "passed",
+  "test_process_card_payment_invalid_amount_checked_before_card": "passed",
+  "test_process_card_payment_invalid_types_raise_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 9,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_process_card_payment_success_string_card",
+    "test_process_card_payment_success_float_amount_and_int_card",
+    "test_process_card_payment_preserves_existing_payments",
+    "test_process_card_payment_small_positive_amount",
+    "test_process_card_payment_duplicate_payment_id",
+    "test_process_card_payment_invalid_amount[0]",
+    "test_process_card_payment_invalid_amount[1]",
+    "test_process_card_payment_invalid_amount[2]",
+    "test_process_card_payment_invalid_amount[3]",
+    "test_process_card_payment_invalid_amount[4]",
+    "test_process_card_payment_invalid_card_digits[0]",
+    "test_process_card_payment_invalid_card_digits[1]",
+    "test_process_card_payment_invalid_card_digits[2]",
+    "test_process_card_payment_invalid_card_digits[3]",
+    "test_process_card_payment_invalid_card_digits[4]",
+    "test_process_card_payment_invalid_card_digits[5]",
+    "test_process_card_payment_duplicate_id_checked_before_amount_and_card",
+    "test_process_card_payment_invalid_amount_checked_before_card",
+    "test_process_card_payment_invalid_types_raise_type_error"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 9,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_process_card_payment_success_string_card",
+    "test_process_card_payment_success_float_amount_and_int_card",
+    "test_process_card_payment_preserves_existing_payments",
+    "test_process_card_payment_small_positive_amount",
+    "test_process_card_payment_duplicate_payment_id",
+    "test_process_card_payment_invalid_amount[0]",
+    "test_process_card_payment_invalid_amount[1]",
+    "test_process_card_payment_invalid_amount[2]",
+    "test_process_card_payment_invalid_amount[3]",
+    "test_process_card_payment_invalid_amount[4]",
+    "test_process_card_payment_invalid_card_digits[0]",
+    "test_process_card_payment_invalid_card_digits[1]",
+    "test_process_card_payment_invalid_card_digits[2]",
+    "test_process_card_payment_invalid_card_digits[3]",
+    "test_process_card_payment_invalid_card_digits[4]",
+    "test_process_card_payment_invalid_card_digits[5]",
+    "test_process_card_payment_duplicate_id_checked_before_amount_and_card",
+    "test_process_card_payment_invalid_amount_checked_before_card",
+    "test_process_card_payment_invalid_types_raise_type_error"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 10,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_process_card_payment_duplicate_payment_id",
+    "test_process_card_payment_duplicate_id_checked_before_amount_and_card"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 10,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_process_card_payment_duplicate_payment_id",
+    "test_process_card_payment_duplicate_id_checked_before_amount_and_card"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 10,
+   "desc": "'Payment ID already exists' -> 'XXPayment ID already existsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_process_card_payment_duplicate_payment_id",
+    "test_process_card_payment_duplicate_id_checked_before_amount_and_card"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 11,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_process_card_payment_success_string_card",
+    "test_process_card_payment_success_float_amount_and_int_card",
+    "test_process_card_payment_preserves_existing_payments",
+    "test_process_card_payment_small_positive_amount",
+    "test_process_card_payment_invalid_amount[0]",
+    "test_process_card_payment_invalid_amount[1]",
+    "test_process_card_payment_invalid_amount[2]",
+    "test_process_card_payment_invalid_amount[3]",
+    "test_process_card_payment_invalid_amount[4]",
+    "test_process_card_payment_invalid_card_digits[0]",
+    "test_process_card_payment_invalid_card_digits[1]",
+    "test_process_card_payment_invalid_card_digits[2]",
+    "test_process_card_payment_invalid_card_digits[3]",
+    "test_process_card_payment_invalid_card_digits[4]",
+    "test_process_card_payment_invalid_card_digits[5]",
+    "test_process_card_payment_invalid_amount_checked_before_card"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 11,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_process_card_payment_invalid_amount[0]",
+    "test_process_card_payment_invalid_amount[1]",
+    "test_process_card_payment_invalid_amount_checked_before_card"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 11,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_process_card_payment_success_string_card",
+    "test_process_card_payment_success_float_amount_and_int_card",
+    "test_process_card_payment_preserves_existing_payments",
+    "test_process_card_payment_small_positive_amount",
+    "test_process_card_payment_invalid_amount[0]",
+    "test_process_card_payment_invalid_amount[1]",
+    "test_process_card_payment_invalid_amount[2]",
+    "test_process_card_payment_invalid_amount[3]",
+    "test_process_card_payment_invalid_amount[4]",
+    "test_process_card_payment_invalid_card_digits[0]",
+    "test_process_card_payment_invalid_card_digits[1]",
+    "test_process_card_payment_invalid_card_digits[2]",
+    "test_process_card_payment_invalid_card_digits[3]",
+    "test_process_card_payment_invalid_card_digits[4]",
+    "test_process_card_payment_invalid_card_digits[5]",
+    "test_process_card_payment_invalid_amount_checked_before_card"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 11,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_process_card_payment_success_string_card",
+    "test_process_card_payment_success_float_amount_and_int_card",
+    "test_process_card_payment_preserves_existing_payments",
+    "test_process_card_payment_small_positive_amount",
+    "test_process_card_payment_invalid_amount[2]",
+    "test_process_card_payment_invalid_amount[3]",
+    "test_process_card_payment_invalid_amount[4]",
+    "test_process_card_payment_invalid_card_digits[0]",
+    "test_process_card_payment_invalid_card_digits[1]",
+    "test_process_card_payment_invalid_card_digits[2]",
+    "test_process_card_payment_invalid_card_digits[3]",
+    "test_process_card_payment_invalid_card_digits[4]",
+    "test_process_card_payment_invalid_card_digits[5]"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 11,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_process_card_payment_invalid_amount[2]",
+    "test_process_card_payment_invalid_amount[3]",
+    "test_process_card_payment_invalid_amount[4]",
+    "test_process_card_payment_invalid_types_raise_type_error"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 11,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_process_card_payment_success_string_card",
+    "test_process_card_payment_success_float_amount_and_int_card",
+    "test_process_card_payment_preserves_existing_payments",
+    "test_process_card_payment_small_positive_amount",
+    "test_process_card_payment_invalid_amount[0]",
+    "test_process_card_payment_invalid_amount[1]",
+    "test_process_card_payment_invalid_card_digits[0]",
+    "test_process_card_payment_invalid_card_digits[1]",
+    "test_process_card_payment_invalid_card_digits[2]",
+    "test_process_card_payment_invalid_card_digits[3]",
+    "test_process_card_payment_invalid_card_digits[4]",
+    "test_process_card_payment_invalid_card_digits[5]",
+    "test_process_card_payment_invalid_amount_checked_before_card",
+    "test_process_card_payment_invalid_types_raise_type_error"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 11,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_process_card_payment_small_positive_amount"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 11,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_process_card_payment_invalid_amount[0]",
+    "test_process_card_payment_invalid_amount[1]",
+    "test_process_card_payment_invalid_amount[3]",
+    "test_process_card_payment_invalid_amount_checked_before_card"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "RVR",
+   "line": 12,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_process_card_payment_invalid_amount[0]",
+    "test_process_card_payment_invalid_amount[1]",
+    "test_process_card_payment_invalid_amount[2]",
+    "test_process_card_payment_invalid_amount[3]",
+    "test_process_card_payment_invalid_amount[4]",
+    "test_process_card_payment_invalid_amount_checked_before_card"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 12,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_process_card_payment_invalid_amount[0]",
+    "test_process_card_payment_invalid_amount[1]",
+    "test_process_card_payment_invalid_amount[2]",
+    "test_process_card_payment_invalid_amount[3]",
+    "test_process_card_payment_invalid_amount[4]",
+    "test_process_card_payment_invalid_amount_checked_before_card"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 12,
+   "desc": "'Invalid amount' -> 'XXInvalid amountXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_process_card_payment_invalid_amount[0]",
+    "test_process_card_payment_invalid_amount[1]",
+    "test_process_card_payment_invalid_amount[2]",
+    "test_process_card_payment_invalid_amount[3]",
+    "test_process_card_payment_invalid_amount[4]",
+    "test_process_card_payment_invalid_amount_checked_before_card"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "COI",
+   "line": 13,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_process_card_payment_success_string_card",
+    "test_process_card_payment_success_float_amount_and_int_card",
+    "test_process_card_payment_preserves_existing_payments",
+    "test_process_card_payment_small_positive_amount",
+    "test_process_card_payment_invalid_card_digits[0]",
+    "test_process_card_payment_invalid_card_digits[1]",
+    "test_process_card_payment_invalid_card_digits[2]",
+    "test_process_card_payment_invalid_card_digits[3]",
+    "test_process_card_payment_invalid_card_digits[4]",
+    "test_process_card_payment_invalid_card_digits[5]"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 13,
+   "desc": "NotEq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_process_card_payment_invalid_card_digits[3]",
+    "test_process_card_payment_invalid_card_digits[5]"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 13,
+   "desc": "NotEq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_process_card_payment_success_string_card",
+    "test_process_card_payment_success_float_amount_and_int_card",
+    "test_process_card_payment_preserves_existing_payments",
+    "test_process_card_payment_small_positive_amount",
+    "test_process_card_payment_invalid_card_digits[3]",
+    "test_process_card_payment_invalid_card_digits[5]"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 13,
+   "desc": "NotEq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_process_card_payment_invalid_card_digits[0]",
+    "test_process_card_payment_invalid_card_digits[1]",
+    "test_process_card_payment_invalid_card_digits[2]",
+    "test_process_card_payment_invalid_card_digits[4]"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 13,
+   "desc": "NotEq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_process_card_payment_success_string_card",
+    "test_process_card_payment_success_float_amount_and_int_card",
+    "test_process_card_payment_preserves_existing_payments",
+    "test_process_card_payment_small_positive_amount",
+    "test_process_card_payment_invalid_card_digits[0]",
+    "test_process_card_payment_invalid_card_digits[1]",
+    "test_process_card_payment_invalid_card_digits[2]",
+    "test_process_card_payment_invalid_card_digits[4]"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 13,
+   "desc": "NotEq -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_process_card_payment_success_string_card",
+    "test_process_card_payment_success_float_amount_and_int_card",
+    "test_process_card_payment_preserves_existing_payments",
+    "test_process_card_payment_small_positive_amount",
+    "test_process_card_payment_invalid_card_digits[0]",
+    "test_process_card_payment_invalid_card_digits[1]",
+    "test_process_card_payment_invalid_card_digits[2]",
+    "test_process_card_payment_invalid_card_digits[3]",
+    "test_process_card_payment_invalid_card_digits[4]",
+    "test_process_card_payment_invalid_card_digits[5]"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 13,
+   "desc": "4 -> 5",
+   "status": "ok",
+   "killed_by": [
+    "test_process_card_payment_success_string_card",
+    "test_process_card_payment_success_float_amount_and_int_card",
+    "test_process_card_payment_preserves_existing_payments",
+    "test_process_card_payment_small_positive_amount",
+    "test_process_card_payment_invalid_card_digits[3]",
+    "test_process_card_payment_invalid_card_digits[5]"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 13,
+   "desc": "4 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_process_card_payment_success_string_card",
+    "test_process_card_payment_success_float_amount_and_int_card",
+    "test_process_card_payment_preserves_existing_payments",
+    "test_process_card_payment_small_positive_amount",
+    "test_process_card_payment_invalid_card_digits[2]",
+    "test_process_card_payment_invalid_card_digits[4]"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "RVR",
+   "line": 14,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_process_card_payment_invalid_card_digits[0]",
+    "test_process_card_payment_invalid_card_digits[1]",
+    "test_process_card_payment_invalid_card_digits[2]",
+    "test_process_card_payment_invalid_card_digits[3]",
+    "test_process_card_payment_invalid_card_digits[4]",
+    "test_process_card_payment_invalid_card_digits[5]"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 14,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_process_card_payment_invalid_card_digits[0]",
+    "test_process_card_payment_invalid_card_digits[1]",
+    "test_process_card_payment_invalid_card_digits[2]",
+    "test_process_card_payment_invalid_card_digits[3]",
+    "test_process_card_payment_invalid_card_digits[4]",
+    "test_process_card_payment_invalid_card_digits[5]"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 14,
+   "desc": "'Invalid card digits' -> 'XXInvalid card digitsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_process_card_payment_invalid_card_digits[0]",
+    "test_process_card_payment_invalid_card_digits[1]",
+    "test_process_card_payment_invalid_card_digits[2]",
+    "test_process_card_payment_invalid_card_digits[3]",
+    "test_process_card_payment_invalid_card_digits[4]",
+    "test_process_card_payment_invalid_card_digits[5]"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 16,
+   "desc": "'order_id' -> 'XXorder_idXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_process_card_payment_success_string_card",
+    "test_process_card_payment_success_float_amount_and_int_card"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 16,
+   "desc": "'amount' -> 'XXamountXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_process_card_payment_success_string_card",
+    "test_process_card_payment_success_float_amount_and_int_card",
+    "test_process_card_payment_small_positive_amount"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "CRP",
+   "line": 17,
+   "desc": "'method' -> 'XXmethodXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_process_card_payment_success_string_card",
+    "test_process_card_payment_success_float_amount_and_int_card"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "CRP",
+   "line": 17,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_process_card_payment_success_string_card",
+    "test_process_card_payment_success_float_amount_and_int_card"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "CRP",
+   "line": 18,
+   "desc": "'card_last4' -> 'XXcard_last4XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_process_card_payment_success_string_card",
+    "test_process_card_payment_success_float_amount_and_int_card",
+    "test_process_card_payment_small_positive_amount"
+   ]
+  },
+  {
+   "id": "m032",
+   "op": "CRP",
+   "line": 17,
+   "desc": "'card' -> 'XXcardXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_process_card_payment_success_string_card",
+    "test_process_card_payment_success_float_amount_and_int_card"
+   ]
+  },
+  {
+   "id": "m033",
+   "op": "CRP",
+   "line": 17,
+   "desc": "'completed' -> 'XXcompletedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_process_card_payment_success_string_card",
+    "test_process_card_payment_success_float_amount_and_int_card"
+   ]
+  },
+  {
+   "id": "m034",
+   "op": "RVR",
+   "line": 20,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_process_card_payment_success_string_card",
+    "test_process_card_payment_success_float_amount_and_int_card",
+    "test_process_card_payment_preserves_existing_payments",
+    "test_process_card_payment_small_positive_amount"
+   ]
+  },
+  {
+   "id": "m035",
+   "op": "CRP",
+   "line": 20,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_process_card_payment_success_string_card",
+    "test_process_card_payment_success_float_amount_and_int_card",
+    "test_process_card_payment_preserves_existing_payments",
+    "test_process_card_payment_small_positive_amount"
+   ]
+  },
+  {
+   "id": "m036",
+   "op": "CRP",
+   "line": 20,
+   "desc": "'Card payment successful' -> 'XXCard payment successfulXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_process_card_payment_success_string_card",
+    "test_process_card_payment_success_float_amount_and_int_card",
+    "test_process_card_payment_preserves_existing_payments",
+    "test_process_card_payment_small_positive_amount"
+   ]
+  }
+ ],
+ "mutants_generated": 37
+}

@@ -1,0 +1,55 @@
+{
+ "key": "59da5851069a2778742a0be9dc563cd6bfe45a26",
+ "module": "chatgpt/click/test_click__click_shell_completion__split_arg_string.py",
+ "target": "click__click.shell_completion__split_arg_string",
+ "target_file": "research_projects/click/src/click/shell_completion.py",
+ "function": "split_arg_string",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_split_arg_string_case_1": "passed",
+  "test_split_arg_string_case_2": "passed",
+  "test_split_arg_string_case_3": "passed",
+  "test_split_arg_string_case_4": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 618,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 619,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 620,
+   "desc": "'' -> 'XXXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m003",
+   "op": "RVR",
+   "line": 631,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_split_arg_string_case_1",
+    "test_split_arg_string_case_2",
+    "test_split_arg_string_case_3",
+    "test_split_arg_string_case_4"
+   ]
+  }
+ ],
+ "mutants_generated": 4
+}

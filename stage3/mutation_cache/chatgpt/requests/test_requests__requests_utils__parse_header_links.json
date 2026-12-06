@@ -1,0 +1,173 @@
+{
+ "key": "004f2711175604cdc87fc26680b1fbc88310c011",
+ "module": "chatgpt/requests/test_requests__requests_utils__parse_header_links.py",
+ "target": "requests__requests.utils__parse_header_links",
+ "target_file": "research_projects/requests/src/requests/utils.py",
+ "function": "parse_header_links",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_parse_header_links_01_normal_example": "passed",
+  "test_parse_header_links_02_example_value": "passed",
+  "test_parse_header_links_03_empty_string_value": "passed",
+  "test_parse_header_links_04_missing_value_value": "passed",
+  "test_parse_header_links_05_none_input_value": "passed",
+  "test_parse_header_links_06_alternate_value_value": "passed",
+  "test_parse_header_links_additional_07_edge_string_value": "passed",
+  "test_parse_header_links_additional_08_edge_string_value": "passed",
+  "test_parse_header_links_additional_09_edge_string_value": "passed",
+  "test_parse_header_links_additional_10_edge_string_value": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 975,
+   "desc": "' \\'\"' -> 'XX \\'\"XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "UOD",
+   "line": 978,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_parse_header_links_01_normal_example",
+    "test_parse_header_links_02_example_value",
+    "test_parse_header_links_03_empty_string_value",
+    "test_parse_header_links_04_missing_value_value",
+    "test_parse_header_links_06_alternate_value_value"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 979,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_parse_header_links_03_empty_string_value"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 981,
+   "desc": "', *<' -> 'XX, *<XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 983,
+   "desc": "';' -> 'XX;XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_parse_header_links_01_normal_example",
+    "test_parse_header_links_06_alternate_value_value"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 983,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_parse_header_links_01_normal_example",
+    "test_parse_header_links_06_alternate_value_value"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 983,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_parse_header_links_01_normal_example",
+    "test_parse_header_links_06_alternate_value_value"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 985,
+   "desc": "'' -> 'XXXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 987,
+   "desc": "'url' -> 'XXurlXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_parse_header_links_01_normal_example",
+    "test_parse_header_links_02_example_value",
+    "test_parse_header_links_04_missing_value_value",
+    "test_parse_header_links_06_alternate_value_value"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 987,
+   "desc": "'<> \\'\"' -> 'XX<> \\'\"XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 989,
+   "desc": "';' -> 'XX;XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_parse_header_links_01_normal_example",
+    "test_parse_header_links_06_alternate_value_value"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 991,
+   "desc": "'=' -> 'XX=XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_parse_header_links_01_normal_example",
+    "test_parse_header_links_06_alternate_value_value"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "BCR",
+   "line": 993,
+   "desc": "Break -> Continue",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "RVR",
+   "line": 999,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_parse_header_links_01_normal_example",
+    "test_parse_header_links_02_example_value",
+    "test_parse_header_links_04_missing_value_value",
+    "test_parse_header_links_06_alternate_value_value",
+    "test_parse_header_links_additional_07_edge_string_value",
+    "test_parse_header_links_additional_08_edge_string_value",
+    "test_parse_header_links_additional_09_edge_string_value",
+    "test_parse_header_links_additional_10_edge_string_value"
+   ]
+  }
+ ],
+ "mutants_generated": 14
+}

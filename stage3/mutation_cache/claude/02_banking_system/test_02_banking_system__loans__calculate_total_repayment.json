@@ -1,0 +1,276 @@
+{
+ "key": "ac9b56f8f8fb384198482908cd920f9411d58e83",
+ "module": "claude/02_banking_system/test_02_banking_system__loans__calculate_total_repayment.py",
+ "target": "02_banking_system__loans__calculate_total_repayment",
+ "target_file": "research_projects/02_banking_system/loans.py",
+ "function": "calculate_total_repayment",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_basic_total": "passed",
+  "test_float_emi": "passed",
+  "test_single_month": "passed",
+  "test_rounding_two_decimals": "passed",
+  "test_long_tenure": "passed",
+  "test_zero_emi_returns_none": "passed",
+  "test_negative_emi_returns_none": "passed",
+  "test_zero_tenure_returns_none": "passed",
+  "test_negative_tenure_returns_none": "passed",
+  "test_none_emi_raises": "passed",
+  "test_string_tenure_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 68,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_total",
+    "test_float_emi",
+    "test_single_month",
+    "test_rounding_two_decimals",
+    "test_long_tenure",
+    "test_zero_emi_returns_none",
+    "test_negative_emi_returns_none",
+    "test_zero_tenure_returns_none",
+    "test_negative_tenure_returns_none"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 68,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_emi_returns_none",
+    "test_negative_emi_returns_none",
+    "test_zero_tenure_returns_none",
+    "test_negative_tenure_returns_none"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 68,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_emi_returns_none"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 68,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_total",
+    "test_float_emi",
+    "test_single_month",
+    "test_rounding_two_decimals",
+    "test_long_tenure",
+    "test_zero_emi_returns_none",
+    "test_negative_emi_returns_none",
+    "test_string_tenure_raises"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 68,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_total",
+    "test_float_emi",
+    "test_single_month",
+    "test_rounding_two_decimals",
+    "test_long_tenure",
+    "test_negative_emi_returns_none",
+    "test_string_tenure_raises"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 68,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_emi_returns_none"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 68,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_total",
+    "test_float_emi",
+    "test_single_month",
+    "test_rounding_two_decimals",
+    "test_long_tenure",
+    "test_zero_emi_returns_none",
+    "test_none_emi_raises",
+    "test_string_tenure_raises"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 68,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 68,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_emi_returns_none"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 68,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_tenure_returns_none"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 68,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_total",
+    "test_float_emi",
+    "test_single_month",
+    "test_rounding_two_decimals",
+    "test_long_tenure",
+    "test_zero_tenure_returns_none",
+    "test_negative_tenure_returns_none"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 68,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_total",
+    "test_float_emi",
+    "test_single_month",
+    "test_rounding_two_decimals",
+    "test_long_tenure",
+    "test_negative_tenure_returns_none"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 68,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_tenure_returns_none"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 68,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_total",
+    "test_float_emi",
+    "test_single_month",
+    "test_rounding_two_decimals",
+    "test_long_tenure",
+    "test_zero_tenure_returns_none",
+    "test_string_tenure_raises"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 68,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_single_month"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 68,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_tenure_returns_none"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "RVR",
+   "line": 70,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_total",
+    "test_float_emi",
+    "test_single_month",
+    "test_rounding_two_decimals",
+    "test_long_tenure"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "AOR",
+   "line": 70,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_total",
+    "test_float_emi",
+    "test_rounding_two_decimals",
+    "test_long_tenure"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 70,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_rounding_two_decimals"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 70,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 20
+}

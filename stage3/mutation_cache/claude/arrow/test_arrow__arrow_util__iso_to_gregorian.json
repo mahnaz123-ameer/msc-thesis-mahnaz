@@ -1,0 +1,923 @@
+{
+ "key": "b9efd08780f423d796440175d93faaca319bf15c",
+ "module": "claude/arrow/test_arrow__arrow_util__iso_to_gregorian.py",
+ "target": "arrow__arrow.util__iso_to_gregorian",
+ "target_file": "research_projects/arrow/arrow/util.py",
+ "function": "iso_to_gregorian",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_known_date": "passed",
+  "test_week_one_starts_in_same_year": "passed",
+  "test_last_day_of_week": "passed",
+  "test_week_53": "passed",
+  "test_mid_year": "passed",
+  "test_matches_stdlib_fromisocalendar[0]": "passed",
+  "test_matches_stdlib_fromisocalendar[1]": "passed",
+  "test_matches_stdlib_fromisocalendar[2]": "passed",
+  "test_matches_stdlib_fromisocalendar[3]": "passed",
+  "test_matches_stdlib_fromisocalendar[4]": "passed",
+  "test_roundtrip_with_isocalendar[0]": "passed",
+  "test_roundtrip_with_isocalendar[1]": "passed",
+  "test_roundtrip_with_isocalendar[2]": "passed",
+  "test_returns_date_instance": "passed",
+  "test_invalid_week[0]": "passed",
+  "test_invalid_week[1]": "passed",
+  "test_invalid_week[2]": "passed",
+  "test_invalid_week[3]": "passed",
+  "test_invalid_day[0]": "passed",
+  "test_invalid_day[1]": "passed",
+  "test_invalid_day[2]": "passed",
+  "test_week_checked_before_day": "passed",
+  "test_invalid_year": "passed",
+  "test_non_int_week_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "UOD",
+   "line": 92,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_known_date",
+    "test_week_one_starts_in_same_year",
+    "test_last_day_of_week",
+    "test_week_53",
+    "test_mid_year",
+    "test_matches_stdlib_fromisocalendar[0]",
+    "test_matches_stdlib_fromisocalendar[1]",
+    "test_matches_stdlib_fromisocalendar[2]",
+    "test_matches_stdlib_fromisocalendar[3]",
+    "test_matches_stdlib_fromisocalendar[4]",
+    "test_roundtrip_with_isocalendar[0]",
+    "test_roundtrip_with_isocalendar[1]",
+    "test_roundtrip_with_isocalendar[2]",
+    "test_returns_date_instance",
+    "test_invalid_week[0]",
+    "test_invalid_week[1]",
+    "test_invalid_week[2]",
+    "test_invalid_week[3]",
+    "test_invalid_day[0]",
+    "test_invalid_day[1]",
+    "test_invalid_day[2]",
+    "test_week_checked_before_day"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 92,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_known_date",
+    "test_week_one_starts_in_same_year",
+    "test_last_day_of_week",
+    "test_matches_stdlib_fromisocalendar[0]",
+    "test_invalid_day[0]",
+    "test_invalid_day[1]",
+    "test_invalid_day[2]"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 92,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_known_date",
+    "test_week_one_starts_in_same_year",
+    "test_last_day_of_week",
+    "test_week_53",
+    "test_mid_year",
+    "test_matches_stdlib_fromisocalendar[0]",
+    "test_matches_stdlib_fromisocalendar[1]",
+    "test_matches_stdlib_fromisocalendar[2]",
+    "test_matches_stdlib_fromisocalendar[3]",
+    "test_matches_stdlib_fromisocalendar[4]",
+    "test_roundtrip_with_isocalendar[0]",
+    "test_roundtrip_with_isocalendar[1]",
+    "test_roundtrip_with_isocalendar[2]",
+    "test_returns_date_instance",
+    "test_invalid_week[0]",
+    "test_invalid_week[2]",
+    "test_invalid_day[0]",
+    "test_invalid_day[1]",
+    "test_invalid_day[2]",
+    "test_week_checked_before_day"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 92,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_week_53",
+    "test_mid_year",
+    "test_matches_stdlib_fromisocalendar[1]",
+    "test_matches_stdlib_fromisocalendar[2]",
+    "test_matches_stdlib_fromisocalendar[3]",
+    "test_matches_stdlib_fromisocalendar[4]",
+    "test_roundtrip_with_isocalendar[0]",
+    "test_roundtrip_with_isocalendar[1]",
+    "test_roundtrip_with_isocalendar[2]",
+    "test_returns_date_instance",
+    "test_invalid_week[0]",
+    "test_invalid_week[2]",
+    "test_week_checked_before_day"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 92,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_week_53",
+    "test_mid_year",
+    "test_matches_stdlib_fromisocalendar[1]",
+    "test_matches_stdlib_fromisocalendar[2]",
+    "test_matches_stdlib_fromisocalendar[3]",
+    "test_matches_stdlib_fromisocalendar[4]",
+    "test_roundtrip_with_isocalendar[0]",
+    "test_roundtrip_with_isocalendar[1]",
+    "test_roundtrip_with_isocalendar[2]",
+    "test_returns_date_instance",
+    "test_non_int_week_raises"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 92,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_known_date",
+    "test_week_one_starts_in_same_year",
+    "test_last_day_of_week",
+    "test_matches_stdlib_fromisocalendar[0]",
+    "test_invalid_week[0]",
+    "test_invalid_week[2]",
+    "test_invalid_day[0]",
+    "test_invalid_day[1]",
+    "test_invalid_day[2]",
+    "test_week_checked_before_day"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 92,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_week_53",
+    "test_matches_stdlib_fromisocalendar[1]"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 92,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_known_date",
+    "test_week_one_starts_in_same_year",
+    "test_last_day_of_week",
+    "test_week_53",
+    "test_mid_year",
+    "test_matches_stdlib_fromisocalendar[0]",
+    "test_matches_stdlib_fromisocalendar[1]",
+    "test_matches_stdlib_fromisocalendar[2]",
+    "test_matches_stdlib_fromisocalendar[3]",
+    "test_matches_stdlib_fromisocalendar[4]",
+    "test_roundtrip_with_isocalendar[0]",
+    "test_roundtrip_with_isocalendar[1]",
+    "test_roundtrip_with_isocalendar[2]",
+    "test_returns_date_instance",
+    "test_invalid_week[1]",
+    "test_invalid_week[3]",
+    "test_invalid_day[0]",
+    "test_invalid_day[1]",
+    "test_invalid_day[2]"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 92,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_known_date",
+    "test_week_one_starts_in_same_year",
+    "test_last_day_of_week",
+    "test_mid_year",
+    "test_matches_stdlib_fromisocalendar[0]",
+    "test_matches_stdlib_fromisocalendar[2]",
+    "test_matches_stdlib_fromisocalendar[3]",
+    "test_matches_stdlib_fromisocalendar[4]",
+    "test_roundtrip_with_isocalendar[0]",
+    "test_roundtrip_with_isocalendar[1]",
+    "test_roundtrip_with_isocalendar[2]",
+    "test_returns_date_instance",
+    "test_invalid_week[1]",
+    "test_invalid_week[3]",
+    "test_invalid_day[0]",
+    "test_invalid_day[1]",
+    "test_invalid_day[2]"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 92,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_known_date",
+    "test_week_one_starts_in_same_year",
+    "test_last_day_of_week",
+    "test_mid_year",
+    "test_matches_stdlib_fromisocalendar[0]",
+    "test_matches_stdlib_fromisocalendar[2]",
+    "test_matches_stdlib_fromisocalendar[3]",
+    "test_matches_stdlib_fromisocalendar[4]",
+    "test_roundtrip_with_isocalendar[0]",
+    "test_roundtrip_with_isocalendar[1]",
+    "test_roundtrip_with_isocalendar[2]",
+    "test_returns_date_instance",
+    "test_invalid_day[0]",
+    "test_invalid_day[1]",
+    "test_invalid_day[2]"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 92,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_week_53",
+    "test_matches_stdlib_fromisocalendar[1]",
+    "test_invalid_week[1]",
+    "test_invalid_week[3]"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 92,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_known_date",
+    "test_week_one_starts_in_same_year",
+    "test_last_day_of_week",
+    "test_matches_stdlib_fromisocalendar[0]",
+    "test_invalid_day[0]",
+    "test_invalid_day[1]",
+    "test_invalid_day[2]"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 92,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_week[0]",
+    "test_week_checked_before_day"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 92,
+   "desc": "53 -> 54",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_week[1]"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 92,
+   "desc": "53 -> 52",
+   "status": "ok",
+   "killed_by": [
+    "test_week_53",
+    "test_matches_stdlib_fromisocalendar[1]"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 93,
+   "desc": "'ISO Calendar week value must be between 1-53.' -> 'XXISO Calendar week value mu",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "UOD",
+   "line": 95,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_known_date",
+    "test_week_one_starts_in_same_year",
+    "test_last_day_of_week",
+    "test_week_53",
+    "test_mid_year",
+    "test_matches_stdlib_fromisocalendar[0]",
+    "test_matches_stdlib_fromisocalendar[1]",
+    "test_matches_stdlib_fromisocalendar[2]",
+    "test_matches_stdlib_fromisocalendar[3]",
+    "test_matches_stdlib_fromisocalendar[4]",
+    "test_roundtrip_with_isocalendar[0]",
+    "test_roundtrip_with_isocalendar[1]",
+    "test_roundtrip_with_isocalendar[2]",
+    "test_returns_date_instance",
+    "test_invalid_day[0]",
+    "test_invalid_day[1]",
+    "test_invalid_day[2]"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 95,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_known_date",
+    "test_week_one_starts_in_same_year",
+    "test_matches_stdlib_fromisocalendar[0]",
+    "test_roundtrip_with_isocalendar[1]"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 95,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_known_date",
+    "test_week_one_starts_in_same_year",
+    "test_last_day_of_week",
+    "test_week_53",
+    "test_mid_year",
+    "test_matches_stdlib_fromisocalendar[0]",
+    "test_matches_stdlib_fromisocalendar[1]",
+    "test_matches_stdlib_fromisocalendar[2]",
+    "test_matches_stdlib_fromisocalendar[3]",
+    "test_matches_stdlib_fromisocalendar[4]",
+    "test_roundtrip_with_isocalendar[0]",
+    "test_roundtrip_with_isocalendar[1]",
+    "test_roundtrip_with_isocalendar[2]",
+    "test_returns_date_instance",
+    "test_invalid_day[0]",
+    "test_invalid_day[2]"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 95,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_last_day_of_week",
+    "test_week_53",
+    "test_mid_year",
+    "test_matches_stdlib_fromisocalendar[1]",
+    "test_matches_stdlib_fromisocalendar[2]",
+    "test_matches_stdlib_fromisocalendar[3]",
+    "test_matches_stdlib_fromisocalendar[4]",
+    "test_roundtrip_with_isocalendar[0]",
+    "test_roundtrip_with_isocalendar[2]",
+    "test_returns_date_instance",
+    "test_invalid_day[0]",
+    "test_invalid_day[2]"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 95,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_last_day_of_week",
+    "test_week_53",
+    "test_mid_year",
+    "test_matches_stdlib_fromisocalendar[1]",
+    "test_matches_stdlib_fromisocalendar[2]",
+    "test_matches_stdlib_fromisocalendar[3]",
+    "test_matches_stdlib_fromisocalendar[4]",
+    "test_roundtrip_with_isocalendar[0]",
+    "test_roundtrip_with_isocalendar[2]",
+    "test_returns_date_instance"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 95,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_known_date",
+    "test_week_one_starts_in_same_year",
+    "test_matches_stdlib_fromisocalendar[0]",
+    "test_roundtrip_with_isocalendar[1]",
+    "test_invalid_day[0]",
+    "test_invalid_day[2]"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "ROR",
+   "line": 95,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_last_day_of_week",
+    "test_week_53",
+    "test_matches_stdlib_fromisocalendar[3]",
+    "test_roundtrip_with_isocalendar[0]"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "ROR",
+   "line": 95,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_known_date",
+    "test_week_one_starts_in_same_year",
+    "test_last_day_of_week",
+    "test_week_53",
+    "test_mid_year",
+    "test_matches_stdlib_fromisocalendar[0]",
+    "test_matches_stdlib_fromisocalendar[1]",
+    "test_matches_stdlib_fromisocalendar[2]",
+    "test_matches_stdlib_fromisocalendar[3]",
+    "test_matches_stdlib_fromisocalendar[4]",
+    "test_roundtrip_with_isocalendar[0]",
+    "test_roundtrip_with_isocalendar[1]",
+    "test_roundtrip_with_isocalendar[2]",
+    "test_returns_date_instance",
+    "test_invalid_day[1]"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "ROR",
+   "line": 95,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_known_date",
+    "test_week_one_starts_in_same_year",
+    "test_mid_year",
+    "test_matches_stdlib_fromisocalendar[0]",
+    "test_matches_stdlib_fromisocalendar[1]",
+    "test_matches_stdlib_fromisocalendar[2]",
+    "test_matches_stdlib_fromisocalendar[4]",
+    "test_roundtrip_with_isocalendar[1]",
+    "test_roundtrip_with_isocalendar[2]",
+    "test_returns_date_instance",
+    "test_invalid_day[1]"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "ROR",
+   "line": 95,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_known_date",
+    "test_week_one_starts_in_same_year",
+    "test_mid_year",
+    "test_matches_stdlib_fromisocalendar[0]",
+    "test_matches_stdlib_fromisocalendar[1]",
+    "test_matches_stdlib_fromisocalendar[2]",
+    "test_matches_stdlib_fromisocalendar[4]",
+    "test_roundtrip_with_isocalendar[1]",
+    "test_roundtrip_with_isocalendar[2]",
+    "test_returns_date_instance"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "ROR",
+   "line": 95,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_last_day_of_week",
+    "test_week_53",
+    "test_matches_stdlib_fromisocalendar[3]",
+    "test_roundtrip_with_isocalendar[0]",
+    "test_invalid_day[1]"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 95,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_known_date",
+    "test_week_one_starts_in_same_year",
+    "test_matches_stdlib_fromisocalendar[0]",
+    "test_roundtrip_with_isocalendar[1]"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 95,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_day[0]"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "CRP",
+   "line": 95,
+   "desc": "7 -> 8",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_day[1]"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "CRP",
+   "line": 95,
+   "desc": "7 -> 6",
+   "status": "ok",
+   "killed_by": [
+    "test_last_day_of_week",
+    "test_week_53",
+    "test_matches_stdlib_fromisocalendar[3]",
+    "test_roundtrip_with_isocalendar[0]"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "CRP",
+   "line": 96,
+   "desc": "'ISO Calendar day value must be between 1-7' -> 'XXISO Calendar day value must b",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m032",
+   "op": "CRP",
+   "line": 99,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_known_date",
+    "test_week_one_starts_in_same_year",
+    "test_last_day_of_week",
+    "test_week_53",
+    "test_mid_year",
+    "test_matches_stdlib_fromisocalendar[0]",
+    "test_matches_stdlib_fromisocalendar[1]",
+    "test_matches_stdlib_fromisocalendar[2]",
+    "test_matches_stdlib_fromisocalendar[3]",
+    "test_matches_stdlib_fromisocalendar[4]",
+    "test_roundtrip_with_isocalendar[0]",
+    "test_roundtrip_with_isocalendar[1]",
+    "test_roundtrip_with_isocalendar[2]"
+   ]
+  },
+  {
+   "id": "m033",
+   "op": "CRP",
+   "line": 99,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_known_date",
+    "test_week_one_starts_in_same_year",
+    "test_last_day_of_week",
+    "test_week_53",
+    "test_mid_year",
+    "test_matches_stdlib_fromisocalendar[0]",
+    "test_matches_stdlib_fromisocalendar[1]",
+    "test_matches_stdlib_fromisocalendar[2]",
+    "test_matches_stdlib_fromisocalendar[3]",
+    "test_matches_stdlib_fromisocalendar[4]",
+    "test_roundtrip_with_isocalendar[0]",
+    "test_roundtrip_with_isocalendar[1]",
+    "test_roundtrip_with_isocalendar[2]",
+    "test_returns_date_instance"
+   ]
+  },
+  {
+   "id": "m034",
+   "op": "CRP",
+   "line": 99,
+   "desc": "4 -> 5",
+   "status": "ok",
+   "killed_by": [
+    "test_matches_stdlib_fromisocalendar[1]",
+    "test_matches_stdlib_fromisocalendar[2]"
+   ]
+  },
+  {
+   "id": "m035",
+   "op": "CRP",
+   "line": 99,
+   "desc": "4 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_matches_stdlib_fromisocalendar[4]",
+    "test_roundtrip_with_isocalendar[0]",
+    "test_roundtrip_with_isocalendar[1]",
+    "test_roundtrip_with_isocalendar[2]"
+   ]
+  },
+  {
+   "id": "m036",
+   "op": "AOR",
+   "line": 100,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_known_date",
+    "test_week_one_starts_in_same_year",
+    "test_last_day_of_week",
+    "test_week_53",
+    "test_mid_year",
+    "test_matches_stdlib_fromisocalendar[0]",
+    "test_matches_stdlib_fromisocalendar[1]",
+    "test_matches_stdlib_fromisocalendar[2]",
+    "test_matches_stdlib_fromisocalendar[3]",
+    "test_matches_stdlib_fromisocalendar[4]",
+    "test_roundtrip_with_isocalendar[0]",
+    "test_roundtrip_with_isocalendar[1]",
+    "test_roundtrip_with_isocalendar[2]"
+   ]
+  },
+  {
+   "id": "m037",
+   "op": "CRP",
+   "line": 100,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_known_date",
+    "test_week_one_starts_in_same_year",
+    "test_last_day_of_week",
+    "test_week_53",
+    "test_mid_year",
+    "test_matches_stdlib_fromisocalendar[0]",
+    "test_matches_stdlib_fromisocalendar[1]",
+    "test_matches_stdlib_fromisocalendar[2]",
+    "test_matches_stdlib_fromisocalendar[3]",
+    "test_matches_stdlib_fromisocalendar[4]",
+    "test_roundtrip_with_isocalendar[0]",
+    "test_roundtrip_with_isocalendar[1]",
+    "test_roundtrip_with_isocalendar[2]"
+   ]
+  },
+  {
+   "id": "m038",
+   "op": "CRP",
+   "line": 100,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_known_date",
+    "test_week_one_starts_in_same_year",
+    "test_last_day_of_week",
+    "test_week_53",
+    "test_mid_year",
+    "test_matches_stdlib_fromisocalendar[0]",
+    "test_matches_stdlib_fromisocalendar[1]",
+    "test_matches_stdlib_fromisocalendar[2]",
+    "test_matches_stdlib_fromisocalendar[3]",
+    "test_matches_stdlib_fromisocalendar[4]",
+    "test_roundtrip_with_isocalendar[0]",
+    "test_roundtrip_with_isocalendar[1]",
+    "test_roundtrip_with_isocalendar[2]"
+   ]
+  },
+  {
+   "id": "m039",
+   "op": "AOR",
+   "line": 101,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_known_date",
+    "test_week_one_starts_in_same_year",
+    "test_last_day_of_week",
+    "test_week_53",
+    "test_mid_year",
+    "test_matches_stdlib_fromisocalendar[0]",
+    "test_matches_stdlib_fromisocalendar[1]",
+    "test_matches_stdlib_fromisocalendar[2]",
+    "test_matches_stdlib_fromisocalendar[3]"
+   ]
+  },
+  {
+   "id": "m040",
+   "op": "AOR",
+   "line": 102,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_last_day_of_week",
+    "test_week_53",
+    "test_mid_year",
+    "test_matches_stdlib_fromisocalendar[1]",
+    "test_matches_stdlib_fromisocalendar[2]",
+    "test_matches_stdlib_fromisocalendar[3]",
+    "test_matches_stdlib_fromisocalendar[4]",
+    "test_roundtrip_with_isocalendar[0]",
+    "test_roundtrip_with_isocalendar[1]",
+    "test_roundtrip_with_isocalendar[2]"
+   ]
+  },
+  {
+   "id": "m041",
+   "op": "AOR",
+   "line": 102,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_known_date",
+    "test_week_one_starts_in_same_year",
+    "test_last_day_of_week",
+    "test_week_53",
+    "test_mid_year",
+    "test_matches_stdlib_fromisocalendar[0]",
+    "test_matches_stdlib_fromisocalendar[1]",
+    "test_matches_stdlib_fromisocalendar[2]",
+    "test_matches_stdlib_fromisocalendar[3]",
+    "test_matches_stdlib_fromisocalendar[4]",
+    "test_roundtrip_with_isocalendar[0]",
+    "test_roundtrip_with_isocalendar[1]",
+    "test_roundtrip_with_isocalendar[2]"
+   ]
+  },
+  {
+   "id": "m042",
+   "op": "CRP",
+   "line": 102,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_known_date",
+    "test_week_one_starts_in_same_year",
+    "test_last_day_of_week",
+    "test_week_53",
+    "test_mid_year",
+    "test_matches_stdlib_fromisocalendar[0]",
+    "test_matches_stdlib_fromisocalendar[1]",
+    "test_matches_stdlib_fromisocalendar[2]",
+    "test_matches_stdlib_fromisocalendar[3]",
+    "test_matches_stdlib_fromisocalendar[4]",
+    "test_roundtrip_with_isocalendar[0]",
+    "test_roundtrip_with_isocalendar[1]",
+    "test_roundtrip_with_isocalendar[2]"
+   ]
+  },
+  {
+   "id": "m043",
+   "op": "CRP",
+   "line": 102,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_known_date",
+    "test_week_one_starts_in_same_year",
+    "test_last_day_of_week",
+    "test_week_53",
+    "test_mid_year",
+    "test_matches_stdlib_fromisocalendar[0]",
+    "test_matches_stdlib_fromisocalendar[1]",
+    "test_matches_stdlib_fromisocalendar[2]",
+    "test_matches_stdlib_fromisocalendar[3]",
+    "test_matches_stdlib_fromisocalendar[4]",
+    "test_roundtrip_with_isocalendar[0]",
+    "test_roundtrip_with_isocalendar[1]",
+    "test_roundtrip_with_isocalendar[2]"
+   ]
+  },
+  {
+   "id": "m044",
+   "op": "AOR",
+   "line": 102,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_known_date",
+    "test_week_one_starts_in_same_year",
+    "test_last_day_of_week",
+    "test_week_53",
+    "test_mid_year",
+    "test_matches_stdlib_fromisocalendar[0]",
+    "test_matches_stdlib_fromisocalendar[1]",
+    "test_matches_stdlib_fromisocalendar[2]",
+    "test_matches_stdlib_fromisocalendar[3]",
+    "test_matches_stdlib_fromisocalendar[4]",
+    "test_roundtrip_with_isocalendar[0]",
+    "test_roundtrip_with_isocalendar[1]",
+    "test_roundtrip_with_isocalendar[2]"
+   ]
+  },
+  {
+   "id": "m045",
+   "op": "CRP",
+   "line": 102,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_known_date",
+    "test_week_one_starts_in_same_year",
+    "test_last_day_of_week",
+    "test_week_53",
+    "test_mid_year",
+    "test_matches_stdlib_fromisocalendar[0]",
+    "test_matches_stdlib_fromisocalendar[1]",
+    "test_matches_stdlib_fromisocalendar[2]",
+    "test_matches_stdlib_fromisocalendar[3]",
+    "test_matches_stdlib_fromisocalendar[4]",
+    "test_roundtrip_with_isocalendar[0]",
+    "test_roundtrip_with_isocalendar[1]",
+    "test_roundtrip_with_isocalendar[2]"
+   ]
+  },
+  {
+   "id": "m046",
+   "op": "CRP",
+   "line": 102,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_known_date",
+    "test_week_one_starts_in_same_year",
+    "test_last_day_of_week",
+    "test_week_53",
+    "test_mid_year",
+    "test_matches_stdlib_fromisocalendar[0]",
+    "test_matches_stdlib_fromisocalendar[1]",
+    "test_matches_stdlib_fromisocalendar[2]",
+    "test_matches_stdlib_fromisocalendar[3]",
+    "test_matches_stdlib_fromisocalendar[4]",
+    "test_roundtrip_with_isocalendar[0]",
+    "test_roundtrip_with_isocalendar[1]",
+    "test_roundtrip_with_isocalendar[2]"
+   ]
+  },
+  {
+   "id": "m047",
+   "op": "RVR",
+   "line": 104,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_known_date",
+    "test_week_one_starts_in_same_year",
+    "test_last_day_of_week",
+    "test_week_53",
+    "test_mid_year",
+    "test_matches_stdlib_fromisocalendar[0]",
+    "test_matches_stdlib_fromisocalendar[1]",
+    "test_matches_stdlib_fromisocalendar[2]",
+    "test_matches_stdlib_fromisocalendar[3]",
+    "test_matches_stdlib_fromisocalendar[4]",
+    "test_roundtrip_with_isocalendar[0]",
+    "test_roundtrip_with_isocalendar[1]",
+    "test_roundtrip_with_isocalendar[2]",
+    "test_returns_date_instance"
+   ]
+  }
+ ],
+ "mutants_generated": 48
+}

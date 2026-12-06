@@ -1,0 +1,132 @@
+{
+ "key": "db7822497a6d397f52d73c5ffa73b1cbfc08a7c8",
+ "module": "chatgpt/black/test_black__black_files__find_project_root.py",
+ "target": "black__black.files__find_project_root",
+ "target_file": "research_projects/black/src/black/files.py",
+ "function": "find_project_root",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_find_project_root_01_normal_example": "passed",
+  "test_find_project_root_02_from_the_library_s_tests_srcs": "passed",
+  "test_find_project_root_03_example_srcs": "passed",
+  "test_find_project_root_04_list_of_numbers_srcs": "passed",
+  "test_find_project_root_05_list_of_texts_srcs": "passed",
+  "test_find_project_root_06_none_input_srcs": "passed",
+  "test_find_project_root_07_single_element_srcs": "passed",
+  "test_find_project_root_08_duplicate_elements_srcs": "passed",
+  "test_find_project_root_09_sample_file_stdin_filename": "passed",
+  "test_find_project_root_10_sample_file_stdin_filename": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 58,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_find_project_root_02_from_the_library_s_tests_srcs",
+    "test_find_project_root_06_none_input_srcs"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 58,
+   "desc": "IsNot -> Is",
+   "status": "ok",
+   "killed_by": [
+    "test_find_project_root_02_from_the_library_s_tests_srcs",
+    "test_find_project_root_06_none_input_srcs"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 59,
+   "desc": "negate IfExp condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 59,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 59,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 59,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 59,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 59,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 59,
+   "desc": "'-' -> 'XX-XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "UOD",
+   "line": 61,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_find_project_root_03_example_srcs",
+    "test_find_project_root_04_list_of_numbers_srcs",
+    "test_find_project_root_06_none_input_srcs",
+    "test_find_project_root_07_single_element_srcs",
+    "test_find_project_root_08_duplicate_elements_srcs"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "RVR",
+   "line": 68,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_find_project_root_01_normal_example",
+    "test_find_project_root_02_from_the_library_s_tests_srcs",
+    "test_find_project_root_03_example_srcs",
+    "test_find_project_root_05_list_of_texts_srcs",
+    "test_find_project_root_06_none_input_srcs",
+    "test_find_project_root_09_sample_file_stdin_filename",
+    "test_find_project_root_10_sample_file_stdin_filename"
+   ]
+  }
+ ],
+ "mutants_generated": 11
+}

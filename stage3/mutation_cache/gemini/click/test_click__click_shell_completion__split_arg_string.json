@@ -1,0 +1,71 @@
+{
+ "key": "a73ec15fe4e619b3f86206bb71649bbbdee129c7",
+ "module": "gemini/click/test_click__click_shell_completion__split_arg_string.py",
+ "target": "click__click.shell_completion__split_arg_string",
+ "target_file": "research_projects/click/src/click/shell_completion.py",
+ "function": "split_arg_string",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_normal_splitting": "passed",
+  "test_empty_string": "passed",
+  "test_unclosed_single_quote": "passed",
+  "test_unclosed_double_quote": "passed",
+  "test_trailing_escape": "passed",
+  "test_escaped_characters": "passed",
+  "test_nested_quotes": "passed",
+  "test_multiple_spaces": "passed",
+  "test_unclosed_quote_with_trailing_escape": "failed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 618,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_splitting",
+    "test_unclosed_single_quote",
+    "test_unclosed_double_quote",
+    "test_trailing_escape",
+    "test_escaped_characters",
+    "test_nested_quotes"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 619,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 620,
+   "desc": "'' -> 'XXXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m003",
+   "op": "RVR",
+   "line": 631,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_splitting",
+    "test_empty_string",
+    "test_unclosed_single_quote",
+    "test_unclosed_double_quote",
+    "test_trailing_escape",
+    "test_escaped_characters",
+    "test_nested_quotes",
+    "test_multiple_spaces"
+   ]
+  }
+ ],
+ "mutants_generated": 4
+}

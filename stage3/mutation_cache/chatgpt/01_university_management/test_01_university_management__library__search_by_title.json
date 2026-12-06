@@ -1,0 +1,68 @@
+{
+ "key": "aedbf1fbd2e8231c1aebf8dde037e473da394627",
+ "module": "chatgpt/01_university_management/test_01_university_management__library__search_by_title.py",
+ "target": "01_university_management__library__search_by_title",
+ "target_file": "research_projects/01_university_management/library.py",
+ "function": "search_by_title",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_search_by_title_01_normal_example": "passed",
+  "test_search_by_title_02_empty_catalog": "passed",
+  "test_search_by_title_03_none_input_catalog": "passed",
+  "test_search_by_title_04_unmatched_key_catalog": "passed",
+  "test_search_by_title_05_empty_string_keyword": "passed",
+  "test_search_by_title_06_missing_value_keyword": "passed",
+  "test_search_by_title_07_none_input_keyword": "passed",
+  "test_search_by_title_08_alternate_value_keyword": "passed",
+  "test_search_by_title_09_combined_boundary_inputs": "passed",
+  "test_search_by_title_10_combined_boundary_inputs": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 106,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_search_by_title_01_normal_example",
+    "test_search_by_title_02_empty_catalog",
+    "test_search_by_title_03_none_input_catalog",
+    "test_search_by_title_04_unmatched_key_catalog",
+    "test_search_by_title_05_empty_string_keyword",
+    "test_search_by_title_06_missing_value_keyword",
+    "test_search_by_title_08_alternate_value_keyword",
+    "test_search_by_title_09_combined_boundary_inputs",
+    "test_search_by_title_10_combined_boundary_inputs"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 107,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_search_by_title_01_normal_example",
+    "test_search_by_title_05_empty_string_keyword",
+    "test_search_by_title_06_missing_value_keyword",
+    "test_search_by_title_08_alternate_value_keyword"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 107,
+   "desc": "'title' -> 'XXtitleXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_search_by_title_01_normal_example",
+    "test_search_by_title_05_empty_string_keyword",
+    "test_search_by_title_06_missing_value_keyword",
+    "test_search_by_title_08_alternate_value_keyword"
+   ]
+  }
+ ],
+ "mutants_generated": 3
+}

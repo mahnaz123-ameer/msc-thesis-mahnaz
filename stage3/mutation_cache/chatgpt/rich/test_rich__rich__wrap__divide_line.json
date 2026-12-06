@@ -1,0 +1,430 @@
+{
+ "key": "21cfceb795fc7f386d7ee477a643b360dfbaa1a4",
+ "module": "chatgpt/rich/test_rich__rich__wrap__divide_line.py",
+ "target": "rich__rich._wrap__divide_line",
+ "target_file": "research_projects/rich/rich/_wrap.py",
+ "function": "divide_line",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_empty_text_returns_no_breaks": "passed",
+  "test_text_shorter_than_width_returns_no_breaks": "passed",
+  "test_text_exactly_equal_to_width_returns_no_breaks": "passed",
+  "test_single_word_longer_than_width_is_folded": "passed",
+  "test_single_word_longer_than_width_without_folding": "passed",
+  "test_two_words_fit_on_one_line": "passed",
+  "test_two_words_split_when_they_do_not_fit": "passed",
+  "test_multiple_words_split_at_word_boundaries": "failed",
+  "test_multiple_words_fit_exactly_across_lines": "passed",
+  "test_long_word_between_short_words_is_folded": "passed",
+  "test_long_word_between_short_words_without_folding": "passed",
+  "test_word_that_fits_width_moves_to_next_line": "passed",
+  "test_word_that_fits_remaining_space_stays_on_same_line": "passed",
+  "test_multiple_breaks_with_long_words": "failed",
+  "test_zero_width_with_empty_text": "passed",
+  "test_zero_width_with_nonempty_text_raises_error": "passed",
+  "test_negative_width_with_empty_text": "passed",
+  "test_negative_width_with_nonempty_text": "failed",
+  "test_leading_whitespace_is_handled": "passed",
+  "test_multiple_spaces_between_words": "passed",
+  "test_trailing_whitespace_does_not_increase_word_length": "passed",
+  "test_whitespace_only_text": "passed",
+  "test_tabs_are_counted_as_text_cells": "failed",
+  "test_newline_characters_are_handled": "passed",
+  "test_unicode_characters_are_counted_by_cell_width": "passed",
+  "test_combining_characters_are_handled": "passed",
+  "test_emoji_are_counted_by_cell_width": "passed",
+  "test_fold_false_does_not_split_long_words": "passed",
+  "test_fold_true_splits_long_word_into_multiple_lines": "passed",
+  "test_non_string_text_raises_type_error": "passed",
+  "test_none_text_raises_type_error": "passed",
+  "test_non_integer_width_raises_type_error": "passed",
+  "test_none_width_raises_type_error": "passed",
+  "test_non_boolean_fold_value_is_truthy": "passed",
+  "test_non_boolean_fold_value_is_falsy": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 26,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_single_word_longer_than_width_is_folded",
+    "test_long_word_between_short_words_is_folded",
+    "test_zero_width_with_nonempty_text_raises_error",
+    "test_unicode_characters_are_counted_by_cell_width"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 41,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_two_words_fit_on_one_line",
+    "test_word_that_fits_remaining_space_stays_on_same_line"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 41,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m003",
+   "op": "AOR",
+   "line": 46,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_two_words_split_when_they_do_not_fit",
+    "test_multiple_words_fit_exactly_across_lines",
+    "test_long_word_between_short_words_without_folding",
+    "test_word_that_fits_width_moves_to_next_line",
+    "test_leading_whitespace_is_handled",
+    "test_multiple_spaces_between_words"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 47,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_single_word_longer_than_width_is_folded",
+    "test_two_words_split_when_they_do_not_fit",
+    "test_multiple_words_fit_exactly_across_lines",
+    "test_long_word_between_short_words_is_folded",
+    "test_long_word_between_short_words_without_folding",
+    "test_word_that_fits_width_moves_to_next_line",
+    "test_zero_width_with_nonempty_text_raises_error",
+    "test_leading_whitespace_is_handled",
+    "test_multiple_spaces_between_words",
+    "test_unicode_characters_are_counted_by_cell_width",
+    "test_fold_true_splits_long_word_into_multiple_lines",
+    "test_non_boolean_fold_value_is_truthy"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 47,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_single_word_longer_than_width_is_folded",
+    "test_two_words_split_when_they_do_not_fit",
+    "test_multiple_words_fit_exactly_across_lines",
+    "test_long_word_between_short_words_is_folded",
+    "test_long_word_between_short_words_without_folding",
+    "test_word_that_fits_width_moves_to_next_line",
+    "test_zero_width_with_nonempty_text_raises_error",
+    "test_leading_whitespace_is_handled",
+    "test_multiple_spaces_between_words",
+    "test_unicode_characters_are_counted_by_cell_width",
+    "test_fold_true_splits_long_word_into_multiple_lines",
+    "test_non_boolean_fold_value_is_truthy"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 47,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_two_words_fit_on_one_line",
+    "test_word_that_fits_remaining_space_stays_on_same_line"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 47,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_two_words_split_when_they_do_not_fit",
+    "test_multiple_words_fit_exactly_across_lines",
+    "test_long_word_between_short_words_is_folded",
+    "test_word_that_fits_width_moves_to_next_line",
+    "test_leading_whitespace_is_handled",
+    "test_multiple_spaces_between_words"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 47,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_single_word_longer_than_width_is_folded",
+    "test_two_words_fit_on_one_line",
+    "test_two_words_split_when_they_do_not_fit",
+    "test_multiple_words_fit_exactly_across_lines",
+    "test_long_word_between_short_words_is_folded",
+    "test_long_word_between_short_words_without_folding",
+    "test_word_that_fits_width_moves_to_next_line",
+    "test_word_that_fits_remaining_space_stays_on_same_line",
+    "test_zero_width_with_nonempty_text_raises_error",
+    "test_leading_whitespace_is_handled",
+    "test_multiple_spaces_between_words",
+    "test_unicode_characters_are_counted_by_cell_width",
+    "test_fold_true_splits_long_word_into_multiple_lines",
+    "test_non_boolean_fold_value_is_truthy"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "COI",
+   "line": 49,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_single_word_longer_than_width_is_folded",
+    "test_two_words_split_when_they_do_not_fit",
+    "test_multiple_words_fit_exactly_across_lines",
+    "test_long_word_between_short_words_is_folded",
+    "test_long_word_between_short_words_without_folding",
+    "test_word_that_fits_width_moves_to_next_line",
+    "test_zero_width_with_nonempty_text_raises_error",
+    "test_leading_whitespace_is_handled",
+    "test_multiple_spaces_between_words",
+    "test_unicode_characters_are_counted_by_cell_width",
+    "test_fold_true_splits_long_word_into_multiple_lines",
+    "test_non_boolean_fold_value_is_truthy"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ASR",
+   "line": 51,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_two_words_split_when_they_do_not_fit",
+    "test_multiple_words_fit_exactly_across_lines",
+    "test_word_that_fits_width_moves_to_next_line",
+    "test_leading_whitespace_is_handled",
+    "test_multiple_spaces_between_words"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "COI",
+   "line": 54,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_single_word_longer_than_width_is_folded",
+    "test_long_word_between_short_words_is_folded",
+    "test_zero_width_with_nonempty_text_raises_error",
+    "test_unicode_characters_are_counted_by_cell_width",
+    "test_fold_true_splits_long_word_into_multiple_lines",
+    "test_non_boolean_fold_value_is_truthy"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 54,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_single_word_longer_than_width_is_folded",
+    "test_long_word_between_short_words_is_folded",
+    "test_zero_width_with_nonempty_text_raises_error",
+    "test_unicode_characters_are_counted_by_cell_width",
+    "test_fold_true_splits_long_word_into_multiple_lines",
+    "test_non_boolean_fold_value_is_truthy"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 54,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_single_word_longer_than_width_is_folded",
+    "test_long_word_between_short_words_is_folded",
+    "test_zero_width_with_nonempty_text_raises_error",
+    "test_unicode_characters_are_counted_by_cell_width",
+    "test_fold_true_splits_long_word_into_multiple_lines",
+    "test_non_boolean_fold_value_is_truthy"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 54,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 54,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_single_word_longer_than_width_is_folded",
+    "test_long_word_between_short_words_is_folded",
+    "test_zero_width_with_nonempty_text_raises_error",
+    "test_unicode_characters_are_counted_by_cell_width",
+    "test_fold_true_splits_long_word_into_multiple_lines",
+    "test_non_boolean_fold_value_is_truthy"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "ROR",
+   "line": 54,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m017",
+   "op": "COI",
+   "line": 57,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_single_word_longer_than_width_is_folded",
+    "test_single_word_longer_than_width_without_folding",
+    "test_long_word_between_short_words_is_folded",
+    "test_long_word_between_short_words_without_folding",
+    "test_zero_width_with_nonempty_text_raises_error",
+    "test_unicode_characters_are_counted_by_cell_width",
+    "test_fold_false_does_not_split_long_words",
+    "test_fold_true_splits_long_word_into_multiple_lines",
+    "test_non_boolean_fold_value_is_truthy",
+    "test_non_boolean_fold_value_is_falsy"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "COI",
+   "line": 61,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_single_word_longer_than_width_is_folded",
+    "test_long_word_between_short_words_is_folded",
+    "test_unicode_characters_are_counted_by_cell_width",
+    "test_fold_true_splits_long_word_into_multiple_lines",
+    "test_non_boolean_fold_value_is_truthy"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "COI",
+   "line": 63,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_single_word_longer_than_width_is_folded",
+    "test_long_word_between_short_words_is_folded",
+    "test_unicode_characters_are_counted_by_cell_width",
+    "test_fold_true_splits_long_word_into_multiple_lines",
+    "test_non_boolean_fold_value_is_truthy"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "ASR",
+   "line": 66,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_single_word_longer_than_width_is_folded",
+    "test_long_word_between_short_words_is_folded",
+    "test_unicode_characters_are_counted_by_cell_width",
+    "test_fold_true_splits_long_word_into_multiple_lines",
+    "test_non_boolean_fold_value_is_truthy"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "COI",
+   "line": 69,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_single_word_longer_than_width_without_folding",
+    "test_long_word_between_short_words_without_folding",
+    "test_fold_false_does_not_split_long_words",
+    "test_non_boolean_fold_value_is_falsy"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "COI",
+   "line": 72,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_two_words_split_when_they_do_not_fit",
+    "test_multiple_words_fit_exactly_across_lines",
+    "test_long_word_between_short_words_without_folding",
+    "test_word_that_fits_width_moves_to_next_line",
+    "test_leading_whitespace_is_handled",
+    "test_multiple_spaces_between_words"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "LCR",
+   "line": 72,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m024",
+   "op": "RVR",
+   "line": 78,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_text_returns_no_breaks",
+    "test_text_shorter_than_width_returns_no_breaks",
+    "test_text_exactly_equal_to_width_returns_no_breaks",
+    "test_single_word_longer_than_width_is_folded",
+    "test_single_word_longer_than_width_without_folding",
+    "test_two_words_fit_on_one_line",
+    "test_two_words_split_when_they_do_not_fit",
+    "test_multiple_words_fit_exactly_across_lines",
+    "test_long_word_between_short_words_is_folded",
+    "test_long_word_between_short_words_without_folding",
+    "test_word_that_fits_width_moves_to_next_line",
+    "test_word_that_fits_remaining_space_stays_on_same_line",
+    "test_zero_width_with_empty_text",
+    "test_negative_width_with_empty_text",
+    "test_leading_whitespace_is_handled",
+    "test_multiple_spaces_between_words",
+    "test_trailing_whitespace_does_not_increase_word_length",
+    "test_whitespace_only_text",
+    "test_newline_characters_are_handled",
+    "test_unicode_characters_are_counted_by_cell_width",
+    "test_combining_characters_are_handled",
+    "test_emoji_are_counted_by_cell_width",
+    "test_fold_false_does_not_split_long_words",
+    "test_fold_true_splits_long_word_into_multiple_lines",
+    "test_non_boolean_fold_value_is_truthy",
+    "test_non_boolean_fold_value_is_falsy"
+   ]
+  }
+ ],
+ "mutants_generated": 25
+}

@@ -1,0 +1,106 @@
+{
+ "key": "8013631f4a7ff220cdb049d73ef93ded6b7f343b",
+ "module": "claude/click/test_click__click_termui__echo_via_pager.py",
+ "target": "click__click.termui__echo_via_pager",
+ "target_file": "research_projects/click/src/click/termui.py",
+ "function": "echo_via_pager",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_plain_string": "passed",
+  "test_empty_string": "passed",
+  "test_multiline_string": "passed",
+  "test_list_of_strings": "passed",
+  "test_generator_function": "passed",
+  "test_generator_object": "passed",
+  "test_non_string_elements_converted": "passed",
+  "test_tuple_input": "passed",
+  "test_empty_list": "passed",
+  "test_color_false_strips_ansi": "passed",
+  "test_non_iterable_raises": "passed",
+  "test_none_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 383,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_plain_string",
+    "test_empty_string",
+    "test_multiline_string",
+    "test_list_of_strings",
+    "test_generator_function",
+    "test_generator_object",
+    "test_non_string_elements_converted",
+    "test_tuple_input",
+    "test_empty_list",
+    "test_color_false_strips_ansi"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 384,
+   "desc": "'t.Callable[[], cabc.Iterable[str]]' -> 'XXt.Callable[[], cabc.Iterable[str]]XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 385,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_list_of_strings",
+    "test_generator_object",
+    "test_non_string_elements_converted",
+    "test_tuple_input",
+    "test_empty_list",
+    "test_color_false_strips_ansi",
+    "test_non_iterable_raises",
+    "test_none_raises"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 388,
+   "desc": "'cabc.Iterable[str]' -> 'XXcabc.Iterable[str]XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "COI",
+   "line": 391,
+   "desc": "negate IfExp condition",
+   "status": "ok",
+   "killed_by": [
+    "test_non_string_elements_converted"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 394,
+   "desc": "'\\n' -> 'XX\\nXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_plain_string",
+    "test_empty_string",
+    "test_multiline_string",
+    "test_list_of_strings",
+    "test_generator_function",
+    "test_generator_object",
+    "test_non_string_elements_converted",
+    "test_tuple_input",
+    "test_empty_list"
+   ]
+  }
+ ],
+ "mutants_generated": 6
+}

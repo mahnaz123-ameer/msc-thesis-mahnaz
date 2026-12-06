@@ -1,0 +1,182 @@
+{
+ "key": "d45c3e074dd91e540aed8f94f4b7d66cbe5f37fa",
+ "module": "claude/04_ecommerce_system/test_04_ecommerce_system__order__has_order_been_delivered.py",
+ "target": "04_ecommerce_system__order__has_order_been_delivered",
+ "target_file": "research_projects/04_ecommerce_system/order.py",
+ "function": "has_order_been_delivered",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_delivered_order": "passed",
+  "test_non_delivered_statuses[0]": "passed",
+  "test_non_delivered_statuses[1]": "passed",
+  "test_non_delivered_statuses[2]": "passed",
+  "test_non_delivered_statuses[3]": "passed",
+  "test_missing_order_returns_false": "passed",
+  "test_empty_orders_returns_false": "passed",
+  "test_status_is_case_sensitive": "passed",
+  "test_status_with_whitespace_not_delivered": "passed",
+  "test_order_missing_status_raises": "passed",
+  "test_none_orders_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 132,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_delivered_order",
+    "test_missing_order_returns_false",
+    "test_empty_orders_returns_false",
+    "test_order_missing_status_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 132,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_delivered_order",
+    "test_missing_order_returns_false",
+    "test_empty_orders_returns_false",
+    "test_order_missing_status_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 133,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_missing_order_returns_false",
+    "test_empty_orders_returns_false"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 133,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_missing_order_returns_false",
+    "test_empty_orders_returns_false"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 134,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_delivered_order",
+    "test_non_delivered_statuses[0]",
+    "test_non_delivered_statuses[1]",
+    "test_non_delivered_statuses[2]",
+    "test_non_delivered_statuses[3]",
+    "test_status_is_case_sensitive",
+    "test_status_with_whitespace_not_delivered",
+    "test_order_missing_status_raises"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 134,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_delivered_order",
+    "test_non_delivered_statuses[3]",
+    "test_status_is_case_sensitive",
+    "test_status_with_whitespace_not_delivered"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 134,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_non_delivered_statuses[3]",
+    "test_status_is_case_sensitive",
+    "test_status_with_whitespace_not_delivered"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 134,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_delivered_order",
+    "test_non_delivered_statuses[0]",
+    "test_non_delivered_statuses[1]",
+    "test_non_delivered_statuses[2]"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 134,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_non_delivered_statuses[0]",
+    "test_non_delivered_statuses[1]",
+    "test_non_delivered_statuses[2]"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 134,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_delivered_order",
+    "test_non_delivered_statuses[0]",
+    "test_non_delivered_statuses[1]",
+    "test_non_delivered_statuses[2]",
+    "test_non_delivered_statuses[3]",
+    "test_status_is_case_sensitive",
+    "test_status_with_whitespace_not_delivered"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 134,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_delivered_order",
+    "test_non_delivered_statuses[0]",
+    "test_non_delivered_statuses[1]",
+    "test_non_delivered_statuses[2]",
+    "test_non_delivered_statuses[3]",
+    "test_status_is_case_sensitive",
+    "test_status_with_whitespace_not_delivered"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 134,
+   "desc": "'delivered' -> 'XXdeliveredXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_delivered_order"
+   ]
+  }
+ ],
+ "mutants_generated": 12
+}

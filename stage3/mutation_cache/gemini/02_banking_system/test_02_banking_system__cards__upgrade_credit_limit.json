@@ -1,0 +1,352 @@
+{
+ "key": "b32e49e8bfbf3bac4fb00625981c013ce48fc875",
+ "module": "gemini/02_banking_system/test_02_banking_system__cards__upgrade_credit_limit.py",
+ "target": "02_banking_system__cards__upgrade_credit_limit",
+ "target_file": "research_projects/02_banking_system/cards.py",
+ "function": "upgrade_credit_limit",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_upgrade_credit_limit_success": "passed",
+  "test_upgrade_credit_limit_card_not_found": "passed",
+  "test_upgrade_credit_limit_not_a_credit_card": "passed",
+  "test_upgrade_credit_limit_equal_to_current": "passed",
+  "test_upgrade_credit_limit_lower_than_current": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 154,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_upgrade_credit_limit_success",
+    "test_upgrade_credit_limit_card_not_found",
+    "test_upgrade_credit_limit_not_a_credit_card",
+    "test_upgrade_credit_limit_equal_to_current",
+    "test_upgrade_credit_limit_lower_than_current"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 154,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_upgrade_credit_limit_success",
+    "test_upgrade_credit_limit_card_not_found",
+    "test_upgrade_credit_limit_not_a_credit_card",
+    "test_upgrade_credit_limit_equal_to_current",
+    "test_upgrade_credit_limit_lower_than_current"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 155,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_upgrade_credit_limit_card_not_found"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 155,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_upgrade_credit_limit_card_not_found"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 155,
+   "desc": "'Card not found' -> 'XXCard not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_upgrade_credit_limit_card_not_found"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 156,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_upgrade_credit_limit_success",
+    "test_upgrade_credit_limit_not_a_credit_card",
+    "test_upgrade_credit_limit_equal_to_current",
+    "test_upgrade_credit_limit_lower_than_current"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 156,
+   "desc": "NotEq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_upgrade_credit_limit_not_a_credit_card"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 156,
+   "desc": "NotEq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_upgrade_credit_limit_success",
+    "test_upgrade_credit_limit_not_a_credit_card",
+    "test_upgrade_credit_limit_equal_to_current",
+    "test_upgrade_credit_limit_lower_than_current"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 156,
+   "desc": "NotEq -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 156,
+   "desc": "NotEq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_upgrade_credit_limit_success",
+    "test_upgrade_credit_limit_equal_to_current",
+    "test_upgrade_credit_limit_lower_than_current"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 156,
+   "desc": "NotEq -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_upgrade_credit_limit_success",
+    "test_upgrade_credit_limit_not_a_credit_card",
+    "test_upgrade_credit_limit_equal_to_current",
+    "test_upgrade_credit_limit_lower_than_current"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 156,
+   "desc": "'type' -> 'XXtypeXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_upgrade_credit_limit_success",
+    "test_upgrade_credit_limit_not_a_credit_card",
+    "test_upgrade_credit_limit_equal_to_current",
+    "test_upgrade_credit_limit_lower_than_current"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 156,
+   "desc": "'credit' -> 'XXcreditXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_upgrade_credit_limit_success",
+    "test_upgrade_credit_limit_equal_to_current",
+    "test_upgrade_credit_limit_lower_than_current"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "RVR",
+   "line": 157,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_upgrade_credit_limit_not_a_credit_card"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 157,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_upgrade_credit_limit_not_a_credit_card"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 157,
+   "desc": "'Not a credit card' -> 'XXNot a credit cardXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_upgrade_credit_limit_not_a_credit_card"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "COI",
+   "line": 158,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_upgrade_credit_limit_success",
+    "test_upgrade_credit_limit_equal_to_current",
+    "test_upgrade_credit_limit_lower_than_current"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 158,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_upgrade_credit_limit_equal_to_current"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 158,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_upgrade_credit_limit_success",
+    "test_upgrade_credit_limit_equal_to_current",
+    "test_upgrade_credit_limit_lower_than_current"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 158,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_upgrade_credit_limit_success",
+    "test_upgrade_credit_limit_lower_than_current"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 158,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_upgrade_credit_limit_lower_than_current"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 158,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_upgrade_credit_limit_success",
+    "test_upgrade_credit_limit_equal_to_current"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 158,
+   "desc": "'credit_limit' -> 'XXcredit_limitXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_upgrade_credit_limit_success",
+    "test_upgrade_credit_limit_equal_to_current",
+    "test_upgrade_credit_limit_lower_than_current"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "RVR",
+   "line": 159,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_upgrade_credit_limit_equal_to_current",
+    "test_upgrade_credit_limit_lower_than_current"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 159,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_upgrade_credit_limit_equal_to_current",
+    "test_upgrade_credit_limit_lower_than_current"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 159,
+   "desc": "'New limit must be higher than current limit' -> 'XXNew limit must be higher tha",
+   "status": "ok",
+   "killed_by": [
+    "test_upgrade_credit_limit_equal_to_current",
+    "test_upgrade_credit_limit_lower_than_current"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 160,
+   "desc": "'credit_limit' -> 'XXcredit_limitXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_upgrade_credit_limit_success"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "RVR",
+   "line": 161,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_upgrade_credit_limit_success"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 161,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_upgrade_credit_limit_success"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "CRP",
+   "line": 161,
+   "desc": "'Credit limit upgraded' -> 'XXCredit limit upgradedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_upgrade_credit_limit_success"
+   ]
+  }
+ ],
+ "mutants_generated": 30
+}

@@ -1,0 +1,158 @@
+{
+ "key": "776f1995d037d39624ccb1f7fd10530bb96274de",
+ "module": "claude/05_ride_sharing/test_05_ride_sharing__fare__is_surge_active.py",
+ "target": "05_ride_sharing__fare__is_surge_active",
+ "target_file": "research_projects/05_ride_sharing/fare.py",
+ "function": "is_surge_active",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_surge_above_default_threshold": "passed",
+  "test_surge_at_default_threshold": "passed",
+  "test_surge_just_below_default_threshold": "passed",
+  "test_no_surge_multiplier_one": "passed",
+  "test_surge_large_multiplier": "passed",
+  "test_custom_threshold_active": "passed",
+  "test_custom_threshold_inactive": "passed",
+  "test_custom_threshold_equal": "passed",
+  "test_zero_multiplier": "passed",
+  "test_negative_multiplier": "passed",
+  "test_integer_multiplier": "passed",
+  "test_none_multiplier_raises_type_error": "passed",
+  "test_string_multiplier_raises_type_error": "passed",
+  "test_none_threshold_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 59,
+   "desc": "1.2 -> 2.2",
+   "status": "ok",
+   "killed_by": [
+    "test_surge_above_default_threshold",
+    "test_surge_at_default_threshold",
+    "test_integer_multiplier"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 59,
+   "desc": "1.2 -> 0.19999999999999996",
+   "status": "ok",
+   "killed_by": [
+    "test_surge_just_below_default_threshold",
+    "test_no_surge_multiplier_one"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 61,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_surge_above_default_threshold",
+    "test_surge_at_default_threshold",
+    "test_surge_just_below_default_threshold",
+    "test_no_surge_multiplier_one",
+    "test_surge_large_multiplier",
+    "test_custom_threshold_active",
+    "test_custom_threshold_inactive",
+    "test_custom_threshold_equal",
+    "test_zero_multiplier",
+    "test_negative_multiplier",
+    "test_integer_multiplier",
+    "test_none_multiplier_raises_type_error",
+    "test_string_multiplier_raises_type_error",
+    "test_none_threshold_raises_type_error"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 61,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_surge_above_default_threshold",
+    "test_surge_at_default_threshold",
+    "test_surge_just_below_default_threshold",
+    "test_no_surge_multiplier_one",
+    "test_surge_large_multiplier",
+    "test_custom_threshold_active",
+    "test_custom_threshold_inactive",
+    "test_custom_threshold_equal",
+    "test_zero_multiplier",
+    "test_negative_multiplier",
+    "test_integer_multiplier"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 61,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_surge_above_default_threshold",
+    "test_surge_just_below_default_threshold",
+    "test_no_surge_multiplier_one",
+    "test_surge_large_multiplier",
+    "test_custom_threshold_active",
+    "test_custom_threshold_inactive",
+    "test_zero_multiplier",
+    "test_negative_multiplier",
+    "test_integer_multiplier"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 61,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_surge_at_default_threshold",
+    "test_custom_threshold_equal"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 61,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_surge_above_default_threshold",
+    "test_surge_large_multiplier",
+    "test_custom_threshold_active",
+    "test_integer_multiplier",
+    "test_none_multiplier_raises_type_error",
+    "test_string_multiplier_raises_type_error",
+    "test_none_threshold_raises_type_error"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 61,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_surge_at_default_threshold",
+    "test_surge_just_below_default_threshold",
+    "test_no_surge_multiplier_one",
+    "test_custom_threshold_inactive",
+    "test_custom_threshold_equal",
+    "test_zero_multiplier",
+    "test_negative_multiplier",
+    "test_none_multiplier_raises_type_error",
+    "test_string_multiplier_raises_type_error",
+    "test_none_threshold_raises_type_error"
+   ]
+  }
+ ],
+ "mutants_generated": 8
+}

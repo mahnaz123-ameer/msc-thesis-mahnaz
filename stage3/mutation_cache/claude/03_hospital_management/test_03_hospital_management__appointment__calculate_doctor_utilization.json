@@ -1,0 +1,263 @@
+{
+ "key": "908e4462a3f3d89b9411d49d176c234dfaf0554b",
+ "module": "claude/03_hospital_management/test_03_hospital_management__appointment__calculate_doctor_utilization.py",
+ "target": "03_hospital_management__appointment__calculate_doctor_utilization",
+ "target_file": "research_projects/03_hospital_management/appointment.py",
+ "function": "calculate_doctor_utilization",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_utilization_normal_case": "passed",
+  "test_utilization_other_doctor": "passed",
+  "test_utilization_is_rounded_to_two_decimals": "passed",
+  "test_utilization_full_capacity": "passed",
+  "test_utilization_overbooked_exceeds_100": "passed",
+  "test_utilization_doctor_with_no_appointments": "passed",
+  "test_utilization_empty_appointments": "passed",
+  "test_utilization_zero_slots_returns_zero": "passed",
+  "test_utilization_negative_slots_returns_zero": "passed",
+  "test_utilization_returns_float": "passed",
+  "test_utilization_zero_slots_returns_float_type": "passed",
+  "test_utilization_does_not_modify_appointments": "passed",
+  "test_utilization_none_slots_raises_type_error": "passed",
+  "test_utilization_string_slots_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 112,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_utilization_normal_case",
+    "test_utilization_other_doctor",
+    "test_utilization_is_rounded_to_two_decimals",
+    "test_utilization_full_capacity",
+    "test_utilization_overbooked_exceeds_100",
+    "test_utilization_zero_slots_returns_zero",
+    "test_utilization_negative_slots_returns_zero",
+    "test_utilization_zero_slots_returns_float_type"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 112,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_utilization_zero_slots_returns_zero",
+    "test_utilization_zero_slots_returns_float_type"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 112,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_utilization_normal_case",
+    "test_utilization_other_doctor",
+    "test_utilization_is_rounded_to_two_decimals",
+    "test_utilization_full_capacity",
+    "test_utilization_overbooked_exceeds_100",
+    "test_utilization_zero_slots_returns_zero",
+    "test_utilization_negative_slots_returns_zero",
+    "test_utilization_zero_slots_returns_float_type"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 112,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_utilization_normal_case",
+    "test_utilization_other_doctor",
+    "test_utilization_is_rounded_to_two_decimals",
+    "test_utilization_full_capacity",
+    "test_utilization_overbooked_exceeds_100",
+    "test_utilization_negative_slots_returns_zero"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 112,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_utilization_negative_slots_returns_zero"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 112,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_utilization_normal_case",
+    "test_utilization_other_doctor",
+    "test_utilization_is_rounded_to_two_decimals",
+    "test_utilization_full_capacity",
+    "test_utilization_overbooked_exceeds_100",
+    "test_utilization_zero_slots_returns_zero",
+    "test_utilization_zero_slots_returns_float_type",
+    "test_utilization_none_slots_raises_type_error",
+    "test_utilization_string_slots_raises_type_error"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 112,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 112,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_utilization_zero_slots_returns_zero",
+    "test_utilization_zero_slots_returns_float_type"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "RVR",
+   "line": 113,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_utilization_zero_slots_returns_zero",
+    "test_utilization_negative_slots_returns_zero",
+    "test_utilization_zero_slots_returns_float_type"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 113,
+   "desc": "0.0 -> 1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_utilization_zero_slots_returns_zero",
+    "test_utilization_negative_slots_returns_zero"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 113,
+   "desc": "0.0 -> -1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_utilization_zero_slots_returns_zero",
+    "test_utilization_negative_slots_returns_zero"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "RVR",
+   "line": 115,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_utilization_normal_case",
+    "test_utilization_other_doctor",
+    "test_utilization_is_rounded_to_two_decimals",
+    "test_utilization_full_capacity",
+    "test_utilization_overbooked_exceeds_100",
+    "test_utilization_doctor_with_no_appointments",
+    "test_utilization_empty_appointments",
+    "test_utilization_returns_float"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "AOR",
+   "line": 115,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_utilization_normal_case",
+    "test_utilization_other_doctor",
+    "test_utilization_is_rounded_to_two_decimals",
+    "test_utilization_full_capacity",
+    "test_utilization_overbooked_exceeds_100"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "AOR",
+   "line": 115,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_utilization_normal_case",
+    "test_utilization_other_doctor",
+    "test_utilization_is_rounded_to_two_decimals",
+    "test_utilization_full_capacity",
+    "test_utilization_overbooked_exceeds_100",
+    "test_utilization_returns_float"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 115,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_utilization_normal_case",
+    "test_utilization_other_doctor",
+    "test_utilization_is_rounded_to_two_decimals",
+    "test_utilization_full_capacity",
+    "test_utilization_overbooked_exceeds_100"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 115,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_utilization_normal_case",
+    "test_utilization_other_doctor",
+    "test_utilization_is_rounded_to_two_decimals",
+    "test_utilization_full_capacity",
+    "test_utilization_overbooked_exceeds_100"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 115,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_utilization_is_rounded_to_two_decimals"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 115,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_utilization_is_rounded_to_two_decimals"
+   ]
+  }
+ ],
+ "mutants_generated": 18
+}

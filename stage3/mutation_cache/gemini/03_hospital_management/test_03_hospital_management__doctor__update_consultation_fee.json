@@ -1,0 +1,261 @@
+{
+ "key": "80989357a755462fe5d17ff3ef8c378caba10bcf",
+ "module": "gemini/03_hospital_management/test_03_hospital_management__doctor__update_consultation_fee.py",
+ "target": "03_hospital_management__doctor__update_consultation_fee",
+ "target_file": "research_projects/03_hospital_management/doctor.py",
+ "function": "update_consultation_fee",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_update_fee_success": "passed",
+  "test_update_fee_float_success": "passed",
+  "test_doctor_not_found": "passed",
+  "test_empty_doctors": "passed",
+  "test_zero_fee_rejected": "passed",
+  "test_negative_fee_rejected": "passed",
+  "test_invalid_doctors_none_raises": "passed",
+  "test_invalid_fee_none_raises": "passed",
+  "test_invalid_fee_string_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 34,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_update_fee_success",
+    "test_update_fee_float_success",
+    "test_doctor_not_found",
+    "test_empty_doctors",
+    "test_zero_fee_rejected",
+    "test_negative_fee_rejected",
+    "test_invalid_fee_none_raises",
+    "test_invalid_fee_string_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 34,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_update_fee_success",
+    "test_update_fee_float_success",
+    "test_doctor_not_found",
+    "test_empty_doctors",
+    "test_zero_fee_rejected",
+    "test_negative_fee_rejected",
+    "test_invalid_fee_none_raises",
+    "test_invalid_fee_string_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 35,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_doctor_not_found",
+    "test_empty_doctors"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 35,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_doctor_not_found",
+    "test_empty_doctors"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 35,
+   "desc": "'Doctor not found' -> 'XXDoctor not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_doctor_not_found",
+    "test_empty_doctors"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 36,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_update_fee_success",
+    "test_update_fee_float_success",
+    "test_zero_fee_rejected",
+    "test_negative_fee_rejected"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 36,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_fee_rejected"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 36,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_update_fee_success",
+    "test_update_fee_float_success",
+    "test_zero_fee_rejected",
+    "test_negative_fee_rejected"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 36,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_update_fee_success",
+    "test_update_fee_float_success",
+    "test_negative_fee_rejected"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 36,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_fee_rejected",
+    "test_invalid_fee_none_raises",
+    "test_invalid_fee_string_raises"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 36,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_update_fee_success",
+    "test_update_fee_float_success",
+    "test_zero_fee_rejected",
+    "test_invalid_fee_none_raises",
+    "test_invalid_fee_string_raises"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 36,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_update_fee_float_success"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 36,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_fee_rejected"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "RVR",
+   "line": 37,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_fee_rejected",
+    "test_negative_fee_rejected"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 37,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_fee_rejected",
+    "test_negative_fee_rejected"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 37,
+   "desc": "'Fee must be positive' -> 'XXFee must be positiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_fee_rejected",
+    "test_negative_fee_rejected"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 38,
+   "desc": "'consultation_fee' -> 'XXconsultation_feeXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_update_fee_success",
+    "test_update_fee_float_success"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "RVR",
+   "line": 39,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_update_fee_success",
+    "test_update_fee_float_success"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 39,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_update_fee_success",
+    "test_update_fee_float_success"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 39,
+   "desc": "'Fee updated' -> 'XXFee updatedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_update_fee_success",
+    "test_update_fee_float_success"
+   ]
+  }
+ ],
+ "mutants_generated": 20
+}

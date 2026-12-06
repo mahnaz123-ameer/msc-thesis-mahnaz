@@ -1,0 +1,142 @@
+{
+ "key": "44195821bc0936c2af575397472a943cb86c7780",
+ "module": "chatgpt/01_university_management/test_01_university_management__staff__get_staff_by_department.py",
+ "target": "01_university_management__staff__get_staff_by_department",
+ "target_file": "research_projects/01_university_management/staff.py",
+ "function": "get_staff_by_department",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_get_staff_by_department_01_normal_example": "passed",
+  "test_get_staff_by_department_02_empty_staff": "passed",
+  "test_get_staff_by_department_03_none_input_staff": "passed",
+  "test_get_staff_by_department_04_unmatched_key_staff": "passed",
+  "test_get_staff_by_department_05_empty_string_department": "passed",
+  "test_get_staff_by_department_06_missing_value_department": "passed",
+  "test_get_staff_by_department_07_none_input_department": "passed",
+  "test_get_staff_by_department_08_alternate_value_department": "passed",
+  "test_get_staff_by_department_09_combined_boundary_inputs": "passed",
+  "test_get_staff_by_department_10_combined_boundary_inputs": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 154,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_staff_by_department_01_normal_example",
+    "test_get_staff_by_department_02_empty_staff",
+    "test_get_staff_by_department_03_none_input_staff",
+    "test_get_staff_by_department_04_unmatched_key_staff",
+    "test_get_staff_by_department_05_empty_string_department",
+    "test_get_staff_by_department_06_missing_value_department",
+    "test_get_staff_by_department_07_none_input_department",
+    "test_get_staff_by_department_08_alternate_value_department",
+    "test_get_staff_by_department_09_combined_boundary_inputs",
+    "test_get_staff_by_department_10_combined_boundary_inputs"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 155,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_get_staff_by_department_05_empty_string_department",
+    "test_get_staff_by_department_06_missing_value_department",
+    "test_get_staff_by_department_07_none_input_department",
+    "test_get_staff_by_department_08_alternate_value_department"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 155,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_get_staff_by_department_01_normal_example",
+    "test_get_staff_by_department_06_missing_value_department",
+    "test_get_staff_by_department_07_none_input_department",
+    "test_get_staff_by_department_08_alternate_value_department"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 155,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_get_staff_by_department_06_missing_value_department",
+    "test_get_staff_by_department_07_none_input_department",
+    "test_get_staff_by_department_08_alternate_value_department"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 155,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_get_staff_by_department_01_normal_example",
+    "test_get_staff_by_department_05_empty_string_department",
+    "test_get_staff_by_department_07_none_input_department"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 155,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_get_staff_by_department_05_empty_string_department",
+    "test_get_staff_by_department_07_none_input_department"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 155,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_get_staff_by_department_01_normal_example",
+    "test_get_staff_by_department_05_empty_string_department",
+    "test_get_staff_by_department_06_missing_value_department",
+    "test_get_staff_by_department_07_none_input_department",
+    "test_get_staff_by_department_08_alternate_value_department"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 155,
+   "desc": "'department' -> 'XXdepartmentXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_get_staff_by_department_01_normal_example",
+    "test_get_staff_by_department_05_empty_string_department",
+    "test_get_staff_by_department_06_missing_value_department",
+    "test_get_staff_by_department_07_none_input_department",
+    "test_get_staff_by_department_08_alternate_value_department"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 155,
+   "desc": "'active' -> 'XXactiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_get_staff_by_department_01_normal_example"
+   ]
+  }
+ ],
+ "mutants_generated": 9
+}

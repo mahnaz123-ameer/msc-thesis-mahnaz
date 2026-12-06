@@ -1,0 +1,62 @@
+{
+ "key": "f7c73aff9e2a6b0bc3959307ede8dd64cb169180",
+ "module": "gemini/03_hospital_management/test_03_hospital_management__ward__calculate_total_hospital_capacity.py",
+ "target": "03_hospital_management__ward__calculate_total_hospital_capacity",
+ "target_file": "research_projects/03_hospital_management/ward.py",
+ "function": "calculate_total_hospital_capacity",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_calculate_capacity_all_active": "passed",
+  "test_calculate_capacity_mixed_active_and_inactive": "passed",
+  "test_calculate_capacity_all_inactive": "passed",
+  "test_calculate_capacity_empty": "passed",
+  "test_calculate_capacity_zero_beds_ward": "passed",
+  "test_calculate_capacity_invalid_inputs": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 106,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_capacity_all_active",
+    "test_calculate_capacity_mixed_active_and_inactive",
+    "test_calculate_capacity_all_inactive",
+    "test_calculate_capacity_empty",
+    "test_calculate_capacity_zero_beds_ward",
+    "test_calculate_capacity_invalid_inputs"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 106,
+   "desc": "'total_beds' -> 'XXtotal_bedsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_capacity_all_active",
+    "test_calculate_capacity_mixed_active_and_inactive",
+    "test_calculate_capacity_zero_beds_ward",
+    "test_calculate_capacity_invalid_inputs"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 106,
+   "desc": "'active' -> 'XXactiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_capacity_all_active",
+    "test_calculate_capacity_mixed_active_and_inactive",
+    "test_calculate_capacity_all_inactive",
+    "test_calculate_capacity_zero_beds_ward",
+    "test_calculate_capacity_invalid_inputs"
+   ]
+  }
+ ],
+ "mutants_generated": 3
+}

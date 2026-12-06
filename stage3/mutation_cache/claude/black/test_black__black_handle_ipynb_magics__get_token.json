@@ -1,0 +1,252 @@
+{
+ "key": "e3735257f913cc9574b16d12b7fd1612c74245e3",
+ "module": "claude/black/test_black__black_handle_ipynb_magics__get_token.py",
+ "target": "black__black.handle_ipynb_magics__get_token",
+ "target_file": "research_projects/black/src/black/handle_ipynb_magics.py",
+ "function": "get_token",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_token_same_length_as_magic": "passed",
+  "test_length_matches_various_magics[0]": "passed",
+  "test_length_matches_various_magics[1]": "passed",
+  "test_length_matches_various_magics[2]": "passed",
+  "test_length_matches_various_magics[3]": "passed",
+  "test_length_matches_various_magics[4]": "passed",
+  "test_token_not_in_src": "passed",
+  "test_token_not_in_existing_tokens": "passed",
+  "test_retries_when_token_collides": "passed",
+  "test_retries_when_in_existing": "passed",
+  "test_raises_after_too_many_collisions": "passed",
+  "test_error_message_contains_magic": "passed",
+  "test_empty_magic_asserts": "passed",
+  "test_single_char_magic": "passed",
+  "test_returns_str": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 224,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 224,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 225,
+   "desc": "negate While condition",
+   "status": "ok",
+   "killed_by": [
+    "test_token_same_length_as_magic",
+    "test_length_matches_various_magics[0]",
+    "test_length_matches_various_magics[1]",
+    "test_length_matches_various_magics[2]",
+    "test_length_matches_various_magics[3]",
+    "test_length_matches_various_magics[4]",
+    "test_token_not_in_src",
+    "test_token_not_in_existing_tokens",
+    "test_retries_when_token_collides",
+    "test_retries_when_in_existing",
+    "test_raises_after_too_many_collisions",
+    "test_error_message_contains_magic",
+    "test_single_char_magic",
+    "test_returns_str"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "LCR",
+   "line": 225,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_retries_when_token_collides",
+    "test_retries_when_in_existing",
+    "test_raises_after_too_many_collisions",
+    "test_error_message_contains_magic"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 225,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_token_same_length_as_magic",
+    "test_length_matches_various_magics[0]",
+    "test_length_matches_various_magics[1]",
+    "test_length_matches_various_magics[2]",
+    "test_length_matches_various_magics[3]",
+    "test_length_matches_various_magics[4]",
+    "test_token_not_in_src",
+    "test_token_not_in_existing_tokens",
+    "test_retries_when_token_collides",
+    "test_retries_when_in_existing",
+    "test_raises_after_too_many_collisions",
+    "test_error_message_contains_magic",
+    "test_single_char_magic",
+    "test_returns_str"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 225,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_token_same_length_as_magic",
+    "test_length_matches_various_magics[0]",
+    "test_length_matches_various_magics[1]",
+    "test_length_matches_various_magics[2]",
+    "test_length_matches_various_magics[3]",
+    "test_length_matches_various_magics[4]",
+    "test_token_not_in_src",
+    "test_token_not_in_existing_tokens",
+    "test_retries_when_token_collides",
+    "test_retries_when_in_existing",
+    "test_single_char_magic",
+    "test_returns_str"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ASR",
+   "line": 227,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_raises_after_too_many_collisions",
+    "test_error_message_contains_magic"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 227,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 227,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_raises_after_too_many_collisions",
+    "test_error_message_contains_magic"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "COI",
+   "line": 228,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_retries_when_token_collides",
+    "test_retries_when_in_existing"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 228,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_retries_when_token_collides",
+    "test_retries_when_in_existing"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 228,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_retries_when_token_collides",
+    "test_retries_when_in_existing"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 228,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 228,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 228,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_retries_when_token_collides",
+    "test_retries_when_in_existing"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 228,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 228,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m017",
+   "op": "RVR",
+   "line": 234,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_token_same_length_as_magic",
+    "test_length_matches_various_magics[0]",
+    "test_length_matches_various_magics[1]",
+    "test_length_matches_various_magics[2]",
+    "test_length_matches_various_magics[3]",
+    "test_length_matches_various_magics[4]",
+    "test_token_not_in_src",
+    "test_token_not_in_existing_tokens",
+    "test_retries_when_token_collides",
+    "test_retries_when_in_existing",
+    "test_single_char_magic",
+    "test_returns_str"
+   ]
+  }
+ ],
+ "mutants_generated": 18
+}

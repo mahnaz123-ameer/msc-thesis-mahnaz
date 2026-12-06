@@ -1,0 +1,426 @@
+{
+ "key": "2a18088eb5800cbbfe9254e5853e236241e99143",
+ "module": "gemini/04_ecommerce_system/test_04_ecommerce_system__delivery__update_delivery_status.py",
+ "target": "04_ecommerce_system__delivery__update_delivery_status",
+ "target_file": "research_projects/04_ecommerce_system/delivery.py",
+ "function": "update_delivery_status",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_update_delivery_status_all_valid_statuses[0]": "passed",
+  "test_update_delivery_status_all_valid_statuses[1]": "passed",
+  "test_update_delivery_status_all_valid_statuses[2]": "passed",
+  "test_update_delivery_status_all_valid_statuses[3]": "passed",
+  "test_update_delivery_status_all_valid_statuses[4]": "passed",
+  "test_update_delivery_status_all_valid_statuses[5]": "passed",
+  "test_update_delivery_status_default_location_overwrites_existing": "passed",
+  "test_update_delivery_status_preserves_other_fields_and_deliveries": "passed",
+  "test_update_delivery_status_creates_missing_keys_in_delivery_record": "passed",
+  "test_update_delivery_status_repeated_updates": "passed",
+  "test_update_delivery_status_falsy_valid_delivery_ids": "passed",
+  "test_update_delivery_status_unicode_and_whitespace_location": "passed",
+  "test_update_delivery_status_empty_deliveries_dict": "passed",
+  "test_update_delivery_status_unknown_delivery_id_does_not_mutate": "passed",
+  "test_update_delivery_status_id_type_mismatch": "passed",
+  "test_update_delivery_status_invalid_status_does_not_mutate[0]": "passed",
+  "test_update_delivery_status_invalid_status_does_not_mutate[1]": "passed",
+  "test_update_delivery_status_invalid_status_does_not_mutate[2]": "passed",
+  "test_update_delivery_status_invalid_status_does_not_mutate[3]": "passed",
+  "test_update_delivery_status_invalid_status_does_not_mutate[4]": "passed",
+  "test_update_delivery_status_invalid_status_does_not_mutate[5]": "passed",
+  "test_update_delivery_status_invalid_status_does_not_mutate[6]": "passed",
+  "test_update_delivery_status_invalid_status_does_not_mutate[7]": "passed",
+  "test_update_delivery_status_invalid_status_does_not_mutate[8]": "passed",
+  "test_update_delivery_status_missing_id_takes_precedence_over_invalid_status": "passed",
+  "test_update_delivery_status_none_deliveries_raises_type_error": "passed",
+  "test_update_delivery_status_unhashable_delivery_id_raises_type_error": "passed",
+  "test_update_delivery_status_non_dict_entry_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 39,
+   "desc": "'' -> 'XXXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_update_delivery_status_default_location_overwrites_existing"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 41,
+   "desc": "'dispatched' -> 'XXdispatchedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_update_delivery_status_all_valid_statuses[0]",
+    "test_update_delivery_status_repeated_updates",
+    "test_update_delivery_status_non_dict_entry_raises_type_error"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 41,
+   "desc": "'in_transit' -> 'XXin_transitXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_update_delivery_status_all_valid_statuses[1]",
+    "test_update_delivery_status_default_location_overwrites_existing",
+    "test_update_delivery_status_falsy_valid_delivery_ids",
+    "test_update_delivery_status_unicode_and_whitespace_location"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 41,
+   "desc": "'out_for_delivery' -> 'XXout_for_deliveryXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_update_delivery_status_all_valid_statuses[2]",
+    "test_update_delivery_status_preserves_other_fields_and_deliveries"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 41,
+   "desc": "'delivered' -> 'XXdeliveredXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_update_delivery_status_all_valid_statuses[3]",
+    "test_update_delivery_status_creates_missing_keys_in_delivery_record",
+    "test_update_delivery_status_repeated_updates"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 41,
+   "desc": "'failed' -> 'XXfailedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_update_delivery_status_all_valid_statuses[4]",
+    "test_update_delivery_status_falsy_valid_delivery_ids"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 41,
+   "desc": "'returned' -> 'XXreturnedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_update_delivery_status_all_valid_statuses[5]"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "COI",
+   "line": 42,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_update_delivery_status_all_valid_statuses[0]",
+    "test_update_delivery_status_all_valid_statuses[1]",
+    "test_update_delivery_status_all_valid_statuses[2]",
+    "test_update_delivery_status_all_valid_statuses[3]",
+    "test_update_delivery_status_all_valid_statuses[4]",
+    "test_update_delivery_status_all_valid_statuses[5]",
+    "test_update_delivery_status_default_location_overwrites_existing",
+    "test_update_delivery_status_preserves_other_fields_and_deliveries",
+    "test_update_delivery_status_creates_missing_keys_in_delivery_record",
+    "test_update_delivery_status_repeated_updates",
+    "test_update_delivery_status_falsy_valid_delivery_ids",
+    "test_update_delivery_status_unicode_and_whitespace_location",
+    "test_update_delivery_status_empty_deliveries_dict",
+    "test_update_delivery_status_unknown_delivery_id_does_not_mutate",
+    "test_update_delivery_status_id_type_mismatch",
+    "test_update_delivery_status_invalid_status_does_not_mutate[0]",
+    "test_update_delivery_status_invalid_status_does_not_mutate[1]",
+    "test_update_delivery_status_invalid_status_does_not_mutate[2]",
+    "test_update_delivery_status_invalid_status_does_not_mutate[3]",
+    "test_update_delivery_status_invalid_status_does_not_mutate[4]",
+    "test_update_delivery_status_invalid_status_does_not_mutate[5]",
+    "test_update_delivery_status_invalid_status_does_not_mutate[6]",
+    "test_update_delivery_status_invalid_status_does_not_mutate[7]",
+    "test_update_delivery_status_invalid_status_does_not_mutate[8]",
+    "test_update_delivery_status_missing_id_takes_precedence_over_invalid_status",
+    "test_update_delivery_status_non_dict_entry_raises_type_error"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 42,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_update_delivery_status_all_valid_statuses[0]",
+    "test_update_delivery_status_all_valid_statuses[1]",
+    "test_update_delivery_status_all_valid_statuses[2]",
+    "test_update_delivery_status_all_valid_statuses[3]",
+    "test_update_delivery_status_all_valid_statuses[4]",
+    "test_update_delivery_status_all_valid_statuses[5]",
+    "test_update_delivery_status_default_location_overwrites_existing",
+    "test_update_delivery_status_preserves_other_fields_and_deliveries",
+    "test_update_delivery_status_creates_missing_keys_in_delivery_record",
+    "test_update_delivery_status_repeated_updates",
+    "test_update_delivery_status_falsy_valid_delivery_ids",
+    "test_update_delivery_status_unicode_and_whitespace_location",
+    "test_update_delivery_status_empty_deliveries_dict",
+    "test_update_delivery_status_unknown_delivery_id_does_not_mutate",
+    "test_update_delivery_status_id_type_mismatch",
+    "test_update_delivery_status_invalid_status_does_not_mutate[0]",
+    "test_update_delivery_status_invalid_status_does_not_mutate[1]",
+    "test_update_delivery_status_invalid_status_does_not_mutate[2]",
+    "test_update_delivery_status_invalid_status_does_not_mutate[3]",
+    "test_update_delivery_status_invalid_status_does_not_mutate[4]",
+    "test_update_delivery_status_invalid_status_does_not_mutate[5]",
+    "test_update_delivery_status_invalid_status_does_not_mutate[6]",
+    "test_update_delivery_status_invalid_status_does_not_mutate[7]",
+    "test_update_delivery_status_invalid_status_does_not_mutate[8]",
+    "test_update_delivery_status_missing_id_takes_precedence_over_invalid_status",
+    "test_update_delivery_status_non_dict_entry_raises_type_error"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "RVR",
+   "line": 43,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_update_delivery_status_empty_deliveries_dict",
+    "test_update_delivery_status_unknown_delivery_id_does_not_mutate",
+    "test_update_delivery_status_id_type_mismatch",
+    "test_update_delivery_status_missing_id_takes_precedence_over_invalid_status"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 43,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_update_delivery_status_empty_deliveries_dict",
+    "test_update_delivery_status_unknown_delivery_id_does_not_mutate",
+    "test_update_delivery_status_id_type_mismatch",
+    "test_update_delivery_status_missing_id_takes_precedence_over_invalid_status"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 43,
+   "desc": "'Delivery not found' -> 'XXDelivery not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_update_delivery_status_empty_deliveries_dict",
+    "test_update_delivery_status_unknown_delivery_id_does_not_mutate",
+    "test_update_delivery_status_id_type_mismatch",
+    "test_update_delivery_status_missing_id_takes_precedence_over_invalid_status"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "COI",
+   "line": 44,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_update_delivery_status_all_valid_statuses[0]",
+    "test_update_delivery_status_all_valid_statuses[1]",
+    "test_update_delivery_status_all_valid_statuses[2]",
+    "test_update_delivery_status_all_valid_statuses[3]",
+    "test_update_delivery_status_all_valid_statuses[4]",
+    "test_update_delivery_status_all_valid_statuses[5]",
+    "test_update_delivery_status_default_location_overwrites_existing",
+    "test_update_delivery_status_preserves_other_fields_and_deliveries",
+    "test_update_delivery_status_creates_missing_keys_in_delivery_record",
+    "test_update_delivery_status_repeated_updates",
+    "test_update_delivery_status_falsy_valid_delivery_ids",
+    "test_update_delivery_status_unicode_and_whitespace_location",
+    "test_update_delivery_status_invalid_status_does_not_mutate[0]",
+    "test_update_delivery_status_invalid_status_does_not_mutate[1]",
+    "test_update_delivery_status_invalid_status_does_not_mutate[2]",
+    "test_update_delivery_status_invalid_status_does_not_mutate[3]",
+    "test_update_delivery_status_invalid_status_does_not_mutate[4]",
+    "test_update_delivery_status_invalid_status_does_not_mutate[5]",
+    "test_update_delivery_status_invalid_status_does_not_mutate[6]",
+    "test_update_delivery_status_invalid_status_does_not_mutate[7]",
+    "test_update_delivery_status_invalid_status_does_not_mutate[8]",
+    "test_update_delivery_status_non_dict_entry_raises_type_error"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 44,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_update_delivery_status_all_valid_statuses[0]",
+    "test_update_delivery_status_all_valid_statuses[1]",
+    "test_update_delivery_status_all_valid_statuses[2]",
+    "test_update_delivery_status_all_valid_statuses[3]",
+    "test_update_delivery_status_all_valid_statuses[4]",
+    "test_update_delivery_status_all_valid_statuses[5]",
+    "test_update_delivery_status_default_location_overwrites_existing",
+    "test_update_delivery_status_preserves_other_fields_and_deliveries",
+    "test_update_delivery_status_creates_missing_keys_in_delivery_record",
+    "test_update_delivery_status_repeated_updates",
+    "test_update_delivery_status_falsy_valid_delivery_ids",
+    "test_update_delivery_status_unicode_and_whitespace_location",
+    "test_update_delivery_status_invalid_status_does_not_mutate[0]",
+    "test_update_delivery_status_invalid_status_does_not_mutate[1]",
+    "test_update_delivery_status_invalid_status_does_not_mutate[2]",
+    "test_update_delivery_status_invalid_status_does_not_mutate[3]",
+    "test_update_delivery_status_invalid_status_does_not_mutate[4]",
+    "test_update_delivery_status_invalid_status_does_not_mutate[5]",
+    "test_update_delivery_status_invalid_status_does_not_mutate[6]",
+    "test_update_delivery_status_invalid_status_does_not_mutate[7]",
+    "test_update_delivery_status_invalid_status_does_not_mutate[8]",
+    "test_update_delivery_status_non_dict_entry_raises_type_error"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "RVR",
+   "line": 45,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_update_delivery_status_invalid_status_does_not_mutate[0]",
+    "test_update_delivery_status_invalid_status_does_not_mutate[1]",
+    "test_update_delivery_status_invalid_status_does_not_mutate[2]",
+    "test_update_delivery_status_invalid_status_does_not_mutate[3]",
+    "test_update_delivery_status_invalid_status_does_not_mutate[4]",
+    "test_update_delivery_status_invalid_status_does_not_mutate[5]",
+    "test_update_delivery_status_invalid_status_does_not_mutate[6]",
+    "test_update_delivery_status_invalid_status_does_not_mutate[7]",
+    "test_update_delivery_status_invalid_status_does_not_mutate[8]"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 45,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_update_delivery_status_invalid_status_does_not_mutate[0]",
+    "test_update_delivery_status_invalid_status_does_not_mutate[1]",
+    "test_update_delivery_status_invalid_status_does_not_mutate[2]",
+    "test_update_delivery_status_invalid_status_does_not_mutate[3]",
+    "test_update_delivery_status_invalid_status_does_not_mutate[4]",
+    "test_update_delivery_status_invalid_status_does_not_mutate[5]",
+    "test_update_delivery_status_invalid_status_does_not_mutate[6]",
+    "test_update_delivery_status_invalid_status_does_not_mutate[7]",
+    "test_update_delivery_status_invalid_status_does_not_mutate[8]"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 45,
+   "desc": "'Invalid status' -> 'XXInvalid statusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_update_delivery_status_invalid_status_does_not_mutate[0]",
+    "test_update_delivery_status_invalid_status_does_not_mutate[1]",
+    "test_update_delivery_status_invalid_status_does_not_mutate[2]",
+    "test_update_delivery_status_invalid_status_does_not_mutate[3]",
+    "test_update_delivery_status_invalid_status_does_not_mutate[4]",
+    "test_update_delivery_status_invalid_status_does_not_mutate[5]",
+    "test_update_delivery_status_invalid_status_does_not_mutate[6]",
+    "test_update_delivery_status_invalid_status_does_not_mutate[7]",
+    "test_update_delivery_status_invalid_status_does_not_mutate[8]"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 46,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_update_delivery_status_all_valid_statuses[0]",
+    "test_update_delivery_status_all_valid_statuses[1]",
+    "test_update_delivery_status_all_valid_statuses[2]",
+    "test_update_delivery_status_all_valid_statuses[3]",
+    "test_update_delivery_status_all_valid_statuses[4]",
+    "test_update_delivery_status_all_valid_statuses[5]",
+    "test_update_delivery_status_default_location_overwrites_existing",
+    "test_update_delivery_status_creates_missing_keys_in_delivery_record",
+    "test_update_delivery_status_repeated_updates"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 47,
+   "desc": "'current_location' -> 'XXcurrent_locationXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_update_delivery_status_all_valid_statuses[0]",
+    "test_update_delivery_status_all_valid_statuses[1]",
+    "test_update_delivery_status_all_valid_statuses[2]",
+    "test_update_delivery_status_all_valid_statuses[3]",
+    "test_update_delivery_status_all_valid_statuses[4]",
+    "test_update_delivery_status_all_valid_statuses[5]",
+    "test_update_delivery_status_default_location_overwrites_existing",
+    "test_update_delivery_status_creates_missing_keys_in_delivery_record",
+    "test_update_delivery_status_repeated_updates",
+    "test_update_delivery_status_falsy_valid_delivery_ids",
+    "test_update_delivery_status_unicode_and_whitespace_location"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "RVR",
+   "line": 48,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_update_delivery_status_all_valid_statuses[0]",
+    "test_update_delivery_status_all_valid_statuses[1]",
+    "test_update_delivery_status_all_valid_statuses[2]",
+    "test_update_delivery_status_all_valid_statuses[3]",
+    "test_update_delivery_status_all_valid_statuses[4]",
+    "test_update_delivery_status_all_valid_statuses[5]",
+    "test_update_delivery_status_default_location_overwrites_existing",
+    "test_update_delivery_status_preserves_other_fields_and_deliveries",
+    "test_update_delivery_status_creates_missing_keys_in_delivery_record",
+    "test_update_delivery_status_repeated_updates",
+    "test_update_delivery_status_falsy_valid_delivery_ids",
+    "test_update_delivery_status_unicode_and_whitespace_location"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 48,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_update_delivery_status_all_valid_statuses[0]",
+    "test_update_delivery_status_all_valid_statuses[1]",
+    "test_update_delivery_status_all_valid_statuses[2]",
+    "test_update_delivery_status_all_valid_statuses[3]",
+    "test_update_delivery_status_all_valid_statuses[4]",
+    "test_update_delivery_status_all_valid_statuses[5]",
+    "test_update_delivery_status_default_location_overwrites_existing",
+    "test_update_delivery_status_preserves_other_fields_and_deliveries",
+    "test_update_delivery_status_creates_missing_keys_in_delivery_record",
+    "test_update_delivery_status_repeated_updates",
+    "test_update_delivery_status_falsy_valid_delivery_ids",
+    "test_update_delivery_status_unicode_and_whitespace_location"
+   ]
+  }
+ ],
+ "mutants_generated": 21
+}

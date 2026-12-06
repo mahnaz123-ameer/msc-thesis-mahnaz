@@ -1,0 +1,813 @@
+{
+ "key": "174413d7bfa3bc2a20c99c5605447de89d29b5b3",
+ "module": "chatgpt/requests/test_requests__requests_utils__should_bypass_proxies.py",
+ "target": "requests__requests.utils__should_bypass_proxies",
+ "target_file": "research_projects/requests/src/requests/utils.py",
+ "function": "should_bypass_proxies",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_bypasses_url_without_hostname": "passed",
+  "test_bypasses_url_with_empty_hostname": "passed",
+  "test_bypasses_url_when_no_proxy_matches_exact_hostname": "passed",
+  "test_does_not_bypass_url_when_no_proxy_does_not_match": "passed",
+  "test_bypasses_url_when_no_proxy_matches_domain_suffix": "passed",
+  "test_bypasses_url_when_no_proxy_has_leading_dot": "passed",
+  "test_bypasses_url_when_no_proxy_matches_subdomain": "passed",
+  "test_does_not_bypass_unrelated_domain": "passed",
+  "test_does_not_match_partial_domain_suffix": "passed",
+  "test_bypasses_url_when_hostname_and_port_match": "passed",
+  "test_bypasses_url_when_hostname_matches_without_port": "passed",
+  "test_bypasses_url_when_domain_suffix_matches_with_port": "passed",
+  "test_does_not_bypass_url_when_port_does_not_match": "passed",
+  "test_bypasses_url_with_multiple_no_proxy_entries": "passed",
+  "test_bypasses_url_when_one_entry_matches_among_non_matching_entries": "passed",
+  "test_does_not_bypass_when_no_entries_match": "passed",
+  "test_ignores_empty_no_proxy_entries": "passed",
+  "test_removes_spaces_from_no_proxy_entries": "passed",
+  "test_bypasses_localhost": "passed",
+  "test_bypasses_localhost_with_port": "passed",
+  "test_bypasses_ipv4_address_exact_match": "passed",
+  "test_does_not_bypass_ipv4_address_when_ip_does_not_match": "passed",
+  "test_bypasses_ipv4_address_with_matching_cidr": "passed",
+  "test_does_not_bypass_ipv4_address_with_non_matching_cidr": "passed",
+  "test_bypasses_ipv4_address_with_single_host_cidr": "passed",
+  "test_does_not_bypass_ipv4_address_with_invalid_cidr": "passed",
+  "test_bypasses_url_using_lowercase_no_proxy_environment_variable": "passed",
+  "test_uses_uppercase_no_proxy_environment_variable_when_lowercase_missing": "passed",
+  "test_lowercase_no_proxy_environment_variable_takes_priority": "passed",
+  "test_explicit_no_proxy_argument_overrides_environment_variable": "passed",
+  "test_explicit_no_proxy_argument_prevents_environment_match": "passed",
+  "test_empty_no_proxy_argument_does_not_use_environment_variable": "passed",
+  "test_none_no_proxy_uses_environment_variable": "passed",
+  "test_returns_true_when_proxy_bypass_returns_true": "passed",
+  "test_returns_false_when_proxy_bypass_returns_false": "passed",
+  "test_returns_false_when_proxy_bypass_raises_type_error": "passed",
+  "test_returns_false_when_proxy_bypass_raises_socket_gaierror": "passed",
+  "test_does_not_swallow_unexpected_proxy_bypass_exception": "passed",
+  "test_proxy_bypass_receives_parsed_hostname": "passed",
+  "test_proxy_bypass_is_not_called_when_hostname_is_none": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 820,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 820,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_lowercase_no_proxy_environment_variable_takes_priority"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 825,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_bypasses_url_when_hostname_and_port_match",
+    "test_bypasses_localhost_with_port",
+    "test_bypasses_ipv4_address_with_matching_cidr",
+    "test_bypasses_ipv4_address_with_single_host_cidr",
+    "test_explicit_no_proxy_argument_prevents_environment_match",
+    "test_empty_no_proxy_argument_does_not_use_environment_variable"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 825,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": [
+    "test_bypasses_url_when_hostname_and_port_match",
+    "test_bypasses_localhost_with_port",
+    "test_bypasses_ipv4_address_with_matching_cidr",
+    "test_bypasses_ipv4_address_with_single_host_cidr",
+    "test_explicit_no_proxy_argument_prevents_environment_match",
+    "test_empty_no_proxy_argument_does_not_use_environment_variable"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 826,
+   "desc": "'no_proxy' -> 'XXno_proxyXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 830,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_bypasses_url_without_hostname",
+    "test_bypasses_url_with_empty_hostname",
+    "test_does_not_bypass_url_when_no_proxy_does_not_match",
+    "test_does_not_bypass_unrelated_domain",
+    "test_does_not_match_partial_domain_suffix",
+    "test_does_not_bypass_url_when_port_does_not_match",
+    "test_does_not_bypass_when_no_entries_match",
+    "test_ignores_empty_no_proxy_entries",
+    "test_does_not_bypass_ipv4_address_when_ip_does_not_match",
+    "test_does_not_bypass_ipv4_address_with_non_matching_cidr",
+    "test_does_not_bypass_ipv4_address_with_invalid_cidr",
+    "test_lowercase_no_proxy_environment_variable_takes_priority",
+    "test_explicit_no_proxy_argument_prevents_environment_match",
+    "test_empty_no_proxy_argument_does_not_use_environment_variable",
+    "test_returns_false_when_proxy_bypass_returns_false",
+    "test_returns_false_when_proxy_bypass_raises_type_error",
+    "test_returns_false_when_proxy_bypass_raises_socket_gaierror",
+    "test_does_not_swallow_unexpected_proxy_bypass_exception",
+    "test_proxy_bypass_receives_parsed_hostname",
+    "test_proxy_bypass_is_not_called_when_hostname_is_none"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 830,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": [
+    "test_bypasses_url_without_hostname",
+    "test_bypasses_url_with_empty_hostname",
+    "test_does_not_bypass_url_when_no_proxy_does_not_match",
+    "test_does_not_bypass_unrelated_domain",
+    "test_does_not_match_partial_domain_suffix",
+    "test_does_not_bypass_url_when_port_does_not_match",
+    "test_does_not_bypass_when_no_entries_match",
+    "test_ignores_empty_no_proxy_entries",
+    "test_does_not_bypass_ipv4_address_when_ip_does_not_match",
+    "test_does_not_bypass_ipv4_address_with_non_matching_cidr",
+    "test_does_not_bypass_ipv4_address_with_invalid_cidr",
+    "test_lowercase_no_proxy_environment_variable_takes_priority",
+    "test_explicit_no_proxy_argument_prevents_environment_match",
+    "test_empty_no_proxy_argument_does_not_use_environment_variable",
+    "test_returns_false_when_proxy_bypass_returns_false",
+    "test_returns_false_when_proxy_bypass_raises_type_error",
+    "test_returns_false_when_proxy_bypass_raises_socket_gaierror",
+    "test_does_not_swallow_unexpected_proxy_bypass_exception",
+    "test_proxy_bypass_receives_parsed_hostname",
+    "test_proxy_bypass_is_not_called_when_hostname_is_none"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 832,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_bypasses_url_without_hostname",
+    "test_bypasses_url_with_empty_hostname",
+    "test_proxy_bypass_is_not_called_when_hostname_is_none"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 832,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_bypasses_url_without_hostname",
+    "test_bypasses_url_with_empty_hostname",
+    "test_proxy_bypass_is_not_called_when_hostname_is_none"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "COI",
+   "line": 834,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_bypasses_url_when_hostname_and_port_match",
+    "test_bypasses_localhost_with_port",
+    "test_bypasses_ipv4_address_with_matching_cidr",
+    "test_bypasses_ipv4_address_with_single_host_cidr",
+    "test_returns_true_when_proxy_bypass_returns_true",
+    "test_returns_false_when_proxy_bypass_returns_false",
+    "test_returns_false_when_proxy_bypass_raises_type_error",
+    "test_returns_false_when_proxy_bypass_raises_socket_gaierror",
+    "test_does_not_swallow_unexpected_proxy_bypass_exception",
+    "test_proxy_bypass_receives_parsed_hostname"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 837,
+   "desc": "' ' -> 'XX XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 837,
+   "desc": "'' -> 'XXXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 837,
+   "desc": "',' -> 'XX,XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "COI",
+   "line": 839,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_bypasses_url_when_hostname_and_port_match",
+    "test_bypasses_localhost_with_port",
+    "test_bypasses_ipv4_address_with_matching_cidr",
+    "test_bypasses_ipv4_address_with_single_host_cidr"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "COI",
+   "line": 841,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_bypasses_ipv4_address_exact_match",
+    "test_does_not_bypass_ipv4_address_when_ip_does_not_match",
+    "test_bypasses_ipv4_address_with_matching_cidr",
+    "test_bypasses_ipv4_address_with_single_host_cidr",
+    "test_does_not_bypass_ipv4_address_with_invalid_cidr"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "COI",
+   "line": 842,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_bypasses_ipv4_address_with_matching_cidr",
+    "test_does_not_bypass_ipv4_address_with_non_matching_cidr",
+    "test_bypasses_ipv4_address_with_single_host_cidr"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "RVR",
+   "line": 843,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_bypasses_ipv4_address_with_matching_cidr",
+    "test_bypasses_ipv4_address_with_single_host_cidr"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 843,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_bypasses_ipv4_address_with_matching_cidr",
+    "test_bypasses_ipv4_address_with_single_host_cidr"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "COI",
+   "line": 844,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_does_not_bypass_ipv4_address_when_ip_does_not_match",
+    "test_does_not_bypass_ipv4_address_with_invalid_cidr"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 844,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_does_not_bypass_ipv4_address_when_ip_does_not_match"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 844,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_does_not_bypass_ipv4_address_when_ip_does_not_match"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 844,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_does_not_bypass_ipv4_address_with_invalid_cidr"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "ROR",
+   "line": 844,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_does_not_bypass_ipv4_address_with_invalid_cidr"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "ROR",
+   "line": 844,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_does_not_bypass_ipv4_address_when_ip_does_not_match",
+    "test_does_not_bypass_ipv4_address_with_invalid_cidr"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "RVR",
+   "line": 847,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_bypasses_ipv4_address_exact_match"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 847,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_bypasses_ipv4_address_exact_match"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "COI",
+   "line": 850,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_bypasses_url_when_hostname_and_port_match",
+    "test_bypasses_localhost_with_port"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "ASR",
+   "line": 851,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_bypasses_url_when_hostname_and_port_match",
+    "test_bypasses_url_when_hostname_matches_without_port",
+    "test_bypasses_url_when_domain_suffix_matches_with_port",
+    "test_does_not_bypass_url_when_port_does_not_match",
+    "test_bypasses_localhost_with_port"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 854,
+   "desc": "'.' -> 'XX.XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m029",
+   "op": "COI",
+   "line": 855,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_does_not_bypass_url_when_no_proxy_does_not_match",
+    "test_does_not_bypass_unrelated_domain",
+    "test_does_not_match_partial_domain_suffix",
+    "test_bypasses_url_when_hostname_and_port_match",
+    "test_does_not_bypass_url_when_port_does_not_match",
+    "test_does_not_bypass_when_no_entries_match",
+    "test_bypasses_localhost_with_port",
+    "test_lowercase_no_proxy_environment_variable_takes_priority",
+    "test_explicit_no_proxy_argument_prevents_environment_match"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "LCR",
+   "line": 855,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_bypasses_url_when_hostname_and_port_match",
+    "test_bypasses_localhost_with_port"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "ROR",
+   "line": 855,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_does_not_bypass_url_when_no_proxy_does_not_match",
+    "test_does_not_bypass_url_when_port_does_not_match",
+    "test_does_not_bypass_when_no_entries_match",
+    "test_explicit_no_proxy_argument_prevents_environment_match"
+   ]
+  },
+  {
+   "id": "m032",
+   "op": "ROR",
+   "line": 855,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_does_not_bypass_url_when_no_proxy_does_not_match",
+    "test_does_not_bypass_url_when_port_does_not_match",
+    "test_does_not_bypass_when_no_entries_match",
+    "test_explicit_no_proxy_argument_prevents_environment_match"
+   ]
+  },
+  {
+   "id": "m033",
+   "op": "ROR",
+   "line": 855,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_does_not_bypass_unrelated_domain",
+    "test_does_not_match_partial_domain_suffix",
+    "test_lowercase_no_proxy_environment_variable_takes_priority"
+   ]
+  },
+  {
+   "id": "m034",
+   "op": "ROR",
+   "line": 855,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_does_not_bypass_unrelated_domain",
+    "test_does_not_match_partial_domain_suffix",
+    "test_lowercase_no_proxy_environment_variable_takes_priority"
+   ]
+  },
+  {
+   "id": "m035",
+   "op": "ROR",
+   "line": 855,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_does_not_bypass_url_when_no_proxy_does_not_match",
+    "test_does_not_bypass_unrelated_domain",
+    "test_does_not_match_partial_domain_suffix",
+    "test_does_not_bypass_url_when_port_does_not_match",
+    "test_does_not_bypass_when_no_entries_match",
+    "test_lowercase_no_proxy_environment_variable_takes_priority",
+    "test_explicit_no_proxy_argument_prevents_environment_match"
+   ]
+  },
+  {
+   "id": "m036",
+   "op": "ROR",
+   "line": 855,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_does_not_bypass_url_when_no_proxy_does_not_match",
+    "test_bypasses_url_when_hostname_and_port_match",
+    "test_does_not_bypass_url_when_port_does_not_match",
+    "test_does_not_bypass_when_no_entries_match",
+    "test_bypasses_localhost_with_port",
+    "test_explicit_no_proxy_argument_prevents_environment_match"
+   ]
+  },
+  {
+   "id": "m037",
+   "op": "ROR",
+   "line": 855,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_does_not_bypass_url_when_no_proxy_does_not_match",
+    "test_does_not_bypass_url_when_port_does_not_match",
+    "test_does_not_bypass_when_no_entries_match",
+    "test_explicit_no_proxy_argument_prevents_environment_match"
+   ]
+  },
+  {
+   "id": "m038",
+   "op": "ROR",
+   "line": 855,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_does_not_bypass_unrelated_domain",
+    "test_does_not_match_partial_domain_suffix",
+    "test_bypasses_url_when_hostname_and_port_match",
+    "test_bypasses_localhost_with_port",
+    "test_lowercase_no_proxy_environment_variable_takes_priority"
+   ]
+  },
+  {
+   "id": "m039",
+   "op": "ROR",
+   "line": 855,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_does_not_bypass_unrelated_domain",
+    "test_does_not_match_partial_domain_suffix",
+    "test_lowercase_no_proxy_environment_variable_takes_priority"
+   ]
+  },
+  {
+   "id": "m040",
+   "op": "ROR",
+   "line": 855,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_does_not_bypass_url_when_no_proxy_does_not_match",
+    "test_does_not_bypass_unrelated_domain",
+    "test_does_not_match_partial_domain_suffix",
+    "test_bypasses_url_when_hostname_and_port_match",
+    "test_does_not_bypass_url_when_port_does_not_match",
+    "test_does_not_bypass_when_no_entries_match",
+    "test_bypasses_localhost_with_port",
+    "test_lowercase_no_proxy_environment_variable_takes_priority",
+    "test_explicit_no_proxy_argument_prevents_environment_match"
+   ]
+  },
+  {
+   "id": "m041",
+   "op": "RVR",
+   "line": 856,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_bypasses_url_when_no_proxy_matches_exact_hostname",
+    "test_bypasses_url_when_hostname_and_port_match",
+    "test_bypasses_url_when_hostname_matches_without_port",
+    "test_bypasses_url_when_one_entry_matches_among_non_matching_entries",
+    "test_removes_spaces_from_no_proxy_entries",
+    "test_bypasses_localhost",
+    "test_bypasses_localhost_with_port",
+    "test_bypasses_url_using_lowercase_no_proxy_environment_variable",
+    "test_uses_uppercase_no_proxy_environment_variable_when_lowercase_missing",
+    "test_explicit_no_proxy_argument_overrides_environment_variable",
+    "test_none_no_proxy_uses_environment_variable"
+   ]
+  },
+  {
+   "id": "m042",
+   "op": "CRP",
+   "line": 856,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_bypasses_url_when_no_proxy_matches_exact_hostname",
+    "test_bypasses_url_when_hostname_and_port_match",
+    "test_bypasses_url_when_hostname_matches_without_port",
+    "test_bypasses_url_when_one_entry_matches_among_non_matching_entries",
+    "test_removes_spaces_from_no_proxy_entries",
+    "test_bypasses_localhost",
+    "test_bypasses_localhost_with_port",
+    "test_bypasses_url_using_lowercase_no_proxy_environment_variable",
+    "test_uses_uppercase_no_proxy_environment_variable_when_lowercase_missing",
+    "test_explicit_no_proxy_argument_overrides_environment_variable",
+    "test_none_no_proxy_uses_environment_variable"
+   ]
+  },
+  {
+   "id": "m043",
+   "op": "AOR",
+   "line": 857,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_does_not_bypass_url_when_no_proxy_does_not_match",
+    "test_bypasses_url_when_no_proxy_matches_domain_suffix",
+    "test_bypasses_url_when_no_proxy_has_leading_dot",
+    "test_bypasses_url_when_no_proxy_matches_subdomain",
+    "test_does_not_bypass_unrelated_domain",
+    "test_does_not_match_partial_domain_suffix",
+    "test_bypasses_url_when_domain_suffix_matches_with_port",
+    "test_does_not_bypass_url_when_port_does_not_match",
+    "test_bypasses_url_with_multiple_no_proxy_entries",
+    "test_bypasses_url_when_one_entry_matches_among_non_matching_entries",
+    "test_does_not_bypass_when_no_entries_match",
+    "test_removes_spaces_from_no_proxy_entries",
+    "test_lowercase_no_proxy_environment_variable_takes_priority",
+    "test_explicit_no_proxy_argument_prevents_environment_match"
+   ]
+  },
+  {
+   "id": "m044",
+   "op": "CRP",
+   "line": 857,
+   "desc": "'.' -> 'XX.XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m045",
+   "op": "COI",
+   "line": 858,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_does_not_bypass_url_when_no_proxy_does_not_match",
+    "test_does_not_bypass_unrelated_domain",
+    "test_does_not_match_partial_domain_suffix",
+    "test_does_not_bypass_url_when_port_does_not_match",
+    "test_does_not_bypass_when_no_entries_match",
+    "test_lowercase_no_proxy_environment_variable_takes_priority",
+    "test_explicit_no_proxy_argument_prevents_environment_match"
+   ]
+  },
+  {
+   "id": "m046",
+   "op": "LCR",
+   "line": 858,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m047",
+   "op": "RVR",
+   "line": 859,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_bypasses_url_when_no_proxy_matches_domain_suffix",
+    "test_bypasses_url_when_no_proxy_has_leading_dot",
+    "test_bypasses_url_when_no_proxy_matches_subdomain",
+    "test_bypasses_url_when_domain_suffix_matches_with_port",
+    "test_bypasses_url_with_multiple_no_proxy_entries"
+   ]
+  },
+  {
+   "id": "m048",
+   "op": "CRP",
+   "line": 859,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_bypasses_url_when_no_proxy_matches_domain_suffix",
+    "test_bypasses_url_when_no_proxy_has_leading_dot",
+    "test_bypasses_url_when_no_proxy_matches_subdomain",
+    "test_bypasses_url_when_domain_suffix_matches_with_port",
+    "test_bypasses_url_with_multiple_no_proxy_entries"
+   ]
+  },
+  {
+   "id": "m049",
+   "op": "CRP",
+   "line": 861,
+   "desc": "'no_proxy' -> 'XXno_proxyXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m050",
+   "op": "CRP",
+   "line": 865,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_false_when_proxy_bypass_raises_type_error",
+    "test_returns_false_when_proxy_bypass_raises_socket_gaierror"
+   ]
+  },
+  {
+   "id": "m051",
+   "op": "COI",
+   "line": 867,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_does_not_bypass_url_when_no_proxy_does_not_match",
+    "test_does_not_bypass_unrelated_domain",
+    "test_does_not_match_partial_domain_suffix",
+    "test_does_not_bypass_url_when_port_does_not_match",
+    "test_does_not_bypass_when_no_entries_match",
+    "test_ignores_empty_no_proxy_entries",
+    "test_does_not_bypass_ipv4_address_when_ip_does_not_match",
+    "test_does_not_bypass_ipv4_address_with_non_matching_cidr",
+    "test_does_not_bypass_ipv4_address_with_invalid_cidr",
+    "test_lowercase_no_proxy_environment_variable_takes_priority",
+    "test_explicit_no_proxy_argument_prevents_environment_match",
+    "test_empty_no_proxy_argument_does_not_use_environment_variable",
+    "test_returns_true_when_proxy_bypass_returns_true",
+    "test_returns_false_when_proxy_bypass_returns_false",
+    "test_returns_false_when_proxy_bypass_raises_type_error",
+    "test_returns_false_when_proxy_bypass_raises_socket_gaierror"
+   ]
+  },
+  {
+   "id": "m052",
+   "op": "RVR",
+   "line": 868,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_true_when_proxy_bypass_returns_true"
+   ]
+  },
+  {
+   "id": "m053",
+   "op": "CRP",
+   "line": 868,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_true_when_proxy_bypass_returns_true"
+   ]
+  },
+  {
+   "id": "m054",
+   "op": "RVR",
+   "line": 870,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_does_not_bypass_url_when_no_proxy_does_not_match",
+    "test_does_not_bypass_unrelated_domain",
+    "test_does_not_match_partial_domain_suffix",
+    "test_does_not_bypass_url_when_port_does_not_match",
+    "test_does_not_bypass_when_no_entries_match",
+    "test_ignores_empty_no_proxy_entries",
+    "test_does_not_bypass_ipv4_address_when_ip_does_not_match",
+    "test_does_not_bypass_ipv4_address_with_non_matching_cidr",
+    "test_does_not_bypass_ipv4_address_with_invalid_cidr",
+    "test_lowercase_no_proxy_environment_variable_takes_priority",
+    "test_explicit_no_proxy_argument_prevents_environment_match",
+    "test_empty_no_proxy_argument_does_not_use_environment_variable",
+    "test_returns_false_when_proxy_bypass_returns_false",
+    "test_returns_false_when_proxy_bypass_raises_type_error",
+    "test_returns_false_when_proxy_bypass_raises_socket_gaierror"
+   ]
+  },
+  {
+   "id": "m055",
+   "op": "CRP",
+   "line": 870,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_does_not_bypass_url_when_no_proxy_does_not_match",
+    "test_does_not_bypass_unrelated_domain",
+    "test_does_not_match_partial_domain_suffix",
+    "test_does_not_bypass_url_when_port_does_not_match",
+    "test_does_not_bypass_when_no_entries_match",
+    "test_ignores_empty_no_proxy_entries",
+    "test_does_not_bypass_ipv4_address_when_ip_does_not_match",
+    "test_does_not_bypass_ipv4_address_with_non_matching_cidr",
+    "test_does_not_bypass_ipv4_address_with_invalid_cidr",
+    "test_lowercase_no_proxy_environment_variable_takes_priority",
+    "test_explicit_no_proxy_argument_prevents_environment_match",
+    "test_empty_no_proxy_argument_does_not_use_environment_variable",
+    "test_returns_false_when_proxy_bypass_returns_false",
+    "test_returns_false_when_proxy_bypass_raises_type_error",
+    "test_returns_false_when_proxy_bypass_raises_socket_gaierror"
+   ]
+  }
+ ],
+ "mutants_generated": 56
+}

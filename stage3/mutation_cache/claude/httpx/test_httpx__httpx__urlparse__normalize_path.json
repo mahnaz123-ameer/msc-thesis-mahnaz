@@ -1,0 +1,666 @@
+{
+ "key": "7ade3cc6d73dd68173863a5a6c7a3d3e232a50da",
+ "module": "claude/httpx/test_httpx__httpx__urlparse__normalize_path.py",
+ "target": "httpx__httpx._urlparse__normalize_path",
+ "target_file": "research_projects/httpx/httpx/_urlparse.py",
+ "function": "normalize_path",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_docstring_example": "passed",
+  "test_no_dots_unchanged": "passed",
+  "test_empty_path": "passed",
+  "test_root": "passed",
+  "test_dots_inside_names_unchanged": "passed",
+  "test_single_dot_removed": "passed",
+  "test_double_dot_pops": "passed",
+  "test_double_dot_beyond_root": "passed",
+  "test_trailing_double_dot": "passed",
+  "test_trailing_dot": "passed",
+  "test_only_dot_segments": "passed",
+  "test_relative_path": "passed",
+  "test_relative_leading_double_dot": "passed",
+  "test_bare_dot": "passed",
+  "test_bare_double_dot": "passed",
+  "test_rfc3986_examples": "passed",
+  "test_multiple_slashes_preserved": "passed",
+  "test_non_string_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 456,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_docstring_example",
+    "test_single_dot_removed",
+    "test_double_dot_pops",
+    "test_double_dot_beyond_root",
+    "test_trailing_double_dot",
+    "test_trailing_dot",
+    "test_only_dot_segments",
+    "test_relative_path",
+    "test_relative_leading_double_dot",
+    "test_bare_dot",
+    "test_bare_double_dot",
+    "test_rfc3986_examples",
+    "test_multiple_slashes_preserved"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 456,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_docstring_example",
+    "test_single_dot_removed",
+    "test_double_dot_pops",
+    "test_double_dot_beyond_root",
+    "test_trailing_double_dot",
+    "test_trailing_dot",
+    "test_only_dot_segments",
+    "test_relative_path",
+    "test_relative_leading_double_dot",
+    "test_bare_dot",
+    "test_bare_double_dot",
+    "test_rfc3986_examples",
+    "test_multiple_slashes_preserved"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 456,
+   "desc": "'.' -> 'XX.XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_docstring_example",
+    "test_single_dot_removed",
+    "test_double_dot_pops",
+    "test_double_dot_beyond_root",
+    "test_trailing_double_dot",
+    "test_trailing_dot",
+    "test_only_dot_segments",
+    "test_relative_path",
+    "test_relative_leading_double_dot",
+    "test_bare_dot",
+    "test_bare_double_dot",
+    "test_rfc3986_examples",
+    "test_multiple_slashes_preserved"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "RVR",
+   "line": 457,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_no_dots_unchanged",
+    "test_empty_path",
+    "test_root"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 459,
+   "desc": "'/' -> 'XX/XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_docstring_example",
+    "test_single_dot_removed",
+    "test_double_dot_pops",
+    "test_double_dot_beyond_root",
+    "test_trailing_double_dot",
+    "test_trailing_dot",
+    "test_only_dot_segments",
+    "test_relative_path",
+    "test_relative_leading_double_dot",
+    "test_rfc3986_examples",
+    "test_multiple_slashes_preserved"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 462,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_docstring_example",
+    "test_single_dot_removed",
+    "test_double_dot_pops",
+    "test_double_dot_beyond_root",
+    "test_trailing_double_dot",
+    "test_trailing_dot",
+    "test_only_dot_segments",
+    "test_relative_path",
+    "test_relative_leading_double_dot",
+    "test_bare_dot",
+    "test_bare_double_dot",
+    "test_rfc3986_examples",
+    "test_multiple_slashes_preserved"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "LCR",
+   "line": 462,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_single_dot_removed",
+    "test_double_dot_pops",
+    "test_double_dot_beyond_root",
+    "test_trailing_double_dot",
+    "test_trailing_dot",
+    "test_only_dot_segments",
+    "test_relative_leading_double_dot",
+    "test_bare_dot",
+    "test_bare_double_dot",
+    "test_rfc3986_examples",
+    "test_multiple_slashes_preserved"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 462,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_single_dot_removed",
+    "test_trailing_dot",
+    "test_only_dot_segments",
+    "test_bare_dot",
+    "test_multiple_slashes_preserved"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 462,
+   "desc": "'.' -> 'XX.XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_single_dot_removed",
+    "test_trailing_dot",
+    "test_only_dot_segments",
+    "test_bare_dot",
+    "test_multiple_slashes_preserved"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 462,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_double_dot_pops",
+    "test_double_dot_beyond_root",
+    "test_trailing_double_dot",
+    "test_only_dot_segments",
+    "test_relative_leading_double_dot",
+    "test_bare_double_dot",
+    "test_rfc3986_examples"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 462,
+   "desc": "'..' -> 'XX..XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_double_dot_pops",
+    "test_double_dot_beyond_root",
+    "test_trailing_double_dot",
+    "test_only_dot_segments",
+    "test_relative_leading_double_dot",
+    "test_bare_double_dot",
+    "test_rfc3986_examples"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "RVR",
+   "line": 463,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_dots_inside_names_unchanged"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "COI",
+   "line": 468,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_docstring_example",
+    "test_single_dot_removed",
+    "test_double_dot_pops",
+    "test_double_dot_beyond_root",
+    "test_trailing_double_dot",
+    "test_trailing_dot",
+    "test_only_dot_segments",
+    "test_relative_path",
+    "test_relative_leading_double_dot",
+    "test_bare_dot",
+    "test_rfc3986_examples",
+    "test_multiple_slashes_preserved"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 468,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_docstring_example",
+    "test_single_dot_removed",
+    "test_double_dot_pops",
+    "test_double_dot_beyond_root",
+    "test_trailing_double_dot",
+    "test_trailing_dot",
+    "test_only_dot_segments",
+    "test_relative_path",
+    "test_bare_dot",
+    "test_rfc3986_examples",
+    "test_multiple_slashes_preserved"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 468,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_docstring_example",
+    "test_single_dot_removed",
+    "test_double_dot_pops",
+    "test_double_dot_beyond_root",
+    "test_trailing_double_dot",
+    "test_trailing_dot",
+    "test_only_dot_segments",
+    "test_rfc3986_examples",
+    "test_multiple_slashes_preserved"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 468,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_docstring_example",
+    "test_single_dot_removed",
+    "test_double_dot_pops",
+    "test_double_dot_beyond_root",
+    "test_trailing_double_dot",
+    "test_trailing_dot",
+    "test_only_dot_segments",
+    "test_relative_path",
+    "test_relative_leading_double_dot",
+    "test_bare_dot",
+    "test_rfc3986_examples",
+    "test_multiple_slashes_preserved"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "ROR",
+   "line": 468,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_docstring_example",
+    "test_single_dot_removed",
+    "test_double_dot_pops",
+    "test_double_dot_beyond_root",
+    "test_trailing_double_dot",
+    "test_trailing_dot",
+    "test_relative_path",
+    "test_relative_leading_double_dot",
+    "test_rfc3986_examples",
+    "test_multiple_slashes_preserved"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 468,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_docstring_example",
+    "test_single_dot_removed",
+    "test_double_dot_pops",
+    "test_double_dot_beyond_root",
+    "test_trailing_double_dot",
+    "test_trailing_dot",
+    "test_only_dot_segments",
+    "test_relative_path",
+    "test_relative_leading_double_dot",
+    "test_bare_dot",
+    "test_rfc3986_examples",
+    "test_multiple_slashes_preserved"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 468,
+   "desc": "'.' -> 'XX.XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_docstring_example",
+    "test_single_dot_removed",
+    "test_trailing_dot",
+    "test_only_dot_segments",
+    "test_relative_path",
+    "test_bare_dot",
+    "test_rfc3986_examples",
+    "test_multiple_slashes_preserved"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "COI",
+   "line": 470,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_docstring_example",
+    "test_single_dot_removed",
+    "test_double_dot_pops",
+    "test_double_dot_beyond_root",
+    "test_trailing_double_dot",
+    "test_trailing_dot",
+    "test_only_dot_segments",
+    "test_relative_path",
+    "test_relative_leading_double_dot",
+    "test_bare_double_dot",
+    "test_rfc3986_examples",
+    "test_multiple_slashes_preserved"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 470,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_docstring_example",
+    "test_single_dot_removed",
+    "test_double_dot_pops",
+    "test_double_dot_beyond_root",
+    "test_trailing_double_dot",
+    "test_trailing_dot",
+    "test_only_dot_segments",
+    "test_relative_path",
+    "test_relative_leading_double_dot",
+    "test_bare_double_dot",
+    "test_rfc3986_examples",
+    "test_multiple_slashes_preserved"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 470,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_docstring_example",
+    "test_single_dot_removed",
+    "test_double_dot_pops",
+    "test_double_dot_beyond_root",
+    "test_trailing_double_dot",
+    "test_trailing_dot",
+    "test_only_dot_segments",
+    "test_rfc3986_examples",
+    "test_multiple_slashes_preserved"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "ROR",
+   "line": 470,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_docstring_example",
+    "test_single_dot_removed",
+    "test_double_dot_pops",
+    "test_double_dot_beyond_root",
+    "test_trailing_double_dot",
+    "test_trailing_dot",
+    "test_only_dot_segments",
+    "test_relative_path",
+    "test_relative_leading_double_dot",
+    "test_bare_double_dot",
+    "test_rfc3986_examples",
+    "test_multiple_slashes_preserved"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "ROR",
+   "line": 470,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_docstring_example",
+    "test_single_dot_removed",
+    "test_double_dot_pops",
+    "test_double_dot_beyond_root",
+    "test_trailing_double_dot",
+    "test_trailing_dot",
+    "test_relative_path",
+    "test_relative_leading_double_dot",
+    "test_rfc3986_examples",
+    "test_multiple_slashes_preserved"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "ROR",
+   "line": 470,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_docstring_example",
+    "test_single_dot_removed",
+    "test_double_dot_pops",
+    "test_double_dot_beyond_root",
+    "test_trailing_double_dot",
+    "test_trailing_dot",
+    "test_only_dot_segments",
+    "test_relative_path",
+    "test_relative_leading_double_dot",
+    "test_bare_double_dot",
+    "test_rfc3986_examples",
+    "test_multiple_slashes_preserved"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 470,
+   "desc": "'..' -> 'XX..XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_docstring_example",
+    "test_double_dot_pops",
+    "test_double_dot_beyond_root",
+    "test_trailing_double_dot",
+    "test_only_dot_segments",
+    "test_relative_path",
+    "test_relative_leading_double_dot",
+    "test_bare_double_dot",
+    "test_rfc3986_examples"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "COI",
+   "line": 471,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_docstring_example",
+    "test_double_dot_pops",
+    "test_double_dot_beyond_root",
+    "test_trailing_double_dot",
+    "test_only_dot_segments",
+    "test_relative_path",
+    "test_relative_leading_double_dot",
+    "test_bare_double_dot",
+    "test_rfc3986_examples"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "LCR",
+   "line": 471,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_double_dot_beyond_root",
+    "test_only_dot_segments",
+    "test_relative_leading_double_dot",
+    "test_bare_double_dot"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "ROR",
+   "line": 471,
+   "desc": "NotEq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_docstring_example",
+    "test_double_dot_pops",
+    "test_trailing_double_dot",
+    "test_relative_path",
+    "test_rfc3986_examples"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "ROR",
+   "line": 471,
+   "desc": "NotEq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_docstring_example",
+    "test_double_dot_pops",
+    "test_double_dot_beyond_root",
+    "test_trailing_double_dot",
+    "test_only_dot_segments",
+    "test_relative_path",
+    "test_rfc3986_examples"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "ROR",
+   "line": 471,
+   "desc": "NotEq -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m031",
+   "op": "ROR",
+   "line": 471,
+   "desc": "NotEq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_double_dot_beyond_root",
+    "test_only_dot_segments"
+   ]
+  },
+  {
+   "id": "m032",
+   "op": "ROR",
+   "line": 471,
+   "desc": "NotEq -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_docstring_example",
+    "test_double_dot_pops",
+    "test_double_dot_beyond_root",
+    "test_trailing_double_dot",
+    "test_only_dot_segments",
+    "test_relative_path",
+    "test_rfc3986_examples"
+   ]
+  },
+  {
+   "id": "m033",
+   "op": "CRP",
+   "line": 471,
+   "desc": "'' -> 'XXXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_double_dot_beyond_root",
+    "test_only_dot_segments"
+   ]
+  },
+  {
+   "id": "m034",
+   "op": "RVR",
+   "line": 475,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_docstring_example",
+    "test_single_dot_removed",
+    "test_double_dot_pops",
+    "test_double_dot_beyond_root",
+    "test_trailing_double_dot",
+    "test_trailing_dot",
+    "test_only_dot_segments",
+    "test_relative_path",
+    "test_relative_leading_double_dot",
+    "test_bare_dot",
+    "test_bare_double_dot",
+    "test_rfc3986_examples",
+    "test_multiple_slashes_preserved"
+   ]
+  },
+  {
+   "id": "m035",
+   "op": "CRP",
+   "line": 475,
+   "desc": "'/' -> 'XX/XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_docstring_example",
+    "test_single_dot_removed",
+    "test_double_dot_pops",
+    "test_double_dot_beyond_root",
+    "test_trailing_double_dot",
+    "test_trailing_dot",
+    "test_only_dot_segments",
+    "test_relative_path",
+    "test_rfc3986_examples",
+    "test_multiple_slashes_preserved"
+   ]
+  }
+ ],
+ "mutants_generated": 36
+}

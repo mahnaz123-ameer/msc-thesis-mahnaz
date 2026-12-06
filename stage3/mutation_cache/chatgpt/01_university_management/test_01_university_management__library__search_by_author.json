@@ -1,0 +1,68 @@
+{
+ "key": "713155e489db7b3b69a343ff6550b352d7779ce9",
+ "module": "chatgpt/01_university_management/test_01_university_management__library__search_by_author.py",
+ "target": "01_university_management__library__search_by_author",
+ "target_file": "research_projects/01_university_management/library.py",
+ "function": "search_by_author",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_search_by_author_01_normal_example": "passed",
+  "test_search_by_author_02_empty_catalog": "passed",
+  "test_search_by_author_03_none_input_catalog": "passed",
+  "test_search_by_author_04_unmatched_key_catalog": "passed",
+  "test_search_by_author_05_empty_string_author": "passed",
+  "test_search_by_author_06_missing_value_author": "passed",
+  "test_search_by_author_07_none_input_author": "passed",
+  "test_search_by_author_08_alternate_value_author": "passed",
+  "test_search_by_author_09_combined_boundary_inputs": "passed",
+  "test_search_by_author_10_combined_boundary_inputs": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 113,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_search_by_author_01_normal_example",
+    "test_search_by_author_02_empty_catalog",
+    "test_search_by_author_03_none_input_catalog",
+    "test_search_by_author_04_unmatched_key_catalog",
+    "test_search_by_author_05_empty_string_author",
+    "test_search_by_author_06_missing_value_author",
+    "test_search_by_author_08_alternate_value_author",
+    "test_search_by_author_09_combined_boundary_inputs",
+    "test_search_by_author_10_combined_boundary_inputs"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 114,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_search_by_author_01_normal_example",
+    "test_search_by_author_05_empty_string_author",
+    "test_search_by_author_06_missing_value_author",
+    "test_search_by_author_08_alternate_value_author"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 114,
+   "desc": "'author' -> 'XXauthorXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_search_by_author_01_normal_example",
+    "test_search_by_author_05_empty_string_author",
+    "test_search_by_author_06_missing_value_author",
+    "test_search_by_author_08_alternate_value_author"
+   ]
+  }
+ ],
+ "mutants_generated": 3
+}

@@ -1,0 +1,176 @@
+{
+ "key": "e951d0b90adbb7e589fab6cbee7b0053df0a1cdf",
+ "module": "gemini/01_university_management/test_01_university_management__courses__deactivate_course.py",
+ "target": "01_university_management__courses__deactivate_course",
+ "target_file": "research_projects/01_university_management/courses.py",
+ "function": "deactivate_course",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_deactivate_existing_active_course": "passed",
+  "test_deactivate_already_inactive_course": "passed",
+  "test_deactivate_course_not_found_empty_dict": "passed",
+  "test_deactivate_course_not_found_non_empty_dict": "passed",
+  "test_deactivate_course_does_not_affect_other_courses": "passed",
+  "test_deactivate_course_preserves_other_attributes": "passed",
+  "test_deactivate_course_without_prior_active_key": "passed",
+  "test_deactivate_course_with_integer_id": "passed",
+  "test_deactivate_course_none_key_not_found": "passed",
+  "test_deactivate_course_none_key_when_present": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 127,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_existing_active_course",
+    "test_deactivate_already_inactive_course",
+    "test_deactivate_course_not_found_empty_dict",
+    "test_deactivate_course_not_found_non_empty_dict",
+    "test_deactivate_course_does_not_affect_other_courses",
+    "test_deactivate_course_preserves_other_attributes",
+    "test_deactivate_course_without_prior_active_key",
+    "test_deactivate_course_with_integer_id",
+    "test_deactivate_course_none_key_not_found",
+    "test_deactivate_course_none_key_when_present"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 127,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_existing_active_course",
+    "test_deactivate_already_inactive_course",
+    "test_deactivate_course_not_found_empty_dict",
+    "test_deactivate_course_not_found_non_empty_dict",
+    "test_deactivate_course_does_not_affect_other_courses",
+    "test_deactivate_course_preserves_other_attributes",
+    "test_deactivate_course_without_prior_active_key",
+    "test_deactivate_course_with_integer_id",
+    "test_deactivate_course_none_key_not_found",
+    "test_deactivate_course_none_key_when_present"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 128,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_course_not_found_empty_dict",
+    "test_deactivate_course_not_found_non_empty_dict",
+    "test_deactivate_course_none_key_not_found"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 128,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_course_not_found_empty_dict",
+    "test_deactivate_course_not_found_non_empty_dict",
+    "test_deactivate_course_none_key_not_found"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 128,
+   "desc": "'Course not found' -> 'XXCourse not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_course_not_found_empty_dict",
+    "test_deactivate_course_not_found_non_empty_dict",
+    "test_deactivate_course_none_key_not_found"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 129,
+   "desc": "'active' -> 'XXactiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_existing_active_course",
+    "test_deactivate_course_does_not_affect_other_courses",
+    "test_deactivate_course_preserves_other_attributes",
+    "test_deactivate_course_without_prior_active_key",
+    "test_deactivate_course_with_integer_id",
+    "test_deactivate_course_none_key_when_present"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 129,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_existing_active_course",
+    "test_deactivate_already_inactive_course",
+    "test_deactivate_course_does_not_affect_other_courses",
+    "test_deactivate_course_preserves_other_attributes",
+    "test_deactivate_course_without_prior_active_key",
+    "test_deactivate_course_with_integer_id",
+    "test_deactivate_course_none_key_when_present"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 130,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_existing_active_course",
+    "test_deactivate_already_inactive_course",
+    "test_deactivate_course_does_not_affect_other_courses",
+    "test_deactivate_course_preserves_other_attributes",
+    "test_deactivate_course_without_prior_active_key",
+    "test_deactivate_course_with_integer_id",
+    "test_deactivate_course_none_key_when_present"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 130,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_existing_active_course",
+    "test_deactivate_already_inactive_course",
+    "test_deactivate_course_does_not_affect_other_courses",
+    "test_deactivate_course_preserves_other_attributes",
+    "test_deactivate_course_without_prior_active_key",
+    "test_deactivate_course_with_integer_id",
+    "test_deactivate_course_none_key_when_present"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 130,
+   "desc": "'Course deactivated' -> 'XXCourse deactivatedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_existing_active_course",
+    "test_deactivate_already_inactive_course",
+    "test_deactivate_course_does_not_affect_other_courses",
+    "test_deactivate_course_without_prior_active_key",
+    "test_deactivate_course_with_integer_id",
+    "test_deactivate_course_none_key_when_present"
+   ]
+  }
+ ],
+ "mutants_generated": 10
+}

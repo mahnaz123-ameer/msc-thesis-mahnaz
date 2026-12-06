@@ -1,0 +1,104 @@
+{
+ "key": "68c285fc25d92559f49b234c820e489a07ec78d0",
+ "module": "gemini/02_banking_system/test_02_banking_system__fraud__check_location_mismatch.py",
+ "target": "02_banking_system__fraud__check_location_mismatch",
+ "target_file": "research_projects/02_banking_system/fraud.py",
+ "function": "check_location_mismatch",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_matching_locations": "passed",
+  "test_mismatching_locations": "passed",
+  "test_case_sensitivity": "passed",
+  "test_empty_string_inputs": "passed",
+  "test_none_inputs": "passed",
+  "test_mixed_type_inputs": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 22,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_matching_locations",
+    "test_mismatching_locations",
+    "test_case_sensitivity",
+    "test_empty_string_inputs",
+    "test_none_inputs",
+    "test_mixed_type_inputs"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 22,
+   "desc": "NotEq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_mismatching_locations",
+    "test_case_sensitivity",
+    "test_empty_string_inputs",
+    "test_none_inputs",
+    "test_mixed_type_inputs"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 22,
+   "desc": "NotEq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_matching_locations",
+    "test_mismatching_locations",
+    "test_case_sensitivity",
+    "test_empty_string_inputs",
+    "test_none_inputs",
+    "test_mixed_type_inputs"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 22,
+   "desc": "NotEq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_string_inputs",
+    "test_none_inputs",
+    "test_mixed_type_inputs"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 22,
+   "desc": "NotEq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_matching_locations",
+    "test_empty_string_inputs",
+    "test_none_inputs",
+    "test_mixed_type_inputs"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 22,
+   "desc": "NotEq -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_matching_locations",
+    "test_mismatching_locations",
+    "test_case_sensitivity",
+    "test_empty_string_inputs",
+    "test_none_inputs",
+    "test_mixed_type_inputs"
+   ]
+  }
+ ],
+ "mutants_generated": 6
+}

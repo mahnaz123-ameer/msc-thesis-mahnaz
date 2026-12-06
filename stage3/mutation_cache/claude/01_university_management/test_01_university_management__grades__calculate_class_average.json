@@ -1,0 +1,130 @@
+{
+ "key": "d9e20e750faa85038539d005ab7acca186efd281",
+ "module": "claude/01_university_management/test_01_university_management__grades__calculate_class_average.py",
+ "target": "01_university_management__grades__calculate_class_average",
+ "target_file": "research_projects/01_university_management/grades.py",
+ "function": "calculate_class_average",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_average_of_integers": "passed",
+  "test_average_with_decimal_result": "passed",
+  "test_average_rounded_to_two_decimals": "passed",
+  "test_single_mark": "passed",
+  "test_all_zero_marks": "passed",
+  "test_float_marks": "passed",
+  "test_tuple_input": "passed",
+  "test_empty_list_returns_zero": "passed",
+  "test_none_returns_zero": "passed",
+  "test_does_not_modify_input": "passed",
+  "test_non_numeric_marks_raise": "passed",
+  "test_mixed_types_raise": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "UOD",
+   "line": 86,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_average_of_integers",
+    "test_average_with_decimal_result",
+    "test_average_rounded_to_two_decimals",
+    "test_single_mark",
+    "test_float_marks",
+    "test_tuple_input",
+    "test_empty_list_returns_zero",
+    "test_none_returns_zero",
+    "test_non_numeric_marks_raise",
+    "test_mixed_types_raise"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "RVR",
+   "line": 87,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_list_returns_zero",
+    "test_none_returns_zero"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 87,
+   "desc": "0.0 -> 1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_list_returns_zero",
+    "test_none_returns_zero"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 87,
+   "desc": "0.0 -> -1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_list_returns_zero",
+    "test_none_returns_zero"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 88,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_average_of_integers",
+    "test_average_with_decimal_result",
+    "test_average_rounded_to_two_decimals",
+    "test_single_mark",
+    "test_all_zero_marks",
+    "test_float_marks",
+    "test_tuple_input",
+    "test_non_numeric_marks_raise",
+    "test_mixed_types_raise"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "AOR",
+   "line": 88,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_average_of_integers",
+    "test_average_with_decimal_result",
+    "test_average_rounded_to_two_decimals",
+    "test_float_marks",
+    "test_tuple_input"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 88,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_average_rounded_to_two_decimals"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 88,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_average_rounded_to_two_decimals"
+   ]
+  }
+ ],
+ "mutants_generated": 8
+}

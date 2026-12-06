@@ -1,0 +1,265 @@
+{
+ "key": "8b7dfa149c5d059bb489ed7ff444089c70bb64eb",
+ "module": "gemini/httpx/test_httpx__httpx__urlparse__encode_host.py",
+ "target": "httpx__httpx._urlparse__encode_host",
+ "target_file": "research_projects/httpx/httpx/_urlparse.py",
+ "function": "encode_host",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_encode_host_empty": "passed",
+  "test_encode_host_ipv4": "passed",
+  "test_encode_host_invalid_ipv4_raises": "passed",
+  "test_encode_host_ipv6": "passed",
+  "test_encode_host_invalid_ipv6_raises": "passed",
+  "test_encode_host_ascii_lowercased": "passed",
+  "test_encode_host_idna_punycode": "passed",
+  "test_encode_host_invalid_idna_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "UOD",
+   "line": 349,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_encode_host_ipv4",
+    "test_encode_host_invalid_ipv4_raises",
+    "test_encode_host_ipv6",
+    "test_encode_host_invalid_ipv6_raises",
+    "test_encode_host_ascii_lowercased",
+    "test_encode_host_idna_punycode",
+    "test_encode_host_invalid_idna_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "RVR",
+   "line": 350,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_encode_host_empty"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 350,
+   "desc": "'' -> 'XXXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_encode_host_empty"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "COI",
+   "line": 352,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_encode_host_invalid_ipv4_raises",
+    "test_encode_host_ipv6",
+    "test_encode_host_invalid_ipv6_raises",
+    "test_encode_host_ascii_lowercased",
+    "test_encode_host_idna_punycode",
+    "test_encode_host_invalid_idna_raises"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 362,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_encode_host_ipv4"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 364,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_encode_host_ipv6",
+    "test_encode_host_invalid_ipv6_raises",
+    "test_encode_host_ascii_lowercased",
+    "test_encode_host_idna_punycode",
+    "test_encode_host_invalid_idna_raises"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 374,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_encode_host_ipv6"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 374,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_encode_host_ipv6"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "UOD",
+   "line": 374,
+   "desc": "remove USub",
+   "status": "ok",
+   "killed_by": [
+    "test_encode_host_ipv6"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 374,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 374,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_encode_host_ipv6"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "RVR",
+   "line": 377,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_encode_host_ipv6"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 377,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_encode_host_ipv6"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 377,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_encode_host_ipv6"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "UOD",
+   "line": 377,
+   "desc": "remove USub",
+   "status": "ok",
+   "killed_by": [
+    "test_encode_host_ipv6"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 377,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_encode_host_ipv6"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 377,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_encode_host_ipv6"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "COI",
+   "line": 379,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_encode_host_idna_punycode",
+    "test_encode_host_invalid_idna_raises"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 385,
+   "desc": "'\"`{}%|\\\\' -> 'XX\"`{}%|\\\\XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m019",
+   "op": "RVR",
+   "line": 386,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_encode_host_ascii_lowercased"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "AOR",
+   "line": 386,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_encode_host_ascii_lowercased"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "RVR",
+   "line": 390,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_encode_host_idna_punycode",
+    "test_encode_host_invalid_idna_raises"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 390,
+   "desc": "'ascii' -> 'XXasciiXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_encode_host_idna_punycode"
+   ]
+  }
+ ],
+ "mutants_generated": 23
+}

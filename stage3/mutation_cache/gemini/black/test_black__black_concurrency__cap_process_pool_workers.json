@@ -1,0 +1,123 @@
+{
+ "key": "fa9a80f72e4bfada6d46a157e39b4176bb3037ac",
+ "module": "gemini/black/test_black__black_concurrency__cap_process_pool_workers.py",
+ "target": "black__black.concurrency__cap_process_pool_workers",
+ "target_file": "research_projects/black/src/black/concurrency.py",
+ "function": "cap_process_pool_workers",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_cap_process_pool_workers_non_win32": "passed",
+  "test_cap_process_pool_workers_win32_below_limit": "passed",
+  "test_cap_process_pool_workers_win32_above_limit": "passed",
+  "test_cap_process_pool_workers_edge_zero_and_negative": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 80,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_cap_process_pool_workers_non_win32",
+    "test_cap_process_pool_workers_win32_above_limit"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 80,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_cap_process_pool_workers_non_win32",
+    "test_cap_process_pool_workers_win32_above_limit"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 80,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_cap_process_pool_workers_non_win32"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 80,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_cap_process_pool_workers_win32_above_limit"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 80,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 80,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_cap_process_pool_workers_non_win32",
+    "test_cap_process_pool_workers_win32_above_limit"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 80,
+   "desc": "'win32' -> 'XXwin32XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_cap_process_pool_workers_win32_above_limit"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 82,
+   "desc": "60 -> 61",
+   "status": "ok",
+   "killed_by": [
+    "test_cap_process_pool_workers_win32_above_limit"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 82,
+   "desc": "60 -> 59",
+   "status": "ok",
+   "killed_by": [
+    "test_cap_process_pool_workers_win32_below_limit",
+    "test_cap_process_pool_workers_win32_above_limit"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "RVR",
+   "line": 83,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_cap_process_pool_workers_non_win32",
+    "test_cap_process_pool_workers_win32_below_limit",
+    "test_cap_process_pool_workers_win32_above_limit",
+    "test_cap_process_pool_workers_edge_zero_and_negative"
+   ]
+  }
+ ],
+ "mutants_generated": 10
+}

@@ -1,0 +1,162 @@
+{
+ "key": "5ecfd5d188d7faa8bb30a689f1acb7ff8e975b9e",
+ "module": "gemini/flask/test_flask__flask_helpers__get_debug_flag.py",
+ "target": "flask__flask.helpers__get_debug_flag",
+ "target_file": "research_projects/flask/src/flask/helpers.py",
+ "function": "get_debug_flag",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_debug_flag_default": "passed",
+  "test_debug_flag_falsy[0]": "passed",
+  "test_debug_flag_falsy[1]": "passed",
+  "test_debug_flag_falsy[2]": "passed",
+  "test_debug_flag_falsy[3]": "passed",
+  "test_debug_flag_falsy[4]": "passed",
+  "test_debug_flag_falsy[5]": "failed",
+  "test_debug_flag_explicit_falsy[0]": "passed",
+  "test_debug_flag_explicit_falsy[1]": "passed",
+  "test_debug_flag_explicit_falsy[2]": "passed",
+  "test_debug_flag_explicit_falsy[3]": "passed",
+  "test_debug_flag_explicit_falsy[4]": "passed",
+  "test_debug_flag_truthy[0]": "passed",
+  "test_debug_flag_truthy[1]": "passed",
+  "test_debug_flag_truthy[2]": "passed",
+  "test_debug_flag_truthy[3]": "passed",
+  "test_debug_flag_truthy[4]": "passed",
+  "test_debug_flag_truthy[5]": "passed",
+  "test_debug_flag_truthy[6]": "passed",
+  "test_debug_flag_empty_string": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 32,
+   "desc": "'FLASK_DEBUG' -> 'XXFLASK_DEBUGXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_debug_flag_truthy[0]",
+    "test_debug_flag_truthy[1]",
+    "test_debug_flag_truthy[2]",
+    "test_debug_flag_truthy[3]",
+    "test_debug_flag_truthy[4]",
+    "test_debug_flag_truthy[5]",
+    "test_debug_flag_truthy[6]"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "RVR",
+   "line": 33,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_debug_flag_default",
+    "test_debug_flag_falsy[0]",
+    "test_debug_flag_falsy[1]",
+    "test_debug_flag_falsy[2]",
+    "test_debug_flag_falsy[3]",
+    "test_debug_flag_falsy[4]",
+    "test_debug_flag_explicit_falsy[0]",
+    "test_debug_flag_explicit_falsy[1]",
+    "test_debug_flag_explicit_falsy[2]",
+    "test_debug_flag_explicit_falsy[3]",
+    "test_debug_flag_explicit_falsy[4]",
+    "test_debug_flag_truthy[0]",
+    "test_debug_flag_truthy[1]",
+    "test_debug_flag_truthy[2]",
+    "test_debug_flag_truthy[3]",
+    "test_debug_flag_truthy[4]",
+    "test_debug_flag_truthy[5]",
+    "test_debug_flag_truthy[6]",
+    "test_debug_flag_empty_string"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "LCR",
+   "line": 33,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_debug_flag_default",
+    "test_debug_flag_falsy[0]",
+    "test_debug_flag_falsy[1]",
+    "test_debug_flag_falsy[2]",
+    "test_debug_flag_falsy[3]",
+    "test_debug_flag_falsy[4]",
+    "test_debug_flag_explicit_falsy[0]",
+    "test_debug_flag_explicit_falsy[1]",
+    "test_debug_flag_explicit_falsy[2]",
+    "test_debug_flag_explicit_falsy[3]",
+    "test_debug_flag_explicit_falsy[4]",
+    "test_debug_flag_empty_string"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 33,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_debug_flag_falsy[0]",
+    "test_debug_flag_falsy[1]",
+    "test_debug_flag_falsy[2]",
+    "test_debug_flag_falsy[3]",
+    "test_debug_flag_falsy[4]",
+    "test_debug_flag_explicit_falsy[0]",
+    "test_debug_flag_explicit_falsy[1]",
+    "test_debug_flag_explicit_falsy[2]",
+    "test_debug_flag_explicit_falsy[3]",
+    "test_debug_flag_explicit_falsy[4]",
+    "test_debug_flag_truthy[0]",
+    "test_debug_flag_truthy[1]",
+    "test_debug_flag_truthy[2]",
+    "test_debug_flag_truthy[3]",
+    "test_debug_flag_truthy[4]",
+    "test_debug_flag_truthy[5]",
+    "test_debug_flag_truthy[6]"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 33,
+   "desc": "'0' -> 'XX0XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_debug_flag_falsy[0]",
+    "test_debug_flag_explicit_falsy[0]"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 33,
+   "desc": "'false' -> 'XXfalseXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_debug_flag_falsy[1]",
+    "test_debug_flag_falsy[3]",
+    "test_debug_flag_explicit_falsy[1]",
+    "test_debug_flag_explicit_falsy[3]"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 33,
+   "desc": "'no' -> 'XXnoXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_debug_flag_falsy[2]",
+    "test_debug_flag_falsy[4]",
+    "test_debug_flag_explicit_falsy[2]",
+    "test_debug_flag_explicit_falsy[4]"
+   ]
+  }
+ ],
+ "mutants_generated": 7
+}

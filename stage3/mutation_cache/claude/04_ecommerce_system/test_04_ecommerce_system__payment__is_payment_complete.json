@@ -1,0 +1,182 @@
+{
+ "key": "006c13bbcb55f03f725fd7e92832639e6206192c",
+ "module": "claude/04_ecommerce_system/test_04_ecommerce_system__payment__is_payment_complete.py",
+ "target": "04_ecommerce_system__payment__is_payment_complete",
+ "target_file": "research_projects/04_ecommerce_system/payment.py",
+ "function": "is_payment_complete",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_completed_payment": "passed",
+  "test_non_completed_statuses[0]": "passed",
+  "test_non_completed_statuses[1]": "passed",
+  "test_non_completed_statuses[2]": "passed",
+  "test_non_completed_statuses[3]": "passed",
+  "test_missing_payment_returns_false": "passed",
+  "test_empty_payments_returns_false": "passed",
+  "test_status_case_sensitive": "passed",
+  "test_status_complete_without_d_is_false": "passed",
+  "test_missing_status_raises": "passed",
+  "test_none_payments_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 121,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_completed_payment",
+    "test_missing_payment_returns_false",
+    "test_empty_payments_returns_false",
+    "test_missing_status_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 121,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_completed_payment",
+    "test_missing_payment_returns_false",
+    "test_empty_payments_returns_false",
+    "test_missing_status_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 122,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_missing_payment_returns_false",
+    "test_empty_payments_returns_false"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 122,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_missing_payment_returns_false",
+    "test_empty_payments_returns_false"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 123,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_completed_payment",
+    "test_non_completed_statuses[0]",
+    "test_non_completed_statuses[1]",
+    "test_non_completed_statuses[2]",
+    "test_non_completed_statuses[3]",
+    "test_status_case_sensitive",
+    "test_status_complete_without_d_is_false",
+    "test_missing_status_raises"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 123,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_completed_payment",
+    "test_status_case_sensitive",
+    "test_status_complete_without_d_is_false"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 123,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_status_case_sensitive",
+    "test_status_complete_without_d_is_false"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 123,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_completed_payment",
+    "test_non_completed_statuses[0]",
+    "test_non_completed_statuses[1]",
+    "test_non_completed_statuses[2]",
+    "test_non_completed_statuses[3]"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 123,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_non_completed_statuses[0]",
+    "test_non_completed_statuses[1]",
+    "test_non_completed_statuses[2]",
+    "test_non_completed_statuses[3]"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 123,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_completed_payment",
+    "test_non_completed_statuses[0]",
+    "test_non_completed_statuses[1]",
+    "test_non_completed_statuses[2]",
+    "test_non_completed_statuses[3]",
+    "test_status_case_sensitive",
+    "test_status_complete_without_d_is_false"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 123,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_completed_payment",
+    "test_non_completed_statuses[0]",
+    "test_non_completed_statuses[1]",
+    "test_non_completed_statuses[2]",
+    "test_non_completed_statuses[3]",
+    "test_status_case_sensitive",
+    "test_status_complete_without_d_is_false"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 123,
+   "desc": "'completed' -> 'XXcompletedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_completed_payment"
+   ]
+  }
+ ],
+ "mutants_generated": 12
+}

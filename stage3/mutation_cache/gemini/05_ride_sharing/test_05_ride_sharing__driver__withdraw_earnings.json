@@ -1,0 +1,372 @@
+{
+ "key": "77274c8d7cf930009f2b43740cd78b0eeb5387bd",
+ "module": "gemini/05_ride_sharing/test_05_ride_sharing__driver__withdraw_earnings.py",
+ "target": "05_ride_sharing__driver__withdraw_earnings",
+ "target_file": "research_projects/05_ride_sharing/driver.py",
+ "function": "withdraw_earnings",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_withdraw_earnings_normal": "passed",
+  "test_withdraw_earnings_exact_balance": "passed",
+  "test_withdraw_earnings_driver_not_found": "passed",
+  "test_withdraw_earnings_invalid_amount[0]": "passed",
+  "test_withdraw_earnings_invalid_amount[1]": "passed",
+  "test_withdraw_earnings_invalid_amount[2]": "passed",
+  "test_withdraw_earnings_insufficient_balance": "passed",
+  "test_withdraw_earnings_invalid_type_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 65,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_withdraw_earnings_normal",
+    "test_withdraw_earnings_exact_balance",
+    "test_withdraw_earnings_driver_not_found",
+    "test_withdraw_earnings_invalid_amount[0]",
+    "test_withdraw_earnings_invalid_amount[1]",
+    "test_withdraw_earnings_invalid_amount[2]",
+    "test_withdraw_earnings_insufficient_balance",
+    "test_withdraw_earnings_invalid_type_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 65,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_withdraw_earnings_normal",
+    "test_withdraw_earnings_exact_balance",
+    "test_withdraw_earnings_driver_not_found",
+    "test_withdraw_earnings_invalid_amount[0]",
+    "test_withdraw_earnings_invalid_amount[1]",
+    "test_withdraw_earnings_invalid_amount[2]",
+    "test_withdraw_earnings_insufficient_balance",
+    "test_withdraw_earnings_invalid_type_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 66,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_withdraw_earnings_driver_not_found"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 66,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_withdraw_earnings_driver_not_found"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 66,
+   "desc": "'Driver not found' -> 'XXDriver not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_withdraw_earnings_driver_not_found"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 67,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_withdraw_earnings_normal",
+    "test_withdraw_earnings_exact_balance",
+    "test_withdraw_earnings_invalid_amount[0]",
+    "test_withdraw_earnings_invalid_amount[1]",
+    "test_withdraw_earnings_invalid_amount[2]",
+    "test_withdraw_earnings_insufficient_balance"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 67,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_withdraw_earnings_invalid_amount[0]"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 67,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_withdraw_earnings_normal",
+    "test_withdraw_earnings_exact_balance",
+    "test_withdraw_earnings_invalid_amount[0]",
+    "test_withdraw_earnings_invalid_amount[1]",
+    "test_withdraw_earnings_invalid_amount[2]",
+    "test_withdraw_earnings_insufficient_balance"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 67,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_withdraw_earnings_normal",
+    "test_withdraw_earnings_exact_balance",
+    "test_withdraw_earnings_invalid_amount[1]",
+    "test_withdraw_earnings_invalid_amount[2]",
+    "test_withdraw_earnings_insufficient_balance"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 67,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_withdraw_earnings_invalid_amount[1]",
+    "test_withdraw_earnings_invalid_amount[2]"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 67,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_withdraw_earnings_normal",
+    "test_withdraw_earnings_exact_balance",
+    "test_withdraw_earnings_invalid_amount[0]",
+    "test_withdraw_earnings_insufficient_balance",
+    "test_withdraw_earnings_invalid_type_raises"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 67,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 67,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_withdraw_earnings_invalid_amount[0]",
+    "test_withdraw_earnings_invalid_amount[2]"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "RVR",
+   "line": 68,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_withdraw_earnings_invalid_amount[0]",
+    "test_withdraw_earnings_invalid_amount[1]",
+    "test_withdraw_earnings_invalid_amount[2]"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 68,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_withdraw_earnings_invalid_amount[0]",
+    "test_withdraw_earnings_invalid_amount[1]",
+    "test_withdraw_earnings_invalid_amount[2]"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 68,
+   "desc": "'Invalid amount' -> 'XXInvalid amountXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_withdraw_earnings_invalid_amount[0]",
+    "test_withdraw_earnings_invalid_amount[1]",
+    "test_withdraw_earnings_invalid_amount[2]"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "COI",
+   "line": 69,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_withdraw_earnings_normal",
+    "test_withdraw_earnings_exact_balance",
+    "test_withdraw_earnings_insufficient_balance"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 69,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_withdraw_earnings_exact_balance"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 69,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_withdraw_earnings_normal",
+    "test_withdraw_earnings_insufficient_balance"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 69,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_withdraw_earnings_normal",
+    "test_withdraw_earnings_exact_balance",
+    "test_withdraw_earnings_insufficient_balance"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 69,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_withdraw_earnings_exact_balance",
+    "test_withdraw_earnings_insufficient_balance"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 69,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_withdraw_earnings_normal"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 69,
+   "desc": "'balance' -> 'XXbalanceXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_withdraw_earnings_normal",
+    "test_withdraw_earnings_exact_balance",
+    "test_withdraw_earnings_insufficient_balance"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "RVR",
+   "line": 70,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_withdraw_earnings_insufficient_balance"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 70,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_withdraw_earnings_insufficient_balance"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 70,
+   "desc": "'Insufficient balance' -> 'XXInsufficient balanceXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_withdraw_earnings_insufficient_balance"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "ASR",
+   "line": 71,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_withdraw_earnings_normal",
+    "test_withdraw_earnings_exact_balance"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 71,
+   "desc": "'balance' -> 'XXbalanceXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_withdraw_earnings_normal",
+    "test_withdraw_earnings_exact_balance"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "RVR",
+   "line": 72,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_withdraw_earnings_normal",
+    "test_withdraw_earnings_exact_balance"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "CRP",
+   "line": 72,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_withdraw_earnings_normal",
+    "test_withdraw_earnings_exact_balance"
+   ]
+  }
+ ],
+ "mutants_generated": 30
+}

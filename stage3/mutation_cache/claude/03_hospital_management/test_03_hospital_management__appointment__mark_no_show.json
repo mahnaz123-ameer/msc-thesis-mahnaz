@@ -1,0 +1,256 @@
+{
+ "key": "51850a0465704111cf4ffef1a44d193e039126e3",
+ "module": "claude/03_hospital_management/test_03_hospital_management__appointment__mark_no_show.py",
+ "target": "03_hospital_management__appointment__mark_no_show",
+ "target_file": "research_projects/03_hospital_management/appointment.py",
+ "function": "mark_no_show",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_marks_scheduled_as_no_show": "passed",
+  "test_marks_rescheduled_as_no_show": "passed",
+  "test_already_no_show_stays_no_show": "passed",
+  "test_completed_cannot_be_marked": "passed",
+  "test_cancelled_cannot_be_marked": "passed",
+  "test_unknown_appointment": "passed",
+  "test_empty_appointments": "passed",
+  "test_none_id_not_found": "passed",
+  "test_only_target_is_modified": "passed",
+  "test_other_fields_unchanged": "passed",
+  "test_returns_tuple": "passed",
+  "test_missing_status_key_raises": "passed",
+  "test_none_appointments_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 120,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_marks_scheduled_as_no_show",
+    "test_marks_rescheduled_as_no_show",
+    "test_already_no_show_stays_no_show",
+    "test_completed_cannot_be_marked",
+    "test_cancelled_cannot_be_marked",
+    "test_unknown_appointment",
+    "test_empty_appointments",
+    "test_none_id_not_found",
+    "test_missing_status_key_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 120,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_marks_scheduled_as_no_show",
+    "test_marks_rescheduled_as_no_show",
+    "test_already_no_show_stays_no_show",
+    "test_completed_cannot_be_marked",
+    "test_cancelled_cannot_be_marked",
+    "test_unknown_appointment",
+    "test_empty_appointments",
+    "test_none_id_not_found",
+    "test_missing_status_key_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 121,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_appointment",
+    "test_empty_appointments",
+    "test_none_id_not_found"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 121,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_appointment",
+    "test_empty_appointments",
+    "test_none_id_not_found"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 121,
+   "desc": "'Appointment not found' -> 'XXAppointment not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_appointment",
+    "test_empty_appointments",
+    "test_none_id_not_found"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 122,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_marks_scheduled_as_no_show",
+    "test_marks_rescheduled_as_no_show",
+    "test_already_no_show_stays_no_show",
+    "test_completed_cannot_be_marked",
+    "test_cancelled_cannot_be_marked"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 122,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_marks_scheduled_as_no_show",
+    "test_marks_rescheduled_as_no_show",
+    "test_already_no_show_stays_no_show",
+    "test_completed_cannot_be_marked",
+    "test_cancelled_cannot_be_marked"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 122,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_marks_scheduled_as_no_show",
+    "test_marks_rescheduled_as_no_show",
+    "test_already_no_show_stays_no_show",
+    "test_completed_cannot_be_marked",
+    "test_cancelled_cannot_be_marked",
+    "test_only_target_is_modified",
+    "test_other_fields_unchanged",
+    "test_returns_tuple"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 122,
+   "desc": "'completed' -> 'XXcompletedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_completed_cannot_be_marked"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 122,
+   "desc": "'cancelled' -> 'XXcancelledXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_cancelled_cannot_be_marked"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "RVR",
+   "line": 123,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_completed_cannot_be_marked",
+    "test_cancelled_cannot_be_marked"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 123,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_completed_cannot_be_marked",
+    "test_cancelled_cannot_be_marked"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 123,
+   "desc": "'Invalid status transition' -> 'XXInvalid status transitionXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_completed_cannot_be_marked",
+    "test_cancelled_cannot_be_marked"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 124,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_marks_scheduled_as_no_show",
+    "test_marks_rescheduled_as_no_show"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 124,
+   "desc": "'no_show' -> 'XXno_showXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_marks_scheduled_as_no_show",
+    "test_marks_rescheduled_as_no_show",
+    "test_already_no_show_stays_no_show"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "RVR",
+   "line": 125,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_marks_scheduled_as_no_show",
+    "test_marks_rescheduled_as_no_show",
+    "test_already_no_show_stays_no_show",
+    "test_returns_tuple"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 125,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_marks_scheduled_as_no_show",
+    "test_marks_rescheduled_as_no_show",
+    "test_already_no_show_stays_no_show"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 125,
+   "desc": "'Marked as no-show' -> 'XXMarked as no-showXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_marks_scheduled_as_no_show",
+    "test_already_no_show_stays_no_show"
+   ]
+  }
+ ],
+ "mutants_generated": 18
+}

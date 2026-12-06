@@ -1,0 +1,113 @@
+{
+ "key": "989c27b557a488d52b17cc479bbca49dca19f63e",
+ "module": "chatgpt/04_ecommerce_system/test_04_ecommerce_system__delivery__get_delivery_by_order.py",
+ "target": "04_ecommerce_system__delivery__get_delivery_by_order",
+ "target_file": "research_projects/04_ecommerce_system/delivery.py",
+ "function": "get_delivery_by_order",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_get_delivery_by_order_01_normal_example": "passed",
+  "test_get_delivery_by_order_02_empty_deliveries": "passed",
+  "test_get_delivery_by_order_03_none_input_deliveries": "passed",
+  "test_get_delivery_by_order_04_unmatched_key_deliveries": "passed",
+  "test_get_delivery_by_order_05_empty_string_order_id": "passed",
+  "test_get_delivery_by_order_06_missing_value_order_id": "passed",
+  "test_get_delivery_by_order_07_none_input_order_id": "passed",
+  "test_get_delivery_by_order_08_alternate_value_order_id": "passed",
+  "test_get_delivery_by_order_09_combined_boundary_inputs": "passed",
+  "test_get_delivery_by_order_10_combined_boundary_inputs": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 111,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 111,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_get_delivery_by_order_07_none_input_order_id"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 111,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_get_delivery_by_order_07_none_input_order_id"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 111,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_get_delivery_by_order_07_none_input_order_id"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 111,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_get_delivery_by_order_07_none_input_order_id"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 111,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 111,
+   "desc": "'order_id' -> 'XXorder_idXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 112,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_delivery_by_order_01_normal_example"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "RVR",
+   "line": 113,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_delivery_by_order_02_empty_deliveries",
+    "test_get_delivery_by_order_05_empty_string_order_id",
+    "test_get_delivery_by_order_06_missing_value_order_id",
+    "test_get_delivery_by_order_07_none_input_order_id",
+    "test_get_delivery_by_order_08_alternate_value_order_id",
+    "test_get_delivery_by_order_09_combined_boundary_inputs"
+   ]
+  }
+ ],
+ "mutants_generated": 9
+}

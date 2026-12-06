@@ -1,0 +1,84 @@
+{
+ "key": "6565f7e78a00e7b1f5312d2cc0d3e7ec2579d9fd",
+ "module": "gemini/pydantic/test_pydantic__pydantic_version__check_pydantic_core_version.py",
+ "target": "pydantic__pydantic.version__check_pydantic_core_version",
+ "target_file": "research_projects/pydantic/pydantic/version.py",
+ "function": "check_pydantic_core_version",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_check_pydantic_core_version_compatible": "passed",
+  "test_check_pydantic_core_version_incompatible": "passed",
+  "test_check_pydantic_core_version_edge_cases": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 79,
+   "desc": "return None",
+   "status": "collect_error",
+   "killed_by": [
+    "test_check_pydantic_core_version_compatible",
+    "test_check_pydantic_core_version_incompatible",
+    "test_check_pydantic_core_version_edge_cases"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 79,
+   "desc": "Eq -> Lt",
+   "status": "collect_error",
+   "killed_by": [
+    "test_check_pydantic_core_version_compatible",
+    "test_check_pydantic_core_version_incompatible",
+    "test_check_pydantic_core_version_edge_cases"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 79,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_check_pydantic_core_version_incompatible",
+    "test_check_pydantic_core_version_edge_cases"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 79,
+   "desc": "Eq -> Gt",
+   "status": "collect_error",
+   "killed_by": [
+    "test_check_pydantic_core_version_compatible",
+    "test_check_pydantic_core_version_incompatible",
+    "test_check_pydantic_core_version_edge_cases"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 79,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 79,
+   "desc": "Eq -> NotEq",
+   "status": "collect_error",
+   "killed_by": [
+    "test_check_pydantic_core_version_compatible",
+    "test_check_pydantic_core_version_incompatible",
+    "test_check_pydantic_core_version_edge_cases"
+   ]
+  }
+ ],
+ "mutants_generated": 6
+}

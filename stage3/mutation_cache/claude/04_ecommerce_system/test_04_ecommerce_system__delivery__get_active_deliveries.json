@@ -1,0 +1,131 @@
+{
+ "key": "a2a6b9775a98838e1a03093b26435d98c51d9c9c",
+ "module": "claude/04_ecommerce_system/test_04_ecommerce_system__delivery__get_active_deliveries.py",
+ "target": "04_ecommerce_system__delivery__get_active_deliveries",
+ "target_file": "research_projects/04_ecommerce_system/delivery.py",
+ "function": "get_active_deliveries",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_returns_active_only": "passed",
+  "test_each_active_status[0]": "passed",
+  "test_each_active_status[1]": "passed",
+  "test_each_active_status[2]": "passed",
+  "test_inactive_statuses[0]": "passed",
+  "test_inactive_statuses[1]": "passed",
+  "test_inactive_statuses[2]": "passed",
+  "test_inactive_statuses[3]": "passed",
+  "test_inactive_statuses[4]": "passed",
+  "test_inactive_statuses[5]": "passed",
+  "test_empty": "passed",
+  "test_returns_same_objects": "passed",
+  "test_does_not_mutate": "passed",
+  "test_substring_status_not_active": "passed",
+  "test_missing_status_raises": "passed",
+  "test_none_input_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 72,
+   "desc": "'dispatched' -> 'XXdispatchedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_active_only",
+    "test_each_active_status[0]"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 72,
+   "desc": "'in_transit' -> 'XXin_transitXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_active_only",
+    "test_each_active_status[1]",
+    "test_returns_same_objects"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 72,
+   "desc": "'out_for_delivery' -> 'XXout_for_deliveryXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_active_only",
+    "test_each_active_status[2]"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "RVR",
+   "line": 73,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_active_only",
+    "test_each_active_status[0]",
+    "test_each_active_status[1]",
+    "test_each_active_status[2]",
+    "test_inactive_statuses[0]",
+    "test_inactive_statuses[1]",
+    "test_inactive_statuses[2]",
+    "test_inactive_statuses[3]",
+    "test_inactive_statuses[4]",
+    "test_inactive_statuses[5]",
+    "test_empty",
+    "test_returns_same_objects",
+    "test_substring_status_not_active",
+    "test_missing_status_raises",
+    "test_none_input_raises"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 73,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_active_only",
+    "test_each_active_status[0]",
+    "test_each_active_status[1]",
+    "test_each_active_status[2]",
+    "test_inactive_statuses[0]",
+    "test_inactive_statuses[1]",
+    "test_inactive_statuses[2]",
+    "test_inactive_statuses[3]",
+    "test_inactive_statuses[4]",
+    "test_inactive_statuses[5]",
+    "test_returns_same_objects",
+    "test_substring_status_not_active"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 73,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_active_only",
+    "test_each_active_status[0]",
+    "test_each_active_status[1]",
+    "test_each_active_status[2]",
+    "test_inactive_statuses[0]",
+    "test_inactive_statuses[1]",
+    "test_inactive_statuses[2]",
+    "test_inactive_statuses[3]",
+    "test_inactive_statuses[4]",
+    "test_inactive_statuses[5]",
+    "test_returns_same_objects",
+    "test_does_not_mutate",
+    "test_substring_status_not_active"
+   ]
+  }
+ ],
+ "mutants_generated": 6
+}

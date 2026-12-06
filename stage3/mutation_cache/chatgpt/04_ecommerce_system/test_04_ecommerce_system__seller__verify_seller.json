@@ -1,0 +1,112 @@
+{
+ "key": "f2d3cbffb28340b4367bfb668bbaeb538088e80f",
+ "module": "chatgpt/04_ecommerce_system/test_04_ecommerce_system__seller__verify_seller.py",
+ "target": "04_ecommerce_system__seller__verify_seller",
+ "target_file": "research_projects/04_ecommerce_system/seller.py",
+ "function": "verify_seller",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_verify_seller_case_1": "passed",
+  "test_verify_seller_case_2": "passed",
+  "test_verify_seller_case_3": "passed",
+  "test_verify_seller_case_4": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 24,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_verify_seller_case_2",
+    "test_verify_seller_case_3",
+    "test_verify_seller_case_4"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 24,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_verify_seller_case_2",
+    "test_verify_seller_case_3",
+    "test_verify_seller_case_4"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 25,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_verify_seller_case_2",
+    "test_verify_seller_case_3",
+    "test_verify_seller_case_4"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 25,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 25,
+   "desc": "'Seller not found' -> 'XXSeller not foundXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 26,
+   "desc": "'verified' -> 'XXverifiedXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 26,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 27,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_verify_seller_case_1"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 27,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 27,
+   "desc": "'Seller verified' -> 'XXSeller verifiedXX'",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 10
+}

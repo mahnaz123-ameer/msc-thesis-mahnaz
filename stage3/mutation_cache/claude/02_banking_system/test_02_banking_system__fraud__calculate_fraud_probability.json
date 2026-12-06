@@ -1,0 +1,325 @@
+{
+ "key": "f27da3e24fd1b2c3c544df30d1bc542297d8bbb6",
+ "module": "claude/02_banking_system/test_02_banking_system__fraud__calculate_fraud_probability.py",
+ "target": "02_banking_system__fraud__calculate_fraud_probability",
+ "target_file": "research_projects/02_banking_system/fraud.py",
+ "function": "calculate_fraud_probability",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_normal_scores[0]": "passed",
+  "test_normal_scores[1]": "passed",
+  "test_normal_scores[2]": "passed",
+  "test_normal_scores[3]": "passed",
+  "test_zero_score": "passed",
+  "test_max_score": "passed",
+  "test_float_score_rounded": "passed",
+  "test_just_below_zero_returns_none": "passed",
+  "test_negative_returns_none": "passed",
+  "test_just_above_hundred_returns_none": "passed",
+  "test_large_returns_none": "passed",
+  "test_none_raises": "passed",
+  "test_string_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 111,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_scores[0]",
+    "test_normal_scores[1]",
+    "test_normal_scores[2]",
+    "test_normal_scores[3]",
+    "test_zero_score",
+    "test_max_score",
+    "test_float_score_rounded",
+    "test_just_below_zero_returns_none",
+    "test_negative_returns_none",
+    "test_just_above_hundred_returns_none",
+    "test_large_returns_none"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 111,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_just_below_zero_returns_none",
+    "test_negative_returns_none",
+    "test_just_above_hundred_returns_none",
+    "test_large_returns_none"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 111,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_score"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 111,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_scores[0]",
+    "test_normal_scores[1]",
+    "test_normal_scores[2]",
+    "test_normal_scores[3]",
+    "test_max_score",
+    "test_float_score_rounded",
+    "test_just_below_zero_returns_none",
+    "test_negative_returns_none"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 111,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_scores[0]",
+    "test_normal_scores[1]",
+    "test_normal_scores[2]",
+    "test_normal_scores[3]",
+    "test_zero_score",
+    "test_max_score",
+    "test_float_score_rounded",
+    "test_just_below_zero_returns_none",
+    "test_negative_returns_none"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 111,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_score",
+    "test_just_below_zero_returns_none",
+    "test_negative_returns_none"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 111,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_scores[0]",
+    "test_normal_scores[1]",
+    "test_normal_scores[2]",
+    "test_normal_scores[3]",
+    "test_max_score",
+    "test_float_score_rounded",
+    "test_none_raises",
+    "test_string_raises"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 111,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_score"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 111,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_just_below_zero_returns_none"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 111,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_scores[0]",
+    "test_normal_scores[1]",
+    "test_normal_scores[2]",
+    "test_normal_scores[3]",
+    "test_zero_score",
+    "test_float_score_rounded",
+    "test_just_above_hundred_returns_none",
+    "test_large_returns_none"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 111,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_scores[0]",
+    "test_normal_scores[1]",
+    "test_normal_scores[2]",
+    "test_normal_scores[3]",
+    "test_zero_score",
+    "test_max_score",
+    "test_float_score_rounded",
+    "test_just_above_hundred_returns_none",
+    "test_large_returns_none"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 111,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_max_score"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 111,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_max_score",
+    "test_just_above_hundred_returns_none",
+    "test_large_returns_none"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 111,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_scores[0]",
+    "test_normal_scores[1]",
+    "test_normal_scores[2]",
+    "test_normal_scores[3]",
+    "test_zero_score",
+    "test_float_score_rounded"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 111,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_just_above_hundred_returns_none"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 111,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_max_score"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "RVR",
+   "line": 113,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_scores[0]",
+    "test_normal_scores[1]",
+    "test_normal_scores[2]",
+    "test_normal_scores[3]",
+    "test_zero_score",
+    "test_max_score",
+    "test_float_score_rounded"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "AOR",
+   "line": 113,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_scores[0]",
+    "test_normal_scores[1]",
+    "test_normal_scores[2]",
+    "test_normal_scores[3]",
+    "test_max_score",
+    "test_float_score_rounded"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 113,
+   "desc": "0.85 -> 1.85",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_scores[0]",
+    "test_normal_scores[1]",
+    "test_normal_scores[2]",
+    "test_normal_scores[3]",
+    "test_max_score",
+    "test_float_score_rounded"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 113,
+   "desc": "0.85 -> -0.15000000000000002",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_scores[0]",
+    "test_normal_scores[1]",
+    "test_normal_scores[2]",
+    "test_normal_scores[3]",
+    "test_max_score",
+    "test_float_score_rounded"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 113,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 113,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_scores[2]"
+   ]
+  }
+ ],
+ "mutants_generated": 22
+}

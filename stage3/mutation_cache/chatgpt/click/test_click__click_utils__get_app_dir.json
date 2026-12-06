@@ -1,0 +1,317 @@
+{
+ "key": "27cd31df2c4f632b6cf135d68771f608a3173383",
+ "module": "chatgpt/click/test_click__click_utils__get_app_dir.py",
+ "target": "click__click.utils__get_app_dir",
+ "target_file": "research_projects/click/src/click/utils.py",
+ "function": "get_app_dir",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_get_app_dir_01_normal_example": "passed",
+  "test_get_app_dir_02_app_name": "passed",
+  "test_get_app_dir_03_empty_string_app_name": "passed",
+  "test_get_app_dir_04_missing_value_app_name": "passed",
+  "test_get_app_dir_05_none_input_app_name": "passed",
+  "test_get_app_dir_06_alternate_value_app_name": "passed",
+  "test_get_app_dir_07_no_roaming": "passed",
+  "test_get_app_dir_08_none_input_roaming": "passed",
+  "test_get_app_dir_09_yes_force_posix": "passed",
+  "test_get_app_dir_10_none_input_force_posix": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 468,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 468,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_get_app_dir_01_normal_example",
+    "test_get_app_dir_02_app_name",
+    "test_get_app_dir_03_empty_string_app_name",
+    "test_get_app_dir_04_missing_value_app_name",
+    "test_get_app_dir_05_none_input_app_name",
+    "test_get_app_dir_06_alternate_value_app_name",
+    "test_get_app_dir_07_no_roaming",
+    "test_get_app_dir_08_none_input_roaming"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 499,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_get_app_dir_01_normal_example",
+    "test_get_app_dir_02_app_name",
+    "test_get_app_dir_03_empty_string_app_name",
+    "test_get_app_dir_04_missing_value_app_name",
+    "test_get_app_dir_06_alternate_value_app_name",
+    "test_get_app_dir_07_no_roaming",
+    "test_get_app_dir_08_none_input_roaming",
+    "test_get_app_dir_09_yes_force_posix",
+    "test_get_app_dir_10_none_input_force_posix"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "COI",
+   "line": 500,
+   "desc": "negate IfExp condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 500,
+   "desc": "'APPDATA' -> 'XXAPPDATAXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 500,
+   "desc": "'LOCALAPPDATA' -> 'XXLOCALAPPDATAXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "COI",
+   "line": 502,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 502,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 503,
+   "desc": "'~' -> 'XX~XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "RVR",
+   "line": 504,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "COI",
+   "line": 505,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_get_app_dir_01_normal_example",
+    "test_get_app_dir_02_app_name",
+    "test_get_app_dir_03_empty_string_app_name",
+    "test_get_app_dir_04_missing_value_app_name",
+    "test_get_app_dir_05_none_input_app_name",
+    "test_get_app_dir_06_alternate_value_app_name",
+    "test_get_app_dir_07_no_roaming",
+    "test_get_app_dir_08_none_input_roaming",
+    "test_get_app_dir_09_yes_force_posix",
+    "test_get_app_dir_10_none_input_force_posix"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "RVR",
+   "line": 506,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_app_dir_09_yes_force_posix"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "COI",
+   "line": 507,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_get_app_dir_01_normal_example",
+    "test_get_app_dir_02_app_name",
+    "test_get_app_dir_03_empty_string_app_name",
+    "test_get_app_dir_04_missing_value_app_name",
+    "test_get_app_dir_05_none_input_app_name",
+    "test_get_app_dir_06_alternate_value_app_name",
+    "test_get_app_dir_07_no_roaming",
+    "test_get_app_dir_08_none_input_roaming",
+    "test_get_app_dir_10_none_input_force_posix"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 507,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_get_app_dir_01_normal_example",
+    "test_get_app_dir_02_app_name",
+    "test_get_app_dir_03_empty_string_app_name",
+    "test_get_app_dir_04_missing_value_app_name",
+    "test_get_app_dir_05_none_input_app_name",
+    "test_get_app_dir_06_alternate_value_app_name",
+    "test_get_app_dir_07_no_roaming",
+    "test_get_app_dir_08_none_input_roaming",
+    "test_get_app_dir_10_none_input_force_posix"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 507,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 507,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_get_app_dir_01_normal_example",
+    "test_get_app_dir_02_app_name",
+    "test_get_app_dir_03_empty_string_app_name",
+    "test_get_app_dir_04_missing_value_app_name",
+    "test_get_app_dir_05_none_input_app_name",
+    "test_get_app_dir_06_alternate_value_app_name",
+    "test_get_app_dir_07_no_roaming",
+    "test_get_app_dir_08_none_input_roaming",
+    "test_get_app_dir_10_none_input_force_posix"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "ROR",
+   "line": 507,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 507,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_get_app_dir_01_normal_example",
+    "test_get_app_dir_02_app_name",
+    "test_get_app_dir_03_empty_string_app_name",
+    "test_get_app_dir_04_missing_value_app_name",
+    "test_get_app_dir_05_none_input_app_name",
+    "test_get_app_dir_06_alternate_value_app_name",
+    "test_get_app_dir_07_no_roaming",
+    "test_get_app_dir_08_none_input_roaming",
+    "test_get_app_dir_10_none_input_force_posix"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 507,
+   "desc": "'darwin' -> 'XXdarwinXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_get_app_dir_01_normal_example",
+    "test_get_app_dir_02_app_name",
+    "test_get_app_dir_03_empty_string_app_name",
+    "test_get_app_dir_04_missing_value_app_name",
+    "test_get_app_dir_05_none_input_app_name",
+    "test_get_app_dir_06_alternate_value_app_name",
+    "test_get_app_dir_07_no_roaming",
+    "test_get_app_dir_08_none_input_roaming",
+    "test_get_app_dir_10_none_input_force_posix"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "RVR",
+   "line": 508,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_app_dir_01_normal_example",
+    "test_get_app_dir_02_app_name",
+    "test_get_app_dir_03_empty_string_app_name",
+    "test_get_app_dir_04_missing_value_app_name",
+    "test_get_app_dir_05_none_input_app_name",
+    "test_get_app_dir_06_alternate_value_app_name",
+    "test_get_app_dir_07_no_roaming",
+    "test_get_app_dir_08_none_input_roaming",
+    "test_get_app_dir_10_none_input_force_posix"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 509,
+   "desc": "'~/Library/Application Support' -> 'XX~/Library/Application SupportXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_get_app_dir_01_normal_example",
+    "test_get_app_dir_02_app_name",
+    "test_get_app_dir_03_empty_string_app_name",
+    "test_get_app_dir_04_missing_value_app_name",
+    "test_get_app_dir_06_alternate_value_app_name",
+    "test_get_app_dir_07_no_roaming",
+    "test_get_app_dir_08_none_input_roaming",
+    "test_get_app_dir_10_none_input_force_posix"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "RVR",
+   "line": 511,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 512,
+   "desc": "'XDG_CONFIG_HOME' -> 'XXXDG_CONFIG_HOMEXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 512,
+   "desc": "'~/.config' -> 'XX~/.configXX'",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 24
+}

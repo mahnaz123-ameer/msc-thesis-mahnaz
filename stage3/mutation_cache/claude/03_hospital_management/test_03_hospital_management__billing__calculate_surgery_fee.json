@@ -1,0 +1,201 @@
+{
+ "key": "27f083d31fb3a817f6e791d39f6db32b1d87f377",
+ "module": "claude/03_hospital_management/test_03_hospital_management__billing__calculate_surgery_fee.py",
+ "target": "03_hospital_management__billing__calculate_surgery_fee",
+ "target_file": "research_projects/03_hospital_management/billing.py",
+ "function": "calculate_surgery_fee",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_minor_surgery_fee": "passed",
+  "test_moderate_surgery_fee": "passed",
+  "test_major_surgery_fee": "passed",
+  "test_emergency_surgery_fee": "passed",
+  "test_cardiac_surgery_fee": "passed",
+  "test_fees_are_increasing_by_severity": "passed",
+  "test_unknown_surgery_type_returns_none": "passed",
+  "test_empty_string_returns_none": "passed",
+  "test_surgery_type_is_case_sensitive": "passed",
+  "test_surgery_type_with_whitespace_returns_none": "passed",
+  "test_none_surgery_type_returns_none": "passed",
+  "test_numeric_surgery_type_returns_none": "passed",
+  "test_unhashable_surgery_type_raises_type_error": "passed",
+  "test_return_type_is_int_for_valid_type": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 54,
+   "desc": "'minor' -> 'XXminorXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_minor_surgery_fee",
+    "test_fees_are_increasing_by_severity",
+    "test_return_type_is_int_for_valid_type"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 54,
+   "desc": "'moderate' -> 'XXmoderateXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_moderate_surgery_fee",
+    "test_fees_are_increasing_by_severity"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 54,
+   "desc": "'major' -> 'XXmajorXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_major_surgery_fee",
+    "test_fees_are_increasing_by_severity"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 55,
+   "desc": "'emergency' -> 'XXemergencyXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_emergency_surgery_fee",
+    "test_fees_are_increasing_by_severity"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 55,
+   "desc": "'cardiac' -> 'XXcardiacXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_cardiac_surgery_fee",
+    "test_fees_are_increasing_by_severity"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 54,
+   "desc": "15000 -> 15001",
+   "status": "ok",
+   "killed_by": [
+    "test_minor_surgery_fee"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 54,
+   "desc": "15000 -> 14999",
+   "status": "ok",
+   "killed_by": [
+    "test_minor_surgery_fee"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 54,
+   "desc": "50000 -> 50001",
+   "status": "ok",
+   "killed_by": [
+    "test_moderate_surgery_fee"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 54,
+   "desc": "50000 -> 49999",
+   "status": "ok",
+   "killed_by": [
+    "test_moderate_surgery_fee"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 54,
+   "desc": "150000 -> 150001",
+   "status": "ok",
+   "killed_by": [
+    "test_major_surgery_fee"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 54,
+   "desc": "150000 -> 149999",
+   "status": "ok",
+   "killed_by": [
+    "test_major_surgery_fee"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 55,
+   "desc": "200000 -> 200001",
+   "status": "ok",
+   "killed_by": [
+    "test_emergency_surgery_fee"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 55,
+   "desc": "200000 -> 199999",
+   "status": "ok",
+   "killed_by": [
+    "test_emergency_surgery_fee"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 55,
+   "desc": "500000 -> 500001",
+   "status": "ok",
+   "killed_by": [
+    "test_cardiac_surgery_fee"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 55,
+   "desc": "500000 -> 499999",
+   "status": "ok",
+   "killed_by": [
+    "test_cardiac_surgery_fee"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "RVR",
+   "line": 57,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_minor_surgery_fee",
+    "test_moderate_surgery_fee",
+    "test_major_surgery_fee",
+    "test_emergency_surgery_fee",
+    "test_cardiac_surgery_fee",
+    "test_fees_are_increasing_by_severity",
+    "test_unhashable_surgery_type_raises_type_error",
+    "test_return_type_is_int_for_valid_type"
+   ]
+  }
+ ],
+ "mutants_generated": 16
+}

@@ -1,0 +1,84 @@
+{
+ "key": "bba9b2d4712aadd39b0036a528a0a44f84d70612",
+ "module": "claude/03_hospital_management/test_03_hospital_management__doctor__search_doctor_by_name.py",
+ "target": "03_hospital_management__doctor__search_doctor_by_name",
+ "target_file": "research_projects/03_hospital_management/doctor.py",
+ "function": "search_doctor_by_name",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_partial_match_multiple": "passed",
+  "test_case_insensitive": "passed",
+  "test_full_name_match": "passed",
+  "test_no_match_returns_empty": "passed",
+  "test_empty_keyword_matches_all": "passed",
+  "test_common_prefix_matches_all": "passed",
+  "test_empty_doctors": "passed",
+  "test_values_are_same_objects": "passed",
+  "test_inactive_doctors_also_returned": "passed",
+  "test_whitespace_keyword": "passed",
+  "test_none_keyword_raises": "passed",
+  "test_missing_name_key_raises": "passed",
+  "test_none_doctors_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 135,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_partial_match_multiple",
+    "test_case_insensitive",
+    "test_full_name_match",
+    "test_no_match_returns_empty",
+    "test_empty_keyword_matches_all",
+    "test_common_prefix_matches_all",
+    "test_empty_doctors",
+    "test_values_are_same_objects",
+    "test_inactive_doctors_also_returned",
+    "test_whitespace_keyword",
+    "test_missing_name_key_raises",
+    "test_none_doctors_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 136,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_partial_match_multiple",
+    "test_case_insensitive",
+    "test_full_name_match",
+    "test_no_match_returns_empty",
+    "test_empty_keyword_matches_all",
+    "test_common_prefix_matches_all",
+    "test_values_are_same_objects",
+    "test_inactive_doctors_also_returned",
+    "test_whitespace_keyword"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 136,
+   "desc": "'name' -> 'XXnameXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_partial_match_multiple",
+    "test_case_insensitive",
+    "test_full_name_match",
+    "test_no_match_returns_empty",
+    "test_empty_keyword_matches_all",
+    "test_common_prefix_matches_all",
+    "test_values_are_same_objects",
+    "test_inactive_doctors_also_returned",
+    "test_whitespace_keyword"
+   ]
+  }
+ ],
+ "mutants_generated": 3
+}

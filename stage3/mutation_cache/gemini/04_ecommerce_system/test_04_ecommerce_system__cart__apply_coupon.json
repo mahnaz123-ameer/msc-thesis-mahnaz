@@ -1,0 +1,661 @@
+{
+ "key": "0f36412ab18cb18d6f5c592239a08bc3203e5413",
+ "module": "gemini/04_ecommerce_system/test_04_ecommerce_system__cart__apply_coupon.py",
+ "target": "04_ecommerce_system__cart__apply_coupon",
+ "target_file": "research_projects/04_ecommerce_system/cart.py",
+ "function": "apply_coupon",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_apply_percent_coupon_success": "passed",
+  "test_apply_fixed_coupon_success": "passed",
+  "test_apply_percent_coupon_under_max_discount": "passed",
+  "test_apply_percent_coupon_capped_by_max_discount": "passed",
+  "test_apply_coupon_exact_min_order": "passed",
+  "test_apply_coupon_below_min_order": "passed",
+  "test_apply_coupon_invalid_code": "passed",
+  "test_apply_coupon_empty_coupons_dict": "passed",
+  "test_apply_coupon_case_sensitive": "passed",
+  "test_apply_coupon_inactive": "passed",
+  "test_apply_coupon_missing_active_key_defaults_expired": "passed",
+  "test_apply_fixed_coupon_exceeding_subtotal_clamps_to_zero": "passed",
+  "test_apply_percent_coupon_over_100_percent_clamps_to_zero": "passed",
+  "test_apply_coupon_zero_subtotal_no_min_order": "passed",
+  "test_apply_coupon_zero_value_discount": "passed",
+  "test_apply_percent_coupon_zero_max_discount": "passed",
+  "test_apply_coupon_rounding_two_decimal_places": "passed",
+  "test_apply_coupon_none_code_not_in_coupons": "passed",
+  "test_apply_coupon_none_coupons_raises_type_error": "passed",
+  "test_apply_coupon_unhashable_code_raises_type_error": "passed",
+  "test_apply_coupon_missing_type_key_raises_key_error": "passed",
+  "test_apply_coupon_missing_value_key_raises_key_error": "passed",
+  "test_apply_coupon_invalid_subtotal_type_raises_type_error": "passed",
+  "test_apply_coupon_invalid_value_type_raises_type_error": "passed",
+  "test_apply_coupon_non_dict_coupon_entry_raises_attribute_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 67,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_percent_coupon_success",
+    "test_apply_fixed_coupon_success",
+    "test_apply_percent_coupon_under_max_discount",
+    "test_apply_percent_coupon_capped_by_max_discount",
+    "test_apply_coupon_exact_min_order",
+    "test_apply_coupon_below_min_order",
+    "test_apply_coupon_invalid_code",
+    "test_apply_coupon_empty_coupons_dict",
+    "test_apply_coupon_case_sensitive",
+    "test_apply_coupon_inactive",
+    "test_apply_coupon_missing_active_key_defaults_expired",
+    "test_apply_fixed_coupon_exceeding_subtotal_clamps_to_zero",
+    "test_apply_percent_coupon_over_100_percent_clamps_to_zero",
+    "test_apply_coupon_zero_subtotal_no_min_order",
+    "test_apply_coupon_zero_value_discount",
+    "test_apply_percent_coupon_zero_max_discount",
+    "test_apply_coupon_rounding_two_decimal_places",
+    "test_apply_coupon_none_code_not_in_coupons",
+    "test_apply_coupon_missing_type_key_raises_key_error",
+    "test_apply_coupon_missing_value_key_raises_key_error",
+    "test_apply_coupon_invalid_subtotal_type_raises_type_error",
+    "test_apply_coupon_invalid_value_type_raises_type_error",
+    "test_apply_coupon_non_dict_coupon_entry_raises_attribute_error"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 67,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_percent_coupon_success",
+    "test_apply_fixed_coupon_success",
+    "test_apply_percent_coupon_under_max_discount",
+    "test_apply_percent_coupon_capped_by_max_discount",
+    "test_apply_coupon_exact_min_order",
+    "test_apply_coupon_below_min_order",
+    "test_apply_coupon_invalid_code",
+    "test_apply_coupon_empty_coupons_dict",
+    "test_apply_coupon_case_sensitive",
+    "test_apply_coupon_inactive",
+    "test_apply_coupon_missing_active_key_defaults_expired",
+    "test_apply_fixed_coupon_exceeding_subtotal_clamps_to_zero",
+    "test_apply_percent_coupon_over_100_percent_clamps_to_zero",
+    "test_apply_coupon_zero_subtotal_no_min_order",
+    "test_apply_coupon_zero_value_discount",
+    "test_apply_percent_coupon_zero_max_discount",
+    "test_apply_coupon_rounding_two_decimal_places",
+    "test_apply_coupon_none_code_not_in_coupons",
+    "test_apply_coupon_missing_type_key_raises_key_error",
+    "test_apply_coupon_missing_value_key_raises_key_error",
+    "test_apply_coupon_invalid_subtotal_type_raises_type_error",
+    "test_apply_coupon_invalid_value_type_raises_type_error",
+    "test_apply_coupon_non_dict_coupon_entry_raises_attribute_error"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 68,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_coupon_invalid_code",
+    "test_apply_coupon_empty_coupons_dict",
+    "test_apply_coupon_case_sensitive",
+    "test_apply_coupon_none_code_not_in_coupons"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 68,
+   "desc": "'Invalid coupon' -> 'XXInvalid couponXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_coupon_invalid_code",
+    "test_apply_coupon_empty_coupons_dict",
+    "test_apply_coupon_case_sensitive",
+    "test_apply_coupon_none_code_not_in_coupons"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "UOD",
+   "line": 70,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_percent_coupon_success",
+    "test_apply_fixed_coupon_success",
+    "test_apply_percent_coupon_under_max_discount",
+    "test_apply_percent_coupon_capped_by_max_discount",
+    "test_apply_coupon_exact_min_order",
+    "test_apply_coupon_below_min_order",
+    "test_apply_coupon_inactive",
+    "test_apply_coupon_missing_active_key_defaults_expired",
+    "test_apply_fixed_coupon_exceeding_subtotal_clamps_to_zero",
+    "test_apply_percent_coupon_over_100_percent_clamps_to_zero",
+    "test_apply_coupon_zero_subtotal_no_min_order",
+    "test_apply_coupon_zero_value_discount",
+    "test_apply_percent_coupon_zero_max_discount",
+    "test_apply_coupon_rounding_two_decimal_places",
+    "test_apply_coupon_missing_type_key_raises_key_error",
+    "test_apply_coupon_missing_value_key_raises_key_error",
+    "test_apply_coupon_invalid_subtotal_type_raises_type_error",
+    "test_apply_coupon_invalid_value_type_raises_type_error"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 70,
+   "desc": "'active' -> 'XXactiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_percent_coupon_success",
+    "test_apply_fixed_coupon_success",
+    "test_apply_percent_coupon_under_max_discount",
+    "test_apply_percent_coupon_capped_by_max_discount",
+    "test_apply_coupon_exact_min_order",
+    "test_apply_coupon_below_min_order",
+    "test_apply_fixed_coupon_exceeding_subtotal_clamps_to_zero",
+    "test_apply_percent_coupon_over_100_percent_clamps_to_zero",
+    "test_apply_coupon_zero_subtotal_no_min_order",
+    "test_apply_coupon_zero_value_discount",
+    "test_apply_percent_coupon_zero_max_discount",
+    "test_apply_coupon_rounding_two_decimal_places",
+    "test_apply_coupon_missing_type_key_raises_key_error",
+    "test_apply_coupon_missing_value_key_raises_key_error",
+    "test_apply_coupon_invalid_subtotal_type_raises_type_error",
+    "test_apply_coupon_invalid_value_type_raises_type_error"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 70,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_coupon_missing_active_key_defaults_expired"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 71,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_coupon_inactive",
+    "test_apply_coupon_missing_active_key_defaults_expired"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 71,
+   "desc": "'Coupon expired' -> 'XXCoupon expiredXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_coupon_inactive",
+    "test_apply_coupon_missing_active_key_defaults_expired"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "COI",
+   "line": 72,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_percent_coupon_success",
+    "test_apply_fixed_coupon_success",
+    "test_apply_percent_coupon_under_max_discount",
+    "test_apply_percent_coupon_capped_by_max_discount",
+    "test_apply_coupon_exact_min_order",
+    "test_apply_coupon_below_min_order",
+    "test_apply_fixed_coupon_exceeding_subtotal_clamps_to_zero",
+    "test_apply_percent_coupon_over_100_percent_clamps_to_zero",
+    "test_apply_coupon_zero_subtotal_no_min_order",
+    "test_apply_coupon_zero_value_discount",
+    "test_apply_percent_coupon_zero_max_discount",
+    "test_apply_coupon_rounding_two_decimal_places",
+    "test_apply_coupon_invalid_value_type_raises_type_error"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 72,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_coupon_exact_min_order",
+    "test_apply_coupon_zero_subtotal_no_min_order"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 72,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_percent_coupon_success",
+    "test_apply_fixed_coupon_success",
+    "test_apply_percent_coupon_under_max_discount",
+    "test_apply_percent_coupon_capped_by_max_discount",
+    "test_apply_coupon_below_min_order",
+    "test_apply_fixed_coupon_exceeding_subtotal_clamps_to_zero",
+    "test_apply_percent_coupon_over_100_percent_clamps_to_zero",
+    "test_apply_coupon_zero_value_discount",
+    "test_apply_percent_coupon_zero_max_discount",
+    "test_apply_coupon_rounding_two_decimal_places",
+    "test_apply_coupon_invalid_value_type_raises_type_error"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 72,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_percent_coupon_success",
+    "test_apply_fixed_coupon_success",
+    "test_apply_percent_coupon_under_max_discount",
+    "test_apply_percent_coupon_capped_by_max_discount",
+    "test_apply_coupon_exact_min_order",
+    "test_apply_coupon_below_min_order",
+    "test_apply_fixed_coupon_exceeding_subtotal_clamps_to_zero",
+    "test_apply_percent_coupon_over_100_percent_clamps_to_zero",
+    "test_apply_coupon_zero_subtotal_no_min_order",
+    "test_apply_coupon_zero_value_discount",
+    "test_apply_percent_coupon_zero_max_discount",
+    "test_apply_coupon_rounding_two_decimal_places",
+    "test_apply_coupon_invalid_value_type_raises_type_error"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 72,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_coupon_exact_min_order",
+    "test_apply_coupon_below_min_order",
+    "test_apply_coupon_zero_subtotal_no_min_order"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 72,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_percent_coupon_success",
+    "test_apply_fixed_coupon_success",
+    "test_apply_percent_coupon_under_max_discount",
+    "test_apply_percent_coupon_capped_by_max_discount",
+    "test_apply_fixed_coupon_exceeding_subtotal_clamps_to_zero",
+    "test_apply_percent_coupon_over_100_percent_clamps_to_zero",
+    "test_apply_coupon_zero_value_discount",
+    "test_apply_percent_coupon_zero_max_discount",
+    "test_apply_coupon_rounding_two_decimal_places",
+    "test_apply_coupon_invalid_subtotal_type_raises_type_error",
+    "test_apply_coupon_invalid_value_type_raises_type_error"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 72,
+   "desc": "'min_order' -> 'XXmin_orderXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_coupon_below_min_order"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 72,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_coupon_zero_subtotal_no_min_order"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 72,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m018",
+   "op": "RVR",
+   "line": 73,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_coupon_below_min_order"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 73,
+   "desc": "'min_order' -> 'XXmin_orderXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_coupon_below_min_order"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "COI",
+   "line": 74,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_percent_coupon_capped_by_max_discount",
+    "test_apply_coupon_exact_min_order",
+    "test_apply_percent_coupon_zero_max_discount",
+    "test_apply_coupon_rounding_two_decimal_places"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 74,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_percent_coupon_capped_by_max_discount",
+    "test_apply_coupon_exact_min_order",
+    "test_apply_percent_coupon_zero_max_discount",
+    "test_apply_coupon_rounding_two_decimal_places"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "ROR",
+   "line": 74,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_coupon_exact_min_order"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "ROR",
+   "line": 74,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_percent_coupon_capped_by_max_discount",
+    "test_apply_percent_coupon_zero_max_discount",
+    "test_apply_coupon_rounding_two_decimal_places"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "ROR",
+   "line": 74,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m025",
+   "op": "ROR",
+   "line": 74,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_percent_coupon_capped_by_max_discount",
+    "test_apply_coupon_exact_min_order",
+    "test_apply_percent_coupon_zero_max_discount",
+    "test_apply_coupon_rounding_two_decimal_places"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 74,
+   "desc": "'type' -> 'XXtypeXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_percent_coupon_success",
+    "test_apply_fixed_coupon_success",
+    "test_apply_percent_coupon_under_max_discount",
+    "test_apply_percent_coupon_capped_by_max_discount",
+    "test_apply_coupon_exact_min_order",
+    "test_apply_fixed_coupon_exceeding_subtotal_clamps_to_zero",
+    "test_apply_percent_coupon_over_100_percent_clamps_to_zero",
+    "test_apply_coupon_zero_subtotal_no_min_order",
+    "test_apply_coupon_zero_value_discount",
+    "test_apply_percent_coupon_zero_max_discount",
+    "test_apply_coupon_rounding_two_decimal_places",
+    "test_apply_coupon_invalid_value_type_raises_type_error"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 74,
+   "desc": "'percent' -> 'XXpercentXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_percent_coupon_capped_by_max_discount",
+    "test_apply_percent_coupon_zero_max_discount",
+    "test_apply_coupon_rounding_two_decimal_places"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "AOR",
+   "line": 75,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_percent_coupon_success",
+    "test_apply_percent_coupon_under_max_discount",
+    "test_apply_percent_coupon_over_100_percent_clamps_to_zero",
+    "test_apply_coupon_rounding_two_decimal_places"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "AOR",
+   "line": 75,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_percent_coupon_success",
+    "test_apply_percent_coupon_under_max_discount",
+    "test_apply_coupon_rounding_two_decimal_places"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "CRP",
+   "line": 75,
+   "desc": "'value' -> 'XXvalueXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_percent_coupon_success",
+    "test_apply_percent_coupon_under_max_discount",
+    "test_apply_percent_coupon_capped_by_max_discount",
+    "test_apply_percent_coupon_over_100_percent_clamps_to_zero",
+    "test_apply_coupon_zero_subtotal_no_min_order",
+    "test_apply_percent_coupon_zero_max_discount",
+    "test_apply_coupon_rounding_two_decimal_places"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "CRP",
+   "line": 75,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_percent_coupon_success",
+    "test_apply_percent_coupon_under_max_discount",
+    "test_apply_coupon_rounding_two_decimal_places"
+   ]
+  },
+  {
+   "id": "m032",
+   "op": "CRP",
+   "line": 75,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_percent_coupon_success",
+    "test_apply_percent_coupon_under_max_discount",
+    "test_apply_coupon_rounding_two_decimal_places"
+   ]
+  },
+  {
+   "id": "m033",
+   "op": "CRP",
+   "line": 76,
+   "desc": "'max_discount' -> 'XXmax_discountXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_percent_coupon_capped_by_max_discount",
+    "test_apply_percent_coupon_zero_max_discount"
+   ]
+  },
+  {
+   "id": "m034",
+   "op": "CRP",
+   "line": 78,
+   "desc": "'value' -> 'XXvalueXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_fixed_coupon_success",
+    "test_apply_coupon_exact_min_order",
+    "test_apply_fixed_coupon_exceeding_subtotal_clamps_to_zero",
+    "test_apply_coupon_zero_value_discount",
+    "test_apply_coupon_invalid_value_type_raises_type_error"
+   ]
+  },
+  {
+   "id": "m035",
+   "op": "RVR",
+   "line": 79,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_percent_coupon_success",
+    "test_apply_fixed_coupon_success",
+    "test_apply_percent_coupon_under_max_discount",
+    "test_apply_percent_coupon_capped_by_max_discount",
+    "test_apply_coupon_exact_min_order",
+    "test_apply_fixed_coupon_exceeding_subtotal_clamps_to_zero",
+    "test_apply_percent_coupon_over_100_percent_clamps_to_zero",
+    "test_apply_coupon_zero_subtotal_no_min_order",
+    "test_apply_coupon_zero_value_discount",
+    "test_apply_percent_coupon_zero_max_discount",
+    "test_apply_coupon_rounding_two_decimal_places",
+    "test_apply_coupon_invalid_value_type_raises_type_error"
+   ]
+  },
+  {
+   "id": "m036",
+   "op": "CRP",
+   "line": 79,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_fixed_coupon_exceeding_subtotal_clamps_to_zero",
+    "test_apply_percent_coupon_over_100_percent_clamps_to_zero",
+    "test_apply_coupon_zero_subtotal_no_min_order"
+   ]
+  },
+  {
+   "id": "m037",
+   "op": "CRP",
+   "line": 79,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_fixed_coupon_exceeding_subtotal_clamps_to_zero",
+    "test_apply_percent_coupon_over_100_percent_clamps_to_zero"
+   ]
+  },
+  {
+   "id": "m038",
+   "op": "AOR",
+   "line": 79,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_percent_coupon_success",
+    "test_apply_fixed_coupon_success",
+    "test_apply_percent_coupon_under_max_discount",
+    "test_apply_percent_coupon_capped_by_max_discount",
+    "test_apply_coupon_exact_min_order",
+    "test_apply_fixed_coupon_exceeding_subtotal_clamps_to_zero",
+    "test_apply_percent_coupon_over_100_percent_clamps_to_zero",
+    "test_apply_coupon_rounding_two_decimal_places"
+   ]
+  },
+  {
+   "id": "m039",
+   "op": "CRP",
+   "line": 79,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_coupon_rounding_two_decimal_places"
+   ]
+  },
+  {
+   "id": "m040",
+   "op": "CRP",
+   "line": 79,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_coupon_rounding_two_decimal_places"
+   ]
+  },
+  {
+   "id": "m041",
+   "op": "CRP",
+   "line": 79,
+   "desc": "'Coupon applied' -> 'XXCoupon appliedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_percent_coupon_success",
+    "test_apply_fixed_coupon_success",
+    "test_apply_percent_coupon_under_max_discount",
+    "test_apply_percent_coupon_capped_by_max_discount",
+    "test_apply_coupon_exact_min_order",
+    "test_apply_fixed_coupon_exceeding_subtotal_clamps_to_zero",
+    "test_apply_percent_coupon_over_100_percent_clamps_to_zero",
+    "test_apply_coupon_zero_subtotal_no_min_order",
+    "test_apply_coupon_zero_value_discount",
+    "test_apply_percent_coupon_zero_max_discount",
+    "test_apply_coupon_rounding_two_decimal_places"
+   ]
+  }
+ ],
+ "mutants_generated": 42
+}

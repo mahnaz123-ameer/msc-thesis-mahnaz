@@ -1,0 +1,98 @@
+{
+ "key": "712b3e88e3fafc677f8b13f8f75ad0d2458331ee",
+ "module": "claude/httpx/test_httpx__httpx__utils__to_str.py",
+ "target": "httpx__httpx._utils__to_str",
+ "target_file": "research_projects/httpx/httpx/_utils.py",
+ "function": "to_str",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_bytes_decoded_utf8_by_default": "passed",
+  "test_bytes_returns_str_type": "passed",
+  "test_non_ascii_bytes_utf8": "passed",
+  "test_emoji_bytes_utf8": "passed",
+  "test_str_returned_unchanged": "passed",
+  "test_str_returned_as_same_object": "passed",
+  "test_str_ignores_encoding_argument": "passed",
+  "test_empty_bytes": "passed",
+  "test_empty_str": "passed",
+  "test_custom_encoding_latin1": "passed",
+  "test_custom_encoding_utf16": "passed",
+  "test_bytearray_is_decoded": "passed",
+  "test_invalid_utf8_raises_unicode_decode_error": "passed",
+  "test_ascii_encoding_with_non_ascii_bytes_raises": "passed",
+  "test_unknown_encoding_raises_lookup_error": "passed",
+  "test_none_raises_attribute_error": "passed",
+  "test_int_raises_attribute_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 83,
+   "desc": "'utf-8' -> 'XXutf-8XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_bytes_decoded_utf8_by_default",
+    "test_bytes_returns_str_type",
+    "test_non_ascii_bytes_utf8",
+    "test_emoji_bytes_utf8",
+    "test_bytearray_is_decoded",
+    "test_invalid_utf8_raises_unicode_decode_error"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "RVR",
+   "line": 84,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_bytes_decoded_utf8_by_default",
+    "test_bytes_returns_str_type",
+    "test_non_ascii_bytes_utf8",
+    "test_emoji_bytes_utf8",
+    "test_str_returned_unchanged",
+    "test_str_returned_as_same_object",
+    "test_str_ignores_encoding_argument",
+    "test_empty_bytes",
+    "test_empty_str",
+    "test_custom_encoding_latin1",
+    "test_custom_encoding_utf16",
+    "test_bytearray_is_decoded",
+    "test_invalid_utf8_raises_unicode_decode_error",
+    "test_ascii_encoding_with_non_ascii_bytes_raises",
+    "test_unknown_encoding_raises_lookup_error",
+    "test_none_raises_attribute_error",
+    "test_int_raises_attribute_error"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 84,
+   "desc": "negate IfExp condition",
+   "status": "ok",
+   "killed_by": [
+    "test_bytes_decoded_utf8_by_default",
+    "test_bytes_returns_str_type",
+    "test_non_ascii_bytes_utf8",
+    "test_emoji_bytes_utf8",
+    "test_str_returned_unchanged",
+    "test_str_returned_as_same_object",
+    "test_str_ignores_encoding_argument",
+    "test_empty_bytes",
+    "test_empty_str",
+    "test_custom_encoding_latin1",
+    "test_custom_encoding_utf16",
+    "test_bytearray_is_decoded",
+    "test_invalid_utf8_raises_unicode_decode_error",
+    "test_ascii_encoding_with_non_ascii_bytes_raises",
+    "test_unknown_encoding_raises_lookup_error",
+    "test_none_raises_attribute_error",
+    "test_int_raises_attribute_error"
+   ]
+  }
+ ],
+ "mutants_generated": 3
+}

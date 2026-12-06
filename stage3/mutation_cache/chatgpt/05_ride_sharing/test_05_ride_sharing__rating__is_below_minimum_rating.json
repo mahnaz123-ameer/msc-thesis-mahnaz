@@ -1,0 +1,97 @@
+{
+ "key": "7d0703e330e8c55e9eadc9ce3a37801669511cec",
+ "module": "chatgpt/05_ride_sharing/test_05_ride_sharing__rating__is_below_minimum_rating.py",
+ "target": "05_ride_sharing__rating__is_below_minimum_rating",
+ "target_file": "research_projects/05_ride_sharing/rating.py",
+ "function": "is_below_minimum_rating",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_is_below_minimum_rating_case_1": "passed",
+  "test_is_below_minimum_rating_case_2": "passed",
+  "test_is_below_minimum_rating_case_3": "passed",
+  "test_is_below_minimum_rating_case_4": "passed",
+  "test_is_below_minimum_rating_case_5": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 61,
+   "desc": "'driver' -> 'XXdriverXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 61,
+   "desc": "3.5 -> 4.5",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 61,
+   "desc": "3.5 -> 2.5",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m003",
+   "op": "RVR",
+   "line": 64,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_is_below_minimum_rating_case_1",
+    "test_is_below_minimum_rating_case_2",
+    "test_is_below_minimum_rating_case_3",
+    "test_is_below_minimum_rating_case_4",
+    "test_is_below_minimum_rating_case_5"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 64,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 64,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 64,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 64,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 64,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 9
+}

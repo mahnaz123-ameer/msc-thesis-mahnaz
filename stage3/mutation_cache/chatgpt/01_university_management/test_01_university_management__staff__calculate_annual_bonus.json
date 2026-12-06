@@ -1,0 +1,302 @@
+{
+ "key": "c92aaded3ee5325beed3cf35663696761d77840f",
+ "module": "chatgpt/01_university_management/test_01_university_management__staff__calculate_annual_bonus.py",
+ "target": "01_university_management__staff__calculate_annual_bonus",
+ "target_file": "research_projects/01_university_management/staff.py",
+ "function": "calculate_annual_bonus",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_calculate_annual_bonus_01_normal_example": "passed",
+  "test_calculate_annual_bonus_02_zero_basic_salary": "passed",
+  "test_calculate_annual_bonus_03_one_basic_salary": "passed",
+  "test_calculate_annual_bonus_04_basic_salary": "passed",
+  "test_calculate_annual_bonus_05_basic_salary": "passed",
+  "test_calculate_annual_bonus_06_negative_basic_salary": "passed",
+  "test_calculate_annual_bonus_07_lower_boundary_basic_salary": "passed",
+  "test_calculate_annual_bonus_08_upper_boundary_basic_salary": "passed",
+  "test_calculate_annual_bonus_09_bonus_months": "passed",
+  "test_calculate_annual_bonus_10_zero_bonus_months": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 77,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_annual_bonus_01_normal_example",
+    "test_calculate_annual_bonus_03_one_basic_salary",
+    "test_calculate_annual_bonus_04_basic_salary",
+    "test_calculate_annual_bonus_05_basic_salary",
+    "test_calculate_annual_bonus_07_lower_boundary_basic_salary",
+    "test_calculate_annual_bonus_08_upper_boundary_basic_salary"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 77,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_annual_bonus_01_normal_example",
+    "test_calculate_annual_bonus_03_one_basic_salary",
+    "test_calculate_annual_bonus_04_basic_salary",
+    "test_calculate_annual_bonus_05_basic_salary",
+    "test_calculate_annual_bonus_07_lower_boundary_basic_salary",
+    "test_calculate_annual_bonus_08_upper_boundary_basic_salary"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 79,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_annual_bonus_01_normal_example",
+    "test_calculate_annual_bonus_02_zero_basic_salary",
+    "test_calculate_annual_bonus_03_one_basic_salary",
+    "test_calculate_annual_bonus_04_basic_salary",
+    "test_calculate_annual_bonus_05_basic_salary",
+    "test_calculate_annual_bonus_06_negative_basic_salary",
+    "test_calculate_annual_bonus_07_lower_boundary_basic_salary",
+    "test_calculate_annual_bonus_08_upper_boundary_basic_salary",
+    "test_calculate_annual_bonus_09_bonus_months",
+    "test_calculate_annual_bonus_10_zero_bonus_months"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "LCR",
+   "line": 79,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_annual_bonus_02_zero_basic_salary",
+    "test_calculate_annual_bonus_06_negative_basic_salary",
+    "test_calculate_annual_bonus_10_zero_bonus_months"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 79,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_annual_bonus_02_zero_basic_salary"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 79,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_annual_bonus_01_normal_example",
+    "test_calculate_annual_bonus_02_zero_basic_salary",
+    "test_calculate_annual_bonus_03_one_basic_salary",
+    "test_calculate_annual_bonus_04_basic_salary",
+    "test_calculate_annual_bonus_05_basic_salary",
+    "test_calculate_annual_bonus_06_negative_basic_salary",
+    "test_calculate_annual_bonus_07_lower_boundary_basic_salary",
+    "test_calculate_annual_bonus_08_upper_boundary_basic_salary",
+    "test_calculate_annual_bonus_09_bonus_months"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 79,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_annual_bonus_01_normal_example",
+    "test_calculate_annual_bonus_03_one_basic_salary",
+    "test_calculate_annual_bonus_04_basic_salary",
+    "test_calculate_annual_bonus_05_basic_salary",
+    "test_calculate_annual_bonus_06_negative_basic_salary",
+    "test_calculate_annual_bonus_07_lower_boundary_basic_salary",
+    "test_calculate_annual_bonus_08_upper_boundary_basic_salary",
+    "test_calculate_annual_bonus_09_bonus_months"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 79,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_annual_bonus_06_negative_basic_salary"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 79,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_annual_bonus_01_normal_example",
+    "test_calculate_annual_bonus_02_zero_basic_salary",
+    "test_calculate_annual_bonus_03_one_basic_salary",
+    "test_calculate_annual_bonus_04_basic_salary",
+    "test_calculate_annual_bonus_05_basic_salary",
+    "test_calculate_annual_bonus_07_lower_boundary_basic_salary",
+    "test_calculate_annual_bonus_08_upper_boundary_basic_salary",
+    "test_calculate_annual_bonus_09_bonus_months"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 79,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_annual_bonus_03_one_basic_salary"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 79,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_annual_bonus_02_zero_basic_salary"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 79,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_annual_bonus_10_zero_bonus_months"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 79,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_annual_bonus_01_normal_example",
+    "test_calculate_annual_bonus_03_one_basic_salary",
+    "test_calculate_annual_bonus_04_basic_salary",
+    "test_calculate_annual_bonus_05_basic_salary",
+    "test_calculate_annual_bonus_07_lower_boundary_basic_salary",
+    "test_calculate_annual_bonus_08_upper_boundary_basic_salary",
+    "test_calculate_annual_bonus_09_bonus_months",
+    "test_calculate_annual_bonus_10_zero_bonus_months"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 79,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_annual_bonus_01_normal_example",
+    "test_calculate_annual_bonus_03_one_basic_salary",
+    "test_calculate_annual_bonus_04_basic_salary",
+    "test_calculate_annual_bonus_05_basic_salary",
+    "test_calculate_annual_bonus_07_lower_boundary_basic_salary",
+    "test_calculate_annual_bonus_08_upper_boundary_basic_salary",
+    "test_calculate_annual_bonus_09_bonus_months"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 79,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 79,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_annual_bonus_01_normal_example",
+    "test_calculate_annual_bonus_03_one_basic_salary",
+    "test_calculate_annual_bonus_04_basic_salary",
+    "test_calculate_annual_bonus_05_basic_salary",
+    "test_calculate_annual_bonus_07_lower_boundary_basic_salary",
+    "test_calculate_annual_bonus_08_upper_boundary_basic_salary",
+    "test_calculate_annual_bonus_09_bonus_months",
+    "test_calculate_annual_bonus_10_zero_bonus_months"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 79,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_annual_bonus_01_normal_example",
+    "test_calculate_annual_bonus_03_one_basic_salary",
+    "test_calculate_annual_bonus_04_basic_salary",
+    "test_calculate_annual_bonus_05_basic_salary",
+    "test_calculate_annual_bonus_07_lower_boundary_basic_salary",
+    "test_calculate_annual_bonus_08_upper_boundary_basic_salary"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 79,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_annual_bonus_10_zero_bonus_months"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "RVR",
+   "line": 81,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_annual_bonus_01_normal_example",
+    "test_calculate_annual_bonus_03_one_basic_salary",
+    "test_calculate_annual_bonus_04_basic_salary",
+    "test_calculate_annual_bonus_05_basic_salary",
+    "test_calculate_annual_bonus_07_lower_boundary_basic_salary",
+    "test_calculate_annual_bonus_08_upper_boundary_basic_salary",
+    "test_calculate_annual_bonus_09_bonus_months"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "AOR",
+   "line": 81,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_annual_bonus_01_normal_example",
+    "test_calculate_annual_bonus_03_one_basic_salary",
+    "test_calculate_annual_bonus_04_basic_salary",
+    "test_calculate_annual_bonus_05_basic_salary",
+    "test_calculate_annual_bonus_07_lower_boundary_basic_salary",
+    "test_calculate_annual_bonus_08_upper_boundary_basic_salary",
+    "test_calculate_annual_bonus_09_bonus_months"
+   ]
+  }
+ ],
+ "mutants_generated": 20
+}

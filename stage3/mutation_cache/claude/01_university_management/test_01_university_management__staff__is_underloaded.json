@@ -1,0 +1,155 @@
+{
+ "key": "928538439da12c4b1a8fc2c44a1b95aacd1ebff4",
+ "module": "claude/01_university_management/test_01_university_management__staff__is_underloaded.py",
+ "target": "01_university_management__staff__is_underloaded",
+ "target_file": "research_projects/01_university_management/staff.py",
+ "function": "is_underloaded",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_below_default_min": "passed",
+  "test_just_below_default_min": "passed",
+  "test_at_default_min_not_underloaded": "passed",
+  "test_above_default_min": "passed",
+  "test_zero_workload_underloaded": "passed",
+  "test_float_just_below_min": "passed",
+  "test_custom_min": "passed",
+  "test_zero_min_workload": "passed",
+  "test_boundaries[0]": "passed",
+  "test_boundaries[1]": "passed",
+  "test_boundaries[2]": "passed",
+  "test_none_workload_raises": "passed",
+  "test_string_workload_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 96,
+   "desc": "9 -> 10",
+   "status": "ok",
+   "killed_by": [
+    "test_at_default_min_not_underloaded",
+    "test_boundaries[1]"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 96,
+   "desc": "9 -> 8",
+   "status": "ok",
+   "killed_by": [
+    "test_just_below_default_min",
+    "test_float_just_below_min",
+    "test_boundaries[0]"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 98,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_below_default_min",
+    "test_just_below_default_min",
+    "test_at_default_min_not_underloaded",
+    "test_above_default_min",
+    "test_zero_workload_underloaded",
+    "test_float_just_below_min",
+    "test_custom_min",
+    "test_zero_min_workload",
+    "test_boundaries[0]",
+    "test_boundaries[1]",
+    "test_boundaries[2]",
+    "test_none_workload_raises",
+    "test_string_workload_raises"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 98,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_at_default_min_not_underloaded",
+    "test_custom_min",
+    "test_zero_min_workload",
+    "test_boundaries[1]"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 98,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_below_default_min",
+    "test_just_below_default_min",
+    "test_above_default_min",
+    "test_zero_workload_underloaded",
+    "test_float_just_below_min",
+    "test_custom_min",
+    "test_boundaries[0]",
+    "test_boundaries[2]"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 98,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_below_default_min",
+    "test_just_below_default_min",
+    "test_at_default_min_not_underloaded",
+    "test_above_default_min",
+    "test_zero_workload_underloaded",
+    "test_float_just_below_min",
+    "test_custom_min",
+    "test_zero_min_workload",
+    "test_boundaries[0]",
+    "test_boundaries[1]",
+    "test_boundaries[2]"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 98,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_below_default_min",
+    "test_just_below_default_min",
+    "test_at_default_min_not_underloaded",
+    "test_zero_workload_underloaded",
+    "test_float_just_below_min",
+    "test_custom_min",
+    "test_zero_min_workload",
+    "test_boundaries[0]",
+    "test_boundaries[1]",
+    "test_none_workload_raises",
+    "test_string_workload_raises"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 98,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_above_default_min",
+    "test_boundaries[2]",
+    "test_none_workload_raises",
+    "test_string_workload_raises"
+   ]
+  }
+ ],
+ "mutants_generated": 8
+}

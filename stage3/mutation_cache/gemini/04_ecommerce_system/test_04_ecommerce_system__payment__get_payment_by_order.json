@@ -1,0 +1,195 @@
+{
+ "key": "91850deed0a12267133d897c99d2ef0cabffc15a",
+ "module": "gemini/04_ecommerce_system/test_04_ecommerce_system__payment__get_payment_by_order.py",
+ "target": "04_ecommerce_system__payment__get_payment_by_order",
+ "target_file": "research_projects/04_ecommerce_system/payment.py",
+ "function": "get_payment_by_order",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_get_payment_by_order_single_match": "passed",
+  "test_get_payment_by_order_multiple_payments_first_match": "passed",
+  "test_get_payment_by_order_multiple_payments_middle_match": "passed",
+  "test_get_payment_by_order_multiple_payments_last_match": "passed",
+  "test_get_payment_by_order_integer_order_id": "passed",
+  "test_get_payment_by_order_returns_same_dict_reference": "passed",
+  "test_get_payment_by_order_empty_payments": "passed",
+  "test_get_payment_by_order_not_found": "passed",
+  "test_get_payment_by_order_duplicate_order_ids_returns_first": "passed",
+  "test_get_payment_by_order_none_order_id_not_present": "passed",
+  "test_get_payment_by_order_none_order_id_present": "passed",
+  "test_get_payment_by_order_empty_string_order_id": "passed",
+  "test_get_payment_by_order_type_mismatch_str_vs_int": "passed",
+  "test_get_payment_by_order_none_payments_raises_attribute_error": "passed",
+  "test_get_payment_by_order_list_payments_raises_attribute_error": "passed",
+  "test_get_payment_by_order_missing_order_id_key_raises_key_error": "passed",
+  "test_get_payment_by_order_non_subscriptable_payment_raises_type_error": "passed",
+  "test_get_payment_by_order_list_payment_record_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 108,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_get_payment_by_order_single_match",
+    "test_get_payment_by_order_multiple_payments_first_match",
+    "test_get_payment_by_order_multiple_payments_middle_match",
+    "test_get_payment_by_order_multiple_payments_last_match",
+    "test_get_payment_by_order_integer_order_id",
+    "test_get_payment_by_order_returns_same_dict_reference",
+    "test_get_payment_by_order_not_found",
+    "test_get_payment_by_order_duplicate_order_ids_returns_first",
+    "test_get_payment_by_order_none_order_id_not_present",
+    "test_get_payment_by_order_none_order_id_present",
+    "test_get_payment_by_order_empty_string_order_id",
+    "test_get_payment_by_order_type_mismatch_str_vs_int"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 108,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_get_payment_by_order_single_match",
+    "test_get_payment_by_order_multiple_payments_first_match",
+    "test_get_payment_by_order_multiple_payments_middle_match",
+    "test_get_payment_by_order_multiple_payments_last_match",
+    "test_get_payment_by_order_integer_order_id",
+    "test_get_payment_by_order_returns_same_dict_reference",
+    "test_get_payment_by_order_not_found",
+    "test_get_payment_by_order_duplicate_order_ids_returns_first",
+    "test_get_payment_by_order_none_order_id_not_present",
+    "test_get_payment_by_order_none_order_id_present",
+    "test_get_payment_by_order_empty_string_order_id",
+    "test_get_payment_by_order_type_mismatch_str_vs_int"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 108,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_get_payment_by_order_multiple_payments_middle_match",
+    "test_get_payment_by_order_multiple_payments_last_match",
+    "test_get_payment_by_order_integer_order_id",
+    "test_get_payment_by_order_not_found",
+    "test_get_payment_by_order_none_order_id_not_present",
+    "test_get_payment_by_order_none_order_id_present",
+    "test_get_payment_by_order_type_mismatch_str_vs_int"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 108,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_get_payment_by_order_single_match",
+    "test_get_payment_by_order_multiple_payments_first_match",
+    "test_get_payment_by_order_multiple_payments_middle_match",
+    "test_get_payment_by_order_multiple_payments_last_match",
+    "test_get_payment_by_order_integer_order_id",
+    "test_get_payment_by_order_returns_same_dict_reference",
+    "test_get_payment_by_order_duplicate_order_ids_returns_first",
+    "test_get_payment_by_order_none_order_id_not_present",
+    "test_get_payment_by_order_none_order_id_present",
+    "test_get_payment_by_order_empty_string_order_id",
+    "test_get_payment_by_order_type_mismatch_str_vs_int"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 108,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_get_payment_by_order_none_order_id_not_present",
+    "test_get_payment_by_order_none_order_id_present",
+    "test_get_payment_by_order_type_mismatch_str_vs_int"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 108,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_get_payment_by_order_single_match",
+    "test_get_payment_by_order_multiple_payments_first_match",
+    "test_get_payment_by_order_multiple_payments_middle_match",
+    "test_get_payment_by_order_multiple_payments_last_match",
+    "test_get_payment_by_order_integer_order_id",
+    "test_get_payment_by_order_returns_same_dict_reference",
+    "test_get_payment_by_order_not_found",
+    "test_get_payment_by_order_duplicate_order_ids_returns_first",
+    "test_get_payment_by_order_none_order_id_not_present",
+    "test_get_payment_by_order_none_order_id_present",
+    "test_get_payment_by_order_empty_string_order_id",
+    "test_get_payment_by_order_type_mismatch_str_vs_int"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 108,
+   "desc": "'order_id' -> 'XXorder_idXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_get_payment_by_order_single_match",
+    "test_get_payment_by_order_multiple_payments_first_match",
+    "test_get_payment_by_order_multiple_payments_middle_match",
+    "test_get_payment_by_order_multiple_payments_last_match",
+    "test_get_payment_by_order_integer_order_id",
+    "test_get_payment_by_order_returns_same_dict_reference",
+    "test_get_payment_by_order_not_found",
+    "test_get_payment_by_order_duplicate_order_ids_returns_first",
+    "test_get_payment_by_order_none_order_id_not_present",
+    "test_get_payment_by_order_none_order_id_present",
+    "test_get_payment_by_order_empty_string_order_id",
+    "test_get_payment_by_order_type_mismatch_str_vs_int"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 109,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_payment_by_order_single_match",
+    "test_get_payment_by_order_multiple_payments_first_match",
+    "test_get_payment_by_order_multiple_payments_middle_match",
+    "test_get_payment_by_order_multiple_payments_last_match",
+    "test_get_payment_by_order_integer_order_id",
+    "test_get_payment_by_order_returns_same_dict_reference",
+    "test_get_payment_by_order_duplicate_order_ids_returns_first",
+    "test_get_payment_by_order_none_order_id_present",
+    "test_get_payment_by_order_empty_string_order_id"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "RVR",
+   "line": 110,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_payment_by_order_empty_payments",
+    "test_get_payment_by_order_not_found",
+    "test_get_payment_by_order_none_order_id_not_present",
+    "test_get_payment_by_order_type_mismatch_str_vs_int"
+   ]
+  }
+ ],
+ "mutants_generated": 9
+}

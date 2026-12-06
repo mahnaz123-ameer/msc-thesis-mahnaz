@@ -1,0 +1,189 @@
+{
+ "key": "d755c6e2ff321b0de9947d4b56e798f4af82de2a",
+ "module": "gemini/04_ecommerce_system/test_04_ecommerce_system__product__get_products_by_category.py",
+ "target": "04_ecommerce_system__product__get_products_by_category",
+ "target_file": "research_projects/04_ecommerce_system/product.py",
+ "function": "get_products_by_category",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_returns_matching_active_products": "passed",
+  "test_excludes_inactive_products_in_matching_category": "passed",
+  "test_category_matching_is_case_insensitive": "passed",
+  "test_does_not_mutate_input_products": "passed",
+  "test_empty_products_returns_empty_dict": "passed",
+  "test_no_matching_category_returns_empty_dict": "passed",
+  "test_all_matching_products_inactive_returns_empty_dict": "passed",
+  "test_empty_string_category": "passed",
+  "test_whitespace_is_not_stripped_from_category": "passed",
+  "test_unicode_category_case_insensitive": "passed",
+  "test_truthy_and_falsy_active_values": "passed",
+  "test_invalid_products_none_raises_attribute_error": "passed",
+  "test_invalid_products_list_raises_attribute_error": "passed",
+  "test_invalid_category_none_with_non_empty_products_raises_attribute_error": "passed",
+  "test_invalid_category_int_with_non_empty_products_raises_attribute_error": "passed",
+  "test_missing_category_key_raises_key_error": "passed",
+  "test_missing_active_key_on_matching_category_raises_key_error": "passed",
+  "test_non_string_product_category_raises_attribute_error": "passed",
+  "test_non_subscriptable_product_entry_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 82,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_matching_active_products",
+    "test_excludes_inactive_products_in_matching_category",
+    "test_category_matching_is_case_insensitive",
+    "test_empty_products_returns_empty_dict",
+    "test_no_matching_category_returns_empty_dict",
+    "test_all_matching_products_inactive_returns_empty_dict",
+    "test_empty_string_category",
+    "test_whitespace_is_not_stripped_from_category",
+    "test_unicode_category_case_insensitive",
+    "test_truthy_and_falsy_active_values",
+    "test_invalid_products_none_raises_attribute_error",
+    "test_invalid_products_list_raises_attribute_error",
+    "test_invalid_category_none_with_non_empty_products_raises_attribute_error",
+    "test_invalid_category_int_with_non_empty_products_raises_attribute_error",
+    "test_missing_category_key_raises_key_error",
+    "test_missing_active_key_on_matching_category_raises_key_error",
+    "test_non_string_product_category_raises_attribute_error",
+    "test_non_subscriptable_product_entry_raises_type_error"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 83,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_matching_active_products",
+    "test_excludes_inactive_products_in_matching_category",
+    "test_no_matching_category_returns_empty_dict",
+    "test_all_matching_products_inactive_returns_empty_dict",
+    "test_empty_string_category",
+    "test_whitespace_is_not_stripped_from_category",
+    "test_truthy_and_falsy_active_values",
+    "test_missing_active_key_on_matching_category_raises_key_error"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 83,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_matching_active_products",
+    "test_excludes_inactive_products_in_matching_category",
+    "test_category_matching_is_case_insensitive",
+    "test_empty_string_category",
+    "test_unicode_category_case_insensitive",
+    "test_truthy_and_falsy_active_values",
+    "test_missing_active_key_on_matching_category_raises_key_error"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 83,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 83,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_matching_active_products",
+    "test_excludes_inactive_products_in_matching_category",
+    "test_category_matching_is_case_insensitive",
+    "test_no_matching_category_returns_empty_dict",
+    "test_empty_string_category",
+    "test_whitespace_is_not_stripped_from_category",
+    "test_unicode_category_case_insensitive",
+    "test_truthy_and_falsy_active_values",
+    "test_missing_active_key_on_matching_category_raises_key_error"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 83,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_matching_active_products",
+    "test_no_matching_category_returns_empty_dict",
+    "test_empty_string_category",
+    "test_whitespace_is_not_stripped_from_category"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 83,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_matching_active_products",
+    "test_excludes_inactive_products_in_matching_category",
+    "test_category_matching_is_case_insensitive",
+    "test_no_matching_category_returns_empty_dict",
+    "test_empty_string_category",
+    "test_whitespace_is_not_stripped_from_category",
+    "test_unicode_category_case_insensitive",
+    "test_truthy_and_falsy_active_values",
+    "test_missing_active_key_on_matching_category_raises_key_error"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 83,
+   "desc": "'category' -> 'XXcategoryXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_matching_active_products",
+    "test_excludes_inactive_products_in_matching_category",
+    "test_category_matching_is_case_insensitive",
+    "test_does_not_mutate_input_products",
+    "test_no_matching_category_returns_empty_dict",
+    "test_all_matching_products_inactive_returns_empty_dict",
+    "test_empty_string_category",
+    "test_whitespace_is_not_stripped_from_category",
+    "test_unicode_category_case_insensitive",
+    "test_truthy_and_falsy_active_values",
+    "test_invalid_category_none_with_non_empty_products_raises_attribute_error",
+    "test_invalid_category_int_with_non_empty_products_raises_attribute_error",
+    "test_non_string_product_category_raises_attribute_error"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 83,
+   "desc": "'active' -> 'XXactiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_matching_active_products",
+    "test_excludes_inactive_products_in_matching_category",
+    "test_category_matching_is_case_insensitive",
+    "test_does_not_mutate_input_products",
+    "test_all_matching_products_inactive_returns_empty_dict",
+    "test_empty_string_category",
+    "test_unicode_category_case_insensitive",
+    "test_truthy_and_falsy_active_values"
+   ]
+  }
+ ],
+ "mutants_generated": 9
+}

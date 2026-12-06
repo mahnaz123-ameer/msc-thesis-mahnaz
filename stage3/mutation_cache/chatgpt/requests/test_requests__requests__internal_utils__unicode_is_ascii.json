@@ -1,0 +1,91 @@
+{
+ "key": "1dee153da651f22900ee72b55aa9df02c6eca041",
+ "module": "chatgpt/requests/test_requests__requests__internal_utils__unicode_is_ascii.py",
+ "target": "requests__requests._internal_utils__unicode_is_ascii",
+ "target_file": "research_projects/requests/src/requests/_internal_utils.py",
+ "function": "unicode_is_ascii",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_unicode_is_ascii_01_normal_example": "passed",
+  "test_unicode_is_ascii_02_example_u_string": "passed",
+  "test_unicode_is_ascii_03_u_string": "passed",
+  "test_unicode_is_ascii_04_empty_string_u_string": "passed",
+  "test_unicode_is_ascii_05_missing_value_u_string": "passed",
+  "test_unicode_is_ascii_06_none_input_u_string": "passed",
+  "test_unicode_is_ascii_07_alternate_value_u_string": "passed",
+  "test_unicode_is_ascii_additional_08_edge_string_u_string": "passed",
+  "test_unicode_is_ascii_additional_09_edge_string_u_string": "passed",
+  "test_unicode_is_ascii_additional_10_edge_string_u_string": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 48,
+   "desc": "'ascii' -> 'XXasciiXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_unicode_is_ascii_01_normal_example",
+    "test_unicode_is_ascii_02_example_u_string",
+    "test_unicode_is_ascii_03_u_string",
+    "test_unicode_is_ascii_04_empty_string_u_string",
+    "test_unicode_is_ascii_05_missing_value_u_string",
+    "test_unicode_is_ascii_07_alternate_value_u_string",
+    "test_unicode_is_ascii_additional_08_edge_string_u_string",
+    "test_unicode_is_ascii_additional_09_edge_string_u_string",
+    "test_unicode_is_ascii_additional_10_edge_string_u_string"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "RVR",
+   "line": 49,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_unicode_is_ascii_01_normal_example",
+    "test_unicode_is_ascii_02_example_u_string",
+    "test_unicode_is_ascii_03_u_string",
+    "test_unicode_is_ascii_04_empty_string_u_string",
+    "test_unicode_is_ascii_05_missing_value_u_string",
+    "test_unicode_is_ascii_07_alternate_value_u_string",
+    "test_unicode_is_ascii_additional_08_edge_string_u_string",
+    "test_unicode_is_ascii_additional_09_edge_string_u_string",
+    "test_unicode_is_ascii_additional_10_edge_string_u_string"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 49,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_unicode_is_ascii_01_normal_example",
+    "test_unicode_is_ascii_02_example_u_string",
+    "test_unicode_is_ascii_03_u_string",
+    "test_unicode_is_ascii_04_empty_string_u_string",
+    "test_unicode_is_ascii_05_missing_value_u_string",
+    "test_unicode_is_ascii_07_alternate_value_u_string"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "RVR",
+   "line": 51,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 51,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 5
+}

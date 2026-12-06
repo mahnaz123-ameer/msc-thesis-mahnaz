@@ -1,0 +1,504 @@
+{
+ "key": "d42f4187f2b49b6c6bb28eb5ceeff2eac367739b",
+ "module": "claude/03_hospital_management/test_03_hospital_management__billing__calculate_consultation_fee.py",
+ "target": "03_hospital_management__billing__calculate_consultation_fee",
+ "target_file": "research_projects/03_hospital_management/billing.py",
+ "function": "calculate_consultation_fee",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_base_fee_default_duration[0]": "passed",
+  "test_base_fee_default_duration[1]": "passed",
+  "test_base_fee_default_duration[2]": "passed",
+  "test_base_fee_default_duration[3]": "passed",
+  "test_exactly_30_minutes_is_base_fee": "passed",
+  "test_short_consultation_is_base_fee": "passed",
+  "test_zero_duration_is_base_fee": "passed",
+  "test_under_15_extra_minutes_no_extra_charge": "passed",
+  "test_45_minutes_adds_one_block": "passed",
+  "test_60_minutes_specialist": "passed",
+  "test_90_minutes_professor": "passed",
+  "test_partial_block_is_floored": "passed",
+  "test_unknown_doctor_type_returns_none": "passed",
+  "test_doctor_type_case_sensitive": "passed",
+  "test_none_doctor_type_returns_none": "passed",
+  "test_unknown_type_with_duration_returns_none": "passed",
+  "test_string_duration_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 7,
+   "desc": "30 -> 31",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 7,
+   "desc": "30 -> 29",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 9,
+   "desc": "'general' -> 'XXgeneralXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_base_fee_default_duration[0]",
+    "test_exactly_30_minutes_is_base_fee",
+    "test_zero_duration_is_base_fee",
+    "test_under_15_extra_minutes_no_extra_charge",
+    "test_45_minutes_adds_one_block",
+    "test_string_duration_raises_type_error"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 9,
+   "desc": "'specialist' -> 'XXspecialistXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_base_fee_default_duration[1]",
+    "test_short_consultation_is_base_fee",
+    "test_60_minutes_specialist"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 9,
+   "desc": "'senior_specialist' -> 'XXsenior_specialistXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_base_fee_default_duration[2]",
+    "test_partial_block_is_floored"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 9,
+   "desc": "'professor' -> 'XXprofessorXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_base_fee_default_duration[3]",
+    "test_90_minutes_professor"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 9,
+   "desc": "500 -> 501",
+   "status": "ok",
+   "killed_by": [
+    "test_base_fee_default_duration[0]",
+    "test_exactly_30_minutes_is_base_fee",
+    "test_zero_duration_is_base_fee",
+    "test_under_15_extra_minutes_no_extra_charge",
+    "test_45_minutes_adds_one_block"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 9,
+   "desc": "500 -> 499",
+   "status": "ok",
+   "killed_by": [
+    "test_base_fee_default_duration[0]",
+    "test_exactly_30_minutes_is_base_fee",
+    "test_zero_duration_is_base_fee",
+    "test_under_15_extra_minutes_no_extra_charge",
+    "test_45_minutes_adds_one_block"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 9,
+   "desc": "1500 -> 1501",
+   "status": "ok",
+   "killed_by": [
+    "test_base_fee_default_duration[1]",
+    "test_short_consultation_is_base_fee",
+    "test_60_minutes_specialist"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 9,
+   "desc": "1500 -> 1499",
+   "status": "ok",
+   "killed_by": [
+    "test_base_fee_default_duration[1]",
+    "test_short_consultation_is_base_fee",
+    "test_60_minutes_specialist"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 9,
+   "desc": "3000 -> 3001",
+   "status": "ok",
+   "killed_by": [
+    "test_base_fee_default_duration[2]",
+    "test_partial_block_is_floored"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 9,
+   "desc": "3000 -> 2999",
+   "status": "ok",
+   "killed_by": [
+    "test_base_fee_default_duration[2]",
+    "test_partial_block_is_floored"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 9,
+   "desc": "5000 -> 5001",
+   "status": "ok",
+   "killed_by": [
+    "test_base_fee_default_duration[3]",
+    "test_90_minutes_professor"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 9,
+   "desc": "5000 -> 4999",
+   "status": "ok",
+   "killed_by": [
+    "test_base_fee_default_duration[3]",
+    "test_90_minutes_professor"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "COI",
+   "line": 10,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_base_fee_default_duration[0]",
+    "test_base_fee_default_duration[1]",
+    "test_base_fee_default_duration[2]",
+    "test_base_fee_default_duration[3]",
+    "test_exactly_30_minutes_is_base_fee",
+    "test_short_consultation_is_base_fee",
+    "test_zero_duration_is_base_fee",
+    "test_under_15_extra_minutes_no_extra_charge",
+    "test_45_minutes_adds_one_block",
+    "test_60_minutes_specialist",
+    "test_90_minutes_professor",
+    "test_partial_block_is_floored",
+    "test_unknown_doctor_type_returns_none",
+    "test_doctor_type_case_sensitive",
+    "test_none_doctor_type_returns_none",
+    "test_unknown_type_with_duration_returns_none",
+    "test_string_duration_raises_type_error"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 10,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_base_fee_default_duration[0]",
+    "test_base_fee_default_duration[1]",
+    "test_base_fee_default_duration[2]",
+    "test_base_fee_default_duration[3]",
+    "test_exactly_30_minutes_is_base_fee",
+    "test_short_consultation_is_base_fee",
+    "test_zero_duration_is_base_fee",
+    "test_under_15_extra_minutes_no_extra_charge",
+    "test_45_minutes_adds_one_block",
+    "test_60_minutes_specialist",
+    "test_90_minutes_professor",
+    "test_partial_block_is_floored",
+    "test_unknown_doctor_type_returns_none",
+    "test_doctor_type_case_sensitive",
+    "test_none_doctor_type_returns_none",
+    "test_unknown_type_with_duration_returns_none",
+    "test_string_duration_raises_type_error"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "COI",
+   "line": 13,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_short_consultation_is_base_fee",
+    "test_zero_duration_is_base_fee",
+    "test_45_minutes_adds_one_block",
+    "test_60_minutes_specialist",
+    "test_90_minutes_professor",
+    "test_partial_block_is_floored"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 13,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_short_consultation_is_base_fee",
+    "test_zero_duration_is_base_fee",
+    "test_45_minutes_adds_one_block",
+    "test_60_minutes_specialist",
+    "test_90_minutes_professor",
+    "test_partial_block_is_floored"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 13,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_short_consultation_is_base_fee",
+    "test_zero_duration_is_base_fee",
+    "test_45_minutes_adds_one_block",
+    "test_60_minutes_specialist",
+    "test_90_minutes_professor",
+    "test_partial_block_is_floored"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 13,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 13,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_45_minutes_adds_one_block",
+    "test_60_minutes_specialist",
+    "test_90_minutes_professor",
+    "test_partial_block_is_floored",
+    "test_string_duration_raises_type_error"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 13,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_short_consultation_is_base_fee",
+    "test_zero_duration_is_base_fee"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 13,
+   "desc": "30 -> 31",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 13,
+   "desc": "30 -> 29",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m024",
+   "op": "AOR",
+   "line": 14,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_45_minutes_adds_one_block",
+    "test_60_minutes_specialist",
+    "test_90_minutes_professor",
+    "test_partial_block_is_floored"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "AOR",
+   "line": 14,
+   "desc": "FloorDiv -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_under_15_extra_minutes_no_extra_charge",
+    "test_partial_block_is_floored"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "AOR",
+   "line": 14,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_under_15_extra_minutes_no_extra_charge",
+    "test_45_minutes_adds_one_block",
+    "test_60_minutes_specialist",
+    "test_90_minutes_professor",
+    "test_partial_block_is_floored"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 14,
+   "desc": "30 -> 31",
+   "status": "ok",
+   "killed_by": [
+    "test_45_minutes_adds_one_block",
+    "test_60_minutes_specialist",
+    "test_90_minutes_professor"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 14,
+   "desc": "30 -> 29",
+   "status": "ok",
+   "killed_by": [
+    "test_under_15_extra_minutes_no_extra_charge",
+    "test_partial_block_is_floored"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "CRP",
+   "line": 14,
+   "desc": "15 -> 16",
+   "status": "ok",
+   "killed_by": [
+    "test_45_minutes_adds_one_block",
+    "test_60_minutes_specialist",
+    "test_90_minutes_professor"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "CRP",
+   "line": 14,
+   "desc": "15 -> 14",
+   "status": "ok",
+   "killed_by": [
+    "test_under_15_extra_minutes_no_extra_charge",
+    "test_partial_block_is_floored"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "AOR",
+   "line": 14,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_45_minutes_adds_one_block",
+    "test_60_minutes_specialist",
+    "test_90_minutes_professor",
+    "test_partial_block_is_floored"
+   ]
+  },
+  {
+   "id": "m032",
+   "op": "CRP",
+   "line": 14,
+   "desc": "0.25 -> 1.25",
+   "status": "ok",
+   "killed_by": [
+    "test_45_minutes_adds_one_block",
+    "test_60_minutes_specialist",
+    "test_90_minutes_professor",
+    "test_partial_block_is_floored"
+   ]
+  },
+  {
+   "id": "m033",
+   "op": "CRP",
+   "line": 14,
+   "desc": "0.25 -> -0.75",
+   "status": "ok",
+   "killed_by": [
+    "test_45_minutes_adds_one_block",
+    "test_60_minutes_specialist",
+    "test_90_minutes_professor",
+    "test_partial_block_is_floored"
+   ]
+  },
+  {
+   "id": "m034",
+   "op": "RVR",
+   "line": 15,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_under_15_extra_minutes_no_extra_charge",
+    "test_45_minutes_adds_one_block",
+    "test_60_minutes_specialist",
+    "test_90_minutes_professor",
+    "test_partial_block_is_floored"
+   ]
+  },
+  {
+   "id": "m035",
+   "op": "AOR",
+   "line": 15,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_45_minutes_adds_one_block",
+    "test_60_minutes_specialist",
+    "test_90_minutes_professor",
+    "test_partial_block_is_floored"
+   ]
+  },
+  {
+   "id": "m036",
+   "op": "RVR",
+   "line": 16,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_base_fee_default_duration[0]",
+    "test_base_fee_default_duration[1]",
+    "test_base_fee_default_duration[2]",
+    "test_base_fee_default_duration[3]",
+    "test_exactly_30_minutes_is_base_fee",
+    "test_short_consultation_is_base_fee",
+    "test_zero_duration_is_base_fee"
+   ]
+  }
+ ],
+ "mutants_generated": 37
+}

@@ -1,0 +1,98 @@
+{
+ "key": "f6efb5b65b23171d8d3f14888839e6514b1b6faa",
+ "module": "chatgpt/04_ecommerce_system/test_04_ecommerce_system__inventory__get_stock_in_warehouse.py",
+ "target": "04_ecommerce_system__inventory__get_stock_in_warehouse",
+ "target_file": "research_projects/04_ecommerce_system/inventory.py",
+ "function": "get_stock_in_warehouse",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_get_stock_in_warehouse_case_1": "passed",
+  "test_get_stock_in_warehouse_case_2": "passed",
+  "test_get_stock_in_warehouse_case_3": "passed",
+  "test_get_stock_in_warehouse_case_4": "passed",
+  "test_get_stock_in_warehouse_case_5": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 37,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_get_stock_in_warehouse_case_2",
+    "test_get_stock_in_warehouse_case_3",
+    "test_get_stock_in_warehouse_case_4"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 37,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_get_stock_in_warehouse_case_2",
+    "test_get_stock_in_warehouse_case_3",
+    "test_get_stock_in_warehouse_case_4"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 38,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_stock_in_warehouse_case_2",
+    "test_get_stock_in_warehouse_case_3",
+    "test_get_stock_in_warehouse_case_4"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 38,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 38,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "RVR",
+   "line": 39,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_stock_in_warehouse_case_1",
+    "test_get_stock_in_warehouse_case_5"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 39,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 39,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 8
+}

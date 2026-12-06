@@ -1,0 +1,164 @@
+{
+ "key": "0768b0ea336ea532bce1abe155cd49facf70a3f8",
+ "module": "gemini/03_hospital_management/test_03_hospital_management__ward__is_ward_full.py",
+ "target": "03_hospital_management__ward__is_ward_full",
+ "target_file": "research_projects/03_hospital_management/ward.py",
+ "function": "is_ward_full",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_ward_full": "passed",
+  "test_ward_over_capacity": "passed",
+  "test_ward_not_full": "passed",
+  "test_ward_empty": "passed",
+  "test_ward_id_not_found": "passed",
+  "test_empty_wards_dictionary": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 79,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_ward_full",
+    "test_ward_over_capacity",
+    "test_ward_id_not_found",
+    "test_empty_wards_dictionary"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 79,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_ward_full",
+    "test_ward_over_capacity",
+    "test_ward_id_not_found",
+    "test_empty_wards_dictionary"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 80,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_ward_id_not_found",
+    "test_empty_wards_dictionary"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 80,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_ward_id_not_found",
+    "test_empty_wards_dictionary"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 82,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_ward_full",
+    "test_ward_over_capacity",
+    "test_ward_not_full",
+    "test_ward_empty"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 82,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_ward_full",
+    "test_ward_over_capacity",
+    "test_ward_not_full",
+    "test_ward_empty"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 82,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_ward_over_capacity",
+    "test_ward_not_full",
+    "test_ward_empty"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 82,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_ward_full"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 82,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_ward_over_capacity"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 82,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_ward_full",
+    "test_ward_not_full",
+    "test_ward_empty"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 82,
+   "desc": "'occupied_beds' -> 'XXoccupied_bedsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_ward_full",
+    "test_ward_over_capacity",
+    "test_ward_not_full",
+    "test_ward_empty"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 82,
+   "desc": "'total_beds' -> 'XXtotal_bedsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_ward_full",
+    "test_ward_over_capacity",
+    "test_ward_not_full",
+    "test_ward_empty"
+   ]
+  }
+ ],
+ "mutants_generated": 12
+}

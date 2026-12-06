@@ -1,0 +1,560 @@
+{
+ "key": "c55c4103bebf66e5363a17880da3c543c245f4d5",
+ "module": "chatgpt/02_banking_system/test_02_banking_system__loans__calculate_compound_interest.py",
+ "target": "02_banking_system__loans__calculate_compound_interest",
+ "target_file": "research_projects/02_banking_system/loans.py",
+ "function": "calculate_compound_interest",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_calculate_compound_interest_01_normal_example": "passed",
+  "test_calculate_compound_interest_02_zero_principal": "passed",
+  "test_calculate_compound_interest_03_one_principal": "passed",
+  "test_calculate_compound_interest_04_principal": "passed",
+  "test_calculate_compound_interest_05_principal": "passed",
+  "test_calculate_compound_interest_06_negative_principal": "passed",
+  "test_calculate_compound_interest_07_lower_boundary_principal": "passed",
+  "test_calculate_compound_interest_08_upper_boundary_principal": "passed",
+  "test_calculate_compound_interest_09_zero_rate_percent": "passed",
+  "test_calculate_compound_interest_10_one_rate_percent": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 44,
+   "desc": "12 -> 13",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_compound_interest_01_normal_example",
+    "test_calculate_compound_interest_05_principal",
+    "test_calculate_compound_interest_07_lower_boundary_principal",
+    "test_calculate_compound_interest_08_upper_boundary_principal"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 44,
+   "desc": "12 -> 11",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_compound_interest_01_normal_example",
+    "test_calculate_compound_interest_05_principal",
+    "test_calculate_compound_interest_07_lower_boundary_principal",
+    "test_calculate_compound_interest_08_upper_boundary_principal",
+    "test_calculate_compound_interest_10_one_rate_percent"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 46,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_compound_interest_01_normal_example",
+    "test_calculate_compound_interest_02_zero_principal",
+    "test_calculate_compound_interest_03_one_principal",
+    "test_calculate_compound_interest_04_principal",
+    "test_calculate_compound_interest_05_principal",
+    "test_calculate_compound_interest_06_negative_principal",
+    "test_calculate_compound_interest_07_lower_boundary_principal",
+    "test_calculate_compound_interest_08_upper_boundary_principal",
+    "test_calculate_compound_interest_09_zero_rate_percent",
+    "test_calculate_compound_interest_10_one_rate_percent"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "LCR",
+   "line": 46,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_compound_interest_02_zero_principal",
+    "test_calculate_compound_interest_06_negative_principal",
+    "test_calculate_compound_interest_09_zero_rate_percent"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 46,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_compound_interest_02_zero_principal"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 46,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_compound_interest_01_normal_example",
+    "test_calculate_compound_interest_02_zero_principal",
+    "test_calculate_compound_interest_03_one_principal",
+    "test_calculate_compound_interest_04_principal",
+    "test_calculate_compound_interest_05_principal",
+    "test_calculate_compound_interest_06_negative_principal",
+    "test_calculate_compound_interest_07_lower_boundary_principal",
+    "test_calculate_compound_interest_08_upper_boundary_principal",
+    "test_calculate_compound_interest_10_one_rate_percent"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 46,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_compound_interest_01_normal_example",
+    "test_calculate_compound_interest_03_one_principal",
+    "test_calculate_compound_interest_04_principal",
+    "test_calculate_compound_interest_05_principal",
+    "test_calculate_compound_interest_06_negative_principal",
+    "test_calculate_compound_interest_07_lower_boundary_principal",
+    "test_calculate_compound_interest_08_upper_boundary_principal",
+    "test_calculate_compound_interest_10_one_rate_percent"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 46,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_compound_interest_06_negative_principal"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 46,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_compound_interest_01_normal_example",
+    "test_calculate_compound_interest_02_zero_principal",
+    "test_calculate_compound_interest_03_one_principal",
+    "test_calculate_compound_interest_04_principal",
+    "test_calculate_compound_interest_05_principal",
+    "test_calculate_compound_interest_07_lower_boundary_principal",
+    "test_calculate_compound_interest_08_upper_boundary_principal",
+    "test_calculate_compound_interest_10_one_rate_percent"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 46,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_compound_interest_03_one_principal"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 46,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_compound_interest_02_zero_principal"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 46,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_compound_interest_09_zero_rate_percent"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 46,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_compound_interest_01_normal_example",
+    "test_calculate_compound_interest_03_one_principal",
+    "test_calculate_compound_interest_04_principal",
+    "test_calculate_compound_interest_05_principal",
+    "test_calculate_compound_interest_07_lower_boundary_principal",
+    "test_calculate_compound_interest_08_upper_boundary_principal",
+    "test_calculate_compound_interest_09_zero_rate_percent",
+    "test_calculate_compound_interest_10_one_rate_percent"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 46,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_compound_interest_01_normal_example",
+    "test_calculate_compound_interest_03_one_principal",
+    "test_calculate_compound_interest_04_principal",
+    "test_calculate_compound_interest_05_principal",
+    "test_calculate_compound_interest_07_lower_boundary_principal",
+    "test_calculate_compound_interest_08_upper_boundary_principal",
+    "test_calculate_compound_interest_10_one_rate_percent"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 46,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 46,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_compound_interest_01_normal_example",
+    "test_calculate_compound_interest_03_one_principal",
+    "test_calculate_compound_interest_04_principal",
+    "test_calculate_compound_interest_05_principal",
+    "test_calculate_compound_interest_07_lower_boundary_principal",
+    "test_calculate_compound_interest_08_upper_boundary_principal",
+    "test_calculate_compound_interest_09_zero_rate_percent",
+    "test_calculate_compound_interest_10_one_rate_percent"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 46,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_compound_interest_10_one_rate_percent"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 46,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_compound_interest_09_zero_rate_percent"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 46,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 46,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_compound_interest_01_normal_example",
+    "test_calculate_compound_interest_03_one_principal",
+    "test_calculate_compound_interest_04_principal",
+    "test_calculate_compound_interest_05_principal",
+    "test_calculate_compound_interest_07_lower_boundary_principal",
+    "test_calculate_compound_interest_08_upper_boundary_principal",
+    "test_calculate_compound_interest_10_one_rate_percent"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 46,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_compound_interest_01_normal_example",
+    "test_calculate_compound_interest_03_one_principal",
+    "test_calculate_compound_interest_04_principal",
+    "test_calculate_compound_interest_05_principal",
+    "test_calculate_compound_interest_07_lower_boundary_principal",
+    "test_calculate_compound_interest_08_upper_boundary_principal",
+    "test_calculate_compound_interest_10_one_rate_percent"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 46,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m022",
+   "op": "ROR",
+   "line": 46,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_compound_interest_01_normal_example",
+    "test_calculate_compound_interest_03_one_principal",
+    "test_calculate_compound_interest_04_principal",
+    "test_calculate_compound_interest_05_principal",
+    "test_calculate_compound_interest_07_lower_boundary_principal",
+    "test_calculate_compound_interest_08_upper_boundary_principal",
+    "test_calculate_compound_interest_10_one_rate_percent"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 46,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 46,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m025",
+   "op": "AOR",
+   "line": 48,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_compound_interest_01_normal_example",
+    "test_calculate_compound_interest_03_one_principal",
+    "test_calculate_compound_interest_04_principal",
+    "test_calculate_compound_interest_05_principal",
+    "test_calculate_compound_interest_07_lower_boundary_principal",
+    "test_calculate_compound_interest_08_upper_boundary_principal",
+    "test_calculate_compound_interest_10_one_rate_percent"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "AOR",
+   "line": 48,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_compound_interest_01_normal_example",
+    "test_calculate_compound_interest_03_one_principal",
+    "test_calculate_compound_interest_04_principal",
+    "test_calculate_compound_interest_05_principal",
+    "test_calculate_compound_interest_07_lower_boundary_principal",
+    "test_calculate_compound_interest_08_upper_boundary_principal",
+    "test_calculate_compound_interest_10_one_rate_percent"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 48,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_compound_interest_01_normal_example",
+    "test_calculate_compound_interest_04_principal",
+    "test_calculate_compound_interest_05_principal",
+    "test_calculate_compound_interest_07_lower_boundary_principal",
+    "test_calculate_compound_interest_08_upper_boundary_principal",
+    "test_calculate_compound_interest_10_one_rate_percent"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 48,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_compound_interest_01_normal_example",
+    "test_calculate_compound_interest_04_principal",
+    "test_calculate_compound_interest_05_principal",
+    "test_calculate_compound_interest_07_lower_boundary_principal",
+    "test_calculate_compound_interest_08_upper_boundary_principal",
+    "test_calculate_compound_interest_10_one_rate_percent"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "AOR",
+   "line": 49,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_compound_interest_01_normal_example",
+    "test_calculate_compound_interest_03_one_principal",
+    "test_calculate_compound_interest_04_principal",
+    "test_calculate_compound_interest_05_principal",
+    "test_calculate_compound_interest_07_lower_boundary_principal",
+    "test_calculate_compound_interest_08_upper_boundary_principal",
+    "test_calculate_compound_interest_10_one_rate_percent"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "AOR",
+   "line": 50,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_compound_interest_01_normal_example",
+    "test_calculate_compound_interest_03_one_principal",
+    "test_calculate_compound_interest_04_principal",
+    "test_calculate_compound_interest_05_principal",
+    "test_calculate_compound_interest_07_lower_boundary_principal",
+    "test_calculate_compound_interest_08_upper_boundary_principal",
+    "test_calculate_compound_interest_10_one_rate_percent"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "AOR",
+   "line": 50,
+   "desc": "Pow -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_compound_interest_01_normal_example",
+    "test_calculate_compound_interest_03_one_principal",
+    "test_calculate_compound_interest_04_principal",
+    "test_calculate_compound_interest_05_principal",
+    "test_calculate_compound_interest_07_lower_boundary_principal",
+    "test_calculate_compound_interest_08_upper_boundary_principal",
+    "test_calculate_compound_interest_10_one_rate_percent"
+   ]
+  },
+  {
+   "id": "m032",
+   "op": "AOR",
+   "line": 50,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_compound_interest_01_normal_example",
+    "test_calculate_compound_interest_03_one_principal",
+    "test_calculate_compound_interest_04_principal",
+    "test_calculate_compound_interest_05_principal",
+    "test_calculate_compound_interest_07_lower_boundary_principal",
+    "test_calculate_compound_interest_08_upper_boundary_principal",
+    "test_calculate_compound_interest_10_one_rate_percent"
+   ]
+  },
+  {
+   "id": "m033",
+   "op": "CRP",
+   "line": 50,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_compound_interest_01_normal_example",
+    "test_calculate_compound_interest_03_one_principal",
+    "test_calculate_compound_interest_04_principal",
+    "test_calculate_compound_interest_05_principal",
+    "test_calculate_compound_interest_07_lower_boundary_principal",
+    "test_calculate_compound_interest_08_upper_boundary_principal",
+    "test_calculate_compound_interest_10_one_rate_percent"
+   ]
+  },
+  {
+   "id": "m034",
+   "op": "CRP",
+   "line": 50,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_compound_interest_01_normal_example",
+    "test_calculate_compound_interest_03_one_principal",
+    "test_calculate_compound_interest_04_principal",
+    "test_calculate_compound_interest_05_principal",
+    "test_calculate_compound_interest_07_lower_boundary_principal",
+    "test_calculate_compound_interest_08_upper_boundary_principal",
+    "test_calculate_compound_interest_10_one_rate_percent"
+   ]
+  },
+  {
+   "id": "m035",
+   "op": "RVR",
+   "line": 51,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_compound_interest_01_normal_example",
+    "test_calculate_compound_interest_03_one_principal",
+    "test_calculate_compound_interest_04_principal",
+    "test_calculate_compound_interest_05_principal",
+    "test_calculate_compound_interest_07_lower_boundary_principal",
+    "test_calculate_compound_interest_08_upper_boundary_principal",
+    "test_calculate_compound_interest_10_one_rate_percent"
+   ]
+  },
+  {
+   "id": "m036",
+   "op": "AOR",
+   "line": 51,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_compound_interest_01_normal_example",
+    "test_calculate_compound_interest_03_one_principal",
+    "test_calculate_compound_interest_04_principal",
+    "test_calculate_compound_interest_05_principal",
+    "test_calculate_compound_interest_07_lower_boundary_principal",
+    "test_calculate_compound_interest_08_upper_boundary_principal",
+    "test_calculate_compound_interest_10_one_rate_percent"
+   ]
+  },
+  {
+   "id": "m037",
+   "op": "CRP",
+   "line": 51,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_compound_interest_04_principal",
+    "test_calculate_compound_interest_05_principal",
+    "test_calculate_compound_interest_07_lower_boundary_principal",
+    "test_calculate_compound_interest_10_one_rate_percent"
+   ]
+  },
+  {
+   "id": "m038",
+   "op": "CRP",
+   "line": 51,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_compound_interest_01_normal_example",
+    "test_calculate_compound_interest_03_one_principal",
+    "test_calculate_compound_interest_05_principal",
+    "test_calculate_compound_interest_07_lower_boundary_principal",
+    "test_calculate_compound_interest_08_upper_boundary_principal",
+    "test_calculate_compound_interest_10_one_rate_percent"
+   ]
+  }
+ ],
+ "mutants_generated": 39
+}

@@ -1,0 +1,298 @@
+{
+ "key": "907f9da9d83f9cfe2c93a60c02a63163dcc23dbd",
+ "module": "claude/05_ride_sharing/test_05_ride_sharing__fare__calculate_waiting_charge.py",
+ "target": "05_ride_sharing__fare__calculate_waiting_charge",
+ "target_file": "research_projects/05_ride_sharing/fare.py",
+ "function": "calculate_waiting_charge",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_waiting_charge_beyond_free_period": "passed",
+  "test_waiting_charge_one_minute_over": "passed",
+  "test_waiting_charge_within_free_period": "passed",
+  "test_waiting_charge_exactly_free_period": "passed",
+  "test_waiting_charge_zero_wait": "passed",
+  "test_waiting_charge_fractional_minutes": "passed",
+  "test_waiting_charge_rounding": "passed",
+  "test_waiting_charge_custom_free_period": "passed",
+  "test_waiting_charge_custom_rate": "passed",
+  "test_waiting_charge_no_free_period": "passed",
+  "test_waiting_charge_zero_rate": "passed",
+  "test_waiting_charge_negative_wait_returns_zero": "passed",
+  "test_waiting_charge_large_wait": "passed",
+  "test_waiting_charge_none_wait_raises_type_error": "passed",
+  "test_waiting_charge_string_wait_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 104,
+   "desc": "3 -> 4",
+   "status": "ok",
+   "killed_by": [
+    "test_waiting_charge_beyond_free_period",
+    "test_waiting_charge_one_minute_over",
+    "test_waiting_charge_fractional_minutes",
+    "test_waiting_charge_rounding",
+    "test_waiting_charge_custom_rate",
+    "test_waiting_charge_large_wait"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 104,
+   "desc": "3 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_waiting_charge_beyond_free_period",
+    "test_waiting_charge_one_minute_over",
+    "test_waiting_charge_exactly_free_period",
+    "test_waiting_charge_fractional_minutes",
+    "test_waiting_charge_rounding",
+    "test_waiting_charge_custom_rate",
+    "test_waiting_charge_large_wait"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 104,
+   "desc": "5 -> 6",
+   "status": "ok",
+   "killed_by": [
+    "test_waiting_charge_beyond_free_period",
+    "test_waiting_charge_one_minute_over",
+    "test_waiting_charge_fractional_minutes",
+    "test_waiting_charge_custom_free_period",
+    "test_waiting_charge_no_free_period",
+    "test_waiting_charge_large_wait"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 104,
+   "desc": "5 -> 4",
+   "status": "ok",
+   "killed_by": [
+    "test_waiting_charge_beyond_free_period",
+    "test_waiting_charge_one_minute_over",
+    "test_waiting_charge_fractional_minutes",
+    "test_waiting_charge_custom_free_period",
+    "test_waiting_charge_no_free_period",
+    "test_waiting_charge_large_wait"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "COI",
+   "line": 106,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_waiting_charge_beyond_free_period",
+    "test_waiting_charge_one_minute_over",
+    "test_waiting_charge_within_free_period",
+    "test_waiting_charge_zero_wait",
+    "test_waiting_charge_fractional_minutes",
+    "test_waiting_charge_rounding",
+    "test_waiting_charge_custom_free_period",
+    "test_waiting_charge_custom_rate",
+    "test_waiting_charge_no_free_period",
+    "test_waiting_charge_negative_wait_returns_zero",
+    "test_waiting_charge_large_wait"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 106,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 106,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_waiting_charge_beyond_free_period",
+    "test_waiting_charge_one_minute_over",
+    "test_waiting_charge_within_free_period",
+    "test_waiting_charge_zero_wait",
+    "test_waiting_charge_fractional_minutes",
+    "test_waiting_charge_rounding",
+    "test_waiting_charge_custom_free_period",
+    "test_waiting_charge_custom_rate",
+    "test_waiting_charge_no_free_period",
+    "test_waiting_charge_negative_wait_returns_zero",
+    "test_waiting_charge_large_wait"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 106,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_waiting_charge_beyond_free_period",
+    "test_waiting_charge_one_minute_over",
+    "test_waiting_charge_within_free_period",
+    "test_waiting_charge_zero_wait",
+    "test_waiting_charge_fractional_minutes",
+    "test_waiting_charge_rounding",
+    "test_waiting_charge_custom_free_period",
+    "test_waiting_charge_custom_rate",
+    "test_waiting_charge_no_free_period",
+    "test_waiting_charge_negative_wait_returns_zero",
+    "test_waiting_charge_large_wait"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 106,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_waiting_charge_within_free_period",
+    "test_waiting_charge_zero_wait",
+    "test_waiting_charge_negative_wait_returns_zero"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 106,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_waiting_charge_beyond_free_period",
+    "test_waiting_charge_one_minute_over",
+    "test_waiting_charge_fractional_minutes",
+    "test_waiting_charge_rounding",
+    "test_waiting_charge_custom_free_period",
+    "test_waiting_charge_custom_rate",
+    "test_waiting_charge_no_free_period",
+    "test_waiting_charge_large_wait",
+    "test_waiting_charge_none_wait_raises_type_error",
+    "test_waiting_charge_string_wait_raises_type_error"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "RVR",
+   "line": 107,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_waiting_charge_within_free_period",
+    "test_waiting_charge_exactly_free_period",
+    "test_waiting_charge_zero_wait",
+    "test_waiting_charge_negative_wait_returns_zero"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 107,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_waiting_charge_within_free_period",
+    "test_waiting_charge_exactly_free_period",
+    "test_waiting_charge_zero_wait",
+    "test_waiting_charge_negative_wait_returns_zero"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 107,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_waiting_charge_within_free_period",
+    "test_waiting_charge_exactly_free_period",
+    "test_waiting_charge_zero_wait",
+    "test_waiting_charge_negative_wait_returns_zero"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "AOR",
+   "line": 108,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_waiting_charge_beyond_free_period",
+    "test_waiting_charge_one_minute_over",
+    "test_waiting_charge_fractional_minutes",
+    "test_waiting_charge_rounding",
+    "test_waiting_charge_custom_free_period",
+    "test_waiting_charge_custom_rate",
+    "test_waiting_charge_large_wait"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "RVR",
+   "line": 109,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_waiting_charge_beyond_free_period",
+    "test_waiting_charge_one_minute_over",
+    "test_waiting_charge_fractional_minutes",
+    "test_waiting_charge_rounding",
+    "test_waiting_charge_custom_free_period",
+    "test_waiting_charge_custom_rate",
+    "test_waiting_charge_no_free_period",
+    "test_waiting_charge_zero_rate",
+    "test_waiting_charge_large_wait"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "AOR",
+   "line": 109,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_waiting_charge_beyond_free_period",
+    "test_waiting_charge_one_minute_over",
+    "test_waiting_charge_fractional_minutes",
+    "test_waiting_charge_rounding",
+    "test_waiting_charge_custom_free_period",
+    "test_waiting_charge_custom_rate",
+    "test_waiting_charge_no_free_period",
+    "test_waiting_charge_zero_rate",
+    "test_waiting_charge_large_wait"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 109,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_waiting_charge_rounding"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 109,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 18
+}

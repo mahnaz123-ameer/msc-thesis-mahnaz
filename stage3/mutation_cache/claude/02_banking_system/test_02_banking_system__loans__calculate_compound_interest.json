@@ -1,0 +1,509 @@
+{
+ "key": "23cef66b504db98ea34b50f27de5d30880f6b989",
+ "module": "claude/02_banking_system/test_02_banking_system__loans__calculate_compound_interest.py",
+ "target": "02_banking_system__loans__calculate_compound_interest",
+ "target_file": "research_projects/02_banking_system/loans.py",
+ "function": "calculate_compound_interest",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_annual_compounding_one_year": "passed",
+  "test_annual_compounding_two_years": "passed",
+  "test_default_monthly_compounding": "failed",
+  "test_quarterly_compounding": "failed",
+  "test_more_frequent_compounding_earns_more": "passed",
+  "test_result_rounded_to_two_decimals": "passed",
+  "test_fractional_years": "passed",
+  "test_zero_principal_returns_none": "passed",
+  "test_negative_principal_returns_none": "passed",
+  "test_zero_rate_returns_none": "passed",
+  "test_negative_rate_returns_none": "passed",
+  "test_zero_years_returns_none": "passed",
+  "test_negative_years_returns_none": "passed",
+  "test_zero_compounds_per_year_raises": "passed",
+  "test_none_principal_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 44,
+   "desc": "12 -> 13",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 44,
+   "desc": "12 -> 11",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 46,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_annual_compounding_one_year",
+    "test_annual_compounding_two_years",
+    "test_more_frequent_compounding_earns_more",
+    "test_result_rounded_to_two_decimals",
+    "test_fractional_years",
+    "test_zero_principal_returns_none",
+    "test_negative_principal_returns_none",
+    "test_zero_rate_returns_none",
+    "test_negative_rate_returns_none",
+    "test_zero_years_returns_none",
+    "test_negative_years_returns_none",
+    "test_zero_compounds_per_year_raises"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "LCR",
+   "line": 46,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_principal_returns_none",
+    "test_negative_principal_returns_none",
+    "test_zero_rate_returns_none",
+    "test_negative_rate_returns_none",
+    "test_zero_years_returns_none",
+    "test_negative_years_returns_none"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 46,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_principal_returns_none"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 46,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_annual_compounding_one_year",
+    "test_annual_compounding_two_years",
+    "test_more_frequent_compounding_earns_more",
+    "test_result_rounded_to_two_decimals",
+    "test_fractional_years",
+    "test_zero_principal_returns_none",
+    "test_negative_principal_returns_none",
+    "test_zero_compounds_per_year_raises"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 46,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_annual_compounding_one_year",
+    "test_annual_compounding_two_years",
+    "test_more_frequent_compounding_earns_more",
+    "test_result_rounded_to_two_decimals",
+    "test_fractional_years",
+    "test_negative_principal_returns_none",
+    "test_zero_compounds_per_year_raises"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 46,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_principal_returns_none"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 46,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_annual_compounding_one_year",
+    "test_annual_compounding_two_years",
+    "test_more_frequent_compounding_earns_more",
+    "test_result_rounded_to_two_decimals",
+    "test_fractional_years",
+    "test_zero_principal_returns_none",
+    "test_zero_compounds_per_year_raises",
+    "test_none_principal_raises"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 46,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 46,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_principal_returns_none"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 46,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_rate_returns_none"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 46,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_annual_compounding_one_year",
+    "test_annual_compounding_two_years",
+    "test_more_frequent_compounding_earns_more",
+    "test_result_rounded_to_two_decimals",
+    "test_fractional_years",
+    "test_zero_rate_returns_none",
+    "test_negative_rate_returns_none",
+    "test_zero_compounds_per_year_raises"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 46,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_annual_compounding_one_year",
+    "test_annual_compounding_two_years",
+    "test_more_frequent_compounding_earns_more",
+    "test_result_rounded_to_two_decimals",
+    "test_fractional_years",
+    "test_negative_rate_returns_none",
+    "test_zero_compounds_per_year_raises"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 46,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_rate_returns_none"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 46,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_annual_compounding_one_year",
+    "test_annual_compounding_two_years",
+    "test_more_frequent_compounding_earns_more",
+    "test_result_rounded_to_two_decimals",
+    "test_fractional_years",
+    "test_zero_rate_returns_none",
+    "test_zero_compounds_per_year_raises"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 46,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 46,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_rate_returns_none"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 46,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_years_returns_none"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 46,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_annual_compounding_one_year",
+    "test_annual_compounding_two_years",
+    "test_more_frequent_compounding_earns_more",
+    "test_result_rounded_to_two_decimals",
+    "test_fractional_years",
+    "test_zero_years_returns_none",
+    "test_negative_years_returns_none",
+    "test_zero_compounds_per_year_raises"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 46,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_annual_compounding_one_year",
+    "test_annual_compounding_two_years",
+    "test_more_frequent_compounding_earns_more",
+    "test_result_rounded_to_two_decimals",
+    "test_fractional_years",
+    "test_negative_years_returns_none",
+    "test_zero_compounds_per_year_raises"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 46,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_years_returns_none"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "ROR",
+   "line": 46,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_annual_compounding_one_year",
+    "test_annual_compounding_two_years",
+    "test_more_frequent_compounding_earns_more",
+    "test_result_rounded_to_two_decimals",
+    "test_fractional_years",
+    "test_zero_years_returns_none",
+    "test_zero_compounds_per_year_raises"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 46,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_annual_compounding_one_year",
+    "test_fractional_years",
+    "test_zero_compounds_per_year_raises"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 46,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_years_returns_none"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "AOR",
+   "line": 48,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_fractional_years",
+    "test_zero_compounds_per_year_raises"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "AOR",
+   "line": 48,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_annual_compounding_one_year",
+    "test_annual_compounding_two_years",
+    "test_fractional_years"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 48,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_annual_compounding_one_year",
+    "test_annual_compounding_two_years",
+    "test_fractional_years"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 48,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_annual_compounding_one_year",
+    "test_annual_compounding_two_years",
+    "test_fractional_years"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "AOR",
+   "line": 49,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_annual_compounding_two_years",
+    "test_fractional_years"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "AOR",
+   "line": 50,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_annual_compounding_one_year",
+    "test_annual_compounding_two_years",
+    "test_more_frequent_compounding_earns_more",
+    "test_fractional_years"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "AOR",
+   "line": 50,
+   "desc": "Pow -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_annual_compounding_two_years"
+   ]
+  },
+  {
+   "id": "m032",
+   "op": "AOR",
+   "line": 50,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_annual_compounding_one_year",
+    "test_annual_compounding_two_years",
+    "test_fractional_years"
+   ]
+  },
+  {
+   "id": "m033",
+   "op": "CRP",
+   "line": 50,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_annual_compounding_one_year",
+    "test_annual_compounding_two_years",
+    "test_fractional_years"
+   ]
+  },
+  {
+   "id": "m034",
+   "op": "CRP",
+   "line": 50,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_annual_compounding_one_year",
+    "test_annual_compounding_two_years",
+    "test_more_frequent_compounding_earns_more",
+    "test_fractional_years"
+   ]
+  },
+  {
+   "id": "m035",
+   "op": "RVR",
+   "line": 51,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_annual_compounding_one_year",
+    "test_annual_compounding_two_years",
+    "test_more_frequent_compounding_earns_more",
+    "test_result_rounded_to_two_decimals",
+    "test_fractional_years"
+   ]
+  },
+  {
+   "id": "m036",
+   "op": "AOR",
+   "line": 51,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_annual_compounding_one_year",
+    "test_annual_compounding_two_years",
+    "test_fractional_years"
+   ]
+  },
+  {
+   "id": "m037",
+   "op": "CRP",
+   "line": 51,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_result_rounded_to_two_decimals"
+   ]
+  },
+  {
+   "id": "m038",
+   "op": "CRP",
+   "line": 51,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 39
+}

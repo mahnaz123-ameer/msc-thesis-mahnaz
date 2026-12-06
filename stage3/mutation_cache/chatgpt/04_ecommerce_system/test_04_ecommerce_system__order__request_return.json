@@ -1,0 +1,229 @@
+{
+ "key": "0b11e6123bb3fbbc3252b83d13a57d9838cd0e91",
+ "module": "chatgpt/04_ecommerce_system/test_04_ecommerce_system__order__request_return.py",
+ "target": "04_ecommerce_system__order__request_return",
+ "target_file": "research_projects/04_ecommerce_system/order.py",
+ "function": "request_return",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_request_return_01_normal_example": "passed",
+  "test_request_return_02_empty_orders": "passed",
+  "test_request_return_03_none_input_orders": "passed",
+  "test_request_return_04_unmatched_key_orders": "passed",
+  "test_request_return_05_empty_string_order_id": "passed",
+  "test_request_return_06_missing_value_order_id": "passed",
+  "test_request_return_07_none_input_order_id": "passed",
+  "test_request_return_08_alternate_value_order_id": "passed",
+  "test_request_return_09_empty_string_reason": "passed",
+  "test_request_return_10_missing_value_reason": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 51,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_request_return_02_empty_orders",
+    "test_request_return_04_unmatched_key_orders",
+    "test_request_return_05_empty_string_order_id",
+    "test_request_return_06_missing_value_order_id",
+    "test_request_return_07_none_input_order_id",
+    "test_request_return_08_alternate_value_order_id"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 51,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_request_return_02_empty_orders",
+    "test_request_return_04_unmatched_key_orders",
+    "test_request_return_05_empty_string_order_id",
+    "test_request_return_06_missing_value_order_id",
+    "test_request_return_07_none_input_order_id",
+    "test_request_return_08_alternate_value_order_id"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 52,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_request_return_02_empty_orders",
+    "test_request_return_04_unmatched_key_orders",
+    "test_request_return_05_empty_string_order_id",
+    "test_request_return_06_missing_value_order_id",
+    "test_request_return_07_none_input_order_id",
+    "test_request_return_08_alternate_value_order_id"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 52,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 52,
+   "desc": "'Order not found' -> 'XXOrder not foundXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 53,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 53,
+   "desc": "NotEq -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 53,
+   "desc": "NotEq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 53,
+   "desc": "NotEq -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 53,
+   "desc": "NotEq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 53,
+   "desc": "NotEq -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 53,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_request_return_01_normal_example",
+    "test_request_return_09_empty_string_reason",
+    "test_request_return_10_missing_value_reason"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 53,
+   "desc": "'delivered' -> 'XXdeliveredXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "RVR",
+   "line": 54,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 54,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 54,
+   "desc": "'Can only return delivered orders' -> 'XXCan only return delivered ordersXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 55,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 55,
+   "desc": "'return_requested' -> 'XXreturn_requestedXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 56,
+   "desc": "'return_reason' -> 'XXreturn_reasonXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m019",
+   "op": "RVR",
+   "line": 57,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_request_return_01_normal_example",
+    "test_request_return_09_empty_string_reason",
+    "test_request_return_10_missing_value_reason"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 57,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 57,
+   "desc": "'Return requested' -> 'XXReturn requestedXX'",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 22
+}

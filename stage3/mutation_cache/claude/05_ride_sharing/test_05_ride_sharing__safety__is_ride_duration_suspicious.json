@@ -1,0 +1,378 @@
+{
+ "key": "04aaa2cb5361ab925b1319d9eafff244e5b1c414",
+ "module": "claude/05_ride_sharing/test_05_ride_sharing__safety__is_ride_duration_suspicious.py",
+ "target": "05_ride_sharing__safety__is_ride_duration_suspicious",
+ "target_file": "research_projects/05_ride_sharing/safety.py",
+ "function": "is_ride_duration_suspicious",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_normal_ride_not_suspicious": "passed",
+  "test_fast_ride_suspicious": "passed",
+  "test_exactly_max_speed_not_suspicious": "passed",
+  "test_just_over_max_speed": "passed",
+  "test_custom_max_speed": "passed",
+  "test_zero_duration_false": "passed",
+  "test_negative_duration_false": "passed",
+  "test_zero_distance_false": "passed",
+  "test_negative_distance_false": "passed",
+  "test_float_inputs": "passed",
+  "test_string_duration_raises": "passed",
+  "test_none_distance_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 116,
+   "desc": "80 -> 81",
+   "status": "ok",
+   "killed_by": [
+    "test_just_over_max_speed"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 116,
+   "desc": "80 -> 79",
+   "status": "ok",
+   "killed_by": [
+    "test_exactly_max_speed_not_suspicious"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 118,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_fast_ride_suspicious",
+    "test_just_over_max_speed",
+    "test_custom_max_speed",
+    "test_zero_duration_false",
+    "test_float_inputs"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "LCR",
+   "line": 118,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_duration_false"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 118,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_duration_false"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 118,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_fast_ride_suspicious",
+    "test_just_over_max_speed",
+    "test_custom_max_speed",
+    "test_zero_duration_false",
+    "test_float_inputs",
+    "test_none_distance_raises"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 118,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_fast_ride_suspicious",
+    "test_just_over_max_speed",
+    "test_custom_max_speed",
+    "test_float_inputs",
+    "test_none_distance_raises"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 118,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 118,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_fast_ride_suspicious",
+    "test_just_over_max_speed",
+    "test_custom_max_speed",
+    "test_zero_duration_false",
+    "test_float_inputs",
+    "test_string_duration_raises",
+    "test_none_distance_raises"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 118,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_float_inputs"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 118,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_duration_false"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 118,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 118,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_fast_ride_suspicious",
+    "test_just_over_max_speed",
+    "test_custom_max_speed",
+    "test_float_inputs"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 118,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_fast_ride_suspicious",
+    "test_just_over_max_speed",
+    "test_custom_max_speed",
+    "test_float_inputs"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 118,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 118,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_fast_ride_suspicious",
+    "test_just_over_max_speed",
+    "test_custom_max_speed",
+    "test_float_inputs",
+    "test_none_distance_raises"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 118,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_float_inputs"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 118,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m018",
+   "op": "RVR",
+   "line": 119,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_duration_false",
+    "test_negative_duration_false",
+    "test_zero_distance_false",
+    "test_negative_distance_false"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 119,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_duration_false",
+    "test_negative_duration_false",
+    "test_zero_distance_false",
+    "test_negative_distance_false"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "AOR",
+   "line": 120,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_fast_ride_suspicious",
+    "test_just_over_max_speed",
+    "test_custom_max_speed",
+    "test_float_inputs"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "AOR",
+   "line": 120,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_ride_not_suspicious",
+    "test_exactly_max_speed_not_suspicious",
+    "test_custom_max_speed",
+    "test_float_inputs"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 120,
+   "desc": "60 -> 61",
+   "status": "ok",
+   "killed_by": [
+    "test_exactly_max_speed_not_suspicious"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 120,
+   "desc": "60 -> 59",
+   "status": "ok",
+   "killed_by": [
+    "test_just_over_max_speed"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "RVR",
+   "line": 121,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_ride_not_suspicious",
+    "test_fast_ride_suspicious",
+    "test_exactly_max_speed_not_suspicious",
+    "test_just_over_max_speed",
+    "test_custom_max_speed",
+    "test_float_inputs"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "ROR",
+   "line": 121,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_ride_not_suspicious",
+    "test_fast_ride_suspicious",
+    "test_just_over_max_speed",
+    "test_custom_max_speed",
+    "test_float_inputs"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "ROR",
+   "line": 121,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_ride_not_suspicious",
+    "test_fast_ride_suspicious",
+    "test_exactly_max_speed_not_suspicious",
+    "test_just_over_max_speed",
+    "test_custom_max_speed",
+    "test_float_inputs"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "ROR",
+   "line": 121,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_exactly_max_speed_not_suspicious"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "ROR",
+   "line": 121,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_fast_ride_suspicious",
+    "test_exactly_max_speed_not_suspicious",
+    "test_just_over_max_speed",
+    "test_custom_max_speed",
+    "test_float_inputs"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "ROR",
+   "line": 121,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_ride_not_suspicious",
+    "test_custom_max_speed"
+   ]
+  }
+ ],
+ "mutants_generated": 30
+}

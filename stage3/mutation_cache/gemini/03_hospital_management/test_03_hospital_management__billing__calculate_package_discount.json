@@ -1,0 +1,197 @@
+{
+ "key": "ab9be634252fe740827a6829312482b556e738ea",
+ "module": "gemini/03_hospital_management/test_03_hospital_management__billing__calculate_package_discount.py",
+ "target": "03_hospital_management__billing__calculate_package_discount",
+ "target_file": "research_projects/03_hospital_management/billing.py",
+ "function": "calculate_package_discount",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_calculate_package_discount_maternity": "passed",
+  "test_calculate_package_discount_cardiac_care": "passed",
+  "test_calculate_package_discount_cancer_care": "passed",
+  "test_calculate_package_discount_wellness": "passed",
+  "test_calculate_package_discount_invalid_package": "passed",
+  "test_calculate_package_discount_empty_package": "passed",
+  "test_calculate_package_discount_zero_bill": "passed",
+  "test_calculate_package_discount_negative_bill": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 135,
+   "desc": "'maternity' -> 'XXmaternityXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_package_discount_maternity",
+    "test_calculate_package_discount_negative_bill"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 135,
+   "desc": "'cardiac_care' -> 'XXcardiac_careXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_package_discount_cardiac_care"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 135,
+   "desc": "'cancer_care' -> 'XXcancer_careXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_package_discount_cancer_care"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 135,
+   "desc": "'wellness' -> 'XXwellnessXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_package_discount_wellness",
+    "test_calculate_package_discount_zero_bill"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 135,
+   "desc": "15 -> 16",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_package_discount_maternity",
+    "test_calculate_package_discount_negative_bill"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 135,
+   "desc": "15 -> 14",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_package_discount_maternity",
+    "test_calculate_package_discount_negative_bill"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 135,
+   "desc": "10 -> 11",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_package_discount_cardiac_care"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 135,
+   "desc": "10 -> 9",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_package_discount_cardiac_care"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 135,
+   "desc": "20 -> 21",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_package_discount_cancer_care"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 135,
+   "desc": "20 -> 19",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_package_discount_cancer_care"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 135,
+   "desc": "5 -> 6",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_package_discount_wellness",
+    "test_calculate_package_discount_zero_bill"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 135,
+   "desc": "5 -> 4",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_package_discount_wellness",
+    "test_calculate_package_discount_zero_bill"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "COI",
+   "line": 136,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_package_discount_maternity",
+    "test_calculate_package_discount_cardiac_care",
+    "test_calculate_package_discount_cancer_care",
+    "test_calculate_package_discount_wellness",
+    "test_calculate_package_discount_invalid_package",
+    "test_calculate_package_discount_empty_package",
+    "test_calculate_package_discount_zero_bill",
+    "test_calculate_package_discount_negative_bill"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 136,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_package_discount_maternity",
+    "test_calculate_package_discount_cardiac_care",
+    "test_calculate_package_discount_cancer_care",
+    "test_calculate_package_discount_wellness",
+    "test_calculate_package_discount_invalid_package",
+    "test_calculate_package_discount_empty_package",
+    "test_calculate_package_discount_zero_bill",
+    "test_calculate_package_discount_negative_bill"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "RVR",
+   "line": 138,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_package_discount_maternity",
+    "test_calculate_package_discount_cardiac_care",
+    "test_calculate_package_discount_cancer_care",
+    "test_calculate_package_discount_wellness",
+    "test_calculate_package_discount_zero_bill",
+    "test_calculate_package_discount_negative_bill"
+   ]
+  }
+ ],
+ "mutants_generated": 15
+}

@@ -1,0 +1,297 @@
+{
+ "key": "1514348608520d71a1457fddcc770dbe2e7a3ed9",
+ "module": "claude/05_ride_sharing/test_05_ride_sharing__fare__calculate_platform_cut.py",
+ "target": "05_ride_sharing__fare__calculate_platform_cut",
+ "target_file": "research_projects/05_ride_sharing/fare.py",
+ "function": "calculate_platform_cut",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_platform_cut_default_20_percent": "passed",
+  "test_platform_cut_custom_percent": "passed",
+  "test_platform_cut_rounds_to_two_decimals": "passed",
+  "test_platform_cut_fractional_percent": "passed",
+  "test_platform_cut_zero_percent": "passed",
+  "test_platform_cut_hundred_percent": "passed",
+  "test_platform_cut_small_fare": "passed",
+  "test_platform_cut_large_fare": "passed",
+  "test_platform_cut_returns_float": "passed",
+  "test_platform_cut_percent_above_100_not_capped": "passed",
+  "test_platform_cut_negative_percent_not_validated": "passed",
+  "test_platform_cut_zero_fare_returns_none": "passed",
+  "test_platform_cut_negative_fare_returns_none": "passed",
+  "test_platform_cut_none_fare_raises_type_error": "passed",
+  "test_platform_cut_string_percent_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 89,
+   "desc": "20 -> 21",
+   "status": "ok",
+   "killed_by": [
+    "test_platform_cut_default_20_percent",
+    "test_platform_cut_rounds_to_two_decimals",
+    "test_platform_cut_large_fare"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 89,
+   "desc": "20 -> 19",
+   "status": "ok",
+   "killed_by": [
+    "test_platform_cut_default_20_percent",
+    "test_platform_cut_rounds_to_two_decimals",
+    "test_platform_cut_large_fare"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 91,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_platform_cut_default_20_percent",
+    "test_platform_cut_custom_percent",
+    "test_platform_cut_rounds_to_two_decimals",
+    "test_platform_cut_fractional_percent",
+    "test_platform_cut_zero_percent",
+    "test_platform_cut_hundred_percent",
+    "test_platform_cut_small_fare",
+    "test_platform_cut_large_fare",
+    "test_platform_cut_returns_float",
+    "test_platform_cut_percent_above_100_not_capped",
+    "test_platform_cut_negative_percent_not_validated",
+    "test_platform_cut_zero_fare_returns_none",
+    "test_platform_cut_negative_fare_returns_none",
+    "test_platform_cut_string_percent_raises_type_error"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 91,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_platform_cut_zero_fare_returns_none"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 91,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_platform_cut_default_20_percent",
+    "test_platform_cut_custom_percent",
+    "test_platform_cut_rounds_to_two_decimals",
+    "test_platform_cut_fractional_percent",
+    "test_platform_cut_zero_percent",
+    "test_platform_cut_hundred_percent",
+    "test_platform_cut_small_fare",
+    "test_platform_cut_large_fare",
+    "test_platform_cut_returns_float",
+    "test_platform_cut_percent_above_100_not_capped",
+    "test_platform_cut_negative_percent_not_validated",
+    "test_platform_cut_zero_fare_returns_none",
+    "test_platform_cut_negative_fare_returns_none",
+    "test_platform_cut_string_percent_raises_type_error"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 91,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_platform_cut_default_20_percent",
+    "test_platform_cut_custom_percent",
+    "test_platform_cut_rounds_to_two_decimals",
+    "test_platform_cut_fractional_percent",
+    "test_platform_cut_zero_percent",
+    "test_platform_cut_hundred_percent",
+    "test_platform_cut_small_fare",
+    "test_platform_cut_large_fare",
+    "test_platform_cut_returns_float",
+    "test_platform_cut_percent_above_100_not_capped",
+    "test_platform_cut_negative_percent_not_validated",
+    "test_platform_cut_negative_fare_returns_none",
+    "test_platform_cut_string_percent_raises_type_error"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 91,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_platform_cut_negative_fare_returns_none"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 91,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_platform_cut_default_20_percent",
+    "test_platform_cut_custom_percent",
+    "test_platform_cut_rounds_to_two_decimals",
+    "test_platform_cut_fractional_percent",
+    "test_platform_cut_zero_percent",
+    "test_platform_cut_hundred_percent",
+    "test_platform_cut_small_fare",
+    "test_platform_cut_large_fare",
+    "test_platform_cut_returns_float",
+    "test_platform_cut_percent_above_100_not_capped",
+    "test_platform_cut_negative_percent_not_validated",
+    "test_platform_cut_zero_fare_returns_none",
+    "test_platform_cut_none_fare_raises_type_error",
+    "test_platform_cut_string_percent_raises_type_error"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 91,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_platform_cut_small_fare"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 91,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_platform_cut_zero_fare_returns_none"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "RVR",
+   "line": 93,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_platform_cut_default_20_percent",
+    "test_platform_cut_custom_percent",
+    "test_platform_cut_rounds_to_two_decimals",
+    "test_platform_cut_fractional_percent",
+    "test_platform_cut_zero_percent",
+    "test_platform_cut_hundred_percent",
+    "test_platform_cut_small_fare",
+    "test_platform_cut_large_fare",
+    "test_platform_cut_returns_float",
+    "test_platform_cut_percent_above_100_not_capped",
+    "test_platform_cut_negative_percent_not_validated",
+    "test_platform_cut_string_percent_raises_type_error"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "AOR",
+   "line": 93,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_platform_cut_default_20_percent",
+    "test_platform_cut_custom_percent",
+    "test_platform_cut_rounds_to_two_decimals",
+    "test_platform_cut_fractional_percent",
+    "test_platform_cut_zero_percent",
+    "test_platform_cut_small_fare",
+    "test_platform_cut_large_fare",
+    "test_platform_cut_percent_above_100_not_capped",
+    "test_platform_cut_negative_percent_not_validated"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "AOR",
+   "line": 93,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_platform_cut_default_20_percent",
+    "test_platform_cut_custom_percent",
+    "test_platform_cut_rounds_to_two_decimals",
+    "test_platform_cut_fractional_percent",
+    "test_platform_cut_hundred_percent",
+    "test_platform_cut_small_fare",
+    "test_platform_cut_large_fare",
+    "test_platform_cut_returns_float",
+    "test_platform_cut_percent_above_100_not_capped",
+    "test_platform_cut_negative_percent_not_validated"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 93,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_platform_cut_default_20_percent",
+    "test_platform_cut_custom_percent",
+    "test_platform_cut_rounds_to_two_decimals",
+    "test_platform_cut_fractional_percent",
+    "test_platform_cut_hundred_percent",
+    "test_platform_cut_large_fare",
+    "test_platform_cut_percent_above_100_not_capped",
+    "test_platform_cut_negative_percent_not_validated"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 93,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_platform_cut_default_20_percent",
+    "test_platform_cut_custom_percent",
+    "test_platform_cut_rounds_to_two_decimals",
+    "test_platform_cut_fractional_percent",
+    "test_platform_cut_hundred_percent",
+    "test_platform_cut_large_fare",
+    "test_platform_cut_percent_above_100_not_capped",
+    "test_platform_cut_negative_percent_not_validated"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 93,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_platform_cut_rounds_to_two_decimals",
+    "test_platform_cut_small_fare"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 93,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_platform_cut_rounds_to_two_decimals"
+   ]
+  }
+ ],
+ "mutants_generated": 17
+}

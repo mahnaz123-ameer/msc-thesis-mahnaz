@@ -1,0 +1,106 @@
+{
+ "key": "658f9dbfb1944b90f17d03a8a51a614ce9075737",
+ "module": "chatgpt/03_hospital_management/test_03_hospital_management__appointment__add_appointment_notes.py",
+ "target": "03_hospital_management__appointment__add_appointment_notes",
+ "target_file": "research_projects/03_hospital_management/appointment.py",
+ "function": "add_appointment_notes",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_add_appointment_notes_case_1": "passed",
+  "test_add_appointment_notes_case_2": "passed",
+  "test_add_appointment_notes_case_3": "passed",
+  "test_add_appointment_notes_case_4": "passed",
+  "test_add_appointment_notes_case_5": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 130,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_add_appointment_notes_case_2",
+    "test_add_appointment_notes_case_3",
+    "test_add_appointment_notes_case_4"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 130,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_add_appointment_notes_case_2",
+    "test_add_appointment_notes_case_3",
+    "test_add_appointment_notes_case_4"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 131,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_add_appointment_notes_case_2",
+    "test_add_appointment_notes_case_3",
+    "test_add_appointment_notes_case_4"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 131,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 131,
+   "desc": "'Appointment not found' -> 'XXAppointment not foundXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 132,
+   "desc": "'notes' -> 'XXnotesXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "RVR",
+   "line": 133,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_add_appointment_notes_case_1",
+    "test_add_appointment_notes_case_5"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 133,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 133,
+   "desc": "'Notes added' -> 'XXNotes addedXX'",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 9
+}

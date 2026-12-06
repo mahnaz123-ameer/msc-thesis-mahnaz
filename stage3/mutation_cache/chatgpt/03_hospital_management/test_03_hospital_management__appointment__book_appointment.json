@@ -1,0 +1,214 @@
+{
+ "key": "4a701f7feda684d2f37292f21fe36b62803ea145",
+ "module": "chatgpt/03_hospital_management/test_03_hospital_management__appointment__book_appointment.py",
+ "target": "03_hospital_management__appointment__book_appointment",
+ "target_file": "research_projects/03_hospital_management/appointment.py",
+ "function": "book_appointment",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_book_appointment_01_normal_example": "passed",
+  "test_book_appointment_02_empty_appointments": "passed",
+  "test_book_appointment_03_none_input_appointments": "passed",
+  "test_book_appointment_04_unmatched_key_appointments": "passed",
+  "test_book_appointment_05_empty_string_appt_id": "passed",
+  "test_book_appointment_06_missing_value_appt_id": "passed",
+  "test_book_appointment_07_none_input_appt_id": "passed",
+  "test_book_appointment_08_alternate_value_appt_id": "passed",
+  "test_book_appointment_09_empty_string_patient_id": "passed",
+  "test_book_appointment_10_missing_value_patient_id": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 7,
+   "desc": "'consultation' -> 'XXconsultationXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "COI",
+   "line": 9,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_book_appointment_04_unmatched_key_appointments"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 9,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_book_appointment_04_unmatched_key_appointments"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "RVR",
+   "line": 10,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 10,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 10,
+   "desc": "'Appointment ID already exists' -> 'XXAppointment ID already existsXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "COI",
+   "line": 12,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 13,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_book_appointment_01_normal_example",
+    "test_book_appointment_05_empty_string_appt_id",
+    "test_book_appointment_06_missing_value_appt_id",
+    "test_book_appointment_07_none_input_appt_id",
+    "test_book_appointment_08_alternate_value_appt_id",
+    "test_book_appointment_09_empty_string_patient_id",
+    "test_book_appointment_10_missing_value_patient_id"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 13,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 13,
+   "desc": "'Doctor not available at this time' -> 'XXDoctor not available at this timeXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 15,
+   "desc": "'patient_id' -> 'XXpatient_idXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 15,
+   "desc": "'doctor_id' -> 'XXdoctor_idXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 16,
+   "desc": "'date' -> 'XXdateXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 16,
+   "desc": "'time_slot' -> 'XXtime_slotXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 16,
+   "desc": "'type' -> 'XXtypeXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 17,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 17,
+   "desc": "'notes' -> 'XXnotesXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 17,
+   "desc": "'scheduled' -> 'XXscheduledXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 17,
+   "desc": "'' -> 'XXXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m019",
+   "op": "RVR",
+   "line": 19,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_book_appointment_02_empty_appointments"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 19,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 19,
+   "desc": "'Appointment booked' -> 'XXAppointment bookedXX'",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 22
+}

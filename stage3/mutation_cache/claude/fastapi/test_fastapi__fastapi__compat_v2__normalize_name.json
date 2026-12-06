@@ -1,0 +1,89 @@
+{
+ "key": "d69267645cdce26b11b2f7f0f4fbe877d45f4020",
+ "module": "claude/fastapi/test_fastapi__fastapi__compat_v2__normalize_name.py",
+ "target": "fastapi__fastapi._compat.v2__normalize_name",
+ "target_file": "research_projects/fastapi/fastapi/_compat/v2.py",
+ "function": "normalize_name",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_valid_name_unchanged": "passed",
+  "test_allowed_special_characters_kept": "passed",
+  "test_digits_kept": "passed",
+  "test_spaces_replaced": "passed",
+  "test_brackets_replaced": "passed",
+  "test_generic_model_name": "passed",
+  "test_slash_and_colon_replaced": "passed",
+  "test_each_char_replaced_individually": "passed",
+  "test_unicode_replaced": "passed",
+  "test_empty_string": "passed",
+  "test_only_invalid_characters": "passed",
+  "test_length_preserved": "passed",
+  "test_idempotent": "passed",
+  "test_newline_replaced": "passed",
+  "test_none_raises_type_error": "passed",
+  "test_int_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 455,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_name_unchanged",
+    "test_allowed_special_characters_kept",
+    "test_digits_kept",
+    "test_spaces_replaced",
+    "test_brackets_replaced",
+    "test_generic_model_name",
+    "test_slash_and_colon_replaced",
+    "test_each_char_replaced_individually",
+    "test_unicode_replaced",
+    "test_empty_string",
+    "test_only_invalid_characters",
+    "test_length_preserved",
+    "test_newline_replaced",
+    "test_none_raises_type_error",
+    "test_int_raises_type_error"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 455,
+   "desc": "'[^a-zA-Z0-9.\\\\-_]' -> 'XX[^a-zA-Z0-9.\\\\-_]XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_spaces_replaced",
+    "test_brackets_replaced",
+    "test_generic_model_name",
+    "test_slash_and_colon_replaced",
+    "test_each_char_replaced_individually",
+    "test_unicode_replaced",
+    "test_only_invalid_characters",
+    "test_newline_replaced"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 455,
+   "desc": "'_' -> 'XX_XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_spaces_replaced",
+    "test_brackets_replaced",
+    "test_generic_model_name",
+    "test_slash_and_colon_replaced",
+    "test_each_char_replaced_individually",
+    "test_unicode_replaced",
+    "test_only_invalid_characters",
+    "test_length_preserved",
+    "test_newline_replaced"
+   ]
+  }
+ ],
+ "mutants_generated": 3
+}

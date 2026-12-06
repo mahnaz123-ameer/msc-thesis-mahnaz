@@ -1,0 +1,72 @@
+{
+ "key": "c81785a28833d9d8c629d1ebc665922225408f1f",
+ "module": "gemini/pydantic/test_pydantic__pydantic_alias_generators__to_pascal.py",
+ "target": "pydantic__pydantic.alias_generators__to_pascal",
+ "target_file": "research_projects/pydantic/pydantic/alias_generators.py",
+ "function": "to_pascal",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_to_pascal_normal": "passed",
+  "test_to_pascal_single_word": "passed",
+  "test_to_pascal_already_pascal": "failed",
+  "test_to_pascal_with_numbers": "passed",
+  "test_to_pascal_consecutive_underscores": "failed",
+  "test_to_pascal_leading_trailing_underscores": "passed",
+  "test_to_pascal_empty_string": "passed",
+  "test_to_pascal_non_string_input": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 22,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_to_pascal_normal",
+    "test_to_pascal_single_word",
+    "test_to_pascal_with_numbers",
+    "test_to_pascal_leading_trailing_underscores",
+    "test_to_pascal_empty_string"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 22,
+   "desc": "'([0-9A-Za-z])_(?=[0-9A-Z])' -> 'XX([0-9A-Za-z])_(?=[0-9A-Z])XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_to_pascal_normal",
+    "test_to_pascal_with_numbers",
+    "test_to_pascal_leading_trailing_underscores"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 22,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_to_pascal_normal",
+    "test_to_pascal_with_numbers",
+    "test_to_pascal_leading_trailing_underscores"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 22,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_to_pascal_normal",
+    "test_to_pascal_with_numbers",
+    "test_to_pascal_leading_trailing_underscores"
+   ]
+  }
+ ],
+ "mutants_generated": 4
+}

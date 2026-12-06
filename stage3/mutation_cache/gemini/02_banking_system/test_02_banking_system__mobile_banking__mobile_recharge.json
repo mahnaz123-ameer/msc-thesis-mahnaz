@@ -1,0 +1,685 @@
+{
+ "key": "39fe51fe7eabaa9d7c1c7cd39608a20270ec2ff1",
+ "module": "gemini/02_banking_system/test_02_banking_system__mobile_banking__mobile_recharge.py",
+ "target": "02_banking_system__mobile_banking__mobile_recharge",
+ "target_file": "research_projects/02_banking_system/mobile_banking.py",
+ "function": "mobile_recharge",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_recharge_success": "passed",
+  "test_recharge_wallet_not_found": "passed",
+  "test_recharge_amount_below_minimum": "passed",
+  "test_recharge_amount_minimum_boundary": "passed",
+  "test_recharge_amount_above_maximum": "passed",
+  "test_recharge_amount_maximum_boundary": "passed",
+  "test_recharge_insufficient_balance": "passed",
+  "test_recharge_invalid_phone_number_too_short": "passed",
+  "test_recharge_invalid_phone_number_too_long": "passed",
+  "test_recharge_phone_number_as_integer": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 87,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_recharge_success",
+    "test_recharge_wallet_not_found",
+    "test_recharge_amount_below_minimum",
+    "test_recharge_amount_minimum_boundary",
+    "test_recharge_amount_above_maximum",
+    "test_recharge_amount_maximum_boundary",
+    "test_recharge_insufficient_balance",
+    "test_recharge_invalid_phone_number_too_short",
+    "test_recharge_invalid_phone_number_too_long",
+    "test_recharge_phone_number_as_integer"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 87,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_recharge_success",
+    "test_recharge_wallet_not_found",
+    "test_recharge_amount_below_minimum",
+    "test_recharge_amount_minimum_boundary",
+    "test_recharge_amount_above_maximum",
+    "test_recharge_amount_maximum_boundary",
+    "test_recharge_insufficient_balance",
+    "test_recharge_invalid_phone_number_too_short",
+    "test_recharge_invalid_phone_number_too_long",
+    "test_recharge_phone_number_as_integer"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 88,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_recharge_wallet_not_found"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 88,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_recharge_wallet_not_found"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 88,
+   "desc": "'Wallet not found' -> 'XXWallet not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_recharge_wallet_not_found"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 89,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_recharge_success",
+    "test_recharge_amount_below_minimum",
+    "test_recharge_amount_minimum_boundary",
+    "test_recharge_amount_above_maximum",
+    "test_recharge_amount_maximum_boundary",
+    "test_recharge_insufficient_balance",
+    "test_recharge_invalid_phone_number_too_short",
+    "test_recharge_invalid_phone_number_too_long",
+    "test_recharge_phone_number_as_integer"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 89,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_recharge_amount_minimum_boundary"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 89,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_recharge_success",
+    "test_recharge_amount_below_minimum",
+    "test_recharge_amount_above_maximum",
+    "test_recharge_amount_maximum_boundary",
+    "test_recharge_insufficient_balance",
+    "test_recharge_invalid_phone_number_too_short",
+    "test_recharge_invalid_phone_number_too_long",
+    "test_recharge_phone_number_as_integer"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 89,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_recharge_success",
+    "test_recharge_amount_below_minimum",
+    "test_recharge_amount_minimum_boundary",
+    "test_recharge_amount_above_maximum",
+    "test_recharge_amount_maximum_boundary",
+    "test_recharge_insufficient_balance",
+    "test_recharge_invalid_phone_number_too_short",
+    "test_recharge_invalid_phone_number_too_long",
+    "test_recharge_phone_number_as_integer"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 89,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_recharge_amount_below_minimum",
+    "test_recharge_amount_minimum_boundary"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 89,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_recharge_success",
+    "test_recharge_amount_above_maximum",
+    "test_recharge_amount_maximum_boundary",
+    "test_recharge_insufficient_balance",
+    "test_recharge_invalid_phone_number_too_short",
+    "test_recharge_invalid_phone_number_too_long",
+    "test_recharge_phone_number_as_integer"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 89,
+   "desc": "10 -> 11",
+   "status": "ok",
+   "killed_by": [
+    "test_recharge_amount_minimum_boundary"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 89,
+   "desc": "10 -> 9",
+   "status": "ok",
+   "killed_by": [
+    "test_recharge_amount_below_minimum"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "RVR",
+   "line": 90,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_recharge_amount_below_minimum"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 90,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_recharge_amount_below_minimum"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 90,
+   "desc": "'Minimum recharge amount is 10' -> 'XXMinimum recharge amount is 10XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_recharge_amount_below_minimum"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "COI",
+   "line": 91,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_recharge_success",
+    "test_recharge_amount_minimum_boundary",
+    "test_recharge_amount_above_maximum",
+    "test_recharge_amount_maximum_boundary",
+    "test_recharge_insufficient_balance",
+    "test_recharge_invalid_phone_number_too_short",
+    "test_recharge_invalid_phone_number_too_long",
+    "test_recharge_phone_number_as_integer"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 91,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_recharge_success",
+    "test_recharge_amount_minimum_boundary",
+    "test_recharge_amount_above_maximum",
+    "test_recharge_insufficient_balance",
+    "test_recharge_invalid_phone_number_too_short",
+    "test_recharge_invalid_phone_number_too_long",
+    "test_recharge_phone_number_as_integer"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 91,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_recharge_success",
+    "test_recharge_amount_minimum_boundary",
+    "test_recharge_amount_above_maximum",
+    "test_recharge_amount_maximum_boundary",
+    "test_recharge_insufficient_balance",
+    "test_recharge_invalid_phone_number_too_short",
+    "test_recharge_invalid_phone_number_too_long",
+    "test_recharge_phone_number_as_integer"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 91,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_recharge_amount_maximum_boundary"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 91,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_recharge_amount_above_maximum",
+    "test_recharge_amount_maximum_boundary"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 91,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_recharge_success",
+    "test_recharge_amount_minimum_boundary",
+    "test_recharge_insufficient_balance",
+    "test_recharge_invalid_phone_number_too_short",
+    "test_recharge_invalid_phone_number_too_long",
+    "test_recharge_phone_number_as_integer"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 91,
+   "desc": "1000 -> 1001",
+   "status": "ok",
+   "killed_by": [
+    "test_recharge_amount_above_maximum"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 91,
+   "desc": "1000 -> 999",
+   "status": "ok",
+   "killed_by": [
+    "test_recharge_amount_maximum_boundary"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "RVR",
+   "line": 92,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_recharge_amount_above_maximum"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 92,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_recharge_amount_above_maximum"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 92,
+   "desc": "'Maximum recharge amount is 1000' -> 'XXMaximum recharge amount is 1000XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_recharge_amount_above_maximum"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "COI",
+   "line": 93,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_recharge_success",
+    "test_recharge_amount_minimum_boundary",
+    "test_recharge_amount_maximum_boundary",
+    "test_recharge_insufficient_balance",
+    "test_recharge_invalid_phone_number_too_short",
+    "test_recharge_invalid_phone_number_too_long",
+    "test_recharge_phone_number_as_integer"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "ROR",
+   "line": 93,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m029",
+   "op": "ROR",
+   "line": 93,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_recharge_success",
+    "test_recharge_amount_minimum_boundary",
+    "test_recharge_amount_maximum_boundary",
+    "test_recharge_insufficient_balance",
+    "test_recharge_invalid_phone_number_too_short",
+    "test_recharge_invalid_phone_number_too_long",
+    "test_recharge_phone_number_as_integer"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "ROR",
+   "line": 93,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_recharge_success",
+    "test_recharge_amount_minimum_boundary",
+    "test_recharge_amount_maximum_boundary",
+    "test_recharge_insufficient_balance",
+    "test_recharge_invalid_phone_number_too_short",
+    "test_recharge_invalid_phone_number_too_long",
+    "test_recharge_phone_number_as_integer"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "ROR",
+   "line": 93,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_recharge_insufficient_balance"
+   ]
+  },
+  {
+   "id": "m032",
+   "op": "ROR",
+   "line": 93,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_recharge_success",
+    "test_recharge_amount_minimum_boundary",
+    "test_recharge_amount_maximum_boundary",
+    "test_recharge_invalid_phone_number_too_short",
+    "test_recharge_invalid_phone_number_too_long",
+    "test_recharge_phone_number_as_integer"
+   ]
+  },
+  {
+   "id": "m033",
+   "op": "CRP",
+   "line": 93,
+   "desc": "'balance' -> 'XXbalanceXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_recharge_success",
+    "test_recharge_amount_minimum_boundary",
+    "test_recharge_amount_maximum_boundary",
+    "test_recharge_insufficient_balance",
+    "test_recharge_invalid_phone_number_too_short",
+    "test_recharge_invalid_phone_number_too_long",
+    "test_recharge_phone_number_as_integer"
+   ]
+  },
+  {
+   "id": "m034",
+   "op": "RVR",
+   "line": 94,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_recharge_insufficient_balance"
+   ]
+  },
+  {
+   "id": "m035",
+   "op": "CRP",
+   "line": 94,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_recharge_insufficient_balance"
+   ]
+  },
+  {
+   "id": "m036",
+   "op": "CRP",
+   "line": 94,
+   "desc": "'Insufficient balance' -> 'XXInsufficient balanceXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_recharge_insufficient_balance"
+   ]
+  },
+  {
+   "id": "m037",
+   "op": "COI",
+   "line": 95,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_recharge_success",
+    "test_recharge_amount_minimum_boundary",
+    "test_recharge_amount_maximum_boundary",
+    "test_recharge_invalid_phone_number_too_short",
+    "test_recharge_invalid_phone_number_too_long",
+    "test_recharge_phone_number_as_integer"
+   ]
+  },
+  {
+   "id": "m038",
+   "op": "ROR",
+   "line": 95,
+   "desc": "NotEq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_recharge_invalid_phone_number_too_long"
+   ]
+  },
+  {
+   "id": "m039",
+   "op": "ROR",
+   "line": 95,
+   "desc": "NotEq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_recharge_success",
+    "test_recharge_amount_minimum_boundary",
+    "test_recharge_amount_maximum_boundary",
+    "test_recharge_invalid_phone_number_too_long",
+    "test_recharge_phone_number_as_integer"
+   ]
+  },
+  {
+   "id": "m040",
+   "op": "ROR",
+   "line": 95,
+   "desc": "NotEq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_recharge_invalid_phone_number_too_short"
+   ]
+  },
+  {
+   "id": "m041",
+   "op": "ROR",
+   "line": 95,
+   "desc": "NotEq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_recharge_success",
+    "test_recharge_amount_minimum_boundary",
+    "test_recharge_amount_maximum_boundary",
+    "test_recharge_invalid_phone_number_too_short",
+    "test_recharge_phone_number_as_integer"
+   ]
+  },
+  {
+   "id": "m042",
+   "op": "ROR",
+   "line": 95,
+   "desc": "NotEq -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_recharge_success",
+    "test_recharge_amount_minimum_boundary",
+    "test_recharge_amount_maximum_boundary",
+    "test_recharge_invalid_phone_number_too_short",
+    "test_recharge_invalid_phone_number_too_long",
+    "test_recharge_phone_number_as_integer"
+   ]
+  },
+  {
+   "id": "m043",
+   "op": "CRP",
+   "line": 95,
+   "desc": "11 -> 12",
+   "status": "ok",
+   "killed_by": [
+    "test_recharge_success",
+    "test_recharge_amount_minimum_boundary",
+    "test_recharge_amount_maximum_boundary",
+    "test_recharge_invalid_phone_number_too_long",
+    "test_recharge_phone_number_as_integer"
+   ]
+  },
+  {
+   "id": "m044",
+   "op": "CRP",
+   "line": 95,
+   "desc": "11 -> 10",
+   "status": "ok",
+   "killed_by": [
+    "test_recharge_success",
+    "test_recharge_amount_minimum_boundary",
+    "test_recharge_amount_maximum_boundary",
+    "test_recharge_phone_number_as_integer"
+   ]
+  },
+  {
+   "id": "m045",
+   "op": "RVR",
+   "line": 96,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_recharge_invalid_phone_number_too_short",
+    "test_recharge_invalid_phone_number_too_long"
+   ]
+  },
+  {
+   "id": "m046",
+   "op": "CRP",
+   "line": 96,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_recharge_invalid_phone_number_too_short",
+    "test_recharge_invalid_phone_number_too_long"
+   ]
+  },
+  {
+   "id": "m047",
+   "op": "CRP",
+   "line": 96,
+   "desc": "'Invalid phone number' -> 'XXInvalid phone numberXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_recharge_invalid_phone_number_too_short",
+    "test_recharge_invalid_phone_number_too_long"
+   ]
+  },
+  {
+   "id": "m048",
+   "op": "ASR",
+   "line": 97,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_recharge_success",
+    "test_recharge_amount_minimum_boundary",
+    "test_recharge_amount_maximum_boundary",
+    "test_recharge_phone_number_as_integer"
+   ]
+  },
+  {
+   "id": "m049",
+   "op": "CRP",
+   "line": 97,
+   "desc": "'balance' -> 'XXbalanceXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_recharge_success",
+    "test_recharge_amount_minimum_boundary",
+    "test_recharge_amount_maximum_boundary",
+    "test_recharge_phone_number_as_integer"
+   ]
+  },
+  {
+   "id": "m050",
+   "op": "RVR",
+   "line": 98,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_recharge_success",
+    "test_recharge_amount_minimum_boundary",
+    "test_recharge_amount_maximum_boundary",
+    "test_recharge_phone_number_as_integer"
+   ]
+  },
+  {
+   "id": "m051",
+   "op": "CRP",
+   "line": 98,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_recharge_success",
+    "test_recharge_amount_minimum_boundary",
+    "test_recharge_amount_maximum_boundary",
+    "test_recharge_phone_number_as_integer"
+   ]
+  }
+ ],
+ "mutants_generated": 52
+}

@@ -1,0 +1,277 @@
+{
+ "key": "ef50273c1fd199ca8b05bc914b0fbd2a9d5abb27",
+ "module": "chatgpt/03_hospital_management/test_03_hospital_management__doctor__add_rating.py",
+ "target": "03_hospital_management__doctor__add_rating",
+ "target_file": "research_projects/03_hospital_management/doctor.py",
+ "function": "add_rating",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_add_rating_01_normal_example": "passed",
+  "test_add_rating_02_empty_doctors": "passed",
+  "test_add_rating_03_none_input_doctors": "passed",
+  "test_add_rating_04_unmatched_key_doctors": "passed",
+  "test_add_rating_05_empty_string_doctor_id": "passed",
+  "test_add_rating_06_missing_value_doctor_id": "passed",
+  "test_add_rating_07_none_input_doctor_id": "passed",
+  "test_add_rating_08_alternate_value_doctor_id": "passed",
+  "test_add_rating_09_zero_rating": "passed",
+  "test_add_rating_10_one_rating": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 44,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_add_rating_02_empty_doctors",
+    "test_add_rating_04_unmatched_key_doctors",
+    "test_add_rating_05_empty_string_doctor_id",
+    "test_add_rating_06_missing_value_doctor_id",
+    "test_add_rating_07_none_input_doctor_id",
+    "test_add_rating_08_alternate_value_doctor_id"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 44,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_add_rating_02_empty_doctors",
+    "test_add_rating_04_unmatched_key_doctors",
+    "test_add_rating_05_empty_string_doctor_id",
+    "test_add_rating_06_missing_value_doctor_id",
+    "test_add_rating_07_none_input_doctor_id",
+    "test_add_rating_08_alternate_value_doctor_id"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 45,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_add_rating_02_empty_doctors",
+    "test_add_rating_04_unmatched_key_doctors",
+    "test_add_rating_05_empty_string_doctor_id",
+    "test_add_rating_06_missing_value_doctor_id",
+    "test_add_rating_07_none_input_doctor_id",
+    "test_add_rating_08_alternate_value_doctor_id"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 45,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 45,
+   "desc": "'Doctor not found' -> 'XXDoctor not foundXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 46,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "LCR",
+   "line": 46,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 46,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 46,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 46,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 46,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 46,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 46,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 46,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 46,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 46,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "ROR",
+   "line": 46,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 46,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 46,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 46,
+   "desc": "5 -> 6",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 46,
+   "desc": "5 -> 4",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m021",
+   "op": "RVR",
+   "line": 47,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_add_rating_09_zero_rating"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 47,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 47,
+   "desc": "'Rating must be between 1 and 5' -> 'XXRating must be between 1 and 5XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 48,
+   "desc": "'rating' -> 'XXratingXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_add_rating_01_normal_example",
+    "test_add_rating_10_one_rating"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "RVR",
+   "line": 49,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_add_rating_01_normal_example",
+    "test_add_rating_10_one_rating"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 49,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 49,
+   "desc": "'Rating added' -> 'XXRating addedXX'",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 28
+}

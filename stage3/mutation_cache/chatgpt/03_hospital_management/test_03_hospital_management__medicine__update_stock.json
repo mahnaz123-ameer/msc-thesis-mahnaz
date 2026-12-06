@@ -1,0 +1,221 @@
+{
+ "key": "42f7aa2045a3f559f462cb068779f41d91bc33f9",
+ "module": "chatgpt/03_hospital_management/test_03_hospital_management__medicine__update_stock.py",
+ "target": "03_hospital_management__medicine__update_stock",
+ "target_file": "research_projects/03_hospital_management/medicine.py",
+ "function": "update_stock",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_update_stock_01_normal_example": "passed",
+  "test_update_stock_02_empty_inventory": "passed",
+  "test_update_stock_03_none_input_inventory": "passed",
+  "test_update_stock_04_unmatched_key_inventory": "passed",
+  "test_update_stock_05_empty_string_med_id": "passed",
+  "test_update_stock_06_missing_value_med_id": "passed",
+  "test_update_stock_07_none_input_med_id": "passed",
+  "test_update_stock_08_alternate_value_med_id": "passed",
+  "test_update_stock_09_zero_quantity": "passed",
+  "test_update_stock_10_one_quantity": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 23,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_update_stock_02_empty_inventory",
+    "test_update_stock_04_unmatched_key_inventory",
+    "test_update_stock_05_empty_string_med_id",
+    "test_update_stock_06_missing_value_med_id",
+    "test_update_stock_07_none_input_med_id",
+    "test_update_stock_08_alternate_value_med_id"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 23,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_update_stock_02_empty_inventory",
+    "test_update_stock_04_unmatched_key_inventory",
+    "test_update_stock_05_empty_string_med_id",
+    "test_update_stock_06_missing_value_med_id",
+    "test_update_stock_07_none_input_med_id",
+    "test_update_stock_08_alternate_value_med_id"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 24,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_update_stock_02_empty_inventory",
+    "test_update_stock_04_unmatched_key_inventory",
+    "test_update_stock_05_empty_string_med_id",
+    "test_update_stock_06_missing_value_med_id",
+    "test_update_stock_07_none_input_med_id",
+    "test_update_stock_08_alternate_value_med_id"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 24,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 24,
+   "desc": "'Medicine not found' -> 'XXMedicine not foundXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "AOR",
+   "line": 25,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 25,
+   "desc": "'stock' -> 'XXstockXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_update_stock_01_normal_example",
+    "test_update_stock_09_zero_quantity",
+    "test_update_stock_10_one_quantity"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "COI",
+   "line": 26,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 26,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 26,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 26,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 26,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 26,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 26,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 26,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m015",
+   "op": "RVR",
+   "line": 27,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 27,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 27,
+   "desc": "'Insufficient stock' -> 'XXInsufficient stockXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 28,
+   "desc": "'stock' -> 'XXstockXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m019",
+   "op": "RVR",
+   "line": 29,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_update_stock_01_normal_example",
+    "test_update_stock_09_zero_quantity",
+    "test_update_stock_10_one_quantity"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 29,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 21
+}

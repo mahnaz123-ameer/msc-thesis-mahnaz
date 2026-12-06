@@ -1,0 +1,93 @@
+{
+ "key": "760c7228d3fc7e7ce22e7512066987ee749d834b",
+ "module": "gemini/black/test_black__black_cache__get_cache_dir.py",
+ "target": "black__black.cache__get_cache_dir",
+ "target_file": "research_projects/black/src/black/cache.py",
+ "function": "get_cache_dir",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_get_cache_dir_default": "passed",
+  "test_get_cache_dir_explicit_path": "passed",
+  "test_get_cache_dir_env_variable": "passed",
+  "test_get_cache_dir_explicit_overrides_env": "passed",
+  "test_get_cache_dir_with_string_path": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 36,
+   "desc": "'black' -> 'XXblackXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "COI",
+   "line": 37,
+   "desc": "negate If condition",
+   "status": "collect_error",
+   "killed_by": [
+    "test_get_cache_dir_default",
+    "test_get_cache_dir_explicit_path",
+    "test_get_cache_dir_env_variable",
+    "test_get_cache_dir_explicit_overrides_env",
+    "test_get_cache_dir_with_string_path"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 37,
+   "desc": "Is -> IsNot",
+   "status": "collect_error",
+   "killed_by": [
+    "test_get_cache_dir_default",
+    "test_get_cache_dir_explicit_path",
+    "test_get_cache_dir_env_variable",
+    "test_get_cache_dir_explicit_overrides_env",
+    "test_get_cache_dir_with_string_path"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 38,
+   "desc": "'BLACK_CACHE_DIR' -> 'XXBLACK_CACHE_DIRXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_get_cache_dir_env_variable"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "AOR",
+   "line": 39,
+   "desc": "Div -> Mult",
+   "status": "collect_error",
+   "killed_by": [
+    "test_get_cache_dir_default",
+    "test_get_cache_dir_explicit_path",
+    "test_get_cache_dir_env_variable",
+    "test_get_cache_dir_explicit_overrides_env",
+    "test_get_cache_dir_with_string_path"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "RVR",
+   "line": 40,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_cache_dir_default",
+    "test_get_cache_dir_explicit_path",
+    "test_get_cache_dir_env_variable",
+    "test_get_cache_dir_explicit_overrides_env",
+    "test_get_cache_dir_with_string_path"
+   ]
+  }
+ ],
+ "mutants_generated": 6
+}

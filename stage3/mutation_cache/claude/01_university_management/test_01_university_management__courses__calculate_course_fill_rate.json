@@ -1,0 +1,337 @@
+{
+ "key": "b2c4bfb75f54d146927268c94d70e05a22de1526",
+ "module": "claude/01_university_management/test_01_university_management__courses__calculate_course_fill_rate.py",
+ "target": "01_university_management__courses__calculate_course_fill_rate",
+ "target_file": "research_projects/01_university_management/courses.py",
+ "function": "calculate_course_fill_rate",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_half_full": "passed",
+  "test_empty_course": "passed",
+  "test_full_course": "passed",
+  "test_over_capacity": "passed",
+  "test_rounding": "passed",
+  "test_rounding_two_thirds": "passed",
+  "test_zero_max_students": "passed",
+  "test_unknown_course_returns_none": "passed",
+  "test_empty_courses": "passed",
+  "test_returns_float": "passed",
+  "test_missing_key_raises": "passed",
+  "test_none_courses_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 146,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_half_full",
+    "test_empty_course",
+    "test_full_course",
+    "test_over_capacity",
+    "test_rounding",
+    "test_rounding_two_thirds",
+    "test_zero_max_students",
+    "test_unknown_course_returns_none",
+    "test_empty_courses",
+    "test_returns_float",
+    "test_missing_key_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 146,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_half_full",
+    "test_empty_course",
+    "test_full_course",
+    "test_over_capacity",
+    "test_rounding",
+    "test_rounding_two_thirds",
+    "test_zero_max_students",
+    "test_unknown_course_returns_none",
+    "test_empty_courses",
+    "test_returns_float",
+    "test_missing_key_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 149,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_half_full",
+    "test_full_course",
+    "test_over_capacity",
+    "test_rounding",
+    "test_rounding_two_thirds",
+    "test_zero_max_students"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 149,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_max_students"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 149,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 149,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_half_full",
+    "test_full_course",
+    "test_over_capacity",
+    "test_rounding",
+    "test_rounding_two_thirds",
+    "test_zero_max_students"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 149,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_half_full",
+    "test_full_course",
+    "test_over_capacity",
+    "test_rounding",
+    "test_rounding_two_thirds"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 149,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_half_full",
+    "test_full_course",
+    "test_over_capacity",
+    "test_rounding",
+    "test_rounding_two_thirds",
+    "test_zero_max_students"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 149,
+   "desc": "'max_students' -> 'XXmax_studentsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_half_full",
+    "test_empty_course",
+    "test_full_course",
+    "test_over_capacity",
+    "test_rounding",
+    "test_rounding_two_thirds",
+    "test_zero_max_students",
+    "test_returns_float"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 149,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_max_students"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 149,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_max_students"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "RVR",
+   "line": 150,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_max_students"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 150,
+   "desc": "0.0 -> 1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_max_students"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 150,
+   "desc": "0.0 -> -1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_max_students"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "RVR",
+   "line": 151,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_half_full",
+    "test_empty_course",
+    "test_full_course",
+    "test_over_capacity",
+    "test_rounding",
+    "test_rounding_two_thirds",
+    "test_returns_float"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "AOR",
+   "line": 151,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_half_full",
+    "test_full_course",
+    "test_over_capacity",
+    "test_rounding",
+    "test_rounding_two_thirds"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "AOR",
+   "line": 151,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_half_full",
+    "test_full_course",
+    "test_over_capacity",
+    "test_rounding",
+    "test_rounding_two_thirds",
+    "test_returns_float"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 151,
+   "desc": "'enrolled' -> 'XXenrolledXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_half_full",
+    "test_empty_course",
+    "test_full_course",
+    "test_over_capacity",
+    "test_rounding",
+    "test_rounding_two_thirds",
+    "test_returns_float"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 151,
+   "desc": "'max_students' -> 'XXmax_studentsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_half_full",
+    "test_empty_course",
+    "test_full_course",
+    "test_over_capacity",
+    "test_rounding",
+    "test_rounding_two_thirds",
+    "test_returns_float"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 151,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_half_full",
+    "test_full_course",
+    "test_over_capacity",
+    "test_rounding",
+    "test_rounding_two_thirds"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 151,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_half_full",
+    "test_full_course",
+    "test_over_capacity",
+    "test_rounding",
+    "test_rounding_two_thirds"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 151,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_rounding",
+    "test_rounding_two_thirds"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 151,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_rounding",
+    "test_rounding_two_thirds"
+   ]
+  }
+ ],
+ "mutants_generated": 23
+}

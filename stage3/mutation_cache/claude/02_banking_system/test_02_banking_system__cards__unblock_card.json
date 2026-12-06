@@ -1,0 +1,194 @@
+{
+ "key": "9b126e74464f563bea62dc03a9a837d4c7d27a22",
+ "module": "claude/02_banking_system/test_02_banking_system__cards__unblock_card.py",
+ "target": "02_banking_system__cards__unblock_card",
+ "target_file": "research_projects/02_banking_system/cards.py",
+ "function": "unblock_card",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_unblock_blocked_card": "passed",
+  "test_unblock_not_blocked": "passed",
+  "test_unblock_twice": "passed",
+  "test_unblock_keeps_other_fields": "passed",
+  "test_unblock_unknown_card": "passed",
+  "test_unblock_empty_cards": "passed",
+  "test_unblock_missing_blocked_key_raises": "passed",
+  "test_unblock_none_cards_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 39,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_unblock_blocked_card",
+    "test_unblock_not_blocked",
+    "test_unblock_twice",
+    "test_unblock_unknown_card",
+    "test_unblock_empty_cards",
+    "test_unblock_missing_blocked_key_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 39,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_unblock_blocked_card",
+    "test_unblock_not_blocked",
+    "test_unblock_twice",
+    "test_unblock_unknown_card",
+    "test_unblock_empty_cards",
+    "test_unblock_missing_blocked_key_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 40,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_unblock_unknown_card",
+    "test_unblock_empty_cards"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 40,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_unblock_unknown_card",
+    "test_unblock_empty_cards"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 40,
+   "desc": "'Card not found' -> 'XXCard not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_unblock_unknown_card",
+    "test_unblock_empty_cards"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "UOD",
+   "line": 41,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_unblock_blocked_card",
+    "test_unblock_not_blocked"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 41,
+   "desc": "'blocked' -> 'XXblockedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_unblock_blocked_card",
+    "test_unblock_not_blocked",
+    "test_unblock_twice",
+    "test_unblock_keeps_other_fields"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 42,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_unblock_not_blocked",
+    "test_unblock_twice"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 42,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_unblock_not_blocked",
+    "test_unblock_twice"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 42,
+   "desc": "'Card is not blocked' -> 'XXCard is not blockedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_unblock_not_blocked",
+    "test_unblock_twice"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 43,
+   "desc": "'blocked' -> 'XXblockedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_unblock_blocked_card",
+    "test_unblock_twice"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 43,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_unblock_blocked_card",
+    "test_unblock_twice"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "RVR",
+   "line": 44,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_unblock_blocked_card"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 44,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_unblock_blocked_card"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 44,
+   "desc": "'Card unblocked' -> 'XXCard unblockedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_unblock_blocked_card"
+   ]
+  }
+ ],
+ "mutants_generated": 15
+}

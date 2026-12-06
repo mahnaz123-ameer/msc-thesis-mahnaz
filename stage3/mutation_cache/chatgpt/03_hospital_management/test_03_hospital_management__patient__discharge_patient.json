@@ -1,0 +1,180 @@
+{
+ "key": "f4928a7171af6bb30ece4c053a5226562fb52925",
+ "module": "chatgpt/03_hospital_management/test_03_hospital_management__patient__discharge_patient.py",
+ "target": "03_hospital_management__patient__discharge_patient",
+ "target_file": "research_projects/03_hospital_management/patient.py",
+ "function": "discharge_patient",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_discharge_patient_01_normal_example": "passed",
+  "test_discharge_patient_02_empty_patients": "passed",
+  "test_discharge_patient_03_none_input_patients": "passed",
+  "test_discharge_patient_04_unmatched_key_patients": "passed",
+  "test_discharge_patient_05_empty_string_patient_id": "passed",
+  "test_discharge_patient_06_missing_value_patient_id": "passed",
+  "test_discharge_patient_07_none_input_patient_id": "passed",
+  "test_discharge_patient_08_alternate_value_patient_id": "passed",
+  "test_discharge_patient_09_combined_boundary_inputs": "passed",
+  "test_discharge_patient_10_combined_boundary_inputs": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 29,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_discharge_patient_02_empty_patients",
+    "test_discharge_patient_04_unmatched_key_patients",
+    "test_discharge_patient_05_empty_string_patient_id",
+    "test_discharge_patient_06_missing_value_patient_id",
+    "test_discharge_patient_07_none_input_patient_id",
+    "test_discharge_patient_08_alternate_value_patient_id",
+    "test_discharge_patient_09_combined_boundary_inputs"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 29,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_discharge_patient_02_empty_patients",
+    "test_discharge_patient_04_unmatched_key_patients",
+    "test_discharge_patient_05_empty_string_patient_id",
+    "test_discharge_patient_06_missing_value_patient_id",
+    "test_discharge_patient_07_none_input_patient_id",
+    "test_discharge_patient_08_alternate_value_patient_id",
+    "test_discharge_patient_09_combined_boundary_inputs"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 30,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_discharge_patient_02_empty_patients",
+    "test_discharge_patient_04_unmatched_key_patients",
+    "test_discharge_patient_05_empty_string_patient_id",
+    "test_discharge_patient_06_missing_value_patient_id",
+    "test_discharge_patient_07_none_input_patient_id",
+    "test_discharge_patient_08_alternate_value_patient_id",
+    "test_discharge_patient_09_combined_boundary_inputs"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 30,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 30,
+   "desc": "'Patient not found' -> 'XXPatient not foundXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "UOD",
+   "line": 31,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 31,
+   "desc": "'admitted' -> 'XXadmittedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_discharge_patient_01_normal_example"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 32,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 32,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 32,
+   "desc": "'Patient is not admitted' -> 'XXPatient is not admittedXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 33,
+   "desc": "'admitted' -> 'XXadmittedXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 33,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 34,
+   "desc": "'ward' -> 'XXwardXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "RVR",
+   "line": 35,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_discharge_patient_01_normal_example"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 35,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 35,
+   "desc": "'Patient discharged' -> 'XXPatient dischargedXX'",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 16
+}

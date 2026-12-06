@@ -1,0 +1,188 @@
+{
+ "key": "6fb380b2680cd535f50be2b96ef046f2383b25b7",
+ "module": "gemini/02_banking_system/test_02_banking_system__account__freeze_account.py",
+ "target": "02_banking_system__account__freeze_account",
+ "target_file": "research_projects/02_banking_system/account.py",
+ "function": "freeze_account",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_freeze_account_success_default_reason": "passed",
+  "test_freeze_account_success_custom_reason": "passed",
+  "test_freeze_account_not_found": "passed",
+  "test_freeze_account_already_frozen": "passed",
+  "test_freeze_account_empty_accounts_dict": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 42,
+   "desc": "'Suspicious activity' -> 'XXSuspicious activityXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_freeze_account_success_default_reason"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "COI",
+   "line": 44,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_freeze_account_success_default_reason",
+    "test_freeze_account_success_custom_reason",
+    "test_freeze_account_not_found",
+    "test_freeze_account_already_frozen",
+    "test_freeze_account_empty_accounts_dict"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 44,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_freeze_account_success_default_reason",
+    "test_freeze_account_success_custom_reason",
+    "test_freeze_account_not_found",
+    "test_freeze_account_already_frozen",
+    "test_freeze_account_empty_accounts_dict"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "RVR",
+   "line": 45,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_freeze_account_not_found",
+    "test_freeze_account_empty_accounts_dict"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 45,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_freeze_account_not_found",
+    "test_freeze_account_empty_accounts_dict"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 45,
+   "desc": "'Account not found' -> 'XXAccount not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_freeze_account_not_found",
+    "test_freeze_account_empty_accounts_dict"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "COI",
+   "line": 46,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_freeze_account_success_default_reason",
+    "test_freeze_account_success_custom_reason",
+    "test_freeze_account_already_frozen"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 46,
+   "desc": "'frozen' -> 'XXfrozenXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_freeze_account_success_default_reason",
+    "test_freeze_account_success_custom_reason",
+    "test_freeze_account_already_frozen"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "RVR",
+   "line": 47,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_freeze_account_already_frozen"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 47,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_freeze_account_already_frozen"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 47,
+   "desc": "'Account already frozen' -> 'XXAccount already frozenXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_freeze_account_already_frozen"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 48,
+   "desc": "'frozen' -> 'XXfrozenXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_freeze_account_success_default_reason",
+    "test_freeze_account_success_custom_reason"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 48,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_freeze_account_success_default_reason",
+    "test_freeze_account_success_custom_reason"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "RVR",
+   "line": 49,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_freeze_account_success_default_reason",
+    "test_freeze_account_success_custom_reason"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 49,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_freeze_account_success_default_reason",
+    "test_freeze_account_success_custom_reason"
+   ]
+  }
+ ],
+ "mutants_generated": 15
+}

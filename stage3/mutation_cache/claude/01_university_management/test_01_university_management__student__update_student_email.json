@@ -1,0 +1,241 @@
+{
+ "key": "258e2c8907f4539b45d90f935da58873619e6045",
+ "module": "claude/01_university_management/test_01_university_management__student__update_student_email.py",
+ "target": "01_university_management__student__update_student_email",
+ "target_file": "research_projects/01_university_management/student.py",
+ "function": "update_student_email",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_update_valid_email": "passed",
+  "test_email_is_lowercased": "passed",
+  "test_other_students_unchanged": "passed",
+  "test_minimal_email_with_at_and_dot": "passed",
+  "test_missing_at_rejected": "passed",
+  "test_missing_dot_rejected": "passed",
+  "test_empty_email_rejected": "passed",
+  "test_unknown_student": "passed",
+  "test_unknown_student_checked_before_email": "passed",
+  "test_none_email_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 61,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_update_valid_email",
+    "test_minimal_email_with_at_and_dot",
+    "test_missing_at_rejected",
+    "test_missing_dot_rejected",
+    "test_empty_email_rejected",
+    "test_unknown_student",
+    "test_unknown_student_checked_before_email",
+    "test_none_email_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 61,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_update_valid_email",
+    "test_minimal_email_with_at_and_dot",
+    "test_missing_at_rejected",
+    "test_missing_dot_rejected",
+    "test_empty_email_rejected",
+    "test_unknown_student",
+    "test_unknown_student_checked_before_email",
+    "test_none_email_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 62,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_student",
+    "test_unknown_student_checked_before_email"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 62,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_student",
+    "test_unknown_student_checked_before_email"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 62,
+   "desc": "'Student not found' -> 'XXStudent not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_student",
+    "test_unknown_student_checked_before_email"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 63,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_update_valid_email",
+    "test_minimal_email_with_at_and_dot",
+    "test_missing_at_rejected",
+    "test_missing_dot_rejected",
+    "test_empty_email_rejected"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "LCR",
+   "line": 63,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_missing_at_rejected",
+    "test_missing_dot_rejected"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 63,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_update_valid_email",
+    "test_minimal_email_with_at_and_dot",
+    "test_missing_at_rejected"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 63,
+   "desc": "'@' -> 'XX@XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_update_valid_email",
+    "test_minimal_email_with_at_and_dot"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 63,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_update_valid_email",
+    "test_minimal_email_with_at_and_dot",
+    "test_missing_dot_rejected"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 63,
+   "desc": "'.' -> 'XX.XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_update_valid_email",
+    "test_minimal_email_with_at_and_dot"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "RVR",
+   "line": 64,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_missing_at_rejected",
+    "test_missing_dot_rejected",
+    "test_empty_email_rejected"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 64,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_missing_at_rejected",
+    "test_missing_dot_rejected",
+    "test_empty_email_rejected"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 64,
+   "desc": "'Invalid email address' -> 'XXInvalid email addressXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_missing_at_rejected",
+    "test_missing_dot_rejected",
+    "test_empty_email_rejected"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 65,
+   "desc": "'email' -> 'XXemailXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_update_valid_email"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "RVR",
+   "line": 66,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_update_valid_email",
+    "test_minimal_email_with_at_and_dot"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 66,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_update_valid_email",
+    "test_minimal_email_with_at_and_dot"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 66,
+   "desc": "'Email updated' -> 'XXEmail updatedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_update_valid_email",
+    "test_minimal_email_with_at_and_dot"
+   ]
+  }
+ ],
+ "mutants_generated": 18
+}

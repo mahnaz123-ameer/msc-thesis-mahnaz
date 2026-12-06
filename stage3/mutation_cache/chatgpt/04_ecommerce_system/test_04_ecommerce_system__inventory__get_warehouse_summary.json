@@ -1,0 +1,73 @@
+{
+ "key": "18a3c05ee0c8f9eaf88b33fbe142f191c7ae2ba2",
+ "module": "chatgpt/04_ecommerce_system/test_04_ecommerce_system__inventory__get_warehouse_summary.py",
+ "target": "04_ecommerce_system__inventory__get_warehouse_summary",
+ "target_file": "research_projects/04_ecommerce_system/inventory.py",
+ "function": "get_warehouse_summary",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_get_warehouse_summary_01_normal_example": "passed",
+  "test_get_warehouse_summary_02_empty_inventory": "passed",
+  "test_get_warehouse_summary_03_none_input_inventory": "passed",
+  "test_get_warehouse_summary_04_unmatched_key_inventory": "passed",
+  "test_get_warehouse_summary_05_empty_string_warehouse_id": "passed",
+  "test_get_warehouse_summary_06_missing_value_warehouse_id": "passed",
+  "test_get_warehouse_summary_07_none_input_warehouse_id": "passed",
+  "test_get_warehouse_summary_08_alternate_value_warehouse_id": "passed",
+  "test_get_warehouse_summary_09_combined_boundary_inputs": "passed",
+  "test_get_warehouse_summary_10_combined_boundary_inputs": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 128,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_warehouse_summary_01_normal_example",
+    "test_get_warehouse_summary_02_empty_inventory",
+    "test_get_warehouse_summary_03_none_input_inventory",
+    "test_get_warehouse_summary_04_unmatched_key_inventory",
+    "test_get_warehouse_summary_05_empty_string_warehouse_id",
+    "test_get_warehouse_summary_06_missing_value_warehouse_id",
+    "test_get_warehouse_summary_07_none_input_warehouse_id",
+    "test_get_warehouse_summary_08_alternate_value_warehouse_id",
+    "test_get_warehouse_summary_09_combined_boundary_inputs",
+    "test_get_warehouse_summary_10_combined_boundary_inputs"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 128,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 128,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 129,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_get_warehouse_summary_01_normal_example",
+    "test_get_warehouse_summary_05_empty_string_warehouse_id",
+    "test_get_warehouse_summary_06_missing_value_warehouse_id",
+    "test_get_warehouse_summary_07_none_input_warehouse_id",
+    "test_get_warehouse_summary_08_alternate_value_warehouse_id"
+   ]
+  }
+ ],
+ "mutants_generated": 4
+}

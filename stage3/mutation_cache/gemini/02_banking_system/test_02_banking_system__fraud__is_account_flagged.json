@@ -1,0 +1,102 @@
+{
+ "key": "7524146bb1c9a0c81802f5c5f2a82d96fd8ffc6f",
+ "module": "gemini/02_banking_system/test_02_banking_system__fraud__is_account_flagged.py",
+ "target": "02_banking_system__fraud__is_account_flagged",
+ "target_file": "research_projects/02_banking_system/fraud.py",
+ "function": "is_account_flagged",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_account_not_in_database": "passed",
+  "test_account_flagged_true": "passed",
+  "test_account_flagged_false": "passed",
+  "test_account_missing_flagged_key": "passed",
+  "test_empty_accounts_dictionary": "passed",
+  "test_invalid_account_id_type": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 68,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_account_not_in_database",
+    "test_account_flagged_true",
+    "test_empty_accounts_dictionary",
+    "test_invalid_account_id_type"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 68,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_account_not_in_database",
+    "test_account_flagged_true",
+    "test_empty_accounts_dictionary",
+    "test_invalid_account_id_type"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 69,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_account_not_in_database",
+    "test_empty_accounts_dictionary",
+    "test_invalid_account_id_type"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 69,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_account_not_in_database",
+    "test_empty_accounts_dictionary",
+    "test_invalid_account_id_type"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 70,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_account_flagged_true",
+    "test_account_flagged_false",
+    "test_account_missing_flagged_key"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 70,
+   "desc": "'flagged' -> 'XXflaggedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_account_flagged_true"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 70,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_account_missing_flagged_key"
+   ]
+  }
+ ],
+ "mutants_generated": 7
+}

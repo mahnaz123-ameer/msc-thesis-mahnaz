@@ -1,0 +1,122 @@
+{
+ "key": "1ee641311e32c72c6557f35176c17e5698d88061",
+ "module": "chatgpt/04_ecommerce_system/test_04_ecommerce_system__inventory__transfer_stock.py",
+ "target": "04_ecommerce_system__inventory__transfer_stock",
+ "target_file": "research_projects/04_ecommerce_system/inventory.py",
+ "function": "transfer_stock",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_transfer_stock_case_1": "passed",
+  "test_transfer_stock_case_2": "passed",
+  "test_transfer_stock_case_3": "passed",
+  "test_transfer_stock_case_4": "passed",
+  "test_transfer_stock_case_5": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 44,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 44,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 44,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 44,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 44,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 44,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "RVR",
+   "line": 45,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_transfer_stock_case_2",
+    "test_transfer_stock_case_3",
+    "test_transfer_stock_case_4",
+    "test_transfer_stock_case_5"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 45,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 45,
+   "desc": "'Insufficient stock in source warehouse' -> 'XXInsufficient stock in source ware",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "RVR",
+   "line": 48,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_transfer_stock_case_1"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 48,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 48,
+   "desc": "'Stock transferred' -> 'XXStock transferredXX'",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 12
+}

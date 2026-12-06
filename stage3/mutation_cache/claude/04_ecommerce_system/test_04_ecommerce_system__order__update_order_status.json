@@ -1,0 +1,503 @@
+{
+ "key": "08aaa72b22e6ffc8ff6eba0362f2118defd91dfd",
+ "module": "claude/04_ecommerce_system/test_04_ecommerce_system__order__update_order_status.py",
+ "target": "04_ecommerce_system__order__update_order_status",
+ "target_file": "research_projects/04_ecommerce_system/order.py",
+ "function": "update_order_status",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_update_to_each_valid_status[0]": "passed",
+  "test_update_to_each_valid_status[1]": "passed",
+  "test_update_to_each_valid_status[2]": "passed",
+  "test_update_to_each_valid_status[3]": "passed",
+  "test_update_to_each_valid_status[4]": "passed",
+  "test_update_to_each_valid_status[5]": "passed",
+  "test_update_to_each_valid_status[6]": "passed",
+  "test_update_to_each_valid_status[7]": "passed",
+  "test_order_not_found": "passed",
+  "test_invalid_status": "passed",
+  "test_status_case_sensitive": "passed",
+  "test_empty_and_none_status_invalid": "passed",
+  "test_cannot_update_cancelled_order": "passed",
+  "test_not_found_checked_before_status_validity": "passed",
+  "test_invalid_status_checked_before_cancelled": "passed",
+  "test_backwards_transition_allowed": "passed",
+  "test_same_status_update": "passed",
+  "test_missing_status_key_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 38,
+   "desc": "'placed' -> 'XXplacedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_update_to_each_valid_status[0]",
+    "test_cannot_update_cancelled_order",
+    "test_backwards_transition_allowed"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 38,
+   "desc": "'confirmed' -> 'XXconfirmedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_update_to_each_valid_status[1]"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 38,
+   "desc": "'packed' -> 'XXpackedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_update_to_each_valid_status[2]"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 38,
+   "desc": "'shipped' -> 'XXshippedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_update_to_each_valid_status[3]",
+    "test_same_status_update",
+    "test_missing_status_key_raises"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 38,
+   "desc": "'out_for_delivery' -> 'XXout_for_deliveryXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_update_to_each_valid_status[4]"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 38,
+   "desc": "'delivered' -> 'XXdeliveredXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_update_to_each_valid_status[5]"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 38,
+   "desc": "'cancelled' -> 'XXcancelledXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_update_to_each_valid_status[6]"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 38,
+   "desc": "'returned' -> 'XXreturnedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_update_to_each_valid_status[7]"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "COI",
+   "line": 39,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_update_to_each_valid_status[0]",
+    "test_update_to_each_valid_status[1]",
+    "test_update_to_each_valid_status[2]",
+    "test_update_to_each_valid_status[3]",
+    "test_update_to_each_valid_status[4]",
+    "test_update_to_each_valid_status[5]",
+    "test_update_to_each_valid_status[6]",
+    "test_update_to_each_valid_status[7]",
+    "test_order_not_found",
+    "test_invalid_status",
+    "test_status_case_sensitive",
+    "test_empty_and_none_status_invalid",
+    "test_cannot_update_cancelled_order",
+    "test_not_found_checked_before_status_validity",
+    "test_invalid_status_checked_before_cancelled",
+    "test_backwards_transition_allowed",
+    "test_same_status_update",
+    "test_missing_status_key_raises"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 39,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_update_to_each_valid_status[0]",
+    "test_update_to_each_valid_status[1]",
+    "test_update_to_each_valid_status[2]",
+    "test_update_to_each_valid_status[3]",
+    "test_update_to_each_valid_status[4]",
+    "test_update_to_each_valid_status[5]",
+    "test_update_to_each_valid_status[6]",
+    "test_update_to_each_valid_status[7]",
+    "test_order_not_found",
+    "test_invalid_status",
+    "test_status_case_sensitive",
+    "test_empty_and_none_status_invalid",
+    "test_cannot_update_cancelled_order",
+    "test_not_found_checked_before_status_validity",
+    "test_invalid_status_checked_before_cancelled",
+    "test_backwards_transition_allowed",
+    "test_same_status_update",
+    "test_missing_status_key_raises"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "RVR",
+   "line": 40,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_order_not_found",
+    "test_not_found_checked_before_status_validity"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 40,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_order_not_found",
+    "test_not_found_checked_before_status_validity"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 40,
+   "desc": "'Order not found' -> 'XXOrder not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_order_not_found",
+    "test_not_found_checked_before_status_validity"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "COI",
+   "line": 41,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_update_to_each_valid_status[0]",
+    "test_update_to_each_valid_status[1]",
+    "test_update_to_each_valid_status[2]",
+    "test_update_to_each_valid_status[3]",
+    "test_update_to_each_valid_status[4]",
+    "test_update_to_each_valid_status[5]",
+    "test_update_to_each_valid_status[6]",
+    "test_update_to_each_valid_status[7]",
+    "test_invalid_status",
+    "test_status_case_sensitive",
+    "test_empty_and_none_status_invalid",
+    "test_cannot_update_cancelled_order",
+    "test_invalid_status_checked_before_cancelled",
+    "test_backwards_transition_allowed",
+    "test_same_status_update",
+    "test_missing_status_key_raises"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 41,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_update_to_each_valid_status[0]",
+    "test_update_to_each_valid_status[1]",
+    "test_update_to_each_valid_status[2]",
+    "test_update_to_each_valid_status[3]",
+    "test_update_to_each_valid_status[4]",
+    "test_update_to_each_valid_status[5]",
+    "test_update_to_each_valid_status[6]",
+    "test_update_to_each_valid_status[7]",
+    "test_invalid_status",
+    "test_status_case_sensitive",
+    "test_empty_and_none_status_invalid",
+    "test_cannot_update_cancelled_order",
+    "test_invalid_status_checked_before_cancelled",
+    "test_backwards_transition_allowed",
+    "test_same_status_update",
+    "test_missing_status_key_raises"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "RVR",
+   "line": 42,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_status",
+    "test_status_case_sensitive",
+    "test_empty_and_none_status_invalid",
+    "test_invalid_status_checked_before_cancelled"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 42,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_status",
+    "test_status_case_sensitive",
+    "test_empty_and_none_status_invalid",
+    "test_invalid_status_checked_before_cancelled"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 42,
+   "desc": "'Invalid status' -> 'XXInvalid statusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_status",
+    "test_status_case_sensitive",
+    "test_empty_and_none_status_invalid",
+    "test_invalid_status_checked_before_cancelled"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "COI",
+   "line": 43,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_update_to_each_valid_status[0]",
+    "test_update_to_each_valid_status[1]",
+    "test_update_to_each_valid_status[2]",
+    "test_update_to_each_valid_status[3]",
+    "test_update_to_each_valid_status[4]",
+    "test_update_to_each_valid_status[5]",
+    "test_update_to_each_valid_status[6]",
+    "test_update_to_each_valid_status[7]",
+    "test_cannot_update_cancelled_order",
+    "test_backwards_transition_allowed",
+    "test_same_status_update"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 43,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_cannot_update_cancelled_order"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 43,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 43,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_update_to_each_valid_status[0]",
+    "test_update_to_each_valid_status[1]",
+    "test_update_to_each_valid_status[2]",
+    "test_update_to_each_valid_status[3]",
+    "test_update_to_each_valid_status[4]",
+    "test_update_to_each_valid_status[5]",
+    "test_update_to_each_valid_status[6]",
+    "test_update_to_each_valid_status[7]",
+    "test_cannot_update_cancelled_order",
+    "test_backwards_transition_allowed",
+    "test_same_status_update"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "ROR",
+   "line": 43,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_update_to_each_valid_status[0]",
+    "test_update_to_each_valid_status[1]",
+    "test_update_to_each_valid_status[2]",
+    "test_update_to_each_valid_status[3]",
+    "test_update_to_each_valid_status[4]",
+    "test_update_to_each_valid_status[5]",
+    "test_update_to_each_valid_status[6]",
+    "test_update_to_each_valid_status[7]",
+    "test_backwards_transition_allowed",
+    "test_same_status_update"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "ROR",
+   "line": 43,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_update_to_each_valid_status[0]",
+    "test_update_to_each_valid_status[1]",
+    "test_update_to_each_valid_status[2]",
+    "test_update_to_each_valid_status[3]",
+    "test_update_to_each_valid_status[4]",
+    "test_update_to_each_valid_status[5]",
+    "test_update_to_each_valid_status[6]",
+    "test_update_to_each_valid_status[7]",
+    "test_cannot_update_cancelled_order",
+    "test_backwards_transition_allowed",
+    "test_same_status_update"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 43,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_update_to_each_valid_status[0]",
+    "test_update_to_each_valid_status[1]",
+    "test_update_to_each_valid_status[2]",
+    "test_update_to_each_valid_status[3]",
+    "test_update_to_each_valid_status[4]",
+    "test_update_to_each_valid_status[5]",
+    "test_update_to_each_valid_status[6]",
+    "test_update_to_each_valid_status[7]",
+    "test_cannot_update_cancelled_order",
+    "test_backwards_transition_allowed",
+    "test_same_status_update"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 43,
+   "desc": "'cancelled' -> 'XXcancelledXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_cannot_update_cancelled_order"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "RVR",
+   "line": 44,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_cannot_update_cancelled_order"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 44,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_cannot_update_cancelled_order"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 44,
+   "desc": "'Cannot update cancelled order' -> 'XXCannot update cancelled orderXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_cannot_update_cancelled_order"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "CRP",
+   "line": 45,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_update_to_each_valid_status[1]",
+    "test_update_to_each_valid_status[2]",
+    "test_update_to_each_valid_status[3]",
+    "test_update_to_each_valid_status[4]",
+    "test_update_to_each_valid_status[5]",
+    "test_update_to_each_valid_status[6]",
+    "test_update_to_each_valid_status[7]"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "RVR",
+   "line": 46,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_update_to_each_valid_status[0]",
+    "test_update_to_each_valid_status[1]",
+    "test_update_to_each_valid_status[2]",
+    "test_update_to_each_valid_status[3]",
+    "test_update_to_each_valid_status[4]",
+    "test_update_to_each_valid_status[5]",
+    "test_update_to_each_valid_status[6]",
+    "test_update_to_each_valid_status[7]",
+    "test_backwards_transition_allowed",
+    "test_same_status_update"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "CRP",
+   "line": 46,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_update_to_each_valid_status[0]",
+    "test_update_to_each_valid_status[1]",
+    "test_update_to_each_valid_status[2]",
+    "test_update_to_each_valid_status[3]",
+    "test_update_to_each_valid_status[4]",
+    "test_update_to_each_valid_status[5]",
+    "test_update_to_each_valid_status[6]",
+    "test_update_to_each_valid_status[7]",
+    "test_backwards_transition_allowed",
+    "test_same_status_update"
+   ]
+  }
+ ],
+ "mutants_generated": 32
+}

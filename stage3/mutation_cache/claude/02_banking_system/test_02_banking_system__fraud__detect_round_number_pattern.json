@@ -1,0 +1,379 @@
+{
+ "key": "7815307a34ef154e695a1064bdf37d8be0e35b7b",
+ "module": "claude/02_banking_system/test_02_banking_system__fraud__detect_round_number_pattern.py",
+ "target": "02_banking_system__fraud__detect_round_number_pattern",
+ "target_file": "research_projects/02_banking_system/fraud.py",
+ "function": "detect_round_number_pattern",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_five_round_transactions_detected": "passed",
+  "test_four_round_transactions_not_detected": "passed",
+  "test_mixed_transactions_counts_only_round": "passed",
+  "test_non_round_transactions": "passed",
+  "test_custom_threshold": "passed",
+  "test_threshold_zero_with_non_round_transactions": "passed",
+  "test_zero_amount_counts_as_round": "passed",
+  "test_float_round_amount_counts": "passed",
+  "test_float_non_round_amount": "passed",
+  "test_negative_round_amount_counts": "passed",
+  "test_empty_list_returns_false": "passed",
+  "test_none_returns_false": "passed",
+  "test_empty_list_with_zero_threshold_returns_false": "passed",
+  "test_missing_amount_key_raises": "passed",
+  "test_string_amount_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 96,
+   "desc": "5 -> 6",
+   "status": "ok",
+   "killed_by": [
+    "test_five_round_transactions_detected",
+    "test_mixed_transactions_counts_only_round"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 96,
+   "desc": "5 -> 4",
+   "status": "ok",
+   "killed_by": [
+    "test_four_round_transactions_not_detected",
+    "test_mixed_transactions_counts_only_round"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "UOD",
+   "line": 98,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_five_round_transactions_detected",
+    "test_mixed_transactions_counts_only_round",
+    "test_custom_threshold",
+    "test_threshold_zero_with_non_round_transactions",
+    "test_zero_amount_counts_as_round",
+    "test_float_round_amount_counts",
+    "test_negative_round_amount_counts",
+    "test_none_returns_false",
+    "test_empty_list_with_zero_threshold_returns_false",
+    "test_missing_amount_key_raises",
+    "test_string_amount_raises"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "RVR",
+   "line": 99,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_list_returns_false",
+    "test_none_returns_false",
+    "test_empty_list_with_zero_threshold_returns_false"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 99,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_list_returns_false",
+    "test_none_returns_false",
+    "test_empty_list_with_zero_threshold_returns_false"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 100,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_four_round_transactions_not_detected",
+    "test_mixed_transactions_counts_only_round",
+    "test_custom_threshold"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 100,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_five_round_transactions_detected",
+    "test_mixed_transactions_counts_only_round",
+    "test_custom_threshold",
+    "test_zero_amount_counts_as_round",
+    "test_float_round_amount_counts",
+    "test_negative_round_amount_counts"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 100,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_five_round_transactions_detected",
+    "test_mixed_transactions_counts_only_round",
+    "test_custom_threshold",
+    "test_zero_amount_counts_as_round",
+    "test_float_round_amount_counts",
+    "test_negative_round_amount_counts"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 100,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 100,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_five_round_transactions_detected",
+    "test_mixed_transactions_counts_only_round",
+    "test_non_round_transactions",
+    "test_custom_threshold",
+    "test_zero_amount_counts_as_round",
+    "test_float_round_amount_counts",
+    "test_float_non_round_amount",
+    "test_negative_round_amount_counts"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 100,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_mixed_transactions_counts_only_round",
+    "test_non_round_transactions",
+    "test_float_non_round_amount"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 100,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_five_round_transactions_detected",
+    "test_mixed_transactions_counts_only_round",
+    "test_non_round_transactions",
+    "test_custom_threshold",
+    "test_zero_amount_counts_as_round",
+    "test_float_round_amount_counts",
+    "test_float_non_round_amount",
+    "test_negative_round_amount_counts"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "AOR",
+   "line": 100,
+   "desc": "Mod -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_five_round_transactions_detected",
+    "test_mixed_transactions_counts_only_round",
+    "test_custom_threshold",
+    "test_float_round_amount_counts",
+    "test_negative_round_amount_counts",
+    "test_string_amount_raises"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 100,
+   "desc": "'amount' -> 'XXamountXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_five_round_transactions_detected",
+    "test_four_round_transactions_not_detected",
+    "test_mixed_transactions_counts_only_round",
+    "test_non_round_transactions",
+    "test_custom_threshold",
+    "test_threshold_zero_with_non_round_transactions",
+    "test_zero_amount_counts_as_round",
+    "test_float_round_amount_counts",
+    "test_float_non_round_amount",
+    "test_negative_round_amount_counts",
+    "test_string_amount_raises"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 100,
+   "desc": "1000 -> 1001",
+   "status": "ok",
+   "killed_by": [
+    "test_five_round_transactions_detected",
+    "test_mixed_transactions_counts_only_round",
+    "test_custom_threshold",
+    "test_float_round_amount_counts",
+    "test_negative_round_amount_counts"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 100,
+   "desc": "1000 -> 999",
+   "status": "ok",
+   "killed_by": [
+    "test_five_round_transactions_detected",
+    "test_mixed_transactions_counts_only_round",
+    "test_custom_threshold",
+    "test_float_round_amount_counts",
+    "test_negative_round_amount_counts"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 100,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_five_round_transactions_detected",
+    "test_mixed_transactions_counts_only_round",
+    "test_custom_threshold",
+    "test_zero_amount_counts_as_round",
+    "test_float_round_amount_counts",
+    "test_negative_round_amount_counts"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 100,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_five_round_transactions_detected",
+    "test_mixed_transactions_counts_only_round",
+    "test_custom_threshold",
+    "test_zero_amount_counts_as_round",
+    "test_float_round_amount_counts",
+    "test_negative_round_amount_counts"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "RVR",
+   "line": 101,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_five_round_transactions_detected",
+    "test_four_round_transactions_not_detected",
+    "test_mixed_transactions_counts_only_round",
+    "test_non_round_transactions",
+    "test_custom_threshold",
+    "test_threshold_zero_with_non_round_transactions",
+    "test_zero_amount_counts_as_round",
+    "test_float_round_amount_counts",
+    "test_float_non_round_amount",
+    "test_negative_round_amount_counts"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 101,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_five_round_transactions_detected",
+    "test_four_round_transactions_not_detected",
+    "test_mixed_transactions_counts_only_round",
+    "test_non_round_transactions",
+    "test_custom_threshold",
+    "test_threshold_zero_with_non_round_transactions",
+    "test_zero_amount_counts_as_round",
+    "test_float_round_amount_counts",
+    "test_float_non_round_amount",
+    "test_negative_round_amount_counts"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 101,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_four_round_transactions_not_detected",
+    "test_mixed_transactions_counts_only_round",
+    "test_non_round_transactions",
+    "test_custom_threshold",
+    "test_float_non_round_amount"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 101,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_five_round_transactions_detected",
+    "test_mixed_transactions_counts_only_round",
+    "test_custom_threshold",
+    "test_threshold_zero_with_non_round_transactions",
+    "test_zero_amount_counts_as_round",
+    "test_float_round_amount_counts",
+    "test_negative_round_amount_counts"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "ROR",
+   "line": 101,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m023",
+   "op": "ROR",
+   "line": 101,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_five_round_transactions_detected",
+    "test_four_round_transactions_not_detected",
+    "test_mixed_transactions_counts_only_round",
+    "test_non_round_transactions",
+    "test_custom_threshold",
+    "test_threshold_zero_with_non_round_transactions",
+    "test_zero_amount_counts_as_round",
+    "test_float_round_amount_counts",
+    "test_float_non_round_amount",
+    "test_negative_round_amount_counts"
+   ]
+  }
+ ],
+ "mutants_generated": 24
+}

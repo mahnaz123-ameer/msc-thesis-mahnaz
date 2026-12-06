@@ -1,0 +1,184 @@
+{
+ "key": "bf1f43c87e0cdb15a257015743f69cefe76ac14a",
+ "module": "chatgpt/02_banking_system/test_02_banking_system__transactions__check_daily_limit.py",
+ "target": "02_banking_system__transactions__check_daily_limit",
+ "target_file": "research_projects/02_banking_system/transactions.py",
+ "function": "check_daily_limit",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_check_daily_limit_01_normal_example": "passed",
+  "test_check_daily_limit_02_empty_history": "passed",
+  "test_check_daily_limit_03_none_input_history": "passed",
+  "test_check_daily_limit_04_unmatched_key_history": "passed",
+  "test_check_daily_limit_05_empty_string_account_id": "passed",
+  "test_check_daily_limit_06_missing_value_account_id": "passed",
+  "test_check_daily_limit_07_none_input_account_id": "passed",
+  "test_check_daily_limit_08_alternate_value_account_id": "passed",
+  "test_check_daily_limit_09_zero_new_amount": "passed",
+  "test_check_daily_limit_10_one_new_amount": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 71,
+   "desc": "50000 -> 50001",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 71,
+   "desc": "50000 -> 49999",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 74,
+   "desc": "'amount' -> 'XXamountXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_check_daily_limit_01_normal_example",
+    "test_check_daily_limit_09_zero_new_amount",
+    "test_check_daily_limit_10_one_new_amount"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 74,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 74,
+   "desc": "'type' -> 'XXtypeXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_check_daily_limit_01_normal_example",
+    "test_check_daily_limit_09_zero_new_amount",
+    "test_check_daily_limit_10_one_new_amount"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 74,
+   "desc": "'withdrawal' -> 'XXwithdrawalXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 74,
+   "desc": "'transfer_out' -> 'XXtransfer_outXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 75,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_check_daily_limit_01_normal_example",
+    "test_check_daily_limit_02_empty_history",
+    "test_check_daily_limit_04_unmatched_key_history",
+    "test_check_daily_limit_05_empty_string_account_id",
+    "test_check_daily_limit_06_missing_value_account_id",
+    "test_check_daily_limit_07_none_input_account_id",
+    "test_check_daily_limit_08_alternate_value_account_id",
+    "test_check_daily_limit_09_zero_new_amount",
+    "test_check_daily_limit_10_one_new_amount"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 75,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 75,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_check_daily_limit_01_normal_example",
+    "test_check_daily_limit_02_empty_history",
+    "test_check_daily_limit_04_unmatched_key_history",
+    "test_check_daily_limit_05_empty_string_account_id",
+    "test_check_daily_limit_06_missing_value_account_id",
+    "test_check_daily_limit_07_none_input_account_id",
+    "test_check_daily_limit_08_alternate_value_account_id",
+    "test_check_daily_limit_09_zero_new_amount",
+    "test_check_daily_limit_10_one_new_amount"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 75,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_check_daily_limit_01_normal_example",
+    "test_check_daily_limit_02_empty_history",
+    "test_check_daily_limit_04_unmatched_key_history",
+    "test_check_daily_limit_05_empty_string_account_id",
+    "test_check_daily_limit_06_missing_value_account_id",
+    "test_check_daily_limit_07_none_input_account_id",
+    "test_check_daily_limit_08_alternate_value_account_id",
+    "test_check_daily_limit_09_zero_new_amount",
+    "test_check_daily_limit_10_one_new_amount"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 75,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_check_daily_limit_01_normal_example",
+    "test_check_daily_limit_02_empty_history",
+    "test_check_daily_limit_04_unmatched_key_history",
+    "test_check_daily_limit_05_empty_string_account_id",
+    "test_check_daily_limit_06_missing_value_account_id",
+    "test_check_daily_limit_07_none_input_account_id",
+    "test_check_daily_limit_08_alternate_value_account_id",
+    "test_check_daily_limit_09_zero_new_amount",
+    "test_check_daily_limit_10_one_new_amount"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 75,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "AOR",
+   "line": 75,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 14
+}

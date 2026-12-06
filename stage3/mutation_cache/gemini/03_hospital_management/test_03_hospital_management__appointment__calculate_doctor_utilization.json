@@ -1,0 +1,226 @@
+{
+ "key": "35cb37d52e342992b4c3b7fd5f3f75a5ecc1c017",
+ "module": "gemini/03_hospital_management/test_03_hospital_management__appointment__calculate_doctor_utilization.py",
+ "target": "03_hospital_management__appointment__calculate_doctor_utilization",
+ "target_file": "research_projects/03_hospital_management/appointment.py",
+ "function": "calculate_doctor_utilization",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_calculate_doctor_utilization_normal": "passed",
+  "test_calculate_doctor_utilization_full": "passed",
+  "test_calculate_doctor_utilization_zero_booked": "passed",
+  "test_calculate_doctor_utilization_rounding": "passed",
+  "test_calculate_doctor_utilization_zero_total_slots": "passed",
+  "test_calculate_doctor_utilization_negative_total_slots": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 112,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_doctor_utilization_normal",
+    "test_calculate_doctor_utilization_full",
+    "test_calculate_doctor_utilization_rounding",
+    "test_calculate_doctor_utilization_zero_total_slots",
+    "test_calculate_doctor_utilization_negative_total_slots"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 112,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_doctor_utilization_zero_total_slots"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 112,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_doctor_utilization_normal",
+    "test_calculate_doctor_utilization_full",
+    "test_calculate_doctor_utilization_rounding",
+    "test_calculate_doctor_utilization_zero_total_slots",
+    "test_calculate_doctor_utilization_negative_total_slots"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 112,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_doctor_utilization_normal",
+    "test_calculate_doctor_utilization_full",
+    "test_calculate_doctor_utilization_rounding",
+    "test_calculate_doctor_utilization_negative_total_slots"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 112,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_doctor_utilization_negative_total_slots"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 112,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_doctor_utilization_normal",
+    "test_calculate_doctor_utilization_full",
+    "test_calculate_doctor_utilization_rounding",
+    "test_calculate_doctor_utilization_zero_total_slots"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 112,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 112,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_doctor_utilization_zero_total_slots"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "RVR",
+   "line": 113,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_doctor_utilization_zero_total_slots",
+    "test_calculate_doctor_utilization_negative_total_slots"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 113,
+   "desc": "0.0 -> 1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_doctor_utilization_zero_total_slots",
+    "test_calculate_doctor_utilization_negative_total_slots"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 113,
+   "desc": "0.0 -> -1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_doctor_utilization_zero_total_slots",
+    "test_calculate_doctor_utilization_negative_total_slots"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "RVR",
+   "line": 115,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_doctor_utilization_normal",
+    "test_calculate_doctor_utilization_full",
+    "test_calculate_doctor_utilization_zero_booked",
+    "test_calculate_doctor_utilization_rounding"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "AOR",
+   "line": 115,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_doctor_utilization_normal",
+    "test_calculate_doctor_utilization_full",
+    "test_calculate_doctor_utilization_rounding"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "AOR",
+   "line": 115,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_doctor_utilization_normal",
+    "test_calculate_doctor_utilization_full",
+    "test_calculate_doctor_utilization_rounding"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 115,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_doctor_utilization_normal",
+    "test_calculate_doctor_utilization_full",
+    "test_calculate_doctor_utilization_rounding"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 115,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_doctor_utilization_normal",
+    "test_calculate_doctor_utilization_full",
+    "test_calculate_doctor_utilization_rounding"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 115,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_doctor_utilization_rounding"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 115,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_doctor_utilization_rounding"
+   ]
+  }
+ ],
+ "mutants_generated": 18
+}

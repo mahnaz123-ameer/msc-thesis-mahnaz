@@ -1,0 +1,349 @@
+{
+ "key": "1de11a1f799a5d7f3d160453589d36aa6aedad5d",
+ "module": "claude/05_ride_sharing/test_05_ride_sharing__fare__calculate_driver_commission.py",
+ "target": "05_ride_sharing__fare__calculate_driver_commission",
+ "target_file": "research_projects/05_ride_sharing/fare.py",
+ "function": "calculate_driver_commission",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_default_commission": "passed",
+  "test_custom_commission": "passed",
+  "test_rounding": "passed",
+  "test_hundred_percent": "passed",
+  "test_over_hundred_percent": "passed",
+  "test_small_fare": "passed",
+  "test_zero_fare_returns_none": "passed",
+  "test_negative_fare_returns_none": "passed",
+  "test_zero_commission_returns_none": "passed",
+  "test_negative_commission_returns_none": "passed",
+  "test_none_fare_raises": "passed",
+  "test_string_fare_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 82,
+   "desc": "80 -> 81",
+   "status": "ok",
+   "killed_by": [
+    "test_default_commission"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 82,
+   "desc": "80 -> 79",
+   "status": "ok",
+   "killed_by": [
+    "test_default_commission"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 84,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_default_commission",
+    "test_custom_commission",
+    "test_rounding",
+    "test_hundred_percent",
+    "test_over_hundred_percent",
+    "test_small_fare",
+    "test_zero_fare_returns_none",
+    "test_negative_fare_returns_none",
+    "test_zero_commission_returns_none",
+    "test_negative_commission_returns_none"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "LCR",
+   "line": 84,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_fare_returns_none",
+    "test_negative_fare_returns_none",
+    "test_zero_commission_returns_none",
+    "test_negative_commission_returns_none"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 84,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_fare_returns_none"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 84,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_default_commission",
+    "test_custom_commission",
+    "test_rounding",
+    "test_hundred_percent",
+    "test_over_hundred_percent",
+    "test_small_fare",
+    "test_zero_fare_returns_none",
+    "test_negative_fare_returns_none"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 84,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_default_commission",
+    "test_custom_commission",
+    "test_rounding",
+    "test_hundred_percent",
+    "test_over_hundred_percent",
+    "test_small_fare",
+    "test_negative_fare_returns_none"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 84,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_fare_returns_none"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 84,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_default_commission",
+    "test_custom_commission",
+    "test_rounding",
+    "test_hundred_percent",
+    "test_over_hundred_percent",
+    "test_small_fare",
+    "test_zero_fare_returns_none",
+    "test_none_fare_raises",
+    "test_string_fare_raises"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 84,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_small_fare"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 84,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_fare_returns_none"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 84,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_commission_returns_none"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 84,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_default_commission",
+    "test_custom_commission",
+    "test_rounding",
+    "test_hundred_percent",
+    "test_over_hundred_percent",
+    "test_small_fare",
+    "test_zero_commission_returns_none",
+    "test_negative_commission_returns_none"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 84,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_default_commission",
+    "test_custom_commission",
+    "test_rounding",
+    "test_hundred_percent",
+    "test_over_hundred_percent",
+    "test_small_fare",
+    "test_negative_commission_returns_none"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 84,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_commission_returns_none"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 84,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_default_commission",
+    "test_custom_commission",
+    "test_rounding",
+    "test_hundred_percent",
+    "test_over_hundred_percent",
+    "test_small_fare",
+    "test_zero_commission_returns_none"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 84,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 84,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_commission_returns_none"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "RVR",
+   "line": 86,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_default_commission",
+    "test_custom_commission",
+    "test_rounding",
+    "test_hundred_percent",
+    "test_over_hundred_percent",
+    "test_small_fare"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "AOR",
+   "line": 86,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_default_commission",
+    "test_custom_commission",
+    "test_rounding",
+    "test_over_hundred_percent"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "AOR",
+   "line": 86,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_default_commission",
+    "test_custom_commission",
+    "test_rounding",
+    "test_hundred_percent",
+    "test_over_hundred_percent",
+    "test_small_fare"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 86,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_default_commission",
+    "test_custom_commission",
+    "test_rounding",
+    "test_hundred_percent",
+    "test_over_hundred_percent"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 86,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_default_commission",
+    "test_custom_commission",
+    "test_rounding",
+    "test_hundred_percent",
+    "test_over_hundred_percent"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 86,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_rounding",
+    "test_small_fare"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 86,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_rounding",
+    "test_small_fare"
+   ]
+  }
+ ],
+ "mutants_generated": 25
+}

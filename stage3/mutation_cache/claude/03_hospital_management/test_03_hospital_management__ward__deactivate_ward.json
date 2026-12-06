@@ -1,0 +1,288 @@
+{
+ "key": "49308c94f6e7bb85ba27cf75007169f3636d504f",
+ "module": "claude/03_hospital_management/test_03_hospital_management__ward__deactivate_ward.py",
+ "target": "03_hospital_management__ward__deactivate_ward",
+ "target_file": "research_projects/03_hospital_management/ward.py",
+ "function": "deactivate_ward",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_deactivate_success": "passed",
+  "test_ward_not_found": "passed",
+  "test_ward_with_patients": "passed",
+  "test_already_inactive_still_succeeds": "passed",
+  "test_one_patient_blocks": "passed",
+  "test_negative_occupied_allows": "passed",
+  "test_empty_wards": "passed",
+  "test_other_wards_unaffected": "passed",
+  "test_missing_occupied_key_raises": "passed",
+  "test_none_wards_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 125,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_success",
+    "test_ward_not_found",
+    "test_ward_with_patients",
+    "test_already_inactive_still_succeeds",
+    "test_negative_occupied_allows",
+    "test_empty_wards",
+    "test_missing_occupied_key_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 125,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_success",
+    "test_ward_not_found",
+    "test_ward_with_patients",
+    "test_already_inactive_still_succeeds",
+    "test_negative_occupied_allows",
+    "test_empty_wards",
+    "test_missing_occupied_key_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 126,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_ward_not_found",
+    "test_empty_wards"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 126,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_ward_not_found",
+    "test_empty_wards"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 126,
+   "desc": "'Ward not found' -> 'XXWard not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_ward_not_found",
+    "test_empty_wards"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 127,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_success",
+    "test_ward_with_patients",
+    "test_already_inactive_still_succeeds",
+    "test_one_patient_blocks",
+    "test_negative_occupied_allows"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 127,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_ward_with_patients",
+    "test_one_patient_blocks",
+    "test_negative_occupied_allows"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 127,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_success",
+    "test_ward_with_patients",
+    "test_already_inactive_still_succeeds",
+    "test_one_patient_blocks",
+    "test_negative_occupied_allows"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 127,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_success",
+    "test_already_inactive_still_succeeds"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 127,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_success",
+    "test_ward_with_patients",
+    "test_already_inactive_still_succeeds",
+    "test_one_patient_blocks"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 127,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_occupied_allows"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 127,
+   "desc": "'occupied_beds' -> 'XXoccupied_bedsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_success",
+    "test_ward_with_patients",
+    "test_already_inactive_still_succeeds",
+    "test_one_patient_blocks",
+    "test_negative_occupied_allows",
+    "test_other_wards_unaffected"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 127,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_one_patient_blocks"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 127,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_success",
+    "test_already_inactive_still_succeeds"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "RVR",
+   "line": 128,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_ward_with_patients",
+    "test_one_patient_blocks"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 128,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_ward_with_patients",
+    "test_one_patient_blocks"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 128,
+   "desc": "'Cannot deactivate ward with patients' -> 'XXCannot deactivate ward with patient",
+   "status": "ok",
+   "killed_by": [
+    "test_ward_with_patients"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 129,
+   "desc": "'active' -> 'XXactiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_success",
+    "test_already_inactive_still_succeeds"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 129,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_success",
+    "test_already_inactive_still_succeeds"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "RVR",
+   "line": 130,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_success",
+    "test_already_inactive_still_succeeds",
+    "test_negative_occupied_allows"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 130,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_success",
+    "test_already_inactive_still_succeeds",
+    "test_negative_occupied_allows"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 130,
+   "desc": "'Ward deactivated' -> 'XXWard deactivatedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_success",
+    "test_already_inactive_still_succeeds"
+   ]
+  }
+ ],
+ "mutants_generated": 22
+}

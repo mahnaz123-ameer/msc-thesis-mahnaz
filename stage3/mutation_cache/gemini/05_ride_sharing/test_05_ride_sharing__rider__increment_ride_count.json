@@ -1,0 +1,164 @@
+{
+ "key": "725cd9fb3f8f573f5db759b038b2baa7728ae057",
+ "module": "gemini/05_ride_sharing/test_05_ride_sharing__rider__increment_ride_count.py",
+ "target": "05_ride_sharing__rider__increment_ride_count",
+ "target_file": "research_projects/05_ride_sharing/rider.py",
+ "function": "increment_ride_count",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_increment_ride_count_success": "passed",
+  "test_increment_ride_count_zero_rides": "passed",
+  "test_increment_ride_count_rider_not_found": "passed",
+  "test_increment_ride_count_empty_dictionary": "passed",
+  "test_increment_ride_count_string_rider_id": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 92,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_increment_ride_count_success",
+    "test_increment_ride_count_zero_rides",
+    "test_increment_ride_count_rider_not_found",
+    "test_increment_ride_count_empty_dictionary",
+    "test_increment_ride_count_string_rider_id"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 92,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_increment_ride_count_success",
+    "test_increment_ride_count_zero_rides",
+    "test_increment_ride_count_rider_not_found",
+    "test_increment_ride_count_empty_dictionary",
+    "test_increment_ride_count_string_rider_id"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 93,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_increment_ride_count_rider_not_found",
+    "test_increment_ride_count_empty_dictionary"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 93,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_increment_ride_count_rider_not_found",
+    "test_increment_ride_count_empty_dictionary"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 93,
+   "desc": "'Rider not found' -> 'XXRider not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_increment_ride_count_rider_not_found",
+    "test_increment_ride_count_empty_dictionary"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ASR",
+   "line": 94,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_increment_ride_count_success",
+    "test_increment_ride_count_zero_rides",
+    "test_increment_ride_count_string_rider_id"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 94,
+   "desc": "'total_rides' -> 'XXtotal_ridesXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_increment_ride_count_success",
+    "test_increment_ride_count_zero_rides",
+    "test_increment_ride_count_string_rider_id"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 94,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_increment_ride_count_success",
+    "test_increment_ride_count_zero_rides",
+    "test_increment_ride_count_string_rider_id"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 94,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_increment_ride_count_success",
+    "test_increment_ride_count_zero_rides",
+    "test_increment_ride_count_string_rider_id"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "RVR",
+   "line": 95,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_increment_ride_count_success",
+    "test_increment_ride_count_zero_rides",
+    "test_increment_ride_count_string_rider_id"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 95,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_increment_ride_count_success",
+    "test_increment_ride_count_zero_rides",
+    "test_increment_ride_count_string_rider_id"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 95,
+   "desc": "'Ride count updated' -> 'XXRide count updatedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_increment_ride_count_success",
+    "test_increment_ride_count_zero_rides",
+    "test_increment_ride_count_string_rider_id"
+   ]
+  }
+ ],
+ "mutants_generated": 12
+}

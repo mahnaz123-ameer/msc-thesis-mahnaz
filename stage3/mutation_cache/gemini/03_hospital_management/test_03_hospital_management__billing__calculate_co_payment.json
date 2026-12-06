@@ -1,0 +1,374 @@
+{
+ "key": "15c2c65f43f0da7bd40df2a89ce4bb65a10cdad7",
+ "module": "gemini/03_hospital_management/test_03_hospital_management__billing__calculate_co_payment.py",
+ "target": "03_hospital_management__billing__calculate_co_payment",
+ "target_file": "research_projects/03_hospital_management/billing.py",
+ "function": "calculate_co_payment",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_normal_case_standard": "passed",
+  "test_normal_case_fractional_rounding": "passed",
+  "test_edge_case_zero_bill": "passed",
+  "test_edge_case_zero_percent": "passed",
+  "test_edge_case_max_percent": "passed",
+  "test_invalid_negative_bill": "passed",
+  "test_invalid_negative_percent": "passed",
+  "test_invalid_percent_greater_than_100": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 116,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_standard",
+    "test_normal_case_fractional_rounding",
+    "test_edge_case_zero_bill",
+    "test_edge_case_zero_percent",
+    "test_edge_case_max_percent",
+    "test_invalid_negative_bill",
+    "test_invalid_negative_percent",
+    "test_invalid_percent_greater_than_100"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 116,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_negative_bill",
+    "test_invalid_negative_percent",
+    "test_invalid_percent_greater_than_100"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 116,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_edge_case_zero_bill"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 116,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_standard",
+    "test_normal_case_fractional_rounding",
+    "test_edge_case_zero_percent",
+    "test_edge_case_max_percent",
+    "test_invalid_negative_bill"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 116,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_standard",
+    "test_normal_case_fractional_rounding",
+    "test_edge_case_zero_bill",
+    "test_edge_case_zero_percent",
+    "test_edge_case_max_percent",
+    "test_invalid_negative_bill"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 116,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_edge_case_zero_bill",
+    "test_invalid_negative_bill"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 116,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_standard",
+    "test_normal_case_fractional_rounding",
+    "test_edge_case_zero_percent",
+    "test_edge_case_max_percent"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 116,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_edge_case_zero_bill"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 116,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 116,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_edge_case_zero_percent"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 116,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_standard",
+    "test_normal_case_fractional_rounding",
+    "test_edge_case_zero_bill",
+    "test_edge_case_max_percent",
+    "test_invalid_negative_percent"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 116,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_standard",
+    "test_normal_case_fractional_rounding",
+    "test_edge_case_zero_bill",
+    "test_edge_case_zero_percent",
+    "test_edge_case_max_percent",
+    "test_invalid_negative_percent"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 116,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_edge_case_zero_percent",
+    "test_invalid_negative_percent"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 116,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_standard",
+    "test_normal_case_fractional_rounding",
+    "test_edge_case_zero_bill",
+    "test_edge_case_max_percent"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 116,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_edge_case_zero_percent"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 116,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "ROR",
+   "line": 116,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_standard",
+    "test_normal_case_fractional_rounding",
+    "test_edge_case_zero_bill",
+    "test_edge_case_zero_percent",
+    "test_invalid_percent_greater_than_100"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 116,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_standard",
+    "test_normal_case_fractional_rounding",
+    "test_edge_case_zero_bill",
+    "test_edge_case_zero_percent",
+    "test_edge_case_max_percent",
+    "test_invalid_percent_greater_than_100"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 116,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_edge_case_max_percent"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 116,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_edge_case_max_percent",
+    "test_invalid_percent_greater_than_100"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 116,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_standard",
+    "test_normal_case_fractional_rounding",
+    "test_edge_case_zero_bill",
+    "test_edge_case_zero_percent"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 116,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 116,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_edge_case_max_percent"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "RVR",
+   "line": 118,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_standard",
+    "test_normal_case_fractional_rounding",
+    "test_edge_case_zero_bill",
+    "test_edge_case_zero_percent",
+    "test_edge_case_max_percent"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "AOR",
+   "line": 118,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_standard",
+    "test_normal_case_fractional_rounding",
+    "test_edge_case_zero_percent"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "AOR",
+   "line": 118,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_standard",
+    "test_normal_case_fractional_rounding",
+    "test_edge_case_max_percent"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 118,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_standard",
+    "test_normal_case_fractional_rounding",
+    "test_edge_case_max_percent"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 118,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_standard",
+    "test_normal_case_fractional_rounding",
+    "test_edge_case_max_percent"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 118,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_fractional_rounding"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "CRP",
+   "line": 118,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 30
+}

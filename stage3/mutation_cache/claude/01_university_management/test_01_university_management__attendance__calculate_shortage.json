@@ -1,0 +1,261 @@
+{
+ "key": "f513e5599a67fda7d6448be6024fad13888ed72f",
+ "module": "claude/01_university_management/test_01_university_management__attendance__calculate_shortage.py",
+ "target": "01_university_management__attendance__calculate_shortage",
+ "target_file": "research_projects/01_university_management/attendance.py",
+ "function": "calculate_shortage",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_no_shortage_when_fully_present": "passed",
+  "test_shortage_basic": "passed",
+  "test_exactly_at_threshold": "passed",
+  "test_late_counts_as_present": "passed",
+  "test_all_absent": "passed",
+  "test_custom_min_percent": "passed",
+  "test_min_percent_zero": "passed",
+  "test_min_percent_hundred": "passed",
+  "test_never_negative": "passed",
+  "test_rounding_bankers": "passed",
+  "test_unknown_student": "passed",
+  "test_unknown_course": "passed",
+  "test_empty_records": "passed",
+  "test_empty_course": "passed",
+  "test_returns_int": "passed",
+  "test_invalid_min_percent_type": "passed",
+  "test_none_records_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 87,
+   "desc": "75 -> 76",
+   "status": "ok",
+   "killed_by": [
+    "test_rounding_bankers"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 87,
+   "desc": "75 -> 74",
+   "status": "ok",
+   "killed_by": [
+    "test_all_absent"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 89,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_shortage_basic",
+    "test_all_absent",
+    "test_custom_min_percent",
+    "test_min_percent_hundred",
+    "test_rounding_bankers",
+    "test_invalid_min_percent_type"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "LCR",
+   "line": 89,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_student",
+    "test_empty_records"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 89,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_shortage_basic",
+    "test_all_absent",
+    "test_custom_min_percent",
+    "test_min_percent_hundred",
+    "test_rounding_bankers",
+    "test_unknown_student",
+    "test_empty_records",
+    "test_invalid_min_percent_type"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 89,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_shortage_basic",
+    "test_all_absent",
+    "test_custom_min_percent",
+    "test_min_percent_hundred",
+    "test_rounding_bankers",
+    "test_invalid_min_percent_type"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "RVR",
+   "line": 90,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_student",
+    "test_unknown_course",
+    "test_empty_records"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 90,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_student",
+    "test_unknown_course",
+    "test_empty_records"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 90,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_student",
+    "test_unknown_course",
+    "test_empty_records"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "AOR",
+   "line": 93,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_shortage_basic",
+    "test_all_absent",
+    "test_custom_min_percent",
+    "test_min_percent_hundred",
+    "test_rounding_bankers",
+    "test_empty_course"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "AOR",
+   "line": 93,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_no_shortage_when_fully_present",
+    "test_shortage_basic",
+    "test_exactly_at_threshold",
+    "test_late_counts_as_present",
+    "test_all_absent",
+    "test_custom_min_percent",
+    "test_min_percent_hundred",
+    "test_never_negative",
+    "test_rounding_bankers"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 93,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_all_absent"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 93,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_rounding_bankers"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "AOR",
+   "line": 94,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_no_shortage_when_fully_present",
+    "test_shortage_basic",
+    "test_exactly_at_threshold",
+    "test_late_counts_as_present",
+    "test_min_percent_hundred",
+    "test_never_negative"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "RVR",
+   "line": 95,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_no_shortage_when_fully_present",
+    "test_shortage_basic",
+    "test_exactly_at_threshold",
+    "test_late_counts_as_present",
+    "test_all_absent",
+    "test_custom_min_percent",
+    "test_min_percent_zero",
+    "test_min_percent_hundred",
+    "test_never_negative",
+    "test_rounding_bankers",
+    "test_empty_course",
+    "test_returns_int"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 95,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_no_shortage_when_fully_present",
+    "test_exactly_at_threshold",
+    "test_late_counts_as_present",
+    "test_min_percent_zero",
+    "test_never_negative",
+    "test_empty_course"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 95,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_no_shortage_when_fully_present",
+    "test_late_counts_as_present",
+    "test_never_negative"
+   ]
+  }
+ ],
+ "mutants_generated": 17
+}

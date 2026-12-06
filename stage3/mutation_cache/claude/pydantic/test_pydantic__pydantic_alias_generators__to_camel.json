@@ -1,0 +1,189 @@
+{
+ "key": "165ba306fdd46bf17372f4859fa11f618caa34d5",
+ "module": "claude/pydantic/test_pydantic__pydantic_alias_generators__to_camel.py",
+ "target": "pydantic__pydantic.alias_generators__to_camel",
+ "target_file": "research_projects/pydantic/pydantic/alias_generators.py",
+ "function": "to_camel",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_basic_conversion[0]": "passed",
+  "test_basic_conversion[1]": "passed",
+  "test_basic_conversion[2]": "passed",
+  "test_basic_conversion[3]": "passed",
+  "test_basic_conversion[4]": "passed",
+  "test_already_camel_case_unchanged": "passed",
+  "test_lowercase_word_unchanged": "passed",
+  "test_pascal_case_becomes_camel": "failed",
+  "test_upper_first_letter_snake": "passed",
+  "test_digits_inside": "passed",
+  "test_digit_followed_by_lowercase": "passed",
+  "test_camel_with_digit_then_lowercase_processed": "passed",
+  "test_leading_underscore_preserved": "passed",
+  "test_double_underscore_prefix": "passed",
+  "test_empty_string": "passed",
+  "test_returns_str": "passed",
+  "test_idempotent": "passed",
+  "test_non_string_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 36,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_conversion[0]",
+    "test_basic_conversion[1]",
+    "test_basic_conversion[2]",
+    "test_basic_conversion[4]",
+    "test_already_camel_case_unchanged",
+    "test_upper_first_letter_snake",
+    "test_digits_inside",
+    "test_digit_followed_by_lowercase",
+    "test_camel_with_digit_then_lowercase_processed",
+    "test_leading_underscore_preserved",
+    "test_double_underscore_prefix"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 36,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_conversion[0]",
+    "test_basic_conversion[1]",
+    "test_basic_conversion[2]",
+    "test_basic_conversion[4]",
+    "test_upper_first_letter_snake",
+    "test_digits_inside",
+    "test_digit_followed_by_lowercase",
+    "test_camel_with_digit_then_lowercase_processed",
+    "test_leading_underscore_preserved",
+    "test_double_underscore_prefix"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 36,
+   "desc": "'^[a-z]+[A-Za-z0-9]*$' -> 'XX^[a-z]+[A-Za-z0-9]*$XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_already_camel_case_unchanged",
+    "test_idempotent"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "UOD",
+   "line": 36,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_already_camel_case_unchanged",
+    "test_camel_with_digit_then_lowercase_processed",
+    "test_idempotent"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 36,
+   "desc": "'\\\\d[a-z]' -> 'XX\\\\d[a-z]XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_camel_with_digit_then_lowercase_processed"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "RVR",
+   "line": 37,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_conversion[3]",
+    "test_already_camel_case_unchanged",
+    "test_lowercase_word_unchanged",
+    "test_digits_inside",
+    "test_idempotent"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "RVR",
+   "line": 40,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_conversion[0]",
+    "test_basic_conversion[1]",
+    "test_basic_conversion[2]",
+    "test_basic_conversion[4]",
+    "test_upper_first_letter_snake",
+    "test_digits_inside",
+    "test_digit_followed_by_lowercase",
+    "test_camel_with_digit_then_lowercase_processed",
+    "test_leading_underscore_preserved",
+    "test_double_underscore_prefix",
+    "test_empty_string",
+    "test_returns_str",
+    "test_idempotent"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 40,
+   "desc": "'(^_*[A-Z])' -> 'XX(^_*[A-Z])XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_conversion[0]",
+    "test_basic_conversion[1]",
+    "test_basic_conversion[2]",
+    "test_basic_conversion[4]",
+    "test_upper_first_letter_snake",
+    "test_digits_inside",
+    "test_digit_followed_by_lowercase",
+    "test_camel_with_digit_then_lowercase_processed",
+    "test_leading_underscore_preserved",
+    "test_double_underscore_prefix",
+    "test_idempotent"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 40,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_conversion[0]",
+    "test_basic_conversion[1]",
+    "test_basic_conversion[2]",
+    "test_basic_conversion[4]",
+    "test_upper_first_letter_snake",
+    "test_digits_inside",
+    "test_digit_followed_by_lowercase",
+    "test_camel_with_digit_then_lowercase_processed",
+    "test_leading_underscore_preserved",
+    "test_double_underscore_prefix",
+    "test_returns_str",
+    "test_idempotent"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 40,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 10
+}

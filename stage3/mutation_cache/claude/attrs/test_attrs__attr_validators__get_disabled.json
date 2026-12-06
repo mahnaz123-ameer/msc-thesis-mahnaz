@@ -1,0 +1,51 @@
+{
+ "key": "b9db28e9c71b061f68eae82e5114ff94e572f23a",
+ "module": "claude/attrs/test_attrs__attr_validators__get_disabled.py",
+ "target": "attrs__attr.validators__get_disabled",
+ "target_file": "research_projects/attrs/src/attr/validators.py",
+ "function": "get_disabled",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_default_is_false": "passed",
+  "test_returns_bool": "passed",
+  "test_true_after_set_disabled_true": "passed",
+  "test_false_after_reenable": "passed",
+  "test_true_inside_disabled_context": "passed",
+  "test_reflects_set_run_validators": "passed",
+  "test_repeated_calls_consistent": "passed",
+  "test_takes_no_arguments": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 70,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_default_is_false",
+    "test_returns_bool",
+    "test_true_after_set_disabled_true",
+    "test_false_after_reenable",
+    "test_true_inside_disabled_context",
+    "test_reflects_set_run_validators"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "UOD",
+   "line": 70,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_default_is_false",
+    "test_true_after_set_disabled_true",
+    "test_false_after_reenable",
+    "test_true_inside_disabled_context",
+    "test_reflects_set_run_validators"
+   ]
+  }
+ ],
+ "mutants_generated": 2
+}

@@ -1,0 +1,500 @@
+{
+ "key": "1f2a166a4e0e48802472b9ce9e80592257e95284",
+ "module": "chatgpt/rich/test_rich__rich__ratio__ratio_distribute.py",
+ "target": "rich__rich._ratio__ratio_distribute",
+ "target_file": "research_projects/rich/rich/_ratio.py",
+ "function": "ratio_distribute",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_distributes_total_equally": "passed",
+  "test_distributes_total_according_to_ratios": "failed",
+  "test_distributes_total_with_uneven_ratios": "passed",
+  "test_single_ratio_receives_entire_total": "passed",
+  "test_single_ratio_with_zero_total": "passed",
+  "test_zero_total_with_multiple_ratios": "passed",
+  "test_empty_ratios_raise_assertion_error": "passed",
+  "test_all_zero_ratios_raise_assertion_error": "passed",
+  "test_negative_total_is_distributed": "failed",
+  "test_minimums_are_respected": "passed",
+  "test_minimums_can_change_distribution": "passed",
+  "test_zero_minimum_disables_corresponding_ratio": "failed",
+  "test_minimums_none_behaves_like_no_minimums": "passed",
+  "test_empty_minimums_behave_like_no_minimums": "failed",
+  "test_minimums_shorter_than_ratios": "passed",
+  "test_ratios_shorter_than_minimums": "passed",
+  "test_minimums_longer_than_ratios_do_not_add_results": "passed",
+  "test_result_length_matches_shorter_input_when_minimums_are_provided": "passed",
+  "test_minimums_larger_than_total_are_preserved": "failed",
+  "test_minimums_with_all_zero_values_raise_assertion_error": "passed",
+  "test_minimums_disable_all_ratios_raise_assertion_error": "passed",
+  "test_result_values_sum_to_total_without_minimums": "passed",
+  "test_result_values_sum_to_total_with_sufficient_minimums": "passed",
+  "test_large_total": "passed",
+  "test_large_ratios": "failed",
+  "test_invalid_nonpositive_ratio_sum_raises_assertion_error": "passed",
+  "test_non_integer_total_raises_type_error": "failed",
+  "test_non_iterable_ratios_raise_type_error": "passed",
+  "test_non_numeric_ratio_raises_type_error": "passed",
+  "test_non_iterable_minimums_raise_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 120,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_distributes_total_equally",
+    "test_distributes_total_with_uneven_ratios",
+    "test_single_ratio_receives_entire_total",
+    "test_single_ratio_with_zero_total",
+    "test_zero_total_with_multiple_ratios",
+    "test_empty_ratios_raise_assertion_error",
+    "test_all_zero_ratios_raise_assertion_error",
+    "test_minimums_none_behaves_like_no_minimums",
+    "test_minimums_shorter_than_ratios",
+    "test_minimums_with_all_zero_values_raise_assertion_error",
+    "test_minimums_disable_all_ratios_raise_assertion_error",
+    "test_result_values_sum_to_total_without_minimums",
+    "test_large_total",
+    "test_invalid_nonpositive_ratio_sum_raises_assertion_error"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "COI",
+   "line": 121,
+   "desc": "negate IfExp condition",
+   "status": "ok",
+   "killed_by": [
+    "test_minimums_are_respected",
+    "test_minimums_can_change_distribution",
+    "test_minimums_shorter_than_ratios",
+    "test_ratios_shorter_than_minimums",
+    "test_minimums_longer_than_ratios_do_not_add_results",
+    "test_result_length_matches_shorter_input_when_minimums_are_provided",
+    "test_minimums_with_all_zero_values_raise_assertion_error",
+    "test_minimums_disable_all_ratios_raise_assertion_error",
+    "test_result_values_sum_to_total_with_sufficient_minimums"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 121,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_minimums_with_all_zero_values_raise_assertion_error",
+    "test_minimums_disable_all_ratios_raise_assertion_error"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 121,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 123,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_distributes_total_equally",
+    "test_distributes_total_with_uneven_ratios",
+    "test_single_ratio_receives_entire_total",
+    "test_single_ratio_with_zero_total",
+    "test_zero_total_with_multiple_ratios",
+    "test_minimums_are_respected",
+    "test_minimums_can_change_distribution",
+    "test_minimums_none_behaves_like_no_minimums",
+    "test_minimums_shorter_than_ratios",
+    "test_ratios_shorter_than_minimums",
+    "test_minimums_longer_than_ratios_do_not_add_results",
+    "test_result_length_matches_shorter_input_when_minimums_are_provided",
+    "test_result_values_sum_to_total_without_minimums",
+    "test_result_values_sum_to_total_with_sufficient_minimums",
+    "test_large_total"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 123,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_distributes_total_equally",
+    "test_distributes_total_with_uneven_ratios",
+    "test_single_ratio_receives_entire_total",
+    "test_single_ratio_with_zero_total",
+    "test_zero_total_with_multiple_ratios",
+    "test_empty_ratios_raise_assertion_error",
+    "test_all_zero_ratios_raise_assertion_error",
+    "test_minimums_are_respected",
+    "test_minimums_can_change_distribution",
+    "test_minimums_none_behaves_like_no_minimums",
+    "test_minimums_shorter_than_ratios",
+    "test_ratios_shorter_than_minimums",
+    "test_minimums_longer_than_ratios_do_not_add_results",
+    "test_result_length_matches_shorter_input_when_minimums_are_provided",
+    "test_minimums_with_all_zero_values_raise_assertion_error",
+    "test_minimums_disable_all_ratios_raise_assertion_error",
+    "test_result_values_sum_to_total_without_minimums",
+    "test_result_values_sum_to_total_with_sufficient_minimums",
+    "test_large_total",
+    "test_invalid_nonpositive_ratio_sum_raises_assertion_error"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 123,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_ratios_raise_assertion_error",
+    "test_all_zero_ratios_raise_assertion_error",
+    "test_minimums_with_all_zero_values_raise_assertion_error",
+    "test_minimums_disable_all_ratios_raise_assertion_error",
+    "test_invalid_nonpositive_ratio_sum_raises_assertion_error"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 123,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_distributes_total_equally",
+    "test_distributes_total_with_uneven_ratios",
+    "test_single_ratio_receives_entire_total",
+    "test_single_ratio_with_zero_total",
+    "test_zero_total_with_multiple_ratios",
+    "test_empty_ratios_raise_assertion_error",
+    "test_all_zero_ratios_raise_assertion_error",
+    "test_minimums_are_respected",
+    "test_minimums_can_change_distribution",
+    "test_minimums_none_behaves_like_no_minimums",
+    "test_minimums_shorter_than_ratios",
+    "test_ratios_shorter_than_minimums",
+    "test_minimums_longer_than_ratios_do_not_add_results",
+    "test_result_length_matches_shorter_input_when_minimums_are_provided",
+    "test_minimums_with_all_zero_values_raise_assertion_error",
+    "test_minimums_disable_all_ratios_raise_assertion_error",
+    "test_result_values_sum_to_total_without_minimums",
+    "test_result_values_sum_to_total_with_sufficient_minimums",
+    "test_large_total",
+    "test_invalid_nonpositive_ratio_sum_raises_assertion_error"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 123,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 123,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_minimums_shorter_than_ratios"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 123,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_ratios_raise_assertion_error",
+    "test_all_zero_ratios_raise_assertion_error",
+    "test_minimums_with_all_zero_values_raise_assertion_error",
+    "test_minimums_disable_all_ratios_raise_assertion_error",
+    "test_invalid_nonpositive_ratio_sum_raises_assertion_error"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 123,
+   "desc": "'Sum of ratios must be > 0' -> 'XXSum of ratios must be > 0XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "COI",
+   "line": 128,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_distributes_total_equally",
+    "test_distributes_total_with_uneven_ratios",
+    "test_single_ratio_receives_entire_total",
+    "test_single_ratio_with_zero_total",
+    "test_zero_total_with_multiple_ratios",
+    "test_minimums_can_change_distribution",
+    "test_minimums_none_behaves_like_no_minimums",
+    "test_result_values_sum_to_total_without_minimums",
+    "test_large_total"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 128,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": [
+    "test_distributes_total_equally",
+    "test_distributes_total_with_uneven_ratios",
+    "test_single_ratio_receives_entire_total",
+    "test_single_ratio_with_zero_total",
+    "test_zero_total_with_multiple_ratios",
+    "test_minimums_can_change_distribution",
+    "test_minimums_none_behaves_like_no_minimums",
+    "test_result_values_sum_to_total_without_minimums",
+    "test_large_total"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "AOR",
+   "line": 129,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_distributes_total_equally",
+    "test_distributes_total_with_uneven_ratios",
+    "test_single_ratio_receives_entire_total",
+    "test_single_ratio_with_zero_total",
+    "test_zero_total_with_multiple_ratios",
+    "test_minimums_none_behaves_like_no_minimums",
+    "test_result_values_sum_to_total_without_minimums",
+    "test_large_total"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 129,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_single_ratio_with_zero_total",
+    "test_zero_total_with_multiple_ratios"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 129,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m017",
+   "op": "COI",
+   "line": 133,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_distributes_total_equally",
+    "test_distributes_total_with_uneven_ratios",
+    "test_minimums_are_respected",
+    "test_minimums_can_change_distribution",
+    "test_ratios_shorter_than_minimums",
+    "test_large_total"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 133,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_distributes_total_equally",
+    "test_distributes_total_with_uneven_ratios",
+    "test_minimums_are_respected",
+    "test_minimums_can_change_distribution",
+    "test_ratios_shorter_than_minimums",
+    "test_large_total"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 133,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_distributes_total_equally",
+    "test_distributes_total_with_uneven_ratios",
+    "test_minimums_are_respected",
+    "test_minimums_can_change_distribution",
+    "test_ratios_shorter_than_minimums",
+    "test_large_total"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 133,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 133,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_distributes_total_equally",
+    "test_distributes_total_with_uneven_ratios",
+    "test_minimums_are_respected",
+    "test_minimums_can_change_distribution",
+    "test_ratios_shorter_than_minimums",
+    "test_large_total"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "ROR",
+   "line": 133,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 133,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 133,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m025",
+   "op": "AOR",
+   "line": 134,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_distributes_total_equally",
+    "test_distributes_total_with_uneven_ratios",
+    "test_single_ratio_receives_entire_total",
+    "test_minimums_are_respected",
+    "test_minimums_can_change_distribution",
+    "test_ratios_shorter_than_minimums",
+    "test_result_values_sum_to_total_without_minimums",
+    "test_result_values_sum_to_total_with_sufficient_minimums",
+    "test_large_total"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "AOR",
+   "line": 134,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_distributes_total_equally",
+    "test_distributes_total_with_uneven_ratios",
+    "test_single_ratio_receives_entire_total",
+    "test_single_ratio_with_zero_total",
+    "test_zero_total_with_multiple_ratios",
+    "test_minimums_are_respected",
+    "test_minimums_can_change_distribution",
+    "test_minimums_shorter_than_ratios",
+    "test_ratios_shorter_than_minimums",
+    "test_result_values_sum_to_total_without_minimums",
+    "test_result_values_sum_to_total_with_sufficient_minimums",
+    "test_large_total"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "ASR",
+   "line": 138,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_distributes_total_equally",
+    "test_distributes_total_with_uneven_ratios",
+    "test_minimums_are_respected",
+    "test_minimums_can_change_distribution",
+    "test_ratios_shorter_than_minimums",
+    "test_result_values_sum_to_total_without_minimums",
+    "test_result_values_sum_to_total_with_sufficient_minimums",
+    "test_large_total"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "ASR",
+   "line": 139,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_distributes_total_equally",
+    "test_distributes_total_with_uneven_ratios",
+    "test_minimums_are_respected",
+    "test_minimums_can_change_distribution",
+    "test_ratios_shorter_than_minimums",
+    "test_result_values_sum_to_total_without_minimums",
+    "test_result_values_sum_to_total_with_sufficient_minimums",
+    "test_large_total"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "RVR",
+   "line": 140,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_distributes_total_equally",
+    "test_distributes_total_with_uneven_ratios",
+    "test_single_ratio_receives_entire_total",
+    "test_single_ratio_with_zero_total",
+    "test_zero_total_with_multiple_ratios",
+    "test_minimums_are_respected",
+    "test_minimums_can_change_distribution",
+    "test_minimums_shorter_than_ratios",
+    "test_ratios_shorter_than_minimums",
+    "test_minimums_longer_than_ratios_do_not_add_results",
+    "test_result_length_matches_shorter_input_when_minimums_are_provided",
+    "test_result_values_sum_to_total_without_minimums",
+    "test_result_values_sum_to_total_with_sufficient_minimums",
+    "test_large_total"
+   ]
+  }
+ ],
+ "mutants_generated": 30
+}

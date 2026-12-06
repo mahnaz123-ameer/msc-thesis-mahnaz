@@ -1,0 +1,260 @@
+{
+ "key": "5399f1705aac366c3b9c50449410a90e92f9f63d",
+ "module": "gemini/02_banking_system/test_02_banking_system__fraud__is_amount_anomalous.py",
+ "target": "02_banking_system__fraud__is_amount_anomalous",
+ "target_file": "research_projects/02_banking_system/fraud.py",
+ "function": "is_amount_anomalous",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_amount_normal": "passed",
+  "test_amount_exactly_at_threshold": "passed",
+  "test_amount_anomalous": "passed",
+  "test_custom_multiplier": "passed",
+  "test_zero_account_average": "passed",
+  "test_negative_account_average": "passed",
+  "test_zero_amount": "passed",
+  "test_negative_amount": "passed",
+  "test_zero_multiplier": "passed",
+  "test_negative_multiplier": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 13,
+   "desc": "5 -> 6",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 13,
+   "desc": "5 -> 4",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 15,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_amount_anomalous",
+    "test_custom_multiplier",
+    "test_zero_account_average",
+    "test_negative_account_average",
+    "test_zero_multiplier",
+    "test_negative_multiplier"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 15,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_account_average"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 15,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_amount_anomalous",
+    "test_custom_multiplier",
+    "test_zero_account_average",
+    "test_negative_account_average",
+    "test_zero_multiplier",
+    "test_negative_multiplier"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 15,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_amount_anomalous",
+    "test_custom_multiplier",
+    "test_negative_account_average",
+    "test_zero_multiplier",
+    "test_negative_multiplier"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 15,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_account_average"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 15,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_amount_anomalous",
+    "test_custom_multiplier",
+    "test_zero_account_average",
+    "test_zero_multiplier",
+    "test_negative_multiplier"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 15,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 15,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_account_average"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "RVR",
+   "line": 16,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_account_average",
+    "test_negative_account_average"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 16,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_account_average",
+    "test_negative_account_average"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "RVR",
+   "line": 17,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_amount_normal",
+    "test_amount_exactly_at_threshold",
+    "test_amount_anomalous",
+    "test_custom_multiplier",
+    "test_zero_amount",
+    "test_negative_amount",
+    "test_zero_multiplier",
+    "test_negative_multiplier"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 17,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_amount_normal",
+    "test_amount_anomalous",
+    "test_custom_multiplier",
+    "test_zero_amount",
+    "test_negative_amount",
+    "test_zero_multiplier",
+    "test_negative_multiplier"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 17,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_amount_normal",
+    "test_amount_exactly_at_threshold",
+    "test_amount_anomalous",
+    "test_custom_multiplier",
+    "test_zero_amount",
+    "test_negative_amount",
+    "test_zero_multiplier",
+    "test_negative_multiplier"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 17,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_amount_exactly_at_threshold",
+    "test_custom_multiplier",
+    "test_zero_multiplier"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "ROR",
+   "line": 17,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_amount_exactly_at_threshold",
+    "test_amount_anomalous",
+    "test_custom_multiplier",
+    "test_zero_multiplier",
+    "test_negative_multiplier"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 17,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_amount_normal",
+    "test_zero_amount",
+    "test_negative_amount",
+    "test_negative_multiplier"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "AOR",
+   "line": 17,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_amount_normal",
+    "test_amount_exactly_at_threshold",
+    "test_custom_multiplier",
+    "test_zero_multiplier"
+   ]
+  }
+ ],
+ "mutants_generated": 19
+}

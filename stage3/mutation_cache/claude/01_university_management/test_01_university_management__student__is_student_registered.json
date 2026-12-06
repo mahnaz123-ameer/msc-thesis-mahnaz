@@ -1,0 +1,57 @@
+{
+ "key": "661537a1de77ad1d06c29d659d679f708f2b0fb8",
+ "module": "claude/01_university_management/test_01_university_management__student__is_student_registered.py",
+ "target": "01_university_management__student__is_student_registered",
+ "target_file": "research_projects/01_university_management/student.py",
+ "function": "is_student_registered",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_registered_student": "passed",
+  "test_inactive_student_still_registered": "passed",
+  "test_unregistered_student": "passed",
+  "test_empty_students": "passed",
+  "test_case_sensitive_id": "passed",
+  "test_int_vs_string_id": "passed",
+  "test_none_student_id": "passed",
+  "test_unhashable_id_raises": "passed",
+  "test_none_students_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 125,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_registered_student",
+    "test_inactive_student_still_registered",
+    "test_unregistered_student",
+    "test_empty_students",
+    "test_case_sensitive_id",
+    "test_int_vs_string_id",
+    "test_none_student_id",
+    "test_unhashable_id_raises",
+    "test_none_students_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 125,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_registered_student",
+    "test_inactive_student_still_registered",
+    "test_unregistered_student",
+    "test_empty_students",
+    "test_case_sensitive_id",
+    "test_int_vs_string_id",
+    "test_none_student_id"
+   ]
+  }
+ ],
+ "mutants_generated": 2
+}

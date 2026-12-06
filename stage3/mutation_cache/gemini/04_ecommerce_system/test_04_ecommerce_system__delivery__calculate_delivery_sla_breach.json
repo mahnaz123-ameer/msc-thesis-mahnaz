@@ -1,0 +1,283 @@
+{
+ "key": "7f7907112cfd408e3b609affc80f981a21439d35",
+ "module": "gemini/04_ecommerce_system/test_04_ecommerce_system__delivery__calculate_delivery_sla_breach.py",
+ "target": "04_ecommerce_system__delivery__calculate_delivery_sla_breach",
+ "target_file": "research_projects/04_ecommerce_system/delivery.py",
+ "function": "calculate_delivery_sla_breach",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_single_overdue_delivery": "passed",
+  "test_multiple_deliveries_mixed_statuses_and_dates": "passed",
+  "test_no_breaches_returns_empty_dict": "passed",
+  "test_date_objects_supported": "passed",
+  "test_does_not_mutate_input_and_preserves_values": "passed",
+  "test_empty_deliveries": "passed",
+  "test_expected_date_equal_to_today_not_breached": "passed",
+  "test_expected_date_one_day_before_today_is_breached": "passed",
+  "test_delivered_overdue_not_breached": "passed",
+  "test_returned_overdue_not_breached": "passed",
+  "test_missing_expected_date_ignored": "passed",
+  "test_none_expected_date_ignored": "passed",
+  "test_empty_string_expected_date_ignored": "passed",
+  "test_status_case_sensitivity": "passed",
+  "test_empty_or_none_status_overdue_is_breached": "passed",
+  "test_deliveries_none_raises_attribute_error": "passed",
+  "test_deliveries_not_a_mapping_raises_attribute_error": "passed",
+  "test_delivery_missing_status_raises_key_error": "passed",
+  "test_delivery_entry_not_subscriptable_raises_type_error": "passed",
+  "test_incomparable_expected_date_and_today_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 120,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_single_overdue_delivery",
+    "test_multiple_deliveries_mixed_statuses_and_dates",
+    "test_no_breaches_returns_empty_dict",
+    "test_date_objects_supported",
+    "test_does_not_mutate_input_and_preserves_values",
+    "test_expected_date_equal_to_today_not_breached",
+    "test_expected_date_one_day_before_today_is_breached",
+    "test_delivered_overdue_not_breached",
+    "test_returned_overdue_not_breached",
+    "test_missing_expected_date_ignored",
+    "test_none_expected_date_ignored",
+    "test_empty_string_expected_date_ignored",
+    "test_status_case_sensitivity",
+    "test_empty_or_none_status_overdue_is_breached"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 120,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_multiple_deliveries_mixed_statuses_and_dates",
+    "test_no_breaches_returns_empty_dict",
+    "test_date_objects_supported",
+    "test_does_not_mutate_input_and_preserves_values",
+    "test_expected_date_equal_to_today_not_breached",
+    "test_delivered_overdue_not_breached",
+    "test_returned_overdue_not_breached",
+    "test_missing_expected_date_ignored",
+    "test_none_expected_date_ignored",
+    "test_empty_string_expected_date_ignored",
+    "test_incomparable_expected_date_and_today_raises_type_error"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 120,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_single_overdue_delivery",
+    "test_multiple_deliveries_mixed_statuses_and_dates",
+    "test_no_breaches_returns_empty_dict",
+    "test_date_objects_supported",
+    "test_does_not_mutate_input_and_preserves_values",
+    "test_expected_date_one_day_before_today_is_breached",
+    "test_delivered_overdue_not_breached",
+    "test_returned_overdue_not_breached",
+    "test_status_case_sensitivity",
+    "test_empty_or_none_status_overdue_is_breached",
+    "test_incomparable_expected_date_and_today_raises_type_error"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 120,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_single_overdue_delivery",
+    "test_multiple_deliveries_mixed_statuses_and_dates",
+    "test_no_breaches_returns_empty_dict",
+    "test_date_objects_supported",
+    "test_does_not_mutate_input_and_preserves_values",
+    "test_expected_date_equal_to_today_not_breached",
+    "test_expected_date_one_day_before_today_is_breached",
+    "test_delivered_overdue_not_breached",
+    "test_returned_overdue_not_breached",
+    "test_missing_expected_date_ignored",
+    "test_none_expected_date_ignored",
+    "test_empty_string_expected_date_ignored",
+    "test_status_case_sensitivity",
+    "test_empty_or_none_status_overdue_is_breached",
+    "test_incomparable_expected_date_and_today_raises_type_error"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 120,
+   "desc": "'delivered' -> 'XXdeliveredXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_multiple_deliveries_mixed_statuses_and_dates",
+    "test_no_breaches_returns_empty_dict",
+    "test_does_not_mutate_input_and_preserves_values",
+    "test_delivered_overdue_not_breached"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 120,
+   "desc": "'returned' -> 'XXreturnedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_multiple_deliveries_mixed_statuses_and_dates",
+    "test_no_breaches_returns_empty_dict",
+    "test_returned_overdue_not_breached"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 120,
+   "desc": "'expected_date' -> 'XXexpected_dateXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_single_overdue_delivery",
+    "test_multiple_deliveries_mixed_statuses_and_dates",
+    "test_date_objects_supported",
+    "test_does_not_mutate_input_and_preserves_values",
+    "test_expected_date_one_day_before_today_is_breached",
+    "test_status_case_sensitivity",
+    "test_empty_or_none_status_overdue_is_breached",
+    "test_incomparable_expected_date_and_today_raises_type_error"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 120,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_date_objects_supported",
+    "test_expected_date_equal_to_today_not_breached"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 120,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_single_overdue_delivery",
+    "test_multiple_deliveries_mixed_statuses_and_dates",
+    "test_no_breaches_returns_empty_dict",
+    "test_date_objects_supported",
+    "test_does_not_mutate_input_and_preserves_values",
+    "test_expected_date_one_day_before_today_is_breached",
+    "test_status_case_sensitivity",
+    "test_empty_or_none_status_overdue_is_breached"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 120,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_single_overdue_delivery",
+    "test_multiple_deliveries_mixed_statuses_and_dates",
+    "test_no_breaches_returns_empty_dict",
+    "test_date_objects_supported",
+    "test_does_not_mutate_input_and_preserves_values",
+    "test_expected_date_equal_to_today_not_breached",
+    "test_expected_date_one_day_before_today_is_breached",
+    "test_status_case_sensitivity",
+    "test_empty_or_none_status_overdue_is_breached"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 120,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_single_overdue_delivery",
+    "test_multiple_deliveries_mixed_statuses_and_dates",
+    "test_date_objects_supported",
+    "test_does_not_mutate_input_and_preserves_values",
+    "test_expected_date_equal_to_today_not_breached",
+    "test_expected_date_one_day_before_today_is_breached",
+    "test_status_case_sensitivity",
+    "test_empty_or_none_status_overdue_is_breached",
+    "test_incomparable_expected_date_and_today_raises_type_error"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 120,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_multiple_deliveries_mixed_statuses_and_dates",
+    "test_no_breaches_returns_empty_dict",
+    "test_date_objects_supported",
+    "test_incomparable_expected_date_and_today_raises_type_error"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 120,
+   "desc": "'expected_date' -> 'XXexpected_dateXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_single_overdue_delivery",
+    "test_multiple_deliveries_mixed_statuses_and_dates",
+    "test_no_breaches_returns_empty_dict",
+    "test_date_objects_supported",
+    "test_does_not_mutate_input_and_preserves_values",
+    "test_expected_date_equal_to_today_not_breached",
+    "test_expected_date_one_day_before_today_is_breached",
+    "test_status_case_sensitivity",
+    "test_empty_or_none_status_overdue_is_breached",
+    "test_incomparable_expected_date_and_today_raises_type_error"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "RVR",
+   "line": 122,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_single_overdue_delivery",
+    "test_multiple_deliveries_mixed_statuses_and_dates",
+    "test_no_breaches_returns_empty_dict",
+    "test_date_objects_supported",
+    "test_does_not_mutate_input_and_preserves_values",
+    "test_empty_deliveries",
+    "test_expected_date_equal_to_today_not_breached",
+    "test_expected_date_one_day_before_today_is_breached",
+    "test_delivered_overdue_not_breached",
+    "test_returned_overdue_not_breached",
+    "test_missing_expected_date_ignored",
+    "test_none_expected_date_ignored",
+    "test_empty_string_expected_date_ignored",
+    "test_status_case_sensitivity",
+    "test_empty_or_none_status_overdue_is_breached"
+   ]
+  }
+ ],
+ "mutants_generated": 14
+}

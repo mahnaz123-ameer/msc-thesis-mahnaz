@@ -1,0 +1,892 @@
+{
+ "key": "a9cc3606fd1afba7f02d82b2c2e93a88a9ff2230",
+ "module": "claude/click/test_click__click_decorators__version_option.py",
+ "target": "click__click.decorators__version_option",
+ "target_file": "research_projects/click/src/click/decorators.py",
+ "function": "version_option",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_explicit_version_default_message": "passed",
+  "test_prog_name_detected_from_info_name": "passed",
+  "test_custom_message_with_all_placeholders": "passed",
+  "test_command_runs_normally_without_flag": "passed",
+  "test_version_is_eager_and_exits_before_command_body": "passed",
+  "test_custom_param_decls": "passed",
+  "test_default_help_text_present": "passed",
+  "test_custom_help_text_via_kwargs": "passed",
+  "test_returns_decorator_callable": "passed",
+  "test_option_param_attributes": "passed",
+  "test_version_with_package_name_installed": "passed",
+  "test_package_not_installed_raises_runtime_error": "passed",
+  "test_message_without_placeholders": "passed",
+  "test_empty_version_string": "passed",
+  "test_version_in_group": "passed",
+  "test_resilient_parsing_does_not_print": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 475,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_explicit_version_default_message",
+    "test_prog_name_detected_from_info_name",
+    "test_custom_message_with_all_placeholders",
+    "test_custom_param_decls",
+    "test_version_with_package_name_installed",
+    "test_message_without_placeholders",
+    "test_empty_version_string",
+    "test_version_in_group"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 475,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": [
+    "test_explicit_version_default_message",
+    "test_prog_name_detected_from_info_name",
+    "test_custom_message_with_all_placeholders",
+    "test_custom_param_decls",
+    "test_version_with_package_name_installed",
+    "test_message_without_placeholders",
+    "test_empty_version_string",
+    "test_version_in_group"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 476,
+   "desc": "'%(prog)s, version %(version)s' -> 'XX%(prog)s, version %(version)sXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_explicit_version_default_message",
+    "test_prog_name_detected_from_info_name",
+    "test_custom_param_decls",
+    "test_version_with_package_name_installed",
+    "test_empty_version_string",
+    "test_version_in_group"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "COI",
+   "line": 478,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_custom_message_with_all_placeholders",
+    "test_version_with_package_name_installed",
+    "test_package_not_installed_raises_runtime_error"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "LCR",
+   "line": 478,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_version_with_package_name_installed",
+    "test_package_not_installed_raises_runtime_error"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 478,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 478,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": [
+    "test_version_with_package_name_installed",
+    "test_package_not_installed_raises_runtime_error"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "COI",
+   "line": 480,
+   "desc": "negate IfExp condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 480,
+   "desc": "IsNot -> Is",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "COI",
+   "line": 481,
+   "desc": "negate IfExp condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 481,
+   "desc": "IsNot -> Is",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "COI",
+   "line": 486,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 486,
+   "desc": "IsNot -> Is",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 487,
+   "desc": "'__name__' -> 'XX__name__XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m014",
+   "op": "COI",
+   "line": 489,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 489,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "ROR",
+   "line": 489,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 489,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 489,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 489,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 489,
+   "desc": "'__main__' -> 'XX__main__XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 490,
+   "desc": "'__package__' -> 'XX__package__XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m022",
+   "op": "COI",
+   "line": 492,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 493,
+   "desc": "'.' -> 'XX.XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 493,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 493,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m026",
+   "op": "COI",
+   "line": 496,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_explicit_version_default_message",
+    "test_prog_name_detected_from_info_name",
+    "test_custom_message_with_all_placeholders",
+    "test_command_runs_normally_without_flag",
+    "test_version_is_eager_and_exits_before_command_body",
+    "test_custom_param_decls",
+    "test_version_with_package_name_installed",
+    "test_package_not_installed_raises_runtime_error",
+    "test_message_without_placeholders",
+    "test_empty_version_string",
+    "test_version_in_group"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "LCR",
+   "line": 496,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_command_runs_normally_without_flag"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "UOD",
+   "line": 496,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_explicit_version_default_message",
+    "test_prog_name_detected_from_info_name",
+    "test_custom_message_with_all_placeholders",
+    "test_command_runs_normally_without_flag",
+    "test_version_is_eager_and_exits_before_command_body",
+    "test_custom_param_decls",
+    "test_version_with_package_name_installed",
+    "test_package_not_installed_raises_runtime_error",
+    "test_message_without_placeholders",
+    "test_empty_version_string",
+    "test_version_in_group"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "COI",
+   "line": 503,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_explicit_version_default_message",
+    "test_prog_name_detected_from_info_name",
+    "test_custom_message_with_all_placeholders",
+    "test_custom_param_decls",
+    "test_version_with_package_name_installed",
+    "test_empty_version_string"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "ROR",
+   "line": 503,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": [
+    "test_explicit_version_default_message",
+    "test_prog_name_detected_from_info_name",
+    "test_custom_message_with_all_placeholders",
+    "test_custom_param_decls",
+    "test_version_with_package_name_installed",
+    "test_empty_version_string"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "COI",
+   "line": 506,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_explicit_version_default_message",
+    "test_prog_name_detected_from_info_name",
+    "test_custom_message_with_all_placeholders",
+    "test_custom_param_decls",
+    "test_version_with_package_name_installed",
+    "test_message_without_placeholders",
+    "test_empty_version_string",
+    "test_version_in_group"
+   ]
+  },
+  {
+   "id": "m032",
+   "op": "LCR",
+   "line": 506,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_custom_message_with_all_placeholders"
+   ]
+  },
+  {
+   "id": "m033",
+   "op": "ROR",
+   "line": 506,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": [
+    "test_custom_message_with_all_placeholders",
+    "test_version_with_package_name_installed"
+   ]
+  },
+  {
+   "id": "m034",
+   "op": "ROR",
+   "line": 506,
+   "desc": "IsNot -> Is",
+   "status": "ok",
+   "killed_by": [
+    "test_version_with_package_name_installed"
+   ]
+  },
+  {
+   "id": "m035",
+   "op": "COI",
+   "line": 518,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_package_not_installed_raises_runtime_error"
+   ]
+  },
+  {
+   "id": "m036",
+   "op": "ROR",
+   "line": 518,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_package_not_installed_raises_runtime_error"
+   ]
+  },
+  {
+   "id": "m037",
+   "op": "ROR",
+   "line": 518,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_package_not_installed_raises_runtime_error"
+   ]
+  },
+  {
+   "id": "m038",
+   "op": "ROR",
+   "line": 518,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m039",
+   "op": "ROR",
+   "line": 518,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m040",
+   "op": "ROR",
+   "line": 518,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_package_not_installed_raises_runtime_error"
+   ]
+  },
+  {
+   "id": "m041",
+   "op": "CRP",
+   "line": 518,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m042",
+   "op": "CRP",
+   "line": 518,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_package_not_installed_raises_runtime_error"
+   ]
+  },
+  {
+   "id": "m043",
+   "op": "CRP",
+   "line": 519,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m044",
+   "op": "CRP",
+   "line": 519,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m045",
+   "op": "COI",
+   "line": 521,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m046",
+   "op": "ROR",
+   "line": 521,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m047",
+   "op": "ROR",
+   "line": 521,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m048",
+   "op": "ROR",
+   "line": 521,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m049",
+   "op": "ROR",
+   "line": 521,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m050",
+   "op": "ROR",
+   "line": 521,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m051",
+   "op": "CRP",
+   "line": 521,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m052",
+   "op": "CRP",
+   "line": 521,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m053",
+   "op": "CRP",
+   "line": 524,
+   "desc": "', ' -> 'XX, XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m054",
+   "op": "COI",
+   "line": 533,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_explicit_version_default_message",
+    "test_prog_name_detected_from_info_name",
+    "test_custom_message_with_all_placeholders",
+    "test_custom_param_decls",
+    "test_version_with_package_name_installed",
+    "test_message_without_placeholders",
+    "test_empty_version_string",
+    "test_version_in_group"
+   ]
+  },
+  {
+   "id": "m055",
+   "op": "ROR",
+   "line": 533,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": [
+    "test_explicit_version_default_message",
+    "test_prog_name_detected_from_info_name",
+    "test_custom_message_with_all_placeholders",
+    "test_custom_param_decls",
+    "test_version_with_package_name_installed",
+    "test_message_without_placeholders",
+    "test_empty_version_string",
+    "test_version_in_group"
+   ]
+  },
+  {
+   "id": "m056",
+   "op": "AOR",
+   "line": 539,
+   "desc": "Mod -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_explicit_version_default_message",
+    "test_prog_name_detected_from_info_name",
+    "test_custom_message_with_all_placeholders",
+    "test_custom_param_decls",
+    "test_version_with_package_name_installed",
+    "test_message_without_placeholders",
+    "test_empty_version_string",
+    "test_version_in_group"
+   ]
+  },
+  {
+   "id": "m057",
+   "op": "CRP",
+   "line": 539,
+   "desc": "'prog' -> 'XXprogXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_explicit_version_default_message",
+    "test_prog_name_detected_from_info_name",
+    "test_custom_message_with_all_placeholders",
+    "test_custom_param_decls",
+    "test_version_with_package_name_installed",
+    "test_empty_version_string",
+    "test_version_in_group"
+   ]
+  },
+  {
+   "id": "m058",
+   "op": "CRP",
+   "line": 539,
+   "desc": "'package' -> 'XXpackageXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_custom_message_with_all_placeholders"
+   ]
+  },
+  {
+   "id": "m059",
+   "op": "CRP",
+   "line": 539,
+   "desc": "'version' -> 'XXversionXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_explicit_version_default_message",
+    "test_prog_name_detected_from_info_name",
+    "test_custom_message_with_all_placeholders",
+    "test_custom_param_decls",
+    "test_version_with_package_name_installed",
+    "test_empty_version_string",
+    "test_version_in_group"
+   ]
+  },
+  {
+   "id": "m060",
+   "op": "UOD",
+   "line": 544,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_explicit_version_default_message",
+    "test_prog_name_detected_from_info_name",
+    "test_custom_message_with_all_placeholders",
+    "test_custom_param_decls",
+    "test_default_help_text_present",
+    "test_option_param_attributes",
+    "test_version_with_package_name_installed",
+    "test_package_not_installed_raises_runtime_error",
+    "test_message_without_placeholders",
+    "test_empty_version_string",
+    "test_version_in_group"
+   ]
+  },
+  {
+   "id": "m061",
+   "op": "CRP",
+   "line": 545,
+   "desc": "'--version' -> 'XX--versionXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_explicit_version_default_message",
+    "test_prog_name_detected_from_info_name",
+    "test_custom_message_with_all_placeholders",
+    "test_command_runs_normally_without_flag",
+    "test_default_help_text_present",
+    "test_custom_help_text_via_kwargs",
+    "test_option_param_attributes",
+    "test_version_with_package_name_installed",
+    "test_package_not_installed_raises_runtime_error",
+    "test_message_without_placeholders",
+    "test_empty_version_string",
+    "test_version_in_group",
+    "test_resilient_parsing_does_not_print"
+   ]
+  },
+  {
+   "id": "m062",
+   "op": "CRP",
+   "line": 547,
+   "desc": "'is_flag' -> 'XXis_flagXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_explicit_version_default_message",
+    "test_prog_name_detected_from_info_name",
+    "test_custom_message_with_all_placeholders",
+    "test_command_runs_normally_without_flag",
+    "test_version_is_eager_and_exits_before_command_body",
+    "test_custom_param_decls",
+    "test_default_help_text_present",
+    "test_custom_help_text_via_kwargs",
+    "test_option_param_attributes",
+    "test_version_with_package_name_installed",
+    "test_package_not_installed_raises_runtime_error",
+    "test_message_without_placeholders",
+    "test_empty_version_string",
+    "test_version_in_group",
+    "test_resilient_parsing_does_not_print"
+   ]
+  },
+  {
+   "id": "m063",
+   "op": "CRP",
+   "line": 547,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_explicit_version_default_message",
+    "test_prog_name_detected_from_info_name",
+    "test_custom_message_with_all_placeholders",
+    "test_version_is_eager_and_exits_before_command_body",
+    "test_custom_param_decls",
+    "test_option_param_attributes",
+    "test_version_with_package_name_installed",
+    "test_package_not_installed_raises_runtime_error",
+    "test_message_without_placeholders",
+    "test_empty_version_string",
+    "test_version_in_group"
+   ]
+  },
+  {
+   "id": "m064",
+   "op": "CRP",
+   "line": 548,
+   "desc": "'expose_value' -> 'XXexpose_valueXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_explicit_version_default_message",
+    "test_prog_name_detected_from_info_name",
+    "test_custom_message_with_all_placeholders",
+    "test_command_runs_normally_without_flag",
+    "test_version_is_eager_and_exits_before_command_body",
+    "test_custom_param_decls",
+    "test_default_help_text_present",
+    "test_custom_help_text_via_kwargs",
+    "test_option_param_attributes",
+    "test_version_with_package_name_installed",
+    "test_package_not_installed_raises_runtime_error",
+    "test_message_without_placeholders",
+    "test_empty_version_string",
+    "test_version_in_group",
+    "test_resilient_parsing_does_not_print"
+   ]
+  },
+  {
+   "id": "m065",
+   "op": "CRP",
+   "line": 548,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_command_runs_normally_without_flag",
+    "test_option_param_attributes"
+   ]
+  },
+  {
+   "id": "m066",
+   "op": "CRP",
+   "line": 549,
+   "desc": "'is_eager' -> 'XXis_eagerXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_explicit_version_default_message",
+    "test_prog_name_detected_from_info_name",
+    "test_custom_message_with_all_placeholders",
+    "test_command_runs_normally_without_flag",
+    "test_version_is_eager_and_exits_before_command_body",
+    "test_custom_param_decls",
+    "test_default_help_text_present",
+    "test_custom_help_text_via_kwargs",
+    "test_option_param_attributes",
+    "test_version_with_package_name_installed",
+    "test_package_not_installed_raises_runtime_error",
+    "test_message_without_placeholders",
+    "test_empty_version_string",
+    "test_version_in_group",
+    "test_resilient_parsing_does_not_print"
+   ]
+  },
+  {
+   "id": "m067",
+   "op": "CRP",
+   "line": 549,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_option_param_attributes"
+   ]
+  },
+  {
+   "id": "m068",
+   "op": "CRP",
+   "line": 550,
+   "desc": "'help' -> 'XXhelpXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_explicit_version_default_message",
+    "test_prog_name_detected_from_info_name",
+    "test_custom_message_with_all_placeholders",
+    "test_command_runs_normally_without_flag",
+    "test_version_is_eager_and_exits_before_command_body",
+    "test_custom_param_decls",
+    "test_default_help_text_present",
+    "test_custom_help_text_via_kwargs",
+    "test_option_param_attributes",
+    "test_version_with_package_name_installed",
+    "test_package_not_installed_raises_runtime_error",
+    "test_message_without_placeholders",
+    "test_empty_version_string",
+    "test_version_in_group",
+    "test_resilient_parsing_does_not_print"
+   ]
+  },
+  {
+   "id": "m069",
+   "op": "CRP",
+   "line": 550,
+   "desc": "'Show the version and exit.' -> 'XXShow the version and exit.XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m070",
+   "op": "CRP",
+   "line": 551,
+   "desc": "'callback' -> 'XXcallbackXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_explicit_version_default_message",
+    "test_prog_name_detected_from_info_name",
+    "test_custom_message_with_all_placeholders",
+    "test_command_runs_normally_without_flag",
+    "test_version_is_eager_and_exits_before_command_body",
+    "test_custom_param_decls",
+    "test_default_help_text_present",
+    "test_custom_help_text_via_kwargs",
+    "test_option_param_attributes",
+    "test_version_with_package_name_installed",
+    "test_package_not_installed_raises_runtime_error",
+    "test_message_without_placeholders",
+    "test_empty_version_string",
+    "test_version_in_group",
+    "test_resilient_parsing_does_not_print"
+   ]
+  },
+  {
+   "id": "m071",
+   "op": "RVR",
+   "line": 552,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_explicit_version_default_message",
+    "test_prog_name_detected_from_info_name",
+    "test_custom_message_with_all_placeholders",
+    "test_command_runs_normally_without_flag",
+    "test_version_is_eager_and_exits_before_command_body",
+    "test_custom_param_decls",
+    "test_default_help_text_present",
+    "test_custom_help_text_via_kwargs",
+    "test_returns_decorator_callable",
+    "test_option_param_attributes",
+    "test_version_with_package_name_installed",
+    "test_package_not_installed_raises_runtime_error",
+    "test_message_without_placeholders",
+    "test_empty_version_string",
+    "test_version_in_group",
+    "test_resilient_parsing_does_not_print"
+   ]
+  }
+ ],
+ "mutants_generated": 72
+}

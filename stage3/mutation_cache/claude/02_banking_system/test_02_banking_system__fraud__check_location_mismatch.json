@@ -1,0 +1,132 @@
+{
+ "key": "1bb3980bb7c9ad38bf21443b8a86ee28fe91687e",
+ "module": "claude/02_banking_system/test_02_banking_system__fraud__check_location_mismatch.py",
+ "target": "02_banking_system__fraud__check_location_mismatch",
+ "target_file": "research_projects/02_banking_system/fraud.py",
+ "function": "check_location_mismatch",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_same_country_no_mismatch": "passed",
+  "test_different_country_mismatch": "passed",
+  "test_full_country_names": "passed",
+  "test_case_sensitive_comparison": "passed",
+  "test_whitespace_counts_as_difference": "passed",
+  "test_both_empty_strings": "passed",
+  "test_empty_vs_country": "passed",
+  "test_none_last_country": "passed",
+  "test_both_none": "passed",
+  "test_symmetric": "passed",
+  "test_different_types_are_mismatch": "passed",
+  "test_returns_bool": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 22,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_same_country_no_mismatch",
+    "test_different_country_mismatch",
+    "test_full_country_names",
+    "test_case_sensitive_comparison",
+    "test_whitespace_counts_as_difference",
+    "test_both_empty_strings",
+    "test_empty_vs_country",
+    "test_none_last_country",
+    "test_both_none",
+    "test_different_types_are_mismatch",
+    "test_returns_bool"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 22,
+   "desc": "NotEq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_full_country_names",
+    "test_case_sensitive_comparison",
+    "test_none_last_country",
+    "test_both_none",
+    "test_symmetric",
+    "test_different_types_are_mismatch"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 22,
+   "desc": "NotEq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_same_country_no_mismatch",
+    "test_full_country_names",
+    "test_case_sensitive_comparison",
+    "test_both_empty_strings",
+    "test_none_last_country",
+    "test_both_none",
+    "test_symmetric",
+    "test_different_types_are_mismatch"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 22,
+   "desc": "NotEq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_different_country_mismatch",
+    "test_whitespace_counts_as_difference",
+    "test_empty_vs_country",
+    "test_none_last_country",
+    "test_both_none",
+    "test_symmetric",
+    "test_different_types_are_mismatch"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 22,
+   "desc": "NotEq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_same_country_no_mismatch",
+    "test_different_country_mismatch",
+    "test_full_country_names",
+    "test_whitespace_counts_as_difference",
+    "test_both_empty_strings",
+    "test_empty_vs_country",
+    "test_none_last_country",
+    "test_both_none",
+    "test_symmetric",
+    "test_different_types_are_mismatch"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 22,
+   "desc": "NotEq -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_same_country_no_mismatch",
+    "test_different_country_mismatch",
+    "test_full_country_names",
+    "test_case_sensitive_comparison",
+    "test_whitespace_counts_as_difference",
+    "test_both_empty_strings",
+    "test_empty_vs_country",
+    "test_none_last_country",
+    "test_both_none",
+    "test_different_types_are_mismatch"
+   ]
+  }
+ ],
+ "mutants_generated": 6
+}

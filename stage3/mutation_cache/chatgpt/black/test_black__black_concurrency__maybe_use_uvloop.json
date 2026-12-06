@@ -1,0 +1,130 @@
+{
+ "key": "0e5e58569e36f380ce0552e2fab543be808d3ddb",
+ "module": "chatgpt/black/test_black__black_concurrency__maybe_use_uvloop.py",
+ "target": "black__black.concurrency__maybe_use_uvloop",
+ "target_file": "research_projects/black/src/black/concurrency.py",
+ "function": "maybe_use_uvloop",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_default_returns_event_loop": "passed",
+  "test_default_loop_is_not_running": "passed",
+  "test_each_call_returns_a_fresh_loop": "passed",
+  "test_uses_uvloop_provider_when_available": "passed",
+  "test_uses_winloop_provider_on_windows": "passed",
+  "test_falls_back_when_uvloop_import_fails": "passed",
+  "test_falls_back_when_winloop_import_fails": "passed",
+  "test_fallback_loop_can_be_closed": "passed",
+  "test_fallback_loop_can_run_a_callback": "passed",
+  "test_uvloop_function_is_callable": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 40,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_uses_uvloop_provider_when_available",
+    "test_uses_winloop_provider_on_windows"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 40,
+   "desc": "NotEq -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 40,
+   "desc": "NotEq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_uses_winloop_provider_on_windows"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 40,
+   "desc": "NotEq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_uses_uvloop_provider_when_available"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 40,
+   "desc": "NotEq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_uses_uvloop_provider_when_available",
+    "test_uses_winloop_provider_on_windows"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 40,
+   "desc": "NotEq -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_uses_uvloop_provider_when_available",
+    "test_uses_winloop_provider_on_windows"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 40,
+   "desc": "'win32' -> 'XXwin32XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_uses_winloop_provider_on_windows"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 43,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_uses_uvloop_provider_when_available"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "RVR",
+   "line": 47,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_uses_winloop_provider_on_windows"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "RVR",
+   "line": 49,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_default_returns_event_loop",
+    "test_default_loop_is_not_running",
+    "test_each_call_returns_a_fresh_loop",
+    "test_falls_back_when_uvloop_import_fails",
+    "test_falls_back_when_winloop_import_fails",
+    "test_fallback_loop_can_be_closed"
+   ]
+  }
+ ],
+ "mutants_generated": 10
+}

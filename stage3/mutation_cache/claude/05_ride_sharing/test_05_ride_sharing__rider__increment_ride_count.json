@@ -1,0 +1,184 @@
+{
+ "key": "31a6e5fdd8cce096a091bc8414fec6f10bd5e194",
+ "module": "claude/05_ride_sharing/test_05_ride_sharing__rider__increment_ride_count.py",
+ "target": "05_ride_sharing__rider__increment_ride_count",
+ "target_file": "research_projects/05_ride_sharing/rider.py",
+ "function": "increment_ride_count",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_increment_returns_success": "passed",
+  "test_increment_from_zero": "passed",
+  "test_increment_from_existing_count": "passed",
+  "test_increment_multiple_times": "passed",
+  "test_increment_does_not_affect_other_riders": "passed",
+  "test_increment_keeps_other_fields": "passed",
+  "test_increment_float_count": "passed",
+  "test_increment_unknown_rider_returns_failure": "passed",
+  "test_increment_unknown_rider_does_not_modify": "passed",
+  "test_increment_empty_riders": "passed",
+  "test_increment_missing_total_rides_raises_key_error": "passed",
+  "test_increment_none_total_rides_raises_type_error": "passed",
+  "test_increment_none_riders_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 92,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_increment_returns_success",
+    "test_increment_from_zero",
+    "test_increment_from_existing_count",
+    "test_increment_multiple_times",
+    "test_increment_float_count",
+    "test_increment_unknown_rider_returns_failure",
+    "test_increment_unknown_rider_does_not_modify",
+    "test_increment_empty_riders",
+    "test_increment_missing_total_rides_raises_key_error",
+    "test_increment_none_total_rides_raises_type_error"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 92,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_increment_returns_success",
+    "test_increment_from_zero",
+    "test_increment_from_existing_count",
+    "test_increment_multiple_times",
+    "test_increment_float_count",
+    "test_increment_unknown_rider_returns_failure",
+    "test_increment_unknown_rider_does_not_modify",
+    "test_increment_empty_riders",
+    "test_increment_missing_total_rides_raises_key_error",
+    "test_increment_none_total_rides_raises_type_error"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 93,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_increment_unknown_rider_returns_failure",
+    "test_increment_empty_riders"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 93,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_increment_unknown_rider_returns_failure",
+    "test_increment_empty_riders"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 93,
+   "desc": "'Rider not found' -> 'XXRider not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_increment_unknown_rider_returns_failure",
+    "test_increment_empty_riders"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ASR",
+   "line": 94,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_increment_from_zero",
+    "test_increment_from_existing_count",
+    "test_increment_multiple_times",
+    "test_increment_float_count"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 94,
+   "desc": "'total_rides' -> 'XXtotal_ridesXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_increment_returns_success",
+    "test_increment_from_zero",
+    "test_increment_from_existing_count",
+    "test_increment_multiple_times",
+    "test_increment_does_not_affect_other_riders",
+    "test_increment_keeps_other_fields",
+    "test_increment_float_count",
+    "test_increment_none_total_rides_raises_type_error"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 94,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_increment_from_zero",
+    "test_increment_from_existing_count",
+    "test_increment_multiple_times",
+    "test_increment_float_count"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 94,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_increment_from_zero",
+    "test_increment_from_existing_count",
+    "test_increment_multiple_times",
+    "test_increment_float_count"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "RVR",
+   "line": 95,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_increment_returns_success"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 95,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_increment_returns_success"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 95,
+   "desc": "'Ride count updated' -> 'XXRide count updatedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_increment_returns_success"
+   ]
+  }
+ ],
+ "mutants_generated": 12
+}

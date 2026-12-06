@@ -1,0 +1,209 @@
+{
+ "key": "822e59defb668dd80acc02293f98722537361a3c",
+ "module": "gemini/05_ride_sharing/test_05_ride_sharing__safety__trigger_sos.py",
+ "target": "05_ride_sharing__safety__trigger_sos",
+ "target_file": "research_projects/05_ride_sharing/safety.py",
+ "function": "trigger_sos",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_trigger_sos_normal": "passed",
+  "test_trigger_sos_invalid_request[0]": "passed",
+  "test_trigger_sos_invalid_request[1]": "passed",
+  "test_trigger_sos_invalid_request[2]": "passed",
+  "test_trigger_sos_invalid_request[3]": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 9,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_trigger_sos_normal",
+    "test_trigger_sos_invalid_request[0]",
+    "test_trigger_sos_invalid_request[1]",
+    "test_trigger_sos_invalid_request[2]",
+    "test_trigger_sos_invalid_request[3]"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 9,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_trigger_sos_invalid_request[0]",
+    "test_trigger_sos_invalid_request[1]",
+    "test_trigger_sos_invalid_request[2]",
+    "test_trigger_sos_invalid_request[3]"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "UOD",
+   "line": 9,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_trigger_sos_normal",
+    "test_trigger_sos_invalid_request[0]",
+    "test_trigger_sos_invalid_request[1]"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "UOD",
+   "line": 9,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_trigger_sos_normal",
+    "test_trigger_sos_invalid_request[2]",
+    "test_trigger_sos_invalid_request[3]"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 10,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_trigger_sos_invalid_request[0]",
+    "test_trigger_sos_invalid_request[1]",
+    "test_trigger_sos_invalid_request[2]",
+    "test_trigger_sos_invalid_request[3]"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 10,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_trigger_sos_invalid_request[0]",
+    "test_trigger_sos_invalid_request[1]",
+    "test_trigger_sos_invalid_request[2]",
+    "test_trigger_sos_invalid_request[3]"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 10,
+   "desc": "'Invalid SOS request' -> 'XXInvalid SOS requestXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_trigger_sos_invalid_request[0]",
+    "test_trigger_sos_invalid_request[1]",
+    "test_trigger_sos_invalid_request[2]",
+    "test_trigger_sos_invalid_request[3]"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 13,
+   "desc": "'ride_id' -> 'XXride_idXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_trigger_sos_normal"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 13,
+   "desc": "'user_id' -> 'XXuser_idXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_trigger_sos_normal"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 14,
+   "desc": "'user_type' -> 'XXuser_typeXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_trigger_sos_normal"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 14,
+   "desc": "'location' -> 'XXlocationXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_trigger_sos_normal"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 15,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_trigger_sos_normal"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 15,
+   "desc": "'resolved' -> 'XXresolvedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_trigger_sos_normal"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 15,
+   "desc": "'active' -> 'XXactiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_trigger_sos_normal"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 15,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_trigger_sos_normal"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "RVR",
+   "line": 17,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_trigger_sos_normal"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 17,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_trigger_sos_normal"
+   ]
+  }
+ ],
+ "mutants_generated": 17
+}

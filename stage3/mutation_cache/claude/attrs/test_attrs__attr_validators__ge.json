@@ -1,0 +1,54 @@
+{
+ "key": "b5414b47e2bfadbca3baf75a6a7a10d021e05304",
+ "module": "claude/attrs/test_attrs__attr_validators__ge.py",
+ "target": "attrs__attr.validators__ge",
+ "target_file": "research_projects/attrs/src/attr/validators.py",
+ "function": "ge",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_value_greater_than_bound_passes": "passed",
+  "test_value_equal_to_bound_passes": "passed",
+  "test_value_less_than_bound_raises": "passed",
+  "test_error_message_mentions_operator_and_bound": "passed",
+  "test_float_values": "passed",
+  "test_negative_bound": "passed",
+  "test_works_with_non_numeric_comparable": "passed",
+  "test_incomparable_type_raises_type_error": "passed",
+  "test_none_raises_type_error": "passed",
+  "test_validator_callable_directly": "passed",
+  "test_repr_contains_info": "passed",
+  "test_validators_with_same_bound_equal": "passed",
+  "test_missing_argument_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 521,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_value_less_than_bound_raises",
+    "test_error_message_mentions_operator_and_bound",
+    "test_float_values",
+    "test_negative_bound",
+    "test_works_with_non_numeric_comparable",
+    "test_incomparable_type_raises_type_error",
+    "test_none_raises_type_error",
+    "test_validator_callable_directly",
+    "test_repr_contains_info",
+    "test_validators_with_same_bound_equal"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 521,
+   "desc": "'>=' -> 'XX>=XX'",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 2
+}

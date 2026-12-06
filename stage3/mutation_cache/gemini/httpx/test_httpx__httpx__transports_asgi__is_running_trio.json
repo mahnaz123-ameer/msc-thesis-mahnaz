@@ -1,0 +1,130 @@
+{
+ "key": "6eab10870fc0c9e3a5d21d9d4c982ed05c1b87e1",
+ "module": "gemini/httpx/test_httpx__httpx__transports_asgi__is_running_trio.py",
+ "target": "httpx__httpx._transports.asgi__is_running_trio",
+ "target_file": "research_projects/httpx/httpx/_transports/asgi.py",
+ "function": "is_running_trio",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_is_running_trio_when_sniffio_missing": "passed",
+  "test_is_running_trio_true": "passed",
+  "test_is_running_trio_asyncio": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 36,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_is_running_trio_true",
+    "test_is_running_trio_asyncio"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 36,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_is_running_trio_true",
+    "test_is_running_trio_asyncio"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 36,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_is_running_trio_asyncio"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 36,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_is_running_trio_true"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 36,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 36,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_is_running_trio_true",
+    "test_is_running_trio_asyncio"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 36,
+   "desc": "'trio' -> 'XXtrioXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_is_running_trio_true"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 37,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_is_running_trio_true"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 37,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_is_running_trio_true"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "RVR",
+   "line": 41,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_is_running_trio_when_sniffio_missing",
+    "test_is_running_trio_asyncio"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 41,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_is_running_trio_when_sniffio_missing",
+    "test_is_running_trio_asyncio"
+   ]
+  }
+ ],
+ "mutants_generated": 11
+}

@@ -1,0 +1,306 @@
+{
+ "key": "8df6608aeeb14ec7de37585e9bc98e1158b8f9d2",
+ "module": "claude/05_ride_sharing/test_05_ride_sharing__rating__should_suspend_for_rating.py",
+ "target": "05_ride_sharing__rating__should_suspend_for_rating",
+ "target_file": "research_projects/05_ride_sharing/rating.py",
+ "function": "should_suspend_for_rating",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_low_rating_enough_ratings_suspends": "passed",
+  "test_good_rating_enough_ratings_not_suspended": "passed",
+  "test_low_rating_too_few_ratings_not_suspended": "passed",
+  "test_exactly_min_ratings_required_is_evaluated": "passed",
+  "test_one_below_min_ratings_required_not_suspended": "passed",
+  "test_rating_equal_to_min_rating_not_suspended": "passed",
+  "test_rating_just_below_min_rating_suspended": "passed",
+  "test_zero_ratings_not_suspended": "passed",
+  "test_custom_min_rating": "passed",
+  "test_custom_min_ratings_required": "passed",
+  "test_zero_min_ratings_required": "passed",
+  "test_negative_total_ratings_not_suspended": "passed",
+  "test_none_total_ratings_raises_type_error": "passed",
+  "test_none_avg_rating_with_enough_ratings_raises_type_error": "passed",
+  "test_none_avg_rating_with_few_ratings_returns_false": "passed",
+  "test_string_avg_rating_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 118,
+   "desc": "3.0 -> 4.0",
+   "status": "ok",
+   "killed_by": [
+    "test_rating_equal_to_min_rating_not_suspended"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 118,
+   "desc": "3.0 -> 2.0",
+   "status": "ok",
+   "killed_by": [
+    "test_low_rating_enough_ratings_suspends",
+    "test_exactly_min_ratings_required_is_evaluated",
+    "test_rating_just_below_min_rating_suspended",
+    "test_custom_min_ratings_required"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 118,
+   "desc": "10 -> 11",
+   "status": "ok",
+   "killed_by": [
+    "test_exactly_min_ratings_required_is_evaluated",
+    "test_custom_min_rating"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 118,
+   "desc": "10 -> 9",
+   "status": "ok",
+   "killed_by": [
+    "test_one_below_min_ratings_required_not_suspended"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "COI",
+   "line": 120,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_low_rating_enough_ratings_suspends",
+    "test_low_rating_too_few_ratings_not_suspended",
+    "test_exactly_min_ratings_required_is_evaluated",
+    "test_one_below_min_ratings_required_not_suspended",
+    "test_rating_just_below_min_rating_suspended",
+    "test_zero_ratings_not_suspended",
+    "test_custom_min_rating",
+    "test_custom_min_ratings_required",
+    "test_zero_min_ratings_required",
+    "test_negative_total_ratings_not_suspended",
+    "test_none_avg_rating_with_enough_ratings_raises_type_error",
+    "test_none_avg_rating_with_few_ratings_returns_false",
+    "test_string_avg_rating_raises_type_error"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 120,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_exactly_min_ratings_required_is_evaluated",
+    "test_custom_min_rating",
+    "test_custom_min_ratings_required",
+    "test_zero_min_ratings_required"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 120,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_low_rating_enough_ratings_suspends",
+    "test_low_rating_too_few_ratings_not_suspended",
+    "test_one_below_min_ratings_required_not_suspended",
+    "test_rating_just_below_min_rating_suspended",
+    "test_zero_ratings_not_suspended",
+    "test_custom_min_ratings_required",
+    "test_negative_total_ratings_not_suspended",
+    "test_none_avg_rating_with_enough_ratings_raises_type_error",
+    "test_none_avg_rating_with_few_ratings_returns_false",
+    "test_string_avg_rating_raises_type_error"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 120,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_low_rating_enough_ratings_suspends",
+    "test_low_rating_too_few_ratings_not_suspended",
+    "test_exactly_min_ratings_required_is_evaluated",
+    "test_one_below_min_ratings_required_not_suspended",
+    "test_rating_just_below_min_rating_suspended",
+    "test_zero_ratings_not_suspended",
+    "test_custom_min_rating",
+    "test_custom_min_ratings_required",
+    "test_zero_min_ratings_required",
+    "test_negative_total_ratings_not_suspended",
+    "test_none_avg_rating_with_enough_ratings_raises_type_error",
+    "test_none_avg_rating_with_few_ratings_returns_false",
+    "test_string_avg_rating_raises_type_error"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 120,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_low_rating_too_few_ratings_not_suspended",
+    "test_exactly_min_ratings_required_is_evaluated",
+    "test_one_below_min_ratings_required_not_suspended",
+    "test_zero_ratings_not_suspended",
+    "test_custom_min_rating",
+    "test_custom_min_ratings_required",
+    "test_zero_min_ratings_required",
+    "test_negative_total_ratings_not_suspended",
+    "test_none_total_ratings_raises_type_error",
+    "test_none_avg_rating_with_few_ratings_returns_false"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 120,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_low_rating_enough_ratings_suspends",
+    "test_rating_just_below_min_rating_suspended",
+    "test_none_total_ratings_raises_type_error",
+    "test_none_avg_rating_with_enough_ratings_raises_type_error",
+    "test_string_avg_rating_raises_type_error"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "RVR",
+   "line": 121,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_low_rating_too_few_ratings_not_suspended",
+    "test_one_below_min_ratings_required_not_suspended",
+    "test_zero_ratings_not_suspended",
+    "test_custom_min_ratings_required",
+    "test_negative_total_ratings_not_suspended",
+    "test_none_avg_rating_with_few_ratings_returns_false"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 121,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_low_rating_too_few_ratings_not_suspended",
+    "test_one_below_min_ratings_required_not_suspended",
+    "test_zero_ratings_not_suspended",
+    "test_custom_min_ratings_required",
+    "test_negative_total_ratings_not_suspended",
+    "test_none_avg_rating_with_few_ratings_returns_false"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "RVR",
+   "line": 122,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_low_rating_enough_ratings_suspends",
+    "test_good_rating_enough_ratings_not_suspended",
+    "test_exactly_min_ratings_required_is_evaluated",
+    "test_rating_equal_to_min_rating_not_suspended",
+    "test_rating_just_below_min_rating_suspended",
+    "test_custom_min_rating",
+    "test_custom_min_ratings_required",
+    "test_zero_min_ratings_required",
+    "test_none_avg_rating_with_enough_ratings_raises_type_error",
+    "test_string_avg_rating_raises_type_error"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 122,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_rating_equal_to_min_rating_not_suspended",
+    "test_custom_min_rating"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 122,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_low_rating_enough_ratings_suspends",
+    "test_good_rating_enough_ratings_not_suspended",
+    "test_exactly_min_ratings_required_is_evaluated",
+    "test_rating_just_below_min_rating_suspended",
+    "test_custom_min_rating",
+    "test_custom_min_ratings_required",
+    "test_zero_min_ratings_required"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 122,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_low_rating_enough_ratings_suspends",
+    "test_good_rating_enough_ratings_not_suspended",
+    "test_exactly_min_ratings_required_is_evaluated",
+    "test_rating_equal_to_min_rating_not_suspended",
+    "test_rating_just_below_min_rating_suspended",
+    "test_custom_min_rating",
+    "test_custom_min_ratings_required",
+    "test_zero_min_ratings_required"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "ROR",
+   "line": 122,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_low_rating_enough_ratings_suspends",
+    "test_exactly_min_ratings_required_is_evaluated",
+    "test_rating_equal_to_min_rating_not_suspended",
+    "test_rating_just_below_min_rating_suspended",
+    "test_custom_min_rating",
+    "test_custom_min_ratings_required",
+    "test_zero_min_ratings_required",
+    "test_none_avg_rating_with_enough_ratings_raises_type_error",
+    "test_string_avg_rating_raises_type_error"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 122,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_good_rating_enough_ratings_not_suspended",
+    "test_none_avg_rating_with_enough_ratings_raises_type_error",
+    "test_string_avg_rating_raises_type_error"
+   ]
+  }
+ ],
+ "mutants_generated": 18
+}

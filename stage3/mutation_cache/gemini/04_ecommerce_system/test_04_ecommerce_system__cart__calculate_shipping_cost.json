@@ -1,0 +1,637 @@
+{
+ "key": "6eb1d6353b5a849e79c47b6d0c25abf4b3263932",
+ "module": "gemini/04_ecommerce_system/test_04_ecommerce_system__cart__calculate_shipping_cost.py",
+ "target": "04_ecommerce_system__cart__calculate_shipping_cost",
+ "target_file": "research_projects/04_ecommerce_system/cart.py",
+ "function": "calculate_shipping_cost",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_default_zone_under_weight_limit": "passed",
+  "test_local_zone_under_weight_limit": "passed",
+  "test_domestic_zone_under_weight_limit": "passed",
+  "test_international_zone_under_weight_limit": "passed",
+  "test_local_zone_over_weight_limit": "passed",
+  "test_domestic_zone_over_weight_limit": "passed",
+  "test_international_zone_over_weight_limit": "passed",
+  "test_free_shipping_at_exact_subtotal_threshold": "passed",
+  "test_free_shipping_above_subtotal_threshold": "passed",
+  "test_just_below_free_shipping_threshold": "passed",
+  "test_exact_weight_threshold_no_surcharge": "passed",
+  "test_just_above_weight_threshold_rounding": "passed",
+  "test_zero_subtotal_and_zero_weight": "passed",
+  "test_negative_subtotal_applies_shipping": "passed",
+  "test_negative_weight_no_surcharge": "passed",
+  "test_unknown_zone_falls_back_to_local_rate": "passed",
+  "test_none_zone_falls_back_to_local_rate": "passed",
+  "test_invalid_subtotal_type_raises_type_error": "passed",
+  "test_none_subtotal_raises_type_error": "passed",
+  "test_invalid_weight_type_raises_type_error": "passed",
+  "test_none_weight_raises_type_error": "passed",
+  "test_unhashable_zone_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 82,
+   "desc": "'local' -> 'XXlocalXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "COI",
+   "line": 84,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_default_zone_under_weight_limit",
+    "test_local_zone_under_weight_limit",
+    "test_domestic_zone_under_weight_limit",
+    "test_international_zone_under_weight_limit",
+    "test_local_zone_over_weight_limit",
+    "test_domestic_zone_over_weight_limit",
+    "test_international_zone_over_weight_limit",
+    "test_free_shipping_at_exact_subtotal_threshold",
+    "test_free_shipping_above_subtotal_threshold",
+    "test_just_below_free_shipping_threshold",
+    "test_exact_weight_threshold_no_surcharge",
+    "test_just_above_weight_threshold_rounding",
+    "test_zero_subtotal_and_zero_weight",
+    "test_negative_subtotal_applies_shipping",
+    "test_negative_weight_no_surcharge",
+    "test_unknown_zone_falls_back_to_local_rate",
+    "test_none_zone_falls_back_to_local_rate",
+    "test_invalid_weight_type_raises_type_error",
+    "test_none_weight_raises_type_error",
+    "test_unhashable_zone_raises_type_error"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 84,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_default_zone_under_weight_limit",
+    "test_local_zone_under_weight_limit",
+    "test_domestic_zone_under_weight_limit",
+    "test_international_zone_under_weight_limit",
+    "test_local_zone_over_weight_limit",
+    "test_domestic_zone_over_weight_limit",
+    "test_international_zone_over_weight_limit",
+    "test_free_shipping_at_exact_subtotal_threshold",
+    "test_free_shipping_above_subtotal_threshold",
+    "test_just_below_free_shipping_threshold",
+    "test_exact_weight_threshold_no_surcharge",
+    "test_just_above_weight_threshold_rounding",
+    "test_zero_subtotal_and_zero_weight",
+    "test_negative_subtotal_applies_shipping",
+    "test_negative_weight_no_surcharge",
+    "test_unknown_zone_falls_back_to_local_rate",
+    "test_none_zone_falls_back_to_local_rate",
+    "test_invalid_weight_type_raises_type_error",
+    "test_none_weight_raises_type_error",
+    "test_unhashable_zone_raises_type_error"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 84,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_default_zone_under_weight_limit",
+    "test_local_zone_under_weight_limit",
+    "test_domestic_zone_under_weight_limit",
+    "test_international_zone_under_weight_limit",
+    "test_local_zone_over_weight_limit",
+    "test_domestic_zone_over_weight_limit",
+    "test_international_zone_over_weight_limit",
+    "test_free_shipping_above_subtotal_threshold",
+    "test_just_below_free_shipping_threshold",
+    "test_exact_weight_threshold_no_surcharge",
+    "test_just_above_weight_threshold_rounding",
+    "test_zero_subtotal_and_zero_weight",
+    "test_negative_subtotal_applies_shipping",
+    "test_negative_weight_no_surcharge",
+    "test_unknown_zone_falls_back_to_local_rate",
+    "test_none_zone_falls_back_to_local_rate",
+    "test_invalid_weight_type_raises_type_error",
+    "test_none_weight_raises_type_error",
+    "test_unhashable_zone_raises_type_error"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 84,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_free_shipping_at_exact_subtotal_threshold"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 84,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_free_shipping_above_subtotal_threshold",
+    "test_invalid_subtotal_type_raises_type_error",
+    "test_none_subtotal_raises_type_error"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 84,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_default_zone_under_weight_limit",
+    "test_local_zone_under_weight_limit",
+    "test_domestic_zone_under_weight_limit",
+    "test_international_zone_under_weight_limit",
+    "test_local_zone_over_weight_limit",
+    "test_domestic_zone_over_weight_limit",
+    "test_international_zone_over_weight_limit",
+    "test_free_shipping_at_exact_subtotal_threshold",
+    "test_just_below_free_shipping_threshold",
+    "test_exact_weight_threshold_no_surcharge",
+    "test_just_above_weight_threshold_rounding",
+    "test_zero_subtotal_and_zero_weight",
+    "test_negative_subtotal_applies_shipping",
+    "test_negative_weight_no_surcharge",
+    "test_unknown_zone_falls_back_to_local_rate",
+    "test_none_zone_falls_back_to_local_rate",
+    "test_invalid_subtotal_type_raises_type_error",
+    "test_none_subtotal_raises_type_error",
+    "test_invalid_weight_type_raises_type_error",
+    "test_none_weight_raises_type_error",
+    "test_unhashable_zone_raises_type_error"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 84,
+   "desc": "1000 -> 1001",
+   "status": "ok",
+   "killed_by": [
+    "test_free_shipping_at_exact_subtotal_threshold"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 84,
+   "desc": "1000 -> 999",
+   "status": "ok",
+   "killed_by": [
+    "test_just_below_free_shipping_threshold"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "RVR",
+   "line": 85,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_free_shipping_at_exact_subtotal_threshold",
+    "test_free_shipping_above_subtotal_threshold"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 85,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_free_shipping_at_exact_subtotal_threshold",
+    "test_free_shipping_above_subtotal_threshold"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 85,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_free_shipping_at_exact_subtotal_threshold",
+    "test_free_shipping_above_subtotal_threshold"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 86,
+   "desc": "'local' -> 'XXlocalXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 86,
+   "desc": "'domestic' -> 'XXdomesticXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_domestic_zone_under_weight_limit",
+    "test_domestic_zone_over_weight_limit",
+    "test_exact_weight_threshold_no_surcharge",
+    "test_negative_subtotal_applies_shipping"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 86,
+   "desc": "'international' -> 'XXinternationalXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_international_zone_under_weight_limit",
+    "test_international_zone_over_weight_limit"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 86,
+   "desc": "60 -> 61",
+   "status": "ok",
+   "killed_by": [
+    "test_default_zone_under_weight_limit",
+    "test_local_zone_under_weight_limit",
+    "test_local_zone_over_weight_limit",
+    "test_just_below_free_shipping_threshold",
+    "test_just_above_weight_threshold_rounding",
+    "test_zero_subtotal_and_zero_weight",
+    "test_negative_weight_no_surcharge"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 86,
+   "desc": "60 -> 59",
+   "status": "ok",
+   "killed_by": [
+    "test_default_zone_under_weight_limit",
+    "test_local_zone_under_weight_limit",
+    "test_local_zone_over_weight_limit",
+    "test_just_below_free_shipping_threshold",
+    "test_just_above_weight_threshold_rounding",
+    "test_zero_subtotal_and_zero_weight",
+    "test_negative_weight_no_surcharge"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 86,
+   "desc": "120 -> 121",
+   "status": "ok",
+   "killed_by": [
+    "test_domestic_zone_under_weight_limit",
+    "test_domestic_zone_over_weight_limit",
+    "test_exact_weight_threshold_no_surcharge",
+    "test_negative_subtotal_applies_shipping"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 86,
+   "desc": "120 -> 119",
+   "status": "ok",
+   "killed_by": [
+    "test_domestic_zone_under_weight_limit",
+    "test_domestic_zone_over_weight_limit",
+    "test_exact_weight_threshold_no_surcharge",
+    "test_negative_subtotal_applies_shipping"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 86,
+   "desc": "500 -> 501",
+   "status": "ok",
+   "killed_by": [
+    "test_international_zone_under_weight_limit",
+    "test_international_zone_over_weight_limit"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 86,
+   "desc": "500 -> 499",
+   "status": "ok",
+   "killed_by": [
+    "test_international_zone_under_weight_limit",
+    "test_international_zone_over_weight_limit"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 87,
+   "desc": "60 -> 61",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_zone_falls_back_to_local_rate",
+    "test_none_zone_falls_back_to_local_rate"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 87,
+   "desc": "60 -> 59",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_zone_falls_back_to_local_rate",
+    "test_none_zone_falls_back_to_local_rate"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "COI",
+   "line": 88,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_default_zone_under_weight_limit",
+    "test_local_zone_under_weight_limit",
+    "test_domestic_zone_under_weight_limit",
+    "test_international_zone_under_weight_limit",
+    "test_local_zone_over_weight_limit",
+    "test_domestic_zone_over_weight_limit",
+    "test_international_zone_over_weight_limit",
+    "test_just_above_weight_threshold_rounding",
+    "test_zero_subtotal_and_zero_weight",
+    "test_negative_subtotal_applies_shipping",
+    "test_negative_weight_no_surcharge",
+    "test_unknown_zone_falls_back_to_local_rate",
+    "test_none_zone_falls_back_to_local_rate"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "ROR",
+   "line": 88,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_default_zone_under_weight_limit",
+    "test_local_zone_under_weight_limit",
+    "test_domestic_zone_under_weight_limit",
+    "test_international_zone_under_weight_limit",
+    "test_local_zone_over_weight_limit",
+    "test_domestic_zone_over_weight_limit",
+    "test_international_zone_over_weight_limit",
+    "test_just_above_weight_threshold_rounding",
+    "test_zero_subtotal_and_zero_weight",
+    "test_negative_subtotal_applies_shipping",
+    "test_negative_weight_no_surcharge",
+    "test_unknown_zone_falls_back_to_local_rate",
+    "test_none_zone_falls_back_to_local_rate"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "ROR",
+   "line": 88,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_default_zone_under_weight_limit",
+    "test_local_zone_under_weight_limit",
+    "test_domestic_zone_under_weight_limit",
+    "test_international_zone_under_weight_limit",
+    "test_local_zone_over_weight_limit",
+    "test_domestic_zone_over_weight_limit",
+    "test_international_zone_over_weight_limit",
+    "test_just_above_weight_threshold_rounding",
+    "test_zero_subtotal_and_zero_weight",
+    "test_negative_subtotal_applies_shipping",
+    "test_negative_weight_no_surcharge",
+    "test_unknown_zone_falls_back_to_local_rate",
+    "test_none_zone_falls_back_to_local_rate"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "ROR",
+   "line": 88,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m027",
+   "op": "ROR",
+   "line": 88,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_local_zone_over_weight_limit",
+    "test_domestic_zone_over_weight_limit",
+    "test_international_zone_over_weight_limit",
+    "test_just_above_weight_threshold_rounding",
+    "test_none_zone_falls_back_to_local_rate",
+    "test_invalid_weight_type_raises_type_error",
+    "test_none_weight_raises_type_error"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "ROR",
+   "line": 88,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_default_zone_under_weight_limit",
+    "test_local_zone_under_weight_limit",
+    "test_domestic_zone_under_weight_limit",
+    "test_international_zone_under_weight_limit",
+    "test_zero_subtotal_and_zero_weight",
+    "test_negative_subtotal_applies_shipping",
+    "test_negative_weight_no_surcharge",
+    "test_unknown_zone_falls_back_to_local_rate"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "CRP",
+   "line": 88,
+   "desc": "5 -> 6",
+   "status": "ok",
+   "killed_by": [
+    "test_just_above_weight_threshold_rounding",
+    "test_none_zone_falls_back_to_local_rate"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "CRP",
+   "line": 88,
+   "desc": "5 -> 4",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m031",
+   "op": "ASR",
+   "line": 89,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_local_zone_over_weight_limit",
+    "test_domestic_zone_over_weight_limit",
+    "test_international_zone_over_weight_limit",
+    "test_just_above_weight_threshold_rounding",
+    "test_none_zone_falls_back_to_local_rate"
+   ]
+  },
+  {
+   "id": "m032",
+   "op": "AOR",
+   "line": 89,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_local_zone_over_weight_limit",
+    "test_domestic_zone_over_weight_limit",
+    "test_international_zone_over_weight_limit",
+    "test_just_above_weight_threshold_rounding",
+    "test_none_zone_falls_back_to_local_rate"
+   ]
+  },
+  {
+   "id": "m033",
+   "op": "AOR",
+   "line": 89,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_local_zone_over_weight_limit",
+    "test_domestic_zone_over_weight_limit",
+    "test_international_zone_over_weight_limit",
+    "test_just_above_weight_threshold_rounding",
+    "test_none_zone_falls_back_to_local_rate"
+   ]
+  },
+  {
+   "id": "m034",
+   "op": "CRP",
+   "line": 89,
+   "desc": "5 -> 6",
+   "status": "ok",
+   "killed_by": [
+    "test_local_zone_over_weight_limit",
+    "test_domestic_zone_over_weight_limit",
+    "test_international_zone_over_weight_limit",
+    "test_just_above_weight_threshold_rounding",
+    "test_none_zone_falls_back_to_local_rate"
+   ]
+  },
+  {
+   "id": "m035",
+   "op": "CRP",
+   "line": 89,
+   "desc": "5 -> 4",
+   "status": "ok",
+   "killed_by": [
+    "test_local_zone_over_weight_limit",
+    "test_domestic_zone_over_weight_limit",
+    "test_international_zone_over_weight_limit",
+    "test_just_above_weight_threshold_rounding",
+    "test_none_zone_falls_back_to_local_rate"
+   ]
+  },
+  {
+   "id": "m036",
+   "op": "CRP",
+   "line": 89,
+   "desc": "20 -> 21",
+   "status": "ok",
+   "killed_by": [
+    "test_local_zone_over_weight_limit",
+    "test_domestic_zone_over_weight_limit",
+    "test_international_zone_over_weight_limit",
+    "test_just_above_weight_threshold_rounding",
+    "test_none_zone_falls_back_to_local_rate"
+   ]
+  },
+  {
+   "id": "m037",
+   "op": "CRP",
+   "line": 89,
+   "desc": "20 -> 19",
+   "status": "ok",
+   "killed_by": [
+    "test_local_zone_over_weight_limit",
+    "test_domestic_zone_over_weight_limit",
+    "test_international_zone_over_weight_limit",
+    "test_just_above_weight_threshold_rounding",
+    "test_none_zone_falls_back_to_local_rate"
+   ]
+  },
+  {
+   "id": "m038",
+   "op": "RVR",
+   "line": 90,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_default_zone_under_weight_limit",
+    "test_local_zone_under_weight_limit",
+    "test_domestic_zone_under_weight_limit",
+    "test_international_zone_under_weight_limit",
+    "test_local_zone_over_weight_limit",
+    "test_domestic_zone_over_weight_limit",
+    "test_international_zone_over_weight_limit",
+    "test_just_below_free_shipping_threshold",
+    "test_exact_weight_threshold_no_surcharge",
+    "test_just_above_weight_threshold_rounding",
+    "test_zero_subtotal_and_zero_weight",
+    "test_negative_subtotal_applies_shipping",
+    "test_negative_weight_no_surcharge",
+    "test_unknown_zone_falls_back_to_local_rate",
+    "test_none_zone_falls_back_to_local_rate"
+   ]
+  },
+  {
+   "id": "m039",
+   "op": "CRP",
+   "line": 90,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_just_above_weight_threshold_rounding"
+   ]
+  },
+  {
+   "id": "m040",
+   "op": "CRP",
+   "line": 90,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_just_above_weight_threshold_rounding"
+   ]
+  }
+ ],
+ "mutants_generated": 41
+}

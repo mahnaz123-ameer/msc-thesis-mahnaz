@@ -1,0 +1,502 @@
+{
+ "key": "614a79ba7071c02f00c573154ebce9cf8a9db1a8",
+ "module": "claude/01_university_management/test_01_university_management__grades__calculate_sgpa.py",
+ "target": "01_university_management__grades__calculate_sgpa",
+ "target_file": "research_projects/01_university_management/grades.py",
+ "function": "calculate_sgpa",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_empty_list_returns_zero": "passed",
+  "test_none_courses_returns_zero": "passed",
+  "test_perfect_marks_give_max_gpa": "passed",
+  "test_failing_marks_give_zero_gpa": "passed",
+  "test_single_course_equals_its_grade_point": "passed",
+  "test_same_marks_any_credits_same_result": "passed",
+  "test_result_between_min_and_max": "passed",
+  "test_weighted_by_credits": "passed",
+  "test_mixed_pass_fail_weighted": "passed",
+  "test_rounded_to_two_decimals": "passed",
+  "test_higher_marks_not_lower_gpa": "passed",
+  "test_zero_credits_returns_none": "passed",
+  "test_negative_credits_returns_none": "passed",
+  "test_invalid_marks_above_100_returns_none": "passed",
+  "test_invalid_negative_marks_returns_none": "passed",
+  "test_return_type_float": "passed",
+  "test_malformed_course_tuple_raises_value_error": "passed",
+  "test_string_credits_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "UOD",
+   "line": 58,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_none_courses_returns_zero",
+    "test_perfect_marks_give_max_gpa",
+    "test_weighted_by_credits",
+    "test_mixed_pass_fail_weighted",
+    "test_rounded_to_two_decimals",
+    "test_zero_credits_returns_none",
+    "test_negative_credits_returns_none",
+    "test_invalid_marks_above_100_returns_none",
+    "test_invalid_negative_marks_returns_none",
+    "test_malformed_course_tuple_raises_value_error",
+    "test_string_credits_raises_type_error"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "RVR",
+   "line": 59,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_list_returns_zero",
+    "test_none_courses_returns_zero"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 59,
+   "desc": "0.0 -> 1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_list_returns_zero",
+    "test_none_courses_returns_zero"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 59,
+   "desc": "0.0 -> -1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_list_returns_zero",
+    "test_none_courses_returns_zero"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 60,
+   "desc": "0.0 -> 1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_perfect_marks_give_max_gpa",
+    "test_failing_marks_give_zero_gpa",
+    "test_single_course_equals_its_grade_point",
+    "test_same_marks_any_credits_same_result",
+    "test_mixed_pass_fail_weighted",
+    "test_rounded_to_two_decimals"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 60,
+   "desc": "0.0 -> -1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_perfect_marks_give_max_gpa",
+    "test_failing_marks_give_zero_gpa",
+    "test_single_course_equals_its_grade_point",
+    "test_same_marks_any_credits_same_result",
+    "test_mixed_pass_fail_weighted",
+    "test_rounded_to_two_decimals"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 61,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_perfect_marks_give_max_gpa",
+    "test_single_course_equals_its_grade_point",
+    "test_same_marks_any_credits_same_result",
+    "test_mixed_pass_fail_weighted",
+    "test_rounded_to_two_decimals"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 61,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_perfect_marks_give_max_gpa",
+    "test_single_course_equals_its_grade_point",
+    "test_same_marks_any_credits_same_result",
+    "test_mixed_pass_fail_weighted",
+    "test_rounded_to_two_decimals"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "COI",
+   "line": 64,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_perfect_marks_give_max_gpa",
+    "test_failing_marks_give_zero_gpa",
+    "test_result_between_min_and_max",
+    "test_weighted_by_credits",
+    "test_mixed_pass_fail_weighted",
+    "test_rounded_to_two_decimals",
+    "test_higher_marks_not_lower_gpa",
+    "test_zero_credits_returns_none",
+    "test_invalid_marks_above_100_returns_none",
+    "test_invalid_negative_marks_returns_none",
+    "test_return_type_float"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "LCR",
+   "line": 64,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_credits_returns_none",
+    "test_negative_credits_returns_none",
+    "test_invalid_marks_above_100_returns_none",
+    "test_invalid_negative_marks_returns_none"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 64,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": [
+    "test_perfect_marks_give_max_gpa",
+    "test_failing_marks_give_zero_gpa",
+    "test_result_between_min_and_max",
+    "test_weighted_by_credits",
+    "test_mixed_pass_fail_weighted",
+    "test_rounded_to_two_decimals",
+    "test_higher_marks_not_lower_gpa",
+    "test_invalid_marks_above_100_returns_none",
+    "test_invalid_negative_marks_returns_none",
+    "test_return_type_float",
+    "test_string_credits_raises_type_error"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 64,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_credits_returns_none"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 64,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_perfect_marks_give_max_gpa",
+    "test_failing_marks_give_zero_gpa",
+    "test_result_between_min_and_max",
+    "test_weighted_by_credits",
+    "test_mixed_pass_fail_weighted",
+    "test_rounded_to_two_decimals",
+    "test_higher_marks_not_lower_gpa",
+    "test_zero_credits_returns_none",
+    "test_return_type_float"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 64,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_perfect_marks_give_max_gpa",
+    "test_failing_marks_give_zero_gpa",
+    "test_result_between_min_and_max",
+    "test_weighted_by_credits",
+    "test_mixed_pass_fail_weighted",
+    "test_rounded_to_two_decimals",
+    "test_higher_marks_not_lower_gpa",
+    "test_return_type_float"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 64,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_credits_returns_none"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 64,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_perfect_marks_give_max_gpa",
+    "test_failing_marks_give_zero_gpa",
+    "test_result_between_min_and_max",
+    "test_weighted_by_credits",
+    "test_mixed_pass_fail_weighted",
+    "test_rounded_to_two_decimals",
+    "test_higher_marks_not_lower_gpa",
+    "test_zero_credits_returns_none",
+    "test_return_type_float",
+    "test_string_credits_raises_type_error"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 64,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_single_course_equals_its_grade_point",
+    "test_same_marks_any_credits_same_result",
+    "test_weighted_by_credits",
+    "test_mixed_pass_fail_weighted",
+    "test_rounded_to_two_decimals",
+    "test_return_type_float"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 64,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_credits_returns_none"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ASR",
+   "line": 66,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_perfect_marks_give_max_gpa",
+    "test_result_between_min_and_max",
+    "test_weighted_by_credits",
+    "test_mixed_pass_fail_weighted",
+    "test_rounded_to_two_decimals",
+    "test_higher_marks_not_lower_gpa"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "AOR",
+   "line": 66,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_perfect_marks_give_max_gpa",
+    "test_single_course_equals_its_grade_point",
+    "test_same_marks_any_credits_same_result",
+    "test_weighted_by_credits",
+    "test_mixed_pass_fail_weighted"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "ASR",
+   "line": 67,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_perfect_marks_give_max_gpa",
+    "test_result_between_min_and_max",
+    "test_weighted_by_credits",
+    "test_mixed_pass_fail_weighted",
+    "test_rounded_to_two_decimals",
+    "test_higher_marks_not_lower_gpa"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "COI",
+   "line": 68,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_perfect_marks_give_max_gpa",
+    "test_weighted_by_credits",
+    "test_mixed_pass_fail_weighted",
+    "test_rounded_to_two_decimals"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "ROR",
+   "line": 68,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m023",
+   "op": "ROR",
+   "line": 68,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m024",
+   "op": "ROR",
+   "line": 68,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_perfect_marks_give_max_gpa",
+    "test_weighted_by_credits",
+    "test_mixed_pass_fail_weighted",
+    "test_rounded_to_two_decimals"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "ROR",
+   "line": 68,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_perfect_marks_give_max_gpa",
+    "test_weighted_by_credits",
+    "test_mixed_pass_fail_weighted",
+    "test_rounded_to_two_decimals"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "ROR",
+   "line": 68,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_perfect_marks_give_max_gpa",
+    "test_weighted_by_credits",
+    "test_mixed_pass_fail_weighted",
+    "test_rounded_to_two_decimals"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 68,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_single_course_equals_its_grade_point",
+    "test_same_marks_any_credits_same_result"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 68,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m029",
+   "op": "RVR",
+   "line": 69,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m030",
+   "op": "CRP",
+   "line": 69,
+   "desc": "0.0 -> 1.0",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m031",
+   "op": "CRP",
+   "line": 69,
+   "desc": "0.0 -> -1.0",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m032",
+   "op": "RVR",
+   "line": 70,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_perfect_marks_give_max_gpa",
+    "test_failing_marks_give_zero_gpa",
+    "test_result_between_min_and_max",
+    "test_weighted_by_credits",
+    "test_mixed_pass_fail_weighted",
+    "test_rounded_to_two_decimals",
+    "test_higher_marks_not_lower_gpa",
+    "test_return_type_float"
+   ]
+  },
+  {
+   "id": "m033",
+   "op": "AOR",
+   "line": 70,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_perfect_marks_give_max_gpa",
+    "test_single_course_equals_its_grade_point",
+    "test_same_marks_any_credits_same_result",
+    "test_result_between_min_and_max",
+    "test_mixed_pass_fail_weighted",
+    "test_rounded_to_two_decimals"
+   ]
+  },
+  {
+   "id": "m034",
+   "op": "CRP",
+   "line": 70,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_rounded_to_two_decimals"
+   ]
+  },
+  {
+   "id": "m035",
+   "op": "CRP",
+   "line": 70,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_rounded_to_two_decimals"
+   ]
+  }
+ ],
+ "mutants_generated": 36
+}

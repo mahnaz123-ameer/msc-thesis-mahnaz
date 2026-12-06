@@ -1,0 +1,326 @@
+{
+ "key": "c49dd8e806f346ba32d5a8123ec83b42c3a4ffe7",
+ "module": "claude/05_ride_sharing/test_05_ride_sharing__rating__get_highly_rated_drivers.py",
+ "target": "05_ride_sharing__rating__get_highly_rated_drivers",
+ "target_file": "research_projects/05_ride_sharing/rating.py",
+ "function": "get_highly_rated_drivers",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_driver_meets_criteria": "passed",
+  "test_insufficient_rides_excluded": "passed",
+  "test_low_rating_excluded": "passed",
+  "test_exact_min_rating_included": "passed",
+  "test_sorted_by_rating_desc": "passed",
+  "test_driver_without_ratings_excluded_by_default": "passed",
+  "test_driver_without_ratings_included_when_min_rides_zero": "passed",
+  "test_custom_thresholds": "passed",
+  "test_rider_ratings_ignored": "passed",
+  "test_drivers_not_in_dict_ignored": "passed",
+  "test_empty_drivers": "passed",
+  "test_drivers_can_be_list": "passed",
+  "test_none_ratings_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 89,
+   "desc": "4.5 -> 5.5",
+   "status": "ok",
+   "killed_by": [
+    "test_driver_meets_criteria",
+    "test_exact_min_rating_included",
+    "test_sorted_by_rating_desc",
+    "test_driver_without_ratings_included_when_min_rides_zero",
+    "test_drivers_can_be_list"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 89,
+   "desc": "4.5 -> 3.5",
+   "status": "ok",
+   "killed_by": [
+    "test_low_rating_excluded"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 89,
+   "desc": "20 -> 21",
+   "status": "ok",
+   "killed_by": [
+    "test_driver_meets_criteria",
+    "test_exact_min_rating_included",
+    "test_sorted_by_rating_desc",
+    "test_drivers_can_be_list"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 89,
+   "desc": "20 -> 19",
+   "status": "ok",
+   "killed_by": [
+    "test_insufficient_rides_excluded"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 93,
+   "desc": "'driver' -> 'XXdriverXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_low_rating_excluded",
+    "test_exact_min_rating_included",
+    "test_sorted_by_rating_desc",
+    "test_custom_thresholds"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 94,
+   "desc": "'driver' -> 'XXdriverXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_driver_meets_criteria",
+    "test_exact_min_rating_included",
+    "test_sorted_by_rating_desc",
+    "test_custom_thresholds",
+    "test_drivers_can_be_list"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "COI",
+   "line": 95,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_driver_meets_criteria",
+    "test_insufficient_rides_excluded",
+    "test_low_rating_excluded",
+    "test_exact_min_rating_included",
+    "test_sorted_by_rating_desc",
+    "test_driver_without_ratings_excluded_by_default",
+    "test_driver_without_ratings_included_when_min_rides_zero",
+    "test_custom_thresholds",
+    "test_rider_ratings_ignored",
+    "test_drivers_not_in_dict_ignored",
+    "test_drivers_can_be_list"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "LCR",
+   "line": 95,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_insufficient_rides_excluded",
+    "test_low_rating_excluded",
+    "test_driver_without_ratings_excluded_by_default",
+    "test_rider_ratings_ignored",
+    "test_drivers_not_in_dict_ignored"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 95,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_driver_meets_criteria",
+    "test_low_rating_excluded",
+    "test_exact_min_rating_included",
+    "test_sorted_by_rating_desc",
+    "test_driver_without_ratings_included_when_min_rides_zero",
+    "test_custom_thresholds",
+    "test_drivers_can_be_list"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 95,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_driver_meets_criteria",
+    "test_low_rating_excluded",
+    "test_sorted_by_rating_desc",
+    "test_driver_without_ratings_included_when_min_rides_zero",
+    "test_drivers_can_be_list"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 95,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_exact_min_rating_included",
+    "test_sorted_by_rating_desc",
+    "test_custom_thresholds"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 95,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_driver_meets_criteria",
+    "test_sorted_by_rating_desc",
+    "test_driver_without_ratings_included_when_min_rides_zero",
+    "test_drivers_can_be_list"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 95,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_low_rating_excluded",
+    "test_exact_min_rating_included",
+    "test_sorted_by_rating_desc",
+    "test_custom_thresholds"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 95,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_driver_meets_criteria",
+    "test_insufficient_rides_excluded",
+    "test_exact_min_rating_included",
+    "test_sorted_by_rating_desc",
+    "test_driver_without_ratings_excluded_by_default",
+    "test_driver_without_ratings_included_when_min_rides_zero",
+    "test_custom_thresholds",
+    "test_rider_ratings_ignored",
+    "test_drivers_not_in_dict_ignored",
+    "test_drivers_can_be_list"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 95,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_insufficient_rides_excluded",
+    "test_driver_without_ratings_excluded_by_default",
+    "test_rider_ratings_ignored",
+    "test_drivers_not_in_dict_ignored"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 95,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_driver_meets_criteria",
+    "test_exact_min_rating_included",
+    "test_sorted_by_rating_desc",
+    "test_driver_without_ratings_included_when_min_rides_zero",
+    "test_custom_thresholds",
+    "test_drivers_can_be_list"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "ROR",
+   "line": 95,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 95,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_driver_meets_criteria",
+    "test_insufficient_rides_excluded",
+    "test_exact_min_rating_included",
+    "test_sorted_by_rating_desc",
+    "test_driver_without_ratings_excluded_by_default",
+    "test_driver_without_ratings_included_when_min_rides_zero",
+    "test_custom_thresholds",
+    "test_rider_ratings_ignored",
+    "test_drivers_not_in_dict_ignored",
+    "test_drivers_can_be_list"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "RVR",
+   "line": 97,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_driver_meets_criteria",
+    "test_insufficient_rides_excluded",
+    "test_low_rating_excluded",
+    "test_exact_min_rating_included",
+    "test_sorted_by_rating_desc",
+    "test_driver_without_ratings_excluded_by_default",
+    "test_driver_without_ratings_included_when_min_rides_zero",
+    "test_custom_thresholds",
+    "test_rider_ratings_ignored",
+    "test_drivers_not_in_dict_ignored",
+    "test_empty_drivers",
+    "test_drivers_can_be_list"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 97,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_sorted_by_rating_desc"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 97,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 97,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_sorted_by_rating_desc"
+   ]
+  }
+ ],
+ "mutants_generated": 22
+}

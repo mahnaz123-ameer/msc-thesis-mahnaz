@@ -1,0 +1,470 @@
+{
+ "key": "596fd02ab9740a25666f3b41dd564c6425ca55e5",
+ "module": "claude/requests/test_requests__requests_utils__parse_dict_header.py",
+ "target": "requests__requests.utils__parse_dict_header",
+ "target_file": "research_projects/requests/src/requests/utils.py",
+ "function": "parse_dict_header",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_quoted_values": "passed",
+  "test_key_without_value": "passed",
+  "test_unquoted_value": "passed",
+  "test_mixed": "passed",
+  "test_empty_string": "passed",
+  "test_empty_quoted_value": "passed",
+  "test_value_with_equals": "passed",
+  "test_quoted_value_containing_comma": "passed",
+  "test_escaped_quote_in_value": "passed",
+  "test_empty_value_unquoted": "passed",
+  "test_duplicate_keys_last_wins": "passed",
+  "test_digest_auth_header": "passed",
+  "test_non_string_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 464,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_quoted_values",
+    "test_key_without_value",
+    "test_unquoted_value",
+    "test_mixed",
+    "test_empty_quoted_value",
+    "test_value_with_equals",
+    "test_quoted_value_containing_comma",
+    "test_escaped_quote_in_value",
+    "test_empty_value_unquoted",
+    "test_duplicate_keys_last_wins",
+    "test_digest_auth_header"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 464,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_quoted_values",
+    "test_key_without_value",
+    "test_unquoted_value",
+    "test_mixed",
+    "test_empty_quoted_value",
+    "test_value_with_equals",
+    "test_quoted_value_containing_comma",
+    "test_escaped_quote_in_value",
+    "test_empty_value_unquoted",
+    "test_duplicate_keys_last_wins",
+    "test_digest_auth_header"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 464,
+   "desc": "'=' -> 'XX=XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_quoted_values",
+    "test_unquoted_value",
+    "test_mixed",
+    "test_empty_quoted_value",
+    "test_value_with_equals",
+    "test_quoted_value_containing_comma",
+    "test_escaped_quote_in_value",
+    "test_empty_value_unquoted",
+    "test_duplicate_keys_last_wins",
+    "test_digest_auth_header"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "BCR",
+   "line": 466,
+   "desc": "Continue -> Break",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 467,
+   "desc": "'=' -> 'XX=XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_quoted_values",
+    "test_unquoted_value",
+    "test_mixed",
+    "test_empty_quoted_value",
+    "test_value_with_equals",
+    "test_quoted_value_containing_comma",
+    "test_escaped_quote_in_value",
+    "test_empty_value_unquoted",
+    "test_duplicate_keys_last_wins",
+    "test_digest_auth_header"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 467,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_value_with_equals"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 467,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_quoted_values",
+    "test_unquoted_value",
+    "test_mixed",
+    "test_empty_quoted_value",
+    "test_value_with_equals",
+    "test_quoted_value_containing_comma",
+    "test_escaped_quote_in_value",
+    "test_empty_value_unquoted",
+    "test_duplicate_keys_last_wins",
+    "test_digest_auth_header"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "COI",
+   "line": 468,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_quoted_values",
+    "test_unquoted_value",
+    "test_mixed",
+    "test_empty_quoted_value",
+    "test_value_with_equals",
+    "test_quoted_value_containing_comma",
+    "test_escaped_quote_in_value",
+    "test_duplicate_keys_last_wins",
+    "test_digest_auth_header"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 468,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_quoted_values",
+    "test_mixed",
+    "test_empty_quoted_value",
+    "test_quoted_value_containing_comma",
+    "test_escaped_quote_in_value",
+    "test_digest_auth_header"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 468,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 468,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_quoted_values",
+    "test_mixed",
+    "test_empty_quoted_value",
+    "test_quoted_value_containing_comma",
+    "test_escaped_quote_in_value",
+    "test_digest_auth_header"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 468,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 468,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_quoted_values",
+    "test_mixed",
+    "test_empty_quoted_value",
+    "test_quoted_value_containing_comma",
+    "test_escaped_quote_in_value",
+    "test_digest_auth_header"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 468,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_quoted_values",
+    "test_mixed",
+    "test_empty_quoted_value",
+    "test_quoted_value_containing_comma",
+    "test_escaped_quote_in_value",
+    "test_digest_auth_header"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 468,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 468,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_quoted_values",
+    "test_unquoted_value",
+    "test_mixed",
+    "test_empty_quoted_value",
+    "test_quoted_value_containing_comma",
+    "test_escaped_quote_in_value",
+    "test_duplicate_keys_last_wins",
+    "test_digest_auth_header"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "ROR",
+   "line": 468,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_unquoted_value",
+    "test_quoted_value_containing_comma",
+    "test_duplicate_keys_last_wins"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 468,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_quoted_values",
+    "test_unquoted_value",
+    "test_mixed",
+    "test_empty_quoted_value",
+    "test_quoted_value_containing_comma",
+    "test_escaped_quote_in_value",
+    "test_duplicate_keys_last_wins",
+    "test_digest_auth_header"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 468,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_quoted_values",
+    "test_mixed",
+    "test_empty_quoted_value",
+    "test_quoted_value_containing_comma",
+    "test_escaped_quote_in_value",
+    "test_digest_auth_header"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 468,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_quoted_values",
+    "test_mixed",
+    "test_empty_quoted_value",
+    "test_quoted_value_containing_comma",
+    "test_escaped_quote_in_value",
+    "test_digest_auth_header"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "UOD",
+   "line": 468,
+   "desc": "remove USub",
+   "status": "ok",
+   "killed_by": [
+    "test_quoted_values",
+    "test_mixed",
+    "test_quoted_value_containing_comma",
+    "test_escaped_quote_in_value",
+    "test_digest_auth_header"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 468,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_quoted_values",
+    "test_mixed",
+    "test_empty_quoted_value",
+    "test_quoted_value_containing_comma",
+    "test_escaped_quote_in_value",
+    "test_digest_auth_header"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 468,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_quoted_values",
+    "test_mixed",
+    "test_empty_quoted_value",
+    "test_quoted_value_containing_comma",
+    "test_escaped_quote_in_value",
+    "test_digest_auth_header"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 468,
+   "desc": "'\"' -> 'XX\"XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_quoted_values",
+    "test_mixed",
+    "test_empty_quoted_value",
+    "test_quoted_value_containing_comma",
+    "test_escaped_quote_in_value",
+    "test_digest_auth_header"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 469,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_quoted_values",
+    "test_mixed",
+    "test_quoted_value_containing_comma",
+    "test_escaped_quote_in_value",
+    "test_digest_auth_header"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 469,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_quoted_values",
+    "test_mixed",
+    "test_quoted_value_containing_comma",
+    "test_escaped_quote_in_value",
+    "test_digest_auth_header"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "UOD",
+   "line": 469,
+   "desc": "remove USub",
+   "status": "ok",
+   "killed_by": [
+    "test_quoted_values",
+    "test_mixed",
+    "test_quoted_value_containing_comma",
+    "test_escaped_quote_in_value",
+    "test_digest_auth_header"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 469,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_quoted_values",
+    "test_mixed",
+    "test_quoted_value_containing_comma",
+    "test_escaped_quote_in_value",
+    "test_digest_auth_header"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 469,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_quoted_values",
+    "test_mixed",
+    "test_quoted_value_containing_comma",
+    "test_escaped_quote_in_value",
+    "test_digest_auth_header"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "RVR",
+   "line": 471,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_quoted_values",
+    "test_key_without_value",
+    "test_unquoted_value",
+    "test_mixed",
+    "test_empty_string",
+    "test_empty_quoted_value",
+    "test_value_with_equals",
+    "test_quoted_value_containing_comma",
+    "test_escaped_quote_in_value",
+    "test_empty_value_unquoted",
+    "test_duplicate_keys_last_wins",
+    "test_digest_auth_header"
+   ]
+  }
+ ],
+ "mutants_generated": 30
+}

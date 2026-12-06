@@ -1,0 +1,603 @@
+{
+ "key": "a8a9fb3e1dba7e82e91ae8680934d0d1c062cafa",
+ "module": "claude/04_ecommerce_system/test_04_ecommerce_system__cart__calculate_shipping_cost.py",
+ "target": "04_ecommerce_system__cart__calculate_shipping_cost",
+ "target_file": "research_projects/04_ecommerce_system/cart.py",
+ "function": "calculate_shipping_cost",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_free_shipping_at_threshold": "passed",
+  "test_free_shipping_above_threshold": "passed",
+  "test_just_below_threshold_charged": "passed",
+  "test_default_zone_local": "passed",
+  "test_zone_rates[0]": "passed",
+  "test_zone_rates[1]": "passed",
+  "test_zone_rates[2]": "passed",
+  "test_unknown_zone_falls_back_to_local": "passed",
+  "test_zone_case_sensitive": "passed",
+  "test_weight_exactly_5_no_surcharge": "passed",
+  "test_weight_surcharge": "passed",
+  "test_weight_surcharge_domestic": "passed",
+  "test_fractional_weight_surcharge": "passed",
+  "test_fractional_rounding": "passed",
+  "test_zero_weight": "passed",
+  "test_negative_subtotal_charged": "passed",
+  "test_none_subtotal_raises": "passed",
+  "test_none_weight_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 82,
+   "desc": "'local' -> 'XXlocalXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "COI",
+   "line": 84,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_free_shipping_at_threshold",
+    "test_free_shipping_above_threshold",
+    "test_just_below_threshold_charged",
+    "test_default_zone_local",
+    "test_zone_rates[0]",
+    "test_zone_rates[1]",
+    "test_zone_rates[2]",
+    "test_unknown_zone_falls_back_to_local",
+    "test_zone_case_sensitive",
+    "test_weight_exactly_5_no_surcharge",
+    "test_weight_surcharge",
+    "test_weight_surcharge_domestic",
+    "test_fractional_weight_surcharge",
+    "test_fractional_rounding",
+    "test_zero_weight",
+    "test_negative_subtotal_charged",
+    "test_none_weight_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 84,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_free_shipping_at_threshold",
+    "test_free_shipping_above_threshold",
+    "test_just_below_threshold_charged",
+    "test_default_zone_local",
+    "test_zone_rates[0]",
+    "test_zone_rates[1]",
+    "test_zone_rates[2]",
+    "test_unknown_zone_falls_back_to_local",
+    "test_zone_case_sensitive",
+    "test_weight_exactly_5_no_surcharge",
+    "test_weight_surcharge",
+    "test_weight_surcharge_domestic",
+    "test_fractional_weight_surcharge",
+    "test_fractional_rounding",
+    "test_zero_weight",
+    "test_negative_subtotal_charged",
+    "test_none_weight_raises"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 84,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_free_shipping_above_threshold",
+    "test_just_below_threshold_charged",
+    "test_default_zone_local",
+    "test_zone_rates[0]",
+    "test_zone_rates[1]",
+    "test_zone_rates[2]",
+    "test_unknown_zone_falls_back_to_local",
+    "test_zone_case_sensitive",
+    "test_weight_exactly_5_no_surcharge",
+    "test_weight_surcharge",
+    "test_weight_surcharge_domestic",
+    "test_fractional_weight_surcharge",
+    "test_fractional_rounding",
+    "test_zero_weight",
+    "test_negative_subtotal_charged",
+    "test_none_weight_raises"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 84,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_free_shipping_at_threshold"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 84,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_free_shipping_above_threshold",
+    "test_none_subtotal_raises"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 84,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_free_shipping_at_threshold",
+    "test_just_below_threshold_charged",
+    "test_default_zone_local",
+    "test_zone_rates[0]",
+    "test_zone_rates[1]",
+    "test_zone_rates[2]",
+    "test_unknown_zone_falls_back_to_local",
+    "test_zone_case_sensitive",
+    "test_weight_exactly_5_no_surcharge",
+    "test_weight_surcharge",
+    "test_weight_surcharge_domestic",
+    "test_fractional_weight_surcharge",
+    "test_fractional_rounding",
+    "test_zero_weight",
+    "test_negative_subtotal_charged",
+    "test_none_subtotal_raises",
+    "test_none_weight_raises"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 84,
+   "desc": "1000 -> 1001",
+   "status": "ok",
+   "killed_by": [
+    "test_free_shipping_at_threshold"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 84,
+   "desc": "1000 -> 999",
+   "status": "ok",
+   "killed_by": [
+    "test_just_below_threshold_charged"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "RVR",
+   "line": 85,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_free_shipping_at_threshold",
+    "test_free_shipping_above_threshold"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 85,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_free_shipping_at_threshold",
+    "test_free_shipping_above_threshold"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 85,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_free_shipping_at_threshold",
+    "test_free_shipping_above_threshold"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 86,
+   "desc": "'local' -> 'XXlocalXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 86,
+   "desc": "'domestic' -> 'XXdomesticXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_zone_rates[1]",
+    "test_weight_surcharge_domestic"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 86,
+   "desc": "'international' -> 'XXinternationalXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_zone_rates[2]"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 86,
+   "desc": "60 -> 61",
+   "status": "ok",
+   "killed_by": [
+    "test_just_below_threshold_charged",
+    "test_default_zone_local",
+    "test_zone_rates[0]",
+    "test_weight_exactly_5_no_surcharge",
+    "test_weight_surcharge",
+    "test_fractional_weight_surcharge",
+    "test_fractional_rounding",
+    "test_zero_weight",
+    "test_negative_subtotal_charged"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 86,
+   "desc": "60 -> 59",
+   "status": "ok",
+   "killed_by": [
+    "test_just_below_threshold_charged",
+    "test_default_zone_local",
+    "test_zone_rates[0]",
+    "test_weight_exactly_5_no_surcharge",
+    "test_weight_surcharge",
+    "test_fractional_weight_surcharge",
+    "test_fractional_rounding",
+    "test_zero_weight",
+    "test_negative_subtotal_charged"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 86,
+   "desc": "120 -> 121",
+   "status": "ok",
+   "killed_by": [
+    "test_zone_rates[1]",
+    "test_weight_surcharge_domestic"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 86,
+   "desc": "120 -> 119",
+   "status": "ok",
+   "killed_by": [
+    "test_zone_rates[1]",
+    "test_weight_surcharge_domestic"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 86,
+   "desc": "500 -> 501",
+   "status": "ok",
+   "killed_by": [
+    "test_zone_rates[2]"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 86,
+   "desc": "500 -> 499",
+   "status": "ok",
+   "killed_by": [
+    "test_zone_rates[2]"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 87,
+   "desc": "60 -> 61",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_zone_falls_back_to_local",
+    "test_zone_case_sensitive"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 87,
+   "desc": "60 -> 59",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_zone_falls_back_to_local",
+    "test_zone_case_sensitive"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "COI",
+   "line": 88,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_just_below_threshold_charged",
+    "test_default_zone_local",
+    "test_zone_rates[0]",
+    "test_zone_rates[1]",
+    "test_zone_rates[2]",
+    "test_unknown_zone_falls_back_to_local",
+    "test_zone_case_sensitive",
+    "test_weight_surcharge",
+    "test_weight_surcharge_domestic",
+    "test_fractional_weight_surcharge",
+    "test_fractional_rounding",
+    "test_zero_weight",
+    "test_negative_subtotal_charged"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "ROR",
+   "line": 88,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_just_below_threshold_charged",
+    "test_default_zone_local",
+    "test_zone_rates[0]",
+    "test_zone_rates[1]",
+    "test_zone_rates[2]",
+    "test_unknown_zone_falls_back_to_local",
+    "test_zone_case_sensitive",
+    "test_weight_surcharge",
+    "test_weight_surcharge_domestic",
+    "test_fractional_weight_surcharge",
+    "test_fractional_rounding",
+    "test_zero_weight",
+    "test_negative_subtotal_charged"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "ROR",
+   "line": 88,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_just_below_threshold_charged",
+    "test_default_zone_local",
+    "test_zone_rates[0]",
+    "test_zone_rates[1]",
+    "test_zone_rates[2]",
+    "test_unknown_zone_falls_back_to_local",
+    "test_zone_case_sensitive",
+    "test_weight_surcharge",
+    "test_weight_surcharge_domestic",
+    "test_fractional_weight_surcharge",
+    "test_fractional_rounding",
+    "test_zero_weight",
+    "test_negative_subtotal_charged"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "ROR",
+   "line": 88,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m027",
+   "op": "ROR",
+   "line": 88,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_weight_surcharge",
+    "test_weight_surcharge_domestic",
+    "test_fractional_weight_surcharge",
+    "test_fractional_rounding",
+    "test_none_weight_raises"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "ROR",
+   "line": 88,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_just_below_threshold_charged",
+    "test_default_zone_local",
+    "test_zone_rates[0]",
+    "test_zone_rates[1]",
+    "test_zone_rates[2]",
+    "test_unknown_zone_falls_back_to_local",
+    "test_zone_case_sensitive",
+    "test_zero_weight",
+    "test_negative_subtotal_charged"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "CRP",
+   "line": 88,
+   "desc": "5 -> 6",
+   "status": "ok",
+   "killed_by": [
+    "test_fractional_weight_surcharge",
+    "test_fractional_rounding"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "CRP",
+   "line": 88,
+   "desc": "5 -> 4",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m031",
+   "op": "ASR",
+   "line": 89,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_weight_surcharge",
+    "test_weight_surcharge_domestic",
+    "test_fractional_weight_surcharge",
+    "test_fractional_rounding"
+   ]
+  },
+  {
+   "id": "m032",
+   "op": "AOR",
+   "line": 89,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_weight_surcharge",
+    "test_weight_surcharge_domestic",
+    "test_fractional_weight_surcharge",
+    "test_fractional_rounding"
+   ]
+  },
+  {
+   "id": "m033",
+   "op": "AOR",
+   "line": 89,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_weight_surcharge",
+    "test_weight_surcharge_domestic",
+    "test_fractional_weight_surcharge",
+    "test_fractional_rounding"
+   ]
+  },
+  {
+   "id": "m034",
+   "op": "CRP",
+   "line": 89,
+   "desc": "5 -> 6",
+   "status": "ok",
+   "killed_by": [
+    "test_weight_surcharge",
+    "test_weight_surcharge_domestic",
+    "test_fractional_weight_surcharge",
+    "test_fractional_rounding"
+   ]
+  },
+  {
+   "id": "m035",
+   "op": "CRP",
+   "line": 89,
+   "desc": "5 -> 4",
+   "status": "ok",
+   "killed_by": [
+    "test_weight_surcharge",
+    "test_weight_surcharge_domestic",
+    "test_fractional_weight_surcharge",
+    "test_fractional_rounding"
+   ]
+  },
+  {
+   "id": "m036",
+   "op": "CRP",
+   "line": 89,
+   "desc": "20 -> 21",
+   "status": "ok",
+   "killed_by": [
+    "test_weight_surcharge",
+    "test_weight_surcharge_domestic",
+    "test_fractional_weight_surcharge",
+    "test_fractional_rounding"
+   ]
+  },
+  {
+   "id": "m037",
+   "op": "CRP",
+   "line": 89,
+   "desc": "20 -> 19",
+   "status": "ok",
+   "killed_by": [
+    "test_weight_surcharge",
+    "test_weight_surcharge_domestic",
+    "test_fractional_weight_surcharge",
+    "test_fractional_rounding"
+   ]
+  },
+  {
+   "id": "m038",
+   "op": "RVR",
+   "line": 90,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_just_below_threshold_charged",
+    "test_default_zone_local",
+    "test_zone_rates[0]",
+    "test_zone_rates[1]",
+    "test_zone_rates[2]",
+    "test_unknown_zone_falls_back_to_local",
+    "test_zone_case_sensitive",
+    "test_weight_exactly_5_no_surcharge",
+    "test_weight_surcharge",
+    "test_weight_surcharge_domestic",
+    "test_fractional_weight_surcharge",
+    "test_fractional_rounding",
+    "test_zero_weight",
+    "test_negative_subtotal_charged"
+   ]
+  },
+  {
+   "id": "m039",
+   "op": "CRP",
+   "line": 90,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m040",
+   "op": "CRP",
+   "line": 90,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_fractional_rounding"
+   ]
+  }
+ ],
+ "mutants_generated": 41
+}

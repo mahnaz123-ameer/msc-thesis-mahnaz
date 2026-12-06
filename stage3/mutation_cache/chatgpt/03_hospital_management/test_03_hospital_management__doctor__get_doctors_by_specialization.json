@@ -1,0 +1,136 @@
+{
+ "key": "ebea260a45c9d78a389dda9b88e329a8754fd185",
+ "module": "chatgpt/03_hospital_management/test_03_hospital_management__doctor__get_doctors_by_specialization.py",
+ "target": "03_hospital_management__doctor__get_doctors_by_specialization",
+ "target_file": "research_projects/03_hospital_management/doctor.py",
+ "function": "get_doctors_by_specialization",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_get_doctors_by_specialization_01_normal_example": "passed",
+  "test_get_doctors_by_specialization_02_empty_doctors": "passed",
+  "test_get_doctors_by_specialization_03_none_input_doctors": "passed",
+  "test_get_doctors_by_specialization_04_unmatched_key_doctors": "passed",
+  "test_get_doctors_by_specialization_05_empty_string_specialization": "passed",
+  "test_get_doctors_by_specialization_06_missing_value_specialization": "passed",
+  "test_get_doctors_by_specialization_07_none_input_specialization": "passed",
+  "test_get_doctors_by_specialization_08_alternate_value_specialization": "passed",
+  "test_get_doctors_by_specialization_09_combined_boundary_inputs": "passed",
+  "test_get_doctors_by_specialization_10_combined_boundary_inputs": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 64,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_doctors_by_specialization_01_normal_example",
+    "test_get_doctors_by_specialization_02_empty_doctors",
+    "test_get_doctors_by_specialization_03_none_input_doctors",
+    "test_get_doctors_by_specialization_04_unmatched_key_doctors",
+    "test_get_doctors_by_specialization_05_empty_string_specialization",
+    "test_get_doctors_by_specialization_06_missing_value_specialization",
+    "test_get_doctors_by_specialization_07_none_input_specialization",
+    "test_get_doctors_by_specialization_08_alternate_value_specialization",
+    "test_get_doctors_by_specialization_09_combined_boundary_inputs",
+    "test_get_doctors_by_specialization_10_combined_boundary_inputs"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 65,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_get_doctors_by_specialization_05_empty_string_specialization",
+    "test_get_doctors_by_specialization_06_missing_value_specialization",
+    "test_get_doctors_by_specialization_08_alternate_value_specialization"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 65,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_get_doctors_by_specialization_01_normal_example",
+    "test_get_doctors_by_specialization_08_alternate_value_specialization"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 65,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_get_doctors_by_specialization_08_alternate_value_specialization"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 65,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_get_doctors_by_specialization_01_normal_example",
+    "test_get_doctors_by_specialization_05_empty_string_specialization",
+    "test_get_doctors_by_specialization_06_missing_value_specialization"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 65,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_get_doctors_by_specialization_05_empty_string_specialization",
+    "test_get_doctors_by_specialization_06_missing_value_specialization"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 65,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_get_doctors_by_specialization_01_normal_example",
+    "test_get_doctors_by_specialization_05_empty_string_specialization",
+    "test_get_doctors_by_specialization_06_missing_value_specialization",
+    "test_get_doctors_by_specialization_08_alternate_value_specialization"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 65,
+   "desc": "'specialization' -> 'XXspecializationXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_get_doctors_by_specialization_01_normal_example",
+    "test_get_doctors_by_specialization_05_empty_string_specialization",
+    "test_get_doctors_by_specialization_06_missing_value_specialization",
+    "test_get_doctors_by_specialization_07_none_input_specialization",
+    "test_get_doctors_by_specialization_08_alternate_value_specialization"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 65,
+   "desc": "'active' -> 'XXactiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_get_doctors_by_specialization_01_normal_example"
+   ]
+  }
+ ],
+ "mutants_generated": 9
+}

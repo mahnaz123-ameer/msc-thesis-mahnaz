@@ -1,0 +1,153 @@
+{
+ "key": "2bfe07c6902c4293f15fa22ed8ef1b28f4185e1a",
+ "module": "gemini/01_university_management/test_01_university_management__fees__get_defaulters.py",
+ "target": "01_university_management__fees__get_defaulters",
+ "target_file": "research_projects/01_university_management/fees.py",
+ "function": "get_defaulters",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_normal_case": "passed",
+  "test_all_defaulters": "passed",
+  "test_no_defaulters": "passed",
+  "test_empty_students_list": "passed",
+  "test_empty_payments_dict": "passed",
+  "test_exact_payment_amount": "passed",
+  "test_overpayment": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 138,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case",
+    "test_all_defaulters",
+    "test_empty_payments_dict"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 138,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case",
+    "test_all_defaulters",
+    "test_empty_payments_dict"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 139,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case",
+    "test_all_defaulters",
+    "test_no_defaulters",
+    "test_empty_payments_dict",
+    "test_exact_payment_amount",
+    "test_overpayment"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 139,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case",
+    "test_no_defaulters",
+    "test_exact_payment_amount"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 139,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case",
+    "test_all_defaulters",
+    "test_no_defaulters",
+    "test_empty_payments_dict",
+    "test_overpayment"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 139,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case",
+    "test_all_defaulters",
+    "test_no_defaulters",
+    "test_empty_payments_dict",
+    "test_exact_payment_amount",
+    "test_overpayment"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 139,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case",
+    "test_all_defaulters",
+    "test_no_defaulters",
+    "test_empty_payments_dict",
+    "test_exact_payment_amount"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 139,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_no_defaulters",
+    "test_overpayment"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "AOR",
+   "line": 140,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case",
+    "test_all_defaulters"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "RVR",
+   "line": 141,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case",
+    "test_all_defaulters",
+    "test_no_defaulters",
+    "test_empty_students_list",
+    "test_empty_payments_dict",
+    "test_exact_payment_amount",
+    "test_overpayment"
+   ]
+  }
+ ],
+ "mutants_generated": 10
+}

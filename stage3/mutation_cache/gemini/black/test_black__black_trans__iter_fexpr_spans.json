@@ -1,0 +1,883 @@
+{
+ "key": "bd67b0d924aaac955be338740196bd9dc07d9170",
+ "module": "gemini/black/test_black__black_trans__iter_fexpr_spans.py",
+ "target": "black__black.trans__iter_fexpr_spans",
+ "target_file": "research_projects/black/src/black/trans.py",
+ "function": "iter_fexpr_spans",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_iter_fexpr_spans_basic_expressions": "failed",
+  "test_iter_fexpr_spans_nested_dicts_and_sets": "failed",
+  "test_iter_fexpr_spans_quoted_strings_with_braces_in_expr": "failed",
+  "test_iter_fexpr_spans_triple_quoted_strings_with_braces_in_expr": "failed",
+  "test_iter_fexpr_spans_empty_and_unmatched_braces": "failed",
+  "test_iter_fexpr_spans_unclosed_quote_inside_expr": "passed",
+  "test_iter_fexpr_spans_invalid_input_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 1505,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 1505,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 1506,
+   "desc": "negate While condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 1506,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 1506,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 1506,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 1506,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 1506,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_iter_fexpr_spans_unclosed_quote_inside_expr"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "COI",
+   "line": 1507,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 1507,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 1507,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 1507,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 1507,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 1507,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 1507,
+   "desc": "'{' -> 'XX{XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m015",
+   "op": "COI",
+   "line": 1509,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "LCR",
+   "line": 1509,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m017",
+   "op": "UOD",
+   "line": 1509,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 1509,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 1509,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 1509,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 1509,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m022",
+   "op": "ROR",
+   "line": 1509,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m023",
+   "op": "AOR",
+   "line": 1509,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 1509,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 1509,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m026",
+   "op": "ROR",
+   "line": 1509,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m027",
+   "op": "ROR",
+   "line": 1509,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m028",
+   "op": "ROR",
+   "line": 1509,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m029",
+   "op": "ROR",
+   "line": 1509,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m030",
+   "op": "ROR",
+   "line": 1509,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m031",
+   "op": "AOR",
+   "line": 1509,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m032",
+   "op": "CRP",
+   "line": 1509,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m033",
+   "op": "CRP",
+   "line": 1509,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m034",
+   "op": "CRP",
+   "line": 1509,
+   "desc": "'{' -> 'XX{XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m035",
+   "op": "ASR",
+   "line": 1510,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m036",
+   "op": "CRP",
+   "line": 1510,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m037",
+   "op": "CRP",
+   "line": 1510,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m038",
+   "op": "BCR",
+   "line": 1511,
+   "desc": "Continue -> Break",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m039",
+   "op": "ASR",
+   "line": 1513,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_iter_fexpr_spans_unclosed_quote_inside_expr"
+   ]
+  },
+  {
+   "id": "m040",
+   "op": "CRP",
+   "line": 1513,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_iter_fexpr_spans_unclosed_quote_inside_expr"
+   ]
+  },
+  {
+   "id": "m041",
+   "op": "CRP",
+   "line": 1513,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_iter_fexpr_spans_unclosed_quote_inside_expr"
+   ]
+  },
+  {
+   "id": "m042",
+   "op": "BCR",
+   "line": 1514,
+   "desc": "Continue -> Break",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m043",
+   "op": "COI",
+   "line": 1516,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_iter_fexpr_spans_unclosed_quote_inside_expr"
+   ]
+  },
+  {
+   "id": "m044",
+   "op": "ROR",
+   "line": 1516,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_iter_fexpr_spans_unclosed_quote_inside_expr"
+   ]
+  },
+  {
+   "id": "m045",
+   "op": "ROR",
+   "line": 1516,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_iter_fexpr_spans_unclosed_quote_inside_expr"
+   ]
+  },
+  {
+   "id": "m046",
+   "op": "ROR",
+   "line": 1516,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m047",
+   "op": "ROR",
+   "line": 1516,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m048",
+   "op": "ROR",
+   "line": 1516,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_iter_fexpr_spans_unclosed_quote_inside_expr"
+   ]
+  },
+  {
+   "id": "m049",
+   "op": "CRP",
+   "line": 1516,
+   "desc": "'}' -> 'XX}XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m050",
+   "op": "UOD",
+   "line": 1517,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m051",
+   "op": "ASR",
+   "line": 1518,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m052",
+   "op": "CRP",
+   "line": 1518,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m053",
+   "op": "CRP",
+   "line": 1518,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m054",
+   "op": "BCR",
+   "line": 1519,
+   "desc": "Continue -> Break",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m055",
+   "op": "UOD",
+   "line": 1522,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m056",
+   "op": "AOR",
+   "line": 1523,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m057",
+   "op": "CRP",
+   "line": 1523,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m058",
+   "op": "CRP",
+   "line": 1523,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m059",
+   "op": "ASR",
+   "line": 1524,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m060",
+   "op": "CRP",
+   "line": 1524,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m061",
+   "op": "CRP",
+   "line": 1524,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m062",
+   "op": "BCR",
+   "line": 1525,
+   "desc": "Continue -> Break",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m063",
+   "op": "COI",
+   "line": 1529,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_iter_fexpr_spans_unclosed_quote_inside_expr"
+   ]
+  },
+  {
+   "id": "m064",
+   "op": "COI",
+   "line": 1531,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m065",
+   "op": "ROR",
+   "line": 1531,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m066",
+   "op": "AOR",
+   "line": 1531,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m067",
+   "op": "CRP",
+   "line": 1531,
+   "desc": "3 -> 4",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m068",
+   "op": "CRP",
+   "line": 1531,
+   "desc": "3 -> 2",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m069",
+   "op": "CRP",
+   "line": 1531,
+   "desc": "\"'''\" -> \"XX'''XX\"",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m070",
+   "op": "CRP",
+   "line": 1531,
+   "desc": "'\"\"\"' -> 'XX\"\"\"XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m071",
+   "op": "AOR",
+   "line": 1532,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m072",
+   "op": "CRP",
+   "line": 1532,
+   "desc": "3 -> 4",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m073",
+   "op": "CRP",
+   "line": 1532,
+   "desc": "3 -> 2",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m074",
+   "op": "COI",
+   "line": 1533,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m075",
+   "op": "ROR",
+   "line": 1533,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m076",
+   "op": "CRP",
+   "line": 1533,
+   "desc": "\"'\" -> \"XX'XX\"",
+   "status": "ok",
+   "killed_by": [
+    "test_iter_fexpr_spans_unclosed_quote_inside_expr"
+   ]
+  },
+  {
+   "id": "m077",
+   "op": "CRP",
+   "line": 1533,
+   "desc": "'\"' -> 'XX\"XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m078",
+   "op": "COI",
+   "line": 1535,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_iter_fexpr_spans_unclosed_quote_inside_expr"
+   ]
+  },
+  {
+   "id": "m079",
+   "op": "ASR",
+   "line": 1536,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_iter_fexpr_spans_unclosed_quote_inside_expr"
+   ]
+  },
+  {
+   "id": "m080",
+   "op": "COI",
+   "line": 1537,
+   "desc": "negate While condition",
+   "status": "ok",
+   "killed_by": [
+    "test_iter_fexpr_spans_unclosed_quote_inside_expr"
+   ]
+  },
+  {
+   "id": "m081",
+   "op": "LCR",
+   "line": 1537,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_iter_fexpr_spans_unclosed_quote_inside_expr"
+   ]
+  },
+  {
+   "id": "m082",
+   "op": "ROR",
+   "line": 1537,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m083",
+   "op": "ROR",
+   "line": 1537,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_iter_fexpr_spans_unclosed_quote_inside_expr"
+   ]
+  },
+  {
+   "id": "m084",
+   "op": "ROR",
+   "line": 1537,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_iter_fexpr_spans_unclosed_quote_inside_expr"
+   ]
+  },
+  {
+   "id": "m085",
+   "op": "ROR",
+   "line": 1537,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_iter_fexpr_spans_unclosed_quote_inside_expr"
+   ]
+  },
+  {
+   "id": "m086",
+   "op": "ROR",
+   "line": 1537,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m087",
+   "op": "ROR",
+   "line": 1537,
+   "desc": "NotEq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_iter_fexpr_spans_unclosed_quote_inside_expr"
+   ]
+  },
+  {
+   "id": "m088",
+   "op": "ROR",
+   "line": 1537,
+   "desc": "NotEq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_iter_fexpr_spans_unclosed_quote_inside_expr"
+   ]
+  },
+  {
+   "id": "m089",
+   "op": "ROR",
+   "line": 1537,
+   "desc": "NotEq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_iter_fexpr_spans_unclosed_quote_inside_expr"
+   ]
+  },
+  {
+   "id": "m090",
+   "op": "ROR",
+   "line": 1537,
+   "desc": "NotEq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_iter_fexpr_spans_unclosed_quote_inside_expr"
+   ]
+  },
+  {
+   "id": "m091",
+   "op": "ROR",
+   "line": 1537,
+   "desc": "NotEq -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_iter_fexpr_spans_unclosed_quote_inside_expr"
+   ]
+  },
+  {
+   "id": "m092",
+   "op": "AOR",
+   "line": 1537,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m093",
+   "op": "ASR",
+   "line": 1538,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_iter_fexpr_spans_unclosed_quote_inside_expr"
+   ]
+  },
+  {
+   "id": "m094",
+   "op": "CRP",
+   "line": 1538,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m095",
+   "op": "CRP",
+   "line": 1538,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_iter_fexpr_spans_unclosed_quote_inside_expr"
+   ]
+  },
+  {
+   "id": "m096",
+   "op": "ASR",
+   "line": 1539,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_iter_fexpr_spans_unclosed_quote_inside_expr"
+   ]
+  },
+  {
+   "id": "m097",
+   "op": "BCR",
+   "line": 1540,
+   "desc": "Continue -> Break",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m098",
+   "op": "ASR",
+   "line": 1541,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_iter_fexpr_spans_unclosed_quote_inside_expr"
+   ]
+  },
+  {
+   "id": "m099",
+   "op": "CRP",
+   "line": 1541,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m100",
+   "op": "CRP",
+   "line": 1541,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_iter_fexpr_spans_unclosed_quote_inside_expr"
+   ]
+  }
+ ],
+ "mutants_generated": 101
+}

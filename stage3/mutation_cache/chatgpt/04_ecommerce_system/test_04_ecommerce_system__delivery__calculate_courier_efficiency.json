@@ -1,0 +1,286 @@
+{
+ "key": "fa7c4e30b751c4def7f77770c1175e984fc2fdbe",
+ "module": "chatgpt/04_ecommerce_system/test_04_ecommerce_system__delivery__calculate_courier_efficiency.py",
+ "target": "04_ecommerce_system__delivery__calculate_courier_efficiency",
+ "target_file": "research_projects/04_ecommerce_system/delivery.py",
+ "function": "calculate_courier_efficiency",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_calculate_courier_efficiency_01_normal_example": "passed",
+  "test_calculate_courier_efficiency_02_list_of_numbers_couriers": "passed",
+  "test_calculate_courier_efficiency_03_list_of_texts_couriers": "passed",
+  "test_calculate_courier_efficiency_04_none_input_couriers": "passed",
+  "test_calculate_courier_efficiency_05_single_element_couriers": "passed",
+  "test_calculate_courier_efficiency_06_duplicate_elements_couriers": "passed",
+  "test_calculate_courier_efficiency_07_empty_deliveries": "passed",
+  "test_calculate_courier_efficiency_08_none_input_deliveries": "passed",
+  "test_calculate_courier_efficiency_09_unmatched_key_deliveries": "passed",
+  "test_calculate_courier_efficiency_10_empty_string_courier_id": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "ROR",
+   "line": 83,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 83,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 83,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 83,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 83,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 83,
+   "desc": "'courier_id' -> 'XXcourier_idXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "UOD",
+   "line": 84,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_courier_efficiency_07_empty_deliveries",
+    "test_calculate_courier_efficiency_10_empty_string_courier_id"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 85,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_courier_efficiency_07_empty_deliveries",
+    "test_calculate_courier_efficiency_10_empty_string_courier_id"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 85,
+   "desc": "0.0 -> 1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_courier_efficiency_07_empty_deliveries",
+    "test_calculate_courier_efficiency_10_empty_string_courier_id"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 85,
+   "desc": "0.0 -> -1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_courier_efficiency_07_empty_deliveries",
+    "test_calculate_courier_efficiency_10_empty_string_courier_id"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 86,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 86,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 86,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_courier_efficiency_01_normal_example",
+    "test_calculate_courier_efficiency_02_list_of_numbers_couriers",
+    "test_calculate_courier_efficiency_03_list_of_texts_couriers",
+    "test_calculate_courier_efficiency_04_none_input_couriers",
+    "test_calculate_courier_efficiency_05_single_element_couriers",
+    "test_calculate_courier_efficiency_06_duplicate_elements_couriers"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 86,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_courier_efficiency_01_normal_example",
+    "test_calculate_courier_efficiency_02_list_of_numbers_couriers",
+    "test_calculate_courier_efficiency_03_list_of_texts_couriers",
+    "test_calculate_courier_efficiency_04_none_input_couriers",
+    "test_calculate_courier_efficiency_05_single_element_couriers",
+    "test_calculate_courier_efficiency_06_duplicate_elements_couriers"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 86,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 86,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "ROR",
+   "line": 86,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_courier_efficiency_01_normal_example",
+    "test_calculate_courier_efficiency_02_list_of_numbers_couriers",
+    "test_calculate_courier_efficiency_03_list_of_texts_couriers",
+    "test_calculate_courier_efficiency_04_none_input_couriers",
+    "test_calculate_courier_efficiency_05_single_element_couriers",
+    "test_calculate_courier_efficiency_06_duplicate_elements_couriers"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 86,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_courier_efficiency_01_normal_example",
+    "test_calculate_courier_efficiency_02_list_of_numbers_couriers",
+    "test_calculate_courier_efficiency_03_list_of_texts_couriers",
+    "test_calculate_courier_efficiency_04_none_input_couriers",
+    "test_calculate_courier_efficiency_05_single_element_couriers",
+    "test_calculate_courier_efficiency_06_duplicate_elements_couriers"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 86,
+   "desc": "'delivered' -> 'XXdeliveredXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m019",
+   "op": "RVR",
+   "line": 87,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_courier_efficiency_01_normal_example",
+    "test_calculate_courier_efficiency_02_list_of_numbers_couriers",
+    "test_calculate_courier_efficiency_03_list_of_texts_couriers",
+    "test_calculate_courier_efficiency_04_none_input_couriers",
+    "test_calculate_courier_efficiency_05_single_element_couriers",
+    "test_calculate_courier_efficiency_06_duplicate_elements_couriers"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "AOR",
+   "line": 87,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m021",
+   "op": "AOR",
+   "line": 87,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_courier_efficiency_01_normal_example",
+    "test_calculate_courier_efficiency_02_list_of_numbers_couriers",
+    "test_calculate_courier_efficiency_03_list_of_texts_couriers",
+    "test_calculate_courier_efficiency_04_none_input_couriers",
+    "test_calculate_courier_efficiency_05_single_element_couriers",
+    "test_calculate_courier_efficiency_06_duplicate_elements_couriers"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 87,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 87,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 87,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 87,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 26
+}

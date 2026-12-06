@@ -1,0 +1,33 @@
+{
+ "key": "0008c3a044a91fc5f0b8415e21ac92b31f5c3af6",
+ "module": "gemini/black/test_black__black_trans__fstring_contains_expr.py",
+ "target": "black__black.trans__fstring_contains_expr",
+ "target_file": "research_projects/black/src/black/trans.py",
+ "function": "fstring_contains_expr",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_normal_fstring_with_expr": "passed",
+  "test_fstring_without_expr": "failed",
+  "test_non_fstring": "failed",
+  "test_edge_cases_empty_and_short": "failed",
+  "test_escaped_brackets": "failed",
+  "test_complex_expressions": "passed",
+  "test_invalid_inputs": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 1545,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_fstring_with_expr",
+    "test_complex_expressions",
+    "test_invalid_inputs"
+   ]
+  }
+ ],
+ "mutants_generated": 1
+}

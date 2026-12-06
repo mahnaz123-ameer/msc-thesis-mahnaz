@@ -1,0 +1,162 @@
+{
+ "key": "8de7d58f9947ef80ec4f184030b3a8d808073a97",
+ "module": "chatgpt/04_ecommerce_system/test_04_ecommerce_system__delivery__assign_courier.py",
+ "target": "04_ecommerce_system__delivery__assign_courier",
+ "target_file": "research_projects/04_ecommerce_system/delivery.py",
+ "function": "assign_courier",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_assign_courier_01_normal_example": "passed",
+  "test_assign_courier_02_empty_couriers": "passed",
+  "test_assign_courier_03_none_input_couriers": "passed",
+  "test_assign_courier_04_unmatched_key_couriers": "passed",
+  "test_assign_courier_05_empty_string_order_id": "passed",
+  "test_assign_courier_06_missing_value_order_id": "passed",
+  "test_assign_courier_07_none_input_order_id": "passed",
+  "test_assign_courier_08_alternate_value_order_id": "passed",
+  "test_assign_courier_09_empty_string_zone": "passed",
+  "test_assign_courier_10_missing_value_zone": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "LCR",
+   "line": 31,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 31,
+   "desc": "'active' -> 'XXactiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_courier_01_normal_example",
+    "test_assign_courier_05_empty_string_order_id",
+    "test_assign_courier_06_missing_value_order_id",
+    "test_assign_courier_07_none_input_order_id",
+    "test_assign_courier_08_alternate_value_order_id",
+    "test_assign_courier_09_empty_string_zone",
+    "test_assign_courier_10_missing_value_zone"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 31,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 31,
+   "desc": "'zones' -> 'XXzonesXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_courier_01_normal_example",
+    "test_assign_courier_05_empty_string_order_id",
+    "test_assign_courier_06_missing_value_order_id",
+    "test_assign_courier_07_none_input_order_id",
+    "test_assign_courier_08_alternate_value_order_id",
+    "test_assign_courier_09_empty_string_zone",
+    "test_assign_courier_10_missing_value_zone"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "UOD",
+   "line": 32,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_courier_01_normal_example",
+    "test_assign_courier_02_empty_couriers",
+    "test_assign_courier_05_empty_string_order_id",
+    "test_assign_courier_06_missing_value_order_id",
+    "test_assign_courier_07_none_input_order_id",
+    "test_assign_courier_08_alternate_value_order_id",
+    "test_assign_courier_09_empty_string_zone",
+    "test_assign_courier_10_missing_value_zone"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "RVR",
+   "line": 33,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_courier_01_normal_example",
+    "test_assign_courier_02_empty_couriers",
+    "test_assign_courier_05_empty_string_order_id",
+    "test_assign_courier_06_missing_value_order_id",
+    "test_assign_courier_07_none_input_order_id",
+    "test_assign_courier_08_alternate_value_order_id",
+    "test_assign_courier_09_empty_string_zone",
+    "test_assign_courier_10_missing_value_zone"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 33,
+   "desc": "'No courier available for this zone' -> 'XXNo courier available for this zoneXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 34,
+   "desc": "'current_load' -> 'XXcurrent_loadXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "ASR",
+   "line": 35,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 35,
+   "desc": "'current_load' -> 'XXcurrent_loadXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 35,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 35,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "RVR",
+   "line": 36,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 13
+}

@@ -1,0 +1,208 @@
+{
+ "key": "20f545e54dc263d5b2f11a3856cfc3e6eb6dec36",
+ "module": "claude/02_banking_system/test_02_banking_system__cards__block_card.py",
+ "target": "02_banking_system__cards__block_card",
+ "target_file": "research_projects/02_banking_system/cards.py",
+ "function": "block_card",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_block_default_reason": "passed",
+  "test_block_custom_reason": "passed",
+  "test_block_empty_reason": "passed",
+  "test_block_does_not_change_other_fields": "passed",
+  "test_block_already_blocked": "passed",
+  "test_block_twice": "passed",
+  "test_block_unknown_card": "passed",
+  "test_block_empty_cards": "passed",
+  "test_block_missing_blocked_key_raises": "passed",
+  "test_block_none_cards_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 27,
+   "desc": "'Lost/Stolen' -> 'XXLost/StolenXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_block_default_reason"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "COI",
+   "line": 29,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_block_default_reason",
+    "test_block_custom_reason",
+    "test_block_empty_reason",
+    "test_block_already_blocked",
+    "test_block_twice",
+    "test_block_unknown_card",
+    "test_block_empty_cards",
+    "test_block_missing_blocked_key_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 29,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_block_default_reason",
+    "test_block_custom_reason",
+    "test_block_empty_reason",
+    "test_block_already_blocked",
+    "test_block_twice",
+    "test_block_unknown_card",
+    "test_block_empty_cards",
+    "test_block_missing_blocked_key_raises"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "RVR",
+   "line": 30,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_block_unknown_card",
+    "test_block_empty_cards"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 30,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_block_unknown_card",
+    "test_block_empty_cards"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 30,
+   "desc": "'Card not found' -> 'XXCard not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_block_unknown_card",
+    "test_block_empty_cards"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "COI",
+   "line": 31,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_block_default_reason",
+    "test_block_custom_reason",
+    "test_block_empty_reason",
+    "test_block_already_blocked"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 31,
+   "desc": "'blocked' -> 'XXblockedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_block_default_reason",
+    "test_block_custom_reason",
+    "test_block_empty_reason",
+    "test_block_does_not_change_other_fields",
+    "test_block_already_blocked",
+    "test_block_twice"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "RVR",
+   "line": 32,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_block_already_blocked",
+    "test_block_twice"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 32,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_block_already_blocked",
+    "test_block_twice"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 32,
+   "desc": "'Card already blocked' -> 'XXCard already blockedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_block_already_blocked",
+    "test_block_twice"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 33,
+   "desc": "'blocked' -> 'XXblockedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_block_default_reason",
+    "test_block_twice"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 33,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_block_default_reason",
+    "test_block_twice"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "RVR",
+   "line": 34,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_block_default_reason",
+    "test_block_custom_reason",
+    "test_block_empty_reason"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 34,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_block_default_reason",
+    "test_block_custom_reason",
+    "test_block_empty_reason"
+   ]
+  }
+ ],
+ "mutants_generated": 15
+}

@@ -1,0 +1,167 @@
+{
+ "key": "f5f84a3b21549fd886cfa4de987eb270a98d6918",
+ "module": "gemini/black/test_black__black_numerics__format_float_or_int_string.py",
+ "target": "black__black.numerics__format_float_or_int_string",
+ "target_file": "research_projects/black/src/black/numerics.py",
+ "function": "format_float_or_int_string",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_format_float_or_int_string_integer": "passed",
+  "test_format_float_or_int_string_standard_float": "passed",
+  "test_format_float_or_int_string_leading_dot": "passed",
+  "test_format_float_or_int_string_trailing_dot": "passed",
+  "test_format_float_or_int_string_only_dot": "passed",
+  "test_format_float_or_int_string_invalid_multiple_dots": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 38,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_format_float_or_int_string_integer",
+    "test_format_float_or_int_string_leading_dot",
+    "test_format_float_or_int_string_trailing_dot",
+    "test_format_float_or_int_string_only_dot",
+    "test_format_float_or_int_string_invalid_multiple_dots"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 38,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_format_float_or_int_string_integer",
+    "test_format_float_or_int_string_leading_dot",
+    "test_format_float_or_int_string_trailing_dot",
+    "test_format_float_or_int_string_only_dot",
+    "test_format_float_or_int_string_invalid_multiple_dots"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 38,
+   "desc": "'.' -> 'XX.XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_format_float_or_int_string_leading_dot",
+    "test_format_float_or_int_string_trailing_dot",
+    "test_format_float_or_int_string_only_dot",
+    "test_format_float_or_int_string_invalid_multiple_dots"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "RVR",
+   "line": 39,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_format_float_or_int_string_integer"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 41,
+   "desc": "'.' -> 'XX.XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_format_float_or_int_string_standard_float",
+    "test_format_float_or_int_string_leading_dot",
+    "test_format_float_or_int_string_trailing_dot",
+    "test_format_float_or_int_string_only_dot"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "RVR",
+   "line": 42,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_format_float_or_int_string_standard_float",
+    "test_format_float_or_int_string_leading_dot",
+    "test_format_float_or_int_string_trailing_dot",
+    "test_format_float_or_int_string_only_dot"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "LCR",
+   "line": 42,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_format_float_or_int_string_standard_float",
+    "test_format_float_or_int_string_leading_dot",
+    "test_format_float_or_int_string_trailing_dot",
+    "test_format_float_or_int_string_only_dot"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 42,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_format_float_or_int_string_leading_dot",
+    "test_format_float_or_int_string_only_dot"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 42,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_format_float_or_int_string_leading_dot",
+    "test_format_float_or_int_string_only_dot"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "LCR",
+   "line": 42,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_format_float_or_int_string_standard_float",
+    "test_format_float_or_int_string_leading_dot",
+    "test_format_float_or_int_string_trailing_dot",
+    "test_format_float_or_int_string_only_dot"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 42,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_format_float_or_int_string_trailing_dot",
+    "test_format_float_or_int_string_only_dot"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 42,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_format_float_or_int_string_trailing_dot",
+    "test_format_float_or_int_string_only_dot"
+   ]
+  }
+ ],
+ "mutants_generated": 12
+}

@@ -1,0 +1,209 @@
+{
+ "key": "f1d778366546a24579ab87dd16a7ef3512b7c437",
+ "module": "chatgpt/03_hospital_management/test_03_hospital_management__medicine__set_reorder_level.py",
+ "target": "03_hospital_management__medicine__set_reorder_level",
+ "target_file": "research_projects/03_hospital_management/medicine.py",
+ "function": "set_reorder_level",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_set_reorder_level_01_normal_example": "passed",
+  "test_set_reorder_level_02_empty_inventory": "passed",
+  "test_set_reorder_level_03_none_input_inventory": "passed",
+  "test_set_reorder_level_04_unmatched_key_inventory": "passed",
+  "test_set_reorder_level_05_empty_string_med_id": "passed",
+  "test_set_reorder_level_06_missing_value_med_id": "passed",
+  "test_set_reorder_level_07_none_input_med_id": "passed",
+  "test_set_reorder_level_08_alternate_value_med_id": "passed",
+  "test_set_reorder_level_09_zero_level": "passed",
+  "test_set_reorder_level_10_level": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 137,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_set_reorder_level_02_empty_inventory",
+    "test_set_reorder_level_04_unmatched_key_inventory",
+    "test_set_reorder_level_05_empty_string_med_id",
+    "test_set_reorder_level_06_missing_value_med_id",
+    "test_set_reorder_level_07_none_input_med_id",
+    "test_set_reorder_level_08_alternate_value_med_id"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 137,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_set_reorder_level_02_empty_inventory",
+    "test_set_reorder_level_04_unmatched_key_inventory",
+    "test_set_reorder_level_05_empty_string_med_id",
+    "test_set_reorder_level_06_missing_value_med_id",
+    "test_set_reorder_level_07_none_input_med_id",
+    "test_set_reorder_level_08_alternate_value_med_id"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 138,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_set_reorder_level_02_empty_inventory",
+    "test_set_reorder_level_04_unmatched_key_inventory",
+    "test_set_reorder_level_05_empty_string_med_id",
+    "test_set_reorder_level_06_missing_value_med_id",
+    "test_set_reorder_level_07_none_input_med_id",
+    "test_set_reorder_level_08_alternate_value_med_id"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 138,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 138,
+   "desc": "'Medicine not found' -> 'XXMedicine not foundXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 139,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 139,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 139,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 139,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 139,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 139,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 139,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 139,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "RVR",
+   "line": 140,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 140,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 140,
+   "desc": "'Reorder level cannot be negative' -> 'XXReorder level cannot be negativeXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 141,
+   "desc": "'reorder_level' -> 'XXreorder_levelXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m017",
+   "op": "RVR",
+   "line": 142,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_set_reorder_level_01_normal_example",
+    "test_set_reorder_level_09_zero_level",
+    "test_set_reorder_level_10_level"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 142,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 142,
+   "desc": "'Reorder level updated' -> 'XXReorder level updatedXX'",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 20
+}

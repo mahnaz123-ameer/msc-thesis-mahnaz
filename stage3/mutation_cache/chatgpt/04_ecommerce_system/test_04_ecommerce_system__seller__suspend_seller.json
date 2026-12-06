@@ -1,0 +1,122 @@
+{
+ "key": "82a4804e5ed0bd29f412b6a59d43ce5d0f144c92",
+ "module": "chatgpt/04_ecommerce_system/test_04_ecommerce_system__seller__suspend_seller.py",
+ "target": "04_ecommerce_system__seller__suspend_seller",
+ "target_file": "research_projects/04_ecommerce_system/seller.py",
+ "function": "suspend_seller",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_suspend_seller_case_1": "passed",
+  "test_suspend_seller_case_2": "passed",
+  "test_suspend_seller_case_3": "passed",
+  "test_suspend_seller_case_4": "passed",
+  "test_suspend_seller_case_5": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 103,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_suspend_seller_case_2",
+    "test_suspend_seller_case_3",
+    "test_suspend_seller_case_4"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 103,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_suspend_seller_case_2",
+    "test_suspend_seller_case_3",
+    "test_suspend_seller_case_4"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 104,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_suspend_seller_case_2",
+    "test_suspend_seller_case_3",
+    "test_suspend_seller_case_4"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 104,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 104,
+   "desc": "'Seller not found' -> 'XXSeller not foundXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 105,
+   "desc": "'active' -> 'XXactiveXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 105,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 106,
+   "desc": "'suspension_reason' -> 'XXsuspension_reasonXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "RVR",
+   "line": 107,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_suspend_seller_case_1",
+    "test_suspend_seller_case_5"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 107,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 107,
+   "desc": "'Seller suspended' -> 'XXSeller suspendedXX'",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 11
+}

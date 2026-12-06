@@ -1,0 +1,370 @@
+{
+ "key": "f69a07fad4f1eb1461e748f8cec37589d5d4bf01",
+ "module": "gemini/01_university_management/test_01_university_management__courses__register_student_for_course.py",
+ "target": "01_university_management__courses__register_student_for_course",
+ "target_file": "research_projects/01_university_management/courses.py",
+ "function": "register_student_for_course",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_register_success": "passed",
+  "test_course_not_found": "passed",
+  "test_course_not_active": "passed",
+  "test_student_already_enrolled": "passed",
+  "test_course_is_full": "passed",
+  "test_register_up_to_exact_max_capacity": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 35,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_register_success",
+    "test_course_not_found",
+    "test_course_not_active",
+    "test_student_already_enrolled",
+    "test_course_is_full",
+    "test_register_up_to_exact_max_capacity"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 35,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_register_success",
+    "test_course_not_found",
+    "test_course_not_active",
+    "test_student_already_enrolled",
+    "test_course_is_full",
+    "test_register_up_to_exact_max_capacity"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 36,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_course_not_found"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 36,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_course_not_found"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 36,
+   "desc": "'Course not found' -> 'XXCourse not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_course_not_found"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "UOD",
+   "line": 37,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_register_success",
+    "test_course_not_active",
+    "test_student_already_enrolled",
+    "test_course_is_full",
+    "test_register_up_to_exact_max_capacity"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 37,
+   "desc": "'active' -> 'XXactiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_register_success",
+    "test_course_not_active",
+    "test_student_already_enrolled",
+    "test_course_is_full",
+    "test_register_up_to_exact_max_capacity"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 38,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_course_not_active"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 38,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_course_not_active"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 38,
+   "desc": "'Course is not active' -> 'XXCourse is not activeXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_course_not_active"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "COI",
+   "line": 39,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_register_success",
+    "test_student_already_enrolled",
+    "test_course_is_full",
+    "test_register_up_to_exact_max_capacity"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 39,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_register_success",
+    "test_student_already_enrolled",
+    "test_course_is_full",
+    "test_register_up_to_exact_max_capacity"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 39,
+   "desc": "'enrolled' -> 'XXenrolledXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_register_success",
+    "test_student_already_enrolled",
+    "test_course_is_full",
+    "test_register_up_to_exact_max_capacity"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "RVR",
+   "line": 40,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_student_already_enrolled"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 40,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_student_already_enrolled"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 40,
+   "desc": "'Student already enrolled' -> 'XXStudent already enrolledXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_student_already_enrolled"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "COI",
+   "line": 41,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_register_success",
+    "test_course_is_full",
+    "test_register_up_to_exact_max_capacity"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 41,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_register_success",
+    "test_course_is_full",
+    "test_register_up_to_exact_max_capacity"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 41,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_register_success",
+    "test_register_up_to_exact_max_capacity"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 41,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_course_is_full"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 41,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 41,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_register_success",
+    "test_course_is_full",
+    "test_register_up_to_exact_max_capacity"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 41,
+   "desc": "'enrolled' -> 'XXenrolledXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_register_success",
+    "test_course_is_full",
+    "test_register_up_to_exact_max_capacity"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 41,
+   "desc": "'max_students' -> 'XXmax_studentsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_register_success",
+    "test_course_is_full",
+    "test_register_up_to_exact_max_capacity"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "RVR",
+   "line": 42,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_course_is_full"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 42,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_course_is_full"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 42,
+   "desc": "'Course is full' -> 'XXCourse is fullXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_course_is_full"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 43,
+   "desc": "'enrolled' -> 'XXenrolledXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_register_success",
+    "test_register_up_to_exact_max_capacity"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "RVR",
+   "line": 44,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_register_success",
+    "test_register_up_to_exact_max_capacity"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "CRP",
+   "line": 44,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_register_success",
+    "test_register_up_to_exact_max_capacity"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "CRP",
+   "line": 44,
+   "desc": "'Registered successfully' -> 'XXRegistered successfullyXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_register_success",
+    "test_register_up_to_exact_max_capacity"
+   ]
+  }
+ ],
+ "mutants_generated": 31
+}

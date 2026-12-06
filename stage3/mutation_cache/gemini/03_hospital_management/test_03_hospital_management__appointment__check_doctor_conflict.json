@@ -1,0 +1,469 @@
+{
+ "key": "c9bf1f4fd2bf741bbfde319f604f182aefb18dcf",
+ "module": "gemini/03_hospital_management/test_03_hospital_management__appointment__check_doctor_conflict.py",
+ "target": "03_hospital_management__appointment__check_doctor_conflict",
+ "target_file": "research_projects/03_hospital_management/appointment.py",
+ "function": "check_doctor_conflict",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_no_conflict_when_appointments_empty": "passed",
+  "test_conflict_detected_for_matching_doctor_date_and_slot": "passed",
+  "test_no_conflict_when_other_fields_differ": "passed",
+  "test_cancelled_appointment_does_not_cause_conflict": "passed",
+  "test_non_cancelled_statuses_still_cause_conflict": "passed",
+  "test_exclude_id_skips_matching_appointment": "passed",
+  "test_multiple_appointments_one_conflicting": "passed",
+  "test_invalid_inputs_raise_expected_exceptions": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 63,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_conflict_detected_for_matching_doctor_date_and_slot",
+    "test_non_cancelled_statuses_still_cause_conflict",
+    "test_exclude_id_skips_matching_appointment",
+    "test_multiple_appointments_one_conflicting",
+    "test_invalid_inputs_raise_expected_exceptions"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 63,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_conflict_detected_for_matching_doctor_date_and_slot",
+    "test_no_conflict_when_other_fields_differ",
+    "test_cancelled_appointment_does_not_cause_conflict",
+    "test_non_cancelled_statuses_still_cause_conflict",
+    "test_exclude_id_skips_matching_appointment",
+    "test_multiple_appointments_one_conflicting",
+    "test_invalid_inputs_raise_expected_exceptions"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 63,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_conflict_detected_for_matching_doctor_date_and_slot",
+    "test_no_conflict_when_other_fields_differ",
+    "test_cancelled_appointment_does_not_cause_conflict",
+    "test_non_cancelled_statuses_still_cause_conflict",
+    "test_exclude_id_skips_matching_appointment",
+    "test_multiple_appointments_one_conflicting",
+    "test_invalid_inputs_raise_expected_exceptions"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 63,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_conflict_detected_for_matching_doctor_date_and_slot",
+    "test_no_conflict_when_other_fields_differ",
+    "test_cancelled_appointment_does_not_cause_conflict",
+    "test_non_cancelled_statuses_still_cause_conflict",
+    "test_exclude_id_skips_matching_appointment",
+    "test_multiple_appointments_one_conflicting",
+    "test_invalid_inputs_raise_expected_exceptions"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 63,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_conflict_detected_for_matching_doctor_date_and_slot",
+    "test_no_conflict_when_other_fields_differ",
+    "test_cancelled_appointment_does_not_cause_conflict",
+    "test_non_cancelled_statuses_still_cause_conflict",
+    "test_multiple_appointments_one_conflicting",
+    "test_invalid_inputs_raise_expected_exceptions"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 63,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_conflict_detected_for_matching_doctor_date_and_slot",
+    "test_non_cancelled_statuses_still_cause_conflict",
+    "test_exclude_id_skips_matching_appointment",
+    "test_multiple_appointments_one_conflicting",
+    "test_invalid_inputs_raise_expected_exceptions"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "BCR",
+   "line": 64,
+   "desc": "Continue -> Break",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "COI",
+   "line": 65,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_conflict_detected_for_matching_doctor_date_and_slot",
+    "test_no_conflict_when_other_fields_differ",
+    "test_cancelled_appointment_does_not_cause_conflict",
+    "test_exclude_id_skips_matching_appointment",
+    "test_multiple_appointments_one_conflicting"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "LCR",
+   "line": 65,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_no_conflict_when_other_fields_differ",
+    "test_cancelled_appointment_does_not_cause_conflict",
+    "test_multiple_appointments_one_conflicting",
+    "test_invalid_inputs_raise_expected_exceptions"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 65,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_conflict_detected_for_matching_doctor_date_and_slot",
+    "test_no_conflict_when_other_fields_differ",
+    "test_non_cancelled_statuses_still_cause_conflict",
+    "test_exclude_id_skips_matching_appointment",
+    "test_multiple_appointments_one_conflicting",
+    "test_invalid_inputs_raise_expected_exceptions"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 65,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_no_conflict_when_other_fields_differ"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 65,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_conflict_detected_for_matching_doctor_date_and_slot",
+    "test_non_cancelled_statuses_still_cause_conflict",
+    "test_exclude_id_skips_matching_appointment",
+    "test_multiple_appointments_one_conflicting",
+    "test_invalid_inputs_raise_expected_exceptions"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 65,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 65,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_conflict_detected_for_matching_doctor_date_and_slot",
+    "test_no_conflict_when_other_fields_differ",
+    "test_exclude_id_skips_matching_appointment",
+    "test_multiple_appointments_one_conflicting",
+    "test_invalid_inputs_raise_expected_exceptions"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 65,
+   "desc": "'doctor_id' -> 'XXdoctor_idXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_conflict_detected_for_matching_doctor_date_and_slot",
+    "test_no_conflict_when_other_fields_differ",
+    "test_cancelled_appointment_does_not_cause_conflict",
+    "test_non_cancelled_statuses_still_cause_conflict",
+    "test_exclude_id_skips_matching_appointment",
+    "test_multiple_appointments_one_conflicting"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 66,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_conflict_detected_for_matching_doctor_date_and_slot",
+    "test_no_conflict_when_other_fields_differ",
+    "test_non_cancelled_statuses_still_cause_conflict",
+    "test_exclude_id_skips_matching_appointment",
+    "test_multiple_appointments_one_conflicting",
+    "test_invalid_inputs_raise_expected_exceptions"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "ROR",
+   "line": 66,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_no_conflict_when_other_fields_differ"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 66,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_conflict_detected_for_matching_doctor_date_and_slot",
+    "test_non_cancelled_statuses_still_cause_conflict",
+    "test_exclude_id_skips_matching_appointment",
+    "test_multiple_appointments_one_conflicting",
+    "test_invalid_inputs_raise_expected_exceptions"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 66,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 66,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_conflict_detected_for_matching_doctor_date_and_slot",
+    "test_no_conflict_when_other_fields_differ",
+    "test_non_cancelled_statuses_still_cause_conflict",
+    "test_exclude_id_skips_matching_appointment",
+    "test_multiple_appointments_one_conflicting",
+    "test_invalid_inputs_raise_expected_exceptions"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 66,
+   "desc": "'date' -> 'XXdateXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_conflict_detected_for_matching_doctor_date_and_slot",
+    "test_no_conflict_when_other_fields_differ",
+    "test_cancelled_appointment_does_not_cause_conflict",
+    "test_non_cancelled_statuses_still_cause_conflict",
+    "test_exclude_id_skips_matching_appointment",
+    "test_multiple_appointments_one_conflicting"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 67,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_conflict_detected_for_matching_doctor_date_and_slot",
+    "test_no_conflict_when_other_fields_differ",
+    "test_non_cancelled_statuses_still_cause_conflict",
+    "test_exclude_id_skips_matching_appointment",
+    "test_multiple_appointments_one_conflicting"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "ROR",
+   "line": 67,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_no_conflict_when_other_fields_differ",
+    "test_multiple_appointments_one_conflicting"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "ROR",
+   "line": 67,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_conflict_detected_for_matching_doctor_date_and_slot",
+    "test_non_cancelled_statuses_still_cause_conflict",
+    "test_exclude_id_skips_matching_appointment",
+    "test_multiple_appointments_one_conflicting"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "ROR",
+   "line": 67,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m025",
+   "op": "ROR",
+   "line": 67,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_conflict_detected_for_matching_doctor_date_and_slot",
+    "test_no_conflict_when_other_fields_differ",
+    "test_non_cancelled_statuses_still_cause_conflict",
+    "test_exclude_id_skips_matching_appointment",
+    "test_multiple_appointments_one_conflicting"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 67,
+   "desc": "'time_slot' -> 'XXtime_slotXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_conflict_detected_for_matching_doctor_date_and_slot",
+    "test_no_conflict_when_other_fields_differ",
+    "test_cancelled_appointment_does_not_cause_conflict",
+    "test_non_cancelled_statuses_still_cause_conflict",
+    "test_exclude_id_skips_matching_appointment",
+    "test_multiple_appointments_one_conflicting"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "ROR",
+   "line": 68,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_conflict_detected_for_matching_doctor_date_and_slot",
+    "test_cancelled_appointment_does_not_cause_conflict",
+    "test_non_cancelled_statuses_still_cause_conflict",
+    "test_exclude_id_skips_matching_appointment",
+    "test_multiple_appointments_one_conflicting"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 68,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_conflict_detected_for_matching_doctor_date_and_slot",
+    "test_cancelled_appointment_does_not_cause_conflict",
+    "test_non_cancelled_statuses_still_cause_conflict",
+    "test_exclude_id_skips_matching_appointment",
+    "test_multiple_appointments_one_conflicting"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "CRP",
+   "line": 68,
+   "desc": "'cancelled' -> 'XXcancelledXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_cancelled_appointment_does_not_cause_conflict",
+    "test_multiple_appointments_one_conflicting"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "RVR",
+   "line": 69,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_conflict_detected_for_matching_doctor_date_and_slot",
+    "test_non_cancelled_statuses_still_cause_conflict",
+    "test_exclude_id_skips_matching_appointment",
+    "test_multiple_appointments_one_conflicting"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "CRP",
+   "line": 69,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_conflict_detected_for_matching_doctor_date_and_slot",
+    "test_non_cancelled_statuses_still_cause_conflict",
+    "test_exclude_id_skips_matching_appointment",
+    "test_multiple_appointments_one_conflicting"
+   ]
+  },
+  {
+   "id": "m032",
+   "op": "RVR",
+   "line": 70,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_no_conflict_when_appointments_empty",
+    "test_no_conflict_when_other_fields_differ",
+    "test_cancelled_appointment_does_not_cause_conflict",
+    "test_exclude_id_skips_matching_appointment",
+    "test_multiple_appointments_one_conflicting"
+   ]
+  },
+  {
+   "id": "m033",
+   "op": "CRP",
+   "line": 70,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_no_conflict_when_appointments_empty",
+    "test_no_conflict_when_other_fields_differ",
+    "test_cancelled_appointment_does_not_cause_conflict",
+    "test_exclude_id_skips_matching_appointment",
+    "test_multiple_appointments_one_conflicting"
+   ]
+  }
+ ],
+ "mutants_generated": 34
+}

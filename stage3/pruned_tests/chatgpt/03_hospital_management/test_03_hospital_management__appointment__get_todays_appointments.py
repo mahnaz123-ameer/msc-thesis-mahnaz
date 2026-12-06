@@ -1,0 +1,36 @@
+from appointment import get_todays_appointments
+import json
+import pytest
+
+
+def test_get_todays_appointments_01_normal_example():
+    result = get_todays_appointments(appointments={'APP001': {'date': '2026-01-15'}}, today='sample')
+    assert type(result).__name__ == 'dict'
+    assert json.dumps(result, ensure_ascii=False, default=repr) == '{}'
+
+def test_get_todays_appointments_02_empty_appointments():
+    result = get_todays_appointments(appointments={}, today='sample')
+    assert type(result).__name__ == 'dict'
+    assert json.dumps(result, ensure_ascii=False, default=repr) == '{}'
+
+def test_get_todays_appointments_03_none_input_appointments():
+    with pytest.raises(AttributeError):
+        get_todays_appointments(appointments=None, today='sample')
+
+def test_get_todays_appointments_04_unmatched_key_appointments():
+    with pytest.raises(TypeError):
+        get_todays_appointments(appointments={'__edge__': 1}, today='sample')
+
+def test_get_todays_appointments_05_empty_string_today():
+    result = get_todays_appointments(appointments={'APP001': {'date': '2026-01-15'}}, today='')
+    assert type(result).__name__ == 'dict'
+    assert json.dumps(result, ensure_ascii=False, default=repr) == '{}'
+
+
+def test_get_todays_appointments_07_none_input_today():
+    result = get_todays_appointments(appointments={'APP001': {'date': '2026-01-15'}}, today=None)
+    assert type(result).__name__ == 'dict'
+    assert json.dumps(result, ensure_ascii=False, default=repr) == '{}'
+
+
+

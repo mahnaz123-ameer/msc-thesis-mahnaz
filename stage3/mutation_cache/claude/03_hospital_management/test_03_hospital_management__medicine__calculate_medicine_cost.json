@@ -1,0 +1,235 @@
+{
+ "key": "ddcfbfc1f11de26df3f24572d537dff33c812c78",
+ "module": "claude/03_hospital_management/test_03_hospital_management__medicine__calculate_medicine_cost.py",
+ "target": "03_hospital_management__medicine__calculate_medicine_cost",
+ "target_file": "research_projects/03_hospital_management/medicine.py",
+ "function": "calculate_medicine_cost",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_basic_cost": "passed",
+  "test_single_unit": "passed",
+  "test_rounding": "passed",
+  "test_fractional_quantity": "passed",
+  "test_large_quantity": "passed",
+  "test_missing_medicine_returns_none": "passed",
+  "test_empty_inventory_returns_none": "passed",
+  "test_zero_quantity_returns_none": "passed",
+  "test_negative_quantity_returns_none": "passed",
+  "test_does_not_modify_inventory": "passed",
+  "test_missing_unit_price_raises": "passed",
+  "test_string_quantity_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 96,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_cost",
+    "test_single_unit",
+    "test_rounding",
+    "test_fractional_quantity",
+    "test_large_quantity",
+    "test_missing_medicine_returns_none",
+    "test_empty_inventory_returns_none",
+    "test_missing_unit_price_raises",
+    "test_string_quantity_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 96,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_cost",
+    "test_single_unit",
+    "test_rounding",
+    "test_fractional_quantity",
+    "test_large_quantity",
+    "test_missing_medicine_returns_none",
+    "test_empty_inventory_returns_none",
+    "test_missing_unit_price_raises",
+    "test_string_quantity_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 98,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_cost",
+    "test_single_unit",
+    "test_rounding",
+    "test_fractional_quantity",
+    "test_large_quantity",
+    "test_zero_quantity_returns_none",
+    "test_negative_quantity_returns_none",
+    "test_missing_unit_price_raises"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 98,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_quantity_returns_none"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 98,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_cost",
+    "test_single_unit",
+    "test_rounding",
+    "test_fractional_quantity",
+    "test_large_quantity",
+    "test_zero_quantity_returns_none",
+    "test_negative_quantity_returns_none",
+    "test_missing_unit_price_raises"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 98,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_cost",
+    "test_single_unit",
+    "test_rounding",
+    "test_fractional_quantity",
+    "test_large_quantity",
+    "test_negative_quantity_returns_none",
+    "test_missing_unit_price_raises"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 98,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_quantity_returns_none"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 98,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_cost",
+    "test_single_unit",
+    "test_rounding",
+    "test_fractional_quantity",
+    "test_large_quantity",
+    "test_zero_quantity_returns_none",
+    "test_missing_unit_price_raises",
+    "test_string_quantity_raises"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 98,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_single_unit",
+    "test_fractional_quantity",
+    "test_missing_unit_price_raises"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 98,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_quantity_returns_none"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "RVR",
+   "line": 100,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_cost",
+    "test_single_unit",
+    "test_rounding",
+    "test_fractional_quantity",
+    "test_large_quantity",
+    "test_missing_unit_price_raises"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "AOR",
+   "line": 100,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_cost",
+    "test_rounding",
+    "test_fractional_quantity",
+    "test_large_quantity"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 100,
+   "desc": "'unit_price' -> 'XXunit_priceXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_cost",
+    "test_single_unit",
+    "test_rounding",
+    "test_fractional_quantity",
+    "test_large_quantity",
+    "test_does_not_modify_inventory"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 100,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_rounding"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 100,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_rounding",
+    "test_fractional_quantity"
+   ]
+  }
+ ],
+ "mutants_generated": 15
+}

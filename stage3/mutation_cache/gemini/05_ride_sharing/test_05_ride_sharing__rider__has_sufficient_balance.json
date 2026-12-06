@@ -1,0 +1,152 @@
+{
+ "key": "7134a9b4d2388734bc24b195cf8f9f7a0c0468fe",
+ "module": "gemini/05_ride_sharing/test_05_ride_sharing__rider__has_sufficient_balance.py",
+ "target": "05_ride_sharing__rider__has_sufficient_balance",
+ "target_file": "research_projects/05_ride_sharing/rider.py",
+ "function": "has_sufficient_balance",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_sufficient_balance_exact": "passed",
+  "test_sufficient_balance_more": "passed",
+  "test_insufficient_balance": "passed",
+  "test_zero_balance_zero_amount": "passed",
+  "test_zero_balance_positive_amount": "passed",
+  "test_rider_not_found": "passed",
+  "test_negative_amount": "passed",
+  "test_negative_balance": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 54,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_sufficient_balance_exact",
+    "test_sufficient_balance_more",
+    "test_zero_balance_zero_amount",
+    "test_rider_not_found",
+    "test_negative_amount"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 54,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": [
+    "test_sufficient_balance_exact",
+    "test_sufficient_balance_more",
+    "test_zero_balance_zero_amount",
+    "test_rider_not_found",
+    "test_negative_amount"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 55,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_rider_not_found"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 55,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_rider_not_found"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 56,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_sufficient_balance_exact",
+    "test_sufficient_balance_more",
+    "test_insufficient_balance",
+    "test_zero_balance_zero_amount",
+    "test_zero_balance_positive_amount",
+    "test_negative_amount",
+    "test_negative_balance"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 56,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_sufficient_balance_exact",
+    "test_sufficient_balance_more",
+    "test_insufficient_balance",
+    "test_zero_balance_zero_amount",
+    "test_zero_balance_positive_amount",
+    "test_negative_amount",
+    "test_negative_balance"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 56,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_sufficient_balance_more",
+    "test_insufficient_balance",
+    "test_zero_balance_positive_amount",
+    "test_negative_amount",
+    "test_negative_balance"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 56,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_sufficient_balance_exact",
+    "test_zero_balance_zero_amount"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 56,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_sufficient_balance_more",
+    "test_negative_amount"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 56,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_sufficient_balance_exact",
+    "test_insufficient_balance",
+    "test_zero_balance_zero_amount",
+    "test_zero_balance_positive_amount",
+    "test_negative_balance"
+   ]
+  }
+ ],
+ "mutants_generated": 10
+}

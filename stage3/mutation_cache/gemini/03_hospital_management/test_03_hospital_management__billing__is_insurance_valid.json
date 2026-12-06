@@ -1,0 +1,141 @@
+{
+ "key": "b6dc9e2f1d15b77885a2747493bb246f0dd4f488",
+ "module": "gemini/03_hospital_management/test_03_hospital_management__billing__is_insurance_valid.py",
+ "target": "03_hospital_management__billing__is_insurance_valid",
+ "target_file": "research_projects/03_hospital_management/billing.py",
+ "function": "is_insurance_valid",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_valid_active_insurance_and_covered_treatment": "passed",
+  "test_treatment_not_covered": "passed",
+  "test_inactive_policy": "passed",
+  "test_patient_not_found": "passed",
+  "test_empty_insurance_dict": "passed",
+  "test_missing_covered_treatments_key": "passed",
+  "test_missing_active_key": "passed",
+  "test_none_insurance_raises_type_error": "passed",
+  "test_none_policy_raises_attribute_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 108,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_active_insurance_and_covered_treatment",
+    "test_patient_not_found",
+    "test_empty_insurance_dict",
+    "test_none_policy_raises_attribute_error"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 108,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_active_insurance_and_covered_treatment",
+    "test_patient_not_found",
+    "test_empty_insurance_dict",
+    "test_none_policy_raises_attribute_error"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 109,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_patient_not_found",
+    "test_empty_insurance_dict"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 109,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_patient_not_found",
+    "test_empty_insurance_dict"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 111,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_active_insurance_and_covered_treatment",
+    "test_treatment_not_covered",
+    "test_inactive_policy",
+    "test_missing_covered_treatments_key",
+    "test_missing_active_key",
+    "test_none_policy_raises_attribute_error"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "LCR",
+   "line": 111,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_treatment_not_covered",
+    "test_inactive_policy",
+    "test_missing_covered_treatments_key",
+    "test_missing_active_key"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 111,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_active_insurance_and_covered_treatment",
+    "test_treatment_not_covered",
+    "test_missing_covered_treatments_key"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 111,
+   "desc": "'covered_treatments' -> 'XXcovered_treatmentsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_active_insurance_and_covered_treatment"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 111,
+   "desc": "'active' -> 'XXactiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_active_insurance_and_covered_treatment"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 111,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_missing_active_key"
+   ]
+  }
+ ],
+ "mutants_generated": 10
+}

@@ -1,0 +1,471 @@
+{
+ "key": "885fc7fa598378367a4733aab5be99ffaa0a29f4",
+ "module": "claude/pydantic/test_pydantic__pydantic_networks__validate_email.py",
+ "target": "pydantic__pydantic.networks__validate_email",
+ "target_file": "research_projects/pydantic/pydantic/networks.py",
+ "function": "validate_email",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_simple_email": "passed",
+  "test_returns_tuple_of_two_strings": "passed",
+  "test_pretty_email_unquoted_name": "passed",
+  "test_pretty_email_quoted_name": "passed",
+  "test_whitespace_stripped": "passed",
+  "test_domain_normalized_to_lowercase": "passed",
+  "test_plus_addressing": "passed",
+  "test_subdomain": "passed",
+  "test_missing_at_sign": "passed",
+  "test_empty_string": "passed",
+  "test_missing_domain": "passed",
+  "test_missing_local_part": "passed",
+  "test_double_at": "passed",
+  "test_ip_literal_domain_rejected": "passed",
+  "test_too_long_email": "passed",
+  "test_carriage_return_rejected": "passed",
+  "test_newline_rejected": "passed",
+  "test_error_type_is_value_error": "passed",
+  "test_space_in_local_part_rejected": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 1373,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_simple_email",
+    "test_returns_tuple_of_two_strings",
+    "test_pretty_email_unquoted_name",
+    "test_pretty_email_quoted_name",
+    "test_whitespace_stripped",
+    "test_domain_normalized_to_lowercase",
+    "test_plus_addressing",
+    "test_subdomain",
+    "test_missing_at_sign",
+    "test_empty_string",
+    "test_missing_domain",
+    "test_missing_local_part",
+    "test_double_at",
+    "test_ip_literal_domain_rejected",
+    "test_error_type_is_value_error",
+    "test_space_in_local_part_rejected"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 1373,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": [
+    "test_simple_email",
+    "test_returns_tuple_of_two_strings",
+    "test_pretty_email_unquoted_name",
+    "test_pretty_email_quoted_name",
+    "test_whitespace_stripped",
+    "test_domain_normalized_to_lowercase",
+    "test_plus_addressing",
+    "test_subdomain",
+    "test_missing_at_sign",
+    "test_empty_string",
+    "test_missing_domain",
+    "test_missing_local_part",
+    "test_double_at",
+    "test_ip_literal_domain_rejected",
+    "test_error_type_is_value_error",
+    "test_space_in_local_part_rejected"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 1376,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_simple_email",
+    "test_returns_tuple_of_two_strings",
+    "test_pretty_email_unquoted_name",
+    "test_pretty_email_quoted_name",
+    "test_whitespace_stripped",
+    "test_domain_normalized_to_lowercase",
+    "test_plus_addressing",
+    "test_subdomain",
+    "test_too_long_email",
+    "test_carriage_return_rejected"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 1376,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_simple_email",
+    "test_returns_tuple_of_two_strings",
+    "test_pretty_email_unquoted_name",
+    "test_pretty_email_quoted_name",
+    "test_whitespace_stripped",
+    "test_domain_normalized_to_lowercase",
+    "test_plus_addressing",
+    "test_subdomain",
+    "test_too_long_email",
+    "test_carriage_return_rejected"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 1376,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_simple_email",
+    "test_returns_tuple_of_two_strings",
+    "test_pretty_email_unquoted_name",
+    "test_pretty_email_quoted_name",
+    "test_whitespace_stripped",
+    "test_domain_normalized_to_lowercase",
+    "test_plus_addressing",
+    "test_subdomain",
+    "test_too_long_email",
+    "test_carriage_return_rejected"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 1376,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 1376,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_too_long_email"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 1376,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_simple_email",
+    "test_returns_tuple_of_two_strings",
+    "test_pretty_email_unquoted_name",
+    "test_pretty_email_quoted_name",
+    "test_whitespace_stripped",
+    "test_domain_normalized_to_lowercase",
+    "test_plus_addressing",
+    "test_subdomain",
+    "test_carriage_return_rejected"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 1378,
+   "desc": "'value_error' -> 'XXvalue_errorXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 1379,
+   "desc": "'value is not a valid email address: {reason}' -> 'XXvalue is not a valid email ",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 1380,
+   "desc": "'reason' -> 'XXreasonXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_too_long_email"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "COI",
+   "line": 1387,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_simple_email",
+    "test_returns_tuple_of_two_strings",
+    "test_pretty_email_unquoted_name",
+    "test_pretty_email_quoted_name",
+    "test_whitespace_stripped",
+    "test_domain_normalized_to_lowercase",
+    "test_plus_addressing",
+    "test_subdomain",
+    "test_carriage_return_rejected"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "LCR",
+   "line": 1387,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_carriage_return_rejected"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 1387,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_simple_email",
+    "test_returns_tuple_of_two_strings",
+    "test_pretty_email_unquoted_name",
+    "test_pretty_email_quoted_name",
+    "test_whitespace_stripped",
+    "test_domain_normalized_to_lowercase",
+    "test_plus_addressing",
+    "test_subdomain",
+    "test_carriage_return_rejected"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 1387,
+   "desc": "'\\r' -> 'XX\\rXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_carriage_return_rejected"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 1387,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_simple_email",
+    "test_returns_tuple_of_two_strings",
+    "test_pretty_email_unquoted_name",
+    "test_pretty_email_quoted_name",
+    "test_whitespace_stripped",
+    "test_domain_normalized_to_lowercase",
+    "test_plus_addressing",
+    "test_subdomain"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 1387,
+   "desc": "'\\n' -> 'XX\\nXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 1389,
+   "desc": "'value_error' -> 'XXvalue_errorXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 1390,
+   "desc": "'value is not a valid email address: {reason}' -> 'XXvalue is not a valid email ",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 1391,
+   "desc": "'reason' -> 'XXreasonXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_carriage_return_rejected"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 1391,
+   "desc": "'Carriage return and line feed characters are not allowed' -> 'XXCarriage return",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m021",
+   "op": "COI",
+   "line": 1396,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_simple_email",
+    "test_returns_tuple_of_two_strings",
+    "test_pretty_email_unquoted_name",
+    "test_pretty_email_quoted_name",
+    "test_whitespace_stripped",
+    "test_domain_normalized_to_lowercase",
+    "test_plus_addressing",
+    "test_subdomain",
+    "test_missing_at_sign",
+    "test_empty_string",
+    "test_missing_domain",
+    "test_missing_local_part",
+    "test_double_at",
+    "test_ip_literal_domain_rejected",
+    "test_error_type_is_value_error",
+    "test_space_in_local_part_rejected"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "LCR",
+   "line": 1398,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_pretty_email_unquoted_name",
+    "test_pretty_email_quoted_name"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 1403,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_simple_email",
+    "test_returns_tuple_of_two_strings",
+    "test_pretty_email_unquoted_name",
+    "test_pretty_email_quoted_name",
+    "test_whitespace_stripped",
+    "test_domain_normalized_to_lowercase",
+    "test_plus_addressing",
+    "test_subdomain"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 1406,
+   "desc": "'value_error' -> 'XXvalue_errorXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_error_type_is_value_error"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 1406,
+   "desc": "'value is not a valid email address: {reason}' -> 'XXvalue is not a valid email ",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 1406,
+   "desc": "'reason' -> 'XXreasonXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 1406,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_missing_at_sign",
+    "test_empty_string",
+    "test_missing_domain",
+    "test_missing_local_part",
+    "test_double_at",
+    "test_ip_literal_domain_rejected",
+    "test_error_type_is_value_error",
+    "test_space_in_local_part_rejected"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 1406,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m029",
+   "op": "ROR",
+   "line": 1410,
+   "desc": "IsNot -> Is",
+   "status": "ok",
+   "killed_by": [
+    "test_simple_email",
+    "test_returns_tuple_of_two_strings",
+    "test_pretty_email_unquoted_name",
+    "test_pretty_email_quoted_name",
+    "test_whitespace_stripped",
+    "test_domain_normalized_to_lowercase",
+    "test_plus_addressing",
+    "test_subdomain"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "LCR",
+   "line": 1411,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_simple_email",
+    "test_returns_tuple_of_two_strings",
+    "test_pretty_email_unquoted_name",
+    "test_pretty_email_quoted_name",
+    "test_whitespace_stripped",
+    "test_domain_normalized_to_lowercase",
+    "test_plus_addressing"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "RVR",
+   "line": 1412,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_simple_email",
+    "test_returns_tuple_of_two_strings",
+    "test_pretty_email_unquoted_name",
+    "test_pretty_email_quoted_name",
+    "test_whitespace_stripped",
+    "test_domain_normalized_to_lowercase",
+    "test_plus_addressing",
+    "test_subdomain"
+   ]
+  }
+ ],
+ "mutants_generated": 32
+}

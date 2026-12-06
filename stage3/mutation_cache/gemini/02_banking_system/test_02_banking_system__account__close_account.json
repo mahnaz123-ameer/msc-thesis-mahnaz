@@ -1,0 +1,298 @@
+{
+ "key": "1370967577599ae774aabcfd2bcd0da2f842efe6",
+ "module": "gemini/02_banking_system/test_02_banking_system__account__close_account.py",
+ "target": "02_banking_system__account__close_account",
+ "target_file": "research_projects/02_banking_system/account.py",
+ "function": "close_account",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_close_account_success": "passed",
+  "test_close_account_not_found": "passed",
+  "test_close_account_already_closed": "passed",
+  "test_close_account_balance_greater_than_zero": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 32,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_close_account_success",
+    "test_close_account_not_found",
+    "test_close_account_already_closed",
+    "test_close_account_balance_greater_than_zero"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 32,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_close_account_success",
+    "test_close_account_not_found",
+    "test_close_account_already_closed",
+    "test_close_account_balance_greater_than_zero"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 33,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_close_account_not_found"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 33,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_close_account_not_found"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 33,
+   "desc": "'Account not found' -> 'XXAccount not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_close_account_not_found"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "UOD",
+   "line": 34,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_close_account_success",
+    "test_close_account_already_closed",
+    "test_close_account_balance_greater_than_zero"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 34,
+   "desc": "'active' -> 'XXactiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_close_account_success",
+    "test_close_account_already_closed",
+    "test_close_account_balance_greater_than_zero"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 35,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_close_account_already_closed"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 35,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_close_account_already_closed"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 35,
+   "desc": "'Account already closed' -> 'XXAccount already closedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_close_account_already_closed"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "COI",
+   "line": 36,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_close_account_success",
+    "test_close_account_balance_greater_than_zero"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 36,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_close_account_balance_greater_than_zero"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 36,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_close_account_success",
+    "test_close_account_balance_greater_than_zero"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 36,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_close_account_success"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 36,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_close_account_success",
+    "test_close_account_balance_greater_than_zero"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 36,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 36,
+   "desc": "'balance' -> 'XXbalanceXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_close_account_success",
+    "test_close_account_balance_greater_than_zero"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 36,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 36,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_close_account_success"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "RVR",
+   "line": 37,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_close_account_balance_greater_than_zero"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 37,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_close_account_balance_greater_than_zero"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 37,
+   "desc": "'Please withdraw remaining balance before closing' -> 'XXPlease withdraw remaini",
+   "status": "ok",
+   "killed_by": [
+    "test_close_account_balance_greater_than_zero"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 38,
+   "desc": "'active' -> 'XXactiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_close_account_success"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 38,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_close_account_success"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "RVR",
+   "line": 39,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_close_account_success"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 39,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_close_account_success"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 39,
+   "desc": "'Account closed' -> 'XXAccount closedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_close_account_success"
+   ]
+  }
+ ],
+ "mutants_generated": 27
+}

@@ -1,0 +1,183 @@
+{
+ "key": "66736233aa76115ed0c17caf7fcf52719cedd26a",
+ "module": "claude/pydantic/test_pydantic__pydantic_networks__import_email_validator.py",
+ "target": "pydantic__pydantic.networks__import_email_validator",
+ "target_file": "research_projects/pydantic/pydantic/networks.py",
+ "function": "import_email_validator",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_missing_package_raises_import_error": "passed",
+  "test_missing_package_message_has_install_hint": "passed",
+  "test_version_2_succeeds": "passed",
+  "test_sets_global_module": "passed",
+  "test_version_1_raises": "passed",
+  "test_version_3_raises": "passed",
+  "test_version_called_with_distribution_name": "passed",
+  "test_version_without_dot": "passed",
+  "test_version_20_is_not_2": "passed",
+  "test_takes_no_arguments": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 1040,
+   "desc": "\"email-validator is not installed, run `pip install 'pydantic[email]'`\" -> \"XXem",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "UOD",
+   "line": 1041,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_version_2_succeeds",
+    "test_sets_global_module",
+    "test_version_1_raises",
+    "test_version_3_raises",
+    "test_version_called_with_distribution_name",
+    "test_version_without_dot",
+    "test_version_20_is_not_2"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 1041,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_version_2_succeeds",
+    "test_sets_global_module",
+    "test_version_1_raises",
+    "test_version_called_with_distribution_name",
+    "test_version_without_dot"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 1041,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_version_1_raises"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 1041,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_version_2_succeeds",
+    "test_sets_global_module",
+    "test_version_3_raises",
+    "test_version_called_with_distribution_name",
+    "test_version_without_dot",
+    "test_version_20_is_not_2"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 1041,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_version_3_raises",
+    "test_version_20_is_not_2"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 1041,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_version_2_succeeds",
+    "test_sets_global_module",
+    "test_version_1_raises",
+    "test_version_3_raises",
+    "test_version_called_with_distribution_name",
+    "test_version_without_dot",
+    "test_version_20_is_not_2"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 1041,
+   "desc": "'email-validator' -> 'XXemail-validatorXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_version_called_with_distribution_name"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 1041,
+   "desc": "'.' -> 'XX.XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_version_2_succeeds",
+    "test_sets_global_module",
+    "test_version_called_with_distribution_name"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 1041,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_version_2_succeeds",
+    "test_sets_global_module",
+    "test_version_called_with_distribution_name",
+    "test_version_without_dot"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 1041,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_version_2_succeeds",
+    "test_sets_global_module",
+    "test_version_called_with_distribution_name",
+    "test_version_without_dot"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 1041,
+   "desc": "'2' -> 'XX2XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_version_2_succeeds",
+    "test_sets_global_module",
+    "test_version_called_with_distribution_name",
+    "test_version_without_dot"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 1042,
+   "desc": "'email-validator version >= 2.0 required, run pip install -U email-validator' ->",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 13
+}

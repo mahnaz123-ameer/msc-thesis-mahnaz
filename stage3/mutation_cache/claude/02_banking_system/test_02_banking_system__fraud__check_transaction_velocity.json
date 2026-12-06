@@ -1,0 +1,170 @@
+{
+ "key": "c2739e3a897bf71f5fc6c7138f9977e3dd845d0a",
+ "module": "claude/02_banking_system/test_02_banking_system__fraud__check_transaction_velocity.py",
+ "target": "02_banking_system__fraud__check_transaction_velocity",
+ "target_file": "research_projects/02_banking_system/fraud.py",
+ "function": "check_transaction_velocity",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_below_max_count_not_flagged": "passed",
+  "test_exactly_max_count_flagged": "passed",
+  "test_above_max_count_flagged": "passed",
+  "test_no_transactions_not_flagged": "passed",
+  "test_unknown_account_not_flagged": "passed",
+  "test_empty_transactions_dict": "passed",
+  "test_custom_max_count_flagged": "passed",
+  "test_custom_max_count_not_flagged": "passed",
+  "test_max_count_one_with_one_transaction": "passed",
+  "test_time_window_does_not_affect_result": "passed",
+  "test_does_not_modify_transactions": "passed",
+  "test_transactions_none_raises_attribute_error": "passed",
+  "test_non_integer_max_count_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 7,
+   "desc": "10 -> 11",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 7,
+   "desc": "10 -> 9",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 7,
+   "desc": "5 -> 6",
+   "status": "ok",
+   "killed_by": [
+    "test_exactly_max_count_flagged",
+    "test_time_window_does_not_affect_result"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 7,
+   "desc": "5 -> 4",
+   "status": "ok",
+   "killed_by": [
+    "test_below_max_count_not_flagged"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "UOD",
+   "line": 9,
+   "desc": "remove USub",
+   "status": "ok",
+   "killed_by": [
+    "test_exactly_max_count_flagged",
+    "test_custom_max_count_flagged",
+    "test_max_count_one_with_one_transaction",
+    "test_time_window_does_not_affect_result"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "RVR",
+   "line": 10,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_below_max_count_not_flagged",
+    "test_exactly_max_count_flagged",
+    "test_above_max_count_flagged",
+    "test_no_transactions_not_flagged",
+    "test_unknown_account_not_flagged",
+    "test_empty_transactions_dict",
+    "test_custom_max_count_flagged",
+    "test_custom_max_count_not_flagged",
+    "test_max_count_one_with_one_transaction",
+    "test_time_window_does_not_affect_result"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 10,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_below_max_count_not_flagged",
+    "test_exactly_max_count_flagged",
+    "test_above_max_count_flagged",
+    "test_no_transactions_not_flagged",
+    "test_unknown_account_not_flagged",
+    "test_empty_transactions_dict",
+    "test_custom_max_count_flagged",
+    "test_custom_max_count_not_flagged",
+    "test_max_count_one_with_one_transaction",
+    "test_time_window_does_not_affect_result"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 10,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_below_max_count_not_flagged",
+    "test_no_transactions_not_flagged",
+    "test_unknown_account_not_flagged",
+    "test_empty_transactions_dict",
+    "test_custom_max_count_not_flagged"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 10,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_exactly_max_count_flagged",
+    "test_above_max_count_flagged",
+    "test_custom_max_count_flagged",
+    "test_max_count_one_with_one_transaction",
+    "test_time_window_does_not_affect_result"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 10,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 10,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_below_max_count_not_flagged",
+    "test_exactly_max_count_flagged",
+    "test_above_max_count_flagged",
+    "test_no_transactions_not_flagged",
+    "test_unknown_account_not_flagged",
+    "test_empty_transactions_dict",
+    "test_custom_max_count_flagged",
+    "test_custom_max_count_not_flagged",
+    "test_max_count_one_with_one_transaction",
+    "test_time_window_does_not_affect_result"
+   ]
+  }
+ ],
+ "mutants_generated": 11
+}

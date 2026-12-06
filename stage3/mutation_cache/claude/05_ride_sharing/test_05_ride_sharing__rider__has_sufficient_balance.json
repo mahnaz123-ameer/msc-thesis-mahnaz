@@ -1,0 +1,174 @@
+{
+ "key": "7f0eb8d6b4d179f545aa24fe486a26906fa72bec",
+ "module": "claude/05_ride_sharing/test_05_ride_sharing__rider__has_sufficient_balance.py",
+ "target": "05_ride_sharing__rider__has_sufficient_balance",
+ "target_file": "research_projects/05_ride_sharing/rider.py",
+ "function": "has_sufficient_balance",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_balance_greater_than_amount": "passed",
+  "test_balance_equal_to_amount": "passed",
+  "test_balance_less_than_amount": "passed",
+  "test_zero_balance_zero_amount": "passed",
+  "test_zero_balance_positive_amount": "passed",
+  "test_negative_amount_always_sufficient": "passed",
+  "test_float_balance_and_amount": "passed",
+  "test_unknown_rider_returns_false": "passed",
+  "test_empty_riders_returns_false": "passed",
+  "test_does_not_modify_balance": "passed",
+  "test_none_amount_raises_type_error": "passed",
+  "test_string_amount_raises_type_error": "passed",
+  "test_missing_wallet_key_raises_key_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 54,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_balance_greater_than_amount",
+    "test_balance_equal_to_amount",
+    "test_zero_balance_zero_amount",
+    "test_negative_amount_always_sufficient",
+    "test_float_balance_and_amount",
+    "test_unknown_rider_returns_false",
+    "test_empty_riders_returns_false",
+    "test_none_amount_raises_type_error",
+    "test_string_amount_raises_type_error"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 54,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": [
+    "test_balance_greater_than_amount",
+    "test_balance_equal_to_amount",
+    "test_zero_balance_zero_amount",
+    "test_negative_amount_always_sufficient",
+    "test_float_balance_and_amount",
+    "test_unknown_rider_returns_false",
+    "test_empty_riders_returns_false",
+    "test_none_amount_raises_type_error",
+    "test_string_amount_raises_type_error"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 55,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_rider_returns_false",
+    "test_empty_riders_returns_false"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 55,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_rider_returns_false",
+    "test_empty_riders_returns_false"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 56,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_balance_greater_than_amount",
+    "test_balance_equal_to_amount",
+    "test_balance_less_than_amount",
+    "test_zero_balance_zero_amount",
+    "test_zero_balance_positive_amount",
+    "test_negative_amount_always_sufficient",
+    "test_float_balance_and_amount",
+    "test_none_amount_raises_type_error",
+    "test_string_amount_raises_type_error"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 56,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_balance_greater_than_amount",
+    "test_balance_equal_to_amount",
+    "test_balance_less_than_amount",
+    "test_zero_balance_zero_amount",
+    "test_zero_balance_positive_amount",
+    "test_negative_amount_always_sufficient",
+    "test_float_balance_and_amount"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 56,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_balance_greater_than_amount",
+    "test_balance_less_than_amount",
+    "test_zero_balance_positive_amount",
+    "test_negative_amount_always_sufficient",
+    "test_float_balance_and_amount"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 56,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_balance_equal_to_amount",
+    "test_zero_balance_zero_amount",
+    "test_float_balance_and_amount"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 56,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_balance_greater_than_amount",
+    "test_negative_amount_always_sufficient",
+    "test_none_amount_raises_type_error",
+    "test_string_amount_raises_type_error"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 56,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_balance_equal_to_amount",
+    "test_balance_less_than_amount",
+    "test_zero_balance_zero_amount",
+    "test_zero_balance_positive_amount",
+    "test_float_balance_and_amount",
+    "test_none_amount_raises_type_error",
+    "test_string_amount_raises_type_error"
+   ]
+  }
+ ],
+ "mutants_generated": 10
+}

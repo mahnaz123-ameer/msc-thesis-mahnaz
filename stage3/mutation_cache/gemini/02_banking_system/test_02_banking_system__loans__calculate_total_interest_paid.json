@@ -1,0 +1,92 @@
+{
+ "key": "56405e2c3d84db5227f5030169790327a24548f4",
+ "module": "gemini/02_banking_system/test_02_banking_system__loans__calculate_total_interest_paid.py",
+ "target": "02_banking_system__loans__calculate_total_interest_paid",
+ "target_file": "research_projects/02_banking_system/loans.py",
+ "function": "calculate_total_interest_paid",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_calculate_total_interest_paid_normal": "passed",
+  "test_calculate_total_interest_paid_rounding": "passed",
+  "test_calculate_total_interest_paid_zero_interest": "passed",
+  "test_calculate_total_interest_paid_invalid_repayment": "passed",
+  "test_calculate_total_interest_paid_edge_cases": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 76,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_total_interest_paid_normal",
+    "test_calculate_total_interest_paid_rounding",
+    "test_calculate_total_interest_paid_zero_interest",
+    "test_calculate_total_interest_paid_invalid_repayment",
+    "test_calculate_total_interest_paid_edge_cases"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 76,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_total_interest_paid_normal",
+    "test_calculate_total_interest_paid_rounding",
+    "test_calculate_total_interest_paid_zero_interest",
+    "test_calculate_total_interest_paid_invalid_repayment",
+    "test_calculate_total_interest_paid_edge_cases"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 78,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_total_interest_paid_normal",
+    "test_calculate_total_interest_paid_rounding",
+    "test_calculate_total_interest_paid_zero_interest",
+    "test_calculate_total_interest_paid_edge_cases"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "AOR",
+   "line": 78,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_total_interest_paid_normal",
+    "test_calculate_total_interest_paid_rounding",
+    "test_calculate_total_interest_paid_zero_interest"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 78,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_total_interest_paid_rounding"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 78,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_total_interest_paid_rounding"
+   ]
+  }
+ ],
+ "mutants_generated": 6
+}

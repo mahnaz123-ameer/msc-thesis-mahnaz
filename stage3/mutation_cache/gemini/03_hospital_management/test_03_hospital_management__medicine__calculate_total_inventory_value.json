@@ -1,0 +1,86 @@
+{
+ "key": "1507f57815349133b4818b9d0c44f7c39063931d",
+ "module": "gemini/03_hospital_management/test_03_hospital_management__medicine__calculate_total_inventory_value.py",
+ "target": "03_hospital_management__medicine__calculate_total_inventory_value",
+ "target_file": "research_projects/03_hospital_management/medicine.py",
+ "function": "calculate_total_inventory_value",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_calculate_total_inventory_value_normal": "passed",
+  "test_calculate_total_inventory_value_empty": "passed",
+  "test_calculate_total_inventory_value_floating_point_precision": "passed",
+  "test_calculate_total_inventory_value_zero_stock_or_price": "passed",
+  "test_calculate_total_inventory_value_invalid_input_type": "failed",
+  "test_calculate_total_inventory_value_missing_keys": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 119,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_total_inventory_value_normal",
+    "test_calculate_total_inventory_value_empty",
+    "test_calculate_total_inventory_value_floating_point_precision",
+    "test_calculate_total_inventory_value_zero_stock_or_price",
+    "test_calculate_total_inventory_value_missing_keys"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "AOR",
+   "line": 119,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_total_inventory_value_normal",
+    "test_calculate_total_inventory_value_floating_point_precision",
+    "test_calculate_total_inventory_value_zero_stock_or_price"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 119,
+   "desc": "'stock' -> 'XXstockXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_total_inventory_value_normal",
+    "test_calculate_total_inventory_value_floating_point_precision",
+    "test_calculate_total_inventory_value_zero_stock_or_price"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 119,
+   "desc": "'unit_price' -> 'XXunit_priceXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_total_inventory_value_normal",
+    "test_calculate_total_inventory_value_floating_point_precision",
+    "test_calculate_total_inventory_value_zero_stock_or_price"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 119,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 119,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 6
+}

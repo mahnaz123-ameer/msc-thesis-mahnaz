@@ -1,0 +1,78 @@
+{
+ "key": "357fd3b2d6602b1a356cc3bfff1de9b11ef81f77",
+ "module": "claude/rich/test_rich__rich__timer__timer.py",
+ "target": "rich__rich._timer__timer",
+ "target_file": "research_projects/rich/rich/_timer.py",
+ "function": "timer",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_prints_default_subject": "passed",
+  "test_prints_custom_subject": "passed",
+  "test_elapsed_time_is_computed": "passed",
+  "test_zero_elapsed_time": "passed",
+  "test_elapsed_is_rounded_to_one_decimal": "passed",
+  "test_body_runs_and_yields_none": "passed",
+  "test_nothing_printed_before_block_exits": "passed",
+  "test_empty_subject": "passed",
+  "test_non_string_subject_is_formatted": "passed",
+  "test_exception_propagates_and_nothing_printed": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 13,
+   "desc": "'time' -> 'XXtimeXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_prints_default_subject",
+    "test_zero_elapsed_time",
+    "test_elapsed_is_rounded_to_one_decimal"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "AOR",
+   "line": 17,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_elapsed_time_is_computed",
+    "test_zero_elapsed_time"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "AOR",
+   "line": 18,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_elapsed_time_is_computed",
+    "test_elapsed_is_rounded_to_one_decimal"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 18,
+   "desc": "1000 -> 1001",
+   "status": "ok",
+   "killed_by": [
+    "test_elapsed_time_is_computed"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 18,
+   "desc": "1000 -> 999",
+   "status": "ok",
+   "killed_by": [
+    "test_elapsed_time_is_computed"
+   ]
+  }
+ ],
+ "mutants_generated": 5
+}

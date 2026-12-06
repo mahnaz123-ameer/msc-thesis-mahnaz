@@ -1,0 +1,137 @@
+{
+ "key": "e94e31be9ea64364fee293913273243b4f5cd057",
+ "module": "chatgpt/04_ecommerce_system/test_04_ecommerce_system__cart__merge_carts.py",
+ "target": "04_ecommerce_system__cart__merge_carts",
+ "target_file": "research_projects/04_ecommerce_system/cart.py",
+ "function": "merge_carts",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_merge_carts_01_normal_example": "passed",
+  "test_merge_carts_02_empty_carts": "passed",
+  "test_merge_carts_03_none_input_carts": "passed",
+  "test_merge_carts_04_unmatched_key_carts": "passed",
+  "test_merge_carts_05_empty_string_guest_id": "passed",
+  "test_merge_carts_06_missing_value_guest_id": "passed",
+  "test_merge_carts_07_none_input_guest_id": "passed",
+  "test_merge_carts_08_alternate_value_guest_id": "passed",
+  "test_merge_carts_09_empty_string_user_id": "passed",
+  "test_merge_carts_10_missing_value_user_id": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 114,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_merge_carts_02_empty_carts",
+    "test_merge_carts_04_unmatched_key_carts",
+    "test_merge_carts_05_empty_string_guest_id",
+    "test_merge_carts_06_missing_value_guest_id",
+    "test_merge_carts_07_none_input_guest_id",
+    "test_merge_carts_08_alternate_value_guest_id"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 114,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_merge_carts_02_empty_carts",
+    "test_merge_carts_04_unmatched_key_carts",
+    "test_merge_carts_05_empty_string_guest_id",
+    "test_merge_carts_06_missing_value_guest_id",
+    "test_merge_carts_07_none_input_guest_id",
+    "test_merge_carts_08_alternate_value_guest_id"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 115,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_merge_carts_02_empty_carts",
+    "test_merge_carts_04_unmatched_key_carts",
+    "test_merge_carts_05_empty_string_guest_id",
+    "test_merge_carts_06_missing_value_guest_id",
+    "test_merge_carts_07_none_input_guest_id",
+    "test_merge_carts_08_alternate_value_guest_id"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 115,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 115,
+   "desc": "'Nothing to merge' -> 'XXNothing to mergeXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 117,
+   "desc": "'quantity' -> 'XXquantityXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_merge_carts_01_normal_example",
+    "test_merge_carts_09_empty_string_user_id",
+    "test_merge_carts_10_missing_value_user_id"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 117,
+   "desc": "'price' -> 'XXpriceXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_merge_carts_01_normal_example",
+    "test_merge_carts_09_empty_string_user_id",
+    "test_merge_carts_10_missing_value_user_id"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 119,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_merge_carts_01_normal_example",
+    "test_merge_carts_09_empty_string_user_id",
+    "test_merge_carts_10_missing_value_user_id"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 119,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 119,
+   "desc": "'Carts merged' -> 'XXCarts mergedXX'",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 10
+}

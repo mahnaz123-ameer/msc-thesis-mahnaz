@@ -1,0 +1,188 @@
+{
+ "key": "0662d35eb51cac30839fdda8d144cb8ccf8be457",
+ "module": "gemini/04_ecommerce_system/test_04_ecommerce_system__cart__remove_from_cart.py",
+ "target": "04_ecommerce_system__cart__remove_from_cart",
+ "target_file": "research_projects/04_ecommerce_system/cart.py",
+ "function": "remove_from_cart",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_remove_single_item_from_cart": "passed",
+  "test_remove_one_of_multiple_items_preserves_others": "passed",
+  "test_remove_item_does_not_affect_other_users": "passed",
+  "test_remove_same_item_twice_returns_false_second_time": "passed",
+  "test_remove_from_empty_carts": "passed",
+  "test_remove_when_user_not_in_carts": "passed",
+  "test_remove_when_user_cart_is_empty": "passed",
+  "test_remove_when_product_not_in_user_cart": "passed",
+  "test_remove_with_integer_and_zero_keys": "passed",
+  "test_remove_with_empty_string_keys": "passed",
+  "test_remove_with_none_carts_raises_type_error": "passed",
+  "test_remove_with_none_user_cart_raises_type_error": "passed",
+  "test_remove_with_set_user_cart_raises_type_error": "passed",
+  "test_remove_with_unhashable_user_id_raises_type_error": "passed",
+  "test_remove_with_unhashable_product_id_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 24,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_remove_single_item_from_cart",
+    "test_remove_one_of_multiple_items_preserves_others",
+    "test_remove_item_does_not_affect_other_users",
+    "test_remove_same_item_twice_returns_false_second_time",
+    "test_remove_from_empty_carts",
+    "test_remove_when_user_not_in_carts",
+    "test_remove_when_user_cart_is_empty",
+    "test_remove_when_product_not_in_user_cart",
+    "test_remove_with_integer_and_zero_keys",
+    "test_remove_with_empty_string_keys",
+    "test_remove_with_set_user_cart_raises_type_error"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 24,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_remove_same_item_twice_returns_false_second_time",
+    "test_remove_from_empty_carts",
+    "test_remove_when_user_not_in_carts",
+    "test_remove_when_user_cart_is_empty",
+    "test_remove_when_product_not_in_user_cart"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 24,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_remove_single_item_from_cart",
+    "test_remove_one_of_multiple_items_preserves_others",
+    "test_remove_item_does_not_affect_other_users",
+    "test_remove_same_item_twice_returns_false_second_time",
+    "test_remove_from_empty_carts",
+    "test_remove_when_user_not_in_carts",
+    "test_remove_with_integer_and_zero_keys",
+    "test_remove_with_empty_string_keys",
+    "test_remove_with_none_user_cart_raises_type_error",
+    "test_remove_with_set_user_cart_raises_type_error",
+    "test_remove_with_unhashable_product_id_raises_type_error"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 24,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_remove_single_item_from_cart",
+    "test_remove_one_of_multiple_items_preserves_others",
+    "test_remove_item_does_not_affect_other_users",
+    "test_remove_same_item_twice_returns_false_second_time",
+    "test_remove_when_user_cart_is_empty",
+    "test_remove_when_product_not_in_user_cart",
+    "test_remove_with_integer_and_zero_keys",
+    "test_remove_with_empty_string_keys",
+    "test_remove_with_set_user_cart_raises_type_error"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 25,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_remove_same_item_twice_returns_false_second_time",
+    "test_remove_from_empty_carts",
+    "test_remove_when_user_not_in_carts",
+    "test_remove_when_user_cart_is_empty",
+    "test_remove_when_product_not_in_user_cart"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 25,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_remove_same_item_twice_returns_false_second_time",
+    "test_remove_from_empty_carts",
+    "test_remove_when_user_not_in_carts",
+    "test_remove_when_user_cart_is_empty",
+    "test_remove_when_product_not_in_user_cart"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 25,
+   "desc": "'Item not in cart' -> 'XXItem not in cartXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_remove_same_item_twice_returns_false_second_time",
+    "test_remove_from_empty_carts",
+    "test_remove_when_user_not_in_carts",
+    "test_remove_when_user_cart_is_empty",
+    "test_remove_when_product_not_in_user_cart"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 27,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_remove_single_item_from_cart",
+    "test_remove_one_of_multiple_items_preserves_others",
+    "test_remove_item_does_not_affect_other_users",
+    "test_remove_same_item_twice_returns_false_second_time",
+    "test_remove_with_integer_and_zero_keys",
+    "test_remove_with_empty_string_keys"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 27,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_remove_single_item_from_cart",
+    "test_remove_one_of_multiple_items_preserves_others",
+    "test_remove_item_does_not_affect_other_users",
+    "test_remove_same_item_twice_returns_false_second_time",
+    "test_remove_with_integer_and_zero_keys",
+    "test_remove_with_empty_string_keys"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 27,
+   "desc": "'Item removed' -> 'XXItem removedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_remove_single_item_from_cart",
+    "test_remove_one_of_multiple_items_preserves_others",
+    "test_remove_item_does_not_affect_other_users",
+    "test_remove_same_item_twice_returns_false_second_time",
+    "test_remove_with_integer_and_zero_keys",
+    "test_remove_with_empty_string_keys"
+   ]
+  }
+ ],
+ "mutants_generated": 10
+}

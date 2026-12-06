@@ -1,0 +1,204 @@
+{
+ "key": "12e09273fadb399c4b62cea6e6b2e1dab716f692",
+ "module": "claude/fastapi/test_fastapi__fastapi__body_limit__validate_max_body_size.py",
+ "target": "fastapi__fastapi._body_limit__validate_max_body_size",
+ "target_file": "research_projects/fastapi/fastapi/_body_limit.py",
+ "function": "validate_max_body_size",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_none_is_valid": "passed",
+  "test_zero_is_valid": "passed",
+  "test_positive_is_valid": "passed",
+  "test_large_positive_is_valid": "passed",
+  "test_negative_raises": "passed",
+  "test_large_negative_raises": "passed",
+  "test_true_raises": "passed",
+  "test_false_raises": "passed",
+  "test_float_raises": "passed",
+  "test_string_raises": "passed",
+  "test_list_raises": "passed",
+  "test_int_subclass_accepted": "passed",
+  "test_missing_argument_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 22,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_none_is_valid",
+    "test_negative_raises",
+    "test_large_negative_raises",
+    "test_true_raises",
+    "test_false_raises",
+    "test_float_raises",
+    "test_string_raises",
+    "test_list_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 22,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": [
+    "test_none_is_valid",
+    "test_negative_raises",
+    "test_large_negative_raises",
+    "test_true_raises",
+    "test_false_raises",
+    "test_float_raises",
+    "test_string_raises",
+    "test_list_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 24,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_is_valid",
+    "test_positive_is_valid",
+    "test_large_positive_is_valid",
+    "test_negative_raises",
+    "test_large_negative_raises",
+    "test_true_raises",
+    "test_false_raises",
+    "test_float_raises",
+    "test_string_raises",
+    "test_list_raises",
+    "test_int_subclass_accepted"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "LCR",
+   "line": 25,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_raises",
+    "test_large_negative_raises",
+    "test_true_raises",
+    "test_false_raises",
+    "test_float_raises",
+    "test_string_raises",
+    "test_list_raises"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "UOD",
+   "line": 26,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_is_valid",
+    "test_positive_is_valid",
+    "test_large_positive_is_valid",
+    "test_float_raises",
+    "test_string_raises",
+    "test_list_raises",
+    "test_int_subclass_accepted"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 27,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_is_valid"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 27,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_positive_is_valid",
+    "test_large_positive_is_valid",
+    "test_negative_raises",
+    "test_large_negative_raises",
+    "test_int_subclass_accepted"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 27,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_is_valid",
+    "test_positive_is_valid",
+    "test_large_positive_is_valid",
+    "test_negative_raises",
+    "test_large_negative_raises",
+    "test_int_subclass_accepted"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 27,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_is_valid",
+    "test_negative_raises",
+    "test_large_negative_raises"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 27,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_positive_is_valid",
+    "test_large_positive_is_valid",
+    "test_int_subclass_accepted"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 27,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_is_valid"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 27,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_raises"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 29,
+   "desc": "'max_body_size must be a non-negative integer or None' -> 'XXmax_body_size must ",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 13
+}

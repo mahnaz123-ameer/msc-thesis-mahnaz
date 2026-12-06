@@ -1,0 +1,249 @@
+{
+ "key": "bb45b234396e91223ab91cff43d642380dbd7250",
+ "module": "claude/fastapi/test_fastapi__fastapi_openapi_docs__get_swagger_ui_html.py",
+ "target": "fastapi__fastapi.openapi.docs__get_swagger_ui_html",
+ "target_file": "research_projects/fastapi/fastapi/openapi/docs.py",
+ "function": "get_swagger_ui_html",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_returns_html_response": "passed",
+  "test_contains_title": "passed",
+  "test_contains_openapi_url": "passed",
+  "test_default_cdn_urls": "passed",
+  "test_custom_static_urls": "passed",
+  "test_default_parameters_present": "passed",
+  "test_custom_swagger_ui_parameters_override": "passed",
+  "test_custom_swagger_ui_parameters_added": "passed",
+  "test_defaults_not_mutated": "passed",
+  "test_oauth2_redirect_url": "passed",
+  "test_no_oauth2_redirect_by_default": "passed",
+  "test_empty_oauth2_redirect_url_ignored": "passed",
+  "test_init_oauth": "passed",
+  "test_no_init_oauth_by_default": "passed",
+  "test_empty_init_oauth_ignored": "passed",
+  "test_init_oauth_script_injection_escaped": "passed",
+  "test_html_structure": "passed",
+  "test_positional_arguments_rejected": "passed",
+  "test_missing_required_arguments": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 79,
+   "desc": "'https://cdn.jsdelivr.net/npm/swagger-ui-dist@5/swagger-ui-bundle.js' -> 'XXhttp",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 92,
+   "desc": "'https://cdn.jsdelivr.net/npm/swagger-ui-dist@5/swagger-ui.css' -> 'XXhttps://cd",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 100,
+   "desc": "'https://fastapi.tiangolo.com/img/favicon.png' -> 'XXhttps://fastapi.tiangolo.co",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m003",
+   "op": "COI",
+   "line": 149,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_html_response",
+    "test_contains_title",
+    "test_contains_openapi_url",
+    "test_default_cdn_urls",
+    "test_custom_static_urls",
+    "test_default_parameters_present",
+    "test_custom_swagger_ui_parameters_override",
+    "test_custom_swagger_ui_parameters_added",
+    "test_oauth2_redirect_url",
+    "test_no_oauth2_redirect_by_default",
+    "test_empty_oauth2_redirect_url_ignored",
+    "test_init_oauth",
+    "test_no_init_oauth_by_default",
+    "test_empty_init_oauth_ignored",
+    "test_init_oauth_script_injection_escaped",
+    "test_html_structure"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ASR",
+   "line": 172,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_html_response",
+    "test_contains_title",
+    "test_contains_openapi_url",
+    "test_default_cdn_urls",
+    "test_custom_static_urls",
+    "test_default_parameters_present",
+    "test_custom_swagger_ui_parameters_override",
+    "test_custom_swagger_ui_parameters_added",
+    "test_defaults_not_mutated",
+    "test_oauth2_redirect_url",
+    "test_no_oauth2_redirect_by_default",
+    "test_empty_oauth2_redirect_url_ignored",
+    "test_init_oauth",
+    "test_no_init_oauth_by_default",
+    "test_empty_init_oauth_ignored",
+    "test_init_oauth_script_injection_escaped",
+    "test_html_structure"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 174,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_oauth2_redirect_url",
+    "test_no_oauth2_redirect_by_default",
+    "test_empty_oauth2_redirect_url_ignored"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ASR",
+   "line": 175,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_oauth2_redirect_url"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ASR",
+   "line": 177,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_html_response",
+    "test_contains_title",
+    "test_contains_openapi_url",
+    "test_default_cdn_urls",
+    "test_custom_static_urls",
+    "test_default_parameters_present",
+    "test_custom_swagger_ui_parameters_override",
+    "test_custom_swagger_ui_parameters_added",
+    "test_defaults_not_mutated",
+    "test_oauth2_redirect_url",
+    "test_no_oauth2_redirect_by_default",
+    "test_empty_oauth2_redirect_url_ignored",
+    "test_init_oauth",
+    "test_no_init_oauth_by_default",
+    "test_empty_init_oauth_ignored",
+    "test_init_oauth_script_injection_escaped",
+    "test_html_structure"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 177,
+   "desc": "'\\n    presets: [\\n        SwaggerUIBundle.presets.apis,\\n        SwaggerUIBundl",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "COI",
+   "line": 184,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_init_oauth",
+    "test_no_init_oauth_by_default",
+    "test_empty_init_oauth_ignored"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ASR",
+   "line": 185,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_init_oauth",
+    "test_init_oauth_script_injection_escaped"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ASR",
+   "line": 189,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_html_response",
+    "test_contains_title",
+    "test_contains_openapi_url",
+    "test_default_cdn_urls",
+    "test_custom_static_urls",
+    "test_default_parameters_present",
+    "test_custom_swagger_ui_parameters_override",
+    "test_custom_swagger_ui_parameters_added",
+    "test_defaults_not_mutated",
+    "test_oauth2_redirect_url",
+    "test_no_oauth2_redirect_by_default",
+    "test_empty_oauth2_redirect_url_ignored",
+    "test_init_oauth",
+    "test_no_init_oauth_by_default",
+    "test_empty_init_oauth_ignored",
+    "test_init_oauth_script_injection_escaped",
+    "test_html_structure"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 189,
+   "desc": "'\\n    </script>\\n    </body>\\n    </html>\\n    ' -> 'XX\\n    </script>\\n    </b",
+   "status": "ok",
+   "killed_by": [
+    "test_html_structure"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "RVR",
+   "line": 194,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_html_response",
+    "test_contains_title",
+    "test_contains_openapi_url",
+    "test_default_cdn_urls",
+    "test_custom_static_urls",
+    "test_default_parameters_present",
+    "test_custom_swagger_ui_parameters_override",
+    "test_custom_swagger_ui_parameters_added",
+    "test_defaults_not_mutated",
+    "test_oauth2_redirect_url",
+    "test_no_oauth2_redirect_by_default",
+    "test_empty_oauth2_redirect_url_ignored",
+    "test_init_oauth",
+    "test_no_init_oauth_by_default",
+    "test_empty_init_oauth_ignored",
+    "test_init_oauth_script_injection_escaped",
+    "test_html_structure"
+   ]
+  }
+ ],
+ "mutants_generated": 14
+}

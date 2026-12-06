@@ -1,0 +1,119 @@
+{
+ "key": "da3f09561e4f651ecc2befeb33fba077746866d4",
+ "module": "chatgpt/01_university_management/test_01_university_management__examination__get_exams_by_course.py",
+ "target": "01_university_management__examination__get_exams_by_course",
+ "target_file": "research_projects/01_university_management/examination.py",
+ "function": "get_exams_by_course",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_get_exams_by_course_01_normal_example": "passed",
+  "test_get_exams_by_course_02_empty_exams": "passed",
+  "test_get_exams_by_course_03_none_input_exams": "passed",
+  "test_get_exams_by_course_04_unmatched_key_exams": "passed",
+  "test_get_exams_by_course_05_empty_string_course_id": "passed",
+  "test_get_exams_by_course_06_missing_value_course_id": "passed",
+  "test_get_exams_by_course_07_none_input_course_id": "passed",
+  "test_get_exams_by_course_08_alternate_value_course_id": "passed",
+  "test_get_exams_by_course_09_combined_boundary_inputs": "passed",
+  "test_get_exams_by_course_10_combined_boundary_inputs": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 126,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_exams_by_course_01_normal_example",
+    "test_get_exams_by_course_02_empty_exams",
+    "test_get_exams_by_course_03_none_input_exams",
+    "test_get_exams_by_course_04_unmatched_key_exams",
+    "test_get_exams_by_course_05_empty_string_course_id",
+    "test_get_exams_by_course_06_missing_value_course_id",
+    "test_get_exams_by_course_07_none_input_course_id",
+    "test_get_exams_by_course_08_alternate_value_course_id",
+    "test_get_exams_by_course_09_combined_boundary_inputs",
+    "test_get_exams_by_course_10_combined_boundary_inputs"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 126,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_get_exams_by_course_01_normal_example",
+    "test_get_exams_by_course_06_missing_value_course_id",
+    "test_get_exams_by_course_07_none_input_course_id",
+    "test_get_exams_by_course_08_alternate_value_course_id"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 126,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_get_exams_by_course_06_missing_value_course_id",
+    "test_get_exams_by_course_07_none_input_course_id",
+    "test_get_exams_by_course_08_alternate_value_course_id"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 126,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_get_exams_by_course_01_normal_example",
+    "test_get_exams_by_course_05_empty_string_course_id",
+    "test_get_exams_by_course_07_none_input_course_id"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 126,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_get_exams_by_course_05_empty_string_course_id",
+    "test_get_exams_by_course_07_none_input_course_id"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 126,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_get_exams_by_course_01_normal_example",
+    "test_get_exams_by_course_05_empty_string_course_id",
+    "test_get_exams_by_course_06_missing_value_course_id",
+    "test_get_exams_by_course_07_none_input_course_id",
+    "test_get_exams_by_course_08_alternate_value_course_id"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 126,
+   "desc": "'course_id' -> 'XXcourse_idXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_get_exams_by_course_01_normal_example",
+    "test_get_exams_by_course_05_empty_string_course_id",
+    "test_get_exams_by_course_06_missing_value_course_id",
+    "test_get_exams_by_course_07_none_input_course_id",
+    "test_get_exams_by_course_08_alternate_value_course_id"
+   ]
+  }
+ ],
+ "mutants_generated": 7
+}

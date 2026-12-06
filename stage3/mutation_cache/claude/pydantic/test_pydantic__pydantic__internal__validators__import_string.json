@@ -1,0 +1,107 @@
+{
+ "key": "ddc01f4627fe6712c8ecdcb2b6cd0c2d3a0e6e0d",
+ "module": "claude/pydantic/test_pydantic__pydantic__internal__validators__import_string.py",
+ "target": "pydantic__pydantic._internal._validators__import_string",
+ "target_file": "research_projects/pydantic/pydantic/_internal/_validators.py",
+ "function": "import_string",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_import_module": "passed",
+  "test_import_attribute_with_dot": "passed",
+  "test_import_attribute_with_colon": "passed",
+  "test_import_nested_module": "passed",
+  "test_import_class": "passed",
+  "test_import_nested_attribute_colon": "failed",
+  "test_non_string_returned_unchanged": "passed",
+  "test_bytes_returned_unchanged": "passed",
+  "test_nonexistent_module_raises": "passed",
+  "test_nonexistent_attribute_raises": "passed",
+  "test_error_is_chained_from_import_error": "passed",
+  "test_empty_string_raises": "passed",
+  "test_multiple_colons_raises": "passed",
+  "test_whitespace_stripped": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 71,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_import_module",
+    "test_import_attribute_with_dot",
+    "test_import_attribute_with_colon",
+    "test_import_nested_module",
+    "test_import_class",
+    "test_non_string_returned_unchanged",
+    "test_bytes_returned_unchanged",
+    "test_nonexistent_module_raises",
+    "test_nonexistent_attribute_raises",
+    "test_error_is_chained_from_import_error",
+    "test_empty_string_raises",
+    "test_multiple_colons_raises",
+    "test_whitespace_stripped"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "RVR",
+   "line": 73,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_import_module",
+    "test_import_attribute_with_dot",
+    "test_import_attribute_with_colon",
+    "test_import_nested_module",
+    "test_import_class",
+    "test_nonexistent_module_raises",
+    "test_nonexistent_attribute_raises",
+    "test_error_is_chained_from_import_error",
+    "test_empty_string_raises",
+    "test_multiple_colons_raises",
+    "test_whitespace_stripped"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 75,
+   "desc": "'import_error' -> 'XXimport_errorXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_nonexistent_module_raises"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 75,
+   "desc": "'Invalid python path: {error}' -> 'XXInvalid python path: {error}XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 75,
+   "desc": "'error' -> 'XXerrorXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "RVR",
+   "line": 78,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_non_string_returned_unchanged",
+    "test_bytes_returned_unchanged"
+   ]
+  }
+ ],
+ "mutants_generated": 6
+}

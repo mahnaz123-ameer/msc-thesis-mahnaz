@@ -1,0 +1,368 @@
+{
+ "key": "9b76e33509879c6e852193a05f6f842d9182c397",
+ "module": "claude/05_ride_sharing/test_05_ride_sharing__fare__calculate_cancellation_fee.py",
+ "target": "05_ride_sharing__fare__calculate_cancellation_fee",
+ "target_file": "research_projects/05_ride_sharing/fare.py",
+ "function": "calculate_cancellation_fee",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_default_policy_is_standard": "passed",
+  "test_known_policies[0]": "passed",
+  "test_known_policies[1]": "passed",
+  "test_known_policies[2]": "passed",
+  "test_known_policies[3]": "passed",
+  "test_fee_independent_of_fare_amount": "passed",
+  "test_fee_can_exceed_small_fare": "passed",
+  "test_small_positive_fare": "passed",
+  "test_zero_fare_returns_zero": "passed",
+  "test_negative_fare_returns_zero": "passed",
+  "test_unknown_policy_returns_zero": "passed",
+  "test_policy_is_case_sensitive": "passed",
+  "test_none_policy_value_returns_zero": "passed",
+  "test_none_fare_raises_type_error": "passed",
+  "test_string_fare_raises_type_error": "passed",
+  "test_unhashable_policy_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 96,
+   "desc": "'standard' -> 'XXstandardXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_default_policy_is_standard",
+    "test_small_positive_fare"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "COI",
+   "line": 98,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_default_policy_is_standard",
+    "test_known_policies[1]",
+    "test_known_policies[2]",
+    "test_known_policies[3]",
+    "test_fee_independent_of_fare_amount",
+    "test_fee_can_exceed_small_fare",
+    "test_small_positive_fare",
+    "test_zero_fare_returns_zero",
+    "test_negative_fare_returns_zero",
+    "test_unhashable_policy_raises_type_error"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 98,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_fare_returns_zero"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 98,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_default_policy_is_standard",
+    "test_known_policies[1]",
+    "test_known_policies[2]",
+    "test_known_policies[3]",
+    "test_fee_independent_of_fare_amount",
+    "test_fee_can_exceed_small_fare",
+    "test_small_positive_fare",
+    "test_zero_fare_returns_zero",
+    "test_negative_fare_returns_zero",
+    "test_unhashable_policy_raises_type_error"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 98,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_default_policy_is_standard",
+    "test_known_policies[1]",
+    "test_known_policies[2]",
+    "test_known_policies[3]",
+    "test_fee_independent_of_fare_amount",
+    "test_fee_can_exceed_small_fare",
+    "test_small_positive_fare",
+    "test_negative_fare_returns_zero",
+    "test_unhashable_policy_raises_type_error"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 98,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_fare_returns_zero",
+    "test_none_fare_raises_type_error",
+    "test_string_fare_raises_type_error"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 98,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_default_policy_is_standard",
+    "test_known_policies[1]",
+    "test_known_policies[2]",
+    "test_known_policies[3]",
+    "test_fee_independent_of_fare_amount",
+    "test_fee_can_exceed_small_fare",
+    "test_small_positive_fare",
+    "test_zero_fare_returns_zero",
+    "test_none_fare_raises_type_error",
+    "test_string_fare_raises_type_error",
+    "test_unhashable_policy_raises_type_error"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 98,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_fee_independent_of_fare_amount",
+    "test_small_positive_fare"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 98,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_fare_returns_zero"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "RVR",
+   "line": 99,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_fare_returns_zero",
+    "test_negative_fare_returns_zero"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 99,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_fare_returns_zero",
+    "test_negative_fare_returns_zero"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 99,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_fare_returns_zero",
+    "test_negative_fare_returns_zero"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 100,
+   "desc": "'none' -> 'XXnoneXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 100,
+   "desc": "'standard' -> 'XXstandardXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_default_policy_is_standard",
+    "test_known_policies[1]",
+    "test_small_positive_fare"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 100,
+   "desc": "'after_accept' -> 'XXafter_acceptXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_known_policies[2]"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 100,
+   "desc": "'after_start' -> 'XXafter_startXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_known_policies[3]",
+    "test_fee_independent_of_fare_amount",
+    "test_fee_can_exceed_small_fare"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 100,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_known_policies[0]"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 100,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_known_policies[0]"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 100,
+   "desc": "20 -> 21",
+   "status": "ok",
+   "killed_by": [
+    "test_default_policy_is_standard",
+    "test_known_policies[1]",
+    "test_small_positive_fare"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 100,
+   "desc": "20 -> 19",
+   "status": "ok",
+   "killed_by": [
+    "test_default_policy_is_standard",
+    "test_known_policies[1]",
+    "test_small_positive_fare"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 100,
+   "desc": "30 -> 31",
+   "status": "ok",
+   "killed_by": [
+    "test_known_policies[2]"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 100,
+   "desc": "30 -> 29",
+   "status": "ok",
+   "killed_by": [
+    "test_known_policies[2]"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 100,
+   "desc": "50 -> 51",
+   "status": "ok",
+   "killed_by": [
+    "test_known_policies[3]",
+    "test_fee_independent_of_fare_amount",
+    "test_fee_can_exceed_small_fare"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 100,
+   "desc": "50 -> 49",
+   "status": "ok",
+   "killed_by": [
+    "test_known_policies[3]",
+    "test_fee_independent_of_fare_amount",
+    "test_fee_can_exceed_small_fare"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "RVR",
+   "line": 101,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_default_policy_is_standard",
+    "test_known_policies[0]",
+    "test_known_policies[1]",
+    "test_known_policies[2]",
+    "test_known_policies[3]",
+    "test_fee_independent_of_fare_amount",
+    "test_fee_can_exceed_small_fare",
+    "test_small_positive_fare",
+    "test_unknown_policy_returns_zero",
+    "test_policy_is_case_sensitive",
+    "test_none_policy_value_returns_zero",
+    "test_unhashable_policy_raises_type_error"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 101,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_policy_returns_zero",
+    "test_policy_is_case_sensitive",
+    "test_none_policy_value_returns_zero"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 101,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_policy_returns_zero",
+    "test_policy_is_case_sensitive",
+    "test_none_policy_value_returns_zero"
+   ]
+  }
+ ],
+ "mutants_generated": 27
+}

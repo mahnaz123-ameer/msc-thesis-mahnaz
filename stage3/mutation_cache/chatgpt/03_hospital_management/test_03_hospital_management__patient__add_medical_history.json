@@ -1,0 +1,157 @@
+{
+ "key": "b2db9c1bf4bb8d7f0662077cb2880bf5c370b21c",
+ "module": "chatgpt/03_hospital_management/test_03_hospital_management__patient__add_medical_history.py",
+ "target": "03_hospital_management__patient__add_medical_history",
+ "target_file": "research_projects/03_hospital_management/patient.py",
+ "function": "add_medical_history",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_add_medical_history_01_normal_example": "passed",
+  "test_add_medical_history_02_empty_patients": "passed",
+  "test_add_medical_history_03_none_input_patients": "passed",
+  "test_add_medical_history_04_unmatched_key_patients": "passed",
+  "test_add_medical_history_05_empty_string_patient_id": "passed",
+  "test_add_medical_history_06_missing_value_patient_id": "passed",
+  "test_add_medical_history_07_none_input_patient_id": "passed",
+  "test_add_medical_history_08_alternate_value_patient_id": "passed",
+  "test_add_medical_history_09_empty_string_condition": "passed",
+  "test_add_medical_history_10_missing_value_condition": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 51,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_add_medical_history_02_empty_patients",
+    "test_add_medical_history_04_unmatched_key_patients",
+    "test_add_medical_history_05_empty_string_patient_id",
+    "test_add_medical_history_06_missing_value_patient_id",
+    "test_add_medical_history_07_none_input_patient_id",
+    "test_add_medical_history_08_alternate_value_patient_id"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 51,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_add_medical_history_02_empty_patients",
+    "test_add_medical_history_04_unmatched_key_patients",
+    "test_add_medical_history_05_empty_string_patient_id",
+    "test_add_medical_history_06_missing_value_patient_id",
+    "test_add_medical_history_07_none_input_patient_id",
+    "test_add_medical_history_08_alternate_value_patient_id"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 52,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_add_medical_history_02_empty_patients",
+    "test_add_medical_history_04_unmatched_key_patients",
+    "test_add_medical_history_05_empty_string_patient_id",
+    "test_add_medical_history_06_missing_value_patient_id",
+    "test_add_medical_history_07_none_input_patient_id",
+    "test_add_medical_history_08_alternate_value_patient_id"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 52,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 52,
+   "desc": "'Patient not found' -> 'XXPatient not foundXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "UOD",
+   "line": 53,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "RVR",
+   "line": 54,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_add_medical_history_09_empty_string_condition"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 54,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 54,
+   "desc": "'Condition cannot be empty' -> 'XXCondition cannot be emptyXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 55,
+   "desc": "'medical_history' -> 'XXmedical_historyXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_add_medical_history_01_normal_example",
+    "test_add_medical_history_10_missing_value_condition"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "RVR",
+   "line": 56,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_add_medical_history_01_normal_example",
+    "test_add_medical_history_10_missing_value_condition"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 56,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 56,
+   "desc": "'Medical history updated' -> 'XXMedical history updatedXX'",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 13
+}

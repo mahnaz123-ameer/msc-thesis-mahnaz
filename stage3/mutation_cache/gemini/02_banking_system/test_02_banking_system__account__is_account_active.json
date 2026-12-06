@@ -1,0 +1,92 @@
+{
+ "key": "b42ed20c8ea8e1a3cddb4a86c5d640d1f908d611",
+ "module": "gemini/02_banking_system/test_02_banking_system__account__is_account_active.py",
+ "target": "02_banking_system__account__is_account_active",
+ "target_file": "research_projects/02_banking_system/account.py",
+ "function": "is_account_active",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_account_active_true": "passed",
+  "test_account_active_false": "passed",
+  "test_account_not_found": "passed",
+  "test_empty_accounts_dictionary": "passed",
+  "test_none_account_id": "passed",
+  "test_account_id_not_hashable": "failed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 133,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_account_active_true",
+    "test_account_not_found",
+    "test_empty_accounts_dictionary",
+    "test_none_account_id"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 133,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_account_active_true",
+    "test_account_not_found",
+    "test_empty_accounts_dictionary",
+    "test_none_account_id"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 134,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_account_not_found",
+    "test_empty_accounts_dictionary"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 134,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_account_not_found",
+    "test_empty_accounts_dictionary"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 135,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_account_active_true",
+    "test_account_active_false",
+    "test_none_account_id"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 135,
+   "desc": "'active' -> 'XXactiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_account_active_true",
+    "test_account_active_false",
+    "test_none_account_id"
+   ]
+  }
+ ],
+ "mutants_generated": 6
+}

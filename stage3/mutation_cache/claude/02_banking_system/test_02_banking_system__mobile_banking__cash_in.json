@@ -1,0 +1,409 @@
+{
+ "key": "cc3bc821dc2c251b7078f2a3a8ec9ad1334b135b",
+ "module": "claude/02_banking_system/test_02_banking_system__mobile_banking__cash_in.py",
+ "target": "02_banking_system__mobile_banking__cash_in",
+ "target_file": "research_projects/02_banking_system/mobile_banking.py",
+ "function": "cash_in",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_successful_cash_in": "passed",
+  "test_cash_in_at_limit": "passed",
+  "test_cash_in_over_limit": "passed",
+  "test_cash_in_float_amount": "passed",
+  "test_multiple_cash_ins": "passed",
+  "test_wallet_not_found": "passed",
+  "test_zero_amount": "passed",
+  "test_negative_amount": "passed",
+  "test_empty_wallets": "passed",
+  "test_none_amount_raises": "passed",
+  "test_string_amount_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 42,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_cash_in",
+    "test_cash_in_at_limit",
+    "test_cash_in_over_limit",
+    "test_cash_in_float_amount",
+    "test_multiple_cash_ins",
+    "test_wallet_not_found",
+    "test_zero_amount",
+    "test_negative_amount",
+    "test_empty_wallets",
+    "test_none_amount_raises",
+    "test_string_amount_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 42,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_cash_in",
+    "test_cash_in_at_limit",
+    "test_cash_in_over_limit",
+    "test_cash_in_float_amount",
+    "test_multiple_cash_ins",
+    "test_wallet_not_found",
+    "test_zero_amount",
+    "test_negative_amount",
+    "test_empty_wallets",
+    "test_none_amount_raises",
+    "test_string_amount_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 43,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_wallet_not_found",
+    "test_empty_wallets"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 43,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_wallet_not_found",
+    "test_empty_wallets"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 43,
+   "desc": "'Wallet not found' -> 'XXWallet not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_wallet_not_found",
+    "test_empty_wallets"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 44,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_cash_in",
+    "test_cash_in_at_limit",
+    "test_cash_in_over_limit",
+    "test_cash_in_float_amount",
+    "test_multiple_cash_ins",
+    "test_zero_amount",
+    "test_negative_amount"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 44,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_amount"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 44,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_cash_in",
+    "test_cash_in_at_limit",
+    "test_cash_in_over_limit",
+    "test_cash_in_float_amount",
+    "test_multiple_cash_ins",
+    "test_zero_amount",
+    "test_negative_amount"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 44,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_cash_in",
+    "test_cash_in_at_limit",
+    "test_cash_in_over_limit",
+    "test_cash_in_float_amount",
+    "test_multiple_cash_ins",
+    "test_negative_amount"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 44,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_amount"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 44,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_cash_in",
+    "test_cash_in_at_limit",
+    "test_cash_in_over_limit",
+    "test_cash_in_float_amount",
+    "test_multiple_cash_ins",
+    "test_zero_amount",
+    "test_none_amount_raises",
+    "test_string_amount_raises"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 44,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_cash_in_float_amount"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 44,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_amount"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "RVR",
+   "line": 45,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_amount",
+    "test_negative_amount"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 45,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_amount",
+    "test_negative_amount"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 45,
+   "desc": "'Invalid amount' -> 'XXInvalid amountXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_amount",
+    "test_negative_amount"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "COI",
+   "line": 46,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_cash_in",
+    "test_cash_in_at_limit",
+    "test_cash_in_over_limit",
+    "test_cash_in_float_amount",
+    "test_multiple_cash_ins"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 46,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_cash_in",
+    "test_cash_in_over_limit",
+    "test_cash_in_float_amount",
+    "test_multiple_cash_ins"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 46,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_cash_in",
+    "test_cash_in_at_limit",
+    "test_cash_in_over_limit",
+    "test_cash_in_float_amount",
+    "test_multiple_cash_ins"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 46,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_cash_in_at_limit"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 46,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_cash_in_at_limit",
+    "test_cash_in_over_limit"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 46,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_cash_in",
+    "test_cash_in_float_amount",
+    "test_multiple_cash_ins"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 46,
+   "desc": "30000 -> 30001",
+   "status": "ok",
+   "killed_by": [
+    "test_cash_in_over_limit"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 46,
+   "desc": "30000 -> 29999",
+   "status": "ok",
+   "killed_by": [
+    "test_cash_in_at_limit"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "RVR",
+   "line": 47,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_cash_in_over_limit"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 47,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_cash_in_over_limit"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 47,
+   "desc": "'Single cash-in limit is 30,000' -> 'XXSingle cash-in limit is 30,000XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_cash_in_over_limit"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "ASR",
+   "line": 48,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_cash_in",
+    "test_cash_in_at_limit",
+    "test_cash_in_float_amount",
+    "test_multiple_cash_ins"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 48,
+   "desc": "'balance' -> 'XXbalanceXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_cash_in",
+    "test_cash_in_at_limit",
+    "test_cash_in_float_amount",
+    "test_multiple_cash_ins"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "RVR",
+   "line": 49,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_cash_in",
+    "test_cash_in_at_limit",
+    "test_cash_in_float_amount"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "CRP",
+   "line": 49,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_successful_cash_in",
+    "test_cash_in_at_limit",
+    "test_cash_in_float_amount"
+   ]
+  }
+ ],
+ "mutants_generated": 31
+}

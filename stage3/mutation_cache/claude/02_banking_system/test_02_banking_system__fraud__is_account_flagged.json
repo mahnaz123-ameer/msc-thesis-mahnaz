@@ -1,0 +1,113 @@
+{
+ "key": "5cb2a541397bc48754d24286a6888eaf317c9ee3",
+ "module": "claude/02_banking_system/test_02_banking_system__fraud__is_account_flagged.py",
+ "target": "02_banking_system__fraud__is_account_flagged",
+ "target_file": "research_projects/02_banking_system/fraud.py",
+ "function": "is_account_flagged",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_flagged_account_true": "passed",
+  "test_unflagged_account_false": "passed",
+  "test_account_without_flag_key_defaults_false": "passed",
+  "test_missing_account_false": "passed",
+  "test_empty_accounts_false": "passed",
+  "test_none_account_id_false": "passed",
+  "test_returns_raw_value": "passed",
+  "test_does_not_add_flag_key": "passed",
+  "test_accounts_none_raises_type_error": "passed",
+  "test_account_value_not_dict_raises_attribute_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 68,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_flagged_account_true",
+    "test_missing_account_false",
+    "test_empty_accounts_false",
+    "test_none_account_id_false",
+    "test_returns_raw_value",
+    "test_account_value_not_dict_raises_attribute_error"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 68,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_flagged_account_true",
+    "test_missing_account_false",
+    "test_empty_accounts_false",
+    "test_none_account_id_false",
+    "test_returns_raw_value",
+    "test_account_value_not_dict_raises_attribute_error"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 69,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_missing_account_false",
+    "test_empty_accounts_false",
+    "test_none_account_id_false"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 69,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_missing_account_false",
+    "test_empty_accounts_false",
+    "test_none_account_id_false"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 70,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_flagged_account_true",
+    "test_unflagged_account_false",
+    "test_account_without_flag_key_defaults_false",
+    "test_returns_raw_value",
+    "test_account_value_not_dict_raises_attribute_error"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 70,
+   "desc": "'flagged' -> 'XXflaggedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_flagged_account_true",
+    "test_returns_raw_value"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 70,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_account_without_flag_key_defaults_false"
+   ]
+  }
+ ],
+ "mutants_generated": 7
+}

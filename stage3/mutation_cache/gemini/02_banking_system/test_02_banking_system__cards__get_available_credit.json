@@ -1,0 +1,202 @@
+{
+ "key": "77c95c8b69b8fccbed223bbfa18b0ba072a0d196",
+ "module": "gemini/02_banking_system/test_02_banking_system__cards__get_available_credit.py",
+ "target": "02_banking_system__cards__get_available_credit",
+ "target_file": "research_projects/02_banking_system/cards.py",
+ "function": "get_available_credit",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_get_available_credit_normal": "passed",
+  "test_get_available_credit_zero_outstanding": "passed",
+  "test_get_available_credit_fully_utilized": "passed",
+  "test_get_available_credit_over_limit": "passed",
+  "test_get_available_credit_card_not_found": "passed",
+  "test_get_available_credit_not_credit_card": "passed",
+  "test_get_available_credit_empty_cards": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 60,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_get_available_credit_normal",
+    "test_get_available_credit_zero_outstanding",
+    "test_get_available_credit_fully_utilized",
+    "test_get_available_credit_over_limit",
+    "test_get_available_credit_card_not_found",
+    "test_get_available_credit_empty_cards"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 60,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_get_available_credit_normal",
+    "test_get_available_credit_zero_outstanding",
+    "test_get_available_credit_fully_utilized",
+    "test_get_available_credit_over_limit",
+    "test_get_available_credit_card_not_found",
+    "test_get_available_credit_empty_cards"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 62,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_get_available_credit_normal",
+    "test_get_available_credit_zero_outstanding",
+    "test_get_available_credit_fully_utilized",
+    "test_get_available_credit_over_limit",
+    "test_get_available_credit_not_credit_card"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 62,
+   "desc": "NotEq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_get_available_credit_not_credit_card"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 62,
+   "desc": "NotEq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_get_available_credit_normal",
+    "test_get_available_credit_zero_outstanding",
+    "test_get_available_credit_fully_utilized",
+    "test_get_available_credit_over_limit",
+    "test_get_available_credit_not_credit_card"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 62,
+   "desc": "NotEq -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 62,
+   "desc": "NotEq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_get_available_credit_normal",
+    "test_get_available_credit_zero_outstanding",
+    "test_get_available_credit_fully_utilized",
+    "test_get_available_credit_over_limit"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 62,
+   "desc": "NotEq -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_get_available_credit_normal",
+    "test_get_available_credit_zero_outstanding",
+    "test_get_available_credit_fully_utilized",
+    "test_get_available_credit_over_limit",
+    "test_get_available_credit_not_credit_card"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 62,
+   "desc": "'type' -> 'XXtypeXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_get_available_credit_normal",
+    "test_get_available_credit_zero_outstanding",
+    "test_get_available_credit_fully_utilized",
+    "test_get_available_credit_over_limit",
+    "test_get_available_credit_not_credit_card"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 62,
+   "desc": "'credit' -> 'XXcreditXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_get_available_credit_normal",
+    "test_get_available_credit_zero_outstanding",
+    "test_get_available_credit_fully_utilized",
+    "test_get_available_credit_over_limit"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "RVR",
+   "line": 64,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_available_credit_normal",
+    "test_get_available_credit_zero_outstanding",
+    "test_get_available_credit_fully_utilized",
+    "test_get_available_credit_over_limit"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "AOR",
+   "line": 64,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_get_available_credit_normal",
+    "test_get_available_credit_fully_utilized",
+    "test_get_available_credit_over_limit"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 64,
+   "desc": "'credit_limit' -> 'XXcredit_limitXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_get_available_credit_normal",
+    "test_get_available_credit_zero_outstanding",
+    "test_get_available_credit_fully_utilized",
+    "test_get_available_credit_over_limit"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 64,
+   "desc": "'outstanding' -> 'XXoutstandingXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_get_available_credit_normal",
+    "test_get_available_credit_zero_outstanding",
+    "test_get_available_credit_fully_utilized",
+    "test_get_available_credit_over_limit"
+   ]
+  }
+ ],
+ "mutants_generated": 14
+}

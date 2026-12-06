@@ -1,0 +1,602 @@
+{
+ "key": "a7f777064ed8f7ba7e9ea3e0b4a061e409bee256",
+ "module": "gemini/04_ecommerce_system/test_04_ecommerce_system__product__add_product.py",
+ "target": "04_ecommerce_system__product__add_product",
+ "target_file": "research_projects/04_ecommerce_system/product.py",
+ "function": "add_product",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_add_product_success_empty_catalog": "passed",
+  "test_add_product_success_non_empty_catalog": "passed",
+  "test_add_product_independent_ratings_lists": "passed",
+  "test_add_product_zero_stock_allowed": "passed",
+  "test_add_product_very_small_positive_price": "passed",
+  "test_add_product_large_price_and_stock": "passed",
+  "test_add_product_duplicate_id_rejected": "passed",
+  "test_add_product_zero_price_rejected": "passed",
+  "test_add_product_negative_price_rejected": "passed",
+  "test_add_product_negative_stock_rejected": "passed",
+  "test_add_product_duplicate_takes_precedence_over_invalid_price_and_stock": "passed",
+  "test_add_product_invalid_price_takes_precedence_over_invalid_stock": "passed",
+  "test_add_product_empty_string_fields": "passed",
+  "test_add_product_non_numeric_price_raises_type_error[0]": "passed",
+  "test_add_product_non_numeric_price_raises_type_error[1]": "passed",
+  "test_add_product_non_numeric_stock_raises_type_error[0]": "passed",
+  "test_add_product_non_numeric_stock_raises_type_error[1]": "passed",
+  "test_add_product_none_catalog_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 9,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_add_product_success_empty_catalog",
+    "test_add_product_success_non_empty_catalog",
+    "test_add_product_independent_ratings_lists",
+    "test_add_product_zero_stock_allowed",
+    "test_add_product_very_small_positive_price",
+    "test_add_product_large_price_and_stock",
+    "test_add_product_duplicate_id_rejected",
+    "test_add_product_zero_price_rejected",
+    "test_add_product_negative_price_rejected",
+    "test_add_product_negative_stock_rejected",
+    "test_add_product_duplicate_takes_precedence_over_invalid_price_and_stock",
+    "test_add_product_invalid_price_takes_precedence_over_invalid_stock",
+    "test_add_product_empty_string_fields",
+    "test_add_product_non_numeric_price_raises_type_error[0]",
+    "test_add_product_non_numeric_price_raises_type_error[1]",
+    "test_add_product_non_numeric_stock_raises_type_error[0]",
+    "test_add_product_non_numeric_stock_raises_type_error[1]"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 9,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_add_product_success_empty_catalog",
+    "test_add_product_success_non_empty_catalog",
+    "test_add_product_independent_ratings_lists",
+    "test_add_product_zero_stock_allowed",
+    "test_add_product_very_small_positive_price",
+    "test_add_product_large_price_and_stock",
+    "test_add_product_duplicate_id_rejected",
+    "test_add_product_zero_price_rejected",
+    "test_add_product_negative_price_rejected",
+    "test_add_product_negative_stock_rejected",
+    "test_add_product_duplicate_takes_precedence_over_invalid_price_and_stock",
+    "test_add_product_invalid_price_takes_precedence_over_invalid_stock",
+    "test_add_product_empty_string_fields",
+    "test_add_product_non_numeric_price_raises_type_error[0]",
+    "test_add_product_non_numeric_price_raises_type_error[1]",
+    "test_add_product_non_numeric_stock_raises_type_error[0]",
+    "test_add_product_non_numeric_stock_raises_type_error[1]"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 10,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_add_product_duplicate_id_rejected",
+    "test_add_product_duplicate_takes_precedence_over_invalid_price_and_stock"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 10,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_add_product_duplicate_id_rejected",
+    "test_add_product_duplicate_takes_precedence_over_invalid_price_and_stock"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 10,
+   "desc": "'Product already exists' -> 'XXProduct already existsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_add_product_duplicate_id_rejected",
+    "test_add_product_duplicate_takes_precedence_over_invalid_price_and_stock"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 11,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_add_product_success_empty_catalog",
+    "test_add_product_success_non_empty_catalog",
+    "test_add_product_independent_ratings_lists",
+    "test_add_product_zero_stock_allowed",
+    "test_add_product_very_small_positive_price",
+    "test_add_product_large_price_and_stock",
+    "test_add_product_zero_price_rejected",
+    "test_add_product_negative_price_rejected",
+    "test_add_product_negative_stock_rejected",
+    "test_add_product_invalid_price_takes_precedence_over_invalid_stock",
+    "test_add_product_empty_string_fields",
+    "test_add_product_non_numeric_stock_raises_type_error[0]",
+    "test_add_product_non_numeric_stock_raises_type_error[1]"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 11,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_add_product_zero_price_rejected",
+    "test_add_product_invalid_price_takes_precedence_over_invalid_stock"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 11,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_add_product_success_empty_catalog",
+    "test_add_product_success_non_empty_catalog",
+    "test_add_product_independent_ratings_lists",
+    "test_add_product_zero_stock_allowed",
+    "test_add_product_very_small_positive_price",
+    "test_add_product_large_price_and_stock",
+    "test_add_product_zero_price_rejected",
+    "test_add_product_negative_price_rejected",
+    "test_add_product_negative_stock_rejected",
+    "test_add_product_invalid_price_takes_precedence_over_invalid_stock",
+    "test_add_product_empty_string_fields",
+    "test_add_product_non_numeric_stock_raises_type_error[0]",
+    "test_add_product_non_numeric_stock_raises_type_error[1]"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 11,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_add_product_success_empty_catalog",
+    "test_add_product_success_non_empty_catalog",
+    "test_add_product_independent_ratings_lists",
+    "test_add_product_zero_stock_allowed",
+    "test_add_product_very_small_positive_price",
+    "test_add_product_large_price_and_stock",
+    "test_add_product_negative_price_rejected",
+    "test_add_product_negative_stock_rejected",
+    "test_add_product_empty_string_fields",
+    "test_add_product_non_numeric_stock_raises_type_error[0]",
+    "test_add_product_non_numeric_stock_raises_type_error[1]"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 11,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_add_product_negative_price_rejected",
+    "test_add_product_non_numeric_price_raises_type_error[0]",
+    "test_add_product_non_numeric_price_raises_type_error[1]"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 11,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_add_product_success_empty_catalog",
+    "test_add_product_success_non_empty_catalog",
+    "test_add_product_independent_ratings_lists",
+    "test_add_product_zero_stock_allowed",
+    "test_add_product_very_small_positive_price",
+    "test_add_product_large_price_and_stock",
+    "test_add_product_zero_price_rejected",
+    "test_add_product_negative_stock_rejected",
+    "test_add_product_invalid_price_takes_precedence_over_invalid_stock",
+    "test_add_product_empty_string_fields",
+    "test_add_product_non_numeric_price_raises_type_error[0]",
+    "test_add_product_non_numeric_price_raises_type_error[1]",
+    "test_add_product_non_numeric_stock_raises_type_error[0]",
+    "test_add_product_non_numeric_stock_raises_type_error[1]"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 11,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_add_product_very_small_positive_price",
+    "test_add_product_empty_string_fields"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 11,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_add_product_zero_price_rejected",
+    "test_add_product_invalid_price_takes_precedence_over_invalid_stock"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "RVR",
+   "line": 12,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_add_product_zero_price_rejected",
+    "test_add_product_negative_price_rejected",
+    "test_add_product_invalid_price_takes_precedence_over_invalid_stock"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 12,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_add_product_zero_price_rejected",
+    "test_add_product_negative_price_rejected",
+    "test_add_product_invalid_price_takes_precedence_over_invalid_stock"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 12,
+   "desc": "'Price must be positive' -> 'XXPrice must be positiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_add_product_zero_price_rejected",
+    "test_add_product_negative_price_rejected",
+    "test_add_product_invalid_price_takes_precedence_over_invalid_stock"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "COI",
+   "line": 13,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_add_product_success_empty_catalog",
+    "test_add_product_success_non_empty_catalog",
+    "test_add_product_independent_ratings_lists",
+    "test_add_product_zero_stock_allowed",
+    "test_add_product_very_small_positive_price",
+    "test_add_product_large_price_and_stock",
+    "test_add_product_negative_stock_rejected",
+    "test_add_product_empty_string_fields"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 13,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_add_product_zero_stock_allowed",
+    "test_add_product_empty_string_fields"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 13,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_add_product_success_empty_catalog",
+    "test_add_product_success_non_empty_catalog",
+    "test_add_product_independent_ratings_lists",
+    "test_add_product_very_small_positive_price",
+    "test_add_product_large_price_and_stock",
+    "test_add_product_negative_stock_rejected"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 13,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_add_product_success_empty_catalog",
+    "test_add_product_success_non_empty_catalog",
+    "test_add_product_independent_ratings_lists",
+    "test_add_product_zero_stock_allowed",
+    "test_add_product_very_small_positive_price",
+    "test_add_product_large_price_and_stock",
+    "test_add_product_negative_stock_rejected",
+    "test_add_product_empty_string_fields"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 13,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_add_product_zero_stock_allowed",
+    "test_add_product_negative_stock_rejected",
+    "test_add_product_empty_string_fields",
+    "test_add_product_non_numeric_stock_raises_type_error[0]",
+    "test_add_product_non_numeric_stock_raises_type_error[1]"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 13,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_add_product_success_empty_catalog",
+    "test_add_product_success_non_empty_catalog",
+    "test_add_product_independent_ratings_lists",
+    "test_add_product_very_small_positive_price",
+    "test_add_product_large_price_and_stock",
+    "test_add_product_non_numeric_stock_raises_type_error[0]",
+    "test_add_product_non_numeric_stock_raises_type_error[1]"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 13,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_add_product_zero_stock_allowed",
+    "test_add_product_empty_string_fields"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 13,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_add_product_negative_stock_rejected"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "RVR",
+   "line": 14,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_add_product_negative_stock_rejected"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 14,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_add_product_negative_stock_rejected"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 14,
+   "desc": "'Stock cannot be negative' -> 'XXStock cannot be negativeXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_add_product_negative_stock_rejected"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 16,
+   "desc": "'name' -> 'XXnameXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_add_product_success_empty_catalog",
+    "test_add_product_success_non_empty_catalog",
+    "test_add_product_empty_string_fields"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 16,
+   "desc": "'category' -> 'XXcategoryXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_add_product_success_empty_catalog",
+    "test_add_product_empty_string_fields"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "CRP",
+   "line": 16,
+   "desc": "'price' -> 'XXpriceXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_add_product_success_empty_catalog",
+    "test_add_product_very_small_positive_price",
+    "test_add_product_large_price_and_stock"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "CRP",
+   "line": 17,
+   "desc": "'original_price' -> 'XXoriginal_priceXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_add_product_success_empty_catalog",
+    "test_add_product_success_non_empty_catalog",
+    "test_add_product_very_small_positive_price"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "CRP",
+   "line": 17,
+   "desc": "'stock' -> 'XXstockXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_add_product_success_empty_catalog",
+    "test_add_product_zero_stock_allowed",
+    "test_add_product_large_price_and_stock"
+   ]
+  },
+  {
+   "id": "m032",
+   "op": "CRP",
+   "line": 17,
+   "desc": "'seller_id' -> 'XXseller_idXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_add_product_success_empty_catalog",
+    "test_add_product_empty_string_fields"
+   ]
+  },
+  {
+   "id": "m033",
+   "op": "CRP",
+   "line": 18,
+   "desc": "'active' -> 'XXactiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_add_product_success_empty_catalog"
+   ]
+  },
+  {
+   "id": "m034",
+   "op": "CRP",
+   "line": 18,
+   "desc": "'ratings' -> 'XXratingsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_add_product_success_empty_catalog",
+    "test_add_product_independent_ratings_lists"
+   ]
+  },
+  {
+   "id": "m035",
+   "op": "CRP",
+   "line": 18,
+   "desc": "'sold_count' -> 'XXsold_countXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_add_product_success_empty_catalog"
+   ]
+  },
+  {
+   "id": "m036",
+   "op": "CRP",
+   "line": 18,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_add_product_success_empty_catalog"
+   ]
+  },
+  {
+   "id": "m037",
+   "op": "CRP",
+   "line": 18,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_add_product_success_empty_catalog"
+   ]
+  },
+  {
+   "id": "m038",
+   "op": "CRP",
+   "line": 18,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_add_product_success_empty_catalog"
+   ]
+  },
+  {
+   "id": "m039",
+   "op": "RVR",
+   "line": 20,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_add_product_success_empty_catalog",
+    "test_add_product_success_non_empty_catalog",
+    "test_add_product_zero_stock_allowed",
+    "test_add_product_very_small_positive_price",
+    "test_add_product_large_price_and_stock",
+    "test_add_product_empty_string_fields"
+   ]
+  },
+  {
+   "id": "m040",
+   "op": "CRP",
+   "line": 20,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_add_product_success_empty_catalog",
+    "test_add_product_success_non_empty_catalog",
+    "test_add_product_zero_stock_allowed",
+    "test_add_product_very_small_positive_price",
+    "test_add_product_large_price_and_stock",
+    "test_add_product_empty_string_fields"
+   ]
+  },
+  {
+   "id": "m041",
+   "op": "CRP",
+   "line": 20,
+   "desc": "'Product added' -> 'XXProduct addedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_add_product_success_empty_catalog",
+    "test_add_product_success_non_empty_catalog",
+    "test_add_product_zero_stock_allowed",
+    "test_add_product_very_small_positive_price",
+    "test_add_product_large_price_and_stock",
+    "test_add_product_empty_string_fields"
+   ]
+  }
+ ],
+ "mutants_generated": 42
+}

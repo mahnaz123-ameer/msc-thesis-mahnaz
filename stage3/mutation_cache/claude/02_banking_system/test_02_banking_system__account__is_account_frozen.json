@@ -1,0 +1,109 @@
+{
+ "key": "e2cda7563a59b0b29c69bad2218fec1f841873e1",
+ "module": "claude/02_banking_system/test_02_banking_system__account__is_account_frozen.py",
+ "target": "02_banking_system__account__is_account_frozen",
+ "target_file": "research_projects/02_banking_system/account.py",
+ "function": "is_account_frozen",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_frozen_account_returns_true": "passed",
+  "test_unfrozen_account_returns_false": "passed",
+  "test_missing_account_returns_false": "passed",
+  "test_empty_accounts_returns_false": "passed",
+  "test_account_id_case_sensitive": "passed",
+  "test_none_account_id_returns_false": "passed",
+  "test_returns_raw_stored_value": "passed",
+  "test_does_not_modify_accounts": "passed",
+  "test_missing_frozen_key_raises_key_error": "passed",
+  "test_accounts_none_raises_type_error": "passed",
+  "test_unhashable_account_id_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 140,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_frozen_account_returns_true",
+    "test_missing_account_returns_false",
+    "test_empty_accounts_returns_false",
+    "test_account_id_case_sensitive",
+    "test_none_account_id_returns_false",
+    "test_returns_raw_stored_value",
+    "test_missing_frozen_key_raises_key_error"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 140,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_frozen_account_returns_true",
+    "test_missing_account_returns_false",
+    "test_empty_accounts_returns_false",
+    "test_account_id_case_sensitive",
+    "test_none_account_id_returns_false",
+    "test_returns_raw_stored_value",
+    "test_missing_frozen_key_raises_key_error"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 141,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_missing_account_returns_false",
+    "test_empty_accounts_returns_false",
+    "test_account_id_case_sensitive",
+    "test_none_account_id_returns_false"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 141,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_missing_account_returns_false",
+    "test_empty_accounts_returns_false",
+    "test_account_id_case_sensitive",
+    "test_none_account_id_returns_false"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 142,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_frozen_account_returns_true",
+    "test_unfrozen_account_returns_false",
+    "test_returns_raw_stored_value",
+    "test_missing_frozen_key_raises_key_error"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 142,
+   "desc": "'frozen' -> 'XXfrozenXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_frozen_account_returns_true",
+    "test_unfrozen_account_returns_false",
+    "test_returns_raw_stored_value",
+    "test_does_not_modify_accounts"
+   ]
+  }
+ ],
+ "mutants_generated": 6
+}

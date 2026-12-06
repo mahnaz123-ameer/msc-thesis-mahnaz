@@ -33,3 +33,9 @@ export const getStats = () => API.get('/stats')
 export const stage2Overview = ()       => API.get('/stage2/overview', { timeout: 60000 })
 export const stage2Groups   = (params) => API.get('/stage2/groups', { params, timeout: 60000 })
 export const stage2Run      = ()       => API.post('/stage2/run', {}, { timeout: 600000 })
+
+// Stage 3 — mutation validation of structure-only (L3) groups
+export const stage3Overview = ()       => API.get('/stage3/overview', { timeout: 60000 })
+export const stage3Groups   = (params) => API.get('/stage3/groups', { params, timeout: 60000 })
+export const stage3Run      = ()       => API.post('/stage3/run')
+export const stage3Status   = ()       => API.get('/stage3/status')

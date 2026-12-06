@@ -1,0 +1,234 @@
+{
+ "key": "a379a257b26592fa25eb1c7d0bb7d4ed8afda7d4",
+ "module": "chatgpt/05_ride_sharing/test_05_ride_sharing__rating__apply_rating_penalty.py",
+ "target": "05_ride_sharing__rating__apply_rating_penalty",
+ "target_file": "research_projects/05_ride_sharing/rating.py",
+ "function": "apply_rating_penalty",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_apply_rating_penalty_01_normal_example": "passed",
+  "test_apply_rating_penalty_02_empty_drivers": "passed",
+  "test_apply_rating_penalty_03_none_input_drivers": "passed",
+  "test_apply_rating_penalty_04_unmatched_key_drivers": "passed",
+  "test_apply_rating_penalty_05_empty_string_driver_id": "passed",
+  "test_apply_rating_penalty_06_missing_value_driver_id": "passed",
+  "test_apply_rating_penalty_07_none_input_driver_id": "passed",
+  "test_apply_rating_penalty_08_alternate_value_driver_id": "passed",
+  "test_apply_rating_penalty_09_zero_penalty_points": "passed",
+  "test_apply_rating_penalty_10_one_penalty_points": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 102,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_rating_penalty_02_empty_drivers",
+    "test_apply_rating_penalty_04_unmatched_key_drivers",
+    "test_apply_rating_penalty_05_empty_string_driver_id",
+    "test_apply_rating_penalty_06_missing_value_driver_id",
+    "test_apply_rating_penalty_07_none_input_driver_id",
+    "test_apply_rating_penalty_08_alternate_value_driver_id"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 102,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_rating_penalty_02_empty_drivers",
+    "test_apply_rating_penalty_04_unmatched_key_drivers",
+    "test_apply_rating_penalty_05_empty_string_driver_id",
+    "test_apply_rating_penalty_06_missing_value_driver_id",
+    "test_apply_rating_penalty_07_none_input_driver_id",
+    "test_apply_rating_penalty_08_alternate_value_driver_id"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 103,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_rating_penalty_02_empty_drivers",
+    "test_apply_rating_penalty_04_unmatched_key_drivers",
+    "test_apply_rating_penalty_05_empty_string_driver_id",
+    "test_apply_rating_penalty_06_missing_value_driver_id",
+    "test_apply_rating_penalty_07_none_input_driver_id",
+    "test_apply_rating_penalty_08_alternate_value_driver_id"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 103,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 103,
+   "desc": "'Driver not found' -> 'XXDriver not foundXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 104,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 104,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 104,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 104,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 104,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 104,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 104,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 104,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "RVR",
+   "line": 105,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_rating_penalty_09_zero_penalty_points"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 105,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 105,
+   "desc": "'Invalid penalty' -> 'XXInvalid penaltyXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 106,
+   "desc": "'penalty_points' -> 'XXpenalty_pointsXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m017",
+   "op": "AOR",
+   "line": 106,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 106,
+   "desc": "'penalty_points' -> 'XXpenalty_pointsXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 106,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 106,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m021",
+   "op": "RVR",
+   "line": 107,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_rating_penalty_01_normal_example",
+    "test_apply_rating_penalty_10_one_penalty_points"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 107,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 23
+}

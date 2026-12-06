@@ -1,0 +1,611 @@
+{
+ "key": "3f2acba6a45c163a3c6f44fbc9603113b8cc2e6d",
+ "module": "claude/requests/test_requests__requests_utils__is_valid_cidr.py",
+ "target": "requests__requests.utils__is_valid_cidr",
+ "target_file": "research_projects/requests/src/requests/utils.py",
+ "function": "is_valid_cidr",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_valid_cidrs[0]": "passed",
+  "test_valid_cidrs[1]": "passed",
+  "test_valid_cidrs[2]": "passed",
+  "test_valid_cidrs[3]": "passed",
+  "test_valid_cidrs[4]": "passed",
+  "test_no_slash": "passed",
+  "test_multiple_slashes": "passed",
+  "test_mask_zero_invalid": "passed",
+  "test_mask_too_large": "passed",
+  "test_negative_mask": "passed",
+  "test_non_numeric_mask": "passed",
+  "test_empty_mask": "passed",
+  "test_invalid_ip": "passed",
+  "test_hostname_not_ip": "passed",
+  "test_empty_ip_part": "passed",
+  "test_empty_string": "passed",
+  "test_ipv6_not_supported": "passed",
+  "test_mask_boundaries": "passed",
+  "test_non_string_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 769,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_cidrs[0]",
+    "test_valid_cidrs[1]",
+    "test_valid_cidrs[2]",
+    "test_valid_cidrs[3]",
+    "test_valid_cidrs[4]",
+    "test_no_slash",
+    "test_multiple_slashes",
+    "test_empty_string",
+    "test_mask_boundaries"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 769,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_cidrs[0]",
+    "test_valid_cidrs[1]",
+    "test_valid_cidrs[2]",
+    "test_valid_cidrs[3]",
+    "test_valid_cidrs[4]",
+    "test_no_slash",
+    "test_empty_string",
+    "test_mask_boundaries"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 769,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_no_slash",
+    "test_empty_string"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 769,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_cidrs[0]",
+    "test_valid_cidrs[1]",
+    "test_valid_cidrs[2]",
+    "test_valid_cidrs[3]",
+    "test_valid_cidrs[4]",
+    "test_multiple_slashes",
+    "test_mask_boundaries"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 769,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_multiple_slashes"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 769,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_cidrs[0]",
+    "test_valid_cidrs[1]",
+    "test_valid_cidrs[2]",
+    "test_valid_cidrs[3]",
+    "test_valid_cidrs[4]",
+    "test_no_slash",
+    "test_multiple_slashes",
+    "test_empty_string",
+    "test_mask_boundaries"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 769,
+   "desc": "'/' -> 'XX/XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_cidrs[0]",
+    "test_valid_cidrs[1]",
+    "test_valid_cidrs[2]",
+    "test_valid_cidrs[3]",
+    "test_valid_cidrs[4]",
+    "test_mask_boundaries"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 769,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_cidrs[0]",
+    "test_valid_cidrs[1]",
+    "test_valid_cidrs[2]",
+    "test_valid_cidrs[3]",
+    "test_valid_cidrs[4]",
+    "test_multiple_slashes",
+    "test_mask_boundaries"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 769,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_cidrs[0]",
+    "test_valid_cidrs[1]",
+    "test_valid_cidrs[2]",
+    "test_valid_cidrs[3]",
+    "test_valid_cidrs[4]",
+    "test_no_slash",
+    "test_empty_string",
+    "test_mask_boundaries"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 771,
+   "desc": "'/' -> 'XX/XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_cidrs[0]",
+    "test_valid_cidrs[1]",
+    "test_valid_cidrs[2]",
+    "test_valid_cidrs[3]",
+    "test_valid_cidrs[4]",
+    "test_mask_zero_invalid",
+    "test_mask_too_large",
+    "test_negative_mask",
+    "test_non_numeric_mask",
+    "test_empty_mask",
+    "test_invalid_ip",
+    "test_hostname_not_ip",
+    "test_empty_ip_part",
+    "test_ipv6_not_supported",
+    "test_mask_boundaries"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 771,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_cidrs[0]",
+    "test_valid_cidrs[1]",
+    "test_valid_cidrs[2]",
+    "test_valid_cidrs[3]",
+    "test_valid_cidrs[4]",
+    "test_mask_zero_invalid",
+    "test_mask_too_large",
+    "test_negative_mask",
+    "test_non_numeric_mask",
+    "test_empty_mask",
+    "test_invalid_ip",
+    "test_hostname_not_ip",
+    "test_empty_ip_part",
+    "test_ipv6_not_supported",
+    "test_mask_boundaries"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 771,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_cidrs[0]",
+    "test_valid_cidrs[1]",
+    "test_valid_cidrs[2]",
+    "test_valid_cidrs[3]",
+    "test_valid_cidrs[4]",
+    "test_mask_boundaries"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "RVR",
+   "line": 773,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_non_numeric_mask",
+    "test_empty_mask"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 773,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_non_numeric_mask",
+    "test_empty_mask"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "COI",
+   "line": 775,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_cidrs[0]",
+    "test_valid_cidrs[1]",
+    "test_valid_cidrs[2]",
+    "test_valid_cidrs[3]",
+    "test_valid_cidrs[4]",
+    "test_mask_zero_invalid",
+    "test_mask_too_large",
+    "test_negative_mask",
+    "test_mask_boundaries"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "LCR",
+   "line": 775,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_mask_zero_invalid",
+    "test_mask_too_large",
+    "test_negative_mask"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "ROR",
+   "line": 775,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_cidrs[2]",
+    "test_mask_boundaries"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 775,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_cidrs[0]",
+    "test_valid_cidrs[1]",
+    "test_valid_cidrs[3]",
+    "test_valid_cidrs[4]",
+    "test_mask_zero_invalid",
+    "test_negative_mask",
+    "test_mask_boundaries"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 775,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_cidrs[0]",
+    "test_valid_cidrs[1]",
+    "test_valid_cidrs[2]",
+    "test_valid_cidrs[3]",
+    "test_valid_cidrs[4]",
+    "test_mask_zero_invalid",
+    "test_negative_mask",
+    "test_mask_boundaries"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 775,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_cidrs[2]",
+    "test_mask_zero_invalid",
+    "test_negative_mask",
+    "test_mask_boundaries"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 775,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_cidrs[0]",
+    "test_valid_cidrs[1]",
+    "test_valid_cidrs[3]",
+    "test_valid_cidrs[4]",
+    "test_mask_boundaries"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 775,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_cidrs[2]",
+    "test_mask_boundaries"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 775,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_mask_zero_invalid"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "ROR",
+   "line": 775,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_cidrs[0]",
+    "test_valid_cidrs[1]",
+    "test_valid_cidrs[2]",
+    "test_mask_too_large",
+    "test_mask_boundaries"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "ROR",
+   "line": 775,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_cidrs[0]",
+    "test_valid_cidrs[1]",
+    "test_valid_cidrs[2]",
+    "test_valid_cidrs[3]",
+    "test_valid_cidrs[4]",
+    "test_mask_too_large",
+    "test_mask_boundaries"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "ROR",
+   "line": 775,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_cidrs[3]",
+    "test_valid_cidrs[4]",
+    "test_mask_boundaries"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "ROR",
+   "line": 775,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_cidrs[3]",
+    "test_valid_cidrs[4]",
+    "test_mask_too_large",
+    "test_mask_boundaries"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "ROR",
+   "line": 775,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_cidrs[0]",
+    "test_valid_cidrs[1]",
+    "test_valid_cidrs[2]",
+    "test_mask_boundaries"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 775,
+   "desc": "32 -> 33",
+   "status": "ok",
+   "killed_by": [
+    "test_mask_too_large"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "CRP",
+   "line": 775,
+   "desc": "32 -> 31",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_cidrs[3]",
+    "test_valid_cidrs[4]",
+    "test_mask_boundaries"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "RVR",
+   "line": 776,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_mask_zero_invalid",
+    "test_mask_too_large",
+    "test_negative_mask",
+    "test_ipv6_not_supported"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "CRP",
+   "line": 776,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_mask_zero_invalid",
+    "test_mask_too_large",
+    "test_negative_mask",
+    "test_ipv6_not_supported"
+   ]
+  },
+  {
+   "id": "m032",
+   "op": "CRP",
+   "line": 779,
+   "desc": "'/' -> 'XX/XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_cidrs[0]",
+    "test_valid_cidrs[1]",
+    "test_valid_cidrs[2]",
+    "test_valid_cidrs[3]",
+    "test_valid_cidrs[4]",
+    "test_mask_boundaries"
+   ]
+  },
+  {
+   "id": "m033",
+   "op": "CRP",
+   "line": 779,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_ip",
+    "test_hostname_not_ip",
+    "test_empty_ip_part"
+   ]
+  },
+  {
+   "id": "m034",
+   "op": "CRP",
+   "line": 779,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_ip",
+    "test_hostname_not_ip",
+    "test_empty_ip_part"
+   ]
+  },
+  {
+   "id": "m035",
+   "op": "RVR",
+   "line": 781,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_ip",
+    "test_hostname_not_ip",
+    "test_empty_ip_part"
+   ]
+  },
+  {
+   "id": "m036",
+   "op": "CRP",
+   "line": 781,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_ip",
+    "test_hostname_not_ip",
+    "test_empty_ip_part"
+   ]
+  },
+  {
+   "id": "m037",
+   "op": "RVR",
+   "line": 783,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_no_slash",
+    "test_multiple_slashes",
+    "test_empty_string"
+   ]
+  },
+  {
+   "id": "m038",
+   "op": "CRP",
+   "line": 783,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_no_slash",
+    "test_multiple_slashes",
+    "test_empty_string"
+   ]
+  },
+  {
+   "id": "m039",
+   "op": "RVR",
+   "line": 784,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_cidrs[0]",
+    "test_valid_cidrs[1]",
+    "test_valid_cidrs[2]",
+    "test_valid_cidrs[3]",
+    "test_valid_cidrs[4]",
+    "test_mask_boundaries"
+   ]
+  },
+  {
+   "id": "m040",
+   "op": "CRP",
+   "line": 784,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_cidrs[0]",
+    "test_valid_cidrs[1]",
+    "test_valid_cidrs[2]",
+    "test_valid_cidrs[3]",
+    "test_valid_cidrs[4]",
+    "test_mask_boundaries"
+   ]
+  }
+ ],
+ "mutants_generated": 41
+}

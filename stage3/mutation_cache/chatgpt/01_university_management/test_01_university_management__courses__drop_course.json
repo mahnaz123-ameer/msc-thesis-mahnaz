@@ -1,0 +1,183 @@
+{
+ "key": "0dd129ad1cb2c7da5300d853dcd10425a30f4c68",
+ "module": "chatgpt/01_university_management/test_01_university_management__courses__drop_course.py",
+ "target": "01_university_management__courses__drop_course",
+ "target_file": "research_projects/01_university_management/courses.py",
+ "function": "drop_course",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_drop_course_01_normal_example": "passed",
+  "test_drop_course_02_empty_courses": "passed",
+  "test_drop_course_03_none_input_courses": "passed",
+  "test_drop_course_04_unmatched_key_courses": "passed",
+  "test_drop_course_05_empty_string_student_id": "passed",
+  "test_drop_course_06_missing_value_student_id": "passed",
+  "test_drop_course_07_none_input_student_id": "passed",
+  "test_drop_course_08_alternate_value_student_id": "passed",
+  "test_drop_course_09_empty_string_course_id": "passed",
+  "test_drop_course_10_missing_value_course_id": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 49,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_drop_course_02_empty_courses",
+    "test_drop_course_04_unmatched_key_courses",
+    "test_drop_course_09_empty_string_course_id",
+    "test_drop_course_10_missing_value_course_id"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 49,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_drop_course_02_empty_courses",
+    "test_drop_course_04_unmatched_key_courses",
+    "test_drop_course_09_empty_string_course_id",
+    "test_drop_course_10_missing_value_course_id"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 50,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_drop_course_02_empty_courses",
+    "test_drop_course_04_unmatched_key_courses",
+    "test_drop_course_09_empty_string_course_id",
+    "test_drop_course_10_missing_value_course_id"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 50,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 50,
+   "desc": "'Course not found' -> 'XXCourse not foundXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 51,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_drop_course_01_normal_example",
+    "test_drop_course_05_empty_string_student_id",
+    "test_drop_course_06_missing_value_student_id",
+    "test_drop_course_07_none_input_student_id",
+    "test_drop_course_08_alternate_value_student_id"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 51,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_drop_course_01_normal_example",
+    "test_drop_course_05_empty_string_student_id",
+    "test_drop_course_06_missing_value_student_id",
+    "test_drop_course_07_none_input_student_id",
+    "test_drop_course_08_alternate_value_student_id"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 51,
+   "desc": "'enrolled' -> 'XXenrolledXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_drop_course_01_normal_example",
+    "test_drop_course_05_empty_string_student_id",
+    "test_drop_course_06_missing_value_student_id",
+    "test_drop_course_07_none_input_student_id",
+    "test_drop_course_08_alternate_value_student_id"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "RVR",
+   "line": 52,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_drop_course_01_normal_example",
+    "test_drop_course_05_empty_string_student_id",
+    "test_drop_course_06_missing_value_student_id",
+    "test_drop_course_07_none_input_student_id",
+    "test_drop_course_08_alternate_value_student_id"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 52,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 52,
+   "desc": "'Student not enrolled in this course' -> 'XXStudent not enrolled in this courseX",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 53,
+   "desc": "'enrolled' -> 'XXenrolledXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "RVR",
+   "line": 54,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 54,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 54,
+   "desc": "'Course dropped' -> 'XXCourse droppedXX'",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 15
+}

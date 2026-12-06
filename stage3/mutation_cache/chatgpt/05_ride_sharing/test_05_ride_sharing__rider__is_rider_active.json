@@ -1,0 +1,84 @@
+{
+ "key": "5635a70f68c39ddc75ccd5d8fb80f8192e3b9417",
+ "module": "chatgpt/05_ride_sharing/test_05_ride_sharing__rider__is_rider_active.py",
+ "target": "05_ride_sharing__rider__is_rider_active",
+ "target_file": "research_projects/05_ride_sharing/rider.py",
+ "function": "is_rider_active",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_is_rider_active_case_1": "passed",
+  "test_is_rider_active_case_2": "passed",
+  "test_is_rider_active_case_3": "passed",
+  "test_is_rider_active_case_4": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 132,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_is_rider_active_case_1",
+    "test_is_rider_active_case_2",
+    "test_is_rider_active_case_3",
+    "test_is_rider_active_case_4"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 132,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_is_rider_active_case_1",
+    "test_is_rider_active_case_2",
+    "test_is_rider_active_case_3",
+    "test_is_rider_active_case_4"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 133,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_is_rider_active_case_2",
+    "test_is_rider_active_case_3",
+    "test_is_rider_active_case_4"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 133,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 134,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_is_rider_active_case_1"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 134,
+   "desc": "'active' -> 'XXactiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_is_rider_active_case_1"
+   ]
+  }
+ ],
+ "mutants_generated": 6
+}

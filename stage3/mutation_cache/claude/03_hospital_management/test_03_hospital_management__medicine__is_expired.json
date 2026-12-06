@@ -1,0 +1,192 @@
+{
+ "key": "66ba2ae6bb200adf3e2dfbc1694b9f5cf53ccfd7",
+ "module": "claude/03_hospital_management/test_03_hospital_management__medicine__is_expired.py",
+ "target": "03_hospital_management__medicine__is_expired",
+ "target_file": "research_projects/03_hospital_management/medicine.py",
+ "function": "is_expired",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_expired_medicine_returns_true": "passed",
+  "test_not_expired_medicine_returns_false": "passed",
+  "test_expiry_on_today_is_not_expired": "passed",
+  "test_one_day_after_expiry_is_expired": "passed",
+  "test_one_day_before_expiry_is_not_expired": "passed",
+  "test_iso_string_dates": "passed",
+  "test_unknown_medicine_returns_false": "passed",
+  "test_empty_inventory_returns_false": "passed",
+  "test_none_med_id_returns_false": "passed",
+  "test_does_not_modify_inventory": "passed",
+  "test_missing_expiry_key_raises_key_error": "passed",
+  "test_mismatched_date_types_raise_type_error": "passed",
+  "test_none_today_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 64,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_expired_medicine_returns_true",
+    "test_one_day_after_expiry_is_expired",
+    "test_iso_string_dates",
+    "test_unknown_medicine_returns_false",
+    "test_empty_inventory_returns_false",
+    "test_none_med_id_returns_false",
+    "test_missing_expiry_key_raises_key_error",
+    "test_mismatched_date_types_raise_type_error",
+    "test_none_today_raises_type_error"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 64,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_expired_medicine_returns_true",
+    "test_one_day_after_expiry_is_expired",
+    "test_iso_string_dates",
+    "test_unknown_medicine_returns_false",
+    "test_empty_inventory_returns_false",
+    "test_none_med_id_returns_false",
+    "test_missing_expiry_key_raises_key_error",
+    "test_mismatched_date_types_raise_type_error",
+    "test_none_today_raises_type_error"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 65,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_medicine_returns_false",
+    "test_empty_inventory_returns_false",
+    "test_none_med_id_returns_false"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 65,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_medicine_returns_false",
+    "test_empty_inventory_returns_false",
+    "test_none_med_id_returns_false"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 66,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_expired_medicine_returns_true",
+    "test_not_expired_medicine_returns_false",
+    "test_expiry_on_today_is_not_expired",
+    "test_one_day_after_expiry_is_expired",
+    "test_one_day_before_expiry_is_not_expired",
+    "test_iso_string_dates",
+    "test_missing_expiry_key_raises_key_error",
+    "test_mismatched_date_types_raise_type_error",
+    "test_none_today_raises_type_error"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 66,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_expiry_on_today_is_not_expired",
+    "test_iso_string_dates"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 66,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_expired_medicine_returns_true",
+    "test_not_expired_medicine_returns_false",
+    "test_one_day_after_expiry_is_expired",
+    "test_one_day_before_expiry_is_not_expired",
+    "test_iso_string_dates"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 66,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_expired_medicine_returns_true",
+    "test_not_expired_medicine_returns_false",
+    "test_expiry_on_today_is_not_expired",
+    "test_one_day_after_expiry_is_expired",
+    "test_one_day_before_expiry_is_not_expired",
+    "test_iso_string_dates"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 66,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_expired_medicine_returns_true",
+    "test_expiry_on_today_is_not_expired",
+    "test_one_day_after_expiry_is_expired",
+    "test_iso_string_dates",
+    "test_mismatched_date_types_raise_type_error",
+    "test_none_today_raises_type_error"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 66,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_not_expired_medicine_returns_false",
+    "test_one_day_before_expiry_is_not_expired",
+    "test_iso_string_dates",
+    "test_mismatched_date_types_raise_type_error",
+    "test_none_today_raises_type_error"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 66,
+   "desc": "'expiry_date' -> 'XXexpiry_dateXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_expired_medicine_returns_true",
+    "test_not_expired_medicine_returns_false",
+    "test_expiry_on_today_is_not_expired",
+    "test_one_day_after_expiry_is_expired",
+    "test_one_day_before_expiry_is_not_expired",
+    "test_iso_string_dates",
+    "test_does_not_modify_inventory",
+    "test_mismatched_date_types_raise_type_error",
+    "test_none_today_raises_type_error"
+   ]
+  }
+ ],
+ "mutants_generated": 11
+}

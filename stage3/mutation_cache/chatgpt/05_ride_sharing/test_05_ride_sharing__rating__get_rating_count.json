@@ -1,0 +1,193 @@
+{
+ "key": "b492257bbb9bc180cf8d3d51b9f8d42207510d00",
+ "module": "chatgpt/05_ride_sharing/test_05_ride_sharing__rating__get_rating_count.py",
+ "target": "05_ride_sharing__rating__get_rating_count",
+ "target_file": "research_projects/05_ride_sharing/rating.py",
+ "function": "get_rating_count",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_get_rating_count_01_normal_example": "passed",
+  "test_get_rating_count_02_empty_ratings": "passed",
+  "test_get_rating_count_03_none_input_ratings": "passed",
+  "test_get_rating_count_04_unmatched_key_ratings": "passed",
+  "test_get_rating_count_05_empty_string_user_id": "passed",
+  "test_get_rating_count_06_missing_value_user_id": "passed",
+  "test_get_rating_count_07_none_input_user_id": "passed",
+  "test_get_rating_count_08_alternate_value_user_id": "passed",
+  "test_get_rating_count_09_user_type": "passed",
+  "test_get_rating_count_10_empty_string_user_type": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 46,
+   "desc": "'driver' -> 'XXdriverXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "RVR",
+   "line": 48,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_rating_count_01_normal_example",
+    "test_get_rating_count_02_empty_ratings",
+    "test_get_rating_count_03_none_input_ratings",
+    "test_get_rating_count_04_unmatched_key_ratings",
+    "test_get_rating_count_05_empty_string_user_id",
+    "test_get_rating_count_06_missing_value_user_id",
+    "test_get_rating_count_07_none_input_user_id",
+    "test_get_rating_count_08_alternate_value_user_id",
+    "test_get_rating_count_09_user_type",
+    "test_get_rating_count_10_empty_string_user_type"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 48,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 48,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "LCR",
+   "line": 49,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_get_rating_count_09_user_type"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 49,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_get_rating_count_07_none_input_user_id",
+    "test_get_rating_count_09_user_type"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 49,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_get_rating_count_07_none_input_user_id",
+    "test_get_rating_count_09_user_type"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 49,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_get_rating_count_07_none_input_user_id"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 49,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_get_rating_count_07_none_input_user_id"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 49,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_get_rating_count_09_user_type"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 49,
+   "desc": "'to_id' -> 'XXto_idXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_get_rating_count_01_normal_example",
+    "test_get_rating_count_05_empty_string_user_id",
+    "test_get_rating_count_06_missing_value_user_id",
+    "test_get_rating_count_07_none_input_user_id",
+    "test_get_rating_count_08_alternate_value_user_id",
+    "test_get_rating_count_09_user_type",
+    "test_get_rating_count_10_empty_string_user_type"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 49,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 49,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 49,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 49,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 49,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 49,
+   "desc": "'type' -> 'XXtypeXX'",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 17
+}

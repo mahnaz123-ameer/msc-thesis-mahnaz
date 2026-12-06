@@ -1,0 +1,439 @@
+{
+ "key": "780288e3bffcfe3f5fbefb8ab60a4782f4984eb2",
+ "module": "chatgpt/02_banking_system/test_02_banking_system__loans__process_repayment.py",
+ "target": "02_banking_system__loans__process_repayment",
+ "target_file": "research_projects/02_banking_system/loans.py",
+ "function": "process_repayment",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_process_repayment_01_normal_example": "passed",
+  "test_process_repayment_02_empty_loans": "passed",
+  "test_process_repayment_03_none_input_loans": "passed",
+  "test_process_repayment_04_unmatched_key_loans": "passed",
+  "test_process_repayment_05_empty_string_loan_id": "passed",
+  "test_process_repayment_06_missing_value_loan_id": "passed",
+  "test_process_repayment_07_none_input_loan_id": "passed",
+  "test_process_repayment_08_alternate_value_loan_id": "passed",
+  "test_process_repayment_09_zero_amount": "passed",
+  "test_process_repayment_10_one_amount": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 83,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_process_repayment_02_empty_loans",
+    "test_process_repayment_04_unmatched_key_loans",
+    "test_process_repayment_05_empty_string_loan_id",
+    "test_process_repayment_06_missing_value_loan_id",
+    "test_process_repayment_07_none_input_loan_id",
+    "test_process_repayment_08_alternate_value_loan_id"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 83,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_process_repayment_02_empty_loans",
+    "test_process_repayment_04_unmatched_key_loans",
+    "test_process_repayment_05_empty_string_loan_id",
+    "test_process_repayment_06_missing_value_loan_id",
+    "test_process_repayment_07_none_input_loan_id",
+    "test_process_repayment_08_alternate_value_loan_id"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 84,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_process_repayment_02_empty_loans",
+    "test_process_repayment_04_unmatched_key_loans",
+    "test_process_repayment_05_empty_string_loan_id",
+    "test_process_repayment_06_missing_value_loan_id",
+    "test_process_repayment_07_none_input_loan_id",
+    "test_process_repayment_08_alternate_value_loan_id"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 84,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 84,
+   "desc": "'Loan not found' -> 'XXLoan not foundXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 85,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 85,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 85,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 85,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 85,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 85,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 85,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_process_repayment_01_normal_example",
+    "test_process_repayment_09_zero_amount",
+    "test_process_repayment_10_one_amount"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 85,
+   "desc": "'closed' -> 'XXclosedXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "RVR",
+   "line": 86,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 86,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 86,
+   "desc": "'Loan already closed' -> 'XXLoan already closedXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "COI",
+   "line": 87,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 87,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 87,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 87,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 87,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 87,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 87,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 87,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m024",
+   "op": "RVR",
+   "line": 88,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_process_repayment_09_zero_amount"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 88,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 88,
+   "desc": "'Invalid repayment amount' -> 'XXInvalid repayment amountXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m027",
+   "op": "ASR",
+   "line": 89,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 89,
+   "desc": "'outstanding' -> 'XXoutstandingXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_process_repayment_01_normal_example",
+    "test_process_repayment_10_one_amount"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "CRP",
+   "line": 90,
+   "desc": "'payments' -> 'XXpaymentsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_process_repayment_01_normal_example",
+    "test_process_repayment_10_one_amount"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "COI",
+   "line": 91,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m031",
+   "op": "ROR",
+   "line": 91,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m032",
+   "op": "ROR",
+   "line": 91,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m033",
+   "op": "ROR",
+   "line": 91,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m034",
+   "op": "ROR",
+   "line": 91,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m035",
+   "op": "ROR",
+   "line": 91,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m036",
+   "op": "CRP",
+   "line": 91,
+   "desc": "'outstanding' -> 'XXoutstandingXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_process_repayment_01_normal_example",
+    "test_process_repayment_10_one_amount"
+   ]
+  },
+  {
+   "id": "m037",
+   "op": "CRP",
+   "line": 91,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m038",
+   "op": "CRP",
+   "line": 91,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m039",
+   "op": "CRP",
+   "line": 92,
+   "desc": "'outstanding' -> 'XXoutstandingXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m040",
+   "op": "CRP",
+   "line": 92,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m041",
+   "op": "CRP",
+   "line": 92,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m042",
+   "op": "CRP",
+   "line": 93,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m043",
+   "op": "CRP",
+   "line": 93,
+   "desc": "'closed' -> 'XXclosedXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m044",
+   "op": "RVR",
+   "line": 94,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_process_repayment_01_normal_example",
+    "test_process_repayment_10_one_amount"
+   ]
+  },
+  {
+   "id": "m045",
+   "op": "CRP",
+   "line": 94,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m046",
+   "op": "CRP",
+   "line": 94,
+   "desc": "'Repayment recorded' -> 'XXRepayment recordedXX'",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 47
+}

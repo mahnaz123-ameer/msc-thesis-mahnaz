@@ -1,0 +1,937 @@
+{
+ "key": "73175f32ac5383ff0c0904cfdf26b7fc0acefc79",
+ "module": "claude/02_banking_system/test_02_banking_system__loans__calculate_max_loan_amount.py",
+ "target": "02_banking_system__loans__calculate_max_loan_amount",
+ "target_file": "research_projects/02_banking_system/loans.py",
+ "function": "calculate_max_loan_amount",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_personal_excellent_credit": "passed",
+  "test_personal_good_credit": "passed",
+  "test_personal_fair_credit": "passed",
+  "test_personal_poor_credit": "passed",
+  "test_credit_score_boundaries[0]": "passed",
+  "test_credit_score_boundaries[1]": "passed",
+  "test_credit_score_boundaries[2]": "passed",
+  "test_credit_score_boundaries[3]": "passed",
+  "test_credit_score_boundaries[4]": "passed",
+  "test_credit_score_boundaries[5]": "passed",
+  "test_loan_type_multipliers[0]": "passed",
+  "test_loan_type_multipliers[1]": "passed",
+  "test_loan_type_multipliers[2]": "passed",
+  "test_loan_type_multipliers[3]": "passed",
+  "test_home_loan_excellent_credit": "passed",
+  "test_unknown_loan_type_uses_default_multiplier": "passed",
+  "test_zero_or_negative_credit_score": "passed",
+  "test_zero_income_returns_none": "passed",
+  "test_negative_income_returns_none": "passed",
+  "test_none_income_raises": "passed",
+  "test_none_credit_score_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 21,
+   "desc": "'personal' -> 'XXpersonalXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "COI",
+   "line": 23,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_personal_excellent_credit",
+    "test_personal_good_credit",
+    "test_personal_fair_credit",
+    "test_personal_poor_credit",
+    "test_credit_score_boundaries[0]",
+    "test_credit_score_boundaries[1]",
+    "test_credit_score_boundaries[2]",
+    "test_credit_score_boundaries[3]",
+    "test_credit_score_boundaries[4]",
+    "test_credit_score_boundaries[5]",
+    "test_loan_type_multipliers[0]",
+    "test_loan_type_multipliers[1]",
+    "test_loan_type_multipliers[2]",
+    "test_loan_type_multipliers[3]",
+    "test_home_loan_excellent_credit",
+    "test_unknown_loan_type_uses_default_multiplier",
+    "test_zero_or_negative_credit_score",
+    "test_zero_income_returns_none",
+    "test_negative_income_returns_none",
+    "test_none_credit_score_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 23,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_income_returns_none"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 23,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_personal_excellent_credit",
+    "test_personal_good_credit",
+    "test_personal_fair_credit",
+    "test_personal_poor_credit",
+    "test_credit_score_boundaries[0]",
+    "test_credit_score_boundaries[1]",
+    "test_credit_score_boundaries[2]",
+    "test_credit_score_boundaries[3]",
+    "test_credit_score_boundaries[4]",
+    "test_credit_score_boundaries[5]",
+    "test_loan_type_multipliers[0]",
+    "test_loan_type_multipliers[1]",
+    "test_loan_type_multipliers[2]",
+    "test_loan_type_multipliers[3]",
+    "test_home_loan_excellent_credit",
+    "test_unknown_loan_type_uses_default_multiplier",
+    "test_zero_or_negative_credit_score",
+    "test_zero_income_returns_none",
+    "test_negative_income_returns_none",
+    "test_none_credit_score_raises"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 23,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_personal_excellent_credit",
+    "test_personal_good_credit",
+    "test_personal_fair_credit",
+    "test_personal_poor_credit",
+    "test_credit_score_boundaries[0]",
+    "test_credit_score_boundaries[1]",
+    "test_credit_score_boundaries[2]",
+    "test_credit_score_boundaries[3]",
+    "test_credit_score_boundaries[4]",
+    "test_credit_score_boundaries[5]",
+    "test_loan_type_multipliers[0]",
+    "test_loan_type_multipliers[1]",
+    "test_loan_type_multipliers[2]",
+    "test_loan_type_multipliers[3]",
+    "test_home_loan_excellent_credit",
+    "test_unknown_loan_type_uses_default_multiplier",
+    "test_zero_or_negative_credit_score",
+    "test_negative_income_returns_none",
+    "test_none_credit_score_raises"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 23,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_income_returns_none"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 23,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_personal_excellent_credit",
+    "test_personal_good_credit",
+    "test_personal_fair_credit",
+    "test_personal_poor_credit",
+    "test_credit_score_boundaries[0]",
+    "test_credit_score_boundaries[1]",
+    "test_credit_score_boundaries[2]",
+    "test_credit_score_boundaries[3]",
+    "test_credit_score_boundaries[4]",
+    "test_credit_score_boundaries[5]",
+    "test_loan_type_multipliers[0]",
+    "test_loan_type_multipliers[1]",
+    "test_loan_type_multipliers[2]",
+    "test_loan_type_multipliers[3]",
+    "test_home_loan_excellent_credit",
+    "test_unknown_loan_type_uses_default_multiplier",
+    "test_zero_or_negative_credit_score",
+    "test_zero_income_returns_none",
+    "test_none_income_raises",
+    "test_none_credit_score_raises"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 23,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 23,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_income_returns_none"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 25,
+   "desc": "'personal' -> 'XXpersonalXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 25,
+   "desc": "'home' -> 'XXhomeXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_loan_type_multipliers[1]",
+    "test_home_loan_excellent_credit"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 25,
+   "desc": "'car' -> 'XXcarXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_loan_type_multipliers[2]"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 25,
+   "desc": "'education' -> 'XXeducationXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_loan_type_multipliers[3]"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 25,
+   "desc": "10 -> 11",
+   "status": "ok",
+   "killed_by": [
+    "test_personal_excellent_credit",
+    "test_personal_good_credit",
+    "test_personal_fair_credit",
+    "test_personal_poor_credit",
+    "test_credit_score_boundaries[0]",
+    "test_credit_score_boundaries[1]",
+    "test_credit_score_boundaries[2]",
+    "test_credit_score_boundaries[3]",
+    "test_credit_score_boundaries[4]",
+    "test_credit_score_boundaries[5]",
+    "test_loan_type_multipliers[0]",
+    "test_zero_or_negative_credit_score"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 25,
+   "desc": "10 -> 9",
+   "status": "ok",
+   "killed_by": [
+    "test_personal_excellent_credit",
+    "test_personal_good_credit",
+    "test_personal_fair_credit",
+    "test_personal_poor_credit",
+    "test_credit_score_boundaries[0]",
+    "test_credit_score_boundaries[1]",
+    "test_credit_score_boundaries[2]",
+    "test_credit_score_boundaries[3]",
+    "test_credit_score_boundaries[4]",
+    "test_credit_score_boundaries[5]",
+    "test_loan_type_multipliers[0]",
+    "test_zero_or_negative_credit_score"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 25,
+   "desc": "60 -> 61",
+   "status": "ok",
+   "killed_by": [
+    "test_loan_type_multipliers[1]",
+    "test_home_loan_excellent_credit"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 25,
+   "desc": "60 -> 59",
+   "status": "ok",
+   "killed_by": [
+    "test_loan_type_multipliers[1]",
+    "test_home_loan_excellent_credit"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 25,
+   "desc": "24 -> 25",
+   "status": "ok",
+   "killed_by": [
+    "test_loan_type_multipliers[2]"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 25,
+   "desc": "24 -> 23",
+   "status": "ok",
+   "killed_by": [
+    "test_loan_type_multipliers[2]"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 25,
+   "desc": "36 -> 37",
+   "status": "ok",
+   "killed_by": [
+    "test_loan_type_multipliers[3]"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 25,
+   "desc": "36 -> 35",
+   "status": "ok",
+   "killed_by": [
+    "test_loan_type_multipliers[3]"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "AOR",
+   "line": 26,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_personal_excellent_credit",
+    "test_personal_good_credit",
+    "test_personal_fair_credit",
+    "test_personal_poor_credit",
+    "test_credit_score_boundaries[0]",
+    "test_credit_score_boundaries[1]",
+    "test_credit_score_boundaries[2]",
+    "test_credit_score_boundaries[3]",
+    "test_credit_score_boundaries[4]",
+    "test_credit_score_boundaries[5]",
+    "test_loan_type_multipliers[0]",
+    "test_loan_type_multipliers[1]",
+    "test_loan_type_multipliers[2]",
+    "test_loan_type_multipliers[3]",
+    "test_home_loan_excellent_credit",
+    "test_unknown_loan_type_uses_default_multiplier",
+    "test_zero_or_negative_credit_score"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 26,
+   "desc": "10 -> 11",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_loan_type_uses_default_multiplier"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 26,
+   "desc": "10 -> 9",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_loan_type_uses_default_multiplier"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "COI",
+   "line": 27,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_personal_excellent_credit",
+    "test_personal_good_credit",
+    "test_personal_fair_credit",
+    "test_personal_poor_credit",
+    "test_credit_score_boundaries[0]",
+    "test_credit_score_boundaries[1]",
+    "test_credit_score_boundaries[2]",
+    "test_credit_score_boundaries[3]",
+    "test_credit_score_boundaries[4]",
+    "test_credit_score_boundaries[5]",
+    "test_loan_type_multipliers[0]",
+    "test_loan_type_multipliers[1]",
+    "test_loan_type_multipliers[2]",
+    "test_loan_type_multipliers[3]",
+    "test_home_loan_excellent_credit",
+    "test_unknown_loan_type_uses_default_multiplier",
+    "test_zero_or_negative_credit_score"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "ROR",
+   "line": 27,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_personal_excellent_credit",
+    "test_personal_good_credit",
+    "test_personal_fair_credit",
+    "test_personal_poor_credit",
+    "test_credit_score_boundaries[0]",
+    "test_credit_score_boundaries[1]",
+    "test_credit_score_boundaries[2]",
+    "test_credit_score_boundaries[3]",
+    "test_credit_score_boundaries[4]",
+    "test_credit_score_boundaries[5]",
+    "test_loan_type_multipliers[0]",
+    "test_loan_type_multipliers[1]",
+    "test_loan_type_multipliers[2]",
+    "test_loan_type_multipliers[3]",
+    "test_home_loan_excellent_credit",
+    "test_unknown_loan_type_uses_default_multiplier",
+    "test_zero_or_negative_credit_score"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "ROR",
+   "line": 27,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_personal_excellent_credit",
+    "test_personal_good_credit",
+    "test_personal_fair_credit",
+    "test_personal_poor_credit",
+    "test_credit_score_boundaries[1]",
+    "test_credit_score_boundaries[2]",
+    "test_credit_score_boundaries[3]",
+    "test_credit_score_boundaries[4]",
+    "test_credit_score_boundaries[5]",
+    "test_loan_type_multipliers[0]",
+    "test_loan_type_multipliers[1]",
+    "test_loan_type_multipliers[2]",
+    "test_loan_type_multipliers[3]",
+    "test_home_loan_excellent_credit",
+    "test_unknown_loan_type_uses_default_multiplier",
+    "test_zero_or_negative_credit_score"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "ROR",
+   "line": 27,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_credit_score_boundaries[0]"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "ROR",
+   "line": 27,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_personal_excellent_credit",
+    "test_home_loan_excellent_credit"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "ROR",
+   "line": 27,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_personal_good_credit",
+    "test_personal_fair_credit",
+    "test_personal_poor_credit",
+    "test_credit_score_boundaries[0]",
+    "test_credit_score_boundaries[1]",
+    "test_credit_score_boundaries[2]",
+    "test_credit_score_boundaries[3]",
+    "test_credit_score_boundaries[4]",
+    "test_credit_score_boundaries[5]",
+    "test_loan_type_multipliers[0]",
+    "test_loan_type_multipliers[1]",
+    "test_loan_type_multipliers[2]",
+    "test_loan_type_multipliers[3]",
+    "test_unknown_loan_type_uses_default_multiplier",
+    "test_zero_or_negative_credit_score",
+    "test_none_credit_score_raises"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "CRP",
+   "line": 27,
+   "desc": "750 -> 751",
+   "status": "ok",
+   "killed_by": [
+    "test_credit_score_boundaries[0]"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "CRP",
+   "line": 27,
+   "desc": "750 -> 749",
+   "status": "ok",
+   "killed_by": [
+    "test_credit_score_boundaries[1]"
+   ]
+  },
+  {
+   "id": "m032",
+   "op": "RVR",
+   "line": 28,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_personal_excellent_credit",
+    "test_credit_score_boundaries[0]",
+    "test_home_loan_excellent_credit"
+   ]
+  },
+  {
+   "id": "m033",
+   "op": "AOR",
+   "line": 28,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_personal_excellent_credit",
+    "test_credit_score_boundaries[0]",
+    "test_home_loan_excellent_credit"
+   ]
+  },
+  {
+   "id": "m034",
+   "op": "CRP",
+   "line": 28,
+   "desc": "1.2 -> 2.2",
+   "status": "ok",
+   "killed_by": [
+    "test_personal_excellent_credit",
+    "test_credit_score_boundaries[0]",
+    "test_home_loan_excellent_credit"
+   ]
+  },
+  {
+   "id": "m035",
+   "op": "CRP",
+   "line": 28,
+   "desc": "1.2 -> 0.19999999999999996",
+   "status": "ok",
+   "killed_by": [
+    "test_personal_excellent_credit",
+    "test_credit_score_boundaries[0]",
+    "test_home_loan_excellent_credit"
+   ]
+  },
+  {
+   "id": "m036",
+   "op": "COI",
+   "line": 29,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_personal_good_credit",
+    "test_personal_fair_credit",
+    "test_personal_poor_credit",
+    "test_credit_score_boundaries[1]",
+    "test_credit_score_boundaries[2]",
+    "test_credit_score_boundaries[3]",
+    "test_credit_score_boundaries[4]",
+    "test_credit_score_boundaries[5]",
+    "test_loan_type_multipliers[0]",
+    "test_loan_type_multipliers[1]",
+    "test_loan_type_multipliers[2]",
+    "test_loan_type_multipliers[3]",
+    "test_unknown_loan_type_uses_default_multiplier",
+    "test_zero_or_negative_credit_score"
+   ]
+  },
+  {
+   "id": "m037",
+   "op": "ROR",
+   "line": 29,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_personal_good_credit",
+    "test_personal_fair_credit",
+    "test_personal_poor_credit",
+    "test_credit_score_boundaries[1]",
+    "test_credit_score_boundaries[2]",
+    "test_credit_score_boundaries[3]",
+    "test_credit_score_boundaries[4]",
+    "test_credit_score_boundaries[5]",
+    "test_loan_type_multipliers[0]",
+    "test_loan_type_multipliers[1]",
+    "test_loan_type_multipliers[2]",
+    "test_loan_type_multipliers[3]",
+    "test_unknown_loan_type_uses_default_multiplier",
+    "test_zero_or_negative_credit_score"
+   ]
+  },
+  {
+   "id": "m038",
+   "op": "ROR",
+   "line": 29,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_personal_good_credit",
+    "test_personal_fair_credit",
+    "test_personal_poor_credit",
+    "test_credit_score_boundaries[1]",
+    "test_credit_score_boundaries[3]",
+    "test_credit_score_boundaries[4]",
+    "test_credit_score_boundaries[5]",
+    "test_loan_type_multipliers[0]",
+    "test_loan_type_multipliers[1]",
+    "test_loan_type_multipliers[2]",
+    "test_loan_type_multipliers[3]",
+    "test_unknown_loan_type_uses_default_multiplier",
+    "test_zero_or_negative_credit_score"
+   ]
+  },
+  {
+   "id": "m039",
+   "op": "ROR",
+   "line": 29,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_credit_score_boundaries[2]"
+   ]
+  },
+  {
+   "id": "m040",
+   "op": "ROR",
+   "line": 29,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_personal_good_credit",
+    "test_credit_score_boundaries[1]"
+   ]
+  },
+  {
+   "id": "m041",
+   "op": "ROR",
+   "line": 29,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_personal_fair_credit",
+    "test_personal_poor_credit",
+    "test_credit_score_boundaries[2]",
+    "test_credit_score_boundaries[3]",
+    "test_credit_score_boundaries[4]",
+    "test_credit_score_boundaries[5]",
+    "test_loan_type_multipliers[0]",
+    "test_loan_type_multipliers[1]",
+    "test_loan_type_multipliers[2]",
+    "test_loan_type_multipliers[3]",
+    "test_unknown_loan_type_uses_default_multiplier",
+    "test_zero_or_negative_credit_score"
+   ]
+  },
+  {
+   "id": "m042",
+   "op": "CRP",
+   "line": 29,
+   "desc": "700 -> 701",
+   "status": "ok",
+   "killed_by": [
+    "test_credit_score_boundaries[2]"
+   ]
+  },
+  {
+   "id": "m043",
+   "op": "CRP",
+   "line": 29,
+   "desc": "700 -> 699",
+   "status": "ok",
+   "killed_by": [
+    "test_credit_score_boundaries[3]"
+   ]
+  },
+  {
+   "id": "m044",
+   "op": "RVR",
+   "line": 30,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_personal_good_credit",
+    "test_credit_score_boundaries[1]",
+    "test_credit_score_boundaries[2]"
+   ]
+  },
+  {
+   "id": "m045",
+   "op": "AOR",
+   "line": 30,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_personal_good_credit",
+    "test_credit_score_boundaries[1]",
+    "test_credit_score_boundaries[2]"
+   ]
+  },
+  {
+   "id": "m046",
+   "op": "CRP",
+   "line": 30,
+   "desc": "1.1 -> 2.1",
+   "status": "ok",
+   "killed_by": [
+    "test_personal_good_credit",
+    "test_credit_score_boundaries[1]",
+    "test_credit_score_boundaries[2]"
+   ]
+  },
+  {
+   "id": "m047",
+   "op": "CRP",
+   "line": 30,
+   "desc": "1.1 -> 0.10000000000000009",
+   "status": "ok",
+   "killed_by": [
+    "test_personal_good_credit",
+    "test_credit_score_boundaries[1]",
+    "test_credit_score_boundaries[2]"
+   ]
+  },
+  {
+   "id": "m048",
+   "op": "COI",
+   "line": 31,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_personal_fair_credit",
+    "test_personal_poor_credit",
+    "test_credit_score_boundaries[3]",
+    "test_credit_score_boundaries[4]",
+    "test_credit_score_boundaries[5]",
+    "test_loan_type_multipliers[0]",
+    "test_loan_type_multipliers[1]",
+    "test_loan_type_multipliers[2]",
+    "test_loan_type_multipliers[3]",
+    "test_unknown_loan_type_uses_default_multiplier",
+    "test_zero_or_negative_credit_score"
+   ]
+  },
+  {
+   "id": "m049",
+   "op": "ROR",
+   "line": 31,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_personal_fair_credit",
+    "test_personal_poor_credit",
+    "test_credit_score_boundaries[3]",
+    "test_credit_score_boundaries[4]",
+    "test_credit_score_boundaries[5]",
+    "test_loan_type_multipliers[0]",
+    "test_loan_type_multipliers[1]",
+    "test_loan_type_multipliers[2]",
+    "test_loan_type_multipliers[3]",
+    "test_unknown_loan_type_uses_default_multiplier",
+    "test_zero_or_negative_credit_score"
+   ]
+  },
+  {
+   "id": "m050",
+   "op": "ROR",
+   "line": 31,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_personal_fair_credit",
+    "test_personal_poor_credit",
+    "test_credit_score_boundaries[3]",
+    "test_credit_score_boundaries[5]",
+    "test_loan_type_multipliers[0]",
+    "test_loan_type_multipliers[1]",
+    "test_loan_type_multipliers[2]",
+    "test_loan_type_multipliers[3]",
+    "test_unknown_loan_type_uses_default_multiplier",
+    "test_zero_or_negative_credit_score"
+   ]
+  },
+  {
+   "id": "m051",
+   "op": "ROR",
+   "line": 31,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_credit_score_boundaries[4]"
+   ]
+  },
+  {
+   "id": "m052",
+   "op": "ROR",
+   "line": 31,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_personal_fair_credit",
+    "test_credit_score_boundaries[3]",
+    "test_loan_type_multipliers[0]",
+    "test_loan_type_multipliers[1]",
+    "test_loan_type_multipliers[2]",
+    "test_loan_type_multipliers[3]",
+    "test_unknown_loan_type_uses_default_multiplier"
+   ]
+  },
+  {
+   "id": "m053",
+   "op": "ROR",
+   "line": 31,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_personal_poor_credit",
+    "test_credit_score_boundaries[4]",
+    "test_credit_score_boundaries[5]",
+    "test_zero_or_negative_credit_score"
+   ]
+  },
+  {
+   "id": "m054",
+   "op": "CRP",
+   "line": 31,
+   "desc": "650 -> 651",
+   "status": "ok",
+   "killed_by": [
+    "test_credit_score_boundaries[4]"
+   ]
+  },
+  {
+   "id": "m055",
+   "op": "CRP",
+   "line": 31,
+   "desc": "650 -> 649",
+   "status": "ok",
+   "killed_by": [
+    "test_credit_score_boundaries[5]"
+   ]
+  },
+  {
+   "id": "m056",
+   "op": "RVR",
+   "line": 32,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_personal_fair_credit",
+    "test_credit_score_boundaries[3]",
+    "test_credit_score_boundaries[4]",
+    "test_loan_type_multipliers[0]",
+    "test_loan_type_multipliers[1]",
+    "test_loan_type_multipliers[2]",
+    "test_loan_type_multipliers[3]",
+    "test_unknown_loan_type_uses_default_multiplier"
+   ]
+  },
+  {
+   "id": "m057",
+   "op": "RVR",
+   "line": 34,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_personal_poor_credit",
+    "test_credit_score_boundaries[5]",
+    "test_zero_or_negative_credit_score"
+   ]
+  },
+  {
+   "id": "m058",
+   "op": "AOR",
+   "line": 34,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_personal_poor_credit",
+    "test_credit_score_boundaries[5]",
+    "test_zero_or_negative_credit_score"
+   ]
+  },
+  {
+   "id": "m059",
+   "op": "CRP",
+   "line": 34,
+   "desc": "0.8 -> 1.8",
+   "status": "ok",
+   "killed_by": [
+    "test_personal_poor_credit",
+    "test_credit_score_boundaries[5]",
+    "test_zero_or_negative_credit_score"
+   ]
+  },
+  {
+   "id": "m060",
+   "op": "CRP",
+   "line": 34,
+   "desc": "0.8 -> -0.19999999999999996",
+   "status": "ok",
+   "killed_by": [
+    "test_personal_poor_credit",
+    "test_credit_score_boundaries[5]",
+    "test_zero_or_negative_credit_score"
+   ]
+  }
+ ],
+ "mutants_generated": 61
+}

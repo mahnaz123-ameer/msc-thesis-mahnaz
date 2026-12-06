@@ -1,0 +1,223 @@
+{
+ "key": "1a94c28438d4b00c3fc4870d2c92f27c4df4df95",
+ "module": "chatgpt/httpx/test_httpx__httpx__urlparse__quote.py",
+ "target": "httpx__httpx._urlparse__quote",
+ "target_file": "research_projects/httpx/httpx/_urlparse.py",
+ "function": "quote",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_quote_01_normal_example": "passed",
+  "test_quote_02_empty_string_string": "passed",
+  "test_quote_03_missing_value_string": "passed",
+  "test_quote_04_none_input_string": "passed",
+  "test_quote_05_alternate_value_string": "passed",
+  "test_quote_06_empty_string_safe": "passed",
+  "test_quote_07_missing_value_safe": "passed",
+  "test_quote_08_none_input_safe": "passed",
+  "test_quote_09_alternate_value_safe": "passed",
+  "test_quote_10_combined_boundary_inputs": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 509,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_quote_01_normal_example",
+    "test_quote_03_missing_value_string",
+    "test_quote_05_alternate_value_string",
+    "test_quote_06_empty_string_safe",
+    "test_quote_07_missing_value_safe",
+    "test_quote_09_alternate_value_safe"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 509,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_quote_01_normal_example",
+    "test_quote_03_missing_value_string",
+    "test_quote_05_alternate_value_string",
+    "test_quote_06_empty_string_safe",
+    "test_quote_07_missing_value_safe",
+    "test_quote_09_alternate_value_safe"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 512,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 512,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "COI",
+   "line": 514,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 514,
+   "desc": "NotEq -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 514,
+   "desc": "NotEq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 514,
+   "desc": "NotEq -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 514,
+   "desc": "NotEq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 514,
+   "desc": "NotEq -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "COI",
+   "line": 523,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_quote_01_normal_example",
+    "test_quote_03_missing_value_string",
+    "test_quote_05_alternate_value_string",
+    "test_quote_06_empty_string_safe",
+    "test_quote_07_missing_value_safe",
+    "test_quote_08_none_input_safe",
+    "test_quote_09_alternate_value_safe"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 523,
+   "desc": "NotEq -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 523,
+   "desc": "NotEq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 523,
+   "desc": "NotEq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_quote_01_normal_example",
+    "test_quote_03_missing_value_string",
+    "test_quote_05_alternate_value_string",
+    "test_quote_06_empty_string_safe",
+    "test_quote_07_missing_value_safe",
+    "test_quote_08_none_input_safe",
+    "test_quote_09_alternate_value_safe"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 523,
+   "desc": "NotEq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_quote_01_normal_example",
+    "test_quote_03_missing_value_string",
+    "test_quote_05_alternate_value_string",
+    "test_quote_06_empty_string_safe",
+    "test_quote_07_missing_value_safe",
+    "test_quote_08_none_input_safe",
+    "test_quote_09_alternate_value_safe"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 523,
+   "desc": "NotEq -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_quote_01_normal_example",
+    "test_quote_03_missing_value_string",
+    "test_quote_05_alternate_value_string",
+    "test_quote_06_empty_string_safe",
+    "test_quote_07_missing_value_safe",
+    "test_quote_08_none_input_safe",
+    "test_quote_09_alternate_value_safe"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "RVR",
+   "line": 527,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_quote_01_normal_example",
+    "test_quote_02_empty_string_string",
+    "test_quote_03_missing_value_string",
+    "test_quote_05_alternate_value_string",
+    "test_quote_06_empty_string_safe",
+    "test_quote_07_missing_value_safe",
+    "test_quote_09_alternate_value_safe",
+    "test_quote_10_combined_boundary_inputs"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 527,
+   "desc": "'' -> 'XXXX'",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 18
+}

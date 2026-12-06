@@ -1,0 +1,639 @@
+{
+ "key": "5c9db39f293ffb6f82d2f4e24f7b3dbb23acae16",
+ "module": "claude/04_ecommerce_system/test_04_ecommerce_system__cart__apply_coupon.py",
+ "target": "04_ecommerce_system__cart__apply_coupon",
+ "target_file": "research_projects/04_ecommerce_system/cart.py",
+ "function": "apply_coupon",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_percent_coupon": "passed",
+  "test_flat_coupon": "passed",
+  "test_percent_capped_by_max_discount": "passed",
+  "test_percent_below_cap": "passed",
+  "test_invalid_coupon": "passed",
+  "test_coupon_code_case_sensitive": "passed",
+  "test_inactive_coupon": "passed",
+  "test_missing_active_defaults_to_expired": "passed",
+  "test_min_order_not_met": "passed",
+  "test_min_order_exactly_met": "passed",
+  "test_flat_discount_larger_than_subtotal_floors_at_zero": "passed",
+  "test_rounding": "passed",
+  "test_zero_subtotal_percent": "passed",
+  "test_100_percent": "passed",
+  "test_empty_coupons": "passed",
+  "test_non_percent_type_treated_as_flat": "passed",
+  "test_missing_type_raises": "passed",
+  "test_missing_value_raises": "passed",
+  "test_none_subtotal_raises": "passed",
+  "test_none_coupons_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 67,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_percent_coupon",
+    "test_flat_coupon",
+    "test_percent_capped_by_max_discount",
+    "test_percent_below_cap",
+    "test_invalid_coupon",
+    "test_coupon_code_case_sensitive",
+    "test_inactive_coupon",
+    "test_missing_active_defaults_to_expired",
+    "test_min_order_not_met",
+    "test_min_order_exactly_met",
+    "test_flat_discount_larger_than_subtotal_floors_at_zero",
+    "test_rounding",
+    "test_zero_subtotal_percent",
+    "test_100_percent",
+    "test_empty_coupons",
+    "test_non_percent_type_treated_as_flat",
+    "test_missing_type_raises",
+    "test_missing_value_raises",
+    "test_none_subtotal_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 67,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_percent_coupon",
+    "test_flat_coupon",
+    "test_percent_capped_by_max_discount",
+    "test_percent_below_cap",
+    "test_invalid_coupon",
+    "test_coupon_code_case_sensitive",
+    "test_inactive_coupon",
+    "test_missing_active_defaults_to_expired",
+    "test_min_order_not_met",
+    "test_min_order_exactly_met",
+    "test_flat_discount_larger_than_subtotal_floors_at_zero",
+    "test_rounding",
+    "test_zero_subtotal_percent",
+    "test_100_percent",
+    "test_empty_coupons",
+    "test_non_percent_type_treated_as_flat",
+    "test_missing_type_raises",
+    "test_missing_value_raises",
+    "test_none_subtotal_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 68,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_coupon",
+    "test_coupon_code_case_sensitive",
+    "test_empty_coupons"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 68,
+   "desc": "'Invalid coupon' -> 'XXInvalid couponXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_coupon",
+    "test_coupon_code_case_sensitive",
+    "test_empty_coupons"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "UOD",
+   "line": 70,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_percent_coupon",
+    "test_flat_coupon",
+    "test_percent_capped_by_max_discount",
+    "test_percent_below_cap",
+    "test_inactive_coupon",
+    "test_missing_active_defaults_to_expired",
+    "test_min_order_not_met",
+    "test_min_order_exactly_met",
+    "test_flat_discount_larger_than_subtotal_floors_at_zero",
+    "test_rounding",
+    "test_zero_subtotal_percent",
+    "test_100_percent",
+    "test_non_percent_type_treated_as_flat",
+    "test_missing_type_raises",
+    "test_missing_value_raises",
+    "test_none_subtotal_raises"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 70,
+   "desc": "'active' -> 'XXactiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_percent_coupon",
+    "test_flat_coupon",
+    "test_percent_capped_by_max_discount",
+    "test_percent_below_cap",
+    "test_min_order_not_met",
+    "test_min_order_exactly_met",
+    "test_flat_discount_larger_than_subtotal_floors_at_zero",
+    "test_rounding",
+    "test_zero_subtotal_percent",
+    "test_100_percent",
+    "test_non_percent_type_treated_as_flat",
+    "test_missing_type_raises",
+    "test_missing_value_raises",
+    "test_none_subtotal_raises"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 70,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_missing_active_defaults_to_expired"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 71,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_inactive_coupon",
+    "test_missing_active_defaults_to_expired"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 71,
+   "desc": "'Coupon expired' -> 'XXCoupon expiredXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_inactive_coupon",
+    "test_missing_active_defaults_to_expired"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "COI",
+   "line": 72,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_percent_coupon",
+    "test_flat_coupon",
+    "test_percent_capped_by_max_discount",
+    "test_percent_below_cap",
+    "test_min_order_not_met",
+    "test_min_order_exactly_met",
+    "test_flat_discount_larger_than_subtotal_floors_at_zero",
+    "test_rounding",
+    "test_zero_subtotal_percent",
+    "test_100_percent",
+    "test_non_percent_type_treated_as_flat"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 72,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_min_order_exactly_met",
+    "test_zero_subtotal_percent"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 72,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_percent_coupon",
+    "test_flat_coupon",
+    "test_percent_capped_by_max_discount",
+    "test_percent_below_cap",
+    "test_min_order_not_met",
+    "test_flat_discount_larger_than_subtotal_floors_at_zero",
+    "test_rounding",
+    "test_100_percent",
+    "test_non_percent_type_treated_as_flat"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 72,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_percent_coupon",
+    "test_flat_coupon",
+    "test_percent_capped_by_max_discount",
+    "test_percent_below_cap",
+    "test_min_order_not_met",
+    "test_min_order_exactly_met",
+    "test_flat_discount_larger_than_subtotal_floors_at_zero",
+    "test_rounding",
+    "test_zero_subtotal_percent",
+    "test_100_percent",
+    "test_non_percent_type_treated_as_flat"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 72,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_min_order_not_met",
+    "test_min_order_exactly_met",
+    "test_zero_subtotal_percent"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 72,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_percent_coupon",
+    "test_flat_coupon",
+    "test_percent_capped_by_max_discount",
+    "test_percent_below_cap",
+    "test_flat_discount_larger_than_subtotal_floors_at_zero",
+    "test_rounding",
+    "test_100_percent",
+    "test_non_percent_type_treated_as_flat",
+    "test_none_subtotal_raises"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 72,
+   "desc": "'min_order' -> 'XXmin_orderXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_min_order_not_met"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 72,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_subtotal_percent"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 72,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m018",
+   "op": "RVR",
+   "line": 73,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_min_order_not_met"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 73,
+   "desc": "'min_order' -> 'XXmin_orderXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_min_order_not_met"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "COI",
+   "line": 74,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_percent_coupon",
+    "test_flat_coupon",
+    "test_percent_capped_by_max_discount",
+    "test_min_order_exactly_met",
+    "test_flat_discount_larger_than_subtotal_floors_at_zero",
+    "test_rounding",
+    "test_100_percent"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 74,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_percent_coupon",
+    "test_flat_coupon",
+    "test_percent_capped_by_max_discount",
+    "test_min_order_exactly_met",
+    "test_flat_discount_larger_than_subtotal_floors_at_zero",
+    "test_rounding",
+    "test_100_percent"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "ROR",
+   "line": 74,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_flat_coupon",
+    "test_min_order_exactly_met",
+    "test_flat_discount_larger_than_subtotal_floors_at_zero"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "ROR",
+   "line": 74,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_percent_coupon",
+    "test_percent_capped_by_max_discount",
+    "test_rounding",
+    "test_100_percent"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "ROR",
+   "line": 74,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m025",
+   "op": "ROR",
+   "line": 74,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_percent_coupon",
+    "test_flat_coupon",
+    "test_percent_capped_by_max_discount",
+    "test_min_order_exactly_met",
+    "test_flat_discount_larger_than_subtotal_floors_at_zero",
+    "test_rounding",
+    "test_100_percent"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 74,
+   "desc": "'type' -> 'XXtypeXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_percent_coupon",
+    "test_flat_coupon",
+    "test_percent_capped_by_max_discount",
+    "test_percent_below_cap",
+    "test_min_order_exactly_met",
+    "test_flat_discount_larger_than_subtotal_floors_at_zero",
+    "test_rounding",
+    "test_zero_subtotal_percent",
+    "test_100_percent",
+    "test_non_percent_type_treated_as_flat"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 74,
+   "desc": "'percent' -> 'XXpercentXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_percent_coupon",
+    "test_percent_capped_by_max_discount",
+    "test_rounding",
+    "test_100_percent"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "AOR",
+   "line": 75,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_percent_coupon",
+    "test_percent_below_cap",
+    "test_rounding"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "AOR",
+   "line": 75,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_percent_coupon",
+    "test_percent_below_cap",
+    "test_rounding"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "CRP",
+   "line": 75,
+   "desc": "'value' -> 'XXvalueXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_percent_coupon",
+    "test_percent_capped_by_max_discount",
+    "test_percent_below_cap",
+    "test_rounding",
+    "test_zero_subtotal_percent",
+    "test_100_percent"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "CRP",
+   "line": 75,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_percent_coupon",
+    "test_percent_below_cap",
+    "test_rounding",
+    "test_100_percent"
+   ]
+  },
+  {
+   "id": "m032",
+   "op": "CRP",
+   "line": 75,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_percent_coupon",
+    "test_percent_below_cap",
+    "test_rounding"
+   ]
+  },
+  {
+   "id": "m033",
+   "op": "CRP",
+   "line": 76,
+   "desc": "'max_discount' -> 'XXmax_discountXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_percent_capped_by_max_discount"
+   ]
+  },
+  {
+   "id": "m034",
+   "op": "CRP",
+   "line": 78,
+   "desc": "'value' -> 'XXvalueXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_flat_coupon",
+    "test_min_order_exactly_met",
+    "test_flat_discount_larger_than_subtotal_floors_at_zero",
+    "test_non_percent_type_treated_as_flat"
+   ]
+  },
+  {
+   "id": "m035",
+   "op": "RVR",
+   "line": 79,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_percent_coupon",
+    "test_flat_coupon",
+    "test_percent_capped_by_max_discount",
+    "test_percent_below_cap",
+    "test_min_order_exactly_met",
+    "test_flat_discount_larger_than_subtotal_floors_at_zero",
+    "test_rounding",
+    "test_zero_subtotal_percent",
+    "test_100_percent",
+    "test_non_percent_type_treated_as_flat"
+   ]
+  },
+  {
+   "id": "m036",
+   "op": "CRP",
+   "line": 79,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_flat_discount_larger_than_subtotal_floors_at_zero",
+    "test_zero_subtotal_percent",
+    "test_100_percent"
+   ]
+  },
+  {
+   "id": "m037",
+   "op": "CRP",
+   "line": 79,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_flat_discount_larger_than_subtotal_floors_at_zero"
+   ]
+  },
+  {
+   "id": "m038",
+   "op": "AOR",
+   "line": 79,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_percent_coupon",
+    "test_flat_coupon",
+    "test_percent_capped_by_max_discount",
+    "test_percent_below_cap",
+    "test_min_order_exactly_met",
+    "test_flat_discount_larger_than_subtotal_floors_at_zero",
+    "test_rounding",
+    "test_100_percent",
+    "test_non_percent_type_treated_as_flat"
+   ]
+  },
+  {
+   "id": "m039",
+   "op": "CRP",
+   "line": 79,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_rounding"
+   ]
+  },
+  {
+   "id": "m040",
+   "op": "CRP",
+   "line": 79,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_rounding"
+   ]
+  },
+  {
+   "id": "m041",
+   "op": "CRP",
+   "line": 79,
+   "desc": "'Coupon applied' -> 'XXCoupon appliedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_percent_coupon",
+    "test_flat_coupon",
+    "test_percent_capped_by_max_discount",
+    "test_percent_below_cap",
+    "test_min_order_exactly_met",
+    "test_flat_discount_larger_than_subtotal_floors_at_zero",
+    "test_rounding",
+    "test_zero_subtotal_percent",
+    "test_100_percent",
+    "test_non_percent_type_treated_as_flat"
+   ]
+  }
+ ],
+ "mutants_generated": 42
+}

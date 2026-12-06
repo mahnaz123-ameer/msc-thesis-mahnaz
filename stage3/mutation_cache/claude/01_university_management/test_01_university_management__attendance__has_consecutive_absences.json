@@ -1,0 +1,460 @@
+{
+ "key": "f65c7dd5496aa29905ccbbaf7f66cb77d545a2b6",
+ "module": "claude/01_university_management/test_01_university_management__attendance__has_consecutive_absences.py",
+ "target": "01_university_management__attendance__has_consecutive_absences",
+ "target_file": "research_projects/01_university_management/attendance.py",
+ "function": "has_consecutive_absences",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_three_consecutive_absences": "passed",
+  "test_two_consecutive_below_default_threshold": "passed",
+  "test_interrupted_by_present": "passed",
+  "test_late_breaks_streak": "passed",
+  "test_dates_sorted_before_checking": "passed",
+  "test_unsorted_insert_order_with_gap": "passed",
+  "test_custom_threshold_two": "passed",
+  "test_threshold_one": "passed",
+  "test_threshold_larger_than_records": "passed",
+  "test_threshold_zero_with_no_absences": "passed",
+  "test_empty_course": "passed",
+  "test_unknown_student": "passed",
+  "test_unknown_course": "passed",
+  "test_empty_records": "passed",
+  "test_more_than_threshold": "passed",
+  "test_none_records_raises": "passed",
+  "test_mixed_key_types_raise": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 140,
+   "desc": "3 -> 4",
+   "status": "ok",
+   "killed_by": [
+    "test_three_consecutive_absences",
+    "test_dates_sorted_before_checking"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 140,
+   "desc": "3 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_two_consecutive_below_default_threshold",
+    "test_interrupted_by_present",
+    "test_late_breaks_streak",
+    "test_unsorted_insert_order_with_gap"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 142,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_three_consecutive_absences",
+    "test_dates_sorted_before_checking",
+    "test_custom_threshold_two",
+    "test_threshold_one",
+    "test_unknown_student",
+    "test_unknown_course",
+    "test_empty_records",
+    "test_more_than_threshold",
+    "test_mixed_key_types_raise"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "LCR",
+   "line": 142,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_student",
+    "test_unknown_course",
+    "test_empty_records"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 142,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_three_consecutive_absences",
+    "test_dates_sorted_before_checking",
+    "test_custom_threshold_two",
+    "test_threshold_one",
+    "test_unknown_student",
+    "test_empty_records",
+    "test_more_than_threshold",
+    "test_mixed_key_types_raise"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 142,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_three_consecutive_absences",
+    "test_dates_sorted_before_checking",
+    "test_custom_threshold_two",
+    "test_threshold_one",
+    "test_unknown_course",
+    "test_more_than_threshold",
+    "test_mixed_key_types_raise"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "RVR",
+   "line": 143,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_student",
+    "test_unknown_course",
+    "test_empty_records"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 143,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_student",
+    "test_unknown_course",
+    "test_empty_records"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 145,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_two_consecutive_below_default_threshold",
+    "test_interrupted_by_present"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 145,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_three_consecutive_absences",
+    "test_dates_sorted_before_checking",
+    "test_custom_threshold_two"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "COI",
+   "line": 147,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_three_consecutive_absences",
+    "test_dates_sorted_before_checking",
+    "test_custom_threshold_two",
+    "test_threshold_zero_with_no_absences",
+    "test_more_than_threshold"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 147,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_three_consecutive_absences",
+    "test_dates_sorted_before_checking",
+    "test_custom_threshold_two",
+    "test_threshold_one",
+    "test_more_than_threshold"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 147,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 147,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_three_consecutive_absences",
+    "test_dates_sorted_before_checking",
+    "test_custom_threshold_two",
+    "test_threshold_zero_with_no_absences",
+    "test_more_than_threshold"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 147,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_two_consecutive_below_default_threshold",
+    "test_interrupted_by_present",
+    "test_late_breaks_streak",
+    "test_unsorted_insert_order_with_gap",
+    "test_threshold_zero_with_no_absences"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 147,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_three_consecutive_absences",
+    "test_dates_sorted_before_checking",
+    "test_custom_threshold_two",
+    "test_threshold_zero_with_no_absences",
+    "test_more_than_threshold"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 147,
+   "desc": "'absent' -> 'XXabsentXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_three_consecutive_absences",
+    "test_dates_sorted_before_checking",
+    "test_custom_threshold_two",
+    "test_threshold_one",
+    "test_more_than_threshold"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ASR",
+   "line": 148,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_three_consecutive_absences",
+    "test_dates_sorted_before_checking",
+    "test_custom_threshold_two",
+    "test_threshold_one",
+    "test_more_than_threshold"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 148,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_two_consecutive_below_default_threshold",
+    "test_interrupted_by_present",
+    "test_late_breaks_streak",
+    "test_unsorted_insert_order_with_gap"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 148,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_three_consecutive_absences",
+    "test_dates_sorted_before_checking",
+    "test_custom_threshold_two",
+    "test_threshold_one",
+    "test_more_than_threshold"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "COI",
+   "line": 149,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_two_consecutive_below_default_threshold",
+    "test_interrupted_by_present",
+    "test_late_breaks_streak",
+    "test_unsorted_insert_order_with_gap",
+    "test_threshold_one",
+    "test_threshold_larger_than_records"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 149,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_two_consecutive_below_default_threshold",
+    "test_interrupted_by_present",
+    "test_late_breaks_streak",
+    "test_unsorted_insert_order_with_gap",
+    "test_threshold_one",
+    "test_threshold_larger_than_records"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "ROR",
+   "line": 149,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_two_consecutive_below_default_threshold",
+    "test_interrupted_by_present",
+    "test_late_breaks_streak",
+    "test_unsorted_insert_order_with_gap",
+    "test_threshold_larger_than_records"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "ROR",
+   "line": 149,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_three_consecutive_absences",
+    "test_dates_sorted_before_checking",
+    "test_custom_threshold_two",
+    "test_threshold_one"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "ROR",
+   "line": 149,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m025",
+   "op": "ROR",
+   "line": 149,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_two_consecutive_below_default_threshold",
+    "test_interrupted_by_present",
+    "test_late_breaks_streak",
+    "test_unsorted_insert_order_with_gap",
+    "test_threshold_one",
+    "test_threshold_larger_than_records"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "RVR",
+   "line": 150,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_three_consecutive_absences",
+    "test_dates_sorted_before_checking",
+    "test_custom_threshold_two",
+    "test_threshold_one",
+    "test_more_than_threshold"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 150,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_three_consecutive_absences",
+    "test_dates_sorted_before_checking",
+    "test_custom_threshold_two",
+    "test_threshold_one",
+    "test_more_than_threshold"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 152,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_interrupted_by_present",
+    "test_late_breaks_streak",
+    "test_unsorted_insert_order_with_gap"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "CRP",
+   "line": 152,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_threshold_one"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "RVR",
+   "line": 153,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_two_consecutive_below_default_threshold",
+    "test_interrupted_by_present",
+    "test_late_breaks_streak",
+    "test_unsorted_insert_order_with_gap",
+    "test_threshold_larger_than_records",
+    "test_threshold_zero_with_no_absences",
+    "test_empty_course"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "CRP",
+   "line": 153,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_two_consecutive_below_default_threshold",
+    "test_interrupted_by_present",
+    "test_late_breaks_streak",
+    "test_unsorted_insert_order_with_gap",
+    "test_threshold_larger_than_records",
+    "test_threshold_zero_with_no_absences",
+    "test_empty_course"
+   ]
+  }
+ ],
+ "mutants_generated": 32
+}

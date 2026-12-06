@@ -1,0 +1,171 @@
+{
+ "key": "f89577621af577263f91cc3f59afb4bf18f8ac33",
+ "module": "claude/03_hospital_management/test_03_hospital_management__doctor__get_average_rating.py",
+ "target": "03_hospital_management__doctor__get_average_rating",
+ "target_file": "research_projects/03_hospital_management/doctor.py",
+ "function": "get_average_rating",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_average_of_ratings": "passed",
+  "test_single_rating": "passed",
+  "test_average_rounded_to_two_places": "passed",
+  "test_average_rounded_up": "passed",
+  "test_no_ratings_returns_zero": "passed",
+  "test_doctor_not_found_returns_none": "passed",
+  "test_empty_doctors_returns_none": "passed",
+  "test_all_same_ratings": "passed",
+  "test_does_not_modify_ratings": "passed",
+  "test_missing_rating_key_raises": "passed",
+  "test_none_doctors_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 54,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_average_of_ratings",
+    "test_single_rating",
+    "test_average_rounded_to_two_places",
+    "test_average_rounded_up",
+    "test_no_ratings_returns_zero",
+    "test_doctor_not_found_returns_none",
+    "test_empty_doctors_returns_none",
+    "test_all_same_ratings",
+    "test_missing_rating_key_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 54,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_average_of_ratings",
+    "test_single_rating",
+    "test_average_rounded_to_two_places",
+    "test_average_rounded_up",
+    "test_no_ratings_returns_zero",
+    "test_doctor_not_found_returns_none",
+    "test_empty_doctors_returns_none",
+    "test_all_same_ratings",
+    "test_missing_rating_key_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 56,
+   "desc": "'rating' -> 'XXratingXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_average_of_ratings",
+    "test_single_rating",
+    "test_average_rounded_to_two_places",
+    "test_average_rounded_up",
+    "test_no_ratings_returns_zero",
+    "test_all_same_ratings",
+    "test_does_not_modify_ratings"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "UOD",
+   "line": 57,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_average_of_ratings",
+    "test_single_rating",
+    "test_average_rounded_to_two_places",
+    "test_average_rounded_up",
+    "test_no_ratings_returns_zero",
+    "test_all_same_ratings"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 58,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_no_ratings_returns_zero"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 58,
+   "desc": "0.0 -> 1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_no_ratings_returns_zero"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 58,
+   "desc": "0.0 -> -1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_no_ratings_returns_zero"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 59,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_average_of_ratings",
+    "test_single_rating",
+    "test_average_rounded_to_two_places",
+    "test_average_rounded_up",
+    "test_all_same_ratings"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "AOR",
+   "line": 59,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_average_of_ratings",
+    "test_average_rounded_to_two_places",
+    "test_average_rounded_up",
+    "test_all_same_ratings"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 59,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_average_rounded_to_two_places",
+    "test_average_rounded_up"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 59,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_average_rounded_to_two_places",
+    "test_average_rounded_up"
+   ]
+  }
+ ],
+ "mutants_generated": 11
+}

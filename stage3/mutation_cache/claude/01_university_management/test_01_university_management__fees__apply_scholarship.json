@@ -1,0 +1,469 @@
+{
+ "key": "4557e678446b9fa77c756911673da612fc02c7ee",
+ "module": "claude/01_university_management/test_01_university_management__fees__apply_scholarship.py",
+ "target": "01_university_management__fees__apply_scholarship",
+ "target_file": "research_projects/01_university_management/fees.py",
+ "function": "apply_scholarship",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_half_scholarship": "passed",
+  "test_zero_scholarship": "passed",
+  "test_full_scholarship": "passed",
+  "test_partial_scholarship": "passed",
+  "test_rounding_two_decimals": "passed",
+  "test_float_fee": "passed",
+  "test_zero_fee": "passed",
+  "test_negative_percent_returns_none": "passed",
+  "test_percent_over_100_returns_none": "passed",
+  "test_negative_fee_returns_none": "passed",
+  "test_invalid_percent_checked_before_fee": "passed",
+  "test_returns_float": "passed",
+  "test_string_fee_raises_type_error": "passed",
+  "test_none_percent_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 16,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_half_scholarship",
+    "test_zero_scholarship",
+    "test_full_scholarship",
+    "test_partial_scholarship",
+    "test_rounding_two_decimals",
+    "test_float_fee",
+    "test_zero_fee",
+    "test_negative_percent_returns_none",
+    "test_percent_over_100_returns_none",
+    "test_returns_float",
+    "test_string_fee_raises_type_error"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 16,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_percent_returns_none",
+    "test_percent_over_100_returns_none"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 16,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_scholarship"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 16,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_half_scholarship",
+    "test_full_scholarship",
+    "test_partial_scholarship",
+    "test_rounding_two_decimals",
+    "test_float_fee",
+    "test_zero_fee",
+    "test_negative_percent_returns_none",
+    "test_returns_float",
+    "test_string_fee_raises_type_error"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 16,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_half_scholarship",
+    "test_zero_scholarship",
+    "test_full_scholarship",
+    "test_partial_scholarship",
+    "test_rounding_two_decimals",
+    "test_float_fee",
+    "test_zero_fee",
+    "test_negative_percent_returns_none",
+    "test_returns_float",
+    "test_string_fee_raises_type_error"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 16,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_scholarship",
+    "test_negative_percent_returns_none"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 16,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_half_scholarship",
+    "test_full_scholarship",
+    "test_partial_scholarship",
+    "test_rounding_two_decimals",
+    "test_float_fee",
+    "test_zero_fee",
+    "test_returns_float",
+    "test_string_fee_raises_type_error",
+    "test_none_percent_raises_type_error"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 16,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_scholarship"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 16,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_percent_returns_none"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 16,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_half_scholarship",
+    "test_zero_scholarship",
+    "test_partial_scholarship",
+    "test_rounding_two_decimals",
+    "test_float_fee",
+    "test_zero_fee",
+    "test_percent_over_100_returns_none",
+    "test_returns_float",
+    "test_string_fee_raises_type_error"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 16,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_half_scholarship",
+    "test_zero_scholarship",
+    "test_full_scholarship",
+    "test_partial_scholarship",
+    "test_rounding_two_decimals",
+    "test_float_fee",
+    "test_zero_fee",
+    "test_percent_over_100_returns_none",
+    "test_returns_float",
+    "test_string_fee_raises_type_error"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 16,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_full_scholarship"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 16,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_full_scholarship",
+    "test_percent_over_100_returns_none"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 16,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_half_scholarship",
+    "test_zero_scholarship",
+    "test_partial_scholarship",
+    "test_rounding_two_decimals",
+    "test_float_fee",
+    "test_zero_fee",
+    "test_returns_float",
+    "test_string_fee_raises_type_error"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 16,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_percent_over_100_returns_none"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 16,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_full_scholarship"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "COI",
+   "line": 18,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_half_scholarship",
+    "test_zero_scholarship",
+    "test_full_scholarship",
+    "test_partial_scholarship",
+    "test_rounding_two_decimals",
+    "test_float_fee",
+    "test_zero_fee",
+    "test_negative_fee_returns_none",
+    "test_returns_float"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 18,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_fee"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 18,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_half_scholarship",
+    "test_zero_scholarship",
+    "test_full_scholarship",
+    "test_partial_scholarship",
+    "test_rounding_two_decimals",
+    "test_float_fee",
+    "test_negative_fee_returns_none",
+    "test_returns_float"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 18,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_half_scholarship",
+    "test_zero_scholarship",
+    "test_full_scholarship",
+    "test_partial_scholarship",
+    "test_rounding_two_decimals",
+    "test_float_fee",
+    "test_zero_fee",
+    "test_negative_fee_returns_none",
+    "test_returns_float"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 18,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_fee",
+    "test_negative_fee_returns_none"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 18,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_half_scholarship",
+    "test_zero_scholarship",
+    "test_full_scholarship",
+    "test_partial_scholarship",
+    "test_rounding_two_decimals",
+    "test_float_fee",
+    "test_returns_float",
+    "test_string_fee_raises_type_error"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 18,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_fee"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 18,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m024",
+   "op": "AOR",
+   "line": 20,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_half_scholarship",
+    "test_zero_scholarship",
+    "test_partial_scholarship",
+    "test_rounding_two_decimals",
+    "test_float_fee"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "AOR",
+   "line": 20,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_half_scholarship",
+    "test_full_scholarship",
+    "test_partial_scholarship",
+    "test_rounding_two_decimals",
+    "test_float_fee",
+    "test_returns_float"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 20,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_half_scholarship",
+    "test_full_scholarship",
+    "test_partial_scholarship",
+    "test_rounding_two_decimals",
+    "test_float_fee"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 20,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_half_scholarship",
+    "test_full_scholarship",
+    "test_partial_scholarship",
+    "test_rounding_two_decimals",
+    "test_float_fee"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "RVR",
+   "line": 21,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_half_scholarship",
+    "test_zero_scholarship",
+    "test_full_scholarship",
+    "test_partial_scholarship",
+    "test_rounding_two_decimals",
+    "test_float_fee",
+    "test_zero_fee",
+    "test_returns_float"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "AOR",
+   "line": 21,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_half_scholarship",
+    "test_full_scholarship",
+    "test_partial_scholarship",
+    "test_rounding_two_decimals",
+    "test_float_fee"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "CRP",
+   "line": 21,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_rounding_two_decimals",
+    "test_float_fee"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "CRP",
+   "line": 21,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_rounding_two_decimals",
+    "test_float_fee"
+   ]
+  }
+ ],
+ "mutants_generated": 32
+}

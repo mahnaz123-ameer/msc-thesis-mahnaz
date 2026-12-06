@@ -1,0 +1,90 @@
+{
+ "key": "4aadaf6ab9725810fa31e986ebc06842c529d875",
+ "module": "gemini/black/test_black__black_files__infer_target_version.py",
+ "target": "black__black.files__infer_target_version",
+ "target_file": "research_projects/black/src/black/files.py",
+ "function": "infer_target_version",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_infer_target_version_exact_version": "passed",
+  "test_infer_target_version_specifier_range": "passed",
+  "test_infer_target_version_missing_project": "passed",
+  "test_infer_target_version_missing_requires_python": "passed",
+  "test_infer_target_version_invalid_specifier": "passed",
+  "test_infer_target_version_invalid_input_type": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 163,
+   "desc": "'project' -> 'XXprojectXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_infer_target_version_exact_version",
+    "test_infer_target_version_specifier_range"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 164,
+   "desc": "'requires-python' -> 'XXrequires-pythonXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_infer_target_version_exact_version",
+    "test_infer_target_version_specifier_range"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 165,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_infer_target_version_exact_version",
+    "test_infer_target_version_specifier_range",
+    "test_infer_target_version_missing_project",
+    "test_infer_target_version_missing_requires_python"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 165,
+   "desc": "IsNot -> Is",
+   "status": "ok",
+   "killed_by": [
+    "test_infer_target_version_exact_version",
+    "test_infer_target_version_specifier_range",
+    "test_infer_target_version_missing_project",
+    "test_infer_target_version_missing_requires_python"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 167,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_infer_target_version_exact_version",
+    "test_infer_target_version_specifier_range"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "RVR",
+   "line": 171,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_infer_target_version_exact_version",
+    "test_infer_target_version_specifier_range"
+   ]
+  }
+ ],
+ "mutants_generated": 6
+}

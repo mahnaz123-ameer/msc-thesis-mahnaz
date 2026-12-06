@@ -1,0 +1,340 @@
+{
+ "key": "76aed133c65d44aa6f410e8ac35cfd1ac9ba69b3",
+ "module": "chatgpt/02_banking_system/test_02_banking_system__transactions__reverse_transaction.py",
+ "target": "02_banking_system__transactions__reverse_transaction",
+ "target_file": "research_projects/02_banking_system/transactions.py",
+ "function": "reverse_transaction",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_reverse_transaction_01_normal_example": "passed",
+  "test_reverse_transaction_02_empty_history": "passed",
+  "test_reverse_transaction_03_none_input_history": "passed",
+  "test_reverse_transaction_04_unmatched_key_history": "passed",
+  "test_reverse_transaction_05_empty_string_account_id": "passed",
+  "test_reverse_transaction_06_missing_value_account_id": "passed",
+  "test_reverse_transaction_07_none_input_account_id": "passed",
+  "test_reverse_transaction_08_alternate_value_account_id": "passed",
+  "test_reverse_transaction_09_zero_txn_index": "passed",
+  "test_reverse_transaction_10_one_txn_index": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 94,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_reverse_transaction_01_normal_example",
+    "test_reverse_transaction_02_empty_history",
+    "test_reverse_transaction_04_unmatched_key_history",
+    "test_reverse_transaction_05_empty_string_account_id",
+    "test_reverse_transaction_06_missing_value_account_id",
+    "test_reverse_transaction_07_none_input_account_id",
+    "test_reverse_transaction_08_alternate_value_account_id",
+    "test_reverse_transaction_09_zero_txn_index",
+    "test_reverse_transaction_10_one_txn_index"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 94,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_reverse_transaction_01_normal_example",
+    "test_reverse_transaction_02_empty_history",
+    "test_reverse_transaction_04_unmatched_key_history",
+    "test_reverse_transaction_05_empty_string_account_id",
+    "test_reverse_transaction_06_missing_value_account_id",
+    "test_reverse_transaction_07_none_input_account_id",
+    "test_reverse_transaction_08_alternate_value_account_id",
+    "test_reverse_transaction_10_one_txn_index"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 94,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_reverse_transaction_09_zero_txn_index"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 94,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 94,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_reverse_transaction_09_zero_txn_index"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 94,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_reverse_transaction_09_zero_txn_index"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 94,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 94,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_reverse_transaction_09_zero_txn_index"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 94,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 94,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_reverse_transaction_01_normal_example",
+    "test_reverse_transaction_02_empty_history",
+    "test_reverse_transaction_04_unmatched_key_history",
+    "test_reverse_transaction_05_empty_string_account_id",
+    "test_reverse_transaction_06_missing_value_account_id",
+    "test_reverse_transaction_07_none_input_account_id",
+    "test_reverse_transaction_08_alternate_value_account_id",
+    "test_reverse_transaction_09_zero_txn_index",
+    "test_reverse_transaction_10_one_txn_index"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 94,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_reverse_transaction_01_normal_example",
+    "test_reverse_transaction_02_empty_history",
+    "test_reverse_transaction_04_unmatched_key_history",
+    "test_reverse_transaction_05_empty_string_account_id",
+    "test_reverse_transaction_06_missing_value_account_id",
+    "test_reverse_transaction_07_none_input_account_id",
+    "test_reverse_transaction_08_alternate_value_account_id",
+    "test_reverse_transaction_09_zero_txn_index"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 94,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_reverse_transaction_10_one_txn_index"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 94,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_reverse_transaction_01_normal_example",
+    "test_reverse_transaction_02_empty_history",
+    "test_reverse_transaction_04_unmatched_key_history",
+    "test_reverse_transaction_05_empty_string_account_id",
+    "test_reverse_transaction_06_missing_value_account_id",
+    "test_reverse_transaction_07_none_input_account_id",
+    "test_reverse_transaction_08_alternate_value_account_id"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 94,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_reverse_transaction_09_zero_txn_index",
+    "test_reverse_transaction_10_one_txn_index"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "RVR",
+   "line": 95,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_reverse_transaction_01_normal_example",
+    "test_reverse_transaction_02_empty_history",
+    "test_reverse_transaction_04_unmatched_key_history",
+    "test_reverse_transaction_05_empty_string_account_id",
+    "test_reverse_transaction_06_missing_value_account_id",
+    "test_reverse_transaction_07_none_input_account_id",
+    "test_reverse_transaction_08_alternate_value_account_id",
+    "test_reverse_transaction_10_one_txn_index"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 95,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 95,
+   "desc": "'Transaction not found' -> 'XXTransaction not foundXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m017",
+   "op": "COI",
+   "line": 97,
+   "desc": "negate IfExp condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 97,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 97,
+   "desc": "'type' -> 'XXtypeXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 97,
+   "desc": "'debit' -> 'XXdebitXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 97,
+   "desc": "'withdrawal' -> 'XXwithdrawalXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 97,
+   "desc": "'credit' -> 'XXcreditXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 97,
+   "desc": "'debit' -> 'XXdebitXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 99,
+   "desc": "'type' -> 'XXtypeXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 100,
+   "desc": "'amount' -> 'XXamountXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 101,
+   "desc": "'description' -> 'XXdescriptionXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 100,
+   "desc": "'amount' -> 'XXamountXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m028",
+   "op": "RVR",
+   "line": 103,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m029",
+   "op": "CRP",
+   "line": 103,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m030",
+   "op": "CRP",
+   "line": 103,
+   "desc": "'Transaction reversed' -> 'XXTransaction reversedXX'",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 31
+}

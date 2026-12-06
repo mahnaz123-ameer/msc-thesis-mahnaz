@@ -1,0 +1,237 @@
+{
+ "key": "2b34895ee868756a5501ccd475ea2b59414c5991",
+ "module": "chatgpt/03_hospital_management/test_03_hospital_management__appointment__complete_appointment.py",
+ "target": "03_hospital_management__appointment__complete_appointment",
+ "target_file": "research_projects/03_hospital_management/appointment.py",
+ "function": "complete_appointment",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_complete_appointment_01_normal_example": "passed",
+  "test_complete_appointment_02_empty_appointments": "passed",
+  "test_complete_appointment_03_none_input_appointments": "passed",
+  "test_complete_appointment_04_unmatched_key_appointments": "passed",
+  "test_complete_appointment_05_empty_string_appt_id": "passed",
+  "test_complete_appointment_06_missing_value_appt_id": "passed",
+  "test_complete_appointment_07_none_input_appt_id": "passed",
+  "test_complete_appointment_08_alternate_value_appt_id": "passed",
+  "test_complete_appointment_09_missing_value_notes": "passed",
+  "test_complete_appointment_10_none_input_notes": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 49,
+   "desc": "'' -> 'XXXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "COI",
+   "line": 51,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_complete_appointment_02_empty_appointments",
+    "test_complete_appointment_04_unmatched_key_appointments",
+    "test_complete_appointment_05_empty_string_appt_id",
+    "test_complete_appointment_06_missing_value_appt_id",
+    "test_complete_appointment_07_none_input_appt_id",
+    "test_complete_appointment_08_alternate_value_appt_id"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 51,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_complete_appointment_02_empty_appointments",
+    "test_complete_appointment_04_unmatched_key_appointments",
+    "test_complete_appointment_05_empty_string_appt_id",
+    "test_complete_appointment_06_missing_value_appt_id",
+    "test_complete_appointment_07_none_input_appt_id",
+    "test_complete_appointment_08_alternate_value_appt_id"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "RVR",
+   "line": 52,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_complete_appointment_02_empty_appointments",
+    "test_complete_appointment_04_unmatched_key_appointments",
+    "test_complete_appointment_05_empty_string_appt_id",
+    "test_complete_appointment_06_missing_value_appt_id",
+    "test_complete_appointment_07_none_input_appt_id",
+    "test_complete_appointment_08_alternate_value_appt_id"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 52,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 52,
+   "desc": "'Appointment not found' -> 'XXAppointment not foundXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "COI",
+   "line": 53,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 53,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 53,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 53,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 53,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 53,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 53,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_complete_appointment_01_normal_example",
+    "test_complete_appointment_09_missing_value_notes",
+    "test_complete_appointment_10_none_input_notes"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 53,
+   "desc": "'cancelled' -> 'XXcancelledXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m014",
+   "op": "RVR",
+   "line": 54,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 54,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 54,
+   "desc": "'Cannot complete cancelled appointment' -> 'XXCannot complete cancelled appointm",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 55,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 55,
+   "desc": "'completed' -> 'XXcompletedXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 56,
+   "desc": "'notes' -> 'XXnotesXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m020",
+   "op": "RVR",
+   "line": 57,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_complete_appointment_01_normal_example",
+    "test_complete_appointment_09_missing_value_notes",
+    "test_complete_appointment_10_none_input_notes"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 57,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 57,
+   "desc": "'Appointment completed' -> 'XXAppointment completedXX'",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 23
+}

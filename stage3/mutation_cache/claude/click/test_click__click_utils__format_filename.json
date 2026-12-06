@@ -1,0 +1,168 @@
+{
+ "key": "f105419d7227cd93212a6cd6d1cb366c43b942ed",
+ "module": "claude/click/test_click__click_utils__format_filename.py",
+ "target": "click__click.utils__format_filename",
+ "target_file": "research_projects/click/src/click/utils.py",
+ "function": "format_filename",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_plain_str": "passed",
+  "test_full_path_unchanged": "passed",
+  "test_shorten_strips_directory": "passed",
+  "test_shorten_with_no_directory": "passed",
+  "test_shorten_trailing_slash_gives_empty": "passed",
+  "test_bytes_filename": "passed",
+  "test_bytes_shorten": "passed",
+  "test_pathlib_path": "passed",
+  "test_pathlib_shorten": "passed",
+  "test_unicode_preserved": "passed",
+  "test_surrogate_escape_replaced": "passed",
+  "test_invalid_bytes_replaced": "passed",
+  "test_empty_string": "passed",
+  "test_returns_str": "passed",
+  "test_none_raises": "passed",
+  "test_int_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 428,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_full_path_unchanged",
+    "test_pathlib_path"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "COI",
+   "line": 453,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_full_path_unchanged",
+    "test_shorten_strips_directory",
+    "test_shorten_trailing_slash_gives_empty",
+    "test_bytes_shorten",
+    "test_pathlib_path",
+    "test_pathlib_shorten"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 458,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_plain_str",
+    "test_full_path_unchanged",
+    "test_shorten_strips_directory",
+    "test_shorten_with_no_directory",
+    "test_shorten_trailing_slash_gives_empty",
+    "test_bytes_filename",
+    "test_bytes_shorten",
+    "test_pathlib_path",
+    "test_pathlib_shorten",
+    "test_unicode_preserved",
+    "test_surrogate_escape_replaced",
+    "test_invalid_bytes_replaced",
+    "test_empty_string",
+    "test_returns_str"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 459,
+   "desc": "'replace' -> 'XXreplaceXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_bytes_replaced"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 461,
+   "desc": "'utf-8' -> 'XXutf-8XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_plain_str",
+    "test_full_path_unchanged",
+    "test_shorten_strips_directory",
+    "test_shorten_with_no_directory",
+    "test_shorten_trailing_slash_gives_empty",
+    "test_pathlib_path",
+    "test_pathlib_shorten",
+    "test_unicode_preserved",
+    "test_surrogate_escape_replaced",
+    "test_empty_string"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 461,
+   "desc": "'surrogateescape' -> 'XXsurrogateescapeXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_surrogate_escape_replaced"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 462,
+   "desc": "'utf-8' -> 'XXutf-8XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_plain_str",
+    "test_full_path_unchanged",
+    "test_shorten_strips_directory",
+    "test_shorten_with_no_directory",
+    "test_pathlib_path",
+    "test_pathlib_shorten",
+    "test_unicode_preserved",
+    "test_surrogate_escape_replaced"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 462,
+   "desc": "'replace' -> 'XXreplaceXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_surrogate_escape_replaced"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "RVR",
+   "line": 465,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_plain_str",
+    "test_full_path_unchanged",
+    "test_shorten_strips_directory",
+    "test_shorten_with_no_directory",
+    "test_shorten_trailing_slash_gives_empty",
+    "test_bytes_filename",
+    "test_bytes_shorten",
+    "test_pathlib_path",
+    "test_pathlib_shorten",
+    "test_unicode_preserved",
+    "test_surrogate_escape_replaced",
+    "test_invalid_bytes_replaced",
+    "test_empty_string",
+    "test_returns_str"
+   ]
+  }
+ ],
+ "mutants_generated": 9
+}

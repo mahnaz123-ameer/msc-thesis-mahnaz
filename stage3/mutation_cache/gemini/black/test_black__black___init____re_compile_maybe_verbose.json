@@ -1,0 +1,86 @@
+{
+ "key": "1d59f64f30743b77a2b71556e5143d61e66342ee",
+ "module": "gemini/black/test_black__black___init____re_compile_maybe_verbose.py",
+ "target": "black__black.__init____re_compile_maybe_verbose",
+ "target_file": "research_projects/black/src/black/__init__.py",
+ "function": "re_compile_maybe_verbose",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_normal_regex": "passed",
+  "test_verbose_regex_with_newlines": "passed",
+  "test_empty_string": "passed",
+  "test_empty_string_with_newline": "passed",
+  "test_invalid_regex_syntax": "passed",
+  "test_invalid_regex_syntax_verbose": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 259,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_verbose_regex_with_newlines"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 259,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_verbose_regex_with_newlines"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 259,
+   "desc": "'\\n' -> 'XX\\nXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_verbose_regex_with_newlines"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "AOR",
+   "line": 260,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_verbose_regex_with_newlines",
+    "test_empty_string_with_newline",
+    "test_invalid_regex_syntax_verbose"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 260,
+   "desc": "'(?x)' -> 'XX(?x)XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_verbose_regex_with_newlines",
+    "test_empty_string_with_newline"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "RVR",
+   "line": 262,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_regex",
+    "test_verbose_regex_with_newlines",
+    "test_empty_string",
+    "test_empty_string_with_newline"
+   ]
+  }
+ ],
+ "mutants_generated": 6
+}

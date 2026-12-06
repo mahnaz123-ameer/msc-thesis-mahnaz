@@ -1,0 +1,382 @@
+{
+ "key": "5cc77c62ca32a2b21bb66b843ecf9812336a830a",
+ "module": "chatgpt/rich/test_rich__rich__ratio__ratio_resolve.py",
+ "target": "rich__rich._ratio__ratio_resolve",
+ "target_file": "research_projects/rich/rich/_ratio.py",
+ "function": "ratio_resolve",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_distributes_total_equally": "failed",
+  "test_distributes_total_according_to_ratios": "failed",
+  "test_distributes_total_among_unequal_ratios": "failed",
+  "test_single_flexible_edge_receives_entire_total": "failed",
+  "test_empty_edges_return_empty_list": "passed",
+  "test_zero_total_with_flexible_edges": "failed",
+  "test_fixed_sizes_are_preserved": "failed",
+  "test_fixed_size_and_flexible_edge": "failed",
+  "test_multiple_fixed_and_flexible_edges": "failed",
+  "test_minimum_size_is_respected": "failed",
+  "test_minimum_size_reduces_remaining_flexible_space": "failed",
+  "test_minimum_size_with_ratios": "failed",
+  "test_minimum_size_is_applied_before_recalculating_other_edges": "failed",
+  "test_minimum_size_with_unequal_ratios": "failed",
+  "test_fixed_size_larger_than_total_returns_minimum_for_flexible_edge": "failed",
+  "test_no_remaining_space_uses_minimum_size_or_one": "failed",
+  "test_negative_remaining_space_uses_minimum_size_or_one": "failed",
+  "test_fixed_sizes_exceed_total_without_flexible_edges": "failed",
+  "test_rounding_remainder_is_distributed": "failed",
+  "test_rounding_with_unequal_ratios": "failed",
+  "test_zero_ratio_uses_minimum_size": "failed",
+  "test_none_ratio_uses_default_ratio": "failed",
+  "test_zero_minimum_size_is_allowed": "failed",
+  "test_fixed_size_zero_is_treated_as_flexible": "failed",
+  "test_negative_minimum_size_does_not_force_negative_allocation": "failed",
+  "test_large_total": "failed",
+  "test_large_number_of_edges": "failed",
+  "test_invalid_edges_argument_raises_type_error": "passed",
+  "test_non_edge_item_raises_attribute_error": "passed",
+  "test_invalid_total_type_raises_type_error": "passed",
+  "test_invalid_ratio_type_raises_type_error": "failed",
+  "test_invalid_minimum_size_type_raises_type_error": "failed",
+  "test_invalid_size_is_returned_unchanged": "failed",
+  "test_non_integer_total_with_flexible_edge_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "LCR",
+   "line": 31,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "COI",
+   "line": 36,
+   "desc": "negate While condition",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_edges_return_empty_list"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 36,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_edges_return_empty_list"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 41,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "AOR",
+   "line": 44,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "LCR",
+   "line": 44,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 44,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 44,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "COI",
+   "line": 45,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 45,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 45,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 45,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 45,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 45,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 45,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 45,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "RVR",
+   "line": 47,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m017",
+   "op": "COI",
+   "line": 48,
+   "desc": "negate IfExp condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 48,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m019",
+   "op": "LCR",
+   "line": 48,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 48,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 48,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m022",
+   "op": "LCR",
+   "line": 53,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 53,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 53,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m025",
+   "op": "COI",
+   "line": 58,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m026",
+   "op": "ROR",
+   "line": 58,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m027",
+   "op": "ROR",
+   "line": 58,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m028",
+   "op": "ROR",
+   "line": 58,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m029",
+   "op": "ROR",
+   "line": 58,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m030",
+   "op": "ROR",
+   "line": 58,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m031",
+   "op": "AOR",
+   "line": 58,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m032",
+   "op": "BCR",
+   "line": 61,
+   "desc": "Break -> Continue",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m033",
+   "op": "CRP",
+   "line": 66,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m034",
+   "op": "CRP",
+   "line": 66,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m035",
+   "op": "AOR",
+   "line": 68,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m036",
+   "op": "AOR",
+   "line": 68,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m037",
+   "op": "CRP",
+   "line": 68,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m038",
+   "op": "CRP",
+   "line": 68,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m039",
+   "op": "BCR",
+   "line": 70,
+   "desc": "Break -> Continue",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m040",
+   "op": "RVR",
+   "line": 72,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_edges_return_empty_list"
+   ]
+  }
+ ],
+ "mutants_generated": 41
+}

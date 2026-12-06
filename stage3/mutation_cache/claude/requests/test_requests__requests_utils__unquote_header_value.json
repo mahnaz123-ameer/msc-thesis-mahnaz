@@ -1,0 +1,569 @@
+{
+ "key": "81ade5442f7ff644a53ea38d464f69307213a466",
+ "module": "claude/requests/test_requests__requests_utils__unquote_header_value.py",
+ "target": "requests__requests.utils__unquote_header_value",
+ "target_file": "research_projects/requests/src/requests/utils.py",
+ "function": "unquote_header_value",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_unquoted_value_unchanged": "passed",
+  "test_quoted_value": "passed",
+  "test_empty_string": "passed",
+  "test_empty_quoted": "passed",
+  "test_single_quote_char": "passed",
+  "test_only_leading_quote": "passed",
+  "test_only_trailing_quote": "passed",
+  "test_escaped_backslash": "passed",
+  "test_escaped_quote": "passed",
+  "test_unquoted_escapes_not_processed": "passed",
+  "test_filename_unc_path_kept": "passed",
+  "test_unc_path_without_filename_flag_collapsed": "passed",
+  "test_filename_non_unc_path_unescaped": "passed",
+  "test_single_quotes_not_removed": "passed",
+  "test_non_string_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 475,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_unc_path_without_filename_flag_collapsed"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "COI",
+   "line": 483,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_unquoted_value_unchanged",
+    "test_quoted_value",
+    "test_empty_quoted",
+    "test_single_quote_char",
+    "test_only_leading_quote",
+    "test_only_trailing_quote",
+    "test_escaped_backslash",
+    "test_escaped_quote",
+    "test_unquoted_escapes_not_processed",
+    "test_filename_unc_path_kept",
+    "test_unc_path_without_filename_flag_collapsed",
+    "test_filename_non_unc_path_unescaped",
+    "test_single_quotes_not_removed"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "LCR",
+   "line": 483,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_unquoted_value_unchanged",
+    "test_empty_string",
+    "test_only_leading_quote",
+    "test_only_trailing_quote",
+    "test_unquoted_escapes_not_processed",
+    "test_single_quotes_not_removed"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 483,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_quoted_value",
+    "test_empty_quoted",
+    "test_single_quote_char",
+    "test_escaped_backslash",
+    "test_escaped_quote",
+    "test_filename_unc_path_kept",
+    "test_unc_path_without_filename_flag_collapsed",
+    "test_filename_non_unc_path_unescaped"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 483,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 483,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_quoted_value",
+    "test_empty_quoted",
+    "test_single_quote_char",
+    "test_only_trailing_quote",
+    "test_escaped_backslash",
+    "test_escaped_quote",
+    "test_filename_unc_path_kept",
+    "test_unc_path_without_filename_flag_collapsed",
+    "test_filename_non_unc_path_unescaped"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 483,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_only_trailing_quote"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 483,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_quoted_value",
+    "test_empty_quoted",
+    "test_single_quote_char",
+    "test_only_trailing_quote",
+    "test_escaped_backslash",
+    "test_escaped_quote",
+    "test_filename_unc_path_kept",
+    "test_unc_path_without_filename_flag_collapsed",
+    "test_filename_non_unc_path_unescaped"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 483,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_quoted_value",
+    "test_empty_quoted",
+    "test_single_quote_char",
+    "test_escaped_backslash",
+    "test_escaped_quote",
+    "test_filename_unc_path_kept",
+    "test_unc_path_without_filename_flag_collapsed",
+    "test_filename_non_unc_path_unescaped"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 483,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 483,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_quoted_value",
+    "test_empty_quoted",
+    "test_single_quote_char",
+    "test_escaped_backslash",
+    "test_escaped_quote",
+    "test_filename_unc_path_kept",
+    "test_unc_path_without_filename_flag_collapsed",
+    "test_filename_non_unc_path_unescaped",
+    "test_single_quotes_not_removed"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 483,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_single_quotes_not_removed"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 483,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_quoted_value",
+    "test_empty_quoted",
+    "test_single_quote_char",
+    "test_escaped_backslash",
+    "test_escaped_quote",
+    "test_filename_unc_path_kept",
+    "test_unc_path_without_filename_flag_collapsed",
+    "test_filename_non_unc_path_unescaped",
+    "test_single_quotes_not_removed"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 483,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_quoted_value",
+    "test_single_quote_char",
+    "test_escaped_backslash",
+    "test_escaped_quote",
+    "test_filename_unc_path_kept",
+    "test_unc_path_without_filename_flag_collapsed",
+    "test_filename_non_unc_path_unescaped"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 483,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_only_trailing_quote"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "UOD",
+   "line": 483,
+   "desc": "remove USub",
+   "status": "ok",
+   "killed_by": [
+    "test_quoted_value",
+    "test_single_quote_char",
+    "test_escaped_backslash",
+    "test_escaped_quote",
+    "test_filename_unc_path_kept",
+    "test_unc_path_without_filename_flag_collapsed",
+    "test_filename_non_unc_path_unescaped"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 483,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_quoted_value",
+    "test_single_quote_char",
+    "test_escaped_backslash",
+    "test_filename_unc_path_kept",
+    "test_unc_path_without_filename_flag_collapsed",
+    "test_filename_non_unc_path_unescaped"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 483,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_only_leading_quote"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 483,
+   "desc": "'\"' -> 'XX\"XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_quoted_value",
+    "test_empty_quoted",
+    "test_single_quote_char",
+    "test_escaped_backslash",
+    "test_escaped_quote",
+    "test_filename_unc_path_kept",
+    "test_unc_path_without_filename_flag_collapsed",
+    "test_filename_non_unc_path_unescaped"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 488,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_quoted_value",
+    "test_escaped_backslash",
+    "test_escaped_quote",
+    "test_filename_unc_path_kept",
+    "test_filename_non_unc_path_unescaped"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 488,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_quoted_value",
+    "test_empty_quoted",
+    "test_escaped_backslash",
+    "test_escaped_quote",
+    "test_filename_unc_path_kept",
+    "test_unc_path_without_filename_flag_collapsed",
+    "test_filename_non_unc_path_unescaped"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "UOD",
+   "line": 488,
+   "desc": "remove USub",
+   "status": "ok",
+   "killed_by": [
+    "test_quoted_value",
+    "test_escaped_backslash",
+    "test_escaped_quote",
+    "test_filename_unc_path_kept",
+    "test_unc_path_without_filename_flag_collapsed",
+    "test_filename_non_unc_path_unescaped"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 488,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_quoted_value",
+    "test_escaped_backslash",
+    "test_escaped_quote",
+    "test_filename_unc_path_kept",
+    "test_unc_path_without_filename_flag_collapsed",
+    "test_filename_non_unc_path_unescaped"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 488,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_quoted_value",
+    "test_escaped_backslash",
+    "test_escaped_quote",
+    "test_filename_unc_path_kept",
+    "test_unc_path_without_filename_flag_collapsed",
+    "test_filename_non_unc_path_unescaped"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "COI",
+   "line": 495,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_escaped_backslash",
+    "test_escaped_quote",
+    "test_filename_unc_path_kept",
+    "test_unc_path_without_filename_flag_collapsed",
+    "test_filename_non_unc_path_unescaped"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "LCR",
+   "line": 495,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_unc_path_without_filename_flag_collapsed",
+    "test_filename_non_unc_path_unescaped"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "UOD",
+   "line": 495,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_filename_unc_path_kept",
+    "test_unc_path_without_filename_flag_collapsed"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "ROR",
+   "line": 495,
+   "desc": "NotEq -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m028",
+   "op": "ROR",
+   "line": 495,
+   "desc": "NotEq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_filename_unc_path_kept"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "ROR",
+   "line": 495,
+   "desc": "NotEq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_filename_non_unc_path_unescaped"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "ROR",
+   "line": 495,
+   "desc": "NotEq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_filename_unc_path_kept",
+    "test_filename_non_unc_path_unescaped"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "ROR",
+   "line": 495,
+   "desc": "NotEq -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_filename_unc_path_kept",
+    "test_filename_non_unc_path_unescaped"
+   ]
+  },
+  {
+   "id": "m032",
+   "op": "CRP",
+   "line": 495,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_filename_unc_path_kept"
+   ]
+  },
+  {
+   "id": "m033",
+   "op": "CRP",
+   "line": 495,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_filename_unc_path_kept"
+   ]
+  },
+  {
+   "id": "m034",
+   "op": "CRP",
+   "line": 495,
+   "desc": "'\\\\\\\\' -> 'XX\\\\\\\\XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_filename_unc_path_kept"
+   ]
+  },
+  {
+   "id": "m035",
+   "op": "RVR",
+   "line": 496,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_quoted_value",
+    "test_empty_quoted",
+    "test_single_quote_char",
+    "test_escaped_backslash",
+    "test_escaped_quote",
+    "test_unc_path_without_filename_flag_collapsed",
+    "test_filename_non_unc_path_unescaped"
+   ]
+  },
+  {
+   "id": "m036",
+   "op": "CRP",
+   "line": 496,
+   "desc": "'\\\\\\\\' -> 'XX\\\\\\\\XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_escaped_backslash",
+    "test_unc_path_without_filename_flag_collapsed",
+    "test_filename_non_unc_path_unescaped"
+   ]
+  },
+  {
+   "id": "m037",
+   "op": "CRP",
+   "line": 496,
+   "desc": "'\\\\' -> 'XX\\\\XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_escaped_backslash",
+    "test_unc_path_without_filename_flag_collapsed",
+    "test_filename_non_unc_path_unescaped"
+   ]
+  },
+  {
+   "id": "m038",
+   "op": "CRP",
+   "line": 496,
+   "desc": "'\\\\\"' -> 'XX\\\\\"XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_escaped_quote"
+   ]
+  },
+  {
+   "id": "m039",
+   "op": "CRP",
+   "line": 496,
+   "desc": "'\"' -> 'XX\"XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_escaped_quote"
+   ]
+  },
+  {
+   "id": "m040",
+   "op": "RVR",
+   "line": 497,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_unquoted_value_unchanged",
+    "test_empty_string",
+    "test_only_leading_quote",
+    "test_only_trailing_quote",
+    "test_unquoted_escapes_not_processed",
+    "test_filename_unc_path_kept",
+    "test_single_quotes_not_removed"
+   ]
+  }
+ ],
+ "mutants_generated": 41
+}

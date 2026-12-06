@@ -1,0 +1,187 @@
+{
+ "key": "03a32b5a87db56387b000932c40e1a060535d1af",
+ "module": "claude/03_hospital_management/test_03_hospital_management__patient__add_medical_history.py",
+ "target": "03_hospital_management__patient__add_medical_history",
+ "target_file": "research_projects/03_hospital_management/patient.py",
+ "function": "add_medical_history",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_add_condition_success": "passed",
+  "test_condition_is_stripped": "passed",
+  "test_duplicates_allowed": "passed",
+  "test_order_preserved": "passed",
+  "test_empty_condition_rejected": "passed",
+  "test_whitespace_condition_rejected": "passed",
+  "test_patient_not_found": "passed",
+  "test_not_found_checked_before_condition": "passed",
+  "test_none_condition_raises": "passed",
+  "test_missing_history_key_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 51,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_add_condition_success",
+    "test_condition_is_stripped",
+    "test_duplicates_allowed",
+    "test_order_preserved",
+    "test_empty_condition_rejected",
+    "test_whitespace_condition_rejected",
+    "test_patient_not_found",
+    "test_not_found_checked_before_condition",
+    "test_none_condition_raises",
+    "test_missing_history_key_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 51,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_add_condition_success",
+    "test_condition_is_stripped",
+    "test_duplicates_allowed",
+    "test_order_preserved",
+    "test_empty_condition_rejected",
+    "test_whitespace_condition_rejected",
+    "test_patient_not_found",
+    "test_not_found_checked_before_condition",
+    "test_none_condition_raises",
+    "test_missing_history_key_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 52,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_patient_not_found",
+    "test_not_found_checked_before_condition"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 52,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_patient_not_found",
+    "test_not_found_checked_before_condition"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 52,
+   "desc": "'Patient not found' -> 'XXPatient not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_patient_not_found",
+    "test_not_found_checked_before_condition"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "UOD",
+   "line": 53,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_add_condition_success",
+    "test_condition_is_stripped",
+    "test_duplicates_allowed",
+    "test_order_preserved",
+    "test_empty_condition_rejected",
+    "test_whitespace_condition_rejected",
+    "test_missing_history_key_raises"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "RVR",
+   "line": 54,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_condition_rejected",
+    "test_whitespace_condition_rejected"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 54,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_condition_rejected",
+    "test_whitespace_condition_rejected"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 54,
+   "desc": "'Condition cannot be empty' -> 'XXCondition cannot be emptyXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_condition_rejected",
+    "test_whitespace_condition_rejected"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 55,
+   "desc": "'medical_history' -> 'XXmedical_historyXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_add_condition_success",
+    "test_condition_is_stripped",
+    "test_duplicates_allowed",
+    "test_order_preserved"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "RVR",
+   "line": 56,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_add_condition_success"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 56,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_add_condition_success"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 56,
+   "desc": "'Medical history updated' -> 'XXMedical history updatedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_add_condition_success"
+   ]
+  }
+ ],
+ "mutants_generated": 13
+}

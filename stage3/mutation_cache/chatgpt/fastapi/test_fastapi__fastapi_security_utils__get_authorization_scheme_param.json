@@ -1,0 +1,74 @@
+{
+ "key": "184c670ea932962e39d343fd5d7315ae7c7c7fec",
+ "module": "chatgpt/fastapi/test_fastapi__fastapi_security_utils__get_authorization_scheme_param.py",
+ "target": "fastapi__fastapi.security.utils__get_authorization_scheme_param",
+ "target_file": "research_projects/fastapi/fastapi/security/utils.py",
+ "function": "get_authorization_scheme_param",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_get_authorization_scheme_param_case_1": "passed",
+  "test_get_authorization_scheme_param_case_2": "passed",
+  "test_get_authorization_scheme_param_case_3": "passed",
+  "test_get_authorization_scheme_param_case_4": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "UOD",
+   "line": 4,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_get_authorization_scheme_param_case_2"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "RVR",
+   "line": 5,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_authorization_scheme_param_case_2",
+    "test_get_authorization_scheme_param_case_3"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 5,
+   "desc": "'' -> 'XXXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 5,
+   "desc": "'' -> 'XXXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 6,
+   "desc": "' ' -> 'XX XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "RVR",
+   "line": 7,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_authorization_scheme_param_case_1",
+    "test_get_authorization_scheme_param_case_4"
+   ]
+  }
+ ],
+ "mutants_generated": 6
+}

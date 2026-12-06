@@ -1,0 +1,55 @@
+{
+ "key": "9f3c38ded56e5b3b3775bbc86c0bee80d8a8ae87",
+ "module": "chatgpt/requests/test_requests__requests_utils__requote_uri.py",
+ "target": "requests__requests.utils__requote_uri",
+ "target_file": "research_projects/requests/src/requests/utils.py",
+ "function": "requote_uri",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_requote_uri_case_1": "passed",
+  "test_requote_uri_case_2": "passed",
+  "test_requote_uri_case_3": "passed",
+  "test_requote_uri_case_4": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 712,
+   "desc": "\"!#$%&'()*+,/:;=?@[]~\" -> \"XX!#$%&'()*+,/:;=?@[]~XX\"",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 713,
+   "desc": "\"!#$&'()*+,/:;=?@[]~\" -> \"XX!#$&'()*+,/:;=?@[]~XX\"",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 718,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_requote_uri_case_1",
+    "test_requote_uri_case_2",
+    "test_requote_uri_case_3",
+    "test_requote_uri_case_4"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "RVR",
+   "line": 723,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 4
+}

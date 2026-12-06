@@ -1,0 +1,80 @@
+{
+ "key": "8da7f70c16758583b025d586a1f673ee90ac05c2",
+ "module": "chatgpt/04_ecommerce_system/test_04_ecommerce_system__inventory__get_total_reserved.py",
+ "target": "04_ecommerce_system__inventory__get_total_reserved",
+ "target_file": "research_projects/04_ecommerce_system/inventory.py",
+ "function": "get_total_reserved",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_get_total_reserved_case_1": "passed",
+  "test_get_total_reserved_case_2": "passed",
+  "test_get_total_reserved_case_3": "passed",
+  "test_get_total_reserved_case_4": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 114,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_get_total_reserved_case_2",
+    "test_get_total_reserved_case_3",
+    "test_get_total_reserved_case_4"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 114,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_get_total_reserved_case_2",
+    "test_get_total_reserved_case_3",
+    "test_get_total_reserved_case_4"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 115,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_total_reserved_case_2",
+    "test_get_total_reserved_case_3",
+    "test_get_total_reserved_case_4"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 115,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 115,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "RVR",
+   "line": 116,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_total_reserved_case_1"
+   ]
+  }
+ ],
+ "mutants_generated": 6
+}

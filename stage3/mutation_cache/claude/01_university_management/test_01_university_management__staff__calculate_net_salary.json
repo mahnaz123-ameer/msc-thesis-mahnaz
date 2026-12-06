@@ -1,0 +1,258 @@
+{
+ "key": "029ef8b798af4779aa8980e295b5a003189be923",
+ "module": "claude/01_university_management/test_01_university_management__staff__calculate_net_salary.py",
+ "target": "01_university_management__staff__calculate_net_salary",
+ "target_file": "research_projects/01_university_management/staff.py",
+ "function": "calculate_net_salary",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_basic_net_salary": "passed",
+  "test_with_other_deductions": "passed",
+  "test_all_zero_deductions": "passed",
+  "test_zero_gross": "passed",
+  "test_rounding_to_two_decimals": "passed",
+  "test_float_values": "passed",
+  "test_deductions_exceed_gross_gives_negative": "passed",
+  "test_negative_gross_returns_none": "passed",
+  "test_negative_tax_returns_none": "passed",
+  "test_negative_pf_returns_none": "passed",
+  "test_negative_other_deductions_returns_none": "passed",
+  "test_none_input_raises": "passed",
+  "test_string_input_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 63,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_net_salary",
+    "test_zero_gross",
+    "test_rounding_to_two_decimals",
+    "test_float_values",
+    "test_deductions_exceed_gross_gives_negative"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 63,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_net_salary",
+    "test_zero_gross",
+    "test_rounding_to_two_decimals",
+    "test_float_values",
+    "test_deductions_exceed_gross_gives_negative"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 65,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_net_salary",
+    "test_with_other_deductions",
+    "test_all_zero_deductions",
+    "test_zero_gross",
+    "test_rounding_to_two_decimals",
+    "test_float_values",
+    "test_deductions_exceed_gross_gives_negative",
+    "test_negative_gross_returns_none",
+    "test_negative_tax_returns_none",
+    "test_negative_pf_returns_none",
+    "test_negative_other_deductions_returns_none"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 65,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_net_salary",
+    "test_all_zero_deductions",
+    "test_zero_gross",
+    "test_rounding_to_two_decimals",
+    "test_float_values",
+    "test_deductions_exceed_gross_gives_negative"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 65,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_net_salary",
+    "test_with_other_deductions",
+    "test_all_zero_deductions",
+    "test_rounding_to_two_decimals",
+    "test_float_values",
+    "test_deductions_exceed_gross_gives_negative",
+    "test_negative_gross_returns_none"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 65,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_net_salary",
+    "test_with_other_deductions",
+    "test_all_zero_deductions",
+    "test_zero_gross",
+    "test_rounding_to_two_decimals",
+    "test_float_values",
+    "test_deductions_exceed_gross_gives_negative"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 65,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_net_salary",
+    "test_all_zero_deductions",
+    "test_zero_gross",
+    "test_rounding_to_two_decimals",
+    "test_float_values",
+    "test_deductions_exceed_gross_gives_negative",
+    "test_none_input_raises",
+    "test_string_input_raises"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 65,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_net_salary",
+    "test_with_other_deductions",
+    "test_all_zero_deductions",
+    "test_rounding_to_two_decimals",
+    "test_float_values",
+    "test_deductions_exceed_gross_gives_negative",
+    "test_none_input_raises",
+    "test_string_input_raises"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 65,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_net_salary",
+    "test_all_zero_deductions",
+    "test_zero_gross",
+    "test_rounding_to_two_decimals",
+    "test_float_values",
+    "test_deductions_exceed_gross_gives_negative"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 65,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_gross_returns_none",
+    "test_negative_tax_returns_none",
+    "test_negative_pf_returns_none",
+    "test_negative_other_deductions_returns_none"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "RVR",
+   "line": 67,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_net_salary",
+    "test_with_other_deductions",
+    "test_all_zero_deductions",
+    "test_zero_gross",
+    "test_rounding_to_two_decimals",
+    "test_float_values",
+    "test_deductions_exceed_gross_gives_negative"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "AOR",
+   "line": 67,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_with_other_deductions"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "AOR",
+   "line": 67,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_net_salary",
+    "test_with_other_deductions",
+    "test_float_values",
+    "test_deductions_exceed_gross_gives_negative"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "AOR",
+   "line": 67,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_basic_net_salary",
+    "test_with_other_deductions",
+    "test_rounding_to_two_decimals",
+    "test_float_values",
+    "test_deductions_exceed_gross_gives_negative"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 67,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_rounding_to_two_decimals"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 67,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_rounding_to_two_decimals",
+    "test_float_values"
+   ]
+  }
+ ],
+ "mutants_generated": 16
+}

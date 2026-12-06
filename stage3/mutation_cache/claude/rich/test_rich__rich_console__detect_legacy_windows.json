@@ -1,0 +1,60 @@
+{
+ "key": "0220ec2247cf409451f6069e7fe53448c86d68e9",
+ "module": "claude/rich/test_rich__rich_console__detect_legacy_windows.py",
+ "target": "rich__rich.console__detect_legacy_windows",
+ "target_file": "research_projects/rich/rich/console.py",
+ "function": "detect_legacy_windows",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_returns_bool": "passed",
+  "test_not_windows_returns_false": "passed",
+  "test_not_windows_does_not_query_features": "passed",
+  "test_windows_without_vt_is_legacy": "passed",
+  "test_windows_with_vt_is_not_legacy": "passed",
+  "test_features_without_vt_attribute_raise": "passed",
+  "test_arguments_raise_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 572,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_bool",
+    "test_not_windows_returns_false",
+    "test_not_windows_does_not_query_features",
+    "test_windows_without_vt_is_legacy",
+    "test_windows_with_vt_is_not_legacy",
+    "test_features_without_vt_attribute_raise"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 572,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_not_windows_returns_false",
+    "test_not_windows_does_not_query_features",
+    "test_windows_with_vt_is_not_legacy",
+    "test_features_without_vt_attribute_raise"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "UOD",
+   "line": 572,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_windows_without_vt_is_legacy",
+    "test_windows_with_vt_is_not_legacy"
+   ]
+  }
+ ],
+ "mutants_generated": 3
+}

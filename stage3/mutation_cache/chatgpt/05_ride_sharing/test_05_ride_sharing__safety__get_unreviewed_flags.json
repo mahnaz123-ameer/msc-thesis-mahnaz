@@ -1,0 +1,63 @@
+{
+ "key": "6c5988f2ab34a690369c7060277253e609f175eb",
+ "module": "chatgpt/05_ride_sharing/test_05_ride_sharing__safety__get_unreviewed_flags.py",
+ "target": "05_ride_sharing__safety__get_unreviewed_flags",
+ "target_file": "research_projects/05_ride_sharing/safety.py",
+ "function": "get_unreviewed_flags",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_get_unreviewed_flags_01_normal_example": "passed",
+  "test_get_unreviewed_flags_02_empty_flagged_rides": "passed",
+  "test_get_unreviewed_flags_03_none_input_flagged_rides": "passed",
+  "test_get_unreviewed_flags_04_unmatched_key_flagged_rides": "passed",
+  "test_get_unreviewed_flags_additional_05_alternate_mapping_flagged_ri": "passed",
+  "test_get_unreviewed_flags_additional_06_alternate_mapping_flagged_ri": "passed",
+  "test_get_unreviewed_flags_additional_07_alternate_mapping_flagged_ri": "passed",
+  "test_get_unreviewed_flags_additional_08_alternate_mapping_flagged_ri": "passed",
+  "test_get_unreviewed_flags_additional_09_alternate_mapping_flagged_ri": "passed",
+  "test_get_unreviewed_flags_additional_10_alternate_mapping_flagged_ri": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 126,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_unreviewed_flags_01_normal_example",
+    "test_get_unreviewed_flags_02_empty_flagged_rides",
+    "test_get_unreviewed_flags_03_none_input_flagged_rides",
+    "test_get_unreviewed_flags_04_unmatched_key_flagged_rides",
+    "test_get_unreviewed_flags_additional_05_alternate_mapping_flagged_ri",
+    "test_get_unreviewed_flags_additional_06_alternate_mapping_flagged_ri",
+    "test_get_unreviewed_flags_additional_07_alternate_mapping_flagged_ri",
+    "test_get_unreviewed_flags_additional_08_alternate_mapping_flagged_ri",
+    "test_get_unreviewed_flags_additional_09_alternate_mapping_flagged_ri",
+    "test_get_unreviewed_flags_additional_10_alternate_mapping_flagged_ri"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "UOD",
+   "line": 126,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_get_unreviewed_flags_01_normal_example"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 126,
+   "desc": "'reviewed' -> 'XXreviewedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_get_unreviewed_flags_01_normal_example"
+   ]
+  }
+ ],
+ "mutants_generated": 3
+}

@@ -1,0 +1,143 @@
+{
+ "key": "1552f2ce4672458cb6bf97ebdcd9b4832507a4fc",
+ "module": "chatgpt/04_ecommerce_system/test_04_ecommerce_system__cart__remove_from_cart.py",
+ "target": "04_ecommerce_system__cart__remove_from_cart",
+ "target_file": "research_projects/04_ecommerce_system/cart.py",
+ "function": "remove_from_cart",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_remove_from_cart_01_normal_example": "passed",
+  "test_remove_from_cart_02_empty_carts": "passed",
+  "test_remove_from_cart_03_none_input_carts": "passed",
+  "test_remove_from_cart_04_unmatched_key_carts": "passed",
+  "test_remove_from_cart_05_empty_string_user_id": "passed",
+  "test_remove_from_cart_06_missing_value_user_id": "passed",
+  "test_remove_from_cart_07_none_input_user_id": "passed",
+  "test_remove_from_cart_08_alternate_value_user_id": "passed",
+  "test_remove_from_cart_09_empty_string_product_id": "passed",
+  "test_remove_from_cart_10_missing_value_product_id": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 24,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_remove_from_cart_02_empty_carts",
+    "test_remove_from_cart_04_unmatched_key_carts",
+    "test_remove_from_cart_05_empty_string_user_id",
+    "test_remove_from_cart_06_missing_value_user_id",
+    "test_remove_from_cart_07_none_input_user_id",
+    "test_remove_from_cart_08_alternate_value_user_id",
+    "test_remove_from_cart_09_empty_string_product_id",
+    "test_remove_from_cart_10_missing_value_product_id"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 24,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_remove_from_cart_02_empty_carts",
+    "test_remove_from_cart_04_unmatched_key_carts",
+    "test_remove_from_cart_05_empty_string_user_id",
+    "test_remove_from_cart_06_missing_value_user_id",
+    "test_remove_from_cart_07_none_input_user_id",
+    "test_remove_from_cart_08_alternate_value_user_id",
+    "test_remove_from_cart_09_empty_string_product_id",
+    "test_remove_from_cart_10_missing_value_product_id"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 24,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_remove_from_cart_02_empty_carts",
+    "test_remove_from_cart_04_unmatched_key_carts",
+    "test_remove_from_cart_05_empty_string_user_id",
+    "test_remove_from_cart_06_missing_value_user_id",
+    "test_remove_from_cart_07_none_input_user_id",
+    "test_remove_from_cart_08_alternate_value_user_id"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 24,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_remove_from_cart_09_empty_string_product_id",
+    "test_remove_from_cart_10_missing_value_product_id"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 25,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_remove_from_cart_02_empty_carts",
+    "test_remove_from_cart_04_unmatched_key_carts",
+    "test_remove_from_cart_05_empty_string_user_id",
+    "test_remove_from_cart_06_missing_value_user_id",
+    "test_remove_from_cart_07_none_input_user_id",
+    "test_remove_from_cart_08_alternate_value_user_id",
+    "test_remove_from_cart_09_empty_string_product_id",
+    "test_remove_from_cart_10_missing_value_product_id"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 25,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 25,
+   "desc": "'Item not in cart' -> 'XXItem not in cartXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 27,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_remove_from_cart_01_normal_example"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 27,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 27,
+   "desc": "'Item removed' -> 'XXItem removedXX'",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 10
+}

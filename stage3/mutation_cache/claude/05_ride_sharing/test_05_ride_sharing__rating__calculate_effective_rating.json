@@ -1,0 +1,362 @@
+{
+ "key": "f7c397addb23ee4f5e42ec04abbd7d587dc4852e",
+ "module": "claude/05_ride_sharing/test_05_ride_sharing__rating__calculate_effective_rating.py",
+ "target": "05_ride_sharing__rating__calculate_effective_rating",
+ "target_file": "research_projects/05_ride_sharing/rating.py",
+ "function": "calculate_effective_rating",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_no_penalty": "passed",
+  "test_penalty_deducts_point_one_each": "passed",
+  "test_rounding": "passed",
+  "test_floor_at_one": "passed",
+  "test_min_rating_boundary": "passed",
+  "test_max_rating_boundary": "passed",
+  "test_below_range_returns_none": "passed",
+  "test_above_range_returns_none": "passed",
+  "test_zero_rating_none": "passed",
+  "test_negative_penalty_increases_rating": "passed",
+  "test_returns_float": "passed",
+  "test_none_rating_raises": "passed",
+  "test_none_penalty_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 112,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_no_penalty",
+    "test_penalty_deducts_point_one_each",
+    "test_rounding",
+    "test_floor_at_one",
+    "test_min_rating_boundary",
+    "test_max_rating_boundary",
+    "test_below_range_returns_none",
+    "test_above_range_returns_none",
+    "test_zero_rating_none",
+    "test_negative_penalty_increases_rating",
+    "test_returns_float",
+    "test_none_penalty_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 112,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_below_range_returns_none",
+    "test_above_range_returns_none",
+    "test_zero_rating_none"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 112,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_min_rating_boundary"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 112,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_no_penalty",
+    "test_penalty_deducts_point_one_each",
+    "test_rounding",
+    "test_floor_at_one",
+    "test_max_rating_boundary",
+    "test_below_range_returns_none",
+    "test_zero_rating_none",
+    "test_negative_penalty_increases_rating",
+    "test_returns_float",
+    "test_none_penalty_raises"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 112,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_no_penalty",
+    "test_penalty_deducts_point_one_each",
+    "test_rounding",
+    "test_floor_at_one",
+    "test_min_rating_boundary",
+    "test_max_rating_boundary",
+    "test_below_range_returns_none",
+    "test_zero_rating_none",
+    "test_negative_penalty_increases_rating",
+    "test_returns_float",
+    "test_none_penalty_raises"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 112,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_min_rating_boundary",
+    "test_below_range_returns_none",
+    "test_zero_rating_none"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 112,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_no_penalty",
+    "test_penalty_deducts_point_one_each",
+    "test_rounding",
+    "test_floor_at_one",
+    "test_max_rating_boundary",
+    "test_negative_penalty_increases_rating",
+    "test_returns_float",
+    "test_none_rating_raises",
+    "test_none_penalty_raises"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 112,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_min_rating_boundary"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 112,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_below_range_returns_none",
+    "test_zero_rating_none"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 112,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_no_penalty",
+    "test_penalty_deducts_point_one_each",
+    "test_rounding",
+    "test_floor_at_one",
+    "test_min_rating_boundary",
+    "test_above_range_returns_none",
+    "test_negative_penalty_increases_rating",
+    "test_returns_float",
+    "test_none_penalty_raises"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 112,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_no_penalty",
+    "test_penalty_deducts_point_one_each",
+    "test_rounding",
+    "test_floor_at_one",
+    "test_min_rating_boundary",
+    "test_max_rating_boundary",
+    "test_above_range_returns_none",
+    "test_negative_penalty_increases_rating",
+    "test_returns_float",
+    "test_none_penalty_raises"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 112,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_max_rating_boundary"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 112,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_max_rating_boundary",
+    "test_above_range_returns_none"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 112,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_no_penalty",
+    "test_penalty_deducts_point_one_each",
+    "test_rounding",
+    "test_floor_at_one",
+    "test_min_rating_boundary",
+    "test_negative_penalty_increases_rating",
+    "test_returns_float",
+    "test_none_penalty_raises"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 112,
+   "desc": "5 -> 6",
+   "status": "ok",
+   "killed_by": [
+    "test_above_range_returns_none"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 112,
+   "desc": "5 -> 4",
+   "status": "ok",
+   "killed_by": [
+    "test_no_penalty",
+    "test_penalty_deducts_point_one_each",
+    "test_rounding",
+    "test_max_rating_boundary"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "AOR",
+   "line": 114,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_penalty_deducts_point_one_each",
+    "test_rounding",
+    "test_negative_penalty_increases_rating"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 114,
+   "desc": "0.1 -> 1.1",
+   "status": "ok",
+   "killed_by": [
+    "test_penalty_deducts_point_one_each",
+    "test_rounding",
+    "test_negative_penalty_increases_rating"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 114,
+   "desc": "0.1 -> -0.9",
+   "status": "ok",
+   "killed_by": [
+    "test_penalty_deducts_point_one_each",
+    "test_rounding",
+    "test_floor_at_one",
+    "test_negative_penalty_increases_rating"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "RVR",
+   "line": 115,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_no_penalty",
+    "test_penalty_deducts_point_one_each",
+    "test_rounding",
+    "test_floor_at_one",
+    "test_min_rating_boundary",
+    "test_max_rating_boundary",
+    "test_negative_penalty_increases_rating",
+    "test_returns_float"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 115,
+   "desc": "1.0 -> 2.0",
+   "status": "ok",
+   "killed_by": [
+    "test_floor_at_one",
+    "test_min_rating_boundary"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 115,
+   "desc": "1.0 -> 0.0",
+   "status": "ok",
+   "killed_by": [
+    "test_floor_at_one"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "AOR",
+   "line": 115,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_penalty_deducts_point_one_each",
+    "test_rounding",
+    "test_floor_at_one",
+    "test_negative_penalty_increases_rating"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 115,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 115,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 25
+}

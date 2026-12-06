@@ -1,0 +1,64 @@
+{
+ "key": "828efaf07bc1cf33f269fb2319d12a0329e2a680",
+ "module": "chatgpt/05_ride_sharing/test_05_ride_sharing__rider__get_wallet_balance.py",
+ "target": "05_ride_sharing__rider__get_wallet_balance",
+ "target_file": "research_projects/05_ride_sharing/rider.py",
+ "function": "get_wallet_balance",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_get_wallet_balance_case_1": "passed",
+  "test_get_wallet_balance_case_2": "passed",
+  "test_get_wallet_balance_case_3": "passed",
+  "test_get_wallet_balance_case_4": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 46,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_get_wallet_balance_case_1",
+    "test_get_wallet_balance_case_2",
+    "test_get_wallet_balance_case_3",
+    "test_get_wallet_balance_case_4"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 46,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_get_wallet_balance_case_1",
+    "test_get_wallet_balance_case_2",
+    "test_get_wallet_balance_case_3",
+    "test_get_wallet_balance_case_4"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 48,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_wallet_balance_case_1"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 48,
+   "desc": "'wallet_balance' -> 'XXwallet_balanceXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_get_wallet_balance_case_1"
+   ]
+  }
+ ],
+ "mutants_generated": 4
+}

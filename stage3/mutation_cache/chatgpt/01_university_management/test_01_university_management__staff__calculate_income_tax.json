@@ -1,0 +1,978 @@
+{
+ "key": "b813a1fbd719f3383e1c5b026726cc463bb0b0a6",
+ "module": "chatgpt/01_university_management/test_01_university_management__staff__calculate_income_tax.py",
+ "target": "01_university_management__staff__calculate_income_tax",
+ "target_file": "research_projects/01_university_management/staff.py",
+ "function": "calculate_income_tax",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_calculate_income_tax_01_normal_example": "passed",
+  "test_calculate_income_tax_02_zero_gross_salary": "passed",
+  "test_calculate_income_tax_03_one_gross_salary": "passed",
+  "test_calculate_income_tax_04_gross_salary": "passed",
+  "test_calculate_income_tax_05_gross_salary": "passed",
+  "test_calculate_income_tax_06_negative_gross_salary": "passed",
+  "test_calculate_income_tax_07_lower_boundary_gross_salary": "passed",
+  "test_calculate_income_tax_08_upper_boundary_gross_salary": "passed",
+  "test_calculate_income_tax_additional_09_boundary_value_gross_salary": "passed",
+  "test_calculate_income_tax_additional_10_boundary_value_gross_salary": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 43,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_income_tax_01_normal_example",
+    "test_calculate_income_tax_02_zero_gross_salary",
+    "test_calculate_income_tax_03_one_gross_salary",
+    "test_calculate_income_tax_04_gross_salary",
+    "test_calculate_income_tax_05_gross_salary",
+    "test_calculate_income_tax_06_negative_gross_salary",
+    "test_calculate_income_tax_07_lower_boundary_gross_salary",
+    "test_calculate_income_tax_08_upper_boundary_gross_salary",
+    "test_calculate_income_tax_additional_09_boundary_value_gross_salary",
+    "test_calculate_income_tax_additional_10_boundary_value_gross_salary"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 43,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_income_tax_02_zero_gross_salary"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 43,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_income_tax_01_normal_example",
+    "test_calculate_income_tax_03_one_gross_salary",
+    "test_calculate_income_tax_04_gross_salary",
+    "test_calculate_income_tax_05_gross_salary",
+    "test_calculate_income_tax_06_negative_gross_salary",
+    "test_calculate_income_tax_07_lower_boundary_gross_salary",
+    "test_calculate_income_tax_08_upper_boundary_gross_salary",
+    "test_calculate_income_tax_additional_09_boundary_value_gross_salary",
+    "test_calculate_income_tax_additional_10_boundary_value_gross_salary"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 43,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_income_tax_01_normal_example",
+    "test_calculate_income_tax_02_zero_gross_salary",
+    "test_calculate_income_tax_03_one_gross_salary",
+    "test_calculate_income_tax_04_gross_salary",
+    "test_calculate_income_tax_05_gross_salary",
+    "test_calculate_income_tax_06_negative_gross_salary",
+    "test_calculate_income_tax_07_lower_boundary_gross_salary",
+    "test_calculate_income_tax_08_upper_boundary_gross_salary",
+    "test_calculate_income_tax_additional_09_boundary_value_gross_salary",
+    "test_calculate_income_tax_additional_10_boundary_value_gross_salary"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 43,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_income_tax_02_zero_gross_salary",
+    "test_calculate_income_tax_06_negative_gross_salary"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 43,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_income_tax_01_normal_example",
+    "test_calculate_income_tax_03_one_gross_salary",
+    "test_calculate_income_tax_04_gross_salary",
+    "test_calculate_income_tax_05_gross_salary",
+    "test_calculate_income_tax_07_lower_boundary_gross_salary",
+    "test_calculate_income_tax_08_upper_boundary_gross_salary",
+    "test_calculate_income_tax_additional_09_boundary_value_gross_salary",
+    "test_calculate_income_tax_additional_10_boundary_value_gross_salary"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 43,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_income_tax_02_zero_gross_salary"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 43,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_income_tax_06_negative_gross_salary"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "AOR",
+   "line": 45,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_income_tax_01_normal_example",
+    "test_calculate_income_tax_07_lower_boundary_gross_salary",
+    "test_calculate_income_tax_08_upper_boundary_gross_salary"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 45,
+   "desc": "12 -> 13",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_income_tax_01_normal_example",
+    "test_calculate_income_tax_07_lower_boundary_gross_salary",
+    "test_calculate_income_tax_08_upper_boundary_gross_salary"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 45,
+   "desc": "12 -> 11",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_income_tax_01_normal_example",
+    "test_calculate_income_tax_07_lower_boundary_gross_salary",
+    "test_calculate_income_tax_08_upper_boundary_gross_salary"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "COI",
+   "line": 46,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_income_tax_01_normal_example",
+    "test_calculate_income_tax_02_zero_gross_salary",
+    "test_calculate_income_tax_03_one_gross_salary",
+    "test_calculate_income_tax_04_gross_salary",
+    "test_calculate_income_tax_05_gross_salary",
+    "test_calculate_income_tax_07_lower_boundary_gross_salary",
+    "test_calculate_income_tax_08_upper_boundary_gross_salary",
+    "test_calculate_income_tax_additional_09_boundary_value_gross_salary",
+    "test_calculate_income_tax_additional_10_boundary_value_gross_salary"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 46,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 46,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_income_tax_01_normal_example",
+    "test_calculate_income_tax_02_zero_gross_salary",
+    "test_calculate_income_tax_03_one_gross_salary",
+    "test_calculate_income_tax_04_gross_salary",
+    "test_calculate_income_tax_05_gross_salary",
+    "test_calculate_income_tax_07_lower_boundary_gross_salary",
+    "test_calculate_income_tax_08_upper_boundary_gross_salary",
+    "test_calculate_income_tax_additional_09_boundary_value_gross_salary",
+    "test_calculate_income_tax_additional_10_boundary_value_gross_salary"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 46,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_income_tax_01_normal_example",
+    "test_calculate_income_tax_02_zero_gross_salary",
+    "test_calculate_income_tax_03_one_gross_salary",
+    "test_calculate_income_tax_04_gross_salary",
+    "test_calculate_income_tax_05_gross_salary",
+    "test_calculate_income_tax_07_lower_boundary_gross_salary",
+    "test_calculate_income_tax_08_upper_boundary_gross_salary",
+    "test_calculate_income_tax_additional_09_boundary_value_gross_salary",
+    "test_calculate_income_tax_additional_10_boundary_value_gross_salary"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 46,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_income_tax_02_zero_gross_salary",
+    "test_calculate_income_tax_03_one_gross_salary",
+    "test_calculate_income_tax_04_gross_salary",
+    "test_calculate_income_tax_05_gross_salary",
+    "test_calculate_income_tax_additional_09_boundary_value_gross_salary",
+    "test_calculate_income_tax_additional_10_boundary_value_gross_salary"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "ROR",
+   "line": 46,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_income_tax_01_normal_example",
+    "test_calculate_income_tax_07_lower_boundary_gross_salary",
+    "test_calculate_income_tax_08_upper_boundary_gross_salary"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 46,
+   "desc": "300000 -> 300001",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 46,
+   "desc": "300000 -> 299999",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m019",
+   "op": "RVR",
+   "line": 47,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_income_tax_02_zero_gross_salary",
+    "test_calculate_income_tax_03_one_gross_salary",
+    "test_calculate_income_tax_04_gross_salary",
+    "test_calculate_income_tax_05_gross_salary",
+    "test_calculate_income_tax_additional_09_boundary_value_gross_salary",
+    "test_calculate_income_tax_additional_10_boundary_value_gross_salary"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 47,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_income_tax_02_zero_gross_salary",
+    "test_calculate_income_tax_03_one_gross_salary",
+    "test_calculate_income_tax_04_gross_salary",
+    "test_calculate_income_tax_05_gross_salary"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 47,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_income_tax_02_zero_gross_salary",
+    "test_calculate_income_tax_03_one_gross_salary",
+    "test_calculate_income_tax_04_gross_salary",
+    "test_calculate_income_tax_05_gross_salary"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "COI",
+   "line": 48,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_income_tax_01_normal_example",
+    "test_calculate_income_tax_07_lower_boundary_gross_salary",
+    "test_calculate_income_tax_08_upper_boundary_gross_salary"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "ROR",
+   "line": 48,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m024",
+   "op": "ROR",
+   "line": 48,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_income_tax_01_normal_example",
+    "test_calculate_income_tax_07_lower_boundary_gross_salary",
+    "test_calculate_income_tax_08_upper_boundary_gross_salary"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "ROR",
+   "line": 48,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_income_tax_01_normal_example",
+    "test_calculate_income_tax_07_lower_boundary_gross_salary",
+    "test_calculate_income_tax_08_upper_boundary_gross_salary"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "ROR",
+   "line": 48,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m027",
+   "op": "ROR",
+   "line": 48,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_income_tax_01_normal_example",
+    "test_calculate_income_tax_07_lower_boundary_gross_salary",
+    "test_calculate_income_tax_08_upper_boundary_gross_salary"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 48,
+   "desc": "400000 -> 400001",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m029",
+   "op": "CRP",
+   "line": 48,
+   "desc": "400000 -> 399999",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m030",
+   "op": "RVR",
+   "line": 49,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m031",
+   "op": "AOR",
+   "line": 49,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m032",
+   "op": "AOR",
+   "line": 49,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m033",
+   "op": "AOR",
+   "line": 49,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m034",
+   "op": "CRP",
+   "line": 49,
+   "desc": "300000 -> 300001",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m035",
+   "op": "CRP",
+   "line": 49,
+   "desc": "300000 -> 299999",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m036",
+   "op": "CRP",
+   "line": 49,
+   "desc": "0.05 -> 1.05",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m037",
+   "op": "CRP",
+   "line": 49,
+   "desc": "0.05 -> -0.95",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m038",
+   "op": "CRP",
+   "line": 49,
+   "desc": "12 -> 13",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m039",
+   "op": "CRP",
+   "line": 49,
+   "desc": "12 -> 11",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m040",
+   "op": "CRP",
+   "line": 49,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m041",
+   "op": "CRP",
+   "line": 49,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m042",
+   "op": "COI",
+   "line": 50,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_income_tax_01_normal_example",
+    "test_calculate_income_tax_07_lower_boundary_gross_salary",
+    "test_calculate_income_tax_08_upper_boundary_gross_salary"
+   ]
+  },
+  {
+   "id": "m043",
+   "op": "ROR",
+   "line": 50,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m044",
+   "op": "ROR",
+   "line": 50,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_income_tax_01_normal_example",
+    "test_calculate_income_tax_07_lower_boundary_gross_salary",
+    "test_calculate_income_tax_08_upper_boundary_gross_salary"
+   ]
+  },
+  {
+   "id": "m045",
+   "op": "ROR",
+   "line": 50,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_income_tax_01_normal_example",
+    "test_calculate_income_tax_07_lower_boundary_gross_salary",
+    "test_calculate_income_tax_08_upper_boundary_gross_salary"
+   ]
+  },
+  {
+   "id": "m046",
+   "op": "ROR",
+   "line": 50,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_income_tax_01_normal_example",
+    "test_calculate_income_tax_07_lower_boundary_gross_salary",
+    "test_calculate_income_tax_08_upper_boundary_gross_salary"
+   ]
+  },
+  {
+   "id": "m047",
+   "op": "ROR",
+   "line": 50,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m048",
+   "op": "CRP",
+   "line": 50,
+   "desc": "700000 -> 700001",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m049",
+   "op": "CRP",
+   "line": 50,
+   "desc": "700000 -> 699999",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m050",
+   "op": "RVR",
+   "line": 51,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_income_tax_01_normal_example",
+    "test_calculate_income_tax_07_lower_boundary_gross_salary",
+    "test_calculate_income_tax_08_upper_boundary_gross_salary"
+   ]
+  },
+  {
+   "id": "m051",
+   "op": "AOR",
+   "line": 51,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_income_tax_01_normal_example",
+    "test_calculate_income_tax_07_lower_boundary_gross_salary",
+    "test_calculate_income_tax_08_upper_boundary_gross_salary"
+   ]
+  },
+  {
+   "id": "m052",
+   "op": "AOR",
+   "line": 51,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_income_tax_01_normal_example",
+    "test_calculate_income_tax_07_lower_boundary_gross_salary",
+    "test_calculate_income_tax_08_upper_boundary_gross_salary"
+   ]
+  },
+  {
+   "id": "m053",
+   "op": "AOR",
+   "line": 51,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_income_tax_01_normal_example",
+    "test_calculate_income_tax_07_lower_boundary_gross_salary",
+    "test_calculate_income_tax_08_upper_boundary_gross_salary"
+   ]
+  },
+  {
+   "id": "m054",
+   "op": "CRP",
+   "line": 51,
+   "desc": "100000 -> 100001",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_income_tax_01_normal_example",
+    "test_calculate_income_tax_07_lower_boundary_gross_salary",
+    "test_calculate_income_tax_08_upper_boundary_gross_salary"
+   ]
+  },
+  {
+   "id": "m055",
+   "op": "CRP",
+   "line": 51,
+   "desc": "100000 -> 99999",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m056",
+   "op": "CRP",
+   "line": 51,
+   "desc": "0.05 -> 1.05",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_income_tax_01_normal_example",
+    "test_calculate_income_tax_07_lower_boundary_gross_salary",
+    "test_calculate_income_tax_08_upper_boundary_gross_salary"
+   ]
+  },
+  {
+   "id": "m057",
+   "op": "CRP",
+   "line": 51,
+   "desc": "0.05 -> -0.95",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_income_tax_01_normal_example",
+    "test_calculate_income_tax_07_lower_boundary_gross_salary",
+    "test_calculate_income_tax_08_upper_boundary_gross_salary"
+   ]
+  },
+  {
+   "id": "m058",
+   "op": "AOR",
+   "line": 51,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_income_tax_01_normal_example",
+    "test_calculate_income_tax_07_lower_boundary_gross_salary",
+    "test_calculate_income_tax_08_upper_boundary_gross_salary"
+   ]
+  },
+  {
+   "id": "m059",
+   "op": "AOR",
+   "line": 51,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_income_tax_01_normal_example",
+    "test_calculate_income_tax_07_lower_boundary_gross_salary",
+    "test_calculate_income_tax_08_upper_boundary_gross_salary"
+   ]
+  },
+  {
+   "id": "m060",
+   "op": "CRP",
+   "line": 51,
+   "desc": "400000 -> 400001",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_income_tax_07_lower_boundary_gross_salary"
+   ]
+  },
+  {
+   "id": "m061",
+   "op": "CRP",
+   "line": 51,
+   "desc": "400000 -> 399999",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_income_tax_01_normal_example",
+    "test_calculate_income_tax_07_lower_boundary_gross_salary",
+    "test_calculate_income_tax_08_upper_boundary_gross_salary"
+   ]
+  },
+  {
+   "id": "m062",
+   "op": "CRP",
+   "line": 51,
+   "desc": "0.1 -> 1.1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_income_tax_01_normal_example",
+    "test_calculate_income_tax_07_lower_boundary_gross_salary",
+    "test_calculate_income_tax_08_upper_boundary_gross_salary"
+   ]
+  },
+  {
+   "id": "m063",
+   "op": "CRP",
+   "line": 51,
+   "desc": "0.1 -> -0.9",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_income_tax_01_normal_example",
+    "test_calculate_income_tax_07_lower_boundary_gross_salary",
+    "test_calculate_income_tax_08_upper_boundary_gross_salary"
+   ]
+  },
+  {
+   "id": "m064",
+   "op": "CRP",
+   "line": 51,
+   "desc": "12 -> 13",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_income_tax_01_normal_example",
+    "test_calculate_income_tax_07_lower_boundary_gross_salary",
+    "test_calculate_income_tax_08_upper_boundary_gross_salary"
+   ]
+  },
+  {
+   "id": "m065",
+   "op": "CRP",
+   "line": 51,
+   "desc": "12 -> 11",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_income_tax_01_normal_example",
+    "test_calculate_income_tax_07_lower_boundary_gross_salary",
+    "test_calculate_income_tax_08_upper_boundary_gross_salary"
+   ]
+  },
+  {
+   "id": "m066",
+   "op": "CRP",
+   "line": 51,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_income_tax_01_normal_example",
+    "test_calculate_income_tax_07_lower_boundary_gross_salary",
+    "test_calculate_income_tax_08_upper_boundary_gross_salary"
+   ]
+  },
+  {
+   "id": "m067",
+   "op": "CRP",
+   "line": 51,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_income_tax_01_normal_example",
+    "test_calculate_income_tax_07_lower_boundary_gross_salary",
+    "test_calculate_income_tax_08_upper_boundary_gross_salary"
+   ]
+  },
+  {
+   "id": "m068",
+   "op": "RVR",
+   "line": 53,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m069",
+   "op": "AOR",
+   "line": 53,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m070",
+   "op": "AOR",
+   "line": 53,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m071",
+   "op": "AOR",
+   "line": 53,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m072",
+   "op": "AOR",
+   "line": 53,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m073",
+   "op": "CRP",
+   "line": 53,
+   "desc": "100000 -> 100001",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m074",
+   "op": "CRP",
+   "line": 53,
+   "desc": "100000 -> 99999",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m075",
+   "op": "CRP",
+   "line": 53,
+   "desc": "0.05 -> 1.05",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m076",
+   "op": "CRP",
+   "line": 53,
+   "desc": "0.05 -> -0.95",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m077",
+   "op": "AOR",
+   "line": 53,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m078",
+   "op": "CRP",
+   "line": 53,
+   "desc": "300000 -> 300001",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m079",
+   "op": "CRP",
+   "line": 53,
+   "desc": "300000 -> 299999",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m080",
+   "op": "CRP",
+   "line": 53,
+   "desc": "0.1 -> 1.1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m081",
+   "op": "CRP",
+   "line": 53,
+   "desc": "0.1 -> -0.9",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m082",
+   "op": "AOR",
+   "line": 53,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m083",
+   "op": "AOR",
+   "line": 53,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m084",
+   "op": "CRP",
+   "line": 53,
+   "desc": "700000 -> 700001",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m085",
+   "op": "CRP",
+   "line": 53,
+   "desc": "700000 -> 699999",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m086",
+   "op": "CRP",
+   "line": 53,
+   "desc": "0.15 -> 1.15",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m087",
+   "op": "CRP",
+   "line": 53,
+   "desc": "0.15 -> -0.85",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m088",
+   "op": "CRP",
+   "line": 53,
+   "desc": "12 -> 13",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m089",
+   "op": "CRP",
+   "line": 53,
+   "desc": "12 -> 11",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m090",
+   "op": "CRP",
+   "line": 53,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m091",
+   "op": "CRP",
+   "line": 53,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 92
+}

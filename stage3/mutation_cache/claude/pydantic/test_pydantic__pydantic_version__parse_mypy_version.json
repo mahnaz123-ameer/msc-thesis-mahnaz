@@ -1,0 +1,105 @@
+{
+ "key": "0487e56b58697da1baaffcd9c26bbf4cff4a29e9",
+ "module": "claude/pydantic/test_pydantic__pydantic_version__parse_mypy_version.py",
+ "target": "pydantic__pydantic.version__parse_mypy_version",
+ "target_file": "research_projects/pydantic/pydantic/version.py",
+ "function": "parse_mypy_version",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_normal_version": "passed",
+  "test_returns_tuple_of_ints": "passed",
+  "test_version_with_dev_suffix": "passed",
+  "test_version_with_simple_plus_suffix": "passed",
+  "test_two_part_version": "passed",
+  "test_leading_zeros_are_parsed": "passed",
+  "test_single_number": "passed",
+  "test_empty_string_raises_value_error": "passed",
+  "test_non_numeric_part_raises_value_error": "passed",
+  "test_dash_suffix_raises_value_error": "passed",
+  "test_trailing_dot_raises_value_error": "passed",
+  "test_none_raises_attribute_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 113,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_version",
+    "test_returns_tuple_of_ints",
+    "test_version_with_dev_suffix",
+    "test_version_with_simple_plus_suffix",
+    "test_two_part_version",
+    "test_leading_zeros_are_parsed",
+    "test_single_number",
+    "test_empty_string_raises_value_error",
+    "test_non_numeric_part_raises_value_error",
+    "test_dash_suffix_raises_value_error",
+    "test_trailing_dot_raises_value_error",
+    "test_none_raises_attribute_error"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 113,
+   "desc": "'+' -> 'XX+XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_version_with_dev_suffix",
+    "test_version_with_simple_plus_suffix"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 113,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_version",
+    "test_returns_tuple_of_ints",
+    "test_version_with_dev_suffix",
+    "test_version_with_simple_plus_suffix",
+    "test_two_part_version",
+    "test_leading_zeros_are_parsed",
+    "test_single_number"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 113,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_version",
+    "test_returns_tuple_of_ints",
+    "test_version_with_dev_suffix",
+    "test_version_with_simple_plus_suffix",
+    "test_two_part_version",
+    "test_leading_zeros_are_parsed",
+    "test_single_number"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 113,
+   "desc": "'.' -> 'XX.XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_version",
+    "test_returns_tuple_of_ints",
+    "test_version_with_dev_suffix",
+    "test_version_with_simple_plus_suffix",
+    "test_two_part_version",
+    "test_leading_zeros_are_parsed"
+   ]
+  }
+ ],
+ "mutants_generated": 5
+}

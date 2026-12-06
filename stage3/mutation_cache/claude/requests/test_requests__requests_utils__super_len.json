@@ -1,0 +1,753 @@
+{
+ "key": "42e54fc1391133c93437203478c98a9a928c0055",
+ "module": "claude/requests/test_requests__requests_utils__super_len.py",
+ "target": "requests__requests.utils__super_len",
+ "target_file": "research_projects/requests/src/requests/utils.py",
+ "function": "super_len",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_sized_objects[0]": "passed",
+  "test_sized_objects[1]": "passed",
+  "test_sized_objects[2]": "passed",
+  "test_sized_objects[3]": "passed",
+  "test_sized_objects[4]": "passed",
+  "test_sized_objects[5]": "passed",
+  "test_sized_objects[6]": "passed",
+  "test_sized_objects[7]": "passed",
+  "test_unicode_string_uses_utf8_with_urllib3_2": "passed",
+  "test_unicode_string_uses_character_count_with_urllib3_1": "passed",
+  "test_len_attribute": "passed",
+  "test_dunder_len_takes_priority_over_len_attribute": "passed",
+  "test_bytes_io": "passed",
+  "test_string_io": "passed",
+  "test_partially_read_stream_returns_remaining_and_keeps_position": "passed",
+  "test_position_past_end_returns_zero": "passed",
+  "test_binary_file_uses_fstat_without_warning": "passed",
+  "test_partially_read_file": "passed",
+  "test_text_mode_file_warns": "passed",
+  "test_unusable_fileno_returns_zero[0]": "passed",
+  "test_unusable_fileno_returns_zero[1]": "passed",
+  "test_tell_error_with_known_length_returns_zero": "passed",
+  "test_tell_error_with_unknown_length_returns_zero": "passed",
+  "test_seek_error_returns_zero": "passed",
+  "test_tell_without_length_or_seek_returns_zero": "passed",
+  "test_objects_without_length_return_zero[0]": "passed",
+  "test_objects_without_length_return_zero[1]": "passed",
+  "test_objects_without_length_return_zero[2]": "passed",
+  "test_objects_without_length_return_zero[3]": "passed",
+  "test_negative_len_attribute_is_clamped_to_zero": "passed",
+  "test_non_numeric_len_attribute_raises_type_error": "passed",
+  "test_closed_stream_raises_value_error": "passed",
+  "test_unencodable_string_raises_error": "passed",
+  "test_missing_argument_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 162,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_sized_objects[0]",
+    "test_sized_objects[1]",
+    "test_sized_objects[2]",
+    "test_sized_objects[3]",
+    "test_sized_objects[4]",
+    "test_unicode_string_uses_utf8_with_urllib3_2",
+    "test_unicode_string_uses_character_count_with_urllib3_1",
+    "test_len_attribute",
+    "test_dunder_len_takes_priority_over_len_attribute"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 162,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_sized_objects[0]",
+    "test_sized_objects[1]",
+    "test_sized_objects[2]",
+    "test_sized_objects[3]",
+    "test_sized_objects[4]",
+    "test_sized_objects[5]",
+    "test_sized_objects[6]",
+    "test_sized_objects[7]",
+    "test_unicode_string_uses_utf8_with_urllib3_2",
+    "test_unicode_string_uses_character_count_with_urllib3_1",
+    "test_len_attribute",
+    "test_dunder_len_takes_priority_over_len_attribute",
+    "test_unusable_fileno_returns_zero[0]",
+    "test_unusable_fileno_returns_zero[1]",
+    "test_tell_error_with_unknown_length_returns_zero",
+    "test_objects_without_length_return_zero[0]",
+    "test_objects_without_length_return_zero[1]",
+    "test_objects_without_length_return_zero[2]",
+    "test_objects_without_length_return_zero[3]"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 164,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_sized_objects[1]",
+    "test_sized_objects[2]",
+    "test_sized_objects[3]",
+    "test_sized_objects[4]",
+    "test_sized_objects[6]",
+    "test_sized_objects[7]",
+    "test_unicode_string_uses_utf8_with_urllib3_2",
+    "test_unicode_string_uses_character_count_with_urllib3_1",
+    "test_len_attribute",
+    "test_dunder_len_takes_priority_over_len_attribute",
+    "test_bytes_io",
+    "test_string_io",
+    "test_partially_read_stream_returns_remaining_and_keeps_position",
+    "test_position_past_end_returns_zero",
+    "test_binary_file_uses_fstat_without_warning",
+    "test_partially_read_file",
+    "test_text_mode_file_warns",
+    "test_unusable_fileno_returns_zero[0]",
+    "test_unusable_fileno_returns_zero[1]",
+    "test_tell_error_with_known_length_returns_zero",
+    "test_tell_error_with_unknown_length_returns_zero",
+    "test_seek_error_returns_zero",
+    "test_tell_without_length_or_seek_returns_zero",
+    "test_objects_without_length_return_zero[0]",
+    "test_objects_without_length_return_zero[1]",
+    "test_objects_without_length_return_zero[2]",
+    "test_objects_without_length_return_zero[3]",
+    "test_negative_len_attribute_is_clamped_to_zero",
+    "test_non_numeric_len_attribute_raises_type_error",
+    "test_closed_stream_raises_value_error",
+    "test_unencodable_string_raises_error"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "LCR",
+   "line": 164,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_sized_objects[1]",
+    "test_sized_objects[2]",
+    "test_sized_objects[3]",
+    "test_sized_objects[4]",
+    "test_sized_objects[6]",
+    "test_sized_objects[7]",
+    "test_unicode_string_uses_character_count_with_urllib3_1",
+    "test_len_attribute",
+    "test_dunder_len_takes_priority_over_len_attribute",
+    "test_bytes_io",
+    "test_string_io",
+    "test_partially_read_stream_returns_remaining_and_keeps_position",
+    "test_position_past_end_returns_zero",
+    "test_binary_file_uses_fstat_without_warning",
+    "test_partially_read_file",
+    "test_text_mode_file_warns",
+    "test_unusable_fileno_returns_zero[0]",
+    "test_unusable_fileno_returns_zero[1]",
+    "test_tell_error_with_known_length_returns_zero",
+    "test_tell_error_with_unknown_length_returns_zero",
+    "test_seek_error_returns_zero",
+    "test_tell_without_length_or_seek_returns_zero",
+    "test_objects_without_length_return_zero[0]",
+    "test_objects_without_length_return_zero[1]",
+    "test_objects_without_length_return_zero[2]",
+    "test_objects_without_length_return_zero[3]",
+    "test_negative_len_attribute_is_clamped_to_zero",
+    "test_non_numeric_len_attribute_raises_type_error",
+    "test_closed_stream_raises_value_error"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "UOD",
+   "line": 164,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_unicode_string_uses_utf8_with_urllib3_2",
+    "test_unicode_string_uses_character_count_with_urllib3_1",
+    "test_unencodable_string_raises_error"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 167,
+   "desc": "'utf-8' -> 'XXutf-8XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_sized_objects[0]",
+    "test_sized_objects[5]",
+    "test_unicode_string_uses_utf8_with_urllib3_2",
+    "test_unencodable_string_raises_error"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "COI",
+   "line": 169,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_sized_objects[0]",
+    "test_sized_objects[1]",
+    "test_sized_objects[2]",
+    "test_sized_objects[3]",
+    "test_sized_objects[4]",
+    "test_unicode_string_uses_utf8_with_urllib3_2",
+    "test_unicode_string_uses_character_count_with_urllib3_1",
+    "test_len_attribute",
+    "test_dunder_len_takes_priority_over_len_attribute",
+    "test_bytes_io",
+    "test_string_io",
+    "test_partially_read_stream_returns_remaining_and_keeps_position",
+    "test_position_past_end_returns_zero",
+    "test_binary_file_uses_fstat_without_warning",
+    "test_partially_read_file",
+    "test_text_mode_file_warns",
+    "test_unusable_fileno_returns_zero[0]",
+    "test_unusable_fileno_returns_zero[1]",
+    "test_tell_error_with_known_length_returns_zero",
+    "test_tell_error_with_unknown_length_returns_zero",
+    "test_seek_error_returns_zero",
+    "test_tell_without_length_or_seek_returns_zero",
+    "test_objects_without_length_return_zero[0]",
+    "test_objects_without_length_return_zero[1]",
+    "test_objects_without_length_return_zero[2]",
+    "test_objects_without_length_return_zero[3]",
+    "test_negative_len_attribute_is_clamped_to_zero",
+    "test_closed_stream_raises_value_error"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 169,
+   "desc": "'__len__' -> 'XX__len__XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_sized_objects[0]",
+    "test_sized_objects[1]",
+    "test_sized_objects[2]",
+    "test_sized_objects[3]",
+    "test_sized_objects[4]",
+    "test_unicode_string_uses_utf8_with_urllib3_2",
+    "test_unicode_string_uses_character_count_with_urllib3_1",
+    "test_dunder_len_takes_priority_over_len_attribute"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "COI",
+   "line": 172,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_len_attribute",
+    "test_bytes_io",
+    "test_string_io",
+    "test_partially_read_stream_returns_remaining_and_keeps_position",
+    "test_position_past_end_returns_zero",
+    "test_binary_file_uses_fstat_without_warning",
+    "test_partially_read_file",
+    "test_text_mode_file_warns",
+    "test_unusable_fileno_returns_zero[0]",
+    "test_unusable_fileno_returns_zero[1]",
+    "test_tell_error_with_unknown_length_returns_zero",
+    "test_seek_error_returns_zero",
+    "test_tell_without_length_or_seek_returns_zero",
+    "test_objects_without_length_return_zero[0]",
+    "test_objects_without_length_return_zero[1]",
+    "test_objects_without_length_return_zero[2]",
+    "test_objects_without_length_return_zero[3]",
+    "test_non_numeric_len_attribute_raises_type_error",
+    "test_closed_stream_raises_value_error"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 172,
+   "desc": "'len' -> 'XXlenXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_len_attribute",
+    "test_non_numeric_len_attribute_raises_type_error"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "COI",
+   "line": 175,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_binary_file_uses_fstat_without_warning",
+    "test_partially_read_file",
+    "test_text_mode_file_warns"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 175,
+   "desc": "'fileno' -> 'XXfilenoXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_binary_file_uses_fstat_without_warning",
+    "test_partially_read_file",
+    "test_text_mode_file_warns"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "COI",
+   "line": 188,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_binary_file_uses_fstat_without_warning",
+    "test_text_mode_file_warns"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 188,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_binary_file_uses_fstat_without_warning",
+    "test_text_mode_file_warns"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 188,
+   "desc": "'b' -> 'XXbXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_binary_file_uses_fstat_without_warning"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 191,
+   "desc": "\"Requests has determined the content-length for this request using the binary si",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "COI",
+   "line": 201,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_sized_objects[0]",
+    "test_sized_objects[1]",
+    "test_sized_objects[2]",
+    "test_sized_objects[3]",
+    "test_sized_objects[4]",
+    "test_sized_objects[5]",
+    "test_sized_objects[6]",
+    "test_sized_objects[7]",
+    "test_unicode_string_uses_utf8_with_urllib3_2",
+    "test_unicode_string_uses_character_count_with_urllib3_1",
+    "test_len_attribute",
+    "test_dunder_len_takes_priority_over_len_attribute",
+    "test_bytes_io",
+    "test_string_io",
+    "test_partially_read_stream_returns_remaining_and_keeps_position",
+    "test_partially_read_file",
+    "test_unusable_fileno_returns_zero[0]",
+    "test_unusable_fileno_returns_zero[1]",
+    "test_tell_error_with_known_length_returns_zero",
+    "test_objects_without_length_return_zero[0]",
+    "test_objects_without_length_return_zero[1]",
+    "test_objects_without_length_return_zero[2]",
+    "test_objects_without_length_return_zero[3]",
+    "test_negative_len_attribute_is_clamped_to_zero",
+    "test_non_numeric_len_attribute_raises_type_error",
+    "test_closed_stream_raises_value_error"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 201,
+   "desc": "'tell' -> 'XXtellXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_bytes_io",
+    "test_string_io",
+    "test_partially_read_stream_returns_remaining_and_keeps_position",
+    "test_partially_read_file",
+    "test_tell_error_with_known_length_returns_zero",
+    "test_closed_stream_raises_value_error"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "COI",
+   "line": 209,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_tell_error_with_known_length_returns_zero",
+    "test_tell_error_with_unknown_length_returns_zero"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 209,
+   "desc": "IsNot -> Is",
+   "status": "ok",
+   "killed_by": [
+    "test_tell_error_with_known_length_returns_zero",
+    "test_tell_error_with_unknown_length_returns_zero"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "COI",
+   "line": 212,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_bytes_io",
+    "test_string_io",
+    "test_partially_read_stream_returns_remaining_and_keeps_position",
+    "test_binary_file_uses_fstat_without_warning",
+    "test_partially_read_file",
+    "test_text_mode_file_warns",
+    "test_tell_without_length_or_seek_returns_zero"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "LCR",
+   "line": 212,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_tell_without_length_or_seek_returns_zero"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 212,
+   "desc": "'seek' -> 'XXseekXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_bytes_io",
+    "test_string_io",
+    "test_partially_read_stream_returns_remaining_and_keeps_position"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "ROR",
+   "line": 212,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": [
+    "test_bytes_io",
+    "test_string_io",
+    "test_partially_read_stream_returns_remaining_and_keeps_position"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 216,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_bytes_io",
+    "test_string_io",
+    "test_partially_read_stream_returns_remaining_and_keeps_position"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 216,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_bytes_io",
+    "test_string_io",
+    "test_partially_read_stream_returns_remaining_and_keeps_position"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 216,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_bytes_io",
+    "test_string_io",
+    "test_partially_read_stream_returns_remaining_and_keeps_position",
+    "test_position_past_end_returns_zero"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 216,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_bytes_io",
+    "test_string_io",
+    "test_partially_read_stream_returns_remaining_and_keeps_position"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "LCR",
+   "line": 221,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_partially_read_stream_returns_remaining_and_keeps_position",
+    "test_position_past_end_returns_zero"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "CRP",
+   "line": 221,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m030",
+   "op": "CRP",
+   "line": 221,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_bytes_io",
+    "test_string_io"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "CRP",
+   "line": 223,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_seek_error_returns_zero"
+   ]
+  },
+  {
+   "id": "m032",
+   "op": "CRP",
+   "line": 223,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m033",
+   "op": "COI",
+   "line": 225,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_sized_objects[0]",
+    "test_sized_objects[1]",
+    "test_sized_objects[2]",
+    "test_sized_objects[3]",
+    "test_sized_objects[4]",
+    "test_unicode_string_uses_utf8_with_urllib3_2",
+    "test_unicode_string_uses_character_count_with_urllib3_1",
+    "test_len_attribute",
+    "test_dunder_len_takes_priority_over_len_attribute",
+    "test_bytes_io",
+    "test_string_io",
+    "test_partially_read_stream_returns_remaining_and_keeps_position",
+    "test_binary_file_uses_fstat_without_warning",
+    "test_partially_read_file",
+    "test_text_mode_file_warns",
+    "test_unusable_fileno_returns_zero[0]",
+    "test_unusable_fileno_returns_zero[1]",
+    "test_tell_error_with_unknown_length_returns_zero",
+    "test_tell_without_length_or_seek_returns_zero",
+    "test_objects_without_length_return_zero[0]",
+    "test_objects_without_length_return_zero[1]",
+    "test_objects_without_length_return_zero[2]",
+    "test_objects_without_length_return_zero[3]",
+    "test_non_numeric_len_attribute_raises_type_error"
+   ]
+  },
+  {
+   "id": "m034",
+   "op": "ROR",
+   "line": 225,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": [
+    "test_sized_objects[0]",
+    "test_sized_objects[1]",
+    "test_sized_objects[2]",
+    "test_sized_objects[3]",
+    "test_sized_objects[4]",
+    "test_unicode_string_uses_utf8_with_urllib3_2",
+    "test_unicode_string_uses_character_count_with_urllib3_1",
+    "test_len_attribute",
+    "test_dunder_len_takes_priority_over_len_attribute",
+    "test_bytes_io",
+    "test_string_io",
+    "test_partially_read_stream_returns_remaining_and_keeps_position",
+    "test_binary_file_uses_fstat_without_warning",
+    "test_partially_read_file",
+    "test_text_mode_file_warns",
+    "test_unusable_fileno_returns_zero[0]",
+    "test_unusable_fileno_returns_zero[1]",
+    "test_tell_error_with_unknown_length_returns_zero",
+    "test_tell_without_length_or_seek_returns_zero",
+    "test_objects_without_length_return_zero[0]",
+    "test_objects_without_length_return_zero[1]",
+    "test_objects_without_length_return_zero[2]",
+    "test_objects_without_length_return_zero[3]",
+    "test_non_numeric_len_attribute_raises_type_error"
+   ]
+  },
+  {
+   "id": "m035",
+   "op": "CRP",
+   "line": 226,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_unusable_fileno_returns_zero[0]",
+    "test_unusable_fileno_returns_zero[1]",
+    "test_tell_error_with_unknown_length_returns_zero",
+    "test_objects_without_length_return_zero[0]",
+    "test_objects_without_length_return_zero[1]",
+    "test_objects_without_length_return_zero[2]",
+    "test_objects_without_length_return_zero[3]"
+   ]
+  },
+  {
+   "id": "m036",
+   "op": "CRP",
+   "line": 226,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m037",
+   "op": "RVR",
+   "line": 228,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_sized_objects[0]",
+    "test_sized_objects[1]",
+    "test_sized_objects[2]",
+    "test_sized_objects[3]",
+    "test_sized_objects[4]",
+    "test_sized_objects[5]",
+    "test_sized_objects[6]",
+    "test_sized_objects[7]",
+    "test_unicode_string_uses_utf8_with_urllib3_2",
+    "test_unicode_string_uses_character_count_with_urllib3_1",
+    "test_len_attribute",
+    "test_dunder_len_takes_priority_over_len_attribute",
+    "test_bytes_io",
+    "test_string_io",
+    "test_partially_read_stream_returns_remaining_and_keeps_position",
+    "test_position_past_end_returns_zero",
+    "test_binary_file_uses_fstat_without_warning",
+    "test_partially_read_file",
+    "test_text_mode_file_warns",
+    "test_unusable_fileno_returns_zero[0]",
+    "test_unusable_fileno_returns_zero[1]",
+    "test_tell_error_with_known_length_returns_zero",
+    "test_tell_error_with_unknown_length_returns_zero",
+    "test_seek_error_returns_zero",
+    "test_tell_without_length_or_seek_returns_zero",
+    "test_objects_without_length_return_zero[0]",
+    "test_objects_without_length_return_zero[1]",
+    "test_objects_without_length_return_zero[2]",
+    "test_objects_without_length_return_zero[3]",
+    "test_negative_len_attribute_is_clamped_to_zero",
+    "test_non_numeric_len_attribute_raises_type_error"
+   ]
+  },
+  {
+   "id": "m038",
+   "op": "CRP",
+   "line": 228,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_sized_objects[5]",
+    "test_sized_objects[6]",
+    "test_sized_objects[7]",
+    "test_position_past_end_returns_zero",
+    "test_unusable_fileno_returns_zero[0]",
+    "test_unusable_fileno_returns_zero[1]",
+    "test_tell_error_with_known_length_returns_zero",
+    "test_tell_error_with_unknown_length_returns_zero",
+    "test_seek_error_returns_zero",
+    "test_tell_without_length_or_seek_returns_zero",
+    "test_objects_without_length_return_zero[0]",
+    "test_objects_without_length_return_zero[1]",
+    "test_objects_without_length_return_zero[2]",
+    "test_objects_without_length_return_zero[3]",
+    "test_negative_len_attribute_is_clamped_to_zero"
+   ]
+  },
+  {
+   "id": "m039",
+   "op": "CRP",
+   "line": 228,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_position_past_end_returns_zero",
+    "test_tell_without_length_or_seek_returns_zero",
+    "test_negative_len_attribute_is_clamped_to_zero"
+   ]
+  },
+  {
+   "id": "m040",
+   "op": "AOR",
+   "line": 228,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_partially_read_stream_returns_remaining_and_keeps_position",
+    "test_position_past_end_returns_zero",
+    "test_partially_read_file",
+    "test_tell_error_with_known_length_returns_zero",
+    "test_tell_without_length_or_seek_returns_zero"
+   ]
+  }
+ ],
+ "mutants_generated": 41
+}

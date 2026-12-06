@@ -1,0 +1,137 @@
+{
+ "key": "47a8f45bed687b51ee2eaf40e8e3b168d3079bd6",
+ "module": "gemini/04_ecommerce_system/test_04_ecommerce_system__seller__reinstate_seller.py",
+ "target": "04_ecommerce_system__seller__reinstate_seller",
+ "target_file": "research_projects/04_ecommerce_system/seller.py",
+ "function": "reinstate_seller",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_reinstate_seller_success": "passed",
+  "test_reinstate_seller_already_active": "passed",
+  "test_reinstate_seller_not_found": "passed",
+  "test_reinstate_seller_empty_dictionary": "passed",
+  "test_reinstate_seller_none_id": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 112,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_reinstate_seller_success",
+    "test_reinstate_seller_already_active",
+    "test_reinstate_seller_not_found",
+    "test_reinstate_seller_empty_dictionary",
+    "test_reinstate_seller_none_id"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 112,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_reinstate_seller_success",
+    "test_reinstate_seller_already_active",
+    "test_reinstate_seller_not_found",
+    "test_reinstate_seller_empty_dictionary",
+    "test_reinstate_seller_none_id"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 113,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_reinstate_seller_not_found",
+    "test_reinstate_seller_empty_dictionary",
+    "test_reinstate_seller_none_id"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 113,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_reinstate_seller_not_found",
+    "test_reinstate_seller_empty_dictionary",
+    "test_reinstate_seller_none_id"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 113,
+   "desc": "'Seller not found' -> 'XXSeller not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_reinstate_seller_not_found",
+    "test_reinstate_seller_empty_dictionary",
+    "test_reinstate_seller_none_id"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 114,
+   "desc": "'active' -> 'XXactiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_reinstate_seller_success"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 114,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_reinstate_seller_success",
+    "test_reinstate_seller_already_active"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 115,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_reinstate_seller_success",
+    "test_reinstate_seller_already_active"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 115,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_reinstate_seller_success",
+    "test_reinstate_seller_already_active"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 115,
+   "desc": "'Seller reinstated' -> 'XXSeller reinstatedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_reinstate_seller_success",
+    "test_reinstate_seller_already_active"
+   ]
+  }
+ ],
+ "mutants_generated": 10
+}

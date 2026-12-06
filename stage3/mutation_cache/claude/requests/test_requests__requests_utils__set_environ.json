@@ -1,0 +1,112 @@
+{
+ "key": "a5d635b510e99e58d85a645984262b9369740af5",
+ "module": "claude/requests/test_requests__requests_utils__set_environ.py",
+ "target": "requests__requests.utils__set_environ",
+ "target_file": "research_projects/requests/src/requests/utils.py",
+ "function": "set_environ",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_sets_value_inside_context": "passed",
+  "test_removes_variable_after_if_not_previously_set": "passed",
+  "test_restores_previous_value": "passed",
+  "test_none_value_does_nothing": "passed",
+  "test_none_value_with_unset_variable": "passed",
+  "test_empty_string_value": "passed",
+  "test_restores_on_exception": "passed",
+  "test_removes_on_exception_when_unset": "passed",
+  "test_yields_none": "passed",
+  "test_nested_contexts": "passed",
+  "test_non_string_value_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "ROR",
+   "line": 795,
+   "desc": "IsNot -> Is",
+   "status": "ok",
+   "killed_by": [
+    "test_sets_value_inside_context",
+    "test_restores_previous_value",
+    "test_none_value_does_nothing",
+    "test_none_value_with_unset_variable",
+    "test_empty_string_value",
+    "test_nested_contexts",
+    "test_non_string_value_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "COI",
+   "line": 797,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_sets_value_inside_context",
+    "test_removes_variable_after_if_not_previously_set",
+    "test_restores_previous_value",
+    "test_none_value_does_nothing",
+    "test_none_value_with_unset_variable",
+    "test_empty_string_value",
+    "test_restores_on_exception",
+    "test_removes_on_exception_when_unset",
+    "test_yields_none",
+    "test_nested_contexts",
+    "test_non_string_value_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 803,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_removes_variable_after_if_not_previously_set",
+    "test_restores_previous_value",
+    "test_none_value_does_nothing",
+    "test_none_value_with_unset_variable",
+    "test_empty_string_value",
+    "test_restores_on_exception",
+    "test_removes_on_exception_when_unset",
+    "test_nested_contexts"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "COI",
+   "line": 804,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_sets_value_inside_context",
+    "test_removes_variable_after_if_not_previously_set",
+    "test_restores_previous_value",
+    "test_empty_string_value",
+    "test_restores_on_exception",
+    "test_removes_on_exception_when_unset",
+    "test_yields_none",
+    "test_nested_contexts"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 804,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": [
+    "test_sets_value_inside_context",
+    "test_removes_variable_after_if_not_previously_set",
+    "test_restores_previous_value",
+    "test_empty_string_value",
+    "test_restores_on_exception",
+    "test_removes_on_exception_when_unset",
+    "test_yields_none",
+    "test_nested_contexts"
+   ]
+  }
+ ],
+ "mutants_generated": 5
+}

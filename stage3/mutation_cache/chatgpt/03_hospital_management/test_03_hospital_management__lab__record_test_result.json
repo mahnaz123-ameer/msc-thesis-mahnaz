@@ -1,0 +1,205 @@
+{
+ "key": "cb1796bb088e0bfee3a4684a329fc5274c12a286",
+ "module": "chatgpt/03_hospital_management/test_03_hospital_management__lab__record_test_result.py",
+ "target": "03_hospital_management__lab__record_test_result",
+ "target_file": "research_projects/03_hospital_management/lab.py",
+ "function": "record_test_result",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_record_test_result_01_normal_example": "passed",
+  "test_record_test_result_02_empty_lab_orders": "passed",
+  "test_record_test_result_03_none_input_lab_orders": "passed",
+  "test_record_test_result_04_unmatched_key_lab_orders": "passed",
+  "test_record_test_result_05_empty_string_order_id": "passed",
+  "test_record_test_result_06_missing_value_order_id": "passed",
+  "test_record_test_result_07_none_input_order_id": "passed",
+  "test_record_test_result_08_alternate_value_order_id": "passed",
+  "test_record_test_result_09_empty_string_test_name": "passed",
+  "test_record_test_result_10_missing_value_test_name": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 22,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_record_test_result_02_empty_lab_orders",
+    "test_record_test_result_04_unmatched_key_lab_orders",
+    "test_record_test_result_05_empty_string_order_id",
+    "test_record_test_result_06_missing_value_order_id",
+    "test_record_test_result_07_none_input_order_id",
+    "test_record_test_result_08_alternate_value_order_id"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 22,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_record_test_result_02_empty_lab_orders",
+    "test_record_test_result_04_unmatched_key_lab_orders",
+    "test_record_test_result_05_empty_string_order_id",
+    "test_record_test_result_06_missing_value_order_id",
+    "test_record_test_result_07_none_input_order_id",
+    "test_record_test_result_08_alternate_value_order_id"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 23,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_record_test_result_02_empty_lab_orders",
+    "test_record_test_result_04_unmatched_key_lab_orders",
+    "test_record_test_result_05_empty_string_order_id",
+    "test_record_test_result_06_missing_value_order_id",
+    "test_record_test_result_07_none_input_order_id",
+    "test_record_test_result_08_alternate_value_order_id"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 23,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 23,
+   "desc": "'Order not found' -> 'XXOrder not foundXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 24,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 24,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 24,
+   "desc": "'tests' -> 'XXtestsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_record_test_result_01_normal_example",
+    "test_record_test_result_09_empty_string_test_name",
+    "test_record_test_result_10_missing_value_test_name"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "RVR",
+   "line": 25,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_record_test_result_01_normal_example",
+    "test_record_test_result_09_empty_string_test_name",
+    "test_record_test_result_10_missing_value_test_name"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 25,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 25,
+   "desc": "'Test not in order' -> 'XXTest not in orderXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 27,
+   "desc": "'results' -> 'XXresultsXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 28,
+   "desc": "'value' -> 'XXvalueXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 28,
+   "desc": "'unit' -> 'XXunitXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 29,
+   "desc": "'reference_range' -> 'XXreference_rangeXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 29,
+   "desc": "'is_normal' -> 'XXis_normalXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "RVR",
+   "line": 31,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 31,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 31,
+   "desc": "'Result recorded' -> 'XXResult recordedXX'",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 19
+}

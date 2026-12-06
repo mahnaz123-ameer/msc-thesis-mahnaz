@@ -1,0 +1,183 @@
+{
+ "key": "ef225928c8f2f6cfacf38d983e525cad21256124",
+ "module": "gemini/black/test_black__black_files__parse_pyproject_toml.py",
+ "target": "black__black.files__parse_pyproject_toml",
+ "target_file": "research_projects/black/src/black/files.py",
+ "function": "parse_pyproject_toml",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_parse_pyproject_toml_basic": "passed",
+  "test_parse_pyproject_toml_infers_target_version": "passed",
+  "test_parse_pyproject_toml_explicit_target_version_preserved": "passed",
+  "test_parse_pyproject_toml_empty_tool_black": "passed",
+  "test_parse_pyproject_toml_non_table_tool_black_raises": "passed",
+  "test_parse_pyproject_toml_missing_file_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 140,
+   "desc": "'tool' -> 'XXtoolXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_parse_pyproject_toml_basic",
+    "test_parse_pyproject_toml_explicit_target_version_preserved",
+    "test_parse_pyproject_toml_non_table_tool_black_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 140,
+   "desc": "'black' -> 'XXblackXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_parse_pyproject_toml_basic",
+    "test_parse_pyproject_toml_explicit_target_version_preserved",
+    "test_parse_pyproject_toml_non_table_tool_black_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "UOD",
+   "line": 141,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_parse_pyproject_toml_basic",
+    "test_parse_pyproject_toml_infers_target_version",
+    "test_parse_pyproject_toml_explicit_target_version_preserved",
+    "test_parse_pyproject_toml_empty_tool_black",
+    "test_parse_pyproject_toml_non_table_tool_black_raises"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 142,
+   "desc": "'Config key tool.black must be a table' -> 'XXConfig key tool.black must be a ta",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 143,
+   "desc": "'--' -> 'XX--XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 143,
+   "desc": "'' -> 'XXXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 143,
+   "desc": "'-' -> 'XX-XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_parse_pyproject_toml_basic",
+    "test_parse_pyproject_toml_explicit_target_version_preserved"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 143,
+   "desc": "'_' -> 'XX_XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_parse_pyproject_toml_basic",
+    "test_parse_pyproject_toml_explicit_target_version_preserved"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "COI",
+   "line": 145,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_parse_pyproject_toml_infers_target_version",
+    "test_parse_pyproject_toml_explicit_target_version_preserved"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 145,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_parse_pyproject_toml_infers_target_version",
+    "test_parse_pyproject_toml_explicit_target_version_preserved"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 145,
+   "desc": "'target_version' -> 'XXtarget_versionXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_parse_pyproject_toml_explicit_target_version_preserved"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "COI",
+   "line": 147,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_parse_pyproject_toml_basic",
+    "test_parse_pyproject_toml_infers_target_version",
+    "test_parse_pyproject_toml_empty_tool_black"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 147,
+   "desc": "IsNot -> Is",
+   "status": "ok",
+   "killed_by": [
+    "test_parse_pyproject_toml_basic",
+    "test_parse_pyproject_toml_infers_target_version",
+    "test_parse_pyproject_toml_empty_tool_black"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 148,
+   "desc": "'target_version' -> 'XXtarget_versionXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_parse_pyproject_toml_infers_target_version"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "RVR",
+   "line": 150,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_parse_pyproject_toml_basic",
+    "test_parse_pyproject_toml_infers_target_version",
+    "test_parse_pyproject_toml_explicit_target_version_preserved",
+    "test_parse_pyproject_toml_empty_tool_black"
+   ]
+  }
+ ],
+ "mutants_generated": 15
+}

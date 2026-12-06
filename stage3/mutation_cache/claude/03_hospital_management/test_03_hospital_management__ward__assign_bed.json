@@ -1,0 +1,479 @@
+{
+ "key": "7d4684665ab59d07c8a8366f6c9939d08c056b3d",
+ "module": "claude/03_hospital_management/test_03_hospital_management__ward__assign_bed.py",
+ "target": "03_hospital_management__ward__assign_bed",
+ "target_file": "research_projects/03_hospital_management/ward.py",
+ "function": "assign_bed",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_assign_success": "passed",
+  "test_fill_to_capacity": "passed",
+  "test_ward_not_found": "passed",
+  "test_inactive_ward": "passed",
+  "test_full_ward": "passed",
+  "test_full_checked_before_duplicate": "passed",
+  "test_duplicate_patient": "passed",
+  "test_inactive_checked_before_capacity": "passed",
+  "test_over_capacity_state": "passed",
+  "test_empty_wards": "passed",
+  "test_other_wards_unchanged": "passed",
+  "test_missing_active_key_raises": "passed",
+  "test_none_wards_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 23,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_success",
+    "test_fill_to_capacity",
+    "test_ward_not_found",
+    "test_inactive_ward",
+    "test_full_ward",
+    "test_full_checked_before_duplicate",
+    "test_duplicate_patient",
+    "test_inactive_checked_before_capacity",
+    "test_over_capacity_state",
+    "test_empty_wards",
+    "test_missing_active_key_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 23,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_success",
+    "test_fill_to_capacity",
+    "test_ward_not_found",
+    "test_inactive_ward",
+    "test_full_ward",
+    "test_full_checked_before_duplicate",
+    "test_duplicate_patient",
+    "test_inactive_checked_before_capacity",
+    "test_over_capacity_state",
+    "test_empty_wards",
+    "test_missing_active_key_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 24,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_ward_not_found",
+    "test_empty_wards"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 24,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_ward_not_found",
+    "test_empty_wards"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 24,
+   "desc": "'Ward not found' -> 'XXWard not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_ward_not_found",
+    "test_empty_wards"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "UOD",
+   "line": 25,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_success",
+    "test_fill_to_capacity",
+    "test_inactive_ward",
+    "test_full_ward",
+    "test_full_checked_before_duplicate",
+    "test_duplicate_patient",
+    "test_inactive_checked_before_capacity",
+    "test_over_capacity_state"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 25,
+   "desc": "'active' -> 'XXactiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_success",
+    "test_fill_to_capacity",
+    "test_inactive_ward",
+    "test_full_ward",
+    "test_full_checked_before_duplicate",
+    "test_duplicate_patient",
+    "test_inactive_checked_before_capacity",
+    "test_over_capacity_state",
+    "test_other_wards_unchanged"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 26,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_inactive_ward",
+    "test_inactive_checked_before_capacity"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 26,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_inactive_ward",
+    "test_inactive_checked_before_capacity"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 26,
+   "desc": "'Ward is not active' -> 'XXWard is not activeXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_inactive_ward",
+    "test_inactive_checked_before_capacity"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "COI",
+   "line": 27,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_success",
+    "test_fill_to_capacity",
+    "test_full_ward",
+    "test_full_checked_before_duplicate",
+    "test_duplicate_patient",
+    "test_over_capacity_state"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 27,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_success",
+    "test_fill_to_capacity",
+    "test_full_ward",
+    "test_full_checked_before_duplicate",
+    "test_duplicate_patient",
+    "test_over_capacity_state"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 27,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_success",
+    "test_fill_to_capacity",
+    "test_duplicate_patient",
+    "test_over_capacity_state"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 27,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_fill_to_capacity",
+    "test_full_ward",
+    "test_full_checked_before_duplicate"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 27,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_over_capacity_state"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 27,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_success",
+    "test_fill_to_capacity",
+    "test_full_ward",
+    "test_full_checked_before_duplicate",
+    "test_duplicate_patient"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 27,
+   "desc": "'occupied_beds' -> 'XXoccupied_bedsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_success",
+    "test_fill_to_capacity",
+    "test_full_ward",
+    "test_full_checked_before_duplicate",
+    "test_duplicate_patient",
+    "test_over_capacity_state",
+    "test_other_wards_unchanged"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 27,
+   "desc": "'total_beds' -> 'XXtotal_bedsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_success",
+    "test_fill_to_capacity",
+    "test_full_ward",
+    "test_full_checked_before_duplicate",
+    "test_duplicate_patient",
+    "test_over_capacity_state",
+    "test_other_wards_unchanged"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "RVR",
+   "line": 28,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_fill_to_capacity",
+    "test_full_ward",
+    "test_full_checked_before_duplicate",
+    "test_over_capacity_state"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 28,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_fill_to_capacity",
+    "test_full_ward",
+    "test_full_checked_before_duplicate",
+    "test_over_capacity_state"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 28,
+   "desc": "'No beds available' -> 'XXNo beds availableXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_fill_to_capacity",
+    "test_full_ward",
+    "test_full_checked_before_duplicate",
+    "test_over_capacity_state"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "COI",
+   "line": 29,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_success",
+    "test_fill_to_capacity",
+    "test_duplicate_patient"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "ROR",
+   "line": 29,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_success",
+    "test_fill_to_capacity",
+    "test_duplicate_patient"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 29,
+   "desc": "'patients' -> 'XXpatientsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_success",
+    "test_fill_to_capacity",
+    "test_duplicate_patient",
+    "test_other_wards_unchanged"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "RVR",
+   "line": 30,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_duplicate_patient"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 30,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_duplicate_patient"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 30,
+   "desc": "'Patient already in this ward' -> 'XXPatient already in this wardXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_duplicate_patient"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 31,
+   "desc": "'patients' -> 'XXpatientsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_success",
+    "test_fill_to_capacity",
+    "test_duplicate_patient",
+    "test_other_wards_unchanged"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "ASR",
+   "line": 32,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_success",
+    "test_fill_to_capacity",
+    "test_duplicate_patient"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "CRP",
+   "line": 32,
+   "desc": "'occupied_beds' -> 'XXoccupied_bedsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_success",
+    "test_fill_to_capacity",
+    "test_duplicate_patient",
+    "test_other_wards_unchanged"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "CRP",
+   "line": 32,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_success",
+    "test_fill_to_capacity",
+    "test_duplicate_patient"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "CRP",
+   "line": 32,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_success",
+    "test_fill_to_capacity",
+    "test_duplicate_patient"
+   ]
+  },
+  {
+   "id": "m032",
+   "op": "RVR",
+   "line": 33,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_success",
+    "test_fill_to_capacity"
+   ]
+  },
+  {
+   "id": "m033",
+   "op": "CRP",
+   "line": 33,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_success",
+    "test_fill_to_capacity"
+   ]
+  },
+  {
+   "id": "m034",
+   "op": "CRP",
+   "line": 33,
+   "desc": "'Bed assigned' -> 'XXBed assignedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_assign_success"
+   ]
+  }
+ ],
+ "mutants_generated": 35
+}

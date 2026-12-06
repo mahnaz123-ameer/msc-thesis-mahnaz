@@ -1,0 +1,376 @@
+{
+ "key": "d1db67d639b748cd7e452211cae8e9b86d1ff46c",
+ "module": "gemini/01_university_management/test_01_university_management__examination__record_result.py",
+ "target": "01_university_management__examination__record_result",
+ "target_file": "research_projects/01_university_management/examination.py",
+ "function": "record_result",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_record_result_success": "passed",
+  "test_record_result_overwrite_existing": "passed",
+  "test_record_result_exam_not_found": "passed",
+  "test_record_result_invalid_marks_out_of_bounds[0]": "passed",
+  "test_record_result_invalid_marks_out_of_bounds[1]": "passed",
+  "test_record_result_invalid_marks_out_of_bounds[2]": "passed",
+  "test_record_result_invalid_marks_out_of_bounds[3]": "passed",
+  "test_record_result_boundary_marks[0]": "passed",
+  "test_record_result_boundary_marks[1]": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 33,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_record_result_success",
+    "test_record_result_overwrite_existing",
+    "test_record_result_exam_not_found",
+    "test_record_result_invalid_marks_out_of_bounds[0]",
+    "test_record_result_invalid_marks_out_of_bounds[1]",
+    "test_record_result_invalid_marks_out_of_bounds[2]",
+    "test_record_result_invalid_marks_out_of_bounds[3]",
+    "test_record_result_boundary_marks[0]",
+    "test_record_result_boundary_marks[1]"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 33,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_record_result_success",
+    "test_record_result_overwrite_existing",
+    "test_record_result_exam_not_found",
+    "test_record_result_invalid_marks_out_of_bounds[0]",
+    "test_record_result_invalid_marks_out_of_bounds[1]",
+    "test_record_result_invalid_marks_out_of_bounds[2]",
+    "test_record_result_invalid_marks_out_of_bounds[3]",
+    "test_record_result_boundary_marks[0]",
+    "test_record_result_boundary_marks[1]"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 34,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_record_result_exam_not_found"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 34,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_record_result_exam_not_found"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 34,
+   "desc": "'Exam not found' -> 'XXExam not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_record_result_exam_not_found"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 35,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_record_result_success",
+    "test_record_result_overwrite_existing",
+    "test_record_result_invalid_marks_out_of_bounds[0]",
+    "test_record_result_invalid_marks_out_of_bounds[1]",
+    "test_record_result_invalid_marks_out_of_bounds[2]",
+    "test_record_result_invalid_marks_out_of_bounds[3]",
+    "test_record_result_boundary_marks[0]",
+    "test_record_result_boundary_marks[1]"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "LCR",
+   "line": 35,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_record_result_invalid_marks_out_of_bounds[0]",
+    "test_record_result_invalid_marks_out_of_bounds[1]",
+    "test_record_result_invalid_marks_out_of_bounds[2]",
+    "test_record_result_invalid_marks_out_of_bounds[3]"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 35,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_record_result_boundary_marks[0]"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 35,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_record_result_success",
+    "test_record_result_overwrite_existing",
+    "test_record_result_invalid_marks_out_of_bounds[0]",
+    "test_record_result_invalid_marks_out_of_bounds[2]",
+    "test_record_result_boundary_marks[1]"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 35,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_record_result_success",
+    "test_record_result_overwrite_existing",
+    "test_record_result_invalid_marks_out_of_bounds[0]",
+    "test_record_result_invalid_marks_out_of_bounds[2]",
+    "test_record_result_boundary_marks[0]",
+    "test_record_result_boundary_marks[1]"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 35,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_record_result_invalid_marks_out_of_bounds[0]",
+    "test_record_result_invalid_marks_out_of_bounds[2]",
+    "test_record_result_boundary_marks[0]"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 35,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_record_result_success",
+    "test_record_result_overwrite_existing",
+    "test_record_result_boundary_marks[1]"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 35,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_record_result_boundary_marks[0]"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 35,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_record_result_invalid_marks_out_of_bounds[0]"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 35,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_record_result_success",
+    "test_record_result_overwrite_existing",
+    "test_record_result_invalid_marks_out_of_bounds[1]",
+    "test_record_result_invalid_marks_out_of_bounds[3]",
+    "test_record_result_boundary_marks[0]"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 35,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_record_result_success",
+    "test_record_result_overwrite_existing",
+    "test_record_result_invalid_marks_out_of_bounds[1]",
+    "test_record_result_invalid_marks_out_of_bounds[3]",
+    "test_record_result_boundary_marks[0]",
+    "test_record_result_boundary_marks[1]"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "ROR",
+   "line": 35,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_record_result_boundary_marks[1]"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 35,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_record_result_invalid_marks_out_of_bounds[1]",
+    "test_record_result_invalid_marks_out_of_bounds[3]",
+    "test_record_result_boundary_marks[1]"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 35,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_record_result_success",
+    "test_record_result_overwrite_existing",
+    "test_record_result_boundary_marks[0]"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 35,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_record_result_invalid_marks_out_of_bounds[1]"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 35,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_record_result_boundary_marks[1]"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "RVR",
+   "line": 36,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_record_result_invalid_marks_out_of_bounds[0]",
+    "test_record_result_invalid_marks_out_of_bounds[1]",
+    "test_record_result_invalid_marks_out_of_bounds[2]",
+    "test_record_result_invalid_marks_out_of_bounds[3]"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 36,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_record_result_invalid_marks_out_of_bounds[0]",
+    "test_record_result_invalid_marks_out_of_bounds[1]",
+    "test_record_result_invalid_marks_out_of_bounds[2]",
+    "test_record_result_invalid_marks_out_of_bounds[3]"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 36,
+   "desc": "'Marks must be between 0 and 100' -> 'XXMarks must be between 0 and 100XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_record_result_invalid_marks_out_of_bounds[0]",
+    "test_record_result_invalid_marks_out_of_bounds[1]",
+    "test_record_result_invalid_marks_out_of_bounds[2]",
+    "test_record_result_invalid_marks_out_of_bounds[3]"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 37,
+   "desc": "'results' -> 'XXresultsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_record_result_success",
+    "test_record_result_overwrite_existing",
+    "test_record_result_boundary_marks[0]",
+    "test_record_result_boundary_marks[1]"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "RVR",
+   "line": 38,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_record_result_success",
+    "test_record_result_overwrite_existing",
+    "test_record_result_boundary_marks[0]",
+    "test_record_result_boundary_marks[1]"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 38,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_record_result_success",
+    "test_record_result_overwrite_existing",
+    "test_record_result_boundary_marks[0]",
+    "test_record_result_boundary_marks[1]"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 38,
+   "desc": "'Result recorded' -> 'XXResult recordedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_record_result_success",
+    "test_record_result_overwrite_existing",
+    "test_record_result_boundary_marks[0]",
+    "test_record_result_boundary_marks[1]"
+   ]
+  }
+ ],
+ "mutants_generated": 28
+}

@@ -1,0 +1,172 @@
+{
+ "key": "11c12e0dcca00ebac826b2a04054ce05ce5c9719",
+ "module": "chatgpt/02_banking_system/test_02_banking_system__account__unfreeze_account.py",
+ "target": "02_banking_system__account__unfreeze_account",
+ "target_file": "research_projects/02_banking_system/account.py",
+ "function": "unfreeze_account",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_unfreeze_account_01_normal_example": "passed",
+  "test_unfreeze_account_02_empty_accounts": "passed",
+  "test_unfreeze_account_03_none_input_accounts": "passed",
+  "test_unfreeze_account_04_unmatched_key_accounts": "passed",
+  "test_unfreeze_account_05_empty_string_account_id": "passed",
+  "test_unfreeze_account_06_missing_value_account_id": "passed",
+  "test_unfreeze_account_07_none_input_account_id": "passed",
+  "test_unfreeze_account_08_alternate_value_account_id": "passed",
+  "test_unfreeze_account_09_combined_boundary_inputs": "passed",
+  "test_unfreeze_account_10_combined_boundary_inputs": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 54,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_unfreeze_account_02_empty_accounts",
+    "test_unfreeze_account_04_unmatched_key_accounts",
+    "test_unfreeze_account_05_empty_string_account_id",
+    "test_unfreeze_account_06_missing_value_account_id",
+    "test_unfreeze_account_07_none_input_account_id",
+    "test_unfreeze_account_08_alternate_value_account_id",
+    "test_unfreeze_account_09_combined_boundary_inputs"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 54,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_unfreeze_account_02_empty_accounts",
+    "test_unfreeze_account_04_unmatched_key_accounts",
+    "test_unfreeze_account_05_empty_string_account_id",
+    "test_unfreeze_account_06_missing_value_account_id",
+    "test_unfreeze_account_07_none_input_account_id",
+    "test_unfreeze_account_08_alternate_value_account_id",
+    "test_unfreeze_account_09_combined_boundary_inputs"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 55,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_unfreeze_account_02_empty_accounts",
+    "test_unfreeze_account_04_unmatched_key_accounts",
+    "test_unfreeze_account_05_empty_string_account_id",
+    "test_unfreeze_account_06_missing_value_account_id",
+    "test_unfreeze_account_07_none_input_account_id",
+    "test_unfreeze_account_08_alternate_value_account_id",
+    "test_unfreeze_account_09_combined_boundary_inputs"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 55,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 55,
+   "desc": "'Account not found' -> 'XXAccount not foundXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "UOD",
+   "line": 56,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 56,
+   "desc": "'frozen' -> 'XXfrozenXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_unfreeze_account_01_normal_example"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 57,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 57,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 57,
+   "desc": "'Account is not frozen' -> 'XXAccount is not frozenXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 58,
+   "desc": "'frozen' -> 'XXfrozenXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 58,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "RVR",
+   "line": 59,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_unfreeze_account_01_normal_example"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 59,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 59,
+   "desc": "'Account unfrozen' -> 'XXAccount unfrozenXX'",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 15
+}

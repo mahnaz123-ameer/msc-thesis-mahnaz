@@ -1,0 +1,112 @@
+{
+ "key": "7f0bd97988c0331777283d563d49f70d0e99ea9f",
+ "module": "chatgpt/05_ride_sharing/test_05_ride_sharing__safety__stop_trip_sharing.py",
+ "target": "05_ride_sharing__safety__stop_trip_sharing",
+ "target_file": "research_projects/05_ride_sharing/safety.py",
+ "function": "stop_trip_sharing",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_stop_trip_sharing_case_1": "passed",
+  "test_stop_trip_sharing_case_2": "passed",
+  "test_stop_trip_sharing_case_3": "passed",
+  "test_stop_trip_sharing_case_4": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 66,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_stop_trip_sharing_case_2",
+    "test_stop_trip_sharing_case_3",
+    "test_stop_trip_sharing_case_4"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 66,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_stop_trip_sharing_case_2",
+    "test_stop_trip_sharing_case_3",
+    "test_stop_trip_sharing_case_4"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 67,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_stop_trip_sharing_case_2",
+    "test_stop_trip_sharing_case_3",
+    "test_stop_trip_sharing_case_4"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 67,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 67,
+   "desc": "'No active trip sharing' -> 'XXNo active trip sharingXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 68,
+   "desc": "'active' -> 'XXactiveXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 68,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 69,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_stop_trip_sharing_case_1"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 69,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 69,
+   "desc": "'Trip sharing stopped' -> 'XXTrip sharing stoppedXX'",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 10
+}

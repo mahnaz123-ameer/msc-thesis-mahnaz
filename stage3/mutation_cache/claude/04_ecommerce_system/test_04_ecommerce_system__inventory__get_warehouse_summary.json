@@ -1,0 +1,75 @@
+{
+ "key": "d5860f9cc6e40ebfac299700bd81f35a4ef5eded",
+ "module": "claude/04_ecommerce_system/test_04_ecommerce_system__inventory__get_warehouse_summary.py",
+ "target": "04_ecommerce_system__inventory__get_warehouse_summary",
+ "target_file": "research_projects/04_ecommerce_system/inventory.py",
+ "function": "get_warehouse_summary",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_returns_products_in_given_warehouse": "passed",
+  "test_other_warehouse": "passed",
+  "test_unknown_warehouse_returns_empty_dict": "passed",
+  "test_empty_inventory_returns_empty_dict": "passed",
+  "test_zero_stock_is_included": "passed",
+  "test_product_with_no_warehouses_excluded": "passed",
+  "test_does_not_modify_inventory": "passed",
+  "test_returns_new_dict_each_call": "passed",
+  "test_none_warehouse_id_not_found": "passed",
+  "test_inventory_none_raises": "passed",
+  "test_warehouse_values_not_dict_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 128,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_products_in_given_warehouse",
+    "test_other_warehouse",
+    "test_unknown_warehouse_returns_empty_dict",
+    "test_empty_inventory_returns_empty_dict",
+    "test_zero_stock_is_included",
+    "test_product_with_no_warehouses_excluded",
+    "test_returns_new_dict_each_call",
+    "test_none_warehouse_id_not_found",
+    "test_inventory_none_raises",
+    "test_warehouse_values_not_dict_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 128,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 128,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 129,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_products_in_given_warehouse",
+    "test_other_warehouse",
+    "test_unknown_warehouse_returns_empty_dict",
+    "test_zero_stock_is_included",
+    "test_product_with_no_warehouses_excluded",
+    "test_none_warehouse_id_not_found"
+   ]
+  }
+ ],
+ "mutants_generated": 4
+}

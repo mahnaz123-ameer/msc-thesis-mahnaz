@@ -1,0 +1,94 @@
+{
+ "key": "416c992735b9b46f22df897d5b50b551afb49d0d",
+ "module": "gemini/03_hospital_management/test_03_hospital_management__medicine__is_safe_for_allergy.py",
+ "target": "03_hospital_management__medicine__is_safe_for_allergy",
+ "target_file": "research_projects/03_hospital_management/medicine.py",
+ "function": "is_safe_for_allergy",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_is_safe_for_allergy_safe": "passed",
+  "test_is_safe_for_allergy_unsafe_exact_and_case_insensitive": "passed",
+  "test_is_safe_for_allergy_substring_match": "passed",
+  "test_is_safe_for_allergy_empty_or_none_allergies": "passed",
+  "test_is_safe_for_allergy_empty_medicine_name": "passed",
+  "test_is_safe_for_allergy_invalid_inputs": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "UOD",
+   "line": 111,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_is_safe_for_allergy_unsafe_exact_and_case_insensitive",
+    "test_is_safe_for_allergy_substring_match",
+    "test_is_safe_for_allergy_empty_or_none_allergies",
+    "test_is_safe_for_allergy_empty_medicine_name",
+    "test_is_safe_for_allergy_invalid_inputs"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "RVR",
+   "line": 112,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_is_safe_for_allergy_empty_or_none_allergies"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 112,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_is_safe_for_allergy_empty_or_none_allergies"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "RVR",
+   "line": 114,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_is_safe_for_allergy_safe",
+    "test_is_safe_for_allergy_unsafe_exact_and_case_insensitive",
+    "test_is_safe_for_allergy_substring_match",
+    "test_is_safe_for_allergy_empty_medicine_name",
+    "test_is_safe_for_allergy_invalid_inputs"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "UOD",
+   "line": 114,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_is_safe_for_allergy_safe",
+    "test_is_safe_for_allergy_unsafe_exact_and_case_insensitive",
+    "test_is_safe_for_allergy_substring_match",
+    "test_is_safe_for_allergy_empty_medicine_name"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 114,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_is_safe_for_allergy_safe",
+    "test_is_safe_for_allergy_unsafe_exact_and_case_insensitive",
+    "test_is_safe_for_allergy_substring_match",
+    "test_is_safe_for_allergy_empty_medicine_name"
+   ]
+  }
+ ],
+ "mutants_generated": 6
+}

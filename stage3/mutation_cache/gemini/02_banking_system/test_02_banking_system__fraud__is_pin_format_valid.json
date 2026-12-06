@@ -1,0 +1,220 @@
+{
+ "key": "06c6786f6a3e71b72d84e3efd2e659079fd7073f",
+ "module": "gemini/02_banking_system/test_02_banking_system__fraud__is_pin_format_valid.py",
+ "target": "02_banking_system__fraud__is_pin_format_valid",
+ "target_file": "research_projects/02_banking_system/fraud.py",
+ "function": "is_pin_format_valid",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_valid_4_digit_pin": "passed",
+  "test_valid_5_digit_pin": "passed",
+  "test_valid_6_digit_pin": "passed",
+  "test_valid_integer_pin": "passed",
+  "test_invalid_too_short_pin": "passed",
+  "test_invalid_too_long_pin": "passed",
+  "test_invalid_non_digit_characters": "passed",
+  "test_invalid_empty_pin": "passed",
+  "test_invalid_negative_number": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 93,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_4_digit_pin",
+    "test_valid_5_digit_pin",
+    "test_valid_6_digit_pin",
+    "test_valid_integer_pin",
+    "test_invalid_too_short_pin",
+    "test_invalid_too_long_pin",
+    "test_invalid_non_digit_characters",
+    "test_invalid_empty_pin",
+    "test_invalid_negative_number"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 93,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_too_short_pin",
+    "test_invalid_too_long_pin",
+    "test_invalid_non_digit_characters",
+    "test_invalid_negative_number"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 93,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_4_digit_pin",
+    "test_valid_integer_pin"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 93,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_4_digit_pin",
+    "test_valid_5_digit_pin",
+    "test_valid_6_digit_pin",
+    "test_valid_integer_pin",
+    "test_invalid_too_short_pin"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 93,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_5_digit_pin",
+    "test_valid_6_digit_pin",
+    "test_valid_integer_pin",
+    "test_invalid_too_short_pin"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 93,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_5_digit_pin",
+    "test_valid_6_digit_pin",
+    "test_valid_integer_pin"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 93,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_4_digit_pin",
+    "test_valid_integer_pin",
+    "test_invalid_too_short_pin"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 93,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_6_digit_pin",
+    "test_valid_integer_pin"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 93,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_4_digit_pin",
+    "test_valid_5_digit_pin",
+    "test_valid_6_digit_pin",
+    "test_valid_integer_pin",
+    "test_invalid_too_long_pin"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 93,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_4_digit_pin",
+    "test_valid_5_digit_pin",
+    "test_valid_integer_pin",
+    "test_invalid_too_long_pin"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 93,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_4_digit_pin",
+    "test_valid_5_digit_pin",
+    "test_valid_integer_pin"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 93,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_6_digit_pin",
+    "test_valid_integer_pin",
+    "test_invalid_too_long_pin"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 93,
+   "desc": "4 -> 5",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_4_digit_pin",
+    "test_valid_integer_pin"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 93,
+   "desc": "4 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_too_short_pin"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 93,
+   "desc": "6 -> 7",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_too_long_pin"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 93,
+   "desc": "6 -> 5",
+   "status": "ok",
+   "killed_by": [
+    "test_valid_6_digit_pin",
+    "test_valid_integer_pin"
+   ]
+  }
+ ],
+ "mutants_generated": 16
+}

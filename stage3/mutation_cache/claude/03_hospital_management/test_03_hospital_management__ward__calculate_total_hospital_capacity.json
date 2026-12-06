@@ -1,0 +1,79 @@
+{
+ "key": "cb63a103be8215d8d8c3331b7c20b178e2c19558",
+ "module": "claude/03_hospital_management/test_03_hospital_management__ward__calculate_total_hospital_capacity.py",
+ "target": "03_hospital_management__ward__calculate_total_hospital_capacity",
+ "target_file": "research_projects/03_hospital_management/ward.py",
+ "function": "calculate_total_hospital_capacity",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_sums_active_wards": "passed",
+  "test_excludes_inactive": "passed",
+  "test_all_inactive_returns_zero": "passed",
+  "test_empty_returns_zero": "passed",
+  "test_occupied_does_not_matter": "passed",
+  "test_float_beds": "passed",
+  "test_single_ward": "passed",
+  "test_does_not_mutate": "passed",
+  "test_missing_active_key_raises": "passed",
+  "test_missing_total_beds_key_raises": "passed",
+  "test_none_input_raises": "passed",
+  "test_non_numeric_beds_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 106,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_sums_active_wards",
+    "test_excludes_inactive",
+    "test_all_inactive_returns_zero",
+    "test_empty_returns_zero",
+    "test_occupied_does_not_matter",
+    "test_float_beds",
+    "test_single_ward",
+    "test_missing_active_key_raises",
+    "test_missing_total_beds_key_raises",
+    "test_none_input_raises",
+    "test_non_numeric_beds_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 106,
+   "desc": "'total_beds' -> 'XXtotal_bedsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_sums_active_wards",
+    "test_excludes_inactive",
+    "test_occupied_does_not_matter",
+    "test_float_beds",
+    "test_single_ward",
+    "test_does_not_mutate",
+    "test_non_numeric_beds_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 106,
+   "desc": "'active' -> 'XXactiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_sums_active_wards",
+    "test_excludes_inactive",
+    "test_all_inactive_returns_zero",
+    "test_occupied_does_not_matter",
+    "test_float_beds",
+    "test_single_ward",
+    "test_does_not_mutate",
+    "test_non_numeric_beds_raises"
+   ]
+  }
+ ],
+ "mutants_generated": 3
+}

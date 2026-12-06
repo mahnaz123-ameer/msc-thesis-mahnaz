@@ -1,0 +1,94 @@
+{
+ "key": "7b98c986e27c2139b7e99ce79477dcc3f4f214d0",
+ "module": "claude/pydantic/test_pydantic__pydantic__internal__namespace_utils__get_module_ns_of.py",
+ "target": "pydantic__pydantic._internal._namespace_utils__get_module_ns_of",
+ "target_file": "research_projects/pydantic/pydantic/_internal/_namespace_utils.py",
+ "function": "get_module_ns_of",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_class_in_this_module": "passed",
+  "test_function_in_this_module": "passed",
+  "test_stdlib_class": "passed",
+  "test_builtin_type": "passed",
+  "test_instance_uses_class_module": "passed",
+  "test_object_without_module_returns_empty": "passed",
+  "test_module_attr_none_returns_empty": "passed",
+  "test_empty_module_name_returns_empty": "passed",
+  "test_unknown_module_returns_empty": "passed",
+  "test_does_not_return_copy": "passed",
+  "test_returns_dict": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 56,
+   "desc": "'__module__' -> 'XX__module__XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_class_in_this_module",
+    "test_function_in_this_module",
+    "test_stdlib_class",
+    "test_builtin_type",
+    "test_instance_uses_class_module",
+    "test_does_not_return_copy"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "COI",
+   "line": 57,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_class_in_this_module",
+    "test_function_in_this_module",
+    "test_stdlib_class",
+    "test_builtin_type",
+    "test_instance_uses_class_module",
+    "test_does_not_return_copy"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 59,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_class_in_this_module",
+    "test_function_in_this_module",
+    "test_stdlib_class",
+    "test_builtin_type",
+    "test_instance_uses_class_module",
+    "test_unknown_module_returns_empty",
+    "test_does_not_return_copy",
+    "test_returns_dict"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "RVR",
+   "line": 62,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_module_returns_empty"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 63,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_object_without_module_returns_empty",
+    "test_module_attr_none_returns_empty",
+    "test_empty_module_name_returns_empty"
+   ]
+  }
+ ],
+ "mutants_generated": 5
+}

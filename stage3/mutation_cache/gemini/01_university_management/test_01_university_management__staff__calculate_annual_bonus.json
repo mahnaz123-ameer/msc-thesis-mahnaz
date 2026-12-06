@@ -1,0 +1,255 @@
+{
+ "key": "5c14a66067c7a001400e7f6cfad003a2ffbae0e1",
+ "module": "gemini/01_university_management/test_01_university_management__staff__calculate_annual_bonus.py",
+ "target": "01_university_management__staff__calculate_annual_bonus",
+ "target_file": "research_projects/01_university_management/staff.py",
+ "function": "calculate_annual_bonus",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_normal_case_default_bonus_months": "passed",
+  "test_normal_case_custom_bonus_months": "passed",
+  "test_decimal_values": "passed",
+  "test_edge_case_zero_salary": "passed",
+  "test_edge_case_zero_bonus_months": "passed",
+  "test_edge_case_both_zero": "passed",
+  "test_invalid_input_negative_salary": "passed",
+  "test_invalid_input_negative_bonus_months": "passed",
+  "test_invalid_input_both_negative": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 77,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_default_bonus_months"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 77,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_default_bonus_months"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 79,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_default_bonus_months",
+    "test_normal_case_custom_bonus_months",
+    "test_decimal_values",
+    "test_edge_case_zero_salary",
+    "test_edge_case_zero_bonus_months",
+    "test_edge_case_both_zero",
+    "test_invalid_input_negative_salary",
+    "test_invalid_input_negative_bonus_months",
+    "test_invalid_input_both_negative"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "LCR",
+   "line": 79,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_edge_case_zero_salary",
+    "test_edge_case_zero_bonus_months",
+    "test_invalid_input_negative_salary",
+    "test_invalid_input_negative_bonus_months"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 79,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_edge_case_zero_salary"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 79,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_default_bonus_months",
+    "test_normal_case_custom_bonus_months",
+    "test_decimal_values",
+    "test_edge_case_zero_salary",
+    "test_invalid_input_negative_salary"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 79,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_default_bonus_months",
+    "test_normal_case_custom_bonus_months",
+    "test_decimal_values",
+    "test_invalid_input_negative_salary"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 79,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_input_negative_salary"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 79,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_default_bonus_months",
+    "test_normal_case_custom_bonus_months",
+    "test_decimal_values",
+    "test_edge_case_zero_salary"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 79,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 79,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_edge_case_zero_salary"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 79,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_edge_case_zero_bonus_months"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 79,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_default_bonus_months",
+    "test_normal_case_custom_bonus_months",
+    "test_decimal_values",
+    "test_edge_case_zero_bonus_months",
+    "test_invalid_input_negative_bonus_months"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 79,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_default_bonus_months",
+    "test_normal_case_custom_bonus_months",
+    "test_decimal_values",
+    "test_invalid_input_negative_bonus_months"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 79,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_input_negative_bonus_months"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 79,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_default_bonus_months",
+    "test_normal_case_custom_bonus_months",
+    "test_decimal_values",
+    "test_edge_case_zero_bonus_months"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 79,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_default_bonus_months"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 79,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_edge_case_zero_bonus_months"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "RVR",
+   "line": 81,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_default_bonus_months",
+    "test_normal_case_custom_bonus_months",
+    "test_decimal_values"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "AOR",
+   "line": 81,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_custom_bonus_months",
+    "test_decimal_values"
+   ]
+  }
+ ],
+ "mutants_generated": 20
+}

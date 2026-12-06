@@ -1,0 +1,1022 @@
+{
+ "key": "26610a0ecf6cd04c71d1064264eeabc1fb301c97",
+ "module": "gemini/03_hospital_management/test_03_hospital_management__patient__register_patient.py",
+ "target": "03_hospital_management__patient__register_patient",
+ "target_file": "research_projects/03_hospital_management/patient.py",
+ "function": "register_patient",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_register_patient_success": "passed",
+  "test_register_patient_duplicate_id": "passed",
+  "test_register_patient_age_boundaries[0]": "passed",
+  "test_register_patient_age_boundaries[1]": "passed",
+  "test_register_patient_invalid_age[0]": "passed",
+  "test_register_patient_invalid_age[1]": "passed",
+  "test_register_patient_invalid_age[2]": "passed",
+  "test_register_patient_invalid_age[3]": "passed",
+  "test_register_patient_valid_genders[0]": "passed",
+  "test_register_patient_valid_genders[1]": "passed",
+  "test_register_patient_valid_genders[2]": "passed",
+  "test_register_patient_invalid_gender[0]": "passed",
+  "test_register_patient_invalid_gender[1]": "passed",
+  "test_register_patient_invalid_gender[2]": "passed",
+  "test_register_patient_invalid_gender[3]": "passed",
+  "test_register_patient_valid_blood_groups[0]": "passed",
+  "test_register_patient_valid_blood_groups[1]": "passed",
+  "test_register_patient_valid_blood_groups[2]": "passed",
+  "test_register_patient_valid_blood_groups[3]": "passed",
+  "test_register_patient_valid_blood_groups[4]": "passed",
+  "test_register_patient_valid_blood_groups[5]": "passed",
+  "test_register_patient_valid_blood_groups[6]": "passed",
+  "test_register_patient_valid_blood_groups[7]": "passed",
+  "test_register_patient_invalid_blood_group[0]": "passed",
+  "test_register_patient_invalid_blood_group[1]": "passed",
+  "test_register_patient_invalid_blood_group[2]": "passed",
+  "test_register_patient_invalid_blood_group[3]": "passed",
+  "test_register_patient_invalid_blood_group[4]": "passed",
+  "test_register_patient_invalid_age_type": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 9,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_register_patient_success",
+    "test_register_patient_duplicate_id",
+    "test_register_patient_age_boundaries[0]",
+    "test_register_patient_age_boundaries[1]",
+    "test_register_patient_invalid_age[0]",
+    "test_register_patient_invalid_age[1]",
+    "test_register_patient_invalid_age[2]",
+    "test_register_patient_invalid_age[3]",
+    "test_register_patient_valid_genders[0]",
+    "test_register_patient_valid_genders[1]",
+    "test_register_patient_valid_genders[2]",
+    "test_register_patient_invalid_gender[0]",
+    "test_register_patient_invalid_gender[1]",
+    "test_register_patient_invalid_gender[2]",
+    "test_register_patient_invalid_gender[3]",
+    "test_register_patient_valid_blood_groups[0]",
+    "test_register_patient_valid_blood_groups[1]",
+    "test_register_patient_valid_blood_groups[2]",
+    "test_register_patient_valid_blood_groups[3]",
+    "test_register_patient_valid_blood_groups[4]",
+    "test_register_patient_valid_blood_groups[5]",
+    "test_register_patient_valid_blood_groups[6]",
+    "test_register_patient_valid_blood_groups[7]",
+    "test_register_patient_invalid_blood_group[0]",
+    "test_register_patient_invalid_blood_group[1]",
+    "test_register_patient_invalid_blood_group[2]",
+    "test_register_patient_invalid_blood_group[3]",
+    "test_register_patient_invalid_blood_group[4]",
+    "test_register_patient_invalid_age_type"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 9,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_register_patient_success",
+    "test_register_patient_duplicate_id",
+    "test_register_patient_age_boundaries[0]",
+    "test_register_patient_age_boundaries[1]",
+    "test_register_patient_invalid_age[0]",
+    "test_register_patient_invalid_age[1]",
+    "test_register_patient_invalid_age[2]",
+    "test_register_patient_invalid_age[3]",
+    "test_register_patient_valid_genders[0]",
+    "test_register_patient_valid_genders[1]",
+    "test_register_patient_valid_genders[2]",
+    "test_register_patient_invalid_gender[0]",
+    "test_register_patient_invalid_gender[1]",
+    "test_register_patient_invalid_gender[2]",
+    "test_register_patient_invalid_gender[3]",
+    "test_register_patient_valid_blood_groups[0]",
+    "test_register_patient_valid_blood_groups[1]",
+    "test_register_patient_valid_blood_groups[2]",
+    "test_register_patient_valid_blood_groups[3]",
+    "test_register_patient_valid_blood_groups[4]",
+    "test_register_patient_valid_blood_groups[5]",
+    "test_register_patient_valid_blood_groups[6]",
+    "test_register_patient_valid_blood_groups[7]",
+    "test_register_patient_invalid_blood_group[0]",
+    "test_register_patient_invalid_blood_group[1]",
+    "test_register_patient_invalid_blood_group[2]",
+    "test_register_patient_invalid_blood_group[3]",
+    "test_register_patient_invalid_blood_group[4]",
+    "test_register_patient_invalid_age_type"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 10,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_register_patient_duplicate_id"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 10,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_register_patient_duplicate_id"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 10,
+   "desc": "'Patient ID already exists' -> 'XXPatient ID already existsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_register_patient_duplicate_id"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 11,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_register_patient_success",
+    "test_register_patient_age_boundaries[0]",
+    "test_register_patient_age_boundaries[1]",
+    "test_register_patient_invalid_age[0]",
+    "test_register_patient_invalid_age[1]",
+    "test_register_patient_invalid_age[2]",
+    "test_register_patient_invalid_age[3]",
+    "test_register_patient_valid_genders[0]",
+    "test_register_patient_valid_genders[1]",
+    "test_register_patient_valid_genders[2]",
+    "test_register_patient_invalid_gender[0]",
+    "test_register_patient_invalid_gender[1]",
+    "test_register_patient_invalid_gender[2]",
+    "test_register_patient_invalid_gender[3]",
+    "test_register_patient_valid_blood_groups[0]",
+    "test_register_patient_valid_blood_groups[1]",
+    "test_register_patient_valid_blood_groups[2]",
+    "test_register_patient_valid_blood_groups[3]",
+    "test_register_patient_valid_blood_groups[4]",
+    "test_register_patient_valid_blood_groups[5]",
+    "test_register_patient_valid_blood_groups[6]",
+    "test_register_patient_valid_blood_groups[7]",
+    "test_register_patient_invalid_blood_group[0]",
+    "test_register_patient_invalid_blood_group[1]",
+    "test_register_patient_invalid_blood_group[2]",
+    "test_register_patient_invalid_blood_group[3]",
+    "test_register_patient_invalid_blood_group[4]"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "LCR",
+   "line": 11,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_register_patient_invalid_age[0]",
+    "test_register_patient_invalid_age[1]",
+    "test_register_patient_invalid_age[2]",
+    "test_register_patient_invalid_age[3]"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 11,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_register_patient_age_boundaries[0]"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 11,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_register_patient_success",
+    "test_register_patient_age_boundaries[1]",
+    "test_register_patient_invalid_age[0]",
+    "test_register_patient_invalid_age[1]",
+    "test_register_patient_valid_genders[0]",
+    "test_register_patient_valid_genders[1]",
+    "test_register_patient_valid_genders[2]",
+    "test_register_patient_invalid_gender[0]",
+    "test_register_patient_invalid_gender[1]",
+    "test_register_patient_invalid_gender[2]",
+    "test_register_patient_invalid_gender[3]",
+    "test_register_patient_valid_blood_groups[0]",
+    "test_register_patient_valid_blood_groups[1]",
+    "test_register_patient_valid_blood_groups[2]",
+    "test_register_patient_valid_blood_groups[3]",
+    "test_register_patient_valid_blood_groups[4]",
+    "test_register_patient_valid_blood_groups[5]",
+    "test_register_patient_valid_blood_groups[6]",
+    "test_register_patient_valid_blood_groups[7]",
+    "test_register_patient_invalid_blood_group[0]",
+    "test_register_patient_invalid_blood_group[1]",
+    "test_register_patient_invalid_blood_group[2]",
+    "test_register_patient_invalid_blood_group[3]",
+    "test_register_patient_invalid_blood_group[4]"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 11,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_register_patient_success",
+    "test_register_patient_age_boundaries[0]",
+    "test_register_patient_age_boundaries[1]",
+    "test_register_patient_invalid_age[0]",
+    "test_register_patient_invalid_age[1]",
+    "test_register_patient_valid_genders[0]",
+    "test_register_patient_valid_genders[1]",
+    "test_register_patient_valid_genders[2]",
+    "test_register_patient_invalid_gender[0]",
+    "test_register_patient_invalid_gender[1]",
+    "test_register_patient_invalid_gender[2]",
+    "test_register_patient_invalid_gender[3]",
+    "test_register_patient_valid_blood_groups[0]",
+    "test_register_patient_valid_blood_groups[1]",
+    "test_register_patient_valid_blood_groups[2]",
+    "test_register_patient_valid_blood_groups[3]",
+    "test_register_patient_valid_blood_groups[4]",
+    "test_register_patient_valid_blood_groups[5]",
+    "test_register_patient_valid_blood_groups[6]",
+    "test_register_patient_valid_blood_groups[7]",
+    "test_register_patient_invalid_blood_group[0]",
+    "test_register_patient_invalid_blood_group[1]",
+    "test_register_patient_invalid_blood_group[2]",
+    "test_register_patient_invalid_blood_group[3]",
+    "test_register_patient_invalid_blood_group[4]"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 11,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_register_patient_age_boundaries[0]",
+    "test_register_patient_invalid_age[0]",
+    "test_register_patient_invalid_age[1]"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 11,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_register_patient_success",
+    "test_register_patient_age_boundaries[1]",
+    "test_register_patient_valid_genders[0]",
+    "test_register_patient_valid_genders[1]",
+    "test_register_patient_valid_genders[2]",
+    "test_register_patient_invalid_gender[0]",
+    "test_register_patient_invalid_gender[1]",
+    "test_register_patient_invalid_gender[2]",
+    "test_register_patient_invalid_gender[3]",
+    "test_register_patient_valid_blood_groups[0]",
+    "test_register_patient_valid_blood_groups[1]",
+    "test_register_patient_valid_blood_groups[2]",
+    "test_register_patient_valid_blood_groups[3]",
+    "test_register_patient_valid_blood_groups[4]",
+    "test_register_patient_valid_blood_groups[5]",
+    "test_register_patient_valid_blood_groups[6]",
+    "test_register_patient_valid_blood_groups[7]",
+    "test_register_patient_invalid_blood_group[0]",
+    "test_register_patient_invalid_blood_group[1]",
+    "test_register_patient_invalid_blood_group[2]",
+    "test_register_patient_invalid_blood_group[3]",
+    "test_register_patient_invalid_blood_group[4]",
+    "test_register_patient_invalid_age_type"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 11,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_register_patient_age_boundaries[0]"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 11,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_register_patient_invalid_age[0]"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 11,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_register_patient_success",
+    "test_register_patient_age_boundaries[0]",
+    "test_register_patient_invalid_age[2]",
+    "test_register_patient_invalid_age[3]",
+    "test_register_patient_valid_genders[0]",
+    "test_register_patient_valid_genders[1]",
+    "test_register_patient_valid_genders[2]",
+    "test_register_patient_invalid_gender[0]",
+    "test_register_patient_invalid_gender[1]",
+    "test_register_patient_invalid_gender[2]",
+    "test_register_patient_invalid_gender[3]",
+    "test_register_patient_valid_blood_groups[0]",
+    "test_register_patient_valid_blood_groups[1]",
+    "test_register_patient_valid_blood_groups[2]",
+    "test_register_patient_valid_blood_groups[3]",
+    "test_register_patient_valid_blood_groups[4]",
+    "test_register_patient_valid_blood_groups[5]",
+    "test_register_patient_valid_blood_groups[6]",
+    "test_register_patient_valid_blood_groups[7]",
+    "test_register_patient_invalid_blood_group[0]",
+    "test_register_patient_invalid_blood_group[1]",
+    "test_register_patient_invalid_blood_group[2]",
+    "test_register_patient_invalid_blood_group[3]",
+    "test_register_patient_invalid_blood_group[4]"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 11,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_register_patient_success",
+    "test_register_patient_age_boundaries[0]",
+    "test_register_patient_age_boundaries[1]",
+    "test_register_patient_invalid_age[2]",
+    "test_register_patient_invalid_age[3]",
+    "test_register_patient_valid_genders[0]",
+    "test_register_patient_valid_genders[1]",
+    "test_register_patient_valid_genders[2]",
+    "test_register_patient_invalid_gender[0]",
+    "test_register_patient_invalid_gender[1]",
+    "test_register_patient_invalid_gender[2]",
+    "test_register_patient_invalid_gender[3]",
+    "test_register_patient_valid_blood_groups[0]",
+    "test_register_patient_valid_blood_groups[1]",
+    "test_register_patient_valid_blood_groups[2]",
+    "test_register_patient_valid_blood_groups[3]",
+    "test_register_patient_valid_blood_groups[4]",
+    "test_register_patient_valid_blood_groups[5]",
+    "test_register_patient_valid_blood_groups[6]",
+    "test_register_patient_valid_blood_groups[7]",
+    "test_register_patient_invalid_blood_group[0]",
+    "test_register_patient_invalid_blood_group[1]",
+    "test_register_patient_invalid_blood_group[2]",
+    "test_register_patient_invalid_blood_group[3]",
+    "test_register_patient_invalid_blood_group[4]"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "ROR",
+   "line": 11,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_register_patient_age_boundaries[1]"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 11,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_register_patient_age_boundaries[1]",
+    "test_register_patient_invalid_age[2]",
+    "test_register_patient_invalid_age[3]"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 11,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_register_patient_success",
+    "test_register_patient_age_boundaries[0]",
+    "test_register_patient_valid_genders[0]",
+    "test_register_patient_valid_genders[1]",
+    "test_register_patient_valid_genders[2]",
+    "test_register_patient_invalid_gender[0]",
+    "test_register_patient_invalid_gender[1]",
+    "test_register_patient_invalid_gender[2]",
+    "test_register_patient_invalid_gender[3]",
+    "test_register_patient_valid_blood_groups[0]",
+    "test_register_patient_valid_blood_groups[1]",
+    "test_register_patient_valid_blood_groups[2]",
+    "test_register_patient_valid_blood_groups[3]",
+    "test_register_patient_valid_blood_groups[4]",
+    "test_register_patient_valid_blood_groups[5]",
+    "test_register_patient_valid_blood_groups[6]",
+    "test_register_patient_valid_blood_groups[7]",
+    "test_register_patient_invalid_blood_group[0]",
+    "test_register_patient_invalid_blood_group[1]",
+    "test_register_patient_invalid_blood_group[2]",
+    "test_register_patient_invalid_blood_group[3]",
+    "test_register_patient_invalid_blood_group[4]"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 11,
+   "desc": "150 -> 151",
+   "status": "ok",
+   "killed_by": [
+    "test_register_patient_invalid_age[2]"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 11,
+   "desc": "150 -> 149",
+   "status": "ok",
+   "killed_by": [
+    "test_register_patient_age_boundaries[1]"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "RVR",
+   "line": 12,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_register_patient_invalid_age[0]",
+    "test_register_patient_invalid_age[1]",
+    "test_register_patient_invalid_age[2]",
+    "test_register_patient_invalid_age[3]"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 12,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_register_patient_invalid_age[0]",
+    "test_register_patient_invalid_age[1]",
+    "test_register_patient_invalid_age[2]",
+    "test_register_patient_invalid_age[3]"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 12,
+   "desc": "'Invalid age' -> 'XXInvalid ageXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_register_patient_invalid_age[0]",
+    "test_register_patient_invalid_age[1]",
+    "test_register_patient_invalid_age[2]",
+    "test_register_patient_invalid_age[3]"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "COI",
+   "line": 13,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_register_patient_success",
+    "test_register_patient_age_boundaries[0]",
+    "test_register_patient_age_boundaries[1]",
+    "test_register_patient_valid_genders[0]",
+    "test_register_patient_valid_genders[1]",
+    "test_register_patient_valid_genders[2]",
+    "test_register_patient_invalid_gender[0]",
+    "test_register_patient_invalid_gender[1]",
+    "test_register_patient_invalid_gender[2]",
+    "test_register_patient_invalid_gender[3]",
+    "test_register_patient_valid_blood_groups[0]",
+    "test_register_patient_valid_blood_groups[1]",
+    "test_register_patient_valid_blood_groups[2]",
+    "test_register_patient_valid_blood_groups[3]",
+    "test_register_patient_valid_blood_groups[4]",
+    "test_register_patient_valid_blood_groups[5]",
+    "test_register_patient_valid_blood_groups[6]",
+    "test_register_patient_valid_blood_groups[7]",
+    "test_register_patient_invalid_blood_group[0]",
+    "test_register_patient_invalid_blood_group[1]",
+    "test_register_patient_invalid_blood_group[2]",
+    "test_register_patient_invalid_blood_group[3]",
+    "test_register_patient_invalid_blood_group[4]"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "ROR",
+   "line": 13,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_register_patient_success",
+    "test_register_patient_age_boundaries[0]",
+    "test_register_patient_age_boundaries[1]",
+    "test_register_patient_valid_genders[0]",
+    "test_register_patient_valid_genders[1]",
+    "test_register_patient_valid_genders[2]",
+    "test_register_patient_invalid_gender[0]",
+    "test_register_patient_invalid_gender[1]",
+    "test_register_patient_invalid_gender[2]",
+    "test_register_patient_invalid_gender[3]",
+    "test_register_patient_valid_blood_groups[0]",
+    "test_register_patient_valid_blood_groups[1]",
+    "test_register_patient_valid_blood_groups[2]",
+    "test_register_patient_valid_blood_groups[3]",
+    "test_register_patient_valid_blood_groups[4]",
+    "test_register_patient_valid_blood_groups[5]",
+    "test_register_patient_valid_blood_groups[6]",
+    "test_register_patient_valid_blood_groups[7]",
+    "test_register_patient_invalid_blood_group[0]",
+    "test_register_patient_invalid_blood_group[1]",
+    "test_register_patient_invalid_blood_group[2]",
+    "test_register_patient_invalid_blood_group[3]",
+    "test_register_patient_invalid_blood_group[4]"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 13,
+   "desc": "'Male' -> 'XXMaleXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_register_patient_valid_genders[0]"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 13,
+   "desc": "'Female' -> 'XXFemaleXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_register_patient_success",
+    "test_register_patient_valid_genders[1]"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 13,
+   "desc": "'Other' -> 'XXOtherXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_register_patient_age_boundaries[0]",
+    "test_register_patient_age_boundaries[1]",
+    "test_register_patient_valid_genders[2]",
+    "test_register_patient_valid_blood_groups[0]",
+    "test_register_patient_valid_blood_groups[1]",
+    "test_register_patient_valid_blood_groups[2]",
+    "test_register_patient_valid_blood_groups[3]",
+    "test_register_patient_valid_blood_groups[4]",
+    "test_register_patient_valid_blood_groups[5]",
+    "test_register_patient_valid_blood_groups[6]",
+    "test_register_patient_valid_blood_groups[7]",
+    "test_register_patient_invalid_blood_group[0]",
+    "test_register_patient_invalid_blood_group[1]",
+    "test_register_patient_invalid_blood_group[2]",
+    "test_register_patient_invalid_blood_group[3]",
+    "test_register_patient_invalid_blood_group[4]"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "RVR",
+   "line": 14,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_register_patient_invalid_gender[0]",
+    "test_register_patient_invalid_gender[1]",
+    "test_register_patient_invalid_gender[2]",
+    "test_register_patient_invalid_gender[3]"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "CRP",
+   "line": 14,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_register_patient_invalid_gender[0]",
+    "test_register_patient_invalid_gender[1]",
+    "test_register_patient_invalid_gender[2]",
+    "test_register_patient_invalid_gender[3]"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "CRP",
+   "line": 14,
+   "desc": "'Invalid gender' -> 'XXInvalid genderXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_register_patient_invalid_gender[0]",
+    "test_register_patient_invalid_gender[1]",
+    "test_register_patient_invalid_gender[2]",
+    "test_register_patient_invalid_gender[3]"
+   ]
+  },
+  {
+   "id": "m032",
+   "op": "CRP",
+   "line": 15,
+   "desc": "'A+' -> 'XXA+XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_register_patient_age_boundaries[0]",
+    "test_register_patient_age_boundaries[1]",
+    "test_register_patient_valid_blood_groups[0]"
+   ]
+  },
+  {
+   "id": "m033",
+   "op": "CRP",
+   "line": 15,
+   "desc": "'A-' -> 'XXA-XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_register_patient_valid_blood_groups[1]"
+   ]
+  },
+  {
+   "id": "m034",
+   "op": "CRP",
+   "line": 15,
+   "desc": "'B+' -> 'XXB+XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_register_patient_valid_genders[0]",
+    "test_register_patient_valid_genders[1]",
+    "test_register_patient_valid_genders[2]",
+    "test_register_patient_valid_blood_groups[2]"
+   ]
+  },
+  {
+   "id": "m035",
+   "op": "CRP",
+   "line": 15,
+   "desc": "'B-' -> 'XXB-XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_register_patient_valid_blood_groups[3]"
+   ]
+  },
+  {
+   "id": "m036",
+   "op": "CRP",
+   "line": 15,
+   "desc": "'AB+' -> 'XXAB+XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_register_patient_valid_blood_groups[4]"
+   ]
+  },
+  {
+   "id": "m037",
+   "op": "CRP",
+   "line": 15,
+   "desc": "'AB-' -> 'XXAB-XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_register_patient_valid_blood_groups[5]"
+   ]
+  },
+  {
+   "id": "m038",
+   "op": "CRP",
+   "line": 15,
+   "desc": "'O+' -> 'XXO+XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_register_patient_success",
+    "test_register_patient_valid_blood_groups[6]"
+   ]
+  },
+  {
+   "id": "m039",
+   "op": "CRP",
+   "line": 15,
+   "desc": "'O-' -> 'XXO-XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_register_patient_valid_blood_groups[7]"
+   ]
+  },
+  {
+   "id": "m040",
+   "op": "COI",
+   "line": 16,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_register_patient_success",
+    "test_register_patient_age_boundaries[0]",
+    "test_register_patient_age_boundaries[1]",
+    "test_register_patient_valid_genders[0]",
+    "test_register_patient_valid_genders[1]",
+    "test_register_patient_valid_genders[2]",
+    "test_register_patient_valid_blood_groups[0]",
+    "test_register_patient_valid_blood_groups[1]",
+    "test_register_patient_valid_blood_groups[2]",
+    "test_register_patient_valid_blood_groups[3]",
+    "test_register_patient_valid_blood_groups[4]",
+    "test_register_patient_valid_blood_groups[5]",
+    "test_register_patient_valid_blood_groups[6]",
+    "test_register_patient_valid_blood_groups[7]",
+    "test_register_patient_invalid_blood_group[0]",
+    "test_register_patient_invalid_blood_group[1]",
+    "test_register_patient_invalid_blood_group[2]",
+    "test_register_patient_invalid_blood_group[3]",
+    "test_register_patient_invalid_blood_group[4]"
+   ]
+  },
+  {
+   "id": "m041",
+   "op": "ROR",
+   "line": 16,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_register_patient_success",
+    "test_register_patient_age_boundaries[0]",
+    "test_register_patient_age_boundaries[1]",
+    "test_register_patient_valid_genders[0]",
+    "test_register_patient_valid_genders[1]",
+    "test_register_patient_valid_genders[2]",
+    "test_register_patient_valid_blood_groups[0]",
+    "test_register_patient_valid_blood_groups[1]",
+    "test_register_patient_valid_blood_groups[2]",
+    "test_register_patient_valid_blood_groups[3]",
+    "test_register_patient_valid_blood_groups[4]",
+    "test_register_patient_valid_blood_groups[5]",
+    "test_register_patient_valid_blood_groups[6]",
+    "test_register_patient_valid_blood_groups[7]",
+    "test_register_patient_invalid_blood_group[0]",
+    "test_register_patient_invalid_blood_group[1]",
+    "test_register_patient_invalid_blood_group[2]",
+    "test_register_patient_invalid_blood_group[3]",
+    "test_register_patient_invalid_blood_group[4]"
+   ]
+  },
+  {
+   "id": "m042",
+   "op": "RVR",
+   "line": 17,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_register_patient_invalid_blood_group[0]",
+    "test_register_patient_invalid_blood_group[1]",
+    "test_register_patient_invalid_blood_group[2]",
+    "test_register_patient_invalid_blood_group[3]",
+    "test_register_patient_invalid_blood_group[4]"
+   ]
+  },
+  {
+   "id": "m043",
+   "op": "CRP",
+   "line": 17,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_register_patient_invalid_blood_group[0]",
+    "test_register_patient_invalid_blood_group[1]",
+    "test_register_patient_invalid_blood_group[2]",
+    "test_register_patient_invalid_blood_group[3]",
+    "test_register_patient_invalid_blood_group[4]"
+   ]
+  },
+  {
+   "id": "m044",
+   "op": "CRP",
+   "line": 17,
+   "desc": "'Invalid blood group' -> 'XXInvalid blood groupXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_register_patient_invalid_blood_group[0]",
+    "test_register_patient_invalid_blood_group[1]",
+    "test_register_patient_invalid_blood_group[2]",
+    "test_register_patient_invalid_blood_group[3]",
+    "test_register_patient_invalid_blood_group[4]"
+   ]
+  },
+  {
+   "id": "m045",
+   "op": "CRP",
+   "line": 19,
+   "desc": "'name' -> 'XXnameXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_register_patient_success"
+   ]
+  },
+  {
+   "id": "m046",
+   "op": "CRP",
+   "line": 19,
+   "desc": "'age' -> 'XXageXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_register_patient_success",
+    "test_register_patient_age_boundaries[0]",
+    "test_register_patient_age_boundaries[1]"
+   ]
+  },
+  {
+   "id": "m047",
+   "op": "CRP",
+   "line": 19,
+   "desc": "'gender' -> 'XXgenderXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_register_patient_success",
+    "test_register_patient_valid_genders[0]",
+    "test_register_patient_valid_genders[1]",
+    "test_register_patient_valid_genders[2]"
+   ]
+  },
+  {
+   "id": "m048",
+   "op": "CRP",
+   "line": 20,
+   "desc": "'blood_group' -> 'XXblood_groupXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_register_patient_success",
+    "test_register_patient_valid_blood_groups[0]",
+    "test_register_patient_valid_blood_groups[1]",
+    "test_register_patient_valid_blood_groups[2]",
+    "test_register_patient_valid_blood_groups[3]",
+    "test_register_patient_valid_blood_groups[4]",
+    "test_register_patient_valid_blood_groups[5]",
+    "test_register_patient_valid_blood_groups[6]",
+    "test_register_patient_valid_blood_groups[7]"
+   ]
+  },
+  {
+   "id": "m049",
+   "op": "CRP",
+   "line": 20,
+   "desc": "'phone' -> 'XXphoneXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_register_patient_success"
+   ]
+  },
+  {
+   "id": "m050",
+   "op": "CRP",
+   "line": 21,
+   "desc": "'medical_history' -> 'XXmedical_historyXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_register_patient_success"
+   ]
+  },
+  {
+   "id": "m051",
+   "op": "CRP",
+   "line": 21,
+   "desc": "'admitted' -> 'XXadmittedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_register_patient_success"
+   ]
+  },
+  {
+   "id": "m052",
+   "op": "CRP",
+   "line": 22,
+   "desc": "'ward' -> 'XXwardXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_register_patient_success"
+   ]
+  },
+  {
+   "id": "m053",
+   "op": "CRP",
+   "line": 22,
+   "desc": "'allergies' -> 'XXallergiesXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_register_patient_success"
+   ]
+  },
+  {
+   "id": "m054",
+   "op": "CRP",
+   "line": 21,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_register_patient_success"
+   ]
+  },
+  {
+   "id": "m055",
+   "op": "RVR",
+   "line": 24,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_register_patient_success",
+    "test_register_patient_age_boundaries[0]",
+    "test_register_patient_age_boundaries[1]",
+    "test_register_patient_valid_genders[0]",
+    "test_register_patient_valid_genders[1]",
+    "test_register_patient_valid_genders[2]",
+    "test_register_patient_valid_blood_groups[0]",
+    "test_register_patient_valid_blood_groups[1]",
+    "test_register_patient_valid_blood_groups[2]",
+    "test_register_patient_valid_blood_groups[3]",
+    "test_register_patient_valid_blood_groups[4]",
+    "test_register_patient_valid_blood_groups[5]",
+    "test_register_patient_valid_blood_groups[6]",
+    "test_register_patient_valid_blood_groups[7]"
+   ]
+  },
+  {
+   "id": "m056",
+   "op": "CRP",
+   "line": 24,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_register_patient_success",
+    "test_register_patient_age_boundaries[0]",
+    "test_register_patient_age_boundaries[1]",
+    "test_register_patient_valid_genders[0]",
+    "test_register_patient_valid_genders[1]",
+    "test_register_patient_valid_genders[2]",
+    "test_register_patient_valid_blood_groups[0]",
+    "test_register_patient_valid_blood_groups[1]",
+    "test_register_patient_valid_blood_groups[2]",
+    "test_register_patient_valid_blood_groups[3]",
+    "test_register_patient_valid_blood_groups[4]",
+    "test_register_patient_valid_blood_groups[5]",
+    "test_register_patient_valid_blood_groups[6]",
+    "test_register_patient_valid_blood_groups[7]"
+   ]
+  },
+  {
+   "id": "m057",
+   "op": "CRP",
+   "line": 24,
+   "desc": "'Patient registered' -> 'XXPatient registeredXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_register_patient_success",
+    "test_register_patient_age_boundaries[0]",
+    "test_register_patient_age_boundaries[1]"
+   ]
+  }
+ ],
+ "mutants_generated": 58
+}

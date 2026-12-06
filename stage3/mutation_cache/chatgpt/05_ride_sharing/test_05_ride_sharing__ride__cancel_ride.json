@@ -1,0 +1,221 @@
+{
+ "key": "ea567005063a228f3645930649674be588090d91",
+ "module": "chatgpt/05_ride_sharing/test_05_ride_sharing__ride__cancel_ride.py",
+ "target": "05_ride_sharing__ride__cancel_ride",
+ "target_file": "research_projects/05_ride_sharing/ride.py",
+ "function": "cancel_ride",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_cancel_ride_01_normal_example": "passed",
+  "test_cancel_ride_02_empty_rides": "passed",
+  "test_cancel_ride_03_none_input_rides": "passed",
+  "test_cancel_ride_04_unmatched_key_rides": "passed",
+  "test_cancel_ride_05_empty_string_ride_id": "passed",
+  "test_cancel_ride_06_missing_value_ride_id": "passed",
+  "test_cancel_ride_07_none_input_ride_id": "passed",
+  "test_cancel_ride_08_alternate_value_ride_id": "passed",
+  "test_cancel_ride_09_empty_string_cancelled_by": "passed",
+  "test_cancel_ride_10_missing_value_cancelled_by": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 58,
+   "desc": "'' -> 'XXXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "COI",
+   "line": 60,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_cancel_ride_02_empty_rides",
+    "test_cancel_ride_04_unmatched_key_rides",
+    "test_cancel_ride_05_empty_string_ride_id",
+    "test_cancel_ride_06_missing_value_ride_id",
+    "test_cancel_ride_07_none_input_ride_id",
+    "test_cancel_ride_08_alternate_value_ride_id"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 60,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_cancel_ride_02_empty_rides",
+    "test_cancel_ride_04_unmatched_key_rides",
+    "test_cancel_ride_05_empty_string_ride_id",
+    "test_cancel_ride_06_missing_value_ride_id",
+    "test_cancel_ride_07_none_input_ride_id",
+    "test_cancel_ride_08_alternate_value_ride_id"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "RVR",
+   "line": 61,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_cancel_ride_02_empty_rides",
+    "test_cancel_ride_04_unmatched_key_rides",
+    "test_cancel_ride_05_empty_string_ride_id",
+    "test_cancel_ride_06_missing_value_ride_id",
+    "test_cancel_ride_07_none_input_ride_id",
+    "test_cancel_ride_08_alternate_value_ride_id"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 61,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 61,
+   "desc": "'Ride not found' -> 'XXRide not foundXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "COI",
+   "line": 62,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 62,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 62,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_cancel_ride_01_normal_example",
+    "test_cancel_ride_09_empty_string_cancelled_by",
+    "test_cancel_ride_10_missing_value_cancelled_by"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 62,
+   "desc": "'completed' -> 'XXcompletedXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 62,
+   "desc": "'cancelled' -> 'XXcancelledXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "RVR",
+   "line": 63,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 63,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 63,
+   "desc": "'Cannot cancel this ride' -> 'XXCannot cancel this rideXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 64,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 64,
+   "desc": "'cancelled' -> 'XXcancelledXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 65,
+   "desc": "'cancelled_by' -> 'XXcancelled_byXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 66,
+   "desc": "'cancel_reason' -> 'XXcancel_reasonXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m018",
+   "op": "RVR",
+   "line": 67,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_cancel_ride_01_normal_example",
+    "test_cancel_ride_09_empty_string_cancelled_by",
+    "test_cancel_ride_10_missing_value_cancelled_by"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 67,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 67,
+   "desc": "'Ride cancelled' -> 'XXRide cancelledXX'",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 21
+}

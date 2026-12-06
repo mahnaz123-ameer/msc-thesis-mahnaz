@@ -1,0 +1,286 @@
+{
+ "key": "62a01a6659d293bb47027ebe4eb582ebeb05cc6c",
+ "module": "chatgpt/05_ride_sharing/test_05_ride_sharing__ride__get_cancellation_rate.py",
+ "target": "05_ride_sharing__ride__get_cancellation_rate",
+ "target_file": "research_projects/05_ride_sharing/ride.py",
+ "function": "get_cancellation_rate",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_get_cancellation_rate_01_normal_example": "passed",
+  "test_get_cancellation_rate_02_empty_rides": "passed",
+  "test_get_cancellation_rate_03_none_input_rides": "passed",
+  "test_get_cancellation_rate_04_unmatched_key_rides": "passed",
+  "test_get_cancellation_rate_05_empty_string_driver_id": "passed",
+  "test_get_cancellation_rate_06_missing_value_driver_id": "passed",
+  "test_get_cancellation_rate_07_none_input_driver_id": "passed",
+  "test_get_cancellation_rate_08_alternate_value_driver_id": "passed",
+  "test_get_cancellation_rate_09_combined_boundary_inputs": "passed",
+  "test_get_cancellation_rate_10_combined_boundary_inputs": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "ROR",
+   "line": 110,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_get_cancellation_rate_07_none_input_driver_id"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 110,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_get_cancellation_rate_07_none_input_driver_id"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 110,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_get_cancellation_rate_07_none_input_driver_id"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 110,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_get_cancellation_rate_07_none_input_driver_id"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 110,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 110,
+   "desc": "'driver_id' -> 'XXdriver_idXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_get_cancellation_rate_01_normal_example",
+    "test_get_cancellation_rate_05_empty_string_driver_id",
+    "test_get_cancellation_rate_06_missing_value_driver_id",
+    "test_get_cancellation_rate_07_none_input_driver_id",
+    "test_get_cancellation_rate_08_alternate_value_driver_id"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "UOD",
+   "line": 111,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_get_cancellation_rate_02_empty_rides",
+    "test_get_cancellation_rate_05_empty_string_driver_id",
+    "test_get_cancellation_rate_06_missing_value_driver_id",
+    "test_get_cancellation_rate_07_none_input_driver_id",
+    "test_get_cancellation_rate_08_alternate_value_driver_id",
+    "test_get_cancellation_rate_09_combined_boundary_inputs"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 112,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_cancellation_rate_02_empty_rides",
+    "test_get_cancellation_rate_05_empty_string_driver_id",
+    "test_get_cancellation_rate_06_missing_value_driver_id",
+    "test_get_cancellation_rate_07_none_input_driver_id",
+    "test_get_cancellation_rate_08_alternate_value_driver_id",
+    "test_get_cancellation_rate_09_combined_boundary_inputs"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 112,
+   "desc": "0.0 -> 1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_get_cancellation_rate_02_empty_rides",
+    "test_get_cancellation_rate_05_empty_string_driver_id",
+    "test_get_cancellation_rate_06_missing_value_driver_id",
+    "test_get_cancellation_rate_07_none_input_driver_id",
+    "test_get_cancellation_rate_08_alternate_value_driver_id",
+    "test_get_cancellation_rate_09_combined_boundary_inputs"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 112,
+   "desc": "0.0 -> -1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_get_cancellation_rate_02_empty_rides",
+    "test_get_cancellation_rate_05_empty_string_driver_id",
+    "test_get_cancellation_rate_06_missing_value_driver_id",
+    "test_get_cancellation_rate_07_none_input_driver_id",
+    "test_get_cancellation_rate_08_alternate_value_driver_id",
+    "test_get_cancellation_rate_09_combined_boundary_inputs"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 113,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 113,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 113,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_get_cancellation_rate_01_normal_example"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 113,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_get_cancellation_rate_01_normal_example"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 113,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 113,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "ROR",
+   "line": 113,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_get_cancellation_rate_01_normal_example"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 113,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_get_cancellation_rate_01_normal_example"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 113,
+   "desc": "'cancelled' -> 'XXcancelledXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m019",
+   "op": "RVR",
+   "line": 114,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_cancellation_rate_01_normal_example"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "AOR",
+   "line": 114,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m021",
+   "op": "AOR",
+   "line": 114,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_get_cancellation_rate_01_normal_example"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 114,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 114,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 114,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 114,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 26
+}

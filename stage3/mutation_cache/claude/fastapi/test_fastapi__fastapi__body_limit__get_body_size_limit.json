@@ -1,0 +1,89 @@
+{
+ "key": "f70cb3b89fe20e4da8bca720285d954efb69e843",
+ "module": "claude/fastapi/test_fastapi__fastapi__body_limit__get_body_size_limit.py",
+ "target": "fastapi__fastapi._body_limit__get_body_size_limit",
+ "target_file": "research_projects/fastapi/fastapi/_body_limit.py",
+ "function": "get_body_size_limit",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_no_arguments_returns_none": "passed",
+  "test_single_value": "passed",
+  "test_single_none": "passed",
+  "test_all_none": "passed",
+  "test_first_non_none_wins": "passed",
+  "test_skips_leading_none": "passed",
+  "test_last_value_when_others_none": "passed",
+  "test_zero_is_not_skipped": "passed",
+  "test_zero_after_none": "passed",
+  "test_negative_value_returned_as_is": "passed",
+  "test_large_value": "passed",
+  "test_false_not_treated_as_none": "passed",
+  "test_non_int_returned_unchanged": "passed",
+  "test_unpacked_list": "passed",
+  "test_keyword_argument_rejected": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 34,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_single_value",
+    "test_first_non_none_wins",
+    "test_skips_leading_none",
+    "test_last_value_when_others_none",
+    "test_zero_is_not_skipped",
+    "test_zero_after_none",
+    "test_negative_value_returned_as_is",
+    "test_large_value",
+    "test_false_not_treated_as_none",
+    "test_non_int_returned_unchanged",
+    "test_unpacked_list"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 34,
+   "desc": "IsNot -> Is",
+   "status": "ok",
+   "killed_by": [
+    "test_single_value",
+    "test_first_non_none_wins",
+    "test_skips_leading_none",
+    "test_last_value_when_others_none",
+    "test_zero_is_not_skipped",
+    "test_zero_after_none",
+    "test_negative_value_returned_as_is",
+    "test_large_value",
+    "test_false_not_treated_as_none",
+    "test_non_int_returned_unchanged",
+    "test_unpacked_list"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 35,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_single_value",
+    "test_first_non_none_wins",
+    "test_skips_leading_none",
+    "test_last_value_when_others_none",
+    "test_zero_is_not_skipped",
+    "test_zero_after_none",
+    "test_negative_value_returned_as_is",
+    "test_large_value",
+    "test_false_not_treated_as_none",
+    "test_non_int_returned_unchanged",
+    "test_unpacked_list"
+   ]
+  }
+ ],
+ "mutants_generated": 3
+}

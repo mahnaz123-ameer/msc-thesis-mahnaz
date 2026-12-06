@@ -1,0 +1,224 @@
+{
+ "key": "1a07a519290d29fb900f9ae7a271be793f26c13e",
+ "module": "claude/05_ride_sharing/test_05_ride_sharing__rider__apply_referral.py",
+ "target": "05_ride_sharing__rider__apply_referral",
+ "target_file": "research_projects/05_ride_sharing/rider.py",
+ "function": "apply_referral",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_default_bonus": "passed",
+  "test_custom_bonus": "passed",
+  "test_float_bonus": "passed",
+  "test_zero_bonus": "passed",
+  "test_referrer_not_found": "passed",
+  "test_new_rider_not_found": "passed",
+  "test_both_not_found": "passed",
+  "test_self_referral_gets_double": "passed",
+  "test_missing_wallet_raises": "passed",
+  "test_string_bonus_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 113,
+   "desc": "50 -> 51",
+   "status": "ok",
+   "killed_by": [
+    "test_default_bonus",
+    "test_self_referral_gets_double"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 113,
+   "desc": "50 -> 49",
+   "status": "ok",
+   "killed_by": [
+    "test_default_bonus",
+    "test_self_referral_gets_double"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 115,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_default_bonus",
+    "test_custom_bonus",
+    "test_float_bonus",
+    "test_zero_bonus",
+    "test_referrer_not_found",
+    "test_new_rider_not_found",
+    "test_both_not_found",
+    "test_self_referral_gets_double",
+    "test_missing_wallet_raises",
+    "test_string_bonus_raises"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "LCR",
+   "line": 115,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_referrer_not_found",
+    "test_new_rider_not_found"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 115,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_default_bonus",
+    "test_custom_bonus",
+    "test_float_bonus",
+    "test_zero_bonus",
+    "test_referrer_not_found",
+    "test_self_referral_gets_double",
+    "test_missing_wallet_raises",
+    "test_string_bonus_raises"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 115,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_default_bonus",
+    "test_custom_bonus",
+    "test_float_bonus",
+    "test_zero_bonus",
+    "test_new_rider_not_found",
+    "test_self_referral_gets_double",
+    "test_missing_wallet_raises",
+    "test_string_bonus_raises"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "RVR",
+   "line": 116,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_referrer_not_found",
+    "test_new_rider_not_found",
+    "test_both_not_found"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 116,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_referrer_not_found",
+    "test_new_rider_not_found",
+    "test_both_not_found"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 116,
+   "desc": "'Rider not found' -> 'XXRider not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_referrer_not_found",
+    "test_new_rider_not_found",
+    "test_both_not_found"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ASR",
+   "line": 117,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_default_bonus",
+    "test_custom_bonus",
+    "test_self_referral_gets_double"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 117,
+   "desc": "'wallet_balance' -> 'XXwallet_balanceXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_default_bonus",
+    "test_custom_bonus",
+    "test_float_bonus",
+    "test_zero_bonus",
+    "test_self_referral_gets_double",
+    "test_string_bonus_raises"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ASR",
+   "line": 118,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_default_bonus",
+    "test_custom_bonus",
+    "test_float_bonus",
+    "test_self_referral_gets_double"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 118,
+   "desc": "'wallet_balance' -> 'XXwallet_balanceXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_default_bonus",
+    "test_custom_bonus",
+    "test_float_bonus",
+    "test_zero_bonus",
+    "test_self_referral_gets_double"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "RVR",
+   "line": 119,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_default_bonus",
+    "test_custom_bonus",
+    "test_zero_bonus"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 119,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_default_bonus",
+    "test_custom_bonus",
+    "test_zero_bonus"
+   ]
+  }
+ ],
+ "mutants_generated": 15
+}

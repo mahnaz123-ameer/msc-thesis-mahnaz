@@ -1,0 +1,94 @@
+{
+ "key": "5a154fb6d14374b02dff205db4b425abb82d082a",
+ "module": "gemini/requests/test_requests__requests__internal_utils__unicode_is_ascii.py",
+ "target": "requests__requests._internal_utils__unicode_is_ascii",
+ "target_file": "research_projects/requests/src/requests/_internal_utils.py",
+ "function": "unicode_is_ascii",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_unicode_is_ascii_true[0]": "passed",
+  "test_unicode_is_ascii_true[1]": "passed",
+  "test_unicode_is_ascii_true[2]": "passed",
+  "test_unicode_is_ascii_true[3]": "passed",
+  "test_unicode_is_ascii_false[0]": "passed",
+  "test_unicode_is_ascii_false[1]": "passed",
+  "test_unicode_is_ascii_false[2]": "passed",
+  "test_unicode_is_ascii_false[3]": "passed",
+  "test_unicode_is_ascii_non_str_raises_assertion_error[0]": "passed",
+  "test_unicode_is_ascii_non_str_raises_assertion_error[1]": "passed",
+  "test_unicode_is_ascii_non_str_raises_assertion_error[2]": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 48,
+   "desc": "'ascii' -> 'XXasciiXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_unicode_is_ascii_true[0]",
+    "test_unicode_is_ascii_true[1]",
+    "test_unicode_is_ascii_true[2]",
+    "test_unicode_is_ascii_true[3]",
+    "test_unicode_is_ascii_false[0]",
+    "test_unicode_is_ascii_false[1]",
+    "test_unicode_is_ascii_false[2]",
+    "test_unicode_is_ascii_false[3]"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "RVR",
+   "line": 49,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_unicode_is_ascii_true[0]",
+    "test_unicode_is_ascii_true[1]",
+    "test_unicode_is_ascii_true[2]",
+    "test_unicode_is_ascii_true[3]"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 49,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_unicode_is_ascii_true[0]",
+    "test_unicode_is_ascii_true[1]",
+    "test_unicode_is_ascii_true[2]",
+    "test_unicode_is_ascii_true[3]"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "RVR",
+   "line": 51,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_unicode_is_ascii_false[0]",
+    "test_unicode_is_ascii_false[1]",
+    "test_unicode_is_ascii_false[2]",
+    "test_unicode_is_ascii_false[3]"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 51,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_unicode_is_ascii_false[0]",
+    "test_unicode_is_ascii_false[1]",
+    "test_unicode_is_ascii_false[2]",
+    "test_unicode_is_ascii_false[3]"
+   ]
+  }
+ ],
+ "mutants_generated": 5
+}

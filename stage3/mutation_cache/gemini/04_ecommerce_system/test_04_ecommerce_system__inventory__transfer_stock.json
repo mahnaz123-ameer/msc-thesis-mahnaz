@@ -1,0 +1,154 @@
+{
+ "key": "ecc47385ad1d7f8e7ce75a9dfdc9059b004c52f4",
+ "module": "gemini/04_ecommerce_system/test_04_ecommerce_system__inventory__transfer_stock.py",
+ "target": "04_ecommerce_system__inventory__transfer_stock",
+ "target_file": "research_projects/04_ecommerce_system/inventory.py",
+ "function": "transfer_stock",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_transfer_stock_success": "passed",
+  "test_transfer_stock_insufficient_stock": "passed",
+  "test_transfer_stock_exact_quantity": "passed",
+  "test_transfer_stock_zero_quantity": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 44,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_transfer_stock_success",
+    "test_transfer_stock_insufficient_stock",
+    "test_transfer_stock_exact_quantity",
+    "test_transfer_stock_zero_quantity"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 44,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_transfer_stock_exact_quantity"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 44,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_transfer_stock_success",
+    "test_transfer_stock_insufficient_stock",
+    "test_transfer_stock_zero_quantity"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 44,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_transfer_stock_success",
+    "test_transfer_stock_insufficient_stock",
+    "test_transfer_stock_exact_quantity",
+    "test_transfer_stock_zero_quantity"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 44,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_transfer_stock_insufficient_stock",
+    "test_transfer_stock_exact_quantity"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 44,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_transfer_stock_success",
+    "test_transfer_stock_zero_quantity"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "RVR",
+   "line": 45,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_transfer_stock_insufficient_stock"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 45,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_transfer_stock_insufficient_stock"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 45,
+   "desc": "'Insufficient stock in source warehouse' -> 'XXInsufficient stock in source ware",
+   "status": "ok",
+   "killed_by": [
+    "test_transfer_stock_insufficient_stock"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "RVR",
+   "line": 48,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_transfer_stock_success",
+    "test_transfer_stock_exact_quantity",
+    "test_transfer_stock_zero_quantity"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 48,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_transfer_stock_success",
+    "test_transfer_stock_exact_quantity",
+    "test_transfer_stock_zero_quantity"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 48,
+   "desc": "'Stock transferred' -> 'XXStock transferredXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_transfer_stock_success",
+    "test_transfer_stock_exact_quantity",
+    "test_transfer_stock_zero_quantity"
+   ]
+  }
+ ],
+ "mutants_generated": 12
+}

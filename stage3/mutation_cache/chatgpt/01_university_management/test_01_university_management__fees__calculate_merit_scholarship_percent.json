@@ -1,0 +1,959 @@
+{
+ "key": "3dd514ce0f9d4b1f55b0ccde3ad06638b82abc4d",
+ "module": "chatgpt/01_university_management/test_01_university_management__fees__calculate_merit_scholarship_percent.py",
+ "target": "01_university_management__fees__calculate_merit_scholarship_percent",
+ "target_file": "research_projects/01_university_management/fees.py",
+ "function": "calculate_merit_scholarship_percent",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_full_scholarship_for_highest_cgpa": "passed",
+  "test_full_scholarship_at_3_75": "passed",
+  "test_75_percent_scholarship": "passed",
+  "test_50_percent_scholarship": "passed",
+  "test_25_percent_scholarship": "passed",
+  "test_zero_scholarship_below_3_0": "passed",
+  "test_zero_scholarship_for_zero_cgpa": "passed",
+  "test_boundary_just_below_3_75": "passed",
+  "test_boundary_just_below_3_5": "passed",
+  "test_boundary_just_below_3_25": "passed",
+  "test_boundary_just_below_3_0": "passed",
+  "test_invalid_cgpa_out_of_range[0]": "passed",
+  "test_invalid_cgpa_out_of_range[1]": "passed",
+  "test_invalid_cgpa_out_of_range[2]": "passed",
+  "test_invalid_cgpa_out_of_range[3]": "passed",
+  "test_invalid_cgpa_out_of_range[4]": "passed",
+  "test_invalid_cgpa_input_types[0]": "passed",
+  "test_invalid_cgpa_input_types[1]": "passed",
+  "test_invalid_cgpa_input_types[2]": "passed",
+  "test_invalid_cgpa_input_types[3]": "passed",
+  "test_invalid_cgpa_input_types[4]": "passed",
+  "test_integer_cgpa_input": "passed",
+  "test_float_cgpa_input": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 26,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_full_scholarship_for_highest_cgpa",
+    "test_full_scholarship_at_3_75",
+    "test_75_percent_scholarship",
+    "test_50_percent_scholarship",
+    "test_25_percent_scholarship",
+    "test_zero_scholarship_below_3_0",
+    "test_zero_scholarship_for_zero_cgpa",
+    "test_boundary_just_below_3_75",
+    "test_boundary_just_below_3_5",
+    "test_boundary_just_below_3_25",
+    "test_boundary_just_below_3_0",
+    "test_invalid_cgpa_out_of_range[0]",
+    "test_invalid_cgpa_out_of_range[1]",
+    "test_invalid_cgpa_out_of_range[2]",
+    "test_invalid_cgpa_out_of_range[3]",
+    "test_invalid_cgpa_out_of_range[4]",
+    "test_integer_cgpa_input",
+    "test_float_cgpa_input"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 26,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_cgpa_out_of_range[0]",
+    "test_invalid_cgpa_out_of_range[1]",
+    "test_invalid_cgpa_out_of_range[2]",
+    "test_invalid_cgpa_out_of_range[3]",
+    "test_invalid_cgpa_out_of_range[4]"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 26,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_scholarship_for_zero_cgpa"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 26,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_full_scholarship_for_highest_cgpa",
+    "test_full_scholarship_at_3_75",
+    "test_75_percent_scholarship",
+    "test_50_percent_scholarship",
+    "test_25_percent_scholarship",
+    "test_zero_scholarship_below_3_0",
+    "test_boundary_just_below_3_75",
+    "test_boundary_just_below_3_5",
+    "test_boundary_just_below_3_25",
+    "test_boundary_just_below_3_0",
+    "test_invalid_cgpa_out_of_range[0]",
+    "test_invalid_cgpa_out_of_range[1]",
+    "test_integer_cgpa_input",
+    "test_float_cgpa_input"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 26,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_full_scholarship_for_highest_cgpa",
+    "test_full_scholarship_at_3_75",
+    "test_75_percent_scholarship",
+    "test_50_percent_scholarship",
+    "test_25_percent_scholarship",
+    "test_zero_scholarship_below_3_0",
+    "test_zero_scholarship_for_zero_cgpa",
+    "test_boundary_just_below_3_75",
+    "test_boundary_just_below_3_5",
+    "test_boundary_just_below_3_25",
+    "test_boundary_just_below_3_0",
+    "test_invalid_cgpa_out_of_range[0]",
+    "test_invalid_cgpa_out_of_range[1]",
+    "test_integer_cgpa_input",
+    "test_float_cgpa_input"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 26,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_scholarship_for_zero_cgpa",
+    "test_invalid_cgpa_out_of_range[0]",
+    "test_invalid_cgpa_out_of_range[1]"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 26,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_full_scholarship_for_highest_cgpa",
+    "test_full_scholarship_at_3_75",
+    "test_75_percent_scholarship",
+    "test_50_percent_scholarship",
+    "test_25_percent_scholarship",
+    "test_zero_scholarship_below_3_0",
+    "test_boundary_just_below_3_75",
+    "test_boundary_just_below_3_5",
+    "test_boundary_just_below_3_25",
+    "test_boundary_just_below_3_0",
+    "test_invalid_cgpa_input_types[0]",
+    "test_invalid_cgpa_input_types[1]",
+    "test_invalid_cgpa_input_types[2]",
+    "test_invalid_cgpa_input_types[3]",
+    "test_invalid_cgpa_input_types[4]",
+    "test_integer_cgpa_input",
+    "test_float_cgpa_input"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 26,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_scholarship_for_zero_cgpa"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 26,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_cgpa_out_of_range[0]",
+    "test_invalid_cgpa_out_of_range[1]"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 26,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_full_scholarship_at_3_75",
+    "test_75_percent_scholarship",
+    "test_50_percent_scholarship",
+    "test_25_percent_scholarship",
+    "test_zero_scholarship_below_3_0",
+    "test_zero_scholarship_for_zero_cgpa",
+    "test_boundary_just_below_3_75",
+    "test_boundary_just_below_3_5",
+    "test_boundary_just_below_3_25",
+    "test_boundary_just_below_3_0",
+    "test_invalid_cgpa_out_of_range[2]",
+    "test_invalid_cgpa_out_of_range[3]",
+    "test_invalid_cgpa_out_of_range[4]",
+    "test_integer_cgpa_input",
+    "test_float_cgpa_input"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 26,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_full_scholarship_for_highest_cgpa",
+    "test_full_scholarship_at_3_75",
+    "test_75_percent_scholarship",
+    "test_50_percent_scholarship",
+    "test_25_percent_scholarship",
+    "test_zero_scholarship_below_3_0",
+    "test_zero_scholarship_for_zero_cgpa",
+    "test_boundary_just_below_3_75",
+    "test_boundary_just_below_3_5",
+    "test_boundary_just_below_3_25",
+    "test_boundary_just_below_3_0",
+    "test_invalid_cgpa_out_of_range[2]",
+    "test_invalid_cgpa_out_of_range[3]",
+    "test_invalid_cgpa_out_of_range[4]",
+    "test_integer_cgpa_input",
+    "test_float_cgpa_input"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 26,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_full_scholarship_for_highest_cgpa"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 26,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_full_scholarship_for_highest_cgpa",
+    "test_invalid_cgpa_out_of_range[2]",
+    "test_invalid_cgpa_out_of_range[3]",
+    "test_invalid_cgpa_out_of_range[4]"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 26,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_full_scholarship_at_3_75",
+    "test_75_percent_scholarship",
+    "test_50_percent_scholarship",
+    "test_25_percent_scholarship",
+    "test_zero_scholarship_below_3_0",
+    "test_zero_scholarship_for_zero_cgpa",
+    "test_boundary_just_below_3_75",
+    "test_boundary_just_below_3_5",
+    "test_boundary_just_below_3_25",
+    "test_boundary_just_below_3_0",
+    "test_integer_cgpa_input",
+    "test_float_cgpa_input"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 26,
+   "desc": "4.0 -> 5.0",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_cgpa_out_of_range[2]",
+    "test_invalid_cgpa_out_of_range[3]",
+    "test_invalid_cgpa_out_of_range[4]"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 26,
+   "desc": "4.0 -> 3.0",
+   "status": "ok",
+   "killed_by": [
+    "test_full_scholarship_for_highest_cgpa",
+    "test_full_scholarship_at_3_75",
+    "test_75_percent_scholarship",
+    "test_50_percent_scholarship",
+    "test_boundary_just_below_3_75",
+    "test_boundary_just_below_3_5",
+    "test_boundary_just_below_3_25",
+    "test_float_cgpa_input"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "COI",
+   "line": 28,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_full_scholarship_for_highest_cgpa",
+    "test_full_scholarship_at_3_75",
+    "test_75_percent_scholarship",
+    "test_50_percent_scholarship",
+    "test_25_percent_scholarship",
+    "test_zero_scholarship_below_3_0",
+    "test_zero_scholarship_for_zero_cgpa",
+    "test_boundary_just_below_3_75",
+    "test_boundary_just_below_3_5",
+    "test_boundary_just_below_3_25",
+    "test_boundary_just_below_3_0",
+    "test_integer_cgpa_input",
+    "test_float_cgpa_input"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 28,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_full_scholarship_for_highest_cgpa",
+    "test_full_scholarship_at_3_75",
+    "test_75_percent_scholarship",
+    "test_50_percent_scholarship",
+    "test_25_percent_scholarship",
+    "test_zero_scholarship_below_3_0",
+    "test_zero_scholarship_for_zero_cgpa",
+    "test_boundary_just_below_3_75",
+    "test_boundary_just_below_3_5",
+    "test_boundary_just_below_3_25",
+    "test_boundary_just_below_3_0",
+    "test_integer_cgpa_input",
+    "test_float_cgpa_input"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 28,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_full_scholarship_for_highest_cgpa",
+    "test_75_percent_scholarship",
+    "test_50_percent_scholarship",
+    "test_25_percent_scholarship",
+    "test_zero_scholarship_below_3_0",
+    "test_zero_scholarship_for_zero_cgpa",
+    "test_boundary_just_below_3_75",
+    "test_boundary_just_below_3_5",
+    "test_boundary_just_below_3_25",
+    "test_boundary_just_below_3_0",
+    "test_integer_cgpa_input",
+    "test_float_cgpa_input"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 28,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_full_scholarship_at_3_75"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 28,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_full_scholarship_for_highest_cgpa",
+    "test_float_cgpa_input"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 28,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_full_scholarship_at_3_75",
+    "test_75_percent_scholarship",
+    "test_50_percent_scholarship",
+    "test_25_percent_scholarship",
+    "test_zero_scholarship_below_3_0",
+    "test_zero_scholarship_for_zero_cgpa",
+    "test_boundary_just_below_3_75",
+    "test_boundary_just_below_3_5",
+    "test_boundary_just_below_3_25",
+    "test_boundary_just_below_3_0",
+    "test_integer_cgpa_input"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 28,
+   "desc": "3.75 -> 4.75",
+   "status": "ok",
+   "killed_by": [
+    "test_full_scholarship_for_highest_cgpa",
+    "test_full_scholarship_at_3_75",
+    "test_float_cgpa_input"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 28,
+   "desc": "3.75 -> 2.75",
+   "status": "ok",
+   "killed_by": [
+    "test_75_percent_scholarship",
+    "test_50_percent_scholarship",
+    "test_25_percent_scholarship",
+    "test_zero_scholarship_below_3_0",
+    "test_boundary_just_below_3_75",
+    "test_boundary_just_below_3_5",
+    "test_boundary_just_below_3_25",
+    "test_boundary_just_below_3_0",
+    "test_integer_cgpa_input"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "RVR",
+   "line": 29,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_full_scholarship_for_highest_cgpa",
+    "test_full_scholarship_at_3_75",
+    "test_float_cgpa_input"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 29,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_full_scholarship_for_highest_cgpa",
+    "test_full_scholarship_at_3_75",
+    "test_float_cgpa_input"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 29,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_full_scholarship_for_highest_cgpa",
+    "test_full_scholarship_at_3_75",
+    "test_float_cgpa_input"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "COI",
+   "line": 30,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_75_percent_scholarship",
+    "test_50_percent_scholarship",
+    "test_25_percent_scholarship",
+    "test_zero_scholarship_below_3_0",
+    "test_zero_scholarship_for_zero_cgpa",
+    "test_boundary_just_below_3_75",
+    "test_boundary_just_below_3_5",
+    "test_boundary_just_below_3_25",
+    "test_boundary_just_below_3_0",
+    "test_integer_cgpa_input"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "ROR",
+   "line": 30,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_75_percent_scholarship",
+    "test_50_percent_scholarship",
+    "test_25_percent_scholarship",
+    "test_zero_scholarship_below_3_0",
+    "test_zero_scholarship_for_zero_cgpa",
+    "test_boundary_just_below_3_75",
+    "test_boundary_just_below_3_5",
+    "test_boundary_just_below_3_25",
+    "test_boundary_just_below_3_0",
+    "test_integer_cgpa_input"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "ROR",
+   "line": 30,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_50_percent_scholarship",
+    "test_25_percent_scholarship",
+    "test_zero_scholarship_below_3_0",
+    "test_zero_scholarship_for_zero_cgpa",
+    "test_boundary_just_below_3_75",
+    "test_boundary_just_below_3_5",
+    "test_boundary_just_below_3_25",
+    "test_boundary_just_below_3_0",
+    "test_integer_cgpa_input"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "ROR",
+   "line": 30,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_75_percent_scholarship"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "ROR",
+   "line": 30,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_boundary_just_below_3_75"
+   ]
+  },
+  {
+   "id": "m032",
+   "op": "ROR",
+   "line": 30,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_75_percent_scholarship",
+    "test_50_percent_scholarship",
+    "test_25_percent_scholarship",
+    "test_zero_scholarship_below_3_0",
+    "test_zero_scholarship_for_zero_cgpa",
+    "test_boundary_just_below_3_5",
+    "test_boundary_just_below_3_25",
+    "test_boundary_just_below_3_0",
+    "test_integer_cgpa_input"
+   ]
+  },
+  {
+   "id": "m033",
+   "op": "CRP",
+   "line": 30,
+   "desc": "3.5 -> 4.5",
+   "status": "ok",
+   "killed_by": [
+    "test_75_percent_scholarship",
+    "test_boundary_just_below_3_75"
+   ]
+  },
+  {
+   "id": "m034",
+   "op": "CRP",
+   "line": 30,
+   "desc": "3.5 -> 2.5",
+   "status": "ok",
+   "killed_by": [
+    "test_50_percent_scholarship",
+    "test_25_percent_scholarship",
+    "test_zero_scholarship_below_3_0",
+    "test_boundary_just_below_3_5",
+    "test_boundary_just_below_3_25",
+    "test_boundary_just_below_3_0",
+    "test_integer_cgpa_input"
+   ]
+  },
+  {
+   "id": "m035",
+   "op": "RVR",
+   "line": 31,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_75_percent_scholarship",
+    "test_boundary_just_below_3_75"
+   ]
+  },
+  {
+   "id": "m036",
+   "op": "CRP",
+   "line": 31,
+   "desc": "75 -> 76",
+   "status": "ok",
+   "killed_by": [
+    "test_75_percent_scholarship",
+    "test_boundary_just_below_3_75"
+   ]
+  },
+  {
+   "id": "m037",
+   "op": "CRP",
+   "line": 31,
+   "desc": "75 -> 74",
+   "status": "ok",
+   "killed_by": [
+    "test_75_percent_scholarship",
+    "test_boundary_just_below_3_75"
+   ]
+  },
+  {
+   "id": "m038",
+   "op": "COI",
+   "line": 32,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_50_percent_scholarship",
+    "test_25_percent_scholarship",
+    "test_zero_scholarship_below_3_0",
+    "test_zero_scholarship_for_zero_cgpa",
+    "test_boundary_just_below_3_5",
+    "test_boundary_just_below_3_25",
+    "test_boundary_just_below_3_0",
+    "test_integer_cgpa_input"
+   ]
+  },
+  {
+   "id": "m039",
+   "op": "ROR",
+   "line": 32,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_50_percent_scholarship",
+    "test_25_percent_scholarship",
+    "test_zero_scholarship_below_3_0",
+    "test_zero_scholarship_for_zero_cgpa",
+    "test_boundary_just_below_3_5",
+    "test_boundary_just_below_3_25",
+    "test_boundary_just_below_3_0",
+    "test_integer_cgpa_input"
+   ]
+  },
+  {
+   "id": "m040",
+   "op": "ROR",
+   "line": 32,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_25_percent_scholarship",
+    "test_zero_scholarship_below_3_0",
+    "test_zero_scholarship_for_zero_cgpa",
+    "test_boundary_just_below_3_5",
+    "test_boundary_just_below_3_25",
+    "test_boundary_just_below_3_0",
+    "test_integer_cgpa_input"
+   ]
+  },
+  {
+   "id": "m041",
+   "op": "ROR",
+   "line": 32,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_50_percent_scholarship"
+   ]
+  },
+  {
+   "id": "m042",
+   "op": "ROR",
+   "line": 32,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_boundary_just_below_3_5"
+   ]
+  },
+  {
+   "id": "m043",
+   "op": "ROR",
+   "line": 32,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_50_percent_scholarship",
+    "test_25_percent_scholarship",
+    "test_zero_scholarship_below_3_0",
+    "test_zero_scholarship_for_zero_cgpa",
+    "test_boundary_just_below_3_25",
+    "test_boundary_just_below_3_0",
+    "test_integer_cgpa_input"
+   ]
+  },
+  {
+   "id": "m044",
+   "op": "CRP",
+   "line": 32,
+   "desc": "3.25 -> 4.25",
+   "status": "ok",
+   "killed_by": [
+    "test_50_percent_scholarship",
+    "test_boundary_just_below_3_5"
+   ]
+  },
+  {
+   "id": "m045",
+   "op": "CRP",
+   "line": 32,
+   "desc": "3.25 -> 2.25",
+   "status": "ok",
+   "killed_by": [
+    "test_25_percent_scholarship",
+    "test_zero_scholarship_below_3_0",
+    "test_boundary_just_below_3_25",
+    "test_boundary_just_below_3_0",
+    "test_integer_cgpa_input"
+   ]
+  },
+  {
+   "id": "m046",
+   "op": "RVR",
+   "line": 33,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_50_percent_scholarship",
+    "test_boundary_just_below_3_5"
+   ]
+  },
+  {
+   "id": "m047",
+   "op": "CRP",
+   "line": 33,
+   "desc": "50 -> 51",
+   "status": "ok",
+   "killed_by": [
+    "test_50_percent_scholarship",
+    "test_boundary_just_below_3_5"
+   ]
+  },
+  {
+   "id": "m048",
+   "op": "CRP",
+   "line": 33,
+   "desc": "50 -> 49",
+   "status": "ok",
+   "killed_by": [
+    "test_50_percent_scholarship",
+    "test_boundary_just_below_3_5"
+   ]
+  },
+  {
+   "id": "m049",
+   "op": "COI",
+   "line": 34,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_25_percent_scholarship",
+    "test_zero_scholarship_below_3_0",
+    "test_zero_scholarship_for_zero_cgpa",
+    "test_boundary_just_below_3_25",
+    "test_boundary_just_below_3_0",
+    "test_integer_cgpa_input"
+   ]
+  },
+  {
+   "id": "m050",
+   "op": "ROR",
+   "line": 34,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_25_percent_scholarship",
+    "test_zero_scholarship_below_3_0",
+    "test_zero_scholarship_for_zero_cgpa",
+    "test_boundary_just_below_3_25",
+    "test_boundary_just_below_3_0",
+    "test_integer_cgpa_input"
+   ]
+  },
+  {
+   "id": "m051",
+   "op": "ROR",
+   "line": 34,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_scholarship_below_3_0",
+    "test_zero_scholarship_for_zero_cgpa",
+    "test_boundary_just_below_3_25",
+    "test_boundary_just_below_3_0"
+   ]
+  },
+  {
+   "id": "m052",
+   "op": "ROR",
+   "line": 34,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_25_percent_scholarship",
+    "test_integer_cgpa_input"
+   ]
+  },
+  {
+   "id": "m053",
+   "op": "ROR",
+   "line": 34,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_boundary_just_below_3_25"
+   ]
+  },
+  {
+   "id": "m054",
+   "op": "ROR",
+   "line": 34,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_25_percent_scholarship",
+    "test_zero_scholarship_below_3_0",
+    "test_zero_scholarship_for_zero_cgpa",
+    "test_boundary_just_below_3_0",
+    "test_integer_cgpa_input"
+   ]
+  },
+  {
+   "id": "m055",
+   "op": "CRP",
+   "line": 34,
+   "desc": "3.0 -> 4.0",
+   "status": "ok",
+   "killed_by": [
+    "test_25_percent_scholarship",
+    "test_boundary_just_below_3_25",
+    "test_integer_cgpa_input"
+   ]
+  },
+  {
+   "id": "m056",
+   "op": "CRP",
+   "line": 34,
+   "desc": "3.0 -> 2.0",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_scholarship_below_3_0",
+    "test_boundary_just_below_3_0"
+   ]
+  },
+  {
+   "id": "m057",
+   "op": "RVR",
+   "line": 35,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_25_percent_scholarship",
+    "test_boundary_just_below_3_25",
+    "test_integer_cgpa_input"
+   ]
+  },
+  {
+   "id": "m058",
+   "op": "CRP",
+   "line": 35,
+   "desc": "25 -> 26",
+   "status": "ok",
+   "killed_by": [
+    "test_25_percent_scholarship",
+    "test_boundary_just_below_3_25",
+    "test_integer_cgpa_input"
+   ]
+  },
+  {
+   "id": "m059",
+   "op": "CRP",
+   "line": 35,
+   "desc": "25 -> 24",
+   "status": "ok",
+   "killed_by": [
+    "test_25_percent_scholarship",
+    "test_boundary_just_below_3_25",
+    "test_integer_cgpa_input"
+   ]
+  },
+  {
+   "id": "m060",
+   "op": "RVR",
+   "line": 37,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_scholarship_below_3_0",
+    "test_zero_scholarship_for_zero_cgpa",
+    "test_boundary_just_below_3_0"
+   ]
+  },
+  {
+   "id": "m061",
+   "op": "CRP",
+   "line": 37,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_scholarship_below_3_0",
+    "test_zero_scholarship_for_zero_cgpa",
+    "test_boundary_just_below_3_0"
+   ]
+  },
+  {
+   "id": "m062",
+   "op": "CRP",
+   "line": 37,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_scholarship_below_3_0",
+    "test_zero_scholarship_for_zero_cgpa",
+    "test_boundary_just_below_3_0"
+   ]
+  }
+ ],
+ "mutants_generated": 63
+}

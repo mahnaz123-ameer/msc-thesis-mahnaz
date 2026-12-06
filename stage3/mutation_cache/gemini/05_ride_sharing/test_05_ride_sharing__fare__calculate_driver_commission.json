@@ -1,0 +1,295 @@
+{
+ "key": "c5f6defd35d5ac6918765e8062fc0eab0851286a",
+ "module": "gemini/05_ride_sharing/test_05_ride_sharing__fare__calculate_driver_commission.py",
+ "target": "05_ride_sharing__fare__calculate_driver_commission",
+ "target_file": "research_projects/05_ride_sharing/fare.py",
+ "function": "calculate_driver_commission",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_calculate_driver_commission_default": "passed",
+  "test_calculate_driver_commission_custom_percent": "passed",
+  "test_calculate_driver_commission_non_positive_inputs[0]": "passed",
+  "test_calculate_driver_commission_non_positive_inputs[1]": "passed",
+  "test_calculate_driver_commission_non_positive_inputs[2]": "passed",
+  "test_calculate_driver_commission_non_positive_inputs[3]": "passed",
+  "test_calculate_driver_commission_non_positive_inputs[4]": "passed",
+  "test_calculate_driver_commission_invalid_type_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 82,
+   "desc": "80 -> 81",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_driver_commission_default"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 82,
+   "desc": "80 -> 79",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_driver_commission_default"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 84,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_driver_commission_default",
+    "test_calculate_driver_commission_custom_percent",
+    "test_calculate_driver_commission_non_positive_inputs[0]",
+    "test_calculate_driver_commission_non_positive_inputs[1]",
+    "test_calculate_driver_commission_non_positive_inputs[2]",
+    "test_calculate_driver_commission_non_positive_inputs[3]",
+    "test_calculate_driver_commission_non_positive_inputs[4]"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "LCR",
+   "line": 84,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_driver_commission_non_positive_inputs[0]",
+    "test_calculate_driver_commission_non_positive_inputs[1]",
+    "test_calculate_driver_commission_non_positive_inputs[2]",
+    "test_calculate_driver_commission_non_positive_inputs[3]"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 84,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_driver_commission_non_positive_inputs[0]"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 84,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_driver_commission_default",
+    "test_calculate_driver_commission_custom_percent",
+    "test_calculate_driver_commission_non_positive_inputs[0]",
+    "test_calculate_driver_commission_non_positive_inputs[1]"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 84,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_driver_commission_default",
+    "test_calculate_driver_commission_custom_percent",
+    "test_calculate_driver_commission_non_positive_inputs[1]"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 84,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_driver_commission_non_positive_inputs[1]"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 84,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_driver_commission_default",
+    "test_calculate_driver_commission_custom_percent",
+    "test_calculate_driver_commission_non_positive_inputs[0]",
+    "test_calculate_driver_commission_invalid_type_raises"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 84,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 84,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_driver_commission_non_positive_inputs[0]"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 84,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_driver_commission_non_positive_inputs[2]"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 84,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_driver_commission_default",
+    "test_calculate_driver_commission_custom_percent",
+    "test_calculate_driver_commission_non_positive_inputs[2]",
+    "test_calculate_driver_commission_non_positive_inputs[3]"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 84,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_driver_commission_default",
+    "test_calculate_driver_commission_custom_percent",
+    "test_calculate_driver_commission_non_positive_inputs[3]"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 84,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_driver_commission_non_positive_inputs[3]"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 84,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_driver_commission_default",
+    "test_calculate_driver_commission_custom_percent",
+    "test_calculate_driver_commission_non_positive_inputs[2]"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 84,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 84,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_driver_commission_non_positive_inputs[2]"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "RVR",
+   "line": 86,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_driver_commission_default",
+    "test_calculate_driver_commission_custom_percent"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "AOR",
+   "line": 86,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_driver_commission_default",
+    "test_calculate_driver_commission_custom_percent"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "AOR",
+   "line": 86,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_driver_commission_default",
+    "test_calculate_driver_commission_custom_percent"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 86,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_driver_commission_default",
+    "test_calculate_driver_commission_custom_percent"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 86,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_driver_commission_default",
+    "test_calculate_driver_commission_custom_percent"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 86,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 86,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_driver_commission_default"
+   ]
+  }
+ ],
+ "mutants_generated": 25
+}

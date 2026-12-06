@@ -1,0 +1,248 @@
+{
+ "key": "d474c051154b6504b387d42b41c31784a3d52e1e",
+ "module": "gemini/04_ecommerce_system/test_04_ecommerce_system__product__get_average_rating.py",
+ "target": "04_ecommerce_system__product__get_average_rating",
+ "target_file": "research_projects/04_ecommerce_system/product.py",
+ "function": "get_average_rating",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_single_rating": "passed",
+  "test_multiple_integer_ratings_exact_average": "passed",
+  "test_multiple_ratings_rounded_to_two_decimals": "passed",
+  "test_float_ratings": "passed",
+  "test_selects_correct_product_among_multiple": "passed",
+  "test_integer_and_tuple_product_ids": "passed",
+  "test_product_not_found_returns_none": "passed",
+  "test_empty_products_dict_returns_none": "passed",
+  "test_empty_ratings_list_returns_zero_float": "passed",
+  "test_falsy_ratings_none_or_empty_tuple_returns_zero_float": "passed",
+  "test_zero_ratings_list": "passed",
+  "test_negative_and_mixed_ratings": "passed",
+  "test_none_as_product_id_absent_and_present": "passed",
+  "test_rounding_half_to_even_behavior": "passed",
+  "test_large_number_of_ratings": "passed",
+  "test_missing_ratings_key_raises_key_error": "passed",
+  "test_products_none_raises_type_error": "passed",
+  "test_products_non_iterable_raises_type_error": "passed",
+  "test_unhashable_product_id_raises_type_error": "passed",
+  "test_product_entry_not_subscriptable_raises_type_error": "passed",
+  "test_non_numeric_ratings_raises_type_error": "passed",
+  "test_ratings_mixed_with_none_raises_type_error": "passed",
+  "test_non_iterable_truthy_ratings_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 65,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_single_rating",
+    "test_multiple_integer_ratings_exact_average",
+    "test_multiple_ratings_rounded_to_two_decimals",
+    "test_float_ratings",
+    "test_selects_correct_product_among_multiple",
+    "test_integer_and_tuple_product_ids",
+    "test_product_not_found_returns_none",
+    "test_empty_products_dict_returns_none",
+    "test_empty_ratings_list_returns_zero_float",
+    "test_falsy_ratings_none_or_empty_tuple_returns_zero_float",
+    "test_zero_ratings_list",
+    "test_negative_and_mixed_ratings",
+    "test_none_as_product_id_absent_and_present",
+    "test_rounding_half_to_even_behavior",
+    "test_large_number_of_ratings",
+    "test_missing_ratings_key_raises_key_error",
+    "test_product_entry_not_subscriptable_raises_type_error",
+    "test_non_numeric_ratings_raises_type_error",
+    "test_ratings_mixed_with_none_raises_type_error",
+    "test_non_iterable_truthy_ratings_raises_type_error"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 65,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_single_rating",
+    "test_multiple_integer_ratings_exact_average",
+    "test_multiple_ratings_rounded_to_two_decimals",
+    "test_float_ratings",
+    "test_selects_correct_product_among_multiple",
+    "test_integer_and_tuple_product_ids",
+    "test_product_not_found_returns_none",
+    "test_empty_products_dict_returns_none",
+    "test_empty_ratings_list_returns_zero_float",
+    "test_falsy_ratings_none_or_empty_tuple_returns_zero_float",
+    "test_zero_ratings_list",
+    "test_negative_and_mixed_ratings",
+    "test_none_as_product_id_absent_and_present",
+    "test_rounding_half_to_even_behavior",
+    "test_large_number_of_ratings",
+    "test_missing_ratings_key_raises_key_error",
+    "test_product_entry_not_subscriptable_raises_type_error",
+    "test_non_numeric_ratings_raises_type_error",
+    "test_ratings_mixed_with_none_raises_type_error",
+    "test_non_iterable_truthy_ratings_raises_type_error"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 67,
+   "desc": "'ratings' -> 'XXratingsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_single_rating",
+    "test_multiple_integer_ratings_exact_average",
+    "test_multiple_ratings_rounded_to_two_decimals",
+    "test_float_ratings",
+    "test_selects_correct_product_among_multiple",
+    "test_integer_and_tuple_product_ids",
+    "test_empty_ratings_list_returns_zero_float",
+    "test_falsy_ratings_none_or_empty_tuple_returns_zero_float",
+    "test_zero_ratings_list",
+    "test_negative_and_mixed_ratings",
+    "test_none_as_product_id_absent_and_present",
+    "test_rounding_half_to_even_behavior",
+    "test_large_number_of_ratings",
+    "test_non_numeric_ratings_raises_type_error",
+    "test_ratings_mixed_with_none_raises_type_error",
+    "test_non_iterable_truthy_ratings_raises_type_error"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "UOD",
+   "line": 68,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_single_rating",
+    "test_multiple_integer_ratings_exact_average",
+    "test_multiple_ratings_rounded_to_two_decimals",
+    "test_float_ratings",
+    "test_selects_correct_product_among_multiple",
+    "test_integer_and_tuple_product_ids",
+    "test_empty_ratings_list_returns_zero_float",
+    "test_falsy_ratings_none_or_empty_tuple_returns_zero_float",
+    "test_negative_and_mixed_ratings",
+    "test_none_as_product_id_absent_and_present",
+    "test_rounding_half_to_even_behavior",
+    "test_large_number_of_ratings",
+    "test_non_numeric_ratings_raises_type_error",
+    "test_ratings_mixed_with_none_raises_type_error",
+    "test_non_iterable_truthy_ratings_raises_type_error"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 69,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_ratings_list_returns_zero_float",
+    "test_falsy_ratings_none_or_empty_tuple_returns_zero_float"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 69,
+   "desc": "0.0 -> 1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_ratings_list_returns_zero_float",
+    "test_falsy_ratings_none_or_empty_tuple_returns_zero_float"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 69,
+   "desc": "0.0 -> -1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_ratings_list_returns_zero_float",
+    "test_falsy_ratings_none_or_empty_tuple_returns_zero_float"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 70,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_single_rating",
+    "test_multiple_integer_ratings_exact_average",
+    "test_multiple_ratings_rounded_to_two_decimals",
+    "test_float_ratings",
+    "test_selects_correct_product_among_multiple",
+    "test_integer_and_tuple_product_ids",
+    "test_zero_ratings_list",
+    "test_negative_and_mixed_ratings",
+    "test_none_as_product_id_absent_and_present",
+    "test_rounding_half_to_even_behavior",
+    "test_large_number_of_ratings",
+    "test_non_numeric_ratings_raises_type_error",
+    "test_ratings_mixed_with_none_raises_type_error",
+    "test_non_iterable_truthy_ratings_raises_type_error"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "AOR",
+   "line": 70,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_multiple_integer_ratings_exact_average",
+    "test_multiple_ratings_rounded_to_two_decimals",
+    "test_float_ratings",
+    "test_selects_correct_product_among_multiple",
+    "test_integer_and_tuple_product_ids",
+    "test_negative_and_mixed_ratings",
+    "test_none_as_product_id_absent_and_present",
+    "test_rounding_half_to_even_behavior",
+    "test_large_number_of_ratings"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 70,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_multiple_ratings_rounded_to_two_decimals",
+    "test_float_ratings",
+    "test_selects_correct_product_among_multiple",
+    "test_integer_and_tuple_product_ids",
+    "test_negative_and_mixed_ratings",
+    "test_rounding_half_to_even_behavior"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 70,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_multiple_ratings_rounded_to_two_decimals",
+    "test_float_ratings",
+    "test_selects_correct_product_among_multiple",
+    "test_integer_and_tuple_product_ids",
+    "test_negative_and_mixed_ratings",
+    "test_rounding_half_to_even_behavior"
+   ]
+  }
+ ],
+ "mutants_generated": 11
+}

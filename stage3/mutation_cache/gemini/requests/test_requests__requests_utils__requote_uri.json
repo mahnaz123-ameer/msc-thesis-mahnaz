@@ -1,0 +1,63 @@
+{
+ "key": "99a0be74795e3abcaea76fde3d7b2be24c9fa160",
+ "module": "gemini/requests/test_requests__requests_utils__requote_uri.py",
+ "target": "requests__requests.utils__requote_uri",
+ "target_file": "research_projects/requests/src/requests/utils.py",
+ "function": "requote_uri",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_requote_uri_normal": "passed",
+  "test_requote_uri_already_quoted": "passed",
+  "test_requote_uri_mixed_quoting": "passed",
+  "test_requote_uri_safe_characters": "passed",
+  "test_requote_uri_invalid_percent_encoding": "passed",
+  "test_requote_uri_empty_string": "passed",
+  "test_requote_uri_unicode": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 712,
+   "desc": "\"!#$%&'()*+,/:;=?@[]~\" -> \"XX!#$%&'()*+,/:;=?@[]~XX\"",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 713,
+   "desc": "\"!#$&'()*+,/:;=?@[]~\" -> \"XX!#$&'()*+,/:;=?@[]~XX\"",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 718,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_requote_uri_normal",
+    "test_requote_uri_already_quoted",
+    "test_requote_uri_mixed_quoting",
+    "test_requote_uri_safe_characters",
+    "test_requote_uri_invalid_percent_encoding",
+    "test_requote_uri_empty_string",
+    "test_requote_uri_unicode"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "RVR",
+   "line": 723,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_requote_uri_invalid_percent_encoding"
+   ]
+  }
+ ],
+ "mutants_generated": 4
+}

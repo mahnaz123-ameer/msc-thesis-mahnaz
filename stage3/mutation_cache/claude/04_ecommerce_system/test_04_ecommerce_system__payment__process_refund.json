@@ -1,0 +1,562 @@
+{
+ "key": "432f803006bcc6bf45161b705c8efd2177a6b78e",
+ "module": "claude/04_ecommerce_system/test_04_ecommerce_system__payment__process_refund.py",
+ "target": "04_ecommerce_system__payment__process_refund",
+ "target_file": "research_projects/04_ecommerce_system/payment.py",
+ "function": "process_refund",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_full_refund": "passed",
+  "test_partial_refund": "passed",
+  "test_default_reason_empty": "passed",
+  "test_payment_not_found": "passed",
+  "test_non_completed_rejected[0]": "passed",
+  "test_non_completed_rejected[1]": "passed",
+  "test_non_completed_rejected[2]": "passed",
+  "test_double_refund_rejected": "passed",
+  "test_zero_refund_invalid": "passed",
+  "test_negative_refund_invalid": "passed",
+  "test_refund_exceeding_amount_invalid": "passed",
+  "test_non_numeric_refund_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 64,
+   "desc": "'' -> 'XXXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_default_reason_empty"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "COI",
+   "line": 66,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_full_refund",
+    "test_partial_refund",
+    "test_default_reason_empty",
+    "test_payment_not_found",
+    "test_non_completed_rejected[0]",
+    "test_non_completed_rejected[1]",
+    "test_non_completed_rejected[2]",
+    "test_double_refund_rejected",
+    "test_zero_refund_invalid",
+    "test_negative_refund_invalid",
+    "test_refund_exceeding_amount_invalid",
+    "test_non_numeric_refund_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 66,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_full_refund",
+    "test_partial_refund",
+    "test_default_reason_empty",
+    "test_payment_not_found",
+    "test_non_completed_rejected[0]",
+    "test_non_completed_rejected[1]",
+    "test_non_completed_rejected[2]",
+    "test_double_refund_rejected",
+    "test_zero_refund_invalid",
+    "test_negative_refund_invalid",
+    "test_refund_exceeding_amount_invalid",
+    "test_non_numeric_refund_raises"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "RVR",
+   "line": 67,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_payment_not_found"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 67,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_payment_not_found"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 67,
+   "desc": "'Payment not found' -> 'XXPayment not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_payment_not_found"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "COI",
+   "line": 68,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_full_refund",
+    "test_partial_refund",
+    "test_default_reason_empty",
+    "test_non_completed_rejected[0]",
+    "test_non_completed_rejected[1]",
+    "test_non_completed_rejected[2]",
+    "test_zero_refund_invalid",
+    "test_negative_refund_invalid",
+    "test_refund_exceeding_amount_invalid",
+    "test_non_numeric_refund_raises"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 68,
+   "desc": "NotEq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_non_completed_rejected[0]",
+    "test_non_completed_rejected[1]",
+    "test_non_completed_rejected[2]",
+    "test_double_refund_rejected"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 68,
+   "desc": "NotEq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_full_refund",
+    "test_partial_refund",
+    "test_default_reason_empty",
+    "test_non_completed_rejected[0]",
+    "test_non_completed_rejected[1]",
+    "test_non_completed_rejected[2]",
+    "test_zero_refund_invalid",
+    "test_negative_refund_invalid",
+    "test_refund_exceeding_amount_invalid",
+    "test_non_numeric_refund_raises"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 68,
+   "desc": "NotEq -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 68,
+   "desc": "NotEq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_full_refund",
+    "test_partial_refund",
+    "test_default_reason_empty",
+    "test_zero_refund_invalid",
+    "test_negative_refund_invalid",
+    "test_refund_exceeding_amount_invalid",
+    "test_non_numeric_refund_raises"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 68,
+   "desc": "NotEq -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_full_refund",
+    "test_partial_refund",
+    "test_default_reason_empty",
+    "test_non_completed_rejected[0]",
+    "test_non_completed_rejected[1]",
+    "test_non_completed_rejected[2]",
+    "test_zero_refund_invalid",
+    "test_negative_refund_invalid",
+    "test_refund_exceeding_amount_invalid",
+    "test_non_numeric_refund_raises"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 68,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_full_refund",
+    "test_partial_refund",
+    "test_default_reason_empty",
+    "test_non_completed_rejected[0]",
+    "test_non_completed_rejected[1]",
+    "test_non_completed_rejected[2]",
+    "test_double_refund_rejected",
+    "test_zero_refund_invalid",
+    "test_negative_refund_invalid",
+    "test_refund_exceeding_amount_invalid",
+    "test_non_numeric_refund_raises"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 68,
+   "desc": "'completed' -> 'XXcompletedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_full_refund",
+    "test_partial_refund",
+    "test_default_reason_empty",
+    "test_zero_refund_invalid",
+    "test_negative_refund_invalid",
+    "test_refund_exceeding_amount_invalid",
+    "test_non_numeric_refund_raises"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "RVR",
+   "line": 69,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_non_completed_rejected[0]",
+    "test_non_completed_rejected[1]",
+    "test_non_completed_rejected[2]",
+    "test_double_refund_rejected"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 69,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_non_completed_rejected[0]",
+    "test_non_completed_rejected[1]",
+    "test_non_completed_rejected[2]",
+    "test_double_refund_rejected"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 69,
+   "desc": "'Can only refund completed payments' -> 'XXCan only refund completed paymentsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_non_completed_rejected[0]",
+    "test_non_completed_rejected[1]",
+    "test_non_completed_rejected[2]",
+    "test_double_refund_rejected"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "COI",
+   "line": 70,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_full_refund",
+    "test_partial_refund",
+    "test_default_reason_empty",
+    "test_double_refund_rejected",
+    "test_zero_refund_invalid",
+    "test_negative_refund_invalid",
+    "test_refund_exceeding_amount_invalid"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "LCR",
+   "line": 70,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_refund_invalid",
+    "test_negative_refund_invalid",
+    "test_refund_exceeding_amount_invalid"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 70,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_refund_invalid"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 70,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_full_refund",
+    "test_partial_refund",
+    "test_default_reason_empty",
+    "test_double_refund_rejected",
+    "test_zero_refund_invalid",
+    "test_negative_refund_invalid"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 70,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_full_refund",
+    "test_partial_refund",
+    "test_default_reason_empty",
+    "test_double_refund_rejected",
+    "test_negative_refund_invalid"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "ROR",
+   "line": 70,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_refund_invalid"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "ROR",
+   "line": 70,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_full_refund",
+    "test_partial_refund",
+    "test_default_reason_empty",
+    "test_double_refund_rejected",
+    "test_zero_refund_invalid",
+    "test_non_numeric_refund_raises"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 70,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 70,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_refund_invalid"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "ROR",
+   "line": 70,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_partial_refund",
+    "test_default_reason_empty",
+    "test_double_refund_rejected",
+    "test_refund_exceeding_amount_invalid"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "ROR",
+   "line": 70,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_full_refund",
+    "test_partial_refund",
+    "test_default_reason_empty",
+    "test_double_refund_rejected",
+    "test_refund_exceeding_amount_invalid"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "ROR",
+   "line": 70,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_full_refund"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "ROR",
+   "line": 70,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_full_refund",
+    "test_refund_exceeding_amount_invalid"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "ROR",
+   "line": 70,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_partial_refund",
+    "test_default_reason_empty",
+    "test_double_refund_rejected"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "CRP",
+   "line": 70,
+   "desc": "'amount' -> 'XXamountXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_full_refund",
+    "test_partial_refund",
+    "test_default_reason_empty",
+    "test_double_refund_rejected",
+    "test_refund_exceeding_amount_invalid"
+   ]
+  },
+  {
+   "id": "m032",
+   "op": "RVR",
+   "line": 71,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_refund_invalid",
+    "test_negative_refund_invalid",
+    "test_refund_exceeding_amount_invalid"
+   ]
+  },
+  {
+   "id": "m033",
+   "op": "CRP",
+   "line": 71,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_refund_invalid",
+    "test_negative_refund_invalid",
+    "test_refund_exceeding_amount_invalid"
+   ]
+  },
+  {
+   "id": "m034",
+   "op": "CRP",
+   "line": 71,
+   "desc": "'Invalid refund amount' -> 'XXInvalid refund amountXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_refund_invalid",
+    "test_negative_refund_invalid",
+    "test_refund_exceeding_amount_invalid"
+   ]
+  },
+  {
+   "id": "m035",
+   "op": "CRP",
+   "line": 72,
+   "desc": "'refund' -> 'XXrefundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_full_refund",
+    "test_partial_refund"
+   ]
+  },
+  {
+   "id": "m036",
+   "op": "CRP",
+   "line": 73,
+   "desc": "'refund_reason' -> 'XXrefund_reasonXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_full_refund",
+    "test_default_reason_empty"
+   ]
+  },
+  {
+   "id": "m037",
+   "op": "CRP",
+   "line": 74,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_full_refund",
+    "test_double_refund_rejected"
+   ]
+  },
+  {
+   "id": "m038",
+   "op": "CRP",
+   "line": 74,
+   "desc": "'refunded' -> 'XXrefundedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_full_refund"
+   ]
+  },
+  {
+   "id": "m039",
+   "op": "RVR",
+   "line": 75,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_full_refund",
+    "test_partial_refund"
+   ]
+  },
+  {
+   "id": "m040",
+   "op": "CRP",
+   "line": 75,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_full_refund",
+    "test_partial_refund"
+   ]
+  }
+ ],
+ "mutants_generated": 41
+}

@@ -1,0 +1,70 @@
+{
+ "key": "fcdbbc94234ee814d00b35fc394fec2dbdeea52f",
+ "module": "gemini/03_hospital_management/test_03_hospital_management__lab__get_test_result.py",
+ "target": "03_hospital_management__lab__get_test_result",
+ "target_file": "research_projects/03_hospital_management/lab.py",
+ "function": "get_test_result",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_get_test_result_normal": "passed",
+  "test_get_test_result_order_not_found": "passed",
+  "test_get_test_result_test_not_found": "passed",
+  "test_get_test_result_empty_lab_orders": "passed",
+  "test_get_test_result_empty_results_dict": "passed",
+  "test_get_test_result_none_values": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 90,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_get_test_result_normal",
+    "test_get_test_result_order_not_found",
+    "test_get_test_result_empty_lab_orders",
+    "test_get_test_result_none_values"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 90,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_get_test_result_normal",
+    "test_get_test_result_order_not_found",
+    "test_get_test_result_empty_lab_orders",
+    "test_get_test_result_none_values"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 92,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_test_result_normal",
+    "test_get_test_result_none_values"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 92,
+   "desc": "'results' -> 'XXresultsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_get_test_result_normal",
+    "test_get_test_result_test_not_found",
+    "test_get_test_result_empty_results_dict",
+    "test_get_test_result_none_values"
+   ]
+  }
+ ],
+ "mutants_generated": 4
+}

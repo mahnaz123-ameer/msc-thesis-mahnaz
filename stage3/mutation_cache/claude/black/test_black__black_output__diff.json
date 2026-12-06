@@ -1,0 +1,224 @@
+{
+ "key": "114d46e01208b470264dacb0e23b5be10d1ee541",
+ "module": "claude/black/test_black__black_output__diff.py",
+ "target": "black__black.output__diff",
+ "target_file": "research_projects/black/src/black/output.py",
+ "function": "diff",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_identical_strings_empty_diff": "passed",
+  "test_both_empty": "passed",
+  "test_header_contains_names": "passed",
+  "test_changed_line": "passed",
+  "test_added_line": "passed",
+  "test_removed_line": "passed",
+  "test_no_newline_at_end_marker": "passed",
+  "test_no_newline_only_on_new": "passed",
+  "test_every_line_ends_with_newline": "passed",
+  "test_context_is_five_lines": "passed",
+  "test_form_feed_not_treated_as_line_break": "passed",
+  "test_returns_str": "passed",
+  "test_non_string_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 84,
+   "desc": "5 -> 6",
+   "status": "ok",
+   "killed_by": [
+    "test_context_is_five_lines"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 84,
+   "desc": "5 -> 4",
+   "status": "ok",
+   "killed_by": [
+    "test_context_is_five_lines"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 89,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_header_contains_names",
+    "test_no_newline_at_end_marker",
+    "test_no_newline_only_on_new",
+    "test_every_line_ends_with_newline"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 89,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_header_contains_names",
+    "test_no_newline_only_on_new"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 89,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 89,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_header_contains_names",
+    "test_no_newline_at_end_marker",
+    "test_no_newline_only_on_new",
+    "test_every_line_ends_with_newline"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 89,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_no_newline_at_end_marker",
+    "test_no_newline_only_on_new",
+    "test_every_line_ends_with_newline"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 89,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_header_contains_names",
+    "test_no_newline_at_end_marker",
+    "test_no_newline_only_on_new",
+    "test_every_line_ends_with_newline"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "UOD",
+   "line": 89,
+   "desc": "remove USub",
+   "status": "ok",
+   "killed_by": [
+    "test_header_contains_names",
+    "test_no_newline_only_on_new"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 89,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_header_contains_names",
+    "test_no_newline_only_on_new"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 89,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_header_contains_names",
+    "test_no_newline_only_on_new"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 89,
+   "desc": "'\\n' -> 'XX\\nXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_header_contains_names",
+    "test_no_newline_only_on_new"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "AOR",
+   "line": 92,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_no_newline_at_end_marker",
+    "test_no_newline_only_on_new",
+    "test_every_line_ends_with_newline"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 92,
+   "desc": "'\\n' -> 'XX\\nXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_no_newline_at_end_marker"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 93,
+   "desc": "'\\\\ No newline at end of file\\n' -> 'XX\\\\ No newline at end of file\\nXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_every_line_ends_with_newline"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "RVR",
+   "line": 94,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_identical_strings_empty_diff",
+    "test_both_empty",
+    "test_header_contains_names",
+    "test_changed_line",
+    "test_added_line",
+    "test_removed_line",
+    "test_no_newline_at_end_marker",
+    "test_no_newline_only_on_new",
+    "test_every_line_ends_with_newline",
+    "test_context_is_five_lines",
+    "test_form_feed_not_treated_as_line_break",
+    "test_returns_str"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 94,
+   "desc": "'' -> 'XXXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_header_contains_names"
+   ]
+  }
+ ],
+ "mutants_generated": 17
+}

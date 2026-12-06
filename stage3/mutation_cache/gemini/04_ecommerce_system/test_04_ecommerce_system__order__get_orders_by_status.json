@@ -1,0 +1,155 @@
+{
+ "key": "8d725acf200c0b3d926c7c1dade1401fee6d1d44",
+ "module": "gemini/04_ecommerce_system/test_04_ecommerce_system__order__get_orders_by_status.py",
+ "target": "04_ecommerce_system__order__get_orders_by_status",
+ "target_file": "research_projects/04_ecommerce_system/order.py",
+ "function": "get_orders_by_status",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_single_matching_order": "passed",
+  "test_multiple_matching_orders": "passed",
+  "test_all_orders_match": "passed",
+  "test_no_matching_orders": "passed",
+  "test_empty_orders_dict": "passed",
+  "test_status_is_case_sensitive": "passed",
+  "test_status_with_whitespace_does_not_match": "passed",
+  "test_non_string_order_ids_and_status_values": "passed",
+  "test_does_not_mutate_input_orders": "passed",
+  "test_orders_is_none_raises_attribute_error": "passed",
+  "test_orders_without_items_method_raises_attribute_error[0]": "passed",
+  "test_orders_without_items_method_raises_attribute_error[1]": "passed",
+  "test_orders_without_items_method_raises_attribute_error[2]": "passed",
+  "test_orders_without_items_method_raises_attribute_error[3]": "passed",
+  "test_order_missing_status_key_raises_key_error": "passed",
+  "test_non_mapping_order_value_raises_type_error[0]": "passed",
+  "test_non_mapping_order_value_raises_type_error[1]": "passed",
+  "test_non_mapping_order_value_raises_type_error[2]": "passed",
+  "test_non_mapping_order_value_raises_type_error[3]": "passed",
+  "test_missing_required_argument_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 82,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_single_matching_order",
+    "test_multiple_matching_orders",
+    "test_all_orders_match",
+    "test_no_matching_orders",
+    "test_empty_orders_dict",
+    "test_status_is_case_sensitive",
+    "test_status_with_whitespace_does_not_match",
+    "test_non_string_order_ids_and_status_values",
+    "test_does_not_mutate_input_orders",
+    "test_orders_is_none_raises_attribute_error",
+    "test_orders_without_items_method_raises_attribute_error[0]",
+    "test_orders_without_items_method_raises_attribute_error[1]",
+    "test_orders_without_items_method_raises_attribute_error[2]",
+    "test_orders_without_items_method_raises_attribute_error[3]",
+    "test_order_missing_status_key_raises_key_error",
+    "test_non_mapping_order_value_raises_type_error[0]",
+    "test_non_mapping_order_value_raises_type_error[1]",
+    "test_non_mapping_order_value_raises_type_error[2]",
+    "test_non_mapping_order_value_raises_type_error[3]"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 82,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_single_matching_order",
+    "test_multiple_matching_orders",
+    "test_all_orders_match",
+    "test_status_is_case_sensitive",
+    "test_status_with_whitespace_does_not_match",
+    "test_non_string_order_ids_and_status_values",
+    "test_does_not_mutate_input_orders"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 82,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_single_matching_order",
+    "test_multiple_matching_orders",
+    "test_status_is_case_sensitive",
+    "test_status_with_whitespace_does_not_match",
+    "test_non_string_order_ids_and_status_values"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 82,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_single_matching_order",
+    "test_multiple_matching_orders",
+    "test_all_orders_match",
+    "test_no_matching_orders",
+    "test_status_is_case_sensitive",
+    "test_status_with_whitespace_does_not_match",
+    "test_non_string_order_ids_and_status_values",
+    "test_does_not_mutate_input_orders"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 82,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_no_matching_orders",
+    "test_status_with_whitespace_does_not_match",
+    "test_non_string_order_ids_and_status_values"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 82,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_single_matching_order",
+    "test_multiple_matching_orders",
+    "test_all_orders_match",
+    "test_no_matching_orders",
+    "test_status_is_case_sensitive",
+    "test_status_with_whitespace_does_not_match",
+    "test_non_string_order_ids_and_status_values",
+    "test_does_not_mutate_input_orders"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 82,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_single_matching_order",
+    "test_multiple_matching_orders",
+    "test_all_orders_match",
+    "test_no_matching_orders",
+    "test_status_is_case_sensitive",
+    "test_status_with_whitespace_does_not_match",
+    "test_non_string_order_ids_and_status_values",
+    "test_does_not_mutate_input_orders"
+   ]
+  }
+ ],
+ "mutants_generated": 7
+}

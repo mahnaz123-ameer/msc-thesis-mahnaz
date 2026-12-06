@@ -1,0 +1,253 @@
+{
+ "key": "e96c62f09bcd3a6c948e0fa87f0fb7d90d26ba26",
+ "module": "chatgpt/pydantic/test_pydantic__pydantic_plugin__loader__get_plugins.py",
+ "target": "pydantic__pydantic.plugin._loader__get_plugins",
+ "target_file": "research_projects/pydantic/pydantic/plugin/_loader.py",
+ "function": "get_plugins",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_disable_all_returns_empty": "passed",
+  "test_disable_one_returns_empty_when_no_plugins_loaded": "passed",
+  "test_disable_true_returns_empty": "passed",
+  "test_loading_guard_returns_empty": "passed",
+  "test_no_entry_points_returns_empty": "passed",
+  "test_cached_plugins_are_returned": "passed",
+  "test_disabled_value_with_commas_is_safe": "passed",
+  "test_get_plugins_result_is_iterable": "passed",
+  "test_empty_environment_can_load": "passed",
+  "test_cached_empty_plugins_stays_empty": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 28,
+   "desc": "'PYDANTIC_DISABLE_PLUGINS' -> 'XXPYDANTIC_DISABLE_PLUGINSXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "COI",
+   "line": 30,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_cached_plugins_are_returned"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 32,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_loading_guard_returns_empty"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "COI",
+   "line": 33,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_cached_plugins_are_returned"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 33,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_cached_plugins_are_returned"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 33,
+   "desc": "'__all__' -> 'XX__all__XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 33,
+   "desc": "'1' -> 'XX1XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 33,
+   "desc": "'true' -> 'XXtrueXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "RVR",
+   "line": 34,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_disable_all_returns_empty",
+    "test_disable_one_returns_empty_when_no_plugins_loaded",
+    "test_disable_true_returns_empty",
+    "test_get_plugins_result_is_iterable"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "COI",
+   "line": 35,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_no_entry_points_returns_empty",
+    "test_cached_plugins_are_returned",
+    "test_disabled_value_with_commas_is_safe",
+    "test_empty_environment_can_load"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 35,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": [
+    "test_no_entry_points_returns_empty",
+    "test_cached_plugins_are_returned",
+    "test_disabled_value_with_commas_is_safe",
+    "test_empty_environment_can_load"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 38,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "COI",
+   "line": 41,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 41,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m014",
+   "op": "BCR",
+   "line": 42,
+   "desc": "Continue -> Break",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m015",
+   "op": "COI",
+   "line": 43,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "LCR",
+   "line": 43,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 43,
+   "desc": "IsNot -> Is",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 43,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 43,
+   "desc": "',' -> 'XX,XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m020",
+   "op": "BCR",
+   "line": 44,
+   "desc": "Continue -> Break",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 51,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 51,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 54,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m024",
+   "op": "RVR",
+   "line": 56,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_no_entry_points_returns_empty",
+    "test_cached_plugins_are_returned",
+    "test_disabled_value_with_commas_is_safe",
+    "test_empty_environment_can_load",
+    "test_cached_empty_plugins_stays_empty"
+   ]
+  }
+ ],
+ "mutants_generated": 25
+}

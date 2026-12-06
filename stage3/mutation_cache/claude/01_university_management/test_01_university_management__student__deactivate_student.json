@@ -1,0 +1,208 @@
+{
+ "key": "720e0a3f06b8109a7b3511b5d995922e5dcf4d77",
+ "module": "claude/01_university_management/test_01_university_management__student__deactivate_student.py",
+ "target": "01_university_management__student__deactivate_student",
+ "target_file": "research_projects/01_university_management/student.py",
+ "function": "deactivate_student",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_deactivate_active_student": "passed",
+  "test_deactivate_keeps_student_record": "passed",
+  "test_deactivate_does_not_affect_other_students": "passed",
+  "test_deactivate_already_inactive": "passed",
+  "test_deactivate_twice": "passed",
+  "test_deactivate_unknown_student": "passed",
+  "test_deactivate_empty_dict": "passed",
+  "test_deactivate_none_id": "passed",
+  "test_deactivate_id_is_case_sensitive": "passed",
+  "test_deactivate_missing_active_key_raises": "passed",
+  "test_deactivate_none_students_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 41,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_active_student",
+    "test_deactivate_already_inactive",
+    "test_deactivate_twice",
+    "test_deactivate_unknown_student",
+    "test_deactivate_empty_dict",
+    "test_deactivate_none_id",
+    "test_deactivate_id_is_case_sensitive",
+    "test_deactivate_missing_active_key_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 41,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_active_student",
+    "test_deactivate_already_inactive",
+    "test_deactivate_twice",
+    "test_deactivate_unknown_student",
+    "test_deactivate_empty_dict",
+    "test_deactivate_none_id",
+    "test_deactivate_id_is_case_sensitive",
+    "test_deactivate_missing_active_key_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 42,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_unknown_student",
+    "test_deactivate_empty_dict",
+    "test_deactivate_none_id",
+    "test_deactivate_id_is_case_sensitive"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 42,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_unknown_student",
+    "test_deactivate_empty_dict",
+    "test_deactivate_none_id",
+    "test_deactivate_id_is_case_sensitive"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 42,
+   "desc": "'Student not found' -> 'XXStudent not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_unknown_student",
+    "test_deactivate_empty_dict",
+    "test_deactivate_none_id",
+    "test_deactivate_id_is_case_sensitive"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "UOD",
+   "line": 43,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_active_student",
+    "test_deactivate_already_inactive"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 43,
+   "desc": "'active' -> 'XXactiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_active_student",
+    "test_deactivate_keeps_student_record",
+    "test_deactivate_does_not_affect_other_students",
+    "test_deactivate_already_inactive",
+    "test_deactivate_twice"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 44,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_already_inactive",
+    "test_deactivate_twice"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 44,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_already_inactive",
+    "test_deactivate_twice"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 44,
+   "desc": "'Student already inactive' -> 'XXStudent already inactiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_already_inactive",
+    "test_deactivate_twice"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 45,
+   "desc": "'active' -> 'XXactiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_active_student",
+    "test_deactivate_twice"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 45,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_active_student",
+    "test_deactivate_twice"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "RVR",
+   "line": 46,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_active_student"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 46,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_active_student"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 46,
+   "desc": "'Student deactivated' -> 'XXStudent deactivatedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_deactivate_active_student"
+   ]
+  }
+ ],
+ "mutants_generated": 15
+}

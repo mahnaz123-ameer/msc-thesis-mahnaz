@@ -1,0 +1,214 @@
+{
+ "key": "b50dde737bbf652449eb23e8c8f3ecb07e82b547",
+ "module": "claude/04_ecommerce_system/test_04_ecommerce_system__cart__calculate_savings.py",
+ "target": "04_ecommerce_system__cart__calculate_savings",
+ "target_file": "research_projects/04_ecommerce_system/cart.py",
+ "function": "calculate_savings",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_savings_single_discounted_item": "passed",
+  "test_savings_multiple_discounted_items": "passed",
+  "test_savings_no_original_prices_is_zero": "passed",
+  "test_savings_original_equals_price_is_zero": "passed",
+  "test_savings_negative_total_clamped_to_zero": "passed",
+  "test_savings_mixed_positive_and_negative": "passed",
+  "test_savings_empty_cart": "passed",
+  "test_savings_unknown_user": "passed",
+  "test_savings_ignores_unrelated_original_prices": "passed",
+  "test_savings_rounded_to_two_decimals": "passed",
+  "test_savings_none_original_prices_raises": "passed",
+  "test_savings_item_missing_price_raises": "passed",
+  "test_savings_none_carts_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 130,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_savings_single_discounted_item",
+    "test_savings_multiple_discounted_items",
+    "test_savings_no_original_prices_is_zero",
+    "test_savings_original_equals_price_is_zero",
+    "test_savings_mixed_positive_and_negative",
+    "test_savings_empty_cart",
+    "test_savings_unknown_user",
+    "test_savings_ignores_unrelated_original_prices",
+    "test_savings_rounded_to_two_decimals"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 130,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_savings_single_discounted_item",
+    "test_savings_multiple_discounted_items",
+    "test_savings_mixed_positive_and_negative",
+    "test_savings_rounded_to_two_decimals"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 132,
+   "desc": "'price' -> 'XXpriceXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_savings_single_discounted_item",
+    "test_savings_multiple_discounted_items",
+    "test_savings_no_original_prices_is_zero",
+    "test_savings_original_equals_price_is_zero",
+    "test_savings_negative_total_clamped_to_zero",
+    "test_savings_mixed_positive_and_negative",
+    "test_savings_ignores_unrelated_original_prices",
+    "test_savings_rounded_to_two_decimals"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ASR",
+   "line": 133,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_savings_single_discounted_item",
+    "test_savings_multiple_discounted_items",
+    "test_savings_negative_total_clamped_to_zero",
+    "test_savings_mixed_positive_and_negative",
+    "test_savings_rounded_to_two_decimals"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "AOR",
+   "line": 133,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_savings_single_discounted_item",
+    "test_savings_multiple_discounted_items",
+    "test_savings_mixed_positive_and_negative",
+    "test_savings_rounded_to_two_decimals"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "AOR",
+   "line": 133,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_savings_single_discounted_item",
+    "test_savings_multiple_discounted_items",
+    "test_savings_no_original_prices_is_zero",
+    "test_savings_original_equals_price_is_zero",
+    "test_savings_negative_total_clamped_to_zero",
+    "test_savings_mixed_positive_and_negative",
+    "test_savings_ignores_unrelated_original_prices",
+    "test_savings_rounded_to_two_decimals"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 133,
+   "desc": "'price' -> 'XXpriceXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_savings_single_discounted_item",
+    "test_savings_multiple_discounted_items",
+    "test_savings_no_original_prices_is_zero",
+    "test_savings_original_equals_price_is_zero",
+    "test_savings_negative_total_clamped_to_zero",
+    "test_savings_mixed_positive_and_negative",
+    "test_savings_ignores_unrelated_original_prices",
+    "test_savings_rounded_to_two_decimals"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 133,
+   "desc": "'quantity' -> 'XXquantityXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_savings_single_discounted_item",
+    "test_savings_multiple_discounted_items",
+    "test_savings_no_original_prices_is_zero",
+    "test_savings_original_equals_price_is_zero",
+    "test_savings_negative_total_clamped_to_zero",
+    "test_savings_mixed_positive_and_negative",
+    "test_savings_ignores_unrelated_original_prices",
+    "test_savings_rounded_to_two_decimals"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "RVR",
+   "line": 134,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_savings_single_discounted_item",
+    "test_savings_multiple_discounted_items",
+    "test_savings_no_original_prices_is_zero",
+    "test_savings_original_equals_price_is_zero",
+    "test_savings_negative_total_clamped_to_zero",
+    "test_savings_mixed_positive_and_negative",
+    "test_savings_empty_cart",
+    "test_savings_unknown_user",
+    "test_savings_ignores_unrelated_original_prices",
+    "test_savings_rounded_to_two_decimals"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 134,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_savings_no_original_prices_is_zero",
+    "test_savings_original_equals_price_is_zero",
+    "test_savings_negative_total_clamped_to_zero",
+    "test_savings_empty_cart",
+    "test_savings_unknown_user",
+    "test_savings_ignores_unrelated_original_prices",
+    "test_savings_rounded_to_two_decimals"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 134,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_savings_negative_total_clamped_to_zero"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 134,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 134,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 13
+}

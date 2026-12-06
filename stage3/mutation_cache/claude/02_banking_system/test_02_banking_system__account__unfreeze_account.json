@@ -1,0 +1,202 @@
+{
+ "key": "b2e7e8e3467958d9f998f5570a3738f2021f5638",
+ "module": "claude/02_banking_system/test_02_banking_system__account__unfreeze_account.py",
+ "target": "02_banking_system__account__unfreeze_account",
+ "target_file": "research_projects/02_banking_system/account.py",
+ "function": "unfreeze_account",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_unfreeze_frozen_account": "passed",
+  "test_unfreeze_not_frozen": "passed",
+  "test_unfreeze_twice": "passed",
+  "test_unfreeze_does_not_change_other_fields": "passed",
+  "test_unfreeze_inactive_frozen_account_allowed": "passed",
+  "test_unfreeze_unknown_account": "passed",
+  "test_unfreeze_empty_accounts": "passed",
+  "test_unfreeze_missing_frozen_key_raises": "passed",
+  "test_unfreeze_none_accounts_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 54,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_unfreeze_frozen_account",
+    "test_unfreeze_not_frozen",
+    "test_unfreeze_twice",
+    "test_unfreeze_inactive_frozen_account_allowed",
+    "test_unfreeze_unknown_account",
+    "test_unfreeze_empty_accounts",
+    "test_unfreeze_missing_frozen_key_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 54,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_unfreeze_frozen_account",
+    "test_unfreeze_not_frozen",
+    "test_unfreeze_twice",
+    "test_unfreeze_inactive_frozen_account_allowed",
+    "test_unfreeze_unknown_account",
+    "test_unfreeze_empty_accounts",
+    "test_unfreeze_missing_frozen_key_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 55,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_unfreeze_unknown_account",
+    "test_unfreeze_empty_accounts"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 55,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_unfreeze_unknown_account",
+    "test_unfreeze_empty_accounts"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 55,
+   "desc": "'Account not found' -> 'XXAccount not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_unfreeze_unknown_account",
+    "test_unfreeze_empty_accounts"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "UOD",
+   "line": 56,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_unfreeze_frozen_account",
+    "test_unfreeze_not_frozen",
+    "test_unfreeze_inactive_frozen_account_allowed"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 56,
+   "desc": "'frozen' -> 'XXfrozenXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_unfreeze_frozen_account",
+    "test_unfreeze_not_frozen",
+    "test_unfreeze_twice",
+    "test_unfreeze_does_not_change_other_fields",
+    "test_unfreeze_inactive_frozen_account_allowed"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 57,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_unfreeze_not_frozen",
+    "test_unfreeze_twice"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 57,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_unfreeze_not_frozen",
+    "test_unfreeze_twice"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 57,
+   "desc": "'Account is not frozen' -> 'XXAccount is not frozenXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_unfreeze_not_frozen",
+    "test_unfreeze_twice"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 58,
+   "desc": "'frozen' -> 'XXfrozenXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_unfreeze_frozen_account",
+    "test_unfreeze_twice"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 58,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_unfreeze_frozen_account",
+    "test_unfreeze_twice"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "RVR",
+   "line": 59,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_unfreeze_frozen_account",
+    "test_unfreeze_inactive_frozen_account_allowed"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 59,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_unfreeze_frozen_account",
+    "test_unfreeze_inactive_frozen_account_allowed"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 59,
+   "desc": "'Account unfrozen' -> 'XXAccount unfrozenXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_unfreeze_frozen_account",
+    "test_unfreeze_inactive_frozen_account_allowed"
+   ]
+  }
+ ],
+ "mutants_generated": 15
+}

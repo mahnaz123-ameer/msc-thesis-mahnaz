@@ -1,0 +1,202 @@
+{
+ "key": "665a45ff1f47661284ad74249c1993da861bbf5a",
+ "module": "gemini/03_hospital_management/test_03_hospital_management__medicine__calculate_medicine_cost.py",
+ "target": "03_hospital_management__medicine__calculate_medicine_cost",
+ "target_file": "research_projects/03_hospital_management/medicine.py",
+ "function": "calculate_medicine_cost",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_calculate_medicine_cost_normal": "passed",
+  "test_calculate_medicine_cost_rounding": "passed",
+  "test_calculate_medicine_cost_single_unit": "passed",
+  "test_calculate_medicine_cost_missing_medicine": "passed",
+  "test_calculate_medicine_cost_empty_inventory": "passed",
+  "test_calculate_medicine_cost_non_positive_quantity[0]": "passed",
+  "test_calculate_medicine_cost_non_positive_quantity[1]": "passed",
+  "test_calculate_medicine_cost_non_positive_quantity[2]": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 96,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_medicine_cost_normal",
+    "test_calculate_medicine_cost_rounding",
+    "test_calculate_medicine_cost_single_unit",
+    "test_calculate_medicine_cost_missing_medicine",
+    "test_calculate_medicine_cost_empty_inventory"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 96,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_medicine_cost_normal",
+    "test_calculate_medicine_cost_rounding",
+    "test_calculate_medicine_cost_single_unit",
+    "test_calculate_medicine_cost_missing_medicine",
+    "test_calculate_medicine_cost_empty_inventory"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 98,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_medicine_cost_normal",
+    "test_calculate_medicine_cost_rounding",
+    "test_calculate_medicine_cost_single_unit",
+    "test_calculate_medicine_cost_non_positive_quantity[0]",
+    "test_calculate_medicine_cost_non_positive_quantity[1]",
+    "test_calculate_medicine_cost_non_positive_quantity[2]"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 98,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_medicine_cost_non_positive_quantity[0]"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 98,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_medicine_cost_normal",
+    "test_calculate_medicine_cost_rounding",
+    "test_calculate_medicine_cost_single_unit",
+    "test_calculate_medicine_cost_non_positive_quantity[0]",
+    "test_calculate_medicine_cost_non_positive_quantity[1]",
+    "test_calculate_medicine_cost_non_positive_quantity[2]"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 98,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_medicine_cost_normal",
+    "test_calculate_medicine_cost_rounding",
+    "test_calculate_medicine_cost_single_unit",
+    "test_calculate_medicine_cost_non_positive_quantity[1]",
+    "test_calculate_medicine_cost_non_positive_quantity[2]"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 98,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_medicine_cost_non_positive_quantity[1]",
+    "test_calculate_medicine_cost_non_positive_quantity[2]"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 98,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_medicine_cost_normal",
+    "test_calculate_medicine_cost_rounding",
+    "test_calculate_medicine_cost_single_unit",
+    "test_calculate_medicine_cost_non_positive_quantity[0]"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 98,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_medicine_cost_single_unit"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 98,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_medicine_cost_non_positive_quantity[0]"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "RVR",
+   "line": 100,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_medicine_cost_normal",
+    "test_calculate_medicine_cost_rounding",
+    "test_calculate_medicine_cost_single_unit"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "AOR",
+   "line": 100,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_medicine_cost_normal",
+    "test_calculate_medicine_cost_rounding"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 100,
+   "desc": "'unit_price' -> 'XXunit_priceXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_medicine_cost_normal",
+    "test_calculate_medicine_cost_rounding",
+    "test_calculate_medicine_cost_single_unit"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 100,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_medicine_cost_rounding",
+    "test_calculate_medicine_cost_single_unit"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 100,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 15
+}

@@ -1,0 +1,167 @@
+{
+ "key": "0c8685489fcfd172fade33e3829fbe0d12a2f338",
+ "module": "claude/05_ride_sharing/test_05_ride_sharing__driver__go_offline.py",
+ "target": "05_ride_sharing__driver__go_offline",
+ "target_file": "research_projects/05_ride_sharing/driver.py",
+ "function": "go_offline",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_go_offline_online_driver_returns_success": "passed",
+  "test_go_offline_sets_online_flag_false": "passed",
+  "test_go_offline_already_offline_driver_still_succeeds": "passed",
+  "test_go_offline_does_not_affect_other_drivers": "passed",
+  "test_go_offline_called_twice_is_idempotent": "passed",
+  "test_go_offline_driver_without_online_key_adds_it": "passed",
+  "test_go_offline_unknown_driver_returns_failure": "passed",
+  "test_go_offline_unknown_driver_does_not_modify_dict": "passed",
+  "test_go_offline_empty_drivers_dict": "passed",
+  "test_go_offline_none_driver_id": "passed",
+  "test_go_offline_driver_id_type_mismatch": "passed",
+  "test_go_offline_none_drivers_raises_type_error": "passed",
+  "test_go_offline_unhashable_driver_id_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 45,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_go_offline_online_driver_returns_success",
+    "test_go_offline_sets_online_flag_false",
+    "test_go_offline_already_offline_driver_still_succeeds",
+    "test_go_offline_called_twice_is_idempotent",
+    "test_go_offline_driver_without_online_key_adds_it",
+    "test_go_offline_unknown_driver_returns_failure",
+    "test_go_offline_unknown_driver_does_not_modify_dict",
+    "test_go_offline_empty_drivers_dict",
+    "test_go_offline_none_driver_id",
+    "test_go_offline_driver_id_type_mismatch"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 45,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_go_offline_online_driver_returns_success",
+    "test_go_offline_sets_online_flag_false",
+    "test_go_offline_already_offline_driver_still_succeeds",
+    "test_go_offline_called_twice_is_idempotent",
+    "test_go_offline_driver_without_online_key_adds_it",
+    "test_go_offline_unknown_driver_returns_failure",
+    "test_go_offline_unknown_driver_does_not_modify_dict",
+    "test_go_offline_empty_drivers_dict",
+    "test_go_offline_none_driver_id",
+    "test_go_offline_driver_id_type_mismatch"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 46,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_go_offline_unknown_driver_returns_failure",
+    "test_go_offline_empty_drivers_dict",
+    "test_go_offline_none_driver_id",
+    "test_go_offline_driver_id_type_mismatch"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 46,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_go_offline_unknown_driver_returns_failure",
+    "test_go_offline_empty_drivers_dict",
+    "test_go_offline_none_driver_id",
+    "test_go_offline_driver_id_type_mismatch"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 46,
+   "desc": "'Driver not found' -> 'XXDriver not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_go_offline_unknown_driver_returns_failure",
+    "test_go_offline_empty_drivers_dict",
+    "test_go_offline_none_driver_id",
+    "test_go_offline_driver_id_type_mismatch"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 47,
+   "desc": "'online' -> 'XXonlineXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_go_offline_sets_online_flag_false",
+    "test_go_offline_called_twice_is_idempotent",
+    "test_go_offline_driver_without_online_key_adds_it"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 47,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_go_offline_sets_online_flag_false",
+    "test_go_offline_already_offline_driver_still_succeeds",
+    "test_go_offline_called_twice_is_idempotent",
+    "test_go_offline_driver_without_online_key_adds_it"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 48,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_go_offline_online_driver_returns_success",
+    "test_go_offline_already_offline_driver_still_succeeds",
+    "test_go_offline_called_twice_is_idempotent",
+    "test_go_offline_driver_without_online_key_adds_it"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 48,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_go_offline_online_driver_returns_success",
+    "test_go_offline_already_offline_driver_still_succeeds",
+    "test_go_offline_called_twice_is_idempotent",
+    "test_go_offline_driver_without_online_key_adds_it"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 48,
+   "desc": "'Driver is now offline' -> 'XXDriver is now offlineXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_go_offline_online_driver_returns_success",
+    "test_go_offline_already_offline_driver_still_succeeds",
+    "test_go_offline_called_twice_is_idempotent"
+   ]
+  }
+ ],
+ "mutants_generated": 10
+}

@@ -1,0 +1,99 @@
+{
+ "key": "821a3ec797af12b7a9c2de713aee545861f9b547",
+ "module": "claude/01_university_management/test_01_university_management__grades__calculate_cgpa.py",
+ "target": "01_university_management__grades__calculate_cgpa",
+ "target_file": "research_projects/01_university_management/grades.py",
+ "function": "calculate_cgpa",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_empty_list_returns_zero": "passed",
+  "test_none_returns_zero": "passed",
+  "test_single_semester_perfect": "passed",
+  "test_multiple_semesters_all_failing": "passed",
+  "test_combines_courses_weighted_by_credits": "passed",
+  "test_not_simple_average_of_semesters": "passed",
+  "test_split_across_semesters_equals_single_semester": "passed",
+  "test_all_empty_semesters_returns_zero": "passed",
+  "test_some_empty_semesters_ignored": "passed",
+  "test_rounded_to_two_decimals": "passed",
+  "test_result_in_valid_range": "passed",
+  "test_invalid_credits_returns_none": "passed",
+  "test_invalid_marks_returns_none": "passed",
+  "test_semester_not_iterable_raises_type_error": "passed",
+  "test_malformed_course_raises_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "UOD",
+   "line": 78,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_none_returns_zero",
+    "test_single_semester_perfect",
+    "test_combines_courses_weighted_by_credits",
+    "test_not_simple_average_of_semesters",
+    "test_some_empty_semesters_ignored",
+    "test_rounded_to_two_decimals",
+    "test_invalid_credits_returns_none",
+    "test_invalid_marks_returns_none",
+    "test_semester_not_iterable_raises_type_error",
+    "test_malformed_course_raises_error"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "RVR",
+   "line": 79,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_list_returns_zero",
+    "test_none_returns_zero"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 79,
+   "desc": "0.0 -> 1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_list_returns_zero",
+    "test_none_returns_zero"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 79,
+   "desc": "0.0 -> -1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_list_returns_zero",
+    "test_none_returns_zero"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 81,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_single_semester_perfect",
+    "test_multiple_semesters_all_failing",
+    "test_combines_courses_weighted_by_credits",
+    "test_not_simple_average_of_semesters",
+    "test_all_empty_semesters_returns_zero",
+    "test_some_empty_semesters_ignored",
+    "test_rounded_to_two_decimals",
+    "test_result_in_valid_range",
+    "test_malformed_course_raises_error"
+   ]
+  }
+ ],
+ "mutants_generated": 5
+}

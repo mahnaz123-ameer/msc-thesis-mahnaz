@@ -1,0 +1,304 @@
+{
+ "key": "f166a893b882e22a67cda19a57522e69c607a326",
+ "module": "gemini/rich/test_rich__rich__wrap__divide_line.py",
+ "target": "rich__rich._wrap__divide_line",
+ "target_file": "research_projects/rich/rich/_wrap.py",
+ "function": "divide_line",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_divide_line_normal_wrapping_at_word_boundaries": "passed",
+  "test_divide_line_all_words_fit_in_single_line": "passed",
+  "test_divide_line_long_word_folded_when_fold_true": "passed",
+  "test_divide_line_long_word_cropped_when_fold_false": "passed",
+  "test_divide_line_empty_string_and_zero_width_edge_cases": "passed",
+  "test_divide_line_word_at_start_zero_offset_does_not_break_at_zero": "passed",
+  "test_divide_line_invalid_inputs_raise_expected_exceptions": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 26,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 41,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_divide_line_normal_wrapping_at_word_boundaries"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 41,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m003",
+   "op": "AOR",
+   "line": 46,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_divide_line_normal_wrapping_at_word_boundaries",
+    "test_divide_line_long_word_cropped_when_fold_false",
+    "test_divide_line_empty_string_and_zero_width_edge_cases",
+    "test_divide_line_word_at_start_zero_offset_does_not_break_at_zero"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 47,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_divide_line_normal_wrapping_at_word_boundaries",
+    "test_divide_line_long_word_folded_when_fold_true",
+    "test_divide_line_long_word_cropped_when_fold_false",
+    "test_divide_line_empty_string_and_zero_width_edge_cases",
+    "test_divide_line_word_at_start_zero_offset_does_not_break_at_zero"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 47,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_divide_line_normal_wrapping_at_word_boundaries",
+    "test_divide_line_long_word_folded_when_fold_true",
+    "test_divide_line_long_word_cropped_when_fold_false",
+    "test_divide_line_empty_string_and_zero_width_edge_cases",
+    "test_divide_line_word_at_start_zero_offset_does_not_break_at_zero"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 47,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_divide_line_normal_wrapping_at_word_boundaries"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 47,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_divide_line_normal_wrapping_at_word_boundaries",
+    "test_divide_line_word_at_start_zero_offset_does_not_break_at_zero"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 47,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_divide_line_normal_wrapping_at_word_boundaries",
+    "test_divide_line_long_word_folded_when_fold_true",
+    "test_divide_line_long_word_cropped_when_fold_false",
+    "test_divide_line_empty_string_and_zero_width_edge_cases",
+    "test_divide_line_word_at_start_zero_offset_does_not_break_at_zero"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "COI",
+   "line": 49,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_divide_line_normal_wrapping_at_word_boundaries",
+    "test_divide_line_long_word_folded_when_fold_true",
+    "test_divide_line_long_word_cropped_when_fold_false",
+    "test_divide_line_empty_string_and_zero_width_edge_cases",
+    "test_divide_line_word_at_start_zero_offset_does_not_break_at_zero"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ASR",
+   "line": 51,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_divide_line_normal_wrapping_at_word_boundaries"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "COI",
+   "line": 54,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_divide_line_long_word_folded_when_fold_true",
+    "test_divide_line_empty_string_and_zero_width_edge_cases",
+    "test_divide_line_word_at_start_zero_offset_does_not_break_at_zero"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 54,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_divide_line_long_word_folded_when_fold_true",
+    "test_divide_line_empty_string_and_zero_width_edge_cases",
+    "test_divide_line_word_at_start_zero_offset_does_not_break_at_zero"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 54,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_divide_line_long_word_folded_when_fold_true",
+    "test_divide_line_empty_string_and_zero_width_edge_cases",
+    "test_divide_line_word_at_start_zero_offset_does_not_break_at_zero"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 54,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 54,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_divide_line_long_word_folded_when_fold_true",
+    "test_divide_line_empty_string_and_zero_width_edge_cases",
+    "test_divide_line_word_at_start_zero_offset_does_not_break_at_zero"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "ROR",
+   "line": 54,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m017",
+   "op": "COI",
+   "line": 57,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_divide_line_long_word_folded_when_fold_true",
+    "test_divide_line_long_word_cropped_when_fold_false",
+    "test_divide_line_empty_string_and_zero_width_edge_cases",
+    "test_divide_line_word_at_start_zero_offset_does_not_break_at_zero"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "COI",
+   "line": 61,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_divide_line_long_word_folded_when_fold_true",
+    "test_divide_line_word_at_start_zero_offset_does_not_break_at_zero"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "COI",
+   "line": 63,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_divide_line_long_word_folded_when_fold_true",
+    "test_divide_line_word_at_start_zero_offset_does_not_break_at_zero"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "ASR",
+   "line": 66,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_divide_line_long_word_folded_when_fold_true",
+    "test_divide_line_word_at_start_zero_offset_does_not_break_at_zero"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "COI",
+   "line": 69,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_divide_line_long_word_cropped_when_fold_false",
+    "test_divide_line_empty_string_and_zero_width_edge_cases",
+    "test_divide_line_word_at_start_zero_offset_does_not_break_at_zero"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "COI",
+   "line": 72,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_divide_line_normal_wrapping_at_word_boundaries",
+    "test_divide_line_long_word_cropped_when_fold_false",
+    "test_divide_line_word_at_start_zero_offset_does_not_break_at_zero"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "LCR",
+   "line": 72,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m024",
+   "op": "RVR",
+   "line": 78,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_divide_line_normal_wrapping_at_word_boundaries",
+    "test_divide_line_all_words_fit_in_single_line",
+    "test_divide_line_long_word_folded_when_fold_true",
+    "test_divide_line_long_word_cropped_when_fold_false",
+    "test_divide_line_empty_string_and_zero_width_edge_cases",
+    "test_divide_line_word_at_start_zero_offset_does_not_break_at_zero"
+   ]
+  }
+ ],
+ "mutants_generated": 25
+}

@@ -1,0 +1,213 @@
+{
+ "key": "2e4bae699ee74c2523c4a62c9fe46c7a53274821",
+ "module": "chatgpt/03_hospital_management/test_03_hospital_management__ward__increase_ward_capacity.py",
+ "target": "03_hospital_management__ward__increase_ward_capacity",
+ "target_file": "research_projects/03_hospital_management/ward.py",
+ "function": "increase_ward_capacity",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_increase_ward_capacity_01_normal_example": "passed",
+  "test_increase_ward_capacity_02_empty_wards": "passed",
+  "test_increase_ward_capacity_03_none_input_wards": "passed",
+  "test_increase_ward_capacity_04_unmatched_key_wards": "passed",
+  "test_increase_ward_capacity_05_empty_string_ward_id": "passed",
+  "test_increase_ward_capacity_06_missing_value_ward_id": "passed",
+  "test_increase_ward_capacity_07_none_input_ward_id": "passed",
+  "test_increase_ward_capacity_08_alternate_value_ward_id": "passed",
+  "test_increase_ward_capacity_09_zero_additional_beds": "passed",
+  "test_increase_ward_capacity_10_one_additional_beds": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 135,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_increase_ward_capacity_02_empty_wards",
+    "test_increase_ward_capacity_04_unmatched_key_wards",
+    "test_increase_ward_capacity_05_empty_string_ward_id",
+    "test_increase_ward_capacity_06_missing_value_ward_id",
+    "test_increase_ward_capacity_07_none_input_ward_id",
+    "test_increase_ward_capacity_08_alternate_value_ward_id"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 135,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_increase_ward_capacity_02_empty_wards",
+    "test_increase_ward_capacity_04_unmatched_key_wards",
+    "test_increase_ward_capacity_05_empty_string_ward_id",
+    "test_increase_ward_capacity_06_missing_value_ward_id",
+    "test_increase_ward_capacity_07_none_input_ward_id",
+    "test_increase_ward_capacity_08_alternate_value_ward_id"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 136,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_increase_ward_capacity_02_empty_wards",
+    "test_increase_ward_capacity_04_unmatched_key_wards",
+    "test_increase_ward_capacity_05_empty_string_ward_id",
+    "test_increase_ward_capacity_06_missing_value_ward_id",
+    "test_increase_ward_capacity_07_none_input_ward_id",
+    "test_increase_ward_capacity_08_alternate_value_ward_id"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 136,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 136,
+   "desc": "'Ward not found' -> 'XXWard not foundXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 137,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 137,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 137,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 137,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 137,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 137,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 137,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 137,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "RVR",
+   "line": 138,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_increase_ward_capacity_09_zero_additional_beds"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 138,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 138,
+   "desc": "'Must add at least 1 bed' -> 'XXMust add at least 1 bedXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "ASR",
+   "line": 139,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 139,
+   "desc": "'total_beds' -> 'XXtotal_bedsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_increase_ward_capacity_01_normal_example",
+    "test_increase_ward_capacity_10_one_additional_beds"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "RVR",
+   "line": 140,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_increase_ward_capacity_01_normal_example",
+    "test_increase_ward_capacity_10_one_additional_beds"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 140,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 20
+}

@@ -1,0 +1,310 @@
+{
+ "key": "e8a795dd16a39febd440785e1e12f046d163c2b8",
+ "module": "claude/04_ecommerce_system/test_04_ecommerce_system__delivery__update_delivery_status.py",
+ "target": "04_ecommerce_system__delivery__update_delivery_status",
+ "target_file": "research_projects/04_ecommerce_system/delivery.py",
+ "function": "update_delivery_status",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_all_valid_statuses[0]": "passed",
+  "test_all_valid_statuses[1]": "passed",
+  "test_all_valid_statuses[2]": "passed",
+  "test_all_valid_statuses[3]": "passed",
+  "test_all_valid_statuses[4]": "passed",
+  "test_all_valid_statuses[5]": "passed",
+  "test_default_location_empty": "passed",
+  "test_delivery_not_found": "passed",
+  "test_invalid_status": "passed",
+  "test_status_case_sensitive": "passed",
+  "test_empty_status_invalid": "passed",
+  "test_not_found_checked_before_status": "passed",
+  "test_other_fields_preserved": "passed",
+  "test_other_deliveries_untouched": "passed",
+  "test_none_deliveries_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 39,
+   "desc": "'' -> 'XXXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_default_location_empty"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 41,
+   "desc": "'dispatched' -> 'XXdispatchedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_all_valid_statuses[0]"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 41,
+   "desc": "'in_transit' -> 'XXin_transitXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_all_valid_statuses[1]",
+    "test_default_location_empty"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 41,
+   "desc": "'out_for_delivery' -> 'XXout_for_deliveryXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_all_valid_statuses[2]"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 41,
+   "desc": "'delivered' -> 'XXdeliveredXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_all_valid_statuses[3]"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 41,
+   "desc": "'failed' -> 'XXfailedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_all_valid_statuses[4]"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 41,
+   "desc": "'returned' -> 'XXreturnedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_all_valid_statuses[5]"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "COI",
+   "line": 42,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_all_valid_statuses[0]",
+    "test_all_valid_statuses[1]",
+    "test_all_valid_statuses[2]",
+    "test_all_valid_statuses[3]",
+    "test_all_valid_statuses[4]",
+    "test_all_valid_statuses[5]",
+    "test_default_location_empty",
+    "test_delivery_not_found",
+    "test_invalid_status",
+    "test_status_case_sensitive",
+    "test_empty_status_invalid",
+    "test_not_found_checked_before_status"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 42,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_all_valid_statuses[0]",
+    "test_all_valid_statuses[1]",
+    "test_all_valid_statuses[2]",
+    "test_all_valid_statuses[3]",
+    "test_all_valid_statuses[4]",
+    "test_all_valid_statuses[5]",
+    "test_default_location_empty",
+    "test_delivery_not_found",
+    "test_invalid_status",
+    "test_status_case_sensitive",
+    "test_empty_status_invalid",
+    "test_not_found_checked_before_status"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "RVR",
+   "line": 43,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_delivery_not_found",
+    "test_not_found_checked_before_status"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 43,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_delivery_not_found",
+    "test_not_found_checked_before_status"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 43,
+   "desc": "'Delivery not found' -> 'XXDelivery not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_delivery_not_found",
+    "test_not_found_checked_before_status"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "COI",
+   "line": 44,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_all_valid_statuses[0]",
+    "test_all_valid_statuses[1]",
+    "test_all_valid_statuses[2]",
+    "test_all_valid_statuses[3]",
+    "test_all_valid_statuses[4]",
+    "test_all_valid_statuses[5]",
+    "test_default_location_empty",
+    "test_invalid_status",
+    "test_status_case_sensitive",
+    "test_empty_status_invalid"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 44,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_all_valid_statuses[0]",
+    "test_all_valid_statuses[1]",
+    "test_all_valid_statuses[2]",
+    "test_all_valid_statuses[3]",
+    "test_all_valid_statuses[4]",
+    "test_all_valid_statuses[5]",
+    "test_default_location_empty",
+    "test_invalid_status",
+    "test_status_case_sensitive",
+    "test_empty_status_invalid"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "RVR",
+   "line": 45,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_status",
+    "test_status_case_sensitive",
+    "test_empty_status_invalid"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 45,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_status",
+    "test_status_case_sensitive",
+    "test_empty_status_invalid"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 45,
+   "desc": "'Invalid status' -> 'XXInvalid statusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_status",
+    "test_status_case_sensitive",
+    "test_empty_status_invalid"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 46,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_all_valid_statuses[0]",
+    "test_all_valid_statuses[1]",
+    "test_all_valid_statuses[2]",
+    "test_all_valid_statuses[3]",
+    "test_all_valid_statuses[4]",
+    "test_all_valid_statuses[5]"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 47,
+   "desc": "'current_location' -> 'XXcurrent_locationXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_all_valid_statuses[0]",
+    "test_all_valid_statuses[1]",
+    "test_all_valid_statuses[2]",
+    "test_all_valid_statuses[3]",
+    "test_all_valid_statuses[4]",
+    "test_all_valid_statuses[5]",
+    "test_default_location_empty"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "RVR",
+   "line": 48,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_all_valid_statuses[0]",
+    "test_all_valid_statuses[1]",
+    "test_all_valid_statuses[2]",
+    "test_all_valid_statuses[3]",
+    "test_all_valid_statuses[4]",
+    "test_all_valid_statuses[5]"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 48,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_all_valid_statuses[0]",
+    "test_all_valid_statuses[1]",
+    "test_all_valid_statuses[2]",
+    "test_all_valid_statuses[3]",
+    "test_all_valid_statuses[4]",
+    "test_all_valid_statuses[5]"
+   ]
+  }
+ ],
+ "mutants_generated": 21
+}

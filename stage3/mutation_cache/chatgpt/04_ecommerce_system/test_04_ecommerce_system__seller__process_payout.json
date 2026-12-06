@@ -1,0 +1,228 @@
+{
+ "key": "b849530520b290a2c1a81056bac2e1b617769574",
+ "module": "chatgpt/04_ecommerce_system/test_04_ecommerce_system__seller__process_payout.py",
+ "target": "04_ecommerce_system__seller__process_payout",
+ "target_file": "research_projects/04_ecommerce_system/seller.py",
+ "function": "process_payout",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_process_payout_01_normal_example": "passed",
+  "test_process_payout_02_empty_sellers": "passed",
+  "test_process_payout_03_none_input_sellers": "passed",
+  "test_process_payout_04_unmatched_key_sellers": "passed",
+  "test_process_payout_05_empty_string_seller_id": "passed",
+  "test_process_payout_06_missing_value_seller_id": "passed",
+  "test_process_payout_07_none_input_seller_id": "passed",
+  "test_process_payout_08_alternate_value_seller_id": "passed",
+  "test_process_payout_09_combined_boundary_inputs": "passed",
+  "test_process_payout_10_combined_boundary_inputs": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 61,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_process_payout_02_empty_sellers",
+    "test_process_payout_04_unmatched_key_sellers",
+    "test_process_payout_05_empty_string_seller_id",
+    "test_process_payout_06_missing_value_seller_id",
+    "test_process_payout_07_none_input_seller_id",
+    "test_process_payout_08_alternate_value_seller_id",
+    "test_process_payout_09_combined_boundary_inputs"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 61,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_process_payout_02_empty_sellers",
+    "test_process_payout_04_unmatched_key_sellers",
+    "test_process_payout_05_empty_string_seller_id",
+    "test_process_payout_06_missing_value_seller_id",
+    "test_process_payout_07_none_input_seller_id",
+    "test_process_payout_08_alternate_value_seller_id",
+    "test_process_payout_09_combined_boundary_inputs"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 62,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_process_payout_02_empty_sellers",
+    "test_process_payout_04_unmatched_key_sellers",
+    "test_process_payout_05_empty_string_seller_id",
+    "test_process_payout_06_missing_value_seller_id",
+    "test_process_payout_07_none_input_seller_id",
+    "test_process_payout_08_alternate_value_seller_id",
+    "test_process_payout_09_combined_boundary_inputs"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 62,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 62,
+   "desc": "'Seller not found' -> 'XXSeller not foundXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 63,
+   "desc": "'pending_payout' -> 'XXpending_payoutXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_process_payout_01_normal_example"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "COI",
+   "line": 64,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 64,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 64,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 64,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 64,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 64,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 64,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 64,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m014",
+   "op": "RVR",
+   "line": 65,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 65,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 65,
+   "desc": "'No pending payout' -> 'XXNo pending payoutXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 66,
+   "desc": "'pending_payout' -> 'XXpending_payoutXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 66,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 66,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m020",
+   "op": "RVR",
+   "line": 67,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_process_payout_01_normal_example"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 67,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 22
+}

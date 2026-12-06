@@ -1,0 +1,68 @@
+{
+ "key": "7833f0175dcd1364e631a03627cc9d343b4024aa",
+ "module": "gemini/01_university_management/test_01_university_management__courses__calculate_total_credit_hours.py",
+ "target": "01_university_management__courses__calculate_total_credit_hours",
+ "target_file": "research_projects/01_university_management/courses.py",
+ "function": "calculate_total_credit_hours",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_calculate_total_credit_hours_multiple_courses": "passed",
+  "test_calculate_total_credit_hours_single_course": "passed",
+  "test_calculate_total_credit_hours_student_not_enrolled": "passed",
+  "test_calculate_total_credit_hours_empty_courses": "passed",
+  "test_calculate_total_credit_hours_zero_credits": "passed",
+  "test_calculate_total_credit_hours_float_credits": "passed",
+  "test_calculate_total_credit_hours_multiple_students_filtered": "passed",
+  "test_calculate_total_credit_hours_unrelated_course_missing_credits": "passed",
+  "test_calculate_total_credit_hours_enrolled_course_missing_credits_raises_key_error": "passed",
+  "test_calculate_total_credit_hours_non_numeric_credits_raises_type_error": "passed",
+  "test_calculate_total_credit_hours_none_credits_raises_type_error": "passed",
+  "test_calculate_total_credit_hours_none_courses_raises_error": "passed",
+  "test_calculate_total_credit_hours_with_mocked_student_courses": "passed",
+  "test_calculate_total_credit_hours_missing_course_id_raises_key_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 95,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_total_credit_hours_multiple_courses",
+    "test_calculate_total_credit_hours_single_course",
+    "test_calculate_total_credit_hours_student_not_enrolled",
+    "test_calculate_total_credit_hours_empty_courses",
+    "test_calculate_total_credit_hours_zero_credits",
+    "test_calculate_total_credit_hours_float_credits",
+    "test_calculate_total_credit_hours_multiple_students_filtered",
+    "test_calculate_total_credit_hours_unrelated_course_missing_credits",
+    "test_calculate_total_credit_hours_enrolled_course_missing_credits_raises_key_error",
+    "test_calculate_total_credit_hours_non_numeric_credits_raises_type_error",
+    "test_calculate_total_credit_hours_none_credits_raises_type_error",
+    "test_calculate_total_credit_hours_with_mocked_student_courses",
+    "test_calculate_total_credit_hours_missing_course_id_raises_key_error"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 95,
+   "desc": "'credits' -> 'XXcreditsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_total_credit_hours_multiple_courses",
+    "test_calculate_total_credit_hours_single_course",
+    "test_calculate_total_credit_hours_zero_credits",
+    "test_calculate_total_credit_hours_float_credits",
+    "test_calculate_total_credit_hours_multiple_students_filtered",
+    "test_calculate_total_credit_hours_unrelated_course_missing_credits",
+    "test_calculate_total_credit_hours_non_numeric_credits_raises_type_error",
+    "test_calculate_total_credit_hours_none_credits_raises_type_error",
+    "test_calculate_total_credit_hours_with_mocked_student_courses"
+   ]
+  }
+ ],
+ "mutants_generated": 2
+}

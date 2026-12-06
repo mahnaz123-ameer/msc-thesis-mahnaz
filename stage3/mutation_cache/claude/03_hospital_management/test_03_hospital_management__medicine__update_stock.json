@@ -1,0 +1,300 @@
+{
+ "key": "61f9151ca363b5667cdada03e72fbbcfb0fae2f9",
+ "module": "claude/03_hospital_management/test_03_hospital_management__medicine__update_stock.py",
+ "target": "03_hospital_management__medicine__update_stock",
+ "target_file": "research_projects/03_hospital_management/medicine.py",
+ "function": "update_stock",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_add_stock": "passed",
+  "test_subtract_stock": "passed",
+  "test_subtract_to_zero": "passed",
+  "test_zero_change": "passed",
+  "test_insufficient_stock": "passed",
+  "test_medicine_not_found": "passed",
+  "test_empty_inventory": "passed",
+  "test_sequential_updates": "passed",
+  "test_float_quantity": "passed",
+  "test_string_quantity_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 23,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_add_stock",
+    "test_subtract_stock",
+    "test_subtract_to_zero",
+    "test_zero_change",
+    "test_insufficient_stock",
+    "test_medicine_not_found",
+    "test_empty_inventory",
+    "test_sequential_updates",
+    "test_float_quantity",
+    "test_string_quantity_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 23,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_add_stock",
+    "test_subtract_stock",
+    "test_subtract_to_zero",
+    "test_zero_change",
+    "test_insufficient_stock",
+    "test_medicine_not_found",
+    "test_empty_inventory",
+    "test_sequential_updates",
+    "test_float_quantity",
+    "test_string_quantity_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 24,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_medicine_not_found",
+    "test_empty_inventory"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 24,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_medicine_not_found",
+    "test_empty_inventory"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 24,
+   "desc": "'Medicine not found' -> 'XXMedicine not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_medicine_not_found",
+    "test_empty_inventory"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "AOR",
+   "line": 25,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_add_stock",
+    "test_subtract_stock",
+    "test_subtract_to_zero",
+    "test_insufficient_stock",
+    "test_sequential_updates",
+    "test_float_quantity"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 25,
+   "desc": "'stock' -> 'XXstockXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_add_stock",
+    "test_subtract_stock",
+    "test_subtract_to_zero",
+    "test_zero_change",
+    "test_insufficient_stock",
+    "test_sequential_updates",
+    "test_float_quantity",
+    "test_string_quantity_raises"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "COI",
+   "line": 26,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_add_stock",
+    "test_subtract_stock",
+    "test_subtract_to_zero",
+    "test_zero_change",
+    "test_insufficient_stock",
+    "test_sequential_updates",
+    "test_float_quantity"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 26,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_subtract_to_zero"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 26,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_add_stock",
+    "test_subtract_stock",
+    "test_zero_change",
+    "test_insufficient_stock",
+    "test_sequential_updates",
+    "test_float_quantity"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 26,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_add_stock",
+    "test_subtract_stock",
+    "test_subtract_to_zero",
+    "test_zero_change",
+    "test_insufficient_stock",
+    "test_sequential_updates",
+    "test_float_quantity"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 26,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_subtract_to_zero",
+    "test_insufficient_stock"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 26,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_add_stock",
+    "test_subtract_stock",
+    "test_zero_change",
+    "test_sequential_updates",
+    "test_float_quantity"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 26,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_subtract_to_zero"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 26,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_insufficient_stock"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "RVR",
+   "line": 27,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_insufficient_stock"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 27,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_insufficient_stock"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 27,
+   "desc": "'Insufficient stock' -> 'XXInsufficient stockXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_insufficient_stock"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 28,
+   "desc": "'stock' -> 'XXstockXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_add_stock",
+    "test_subtract_stock",
+    "test_subtract_to_zero",
+    "test_sequential_updates"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "RVR",
+   "line": 29,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_add_stock",
+    "test_subtract_stock",
+    "test_subtract_to_zero",
+    "test_zero_change",
+    "test_float_quantity"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 29,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_add_stock",
+    "test_subtract_stock",
+    "test_subtract_to_zero",
+    "test_zero_change",
+    "test_float_quantity"
+   ]
+  }
+ ],
+ "mutants_generated": 21
+}

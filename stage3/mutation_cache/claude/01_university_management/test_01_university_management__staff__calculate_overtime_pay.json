@@ -1,0 +1,338 @@
+{
+ "key": "6bc4a818a61dce1822f25949e70ef400091ff1c9",
+ "module": "claude/01_university_management/test_01_university_management__staff__calculate_overtime_pay.py",
+ "target": "01_university_management__staff__calculate_overtime_pay",
+ "target_file": "research_projects/01_university_management/staff.py",
+ "function": "calculate_overtime_pay",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_default_multiplier": "passed",
+  "test_custom_multiplier": "passed",
+  "test_multiplier_one": "passed",
+  "test_zero_hours": "passed",
+  "test_fractional_hours": "passed",
+  "test_rounding": "passed",
+  "test_zero_multiplier": "passed",
+  "test_zero_rate_returns_none": "passed",
+  "test_negative_rate_returns_none": "passed",
+  "test_negative_hours_returns_none": "passed",
+  "test_negative_multiplier_not_validated": "passed",
+  "test_none_rate_raises": "passed",
+  "test_string_hours_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 70,
+   "desc": "1.5 -> 2.5",
+   "status": "ok",
+   "killed_by": [
+    "test_default_multiplier",
+    "test_fractional_hours",
+    "test_rounding"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 70,
+   "desc": "1.5 -> 0.5",
+   "status": "ok",
+   "killed_by": [
+    "test_default_multiplier",
+    "test_fractional_hours",
+    "test_rounding"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 72,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_default_multiplier",
+    "test_custom_multiplier",
+    "test_multiplier_one",
+    "test_zero_hours",
+    "test_fractional_hours",
+    "test_rounding",
+    "test_zero_multiplier",
+    "test_zero_rate_returns_none",
+    "test_negative_rate_returns_none",
+    "test_negative_hours_returns_none",
+    "test_negative_multiplier_not_validated"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "LCR",
+   "line": 72,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_rate_returns_none",
+    "test_negative_rate_returns_none",
+    "test_negative_hours_returns_none"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 72,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_rate_returns_none"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 72,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_default_multiplier",
+    "test_custom_multiplier",
+    "test_multiplier_one",
+    "test_zero_hours",
+    "test_fractional_hours",
+    "test_rounding",
+    "test_zero_multiplier",
+    "test_zero_rate_returns_none",
+    "test_negative_rate_returns_none",
+    "test_negative_multiplier_not_validated",
+    "test_string_hours_raises"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 72,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_default_multiplier",
+    "test_custom_multiplier",
+    "test_multiplier_one",
+    "test_zero_hours",
+    "test_fractional_hours",
+    "test_rounding",
+    "test_zero_multiplier",
+    "test_negative_rate_returns_none",
+    "test_negative_multiplier_not_validated",
+    "test_string_hours_raises"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 72,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_rate_returns_none"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 72,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_default_multiplier",
+    "test_custom_multiplier",
+    "test_multiplier_one",
+    "test_zero_hours",
+    "test_fractional_hours",
+    "test_rounding",
+    "test_zero_multiplier",
+    "test_zero_rate_returns_none",
+    "test_negative_multiplier_not_validated",
+    "test_none_rate_raises",
+    "test_string_hours_raises"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 72,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 72,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_rate_returns_none"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 72,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_hours"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 72,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_default_multiplier",
+    "test_custom_multiplier",
+    "test_multiplier_one",
+    "test_fractional_hours",
+    "test_rounding",
+    "test_zero_multiplier",
+    "test_negative_hours_returns_none",
+    "test_negative_multiplier_not_validated"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 72,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_default_multiplier",
+    "test_custom_multiplier",
+    "test_multiplier_one",
+    "test_zero_hours",
+    "test_fractional_hours",
+    "test_rounding",
+    "test_zero_multiplier",
+    "test_negative_hours_returns_none",
+    "test_negative_multiplier_not_validated"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 72,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_hours",
+    "test_negative_hours_returns_none"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 72,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_default_multiplier",
+    "test_custom_multiplier",
+    "test_multiplier_one",
+    "test_fractional_hours",
+    "test_rounding",
+    "test_zero_multiplier",
+    "test_negative_multiplier_not_validated",
+    "test_string_hours_raises"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 72,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_hours"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 72,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_hours_returns_none"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "RVR",
+   "line": 74,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_default_multiplier",
+    "test_custom_multiplier",
+    "test_multiplier_one",
+    "test_zero_hours",
+    "test_fractional_hours",
+    "test_rounding",
+    "test_zero_multiplier",
+    "test_negative_multiplier_not_validated"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "AOR",
+   "line": 74,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_default_multiplier",
+    "test_custom_multiplier",
+    "test_fractional_hours",
+    "test_rounding",
+    "test_zero_multiplier"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "AOR",
+   "line": 74,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_default_multiplier",
+    "test_custom_multiplier",
+    "test_multiplier_one",
+    "test_zero_hours",
+    "test_fractional_hours",
+    "test_rounding",
+    "test_negative_multiplier_not_validated"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 74,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_rounding"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 74,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 23
+}

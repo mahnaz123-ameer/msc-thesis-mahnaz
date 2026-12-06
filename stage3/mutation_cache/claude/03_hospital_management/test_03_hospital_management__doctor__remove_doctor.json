@@ -1,0 +1,144 @@
+{
+ "key": "cc99aab786081527d259331d0eccaef73643fc9d",
+ "module": "claude/03_hospital_management/test_03_hospital_management__doctor__remove_doctor.py",
+ "target": "03_hospital_management__doctor__remove_doctor",
+ "target_file": "research_projects/03_hospital_management/doctor.py",
+ "function": "remove_doctor",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_remove_existing_doctor_returns_success": "passed",
+  "test_remove_deletes_doctor_from_dict": "passed",
+  "test_remove_keeps_other_doctors": "passed",
+  "test_remove_inactive_doctor": "passed",
+  "test_remove_last_doctor_leaves_empty_dict": "passed",
+  "test_remove_same_doctor_twice": "passed",
+  "test_remove_unknown_doctor": "passed",
+  "test_remove_unknown_doctor_does_not_modify": "passed",
+  "test_remove_from_empty_dict": "passed",
+  "test_remove_none_doctor_id": "passed",
+  "test_remove_id_is_case_sensitive": "passed",
+  "test_remove_unhashable_id_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 26,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_remove_existing_doctor_returns_success",
+    "test_remove_deletes_doctor_from_dict",
+    "test_remove_keeps_other_doctors",
+    "test_remove_inactive_doctor",
+    "test_remove_last_doctor_leaves_empty_dict",
+    "test_remove_same_doctor_twice",
+    "test_remove_unknown_doctor",
+    "test_remove_unknown_doctor_does_not_modify",
+    "test_remove_from_empty_dict",
+    "test_remove_none_doctor_id",
+    "test_remove_id_is_case_sensitive"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 26,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_remove_existing_doctor_returns_success",
+    "test_remove_deletes_doctor_from_dict",
+    "test_remove_keeps_other_doctors",
+    "test_remove_inactive_doctor",
+    "test_remove_last_doctor_leaves_empty_dict",
+    "test_remove_same_doctor_twice",
+    "test_remove_unknown_doctor",
+    "test_remove_unknown_doctor_does_not_modify",
+    "test_remove_from_empty_dict",
+    "test_remove_none_doctor_id",
+    "test_remove_id_is_case_sensitive"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 27,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_remove_same_doctor_twice",
+    "test_remove_unknown_doctor",
+    "test_remove_from_empty_dict",
+    "test_remove_none_doctor_id",
+    "test_remove_id_is_case_sensitive"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 27,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_remove_same_doctor_twice",
+    "test_remove_unknown_doctor",
+    "test_remove_from_empty_dict",
+    "test_remove_none_doctor_id",
+    "test_remove_id_is_case_sensitive"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 27,
+   "desc": "'Doctor not found' -> 'XXDoctor not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_remove_same_doctor_twice",
+    "test_remove_unknown_doctor",
+    "test_remove_from_empty_dict",
+    "test_remove_none_doctor_id",
+    "test_remove_id_is_case_sensitive"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "RVR",
+   "line": 29,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_remove_existing_doctor_returns_success",
+    "test_remove_inactive_doctor",
+    "test_remove_same_doctor_twice"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 29,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_remove_existing_doctor_returns_success",
+    "test_remove_inactive_doctor",
+    "test_remove_same_doctor_twice"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 29,
+   "desc": "'Doctor removed' -> 'XXDoctor removedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_remove_existing_doctor_returns_success",
+    "test_remove_inactive_doctor",
+    "test_remove_same_doctor_twice"
+   ]
+  }
+ ],
+ "mutants_generated": 8
+}

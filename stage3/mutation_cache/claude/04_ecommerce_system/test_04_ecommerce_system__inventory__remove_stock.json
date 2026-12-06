@@ -1,0 +1,309 @@
+{
+ "key": "0e098da310c5abb8755dbfc347c14e8d283dc0f2",
+ "module": "claude/04_ecommerce_system/test_04_ecommerce_system__inventory__remove_stock.py",
+ "target": "04_ecommerce_system__inventory__remove_stock",
+ "target_file": "research_projects/04_ecommerce_system/inventory.py",
+ "function": "remove_stock",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_remove_from_default_warehouse": "passed",
+  "test_remove_from_specific_warehouse": "passed",
+  "test_remove_exact_amount_leaves_zero": "passed",
+  "test_remove_zero_quantity": "passed",
+  "test_insufficient_stock": "passed",
+  "test_product_not_found": "passed",
+  "test_missing_warehouse_treated_as_zero_stock": "passed",
+  "test_missing_warehouse_with_zero_quantity_creates_entry": "passed",
+  "test_negative_quantity_increases_stock": "passed",
+  "test_empty_inventory": "passed",
+  "test_non_numeric_quantity_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 17,
+   "desc": "'main' -> 'XXmainXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_remove_from_default_warehouse",
+    "test_remove_exact_amount_leaves_zero",
+    "test_negative_quantity_increases_stock"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "COI",
+   "line": 19,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_remove_from_default_warehouse",
+    "test_remove_from_specific_warehouse",
+    "test_remove_exact_amount_leaves_zero",
+    "test_remove_zero_quantity",
+    "test_insufficient_stock",
+    "test_product_not_found",
+    "test_missing_warehouse_treated_as_zero_stock",
+    "test_missing_warehouse_with_zero_quantity_creates_entry",
+    "test_negative_quantity_increases_stock",
+    "test_empty_inventory",
+    "test_non_numeric_quantity_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 19,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_remove_from_default_warehouse",
+    "test_remove_from_specific_warehouse",
+    "test_remove_exact_amount_leaves_zero",
+    "test_remove_zero_quantity",
+    "test_insufficient_stock",
+    "test_product_not_found",
+    "test_missing_warehouse_treated_as_zero_stock",
+    "test_missing_warehouse_with_zero_quantity_creates_entry",
+    "test_negative_quantity_increases_stock",
+    "test_empty_inventory",
+    "test_non_numeric_quantity_raises"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "RVR",
+   "line": 20,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_product_not_found",
+    "test_empty_inventory"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 20,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_product_not_found",
+    "test_empty_inventory"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 20,
+   "desc": "'Product not found' -> 'XXProduct not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_product_not_found",
+    "test_empty_inventory"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 21,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_missing_warehouse_treated_as_zero_stock",
+    "test_missing_warehouse_with_zero_quantity_creates_entry"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 21,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_missing_warehouse_with_zero_quantity_creates_entry"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "COI",
+   "line": 22,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_remove_from_default_warehouse",
+    "test_remove_from_specific_warehouse",
+    "test_remove_exact_amount_leaves_zero",
+    "test_remove_zero_quantity",
+    "test_insufficient_stock",
+    "test_missing_warehouse_treated_as_zero_stock",
+    "test_missing_warehouse_with_zero_quantity_creates_entry",
+    "test_negative_quantity_increases_stock"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 22,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_remove_exact_amount_leaves_zero",
+    "test_missing_warehouse_with_zero_quantity_creates_entry"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 22,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_remove_from_default_warehouse",
+    "test_remove_from_specific_warehouse",
+    "test_remove_zero_quantity",
+    "test_insufficient_stock",
+    "test_missing_warehouse_treated_as_zero_stock",
+    "test_negative_quantity_increases_stock"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 22,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_remove_from_default_warehouse",
+    "test_remove_from_specific_warehouse",
+    "test_remove_exact_amount_leaves_zero",
+    "test_remove_zero_quantity",
+    "test_insufficient_stock",
+    "test_missing_warehouse_treated_as_zero_stock",
+    "test_missing_warehouse_with_zero_quantity_creates_entry",
+    "test_negative_quantity_increases_stock"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 22,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_remove_exact_amount_leaves_zero",
+    "test_insufficient_stock",
+    "test_missing_warehouse_treated_as_zero_stock",
+    "test_missing_warehouse_with_zero_quantity_creates_entry"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 22,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_remove_from_default_warehouse",
+    "test_remove_from_specific_warehouse",
+    "test_remove_zero_quantity",
+    "test_negative_quantity_increases_stock",
+    "test_non_numeric_quantity_raises"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "RVR",
+   "line": 23,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_insufficient_stock",
+    "test_missing_warehouse_treated_as_zero_stock"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 23,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_insufficient_stock",
+    "test_missing_warehouse_treated_as_zero_stock"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 23,
+   "desc": "'Insufficient stock' -> 'XXInsufficient stockXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_insufficient_stock",
+    "test_missing_warehouse_treated_as_zero_stock"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "AOR",
+   "line": 24,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_remove_from_default_warehouse",
+    "test_remove_from_specific_warehouse",
+    "test_remove_exact_amount_leaves_zero",
+    "test_negative_quantity_increases_stock"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "RVR",
+   "line": 25,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_remove_from_default_warehouse",
+    "test_remove_from_specific_warehouse",
+    "test_remove_exact_amount_leaves_zero",
+    "test_remove_zero_quantity",
+    "test_missing_warehouse_with_zero_quantity_creates_entry",
+    "test_negative_quantity_increases_stock"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 25,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_remove_from_default_warehouse",
+    "test_remove_from_specific_warehouse",
+    "test_remove_exact_amount_leaves_zero",
+    "test_remove_zero_quantity",
+    "test_missing_warehouse_with_zero_quantity_creates_entry",
+    "test_negative_quantity_increases_stock"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 25,
+   "desc": "'Stock removed' -> 'XXStock removedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_remove_from_default_warehouse",
+    "test_remove_from_specific_warehouse",
+    "test_remove_exact_amount_leaves_zero",
+    "test_remove_zero_quantity",
+    "test_missing_warehouse_with_zero_quantity_creates_entry",
+    "test_negative_quantity_increases_stock"
+   ]
+  }
+ ],
+ "mutants_generated": 21
+}

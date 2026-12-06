@@ -1,0 +1,108 @@
+{
+ "key": "762e460588eeeaacf45985ea7693afd95ba03e40",
+ "module": "chatgpt/01_university_management/test_01_university_management__courses__get_available_seats.py",
+ "target": "01_university_management__courses__get_available_seats",
+ "target_file": "research_projects/01_university_management/courses.py",
+ "function": "get_available_seats",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_get_available_seats_case_1": "passed",
+  "test_get_available_seats_case_2": "passed",
+  "test_get_available_seats_case_3": "passed",
+  "test_get_available_seats_case_4": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 86,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_get_available_seats_case_2",
+    "test_get_available_seats_case_3",
+    "test_get_available_seats_case_4"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 86,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_get_available_seats_case_2",
+    "test_get_available_seats_case_3",
+    "test_get_available_seats_case_4"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 87,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_available_seats_case_2",
+    "test_get_available_seats_case_3",
+    "test_get_available_seats_case_4"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 87,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 87,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "RVR",
+   "line": 89,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_available_seats_case_1"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "AOR",
+   "line": 89,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 89,
+   "desc": "'max_students' -> 'XXmax_studentsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_get_available_seats_case_1"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 89,
+   "desc": "'enrolled' -> 'XXenrolledXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_get_available_seats_case_1"
+   ]
+  }
+ ],
+ "mutants_generated": 9
+}

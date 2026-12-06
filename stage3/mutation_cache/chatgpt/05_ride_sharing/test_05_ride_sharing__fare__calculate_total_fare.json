@@ -1,0 +1,199 @@
+{
+ "key": "bad0160a7344345d35ae328b01a8515a3125618b",
+ "module": "chatgpt/05_ride_sharing/test_05_ride_sharing__fare__calculate_total_fare.py",
+ "target": "05_ride_sharing__fare__calculate_total_fare",
+ "target_file": "research_projects/05_ride_sharing/fare.py",
+ "function": "calculate_total_fare",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_calculate_total_fare_01_normal_example": "passed",
+  "test_calculate_total_fare_02_empty_string_ride_type": "passed",
+  "test_calculate_total_fare_03_missing_value_ride_type": "passed",
+  "test_calculate_total_fare_04_none_input_ride_type": "passed",
+  "test_calculate_total_fare_05_alternate_value_ride_type": "passed",
+  "test_calculate_total_fare_06_zero_distance_km": "passed",
+  "test_calculate_total_fare_07_one_distance_km": "passed",
+  "test_calculate_total_fare_08_distance_km": "passed",
+  "test_calculate_total_fare_09_distance_km": "passed",
+  "test_calculate_total_fare_10_negative_distance_km": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 31,
+   "desc": "1.0 -> 2.0",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_total_fare_01_normal_example",
+    "test_calculate_total_fare_02_empty_string_ride_type",
+    "test_calculate_total_fare_03_missing_value_ride_type",
+    "test_calculate_total_fare_04_none_input_ride_type",
+    "test_calculate_total_fare_05_alternate_value_ride_type",
+    "test_calculate_total_fare_07_one_distance_km",
+    "test_calculate_total_fare_08_distance_km",
+    "test_calculate_total_fare_09_distance_km"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 31,
+   "desc": "1.0 -> 0.0",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_total_fare_01_normal_example",
+    "test_calculate_total_fare_02_empty_string_ride_type",
+    "test_calculate_total_fare_03_missing_value_ride_type",
+    "test_calculate_total_fare_04_none_input_ride_type",
+    "test_calculate_total_fare_05_alternate_value_ride_type",
+    "test_calculate_total_fare_07_one_distance_km",
+    "test_calculate_total_fare_08_distance_km",
+    "test_calculate_total_fare_09_distance_km"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 36,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_total_fare_01_normal_example",
+    "test_calculate_total_fare_02_empty_string_ride_type",
+    "test_calculate_total_fare_03_missing_value_ride_type",
+    "test_calculate_total_fare_04_none_input_ride_type",
+    "test_calculate_total_fare_05_alternate_value_ride_type",
+    "test_calculate_total_fare_06_zero_distance_km",
+    "test_calculate_total_fare_07_one_distance_km",
+    "test_calculate_total_fare_08_distance_km",
+    "test_calculate_total_fare_09_distance_km",
+    "test_calculate_total_fare_10_negative_distance_km"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "LCR",
+   "line": 36,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_total_fare_06_zero_distance_km",
+    "test_calculate_total_fare_10_negative_distance_km"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 36,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_total_fare_01_normal_example",
+    "test_calculate_total_fare_02_empty_string_ride_type",
+    "test_calculate_total_fare_03_missing_value_ride_type",
+    "test_calculate_total_fare_04_none_input_ride_type",
+    "test_calculate_total_fare_05_alternate_value_ride_type",
+    "test_calculate_total_fare_06_zero_distance_km",
+    "test_calculate_total_fare_07_one_distance_km",
+    "test_calculate_total_fare_08_distance_km",
+    "test_calculate_total_fare_09_distance_km",
+    "test_calculate_total_fare_10_negative_distance_km"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 36,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_total_fare_01_normal_example",
+    "test_calculate_total_fare_02_empty_string_ride_type",
+    "test_calculate_total_fare_03_missing_value_ride_type",
+    "test_calculate_total_fare_04_none_input_ride_type",
+    "test_calculate_total_fare_05_alternate_value_ride_type",
+    "test_calculate_total_fare_07_one_distance_km",
+    "test_calculate_total_fare_08_distance_km",
+    "test_calculate_total_fare_09_distance_km"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "AOR",
+   "line": 38,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "AOR",
+   "line": 38,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_total_fare_01_normal_example",
+    "test_calculate_total_fare_02_empty_string_ride_type",
+    "test_calculate_total_fare_03_missing_value_ride_type",
+    "test_calculate_total_fare_04_none_input_ride_type",
+    "test_calculate_total_fare_05_alternate_value_ride_type",
+    "test_calculate_total_fare_07_one_distance_km",
+    "test_calculate_total_fare_08_distance_km",
+    "test_calculate_total_fare_09_distance_km"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "AOR",
+   "line": 38,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_total_fare_01_normal_example",
+    "test_calculate_total_fare_02_empty_string_ride_type",
+    "test_calculate_total_fare_03_missing_value_ride_type",
+    "test_calculate_total_fare_04_none_input_ride_type",
+    "test_calculate_total_fare_05_alternate_value_ride_type",
+    "test_calculate_total_fare_07_one_distance_km",
+    "test_calculate_total_fare_08_distance_km",
+    "test_calculate_total_fare_09_distance_km"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "RVR",
+   "line": 39,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_total_fare_01_normal_example",
+    "test_calculate_total_fare_02_empty_string_ride_type",
+    "test_calculate_total_fare_03_missing_value_ride_type",
+    "test_calculate_total_fare_04_none_input_ride_type",
+    "test_calculate_total_fare_05_alternate_value_ride_type",
+    "test_calculate_total_fare_07_one_distance_km",
+    "test_calculate_total_fare_08_distance_km",
+    "test_calculate_total_fare_09_distance_km"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 39,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 39,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 12
+}

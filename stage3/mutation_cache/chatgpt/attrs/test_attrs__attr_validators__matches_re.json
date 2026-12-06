@@ -1,0 +1,336 @@
+{
+ "key": "4e1d446fabac61a51aedfe73121a54ac5c24fa4c",
+ "module": "chatgpt/attrs/test_attrs__attr_validators__matches_re.py",
+ "target": "attrs__attr.validators__matches_re",
+ "target_file": "research_projects/attrs/src/attr/validators.py",
+ "function": "matches_re",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_matches_re_accepts_full_matching_string": "passed",
+  "test_matches_re_rejects_non_matching_string": "failed",
+  "test_matches_re_rejects_partial_match_by_default": "failed",
+  "test_matches_re_accepts_empty_string_with_empty_pattern": "passed",
+  "test_matches_re_rejects_non_empty_string_with_empty_pattern": "failed",
+  "test_matches_re_accepts_precompiled_pattern": "passed",
+  "test_matches_re_rejects_non_matching_precompiled_pattern": "failed",
+  "test_matches_re_accepts_string_pattern_with_case_insensitive_flag": "passed",
+  "test_matches_re_rejects_string_pattern_without_case_insensitive_flag": "failed",
+  "test_matches_re_accepts_multiline_pattern_with_flags": "passed",
+  "test_matches_re_accepts_search_function": "passed",
+  "test_matches_re_rejects_search_without_matching_substring": "failed",
+  "test_matches_re_accepts_match_function": "passed",
+  "test_matches_re_rejects_match_when_pattern_does_not_start_at_beginning": "failed",
+  "test_matches_re_fullmatch_rejects_trailing_characters": "failed",
+  "test_matches_re_search_accepts_match_in_middle": "passed",
+  "test_matches_re_match_accepts_match_at_start": "passed",
+  "test_matches_re_rejects_invalid_function": "passed",
+  "test_matches_re_rejects_lambda_as_function": "passed",
+  "test_matches_re_rejects_flags_with_precompiled_pattern": "passed",
+  "test_matches_re_accepts_precompiled_pattern_without_flags": "passed",
+  "test_matches_re_rejects_invalid_regex_string": "passed",
+  "test_matches_re_rejects_invalid_regex_type": "passed",
+  "test_matches_re_rejects_none_pattern": "passed",
+  "test_matches_re_accepts_zero_flags_with_precompiled_pattern": "passed",
+  "test_matches_re_accepts_multiple_flags": "passed",
+  "test_matches_re_accepts_unicode_pattern": "passed",
+  "test_matches_re_rejects_different_unicode_string": "failed",
+  "test_matches_re_accepts_special_regex_characters": "passed",
+  "test_matches_re_rejects_invalid_email_format": "failed",
+  "test_matches_re_accepts_alternation": "passed",
+  "test_matches_re_rejects_unmatched_alternation": "failed",
+  "test_matches_re_accepts_anchored_pattern": "passed",
+  "test_matches_re_rejects_anchored_pattern_with_extra_characters": "failed",
+  "test_matches_re_accepts_whitespace_pattern": "passed",
+  "test_matches_re_rejects_non_whitespace_string": "failed",
+  "test_matches_re_rejects_non_string_value": "passed",
+  "test_matches_re_accepts_integer_flags": "passed",
+  "test_matches_re_rejects_invalid_flags_type": "passed",
+  "test_matches_re_validator_returns_none_on_success": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 153,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_matches_re_accepts_precompiled_pattern",
+    "test_matches_re_accepts_precompiled_pattern_without_flags"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 153,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_matches_re_accepts_full_matching_string",
+    "test_matches_re_accepts_empty_string_with_empty_pattern",
+    "test_matches_re_accepts_precompiled_pattern",
+    "test_matches_re_accepts_search_function",
+    "test_matches_re_accepts_match_function",
+    "test_matches_re_search_accepts_match_in_middle",
+    "test_matches_re_match_accepts_match_at_start",
+    "test_matches_re_accepts_precompiled_pattern_without_flags",
+    "test_matches_re_accepts_unicode_pattern",
+    "test_matches_re_accepts_special_regex_characters",
+    "test_matches_re_accepts_alternation",
+    "test_matches_re_accepts_anchored_pattern",
+    "test_matches_re_accepts_whitespace_pattern",
+    "test_matches_re_rejects_non_string_value",
+    "test_matches_re_validator_returns_none_on_success"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 175,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_matches_re_accepts_full_matching_string",
+    "test_matches_re_accepts_empty_string_with_empty_pattern",
+    "test_matches_re_accepts_precompiled_pattern",
+    "test_matches_re_accepts_string_pattern_with_case_insensitive_flag",
+    "test_matches_re_accepts_multiline_pattern_with_flags",
+    "test_matches_re_accepts_search_function",
+    "test_matches_re_accepts_match_function",
+    "test_matches_re_search_accepts_match_in_middle",
+    "test_matches_re_match_accepts_match_at_start",
+    "test_matches_re_rejects_invalid_function",
+    "test_matches_re_rejects_lambda_as_function",
+    "test_matches_re_rejects_flags_with_precompiled_pattern",
+    "test_matches_re_accepts_precompiled_pattern_without_flags",
+    "test_matches_re_rejects_invalid_regex_string",
+    "test_matches_re_rejects_invalid_regex_type",
+    "test_matches_re_rejects_none_pattern",
+    "test_matches_re_accepts_zero_flags_with_precompiled_pattern",
+    "test_matches_re_accepts_multiple_flags",
+    "test_matches_re_accepts_unicode_pattern",
+    "test_matches_re_accepts_special_regex_characters",
+    "test_matches_re_accepts_alternation",
+    "test_matches_re_accepts_anchored_pattern",
+    "test_matches_re_accepts_whitespace_pattern",
+    "test_matches_re_rejects_non_string_value",
+    "test_matches_re_accepts_integer_flags",
+    "test_matches_re_rejects_invalid_flags_type",
+    "test_matches_re_validator_returns_none_on_success"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 175,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_matches_re_accepts_full_matching_string",
+    "test_matches_re_accepts_empty_string_with_empty_pattern",
+    "test_matches_re_accepts_precompiled_pattern",
+    "test_matches_re_accepts_string_pattern_with_case_insensitive_flag",
+    "test_matches_re_accepts_multiline_pattern_with_flags",
+    "test_matches_re_accepts_search_function",
+    "test_matches_re_accepts_match_function",
+    "test_matches_re_search_accepts_match_in_middle",
+    "test_matches_re_match_accepts_match_at_start",
+    "test_matches_re_rejects_invalid_function",
+    "test_matches_re_rejects_lambda_as_function",
+    "test_matches_re_rejects_flags_with_precompiled_pattern",
+    "test_matches_re_accepts_precompiled_pattern_without_flags",
+    "test_matches_re_rejects_invalid_regex_string",
+    "test_matches_re_rejects_invalid_regex_type",
+    "test_matches_re_rejects_none_pattern",
+    "test_matches_re_accepts_zero_flags_with_precompiled_pattern",
+    "test_matches_re_accepts_multiple_flags",
+    "test_matches_re_accepts_unicode_pattern",
+    "test_matches_re_accepts_special_regex_characters",
+    "test_matches_re_accepts_alternation",
+    "test_matches_re_accepts_anchored_pattern",
+    "test_matches_re_accepts_whitespace_pattern",
+    "test_matches_re_rejects_non_string_value",
+    "test_matches_re_accepts_integer_flags",
+    "test_matches_re_rejects_invalid_flags_type",
+    "test_matches_re_validator_returns_none_on_success"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 176,
+   "desc": "\"'func' must be one of {}.\" -> \"XX'func' must be one of {}.XX\"",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 177,
+   "desc": "', ' -> 'XX, XX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "LCR",
+   "line": 178,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_matches_re_rejects_invalid_function",
+    "test_matches_re_rejects_lambda_as_function"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "LCR",
+   "line": 178,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_matches_re_rejects_invalid_function",
+    "test_matches_re_rejects_lambda_as_function"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 178,
+   "desc": "'None' -> 'XXNoneXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "COI",
+   "line": 183,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_matches_re_accepts_full_matching_string",
+    "test_matches_re_accepts_empty_string_with_empty_pattern",
+    "test_matches_re_accepts_string_pattern_with_case_insensitive_flag",
+    "test_matches_re_accepts_multiline_pattern_with_flags",
+    "test_matches_re_accepts_search_function",
+    "test_matches_re_accepts_match_function",
+    "test_matches_re_search_accepts_match_in_middle",
+    "test_matches_re_match_accepts_match_at_start",
+    "test_matches_re_rejects_flags_with_precompiled_pattern",
+    "test_matches_re_rejects_invalid_regex_string",
+    "test_matches_re_rejects_invalid_regex_type",
+    "test_matches_re_rejects_none_pattern",
+    "test_matches_re_accepts_multiple_flags",
+    "test_matches_re_accepts_unicode_pattern",
+    "test_matches_re_accepts_special_regex_characters",
+    "test_matches_re_accepts_alternation",
+    "test_matches_re_accepts_anchored_pattern",
+    "test_matches_re_accepts_whitespace_pattern",
+    "test_matches_re_rejects_non_string_value",
+    "test_matches_re_accepts_integer_flags",
+    "test_matches_re_validator_returns_none_on_success"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "COI",
+   "line": 184,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_matches_re_accepts_precompiled_pattern",
+    "test_matches_re_rejects_flags_with_precompiled_pattern",
+    "test_matches_re_accepts_precompiled_pattern_without_flags",
+    "test_matches_re_accepts_zero_flags_with_precompiled_pattern"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 185,
+   "desc": "\"'flags' can only be used with a string pattern; pass flags to re.compile() inst",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "COI",
+   "line": 191,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_matches_re_accepts_search_function",
+    "test_matches_re_accepts_match_function",
+    "test_matches_re_search_accepts_match_in_middle",
+    "test_matches_re_match_accepts_match_at_start"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 191,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": [
+    "test_matches_re_accepts_search_function",
+    "test_matches_re_accepts_match_function",
+    "test_matches_re_search_accepts_match_in_middle",
+    "test_matches_re_match_accepts_match_at_start"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "COI",
+   "line": 193,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_matches_re_accepts_multiline_pattern_with_flags",
+    "test_matches_re_accepts_search_function",
+    "test_matches_re_search_accepts_match_in_middle"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "ROR",
+   "line": 193,
+   "desc": "Is -> IsNot",
+   "status": "ok",
+   "killed_by": [
+    "test_matches_re_accepts_multiline_pattern_with_flags",
+    "test_matches_re_accepts_search_function",
+    "test_matches_re_search_accepts_match_in_middle"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "RVR",
+   "line": 198,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_matches_re_accepts_full_matching_string",
+    "test_matches_re_accepts_empty_string_with_empty_pattern",
+    "test_matches_re_accepts_precompiled_pattern",
+    "test_matches_re_accepts_string_pattern_with_case_insensitive_flag",
+    "test_matches_re_accepts_multiline_pattern_with_flags",
+    "test_matches_re_accepts_search_function",
+    "test_matches_re_accepts_match_function",
+    "test_matches_re_search_accepts_match_in_middle",
+    "test_matches_re_match_accepts_match_at_start",
+    "test_matches_re_accepts_precompiled_pattern_without_flags",
+    "test_matches_re_accepts_zero_flags_with_precompiled_pattern",
+    "test_matches_re_accepts_multiple_flags",
+    "test_matches_re_accepts_unicode_pattern",
+    "test_matches_re_accepts_special_regex_characters",
+    "test_matches_re_accepts_alternation",
+    "test_matches_re_accepts_anchored_pattern",
+    "test_matches_re_accepts_whitespace_pattern",
+    "test_matches_re_accepts_integer_flags",
+    "test_matches_re_validator_returns_none_on_success"
+   ]
+  }
+ ],
+ "mutants_generated": 17
+}

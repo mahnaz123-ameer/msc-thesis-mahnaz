@@ -724,3 +724,5 @@ from stage1 import router as stage1_router  # noqa: E402  (imported last: stage1
 app.include_router(stage1_router)
 from stage2 import router as stage2_router  # noqa: E402
 app.include_router(stage2_router)
+from stage3 import router as stage3_router  # noqa: E402
+app.include_router(stage3_router)

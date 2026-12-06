@@ -1,0 +1,279 @@
+{
+ "key": "8f74f780082ba92581a0bd09cdaee2699dea58df",
+ "module": "gemini/04_ecommerce_system/test_04_ecommerce_system__order__calculate_average_order_value.py",
+ "target": "04_ecommerce_system__order__calculate_average_order_value",
+ "target_file": "research_projects/04_ecommerce_system/order.py",
+ "function": "calculate_average_order_value",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_single_delivered_order": "passed",
+  "test_multiple_delivered_orders": "passed",
+  "test_mixed_order_statuses_only_includes_delivered": "passed",
+  "test_integer_totals_and_extra_fields": "passed",
+  "test_rounding_to_two_decimal_places": "passed",
+  "test_empty_orders_returns_zero": "passed",
+  "test_no_delivered_orders_returns_zero": "passed",
+  "test_delivered_orders_with_zero_totals": "passed",
+  "test_delivered_orders_with_negative_totals": "passed",
+  "test_status_is_case_sensitive": "passed",
+  "test_non_delivered_order_missing_total_is_ignored": "passed",
+  "test_invalid_orders_none_raises_attribute_error": "passed",
+  "test_invalid_orders_list_raises_attribute_error": "passed",
+  "test_order_missing_status_raises_key_error": "passed",
+  "test_delivered_order_missing_total_raises_key_error": "passed",
+  "test_non_subscriptable_order_entry_raises_type_error": "passed",
+  "test_non_numeric_total_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 106,
+   "desc": "'total' -> 'XXtotalXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_single_delivered_order",
+    "test_multiple_delivered_orders",
+    "test_mixed_order_statuses_only_includes_delivered",
+    "test_integer_totals_and_extra_fields",
+    "test_rounding_to_two_decimal_places",
+    "test_delivered_orders_with_zero_totals",
+    "test_delivered_orders_with_negative_totals",
+    "test_non_delivered_order_missing_total_is_ignored",
+    "test_non_numeric_total_raises_type_error"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 106,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_single_delivered_order",
+    "test_multiple_delivered_orders",
+    "test_mixed_order_statuses_only_includes_delivered",
+    "test_integer_totals_and_extra_fields",
+    "test_rounding_to_two_decimal_places",
+    "test_no_delivered_orders_returns_zero",
+    "test_delivered_orders_with_negative_totals",
+    "test_status_is_case_sensitive",
+    "test_non_delivered_order_missing_total_is_ignored",
+    "test_delivered_order_missing_total_raises_key_error",
+    "test_non_numeric_total_raises_type_error"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 106,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_mixed_order_statuses_only_includes_delivered",
+    "test_no_delivered_orders_returns_zero",
+    "test_status_is_case_sensitive"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 106,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_single_delivered_order",
+    "test_multiple_delivered_orders",
+    "test_mixed_order_statuses_only_includes_delivered",
+    "test_integer_totals_and_extra_fields",
+    "test_rounding_to_two_decimal_places",
+    "test_no_delivered_orders_returns_zero",
+    "test_delivered_orders_with_negative_totals",
+    "test_non_delivered_order_missing_total_is_ignored",
+    "test_delivered_order_missing_total_raises_key_error",
+    "test_non_numeric_total_raises_type_error"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 106,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_mixed_order_statuses_only_includes_delivered",
+    "test_no_delivered_orders_returns_zero",
+    "test_non_delivered_order_missing_total_is_ignored"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 106,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_single_delivered_order",
+    "test_multiple_delivered_orders",
+    "test_mixed_order_statuses_only_includes_delivered",
+    "test_integer_totals_and_extra_fields",
+    "test_rounding_to_two_decimal_places",
+    "test_no_delivered_orders_returns_zero",
+    "test_delivered_orders_with_negative_totals",
+    "test_status_is_case_sensitive",
+    "test_non_delivered_order_missing_total_is_ignored",
+    "test_delivered_order_missing_total_raises_key_error",
+    "test_non_numeric_total_raises_type_error"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 106,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_single_delivered_order",
+    "test_multiple_delivered_orders",
+    "test_mixed_order_statuses_only_includes_delivered",
+    "test_integer_totals_and_extra_fields",
+    "test_rounding_to_two_decimal_places",
+    "test_no_delivered_orders_returns_zero",
+    "test_delivered_orders_with_zero_totals",
+    "test_delivered_orders_with_negative_totals",
+    "test_status_is_case_sensitive",
+    "test_non_delivered_order_missing_total_is_ignored",
+    "test_non_numeric_total_raises_type_error"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 106,
+   "desc": "'delivered' -> 'XXdeliveredXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_single_delivered_order",
+    "test_multiple_delivered_orders",
+    "test_mixed_order_statuses_only_includes_delivered",
+    "test_integer_totals_and_extra_fields",
+    "test_rounding_to_two_decimal_places",
+    "test_delivered_orders_with_negative_totals",
+    "test_non_delivered_order_missing_total_is_ignored",
+    "test_delivered_order_missing_total_raises_key_error",
+    "test_non_numeric_total_raises_type_error"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "UOD",
+   "line": 107,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_single_delivered_order",
+    "test_multiple_delivered_orders",
+    "test_mixed_order_statuses_only_includes_delivered",
+    "test_integer_totals_and_extra_fields",
+    "test_rounding_to_two_decimal_places",
+    "test_empty_orders_returns_zero",
+    "test_no_delivered_orders_returns_zero",
+    "test_delivered_orders_with_negative_totals",
+    "test_status_is_case_sensitive",
+    "test_non_delivered_order_missing_total_is_ignored",
+    "test_non_numeric_total_raises_type_error"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "RVR",
+   "line": 108,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_orders_returns_zero",
+    "test_no_delivered_orders_returns_zero",
+    "test_status_is_case_sensitive"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 108,
+   "desc": "0.0 -> 1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_orders_returns_zero",
+    "test_no_delivered_orders_returns_zero",
+    "test_status_is_case_sensitive"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 108,
+   "desc": "0.0 -> -1.0",
+   "status": "ok",
+   "killed_by": [
+    "test_empty_orders_returns_zero",
+    "test_no_delivered_orders_returns_zero",
+    "test_status_is_case_sensitive"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "RVR",
+   "line": 109,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_single_delivered_order",
+    "test_multiple_delivered_orders",
+    "test_mixed_order_statuses_only_includes_delivered",
+    "test_integer_totals_and_extra_fields",
+    "test_rounding_to_two_decimal_places",
+    "test_delivered_orders_with_zero_totals",
+    "test_delivered_orders_with_negative_totals",
+    "test_non_delivered_order_missing_total_is_ignored",
+    "test_non_numeric_total_raises_type_error"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "AOR",
+   "line": 109,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_multiple_delivered_orders",
+    "test_mixed_order_statuses_only_includes_delivered",
+    "test_integer_totals_and_extra_fields",
+    "test_rounding_to_two_decimal_places",
+    "test_delivered_orders_with_negative_totals"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 109,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_rounding_to_two_decimal_places"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 109,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_single_delivered_order",
+    "test_rounding_to_two_decimal_places"
+   ]
+  }
+ ],
+ "mutants_generated": 16
+}

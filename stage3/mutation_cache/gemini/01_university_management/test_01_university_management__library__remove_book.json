@@ -1,0 +1,234 @@
+{
+ "key": "3b9cf6810ee12ea64c0f8499256a10d3c148bfae",
+ "module": "gemini/01_university_management/test_01_university_management__library__remove_book.py",
+ "target": "01_university_management__library__remove_book",
+ "target_file": "research_projects/01_university_management/library.py",
+ "function": "remove_book",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_remove_book_success": "passed",
+  "test_remove_book_not_found": "passed",
+  "test_remove_book_active_borrows": "passed",
+  "test_remove_book_multiple_active_borrows": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 26,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_remove_book_success",
+    "test_remove_book_not_found",
+    "test_remove_book_active_borrows",
+    "test_remove_book_multiple_active_borrows"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 26,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_remove_book_success",
+    "test_remove_book_not_found",
+    "test_remove_book_active_borrows",
+    "test_remove_book_multiple_active_borrows"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 27,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_remove_book_not_found"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 27,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_remove_book_not_found"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 27,
+   "desc": "'Book not found' -> 'XXBook not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_remove_book_not_found"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 28,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_remove_book_success",
+    "test_remove_book_active_borrows",
+    "test_remove_book_multiple_active_borrows"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 28,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_remove_book_active_borrows",
+    "test_remove_book_multiple_active_borrows"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 28,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_remove_book_success",
+    "test_remove_book_active_borrows",
+    "test_remove_book_multiple_active_borrows"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 28,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_remove_book_success"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 28,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_remove_book_success",
+    "test_remove_book_active_borrows",
+    "test_remove_book_multiple_active_borrows"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 28,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 28,
+   "desc": "'borrowed' -> 'XXborrowedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_remove_book_success",
+    "test_remove_book_active_borrows",
+    "test_remove_book_multiple_active_borrows"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 28,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_remove_book_active_borrows"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 28,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_remove_book_success"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "RVR",
+   "line": 29,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_remove_book_active_borrows",
+    "test_remove_book_multiple_active_borrows"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 29,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_remove_book_active_borrows",
+    "test_remove_book_multiple_active_borrows"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 29,
+   "desc": "'Cannot remove book with active borrows' -> 'XXCannot remove book with active bo",
+   "status": "ok",
+   "killed_by": [
+    "test_remove_book_active_borrows",
+    "test_remove_book_multiple_active_borrows"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "RVR",
+   "line": 31,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_remove_book_success"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 31,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_remove_book_success"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 31,
+   "desc": "'Book removed' -> 'XXBook removedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_remove_book_success"
+   ]
+  }
+ ],
+ "mutants_generated": 20
+}

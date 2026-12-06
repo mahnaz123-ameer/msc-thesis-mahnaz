@@ -1,0 +1,114 @@
+{
+ "key": "7139be3c92bac430b05f2860750b4a9ccc2e5a33",
+ "module": "chatgpt/05_ride_sharing/test_05_ride_sharing__ride__is_ride_active.py",
+ "target": "05_ride_sharing__ride__is_ride_active",
+ "target_file": "research_projects/05_ride_sharing/ride.py",
+ "function": "is_ride_active",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_is_ride_active_case_1": "passed",
+  "test_is_ride_active_case_2": "passed",
+  "test_is_ride_active_case_3": "passed",
+  "test_is_ride_active_case_4": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 119,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_is_ride_active_case_2",
+    "test_is_ride_active_case_3",
+    "test_is_ride_active_case_4"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 119,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_is_ride_active_case_2",
+    "test_is_ride_active_case_3",
+    "test_is_ride_active_case_4"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 120,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_is_ride_active_case_2",
+    "test_is_ride_active_case_3",
+    "test_is_ride_active_case_4"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 120,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 121,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_is_ride_active_case_1"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 121,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 121,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_is_ride_active_case_1"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 121,
+   "desc": "'requested' -> 'XXrequestedXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 121,
+   "desc": "'accepted' -> 'XXacceptedXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 121,
+   "desc": "'in_progress' -> 'XXin_progressXX'",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 10
+}

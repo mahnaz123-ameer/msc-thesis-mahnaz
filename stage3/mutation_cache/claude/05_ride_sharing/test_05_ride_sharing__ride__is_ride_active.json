@@ -1,0 +1,179 @@
+{
+ "key": "cd16e499071285f98416c37180745577575997c7",
+ "module": "claude/05_ride_sharing/test_05_ride_sharing__ride__is_ride_active.py",
+ "target": "05_ride_sharing__ride__is_ride_active",
+ "target_file": "research_projects/05_ride_sharing/ride.py",
+ "function": "is_ride_active",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_active_statuses_return_true[0]": "passed",
+  "test_active_statuses_return_true[1]": "passed",
+  "test_active_statuses_return_true[2]": "passed",
+  "test_inactive_statuses_return_false[0]": "passed",
+  "test_inactive_statuses_return_false[1]": "passed",
+  "test_inactive_statuses_return_false[2]": "passed",
+  "test_inactive_statuses_return_false[3]": "passed",
+  "test_status_is_case_sensitive": "passed",
+  "test_status_with_whitespace_is_inactive": "passed",
+  "test_none_status_is_inactive": "passed",
+  "test_unknown_ride_returns_false": "passed",
+  "test_empty_rides_returns_false": "passed",
+  "test_only_target_ride_is_checked": "passed",
+  "test_missing_status_key_raises_key_error": "passed",
+  "test_none_rides_raises_type_error": "passed",
+  "test_unhashable_status_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 119,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_active_statuses_return_true[0]",
+    "test_active_statuses_return_true[1]",
+    "test_active_statuses_return_true[2]",
+    "test_unknown_ride_returns_false",
+    "test_empty_rides_returns_false",
+    "test_only_target_ride_is_checked",
+    "test_missing_status_key_raises_key_error"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 119,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_active_statuses_return_true[0]",
+    "test_active_statuses_return_true[1]",
+    "test_active_statuses_return_true[2]",
+    "test_unknown_ride_returns_false",
+    "test_empty_rides_returns_false",
+    "test_only_target_ride_is_checked",
+    "test_missing_status_key_raises_key_error"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 120,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_ride_returns_false",
+    "test_empty_rides_returns_false"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 120,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_unknown_ride_returns_false",
+    "test_empty_rides_returns_false"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 121,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_active_statuses_return_true[0]",
+    "test_active_statuses_return_true[1]",
+    "test_active_statuses_return_true[2]",
+    "test_inactive_statuses_return_false[0]",
+    "test_inactive_statuses_return_false[1]",
+    "test_inactive_statuses_return_false[2]",
+    "test_inactive_statuses_return_false[3]",
+    "test_status_is_case_sensitive",
+    "test_status_with_whitespace_is_inactive",
+    "test_none_status_is_inactive",
+    "test_only_target_ride_is_checked",
+    "test_missing_status_key_raises_key_error",
+    "test_unhashable_status_raises_type_error"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 121,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_active_statuses_return_true[0]",
+    "test_active_statuses_return_true[1]",
+    "test_active_statuses_return_true[2]",
+    "test_inactive_statuses_return_false[0]",
+    "test_inactive_statuses_return_false[1]",
+    "test_inactive_statuses_return_false[2]",
+    "test_inactive_statuses_return_false[3]",
+    "test_status_is_case_sensitive",
+    "test_status_with_whitespace_is_inactive",
+    "test_none_status_is_inactive",
+    "test_only_target_ride_is_checked",
+    "test_unhashable_status_raises_type_error"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 121,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_active_statuses_return_true[0]",
+    "test_active_statuses_return_true[1]",
+    "test_active_statuses_return_true[2]",
+    "test_inactive_statuses_return_false[0]",
+    "test_inactive_statuses_return_false[1]",
+    "test_inactive_statuses_return_false[2]",
+    "test_inactive_statuses_return_false[3]",
+    "test_status_is_case_sensitive",
+    "test_status_with_whitespace_is_inactive",
+    "test_none_status_is_inactive",
+    "test_only_target_ride_is_checked",
+    "test_unhashable_status_raises_type_error"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 121,
+   "desc": "'requested' -> 'XXrequestedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_active_statuses_return_true[0]"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 121,
+   "desc": "'accepted' -> 'XXacceptedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_active_statuses_return_true[1]"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 121,
+   "desc": "'in_progress' -> 'XXin_progressXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_active_statuses_return_true[2]",
+    "test_only_target_ride_is_checked"
+   ]
+  }
+ ],
+ "mutants_generated": 10
+}

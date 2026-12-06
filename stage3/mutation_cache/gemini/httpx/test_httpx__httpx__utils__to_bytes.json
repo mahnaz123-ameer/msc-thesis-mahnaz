@@ -1,0 +1,63 @@
+{
+ "key": "f626f1ce6de86ccafc1ffafa3106d945810573fe",
+ "module": "gemini/httpx/test_httpx__httpx__utils__to_bytes.py",
+ "target": "httpx__httpx._utils__to_bytes",
+ "target_file": "research_projects/httpx/httpx/_utils.py",
+ "function": "to_bytes",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_to_bytes_with_str": "passed",
+  "test_to_bytes_with_bytes": "passed",
+  "test_to_bytes_with_unicode_str": "passed",
+  "test_to_bytes_with_custom_encoding": "passed",
+  "test_to_bytes_empty_str": "passed",
+  "test_to_bytes_empty_bytes": "passed",
+  "test_to_bytes_invalid_type": "failed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 79,
+   "desc": "'utf-8' -> 'XXutf-8XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_to_bytes_with_str",
+    "test_to_bytes_with_unicode_str",
+    "test_to_bytes_empty_str"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "RVR",
+   "line": 80,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_to_bytes_with_str",
+    "test_to_bytes_with_bytes",
+    "test_to_bytes_with_unicode_str",
+    "test_to_bytes_with_custom_encoding",
+    "test_to_bytes_empty_str",
+    "test_to_bytes_empty_bytes"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 80,
+   "desc": "negate IfExp condition",
+   "status": "ok",
+   "killed_by": [
+    "test_to_bytes_with_str",
+    "test_to_bytes_with_bytes",
+    "test_to_bytes_with_unicode_str",
+    "test_to_bytes_with_custom_encoding",
+    "test_to_bytes_empty_str",
+    "test_to_bytes_empty_bytes"
+   ]
+  }
+ ],
+ "mutants_generated": 3
+}

@@ -1,0 +1,234 @@
+{
+ "key": "9938b797469fde79c52faebaccd80c0c00a7e9ab",
+ "module": "gemini/04_ecommerce_system/test_04_ecommerce_system__promotions__calculate_loyalty_points.py",
+ "target": "04_ecommerce_system__promotions__calculate_loyalty_points",
+ "target_file": "research_projects/04_ecommerce_system/promotions.py",
+ "function": "calculate_loyalty_points",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_zero_order_total": "passed",
+  "test_negative_order_total": "passed",
+  "test_order_total_below_100": "passed",
+  "test_order_total_exact_100": "passed",
+  "test_order_total_multiple_of_100": "passed",
+  "test_order_total_with_fraction": "passed",
+  "test_custom_points_per_100": "passed",
+  "test_zero_points_per_100": "passed",
+  "test_negative_points_per_100": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 117,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_order_total_exact_100",
+    "test_order_total_multiple_of_100",
+    "test_order_total_with_fraction"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 117,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_order_total_exact_100",
+    "test_order_total_multiple_of_100",
+    "test_order_total_with_fraction"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "COI",
+   "line": 119,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_order_total_exact_100",
+    "test_order_total_multiple_of_100",
+    "test_order_total_with_fraction",
+    "test_custom_points_per_100",
+    "test_negative_points_per_100"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 119,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 119,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_order_total_exact_100",
+    "test_order_total_multiple_of_100",
+    "test_order_total_with_fraction",
+    "test_custom_points_per_100",
+    "test_negative_points_per_100"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 119,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_order_total_exact_100",
+    "test_order_total_multiple_of_100",
+    "test_order_total_with_fraction",
+    "test_custom_points_per_100",
+    "test_negative_points_per_100"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 119,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 119,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_order_total_exact_100",
+    "test_order_total_multiple_of_100",
+    "test_order_total_with_fraction",
+    "test_custom_points_per_100",
+    "test_negative_points_per_100"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 119,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 119,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "RVR",
+   "line": 120,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_order_total",
+    "test_negative_order_total"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 120,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_order_total",
+    "test_negative_order_total"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 120,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_order_total",
+    "test_negative_order_total"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "RVR",
+   "line": 121,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_order_total_below_100",
+    "test_order_total_exact_100",
+    "test_order_total_multiple_of_100",
+    "test_order_total_with_fraction",
+    "test_custom_points_per_100",
+    "test_zero_points_per_100",
+    "test_negative_points_per_100"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "AOR",
+   "line": 121,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_custom_points_per_100",
+    "test_zero_points_per_100",
+    "test_negative_points_per_100"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "AOR",
+   "line": 121,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_order_total_below_100",
+    "test_order_total_exact_100",
+    "test_order_total_multiple_of_100",
+    "test_order_total_with_fraction",
+    "test_custom_points_per_100",
+    "test_negative_points_per_100"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 121,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_order_total_exact_100",
+    "test_order_total_multiple_of_100",
+    "test_custom_points_per_100",
+    "test_negative_points_per_100"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 121,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_order_total_below_100"
+   ]
+  }
+ ],
+ "mutants_generated": 18
+}

@@ -1,0 +1,509 @@
+{
+ "key": "98f5b39502a5cd14135891d2a1b42bc09825aeb5",
+ "module": "claude/05_ride_sharing/test_05_ride_sharing__safety__calculate_safety_score.py",
+ "target": "05_ride_sharing__safety__calculate_safety_score",
+ "target_file": "research_projects/05_ride_sharing/safety.py",
+ "function": "calculate_safety_score",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_perfect_record_scores_100": "passed",
+  "test_one_sos_in_100_rides": "passed",
+  "test_one_deviation_in_100_rides": "passed",
+  "test_sos_and_deviation_combined": "passed",
+  "test_small_rates_with_many_rides": "passed",
+  "test_rounding_to_two_decimals": "passed",
+  "test_rounding_non_trivial": "passed",
+  "test_score_clamped_at_zero": "passed",
+  "test_score_exactly_zero": "passed",
+  "test_score_clamped_at_100_for_negative_counts": "passed",
+  "test_zero_rides_returns_100": "passed",
+  "test_negative_rides_returns_100": "passed",
+  "test_score_within_bounds": "passed",
+  "test_none_total_rides_raises_type_error": "passed",
+  "test_none_sos_count_raises_type_error": "passed",
+  "test_string_deviation_count_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 79,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_one_sos_in_100_rides",
+    "test_one_deviation_in_100_rides",
+    "test_sos_and_deviation_combined",
+    "test_small_rates_with_many_rides",
+    "test_rounding_to_two_decimals",
+    "test_rounding_non_trivial",
+    "test_score_clamped_at_zero",
+    "test_score_exactly_zero",
+    "test_zero_rides_returns_100",
+    "test_none_sos_count_raises_type_error",
+    "test_string_deviation_count_raises_type_error"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 79,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_rides_returns_100"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 79,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_one_sos_in_100_rides",
+    "test_one_deviation_in_100_rides",
+    "test_sos_and_deviation_combined",
+    "test_small_rates_with_many_rides",
+    "test_rounding_to_two_decimals",
+    "test_rounding_non_trivial",
+    "test_score_clamped_at_zero",
+    "test_score_exactly_zero",
+    "test_zero_rides_returns_100",
+    "test_none_sos_count_raises_type_error",
+    "test_string_deviation_count_raises_type_error"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 79,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_one_sos_in_100_rides",
+    "test_one_deviation_in_100_rides",
+    "test_sos_and_deviation_combined",
+    "test_small_rates_with_many_rides",
+    "test_rounding_to_two_decimals",
+    "test_rounding_non_trivial",
+    "test_score_clamped_at_zero",
+    "test_score_exactly_zero",
+    "test_none_sos_count_raises_type_error",
+    "test_string_deviation_count_raises_type_error"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 79,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 79,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_one_sos_in_100_rides",
+    "test_one_deviation_in_100_rides",
+    "test_sos_and_deviation_combined",
+    "test_small_rates_with_many_rides",
+    "test_rounding_to_two_decimals",
+    "test_rounding_non_trivial",
+    "test_score_clamped_at_zero",
+    "test_score_exactly_zero",
+    "test_zero_rides_returns_100",
+    "test_none_total_rides_raises_type_error",
+    "test_none_sos_count_raises_type_error",
+    "test_string_deviation_count_raises_type_error"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 79,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 79,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_rides_returns_100"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "RVR",
+   "line": 80,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_rides_returns_100",
+    "test_negative_rides_returns_100"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 80,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_rides_returns_100",
+    "test_negative_rides_returns_100"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 80,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_rides_returns_100",
+    "test_negative_rides_returns_100"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "AOR",
+   "line": 81,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_one_sos_in_100_rides",
+    "test_sos_and_deviation_combined",
+    "test_small_rates_with_many_rides",
+    "test_rounding_non_trivial"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "AOR",
+   "line": 82,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_one_deviation_in_100_rides",
+    "test_sos_and_deviation_combined",
+    "test_small_rates_with_many_rides",
+    "test_rounding_to_two_decimals"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "AOR",
+   "line": 83,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_one_deviation_in_100_rides",
+    "test_sos_and_deviation_combined",
+    "test_small_rates_with_many_rides",
+    "test_rounding_to_two_decimals"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "AOR",
+   "line": 83,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_one_sos_in_100_rides",
+    "test_sos_and_deviation_combined",
+    "test_small_rates_with_many_rides",
+    "test_rounding_non_trivial",
+    "test_score_clamped_at_zero",
+    "test_score_exactly_zero",
+    "test_score_clamped_at_100_for_negative_counts"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 83,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_one_sos_in_100_rides",
+    "test_one_deviation_in_100_rides",
+    "test_sos_and_deviation_combined",
+    "test_small_rates_with_many_rides",
+    "test_rounding_to_two_decimals",
+    "test_rounding_non_trivial",
+    "test_score_exactly_zero"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 83,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_perfect_record_scores_100",
+    "test_one_sos_in_100_rides",
+    "test_one_deviation_in_100_rides",
+    "test_sos_and_deviation_combined",
+    "test_small_rates_with_many_rides",
+    "test_rounding_to_two_decimals",
+    "test_rounding_non_trivial"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "AOR",
+   "line": 83,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_one_sos_in_100_rides",
+    "test_sos_and_deviation_combined",
+    "test_small_rates_with_many_rides",
+    "test_rounding_non_trivial",
+    "test_score_exactly_zero"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "AOR",
+   "line": 83,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_one_sos_in_100_rides",
+    "test_sos_and_deviation_combined",
+    "test_small_rates_with_many_rides",
+    "test_rounding_non_trivial",
+    "test_score_exactly_zero"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 83,
+   "desc": "50 -> 51",
+   "status": "ok",
+   "killed_by": [
+    "test_one_sos_in_100_rides",
+    "test_sos_and_deviation_combined",
+    "test_small_rates_with_many_rides",
+    "test_rounding_non_trivial"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 83,
+   "desc": "50 -> 49",
+   "status": "ok",
+   "killed_by": [
+    "test_one_sos_in_100_rides",
+    "test_sos_and_deviation_combined",
+    "test_small_rates_with_many_rides",
+    "test_rounding_non_trivial",
+    "test_score_exactly_zero"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 83,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_one_sos_in_100_rides",
+    "test_sos_and_deviation_combined",
+    "test_small_rates_with_many_rides",
+    "test_rounding_non_trivial"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 83,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_one_sos_in_100_rides",
+    "test_sos_and_deviation_combined",
+    "test_small_rates_with_many_rides",
+    "test_rounding_non_trivial",
+    "test_score_exactly_zero"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "AOR",
+   "line": 83,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_one_deviation_in_100_rides",
+    "test_sos_and_deviation_combined",
+    "test_small_rates_with_many_rides",
+    "test_rounding_to_two_decimals"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "AOR",
+   "line": 83,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_one_deviation_in_100_rides",
+    "test_sos_and_deviation_combined",
+    "test_small_rates_with_many_rides",
+    "test_rounding_to_two_decimals"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 83,
+   "desc": "30 -> 31",
+   "status": "ok",
+   "killed_by": [
+    "test_one_deviation_in_100_rides",
+    "test_sos_and_deviation_combined",
+    "test_small_rates_with_many_rides",
+    "test_rounding_to_two_decimals"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 83,
+   "desc": "30 -> 29",
+   "status": "ok",
+   "killed_by": [
+    "test_one_deviation_in_100_rides",
+    "test_sos_and_deviation_combined",
+    "test_small_rates_with_many_rides",
+    "test_rounding_to_two_decimals"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 83,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_one_deviation_in_100_rides",
+    "test_sos_and_deviation_combined",
+    "test_small_rates_with_many_rides",
+    "test_rounding_to_two_decimals"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 83,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_one_deviation_in_100_rides",
+    "test_sos_and_deviation_combined",
+    "test_small_rates_with_many_rides",
+    "test_rounding_to_two_decimals"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "RVR",
+   "line": 84,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_perfect_record_scores_100",
+    "test_one_sos_in_100_rides",
+    "test_one_deviation_in_100_rides",
+    "test_sos_and_deviation_combined",
+    "test_small_rates_with_many_rides",
+    "test_rounding_to_two_decimals",
+    "test_rounding_non_trivial",
+    "test_score_clamped_at_zero",
+    "test_score_exactly_zero",
+    "test_score_clamped_at_100_for_negative_counts",
+    "test_score_within_bounds"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "CRP",
+   "line": 84,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_score_clamped_at_zero",
+    "test_score_exactly_zero"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "CRP",
+   "line": 84,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_score_clamped_at_zero",
+    "test_score_within_bounds"
+   ]
+  },
+  {
+   "id": "m032",
+   "op": "CRP",
+   "line": 84,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_score_clamped_at_100_for_negative_counts"
+   ]
+  },
+  {
+   "id": "m033",
+   "op": "CRP",
+   "line": 84,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_perfect_record_scores_100",
+    "test_score_clamped_at_100_for_negative_counts"
+   ]
+  },
+  {
+   "id": "m034",
+   "op": "CRP",
+   "line": 84,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_rounding_non_trivial"
+   ]
+  },
+  {
+   "id": "m035",
+   "op": "CRP",
+   "line": 84,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_rounding_non_trivial"
+   ]
+  }
+ ],
+ "mutants_generated": 36
+}

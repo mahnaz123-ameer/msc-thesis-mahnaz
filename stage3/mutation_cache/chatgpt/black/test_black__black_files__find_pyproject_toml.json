@@ -1,0 +1,112 @@
+{
+ "key": "8046f11754608074638bbd61db7bf51208aa44d9",
+ "module": "chatgpt/black/test_black__black_files__find_pyproject_toml.py",
+ "target": "black__black.files__find_pyproject_toml",
+ "target_file": "research_projects/black/src/black/files.py",
+ "function": "find_pyproject_toml",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_find_pyproject_toml_01_normal_example": "passed",
+  "test_find_pyproject_toml_02_example_path_search_start": "passed",
+  "test_find_pyproject_toml_03_empty_list_path_search_start": "passed",
+  "test_find_pyproject_toml_04_list_of_numbers_path_search_start": "passed",
+  "test_find_pyproject_toml_05_list_of_texts_path_search_start": "passed",
+  "test_find_pyproject_toml_06_none_input_path_search_start": "passed",
+  "test_find_pyproject_toml_07_single_element_path_search_start": "passed",
+  "test_find_pyproject_toml_08_duplicate_elements_path_search_start": "passed",
+  "test_find_pyproject_toml_09_sample_file_stdin_filename": "passed",
+  "test_find_pyproject_toml_10_sample_file_stdin_filename": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 115,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 115,
+   "desc": "IsNot -> Is",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m002",
+   "op": "AOR",
+   "line": 116,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_find_pyproject_toml_01_normal_example",
+    "test_find_pyproject_toml_02_example_path_search_start",
+    "test_find_pyproject_toml_03_empty_list_path_search_start",
+    "test_find_pyproject_toml_05_list_of_texts_path_search_start",
+    "test_find_pyproject_toml_06_none_input_path_search_start",
+    "test_find_pyproject_toml_09_sample_file_stdin_filename",
+    "test_find_pyproject_toml_10_sample_file_stdin_filename"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 116,
+   "desc": "'pyproject.toml' -> 'XXpyproject.tomlXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "COI",
+   "line": 117,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_find_pyproject_toml_01_normal_example",
+    "test_find_pyproject_toml_02_example_path_search_start",
+    "test_find_pyproject_toml_03_empty_list_path_search_start",
+    "test_find_pyproject_toml_05_list_of_texts_path_search_start",
+    "test_find_pyproject_toml_06_none_input_path_search_start",
+    "test_find_pyproject_toml_09_sample_file_stdin_filename",
+    "test_find_pyproject_toml_10_sample_file_stdin_filename"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "RVR",
+   "line": 118,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "RVR",
+   "line": 122,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "COI",
+   "line": 123,
+   "desc": "negate IfExp condition",
+   "status": "ok",
+   "killed_by": [
+    "test_find_pyproject_toml_01_normal_example",
+    "test_find_pyproject_toml_02_example_path_search_start",
+    "test_find_pyproject_toml_03_empty_list_path_search_start",
+    "test_find_pyproject_toml_05_list_of_texts_path_search_start",
+    "test_find_pyproject_toml_06_none_input_path_search_start",
+    "test_find_pyproject_toml_09_sample_file_stdin_filename",
+    "test_find_pyproject_toml_10_sample_file_stdin_filename"
+   ]
+  }
+ ],
+ "mutants_generated": 8
+}

@@ -1,0 +1,154 @@
+{
+ "key": "752375543620b6340f7fdc6508db5557c7ae235c",
+ "module": "gemini/05_ride_sharing/test_05_ride_sharing__driver__calculate_driver_incentive.py",
+ "target": "05_ride_sharing__driver__calculate_driver_incentive",
+ "target_file": "research_projects/05_ride_sharing/driver.py",
+ "function": "calculate_driver_incentive",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_incentive_below_target": "passed",
+  "test_incentive_equal_to_target": "passed",
+  "test_incentive_above_target": "passed",
+  "test_incentive_zero_target_and_rides": "passed",
+  "test_incentive_zero_rides_nonzero_target": "passed",
+  "test_incentive_negative_rides_raises_or_returns_zero": "passed",
+  "test_incentive_zero_bonus": "passed",
+  "test_incentive_negative_bonus": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 105,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_incentive_below_target",
+    "test_incentive_equal_to_target",
+    "test_incentive_above_target",
+    "test_incentive_zero_target_and_rides",
+    "test_incentive_zero_rides_nonzero_target",
+    "test_incentive_negative_rides_raises_or_returns_zero",
+    "test_incentive_negative_bonus"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 105,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_incentive_equal_to_target",
+    "test_incentive_zero_target_and_rides"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 105,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_incentive_below_target",
+    "test_incentive_above_target",
+    "test_incentive_zero_rides_nonzero_target",
+    "test_incentive_negative_rides_raises_or_returns_zero",
+    "test_incentive_negative_bonus"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 105,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_incentive_below_target",
+    "test_incentive_equal_to_target",
+    "test_incentive_above_target",
+    "test_incentive_zero_target_and_rides",
+    "test_incentive_zero_rides_nonzero_target",
+    "test_incentive_negative_rides_raises_or_returns_zero",
+    "test_incentive_negative_bonus"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 105,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_incentive_below_target",
+    "test_incentive_equal_to_target",
+    "test_incentive_zero_target_and_rides",
+    "test_incentive_zero_rides_nonzero_target",
+    "test_incentive_negative_rides_raises_or_returns_zero"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 105,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_incentive_above_target",
+    "test_incentive_negative_bonus"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "RVR",
+   "line": 106,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_incentive_below_target",
+    "test_incentive_zero_rides_nonzero_target",
+    "test_incentive_negative_rides_raises_or_returns_zero"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 106,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_incentive_below_target",
+    "test_incentive_zero_rides_nonzero_target",
+    "test_incentive_negative_rides_raises_or_returns_zero"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 106,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_incentive_below_target",
+    "test_incentive_zero_rides_nonzero_target",
+    "test_incentive_negative_rides_raises_or_returns_zero"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "RVR",
+   "line": 107,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_incentive_equal_to_target",
+    "test_incentive_above_target",
+    "test_incentive_zero_target_and_rides",
+    "test_incentive_zero_bonus",
+    "test_incentive_negative_bonus"
+   ]
+  }
+ ],
+ "mutants_generated": 10
+}

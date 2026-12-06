@@ -1,0 +1,281 @@
+{
+ "key": "953eb8aca1fc4e6064d11e081fe9a8a9592a8b02",
+ "module": "gemini/01_university_management/test_01_university_management__fees__get_outstanding_fee.py",
+ "target": "01_university_management__fees__get_outstanding_fee",
+ "target_file": "research_projects/01_university_management/fees.py",
+ "function": "get_outstanding_fee",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_normal_case_partial_payment": "passed",
+  "test_normal_case_full_payment": "passed",
+  "test_edge_case_zero_total_fee": "passed",
+  "test_edge_case_overpayment": "passed",
+  "test_floating_point_rounding": "passed",
+  "test_invalid_input_negative_total_fee": "passed",
+  "test_invalid_input_negative_amount_paid": "passed",
+  "test_invalid_input_both_negative": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 66,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_partial_payment",
+    "test_normal_case_full_payment",
+    "test_edge_case_zero_total_fee",
+    "test_edge_case_overpayment",
+    "test_floating_point_rounding",
+    "test_invalid_input_negative_total_fee",
+    "test_invalid_input_negative_amount_paid",
+    "test_invalid_input_both_negative"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 66,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_input_negative_total_fee",
+    "test_invalid_input_negative_amount_paid"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 66,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_edge_case_zero_total_fee"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 66,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_partial_payment",
+    "test_normal_case_full_payment",
+    "test_edge_case_overpayment",
+    "test_floating_point_rounding",
+    "test_invalid_input_negative_total_fee"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 66,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_partial_payment",
+    "test_normal_case_full_payment",
+    "test_edge_case_zero_total_fee",
+    "test_edge_case_overpayment",
+    "test_floating_point_rounding",
+    "test_invalid_input_negative_total_fee"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 66,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_edge_case_zero_total_fee",
+    "test_invalid_input_negative_total_fee"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 66,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_partial_payment",
+    "test_normal_case_full_payment",
+    "test_edge_case_overpayment",
+    "test_floating_point_rounding"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 66,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_edge_case_zero_total_fee"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 66,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 66,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_edge_case_zero_total_fee"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 66,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_partial_payment",
+    "test_normal_case_full_payment",
+    "test_edge_case_overpayment",
+    "test_floating_point_rounding",
+    "test_invalid_input_negative_amount_paid"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 66,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_partial_payment",
+    "test_normal_case_full_payment",
+    "test_edge_case_zero_total_fee",
+    "test_edge_case_overpayment",
+    "test_floating_point_rounding",
+    "test_invalid_input_negative_amount_paid"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 66,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_edge_case_zero_total_fee",
+    "test_invalid_input_negative_amount_paid"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 66,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_partial_payment",
+    "test_normal_case_full_payment",
+    "test_edge_case_overpayment",
+    "test_floating_point_rounding"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 66,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_edge_case_zero_total_fee"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 66,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m016",
+   "op": "RVR",
+   "line": 68,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_partial_payment",
+    "test_normal_case_full_payment",
+    "test_edge_case_zero_total_fee",
+    "test_edge_case_overpayment",
+    "test_floating_point_rounding"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 68,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_full_payment",
+    "test_edge_case_zero_total_fee",
+    "test_edge_case_overpayment"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 68,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_edge_case_overpayment"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "AOR",
+   "line": 68,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_normal_case_partial_payment",
+    "test_normal_case_full_payment",
+    "test_edge_case_overpayment",
+    "test_floating_point_rounding"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 68,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_floating_point_rounding"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 68,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_floating_point_rounding"
+   ]
+  }
+ ],
+ "mutants_generated": 22
+}

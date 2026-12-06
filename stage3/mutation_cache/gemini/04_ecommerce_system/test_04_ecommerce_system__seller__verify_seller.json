@@ -1,0 +1,137 @@
+{
+ "key": "b6a0d0dd7af8c5f70d4092566cef9898e49213c8",
+ "module": "gemini/04_ecommerce_system/test_04_ecommerce_system__seller__verify_seller.py",
+ "target": "04_ecommerce_system__seller__verify_seller",
+ "target_file": "research_projects/04_ecommerce_system/seller.py",
+ "function": "verify_seller",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_verify_seller_success": "passed",
+  "test_verify_seller_already_verified": "passed",
+  "test_verify_seller_not_found": "passed",
+  "test_verify_seller_empty_dictionary": "passed",
+  "test_verify_seller_none_id": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 24,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_verify_seller_success",
+    "test_verify_seller_already_verified",
+    "test_verify_seller_not_found",
+    "test_verify_seller_empty_dictionary",
+    "test_verify_seller_none_id"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 24,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_verify_seller_success",
+    "test_verify_seller_already_verified",
+    "test_verify_seller_not_found",
+    "test_verify_seller_empty_dictionary",
+    "test_verify_seller_none_id"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 25,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_verify_seller_not_found",
+    "test_verify_seller_empty_dictionary",
+    "test_verify_seller_none_id"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 25,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_verify_seller_not_found",
+    "test_verify_seller_empty_dictionary",
+    "test_verify_seller_none_id"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 25,
+   "desc": "'Seller not found' -> 'XXSeller not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_verify_seller_not_found",
+    "test_verify_seller_empty_dictionary",
+    "test_verify_seller_none_id"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 26,
+   "desc": "'verified' -> 'XXverifiedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_verify_seller_success"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "CRP",
+   "line": 26,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_verify_seller_success",
+    "test_verify_seller_already_verified"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 27,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_verify_seller_success",
+    "test_verify_seller_already_verified"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 27,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_verify_seller_success",
+    "test_verify_seller_already_verified"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 27,
+   "desc": "'Seller verified' -> 'XXSeller verifiedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_verify_seller_success",
+    "test_verify_seller_already_verified"
+   ]
+  }
+ ],
+ "mutants_generated": 10
+}

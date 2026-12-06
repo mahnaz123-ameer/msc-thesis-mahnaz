@@ -1,0 +1,160 @@
+{
+ "key": "86346f71e8b3d0e002aeb869370c47c5260c8e98",
+ "module": "gemini/black/test_black__black_nodes__make_simple_prefix.py",
+ "target": "black__black.nodes__make_simple_prefix",
+ "target_file": "research_projects/black/src/black/nodes.py",
+ "function": "make_simple_prefix",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_make_simple_prefix_normal": "passed",
+  "test_make_simple_prefix_custom_empty_line": "passed",
+  "test_make_simple_prefix_form_feed": "passed",
+  "test_make_simple_prefix_edge_cases": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 441,
+   "desc": "'\\n' -> 'XX\\nXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_make_simple_prefix_normal",
+    "test_make_simple_prefix_form_feed",
+    "test_make_simple_prefix_edge_cases"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "COI",
+   "line": 443,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_make_simple_prefix_normal",
+    "test_make_simple_prefix_custom_empty_line",
+    "test_make_simple_prefix_form_feed",
+    "test_make_simple_prefix_edge_cases"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 444,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_make_simple_prefix_custom_empty_line",
+    "test_make_simple_prefix_form_feed",
+    "test_make_simple_prefix_edge_cases"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "AOR",
+   "line": 444,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_make_simple_prefix_custom_empty_line",
+    "test_make_simple_prefix_form_feed",
+    "test_make_simple_prefix_edge_cases"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "AOR",
+   "line": 444,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_make_simple_prefix_custom_empty_line",
+    "test_make_simple_prefix_form_feed",
+    "test_make_simple_prefix_edge_cases"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "AOR",
+   "line": 444,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_make_simple_prefix_custom_empty_line",
+    "test_make_simple_prefix_form_feed",
+    "test_make_simple_prefix_edge_cases"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "AOR",
+   "line": 444,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_make_simple_prefix_custom_empty_line",
+    "test_make_simple_prefix_form_feed",
+    "test_make_simple_prefix_edge_cases"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 444,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_make_simple_prefix_form_feed"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 444,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_make_simple_prefix_custom_empty_line",
+    "test_make_simple_prefix_form_feed"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 444,
+   "desc": "'\\x0c' -> 'XX\\x0cXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_make_simple_prefix_custom_empty_line",
+    "test_make_simple_prefix_form_feed",
+    "test_make_simple_prefix_edge_cases"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "RVR",
+   "line": 445,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_make_simple_prefix_normal",
+    "test_make_simple_prefix_custom_empty_line",
+    "test_make_simple_prefix_edge_cases"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "AOR",
+   "line": 445,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_make_simple_prefix_normal",
+    "test_make_simple_prefix_custom_empty_line",
+    "test_make_simple_prefix_edge_cases"
+   ]
+  }
+ ],
+ "mutants_generated": 12
+}

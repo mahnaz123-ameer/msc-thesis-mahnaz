@@ -8,6 +8,7 @@ import ProjectBrowser from './pages/ProjectBrowser.jsx'
 import FunctionRunner from './pages/FunctionRunner.jsx'
 import Stage1        from './pages/Stage1.jsx'
 import Stage2        from './pages/Stage2.jsx'
+import Stage3        from './pages/Stage3.jsx'
 
 const NAV = [
   { to: '/',          label: 'Dashboard' },
@@ -15,6 +16,7 @@ const NAV = [
   { to: '/runner',    label: 'Run Functions' },
   { to: '/stage1',    label: 'Stage 1 · Test Generation' },
   { to: '/stage2',    label: 'Stage 2 · AST Pruning' },
+  { to: '/stage3',    label: 'Stage 3 · Mutation Validation' },
 ]
 
 // Dark / light switch (remembered in this browser)
@@ -111,6 +113,7 @@ function Layout({ stats, connected }) {
           <Route path="/runner"    element={<FunctionRunner />} />
           <Route path="/stage1"    element={<Stage1 />} />
           <Route path="/stage2"    element={<Stage2 />} />
+          <Route path="/stage3"    element={<Stage3 />} />
         </Routes>
       </main>
     </div>

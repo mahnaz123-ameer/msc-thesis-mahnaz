@@ -1,0 +1,791 @@
+{
+ "key": "6dc87f2b5606084b3977aa3d5ba6352989d07342",
+ "module": "chatgpt/05_ride_sharing/test_05_ride_sharing__rating__get_unrated_rides.py",
+ "target": "05_ride_sharing__rating__get_unrated_rides",
+ "target_file": "research_projects/05_ride_sharing/rating.py",
+ "function": "get_unrated_rides",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_returns_unrated_completed_rides_for_rider": "passed",
+  "test_returns_unrated_completed_rides_for_driver": "failed",
+  "test_returns_all_completed_rides_when_no_ratings_exist": "passed",
+  "test_returns_empty_set_when_all_completed_rides_are_rated": "passed",
+  "test_excludes_rides_with_non_completed_status": "passed",
+  "test_ignores_ratings_from_other_users": "passed",
+  "test_ignores_ratings_for_other_rides": "passed",
+  "test_uses_default_user_type_rider": "passed",
+  "test_uses_driver_id_for_any_non_rider_user_type": "passed",
+  "test_returns_empty_set_when_user_has_no_completed_rides": "passed",
+  "test_returns_empty_set_when_rides_are_empty": "passed",
+  "test_returns_empty_set_when_ratings_cover_all_matching_rides": "passed",
+  "test_returns_set_of_ride_ids": "passed",
+  "test_handles_multiple_ratings_from_same_user": "passed",
+  "test_rating_from_rider_does_not_exclude_ride_for_driver": "passed",
+  "test_rating_from_driver_does_not_exclude_ride_for_rider": "passed",
+  "test_does_not_modify_rides_or_ratings": "passed",
+  "test_handles_empty_ratings_for_driver": "passed",
+  "test_handles_user_id_none": "passed",
+  "test_raises_type_error_when_rides_is_none": "passed",
+  "test_raises_type_error_when_ratings_is_none": "passed",
+  "test_raises_key_error_when_ride_rider_id_is_missing": "passed",
+  "test_raises_key_error_when_ride_driver_id_is_missing": "passed",
+  "test_raises_key_error_when_ride_status_is_missing": "passed",
+  "test_raises_key_error_when_rating_from_id_is_missing": "passed",
+  "test_raises_key_error_when_rating_ride_id_is_missing": "passed",
+  "test_handles_rating_for_ride_not_present_in_rides": "passed",
+  "test_only_exact_completed_status_is_included": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 125,
+   "desc": "'rider' -> 'XXriderXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_unrated_completed_rides_for_rider",
+    "test_returns_all_completed_rides_when_no_ratings_exist",
+    "test_ignores_ratings_from_other_users",
+    "test_ignores_ratings_for_other_rides",
+    "test_uses_default_user_type_rider",
+    "test_handles_multiple_ratings_from_same_user",
+    "test_rating_from_driver_does_not_exclude_ride_for_rider",
+    "test_handles_user_id_none",
+    "test_raises_key_error_when_ride_rider_id_is_missing",
+    "test_raises_key_error_when_ride_status_is_missing",
+    "test_handles_rating_for_ride_not_present_in_rides",
+    "test_only_exact_completed_status_is_included"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 127,
+   "desc": "'ride_id' -> 'XXride_idXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_unrated_completed_rides_for_rider",
+    "test_returns_empty_set_when_all_completed_rides_are_rated",
+    "test_ignores_ratings_for_other_rides",
+    "test_returns_empty_set_when_ratings_cover_all_matching_rides",
+    "test_handles_multiple_ratings_from_same_user",
+    "test_does_not_modify_rides_or_ratings",
+    "test_handles_rating_for_ride_not_present_in_rides"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 127,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_unrated_completed_rides_for_rider",
+    "test_returns_empty_set_when_all_completed_rides_are_rated",
+    "test_returns_empty_set_when_ratings_cover_all_matching_rides",
+    "test_handles_multiple_ratings_from_same_user",
+    "test_rating_from_driver_does_not_exclude_ride_for_rider",
+    "test_raises_key_error_when_rating_ride_id_is_missing"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 127,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_rating_from_driver_does_not_exclude_ride_for_rider"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 127,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_unrated_completed_rides_for_rider",
+    "test_returns_empty_set_when_all_completed_rides_are_rated",
+    "test_ignores_ratings_from_other_users",
+    "test_returns_empty_set_when_ratings_cover_all_matching_rides",
+    "test_handles_multiple_ratings_from_same_user",
+    "test_rating_from_rider_does_not_exclude_ride_for_driver",
+    "test_raises_key_error_when_rating_ride_id_is_missing"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 127,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_ignores_ratings_from_other_users",
+    "test_rating_from_rider_does_not_exclude_ride_for_driver"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 127,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_unrated_completed_rides_for_rider",
+    "test_returns_empty_set_when_all_completed_rides_are_rated",
+    "test_ignores_ratings_from_other_users",
+    "test_returns_empty_set_when_ratings_cover_all_matching_rides",
+    "test_handles_multiple_ratings_from_same_user",
+    "test_rating_from_rider_does_not_exclude_ride_for_driver",
+    "test_rating_from_driver_does_not_exclude_ride_for_rider",
+    "test_raises_key_error_when_rating_ride_id_is_missing"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 127,
+   "desc": "'from_id' -> 'XXfrom_idXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_unrated_completed_rides_for_rider",
+    "test_returns_empty_set_when_all_completed_rides_are_rated",
+    "test_ignores_ratings_from_other_users",
+    "test_ignores_ratings_for_other_rides",
+    "test_returns_empty_set_when_ratings_cover_all_matching_rides",
+    "test_handles_multiple_ratings_from_same_user",
+    "test_rating_from_rider_does_not_exclude_ride_for_driver",
+    "test_rating_from_driver_does_not_exclude_ride_for_rider",
+    "test_does_not_modify_rides_or_ratings",
+    "test_handles_rating_for_ride_not_present_in_rides"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "COI",
+   "line": 128,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_unrated_completed_rides_for_rider",
+    "test_returns_all_completed_rides_when_no_ratings_exist",
+    "test_ignores_ratings_from_other_users",
+    "test_ignores_ratings_for_other_rides",
+    "test_uses_default_user_type_rider",
+    "test_uses_driver_id_for_any_non_rider_user_type",
+    "test_handles_multiple_ratings_from_same_user",
+    "test_rating_from_rider_does_not_exclude_ride_for_driver",
+    "test_rating_from_driver_does_not_exclude_ride_for_rider",
+    "test_handles_empty_ratings_for_driver",
+    "test_handles_user_id_none",
+    "test_raises_key_error_when_ride_rider_id_is_missing",
+    "test_raises_key_error_when_ride_driver_id_is_missing",
+    "test_raises_key_error_when_ride_status_is_missing",
+    "test_handles_rating_for_ride_not_present_in_rides",
+    "test_only_exact_completed_status_is_included"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 128,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_unrated_completed_rides_for_rider",
+    "test_returns_all_completed_rides_when_no_ratings_exist",
+    "test_ignores_ratings_from_other_users",
+    "test_ignores_ratings_for_other_rides",
+    "test_uses_default_user_type_rider",
+    "test_uses_driver_id_for_any_non_rider_user_type",
+    "test_handles_multiple_ratings_from_same_user",
+    "test_rating_from_rider_does_not_exclude_ride_for_driver",
+    "test_rating_from_driver_does_not_exclude_ride_for_rider",
+    "test_handles_empty_ratings_for_driver",
+    "test_handles_user_id_none",
+    "test_raises_key_error_when_ride_rider_id_is_missing",
+    "test_raises_key_error_when_ride_driver_id_is_missing",
+    "test_raises_key_error_when_ride_status_is_missing",
+    "test_handles_rating_for_ride_not_present_in_rides",
+    "test_only_exact_completed_status_is_included"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 128,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_uses_driver_id_for_any_non_rider_user_type",
+    "test_rating_from_rider_does_not_exclude_ride_for_driver",
+    "test_handles_empty_ratings_for_driver",
+    "test_raises_key_error_when_ride_driver_id_is_missing"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 128,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_unrated_completed_rides_for_rider",
+    "test_returns_all_completed_rides_when_no_ratings_exist",
+    "test_ignores_ratings_from_other_users",
+    "test_ignores_ratings_for_other_rides",
+    "test_uses_default_user_type_rider",
+    "test_handles_multiple_ratings_from_same_user",
+    "test_rating_from_driver_does_not_exclude_ride_for_rider",
+    "test_handles_user_id_none",
+    "test_raises_key_error_when_ride_rider_id_is_missing",
+    "test_raises_key_error_when_ride_status_is_missing",
+    "test_handles_rating_for_ride_not_present_in_rides",
+    "test_only_exact_completed_status_is_included"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 128,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 128,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_unrated_completed_rides_for_rider",
+    "test_returns_all_completed_rides_when_no_ratings_exist",
+    "test_ignores_ratings_from_other_users",
+    "test_ignores_ratings_for_other_rides",
+    "test_uses_default_user_type_rider",
+    "test_uses_driver_id_for_any_non_rider_user_type",
+    "test_handles_multiple_ratings_from_same_user",
+    "test_rating_from_rider_does_not_exclude_ride_for_driver",
+    "test_rating_from_driver_does_not_exclude_ride_for_rider",
+    "test_handles_empty_ratings_for_driver",
+    "test_handles_user_id_none",
+    "test_raises_key_error_when_ride_rider_id_is_missing",
+    "test_raises_key_error_when_ride_driver_id_is_missing",
+    "test_raises_key_error_when_ride_status_is_missing",
+    "test_handles_rating_for_ride_not_present_in_rides",
+    "test_only_exact_completed_status_is_included"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 128,
+   "desc": "'rider' -> 'XXriderXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_unrated_completed_rides_for_rider",
+    "test_returns_all_completed_rides_when_no_ratings_exist",
+    "test_ignores_ratings_from_other_users",
+    "test_ignores_ratings_for_other_rides",
+    "test_uses_default_user_type_rider",
+    "test_handles_multiple_ratings_from_same_user",
+    "test_rating_from_driver_does_not_exclude_ride_for_rider",
+    "test_handles_user_id_none",
+    "test_raises_key_error_when_ride_rider_id_is_missing",
+    "test_raises_key_error_when_ride_status_is_missing",
+    "test_handles_rating_for_ride_not_present_in_rides",
+    "test_only_exact_completed_status_is_included"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "LCR",
+   "line": 130,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_unrated_completed_rides_for_rider",
+    "test_returns_all_completed_rides_when_no_ratings_exist",
+    "test_excludes_rides_with_non_completed_status",
+    "test_ignores_ratings_from_other_users",
+    "test_ignores_ratings_for_other_rides",
+    "test_uses_default_user_type_rider",
+    "test_returns_empty_set_when_user_has_no_completed_rides",
+    "test_handles_multiple_ratings_from_same_user",
+    "test_raises_key_error_when_ride_status_is_missing",
+    "test_only_exact_completed_status_is_included"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "ROR",
+   "line": 130,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_unrated_completed_rides_for_rider",
+    "test_returns_all_completed_rides_when_no_ratings_exist",
+    "test_ignores_ratings_from_other_users",
+    "test_ignores_ratings_for_other_rides",
+    "test_uses_default_user_type_rider",
+    "test_returns_empty_set_when_user_has_no_completed_rides",
+    "test_handles_multiple_ratings_from_same_user",
+    "test_rating_from_driver_does_not_exclude_ride_for_rider",
+    "test_handles_user_id_none",
+    "test_raises_key_error_when_ride_status_is_missing",
+    "test_handles_rating_for_ride_not_present_in_rides",
+    "test_only_exact_completed_status_is_included"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 130,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_empty_set_when_user_has_no_completed_rides",
+    "test_handles_user_id_none"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 130,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_unrated_completed_rides_for_rider",
+    "test_returns_all_completed_rides_when_no_ratings_exist",
+    "test_ignores_ratings_from_other_users",
+    "test_ignores_ratings_for_other_rides",
+    "test_uses_default_user_type_rider",
+    "test_handles_multiple_ratings_from_same_user",
+    "test_rating_from_driver_does_not_exclude_ride_for_rider",
+    "test_handles_user_id_none",
+    "test_raises_key_error_when_ride_status_is_missing",
+    "test_handles_rating_for_ride_not_present_in_rides",
+    "test_only_exact_completed_status_is_included"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 130,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_unrated_completed_rides_for_rider",
+    "test_returns_all_completed_rides_when_no_ratings_exist",
+    "test_ignores_ratings_from_other_users",
+    "test_ignores_ratings_for_other_rides",
+    "test_uses_default_user_type_rider",
+    "test_handles_multiple_ratings_from_same_user",
+    "test_handles_user_id_none"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 130,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_unrated_completed_rides_for_rider",
+    "test_returns_all_completed_rides_when_no_ratings_exist",
+    "test_ignores_ratings_from_other_users",
+    "test_ignores_ratings_for_other_rides",
+    "test_uses_default_user_type_rider",
+    "test_returns_empty_set_when_user_has_no_completed_rides",
+    "test_handles_multiple_ratings_from_same_user",
+    "test_rating_from_driver_does_not_exclude_ride_for_rider",
+    "test_handles_user_id_none",
+    "test_raises_key_error_when_ride_status_is_missing",
+    "test_handles_rating_for_ride_not_present_in_rides",
+    "test_only_exact_completed_status_is_included"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 130,
+   "desc": "'rider_id' -> 'XXrider_idXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_unrated_completed_rides_for_rider",
+    "test_returns_all_completed_rides_when_no_ratings_exist",
+    "test_returns_empty_set_when_all_completed_rides_are_rated",
+    "test_excludes_rides_with_non_completed_status",
+    "test_ignores_ratings_from_other_users",
+    "test_ignores_ratings_for_other_rides",
+    "test_uses_default_user_type_rider",
+    "test_returns_empty_set_when_user_has_no_completed_rides",
+    "test_returns_empty_set_when_ratings_cover_all_matching_rides",
+    "test_returns_set_of_ride_ids",
+    "test_handles_multiple_ratings_from_same_user",
+    "test_rating_from_driver_does_not_exclude_ride_for_rider",
+    "test_does_not_modify_rides_or_ratings",
+    "test_handles_user_id_none",
+    "test_handles_rating_for_ride_not_present_in_rides",
+    "test_only_exact_completed_status_is_included"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "ROR",
+   "line": 130,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_unrated_completed_rides_for_rider",
+    "test_returns_all_completed_rides_when_no_ratings_exist",
+    "test_excludes_rides_with_non_completed_status",
+    "test_ignores_ratings_from_other_users",
+    "test_ignores_ratings_for_other_rides",
+    "test_uses_default_user_type_rider",
+    "test_handles_multiple_ratings_from_same_user",
+    "test_rating_from_driver_does_not_exclude_ride_for_rider",
+    "test_handles_user_id_none",
+    "test_handles_rating_for_ride_not_present_in_rides",
+    "test_only_exact_completed_status_is_included"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "ROR",
+   "line": 130,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_unrated_completed_rides_for_rider",
+    "test_returns_all_completed_rides_when_no_ratings_exist",
+    "test_excludes_rides_with_non_completed_status",
+    "test_ignores_ratings_from_other_users",
+    "test_ignores_ratings_for_other_rides",
+    "test_uses_default_user_type_rider",
+    "test_handles_multiple_ratings_from_same_user",
+    "test_only_exact_completed_status_is_included"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "ROR",
+   "line": 130,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_unrated_completed_rides_for_rider",
+    "test_returns_all_completed_rides_when_no_ratings_exist",
+    "test_excludes_rides_with_non_completed_status",
+    "test_ignores_ratings_from_other_users",
+    "test_ignores_ratings_for_other_rides",
+    "test_uses_default_user_type_rider",
+    "test_handles_multiple_ratings_from_same_user",
+    "test_rating_from_driver_does_not_exclude_ride_for_rider",
+    "test_handles_user_id_none",
+    "test_handles_rating_for_ride_not_present_in_rides",
+    "test_only_exact_completed_status_is_included"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "ROR",
+   "line": 130,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_unrated_completed_rides_for_rider",
+    "test_returns_all_completed_rides_when_no_ratings_exist",
+    "test_excludes_rides_with_non_completed_status",
+    "test_ignores_ratings_from_other_users",
+    "test_ignores_ratings_for_other_rides",
+    "test_uses_default_user_type_rider",
+    "test_handles_multiple_ratings_from_same_user"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "ROR",
+   "line": 130,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_unrated_completed_rides_for_rider",
+    "test_returns_all_completed_rides_when_no_ratings_exist",
+    "test_excludes_rides_with_non_completed_status",
+    "test_ignores_ratings_from_other_users",
+    "test_ignores_ratings_for_other_rides",
+    "test_uses_default_user_type_rider",
+    "test_handles_multiple_ratings_from_same_user",
+    "test_rating_from_driver_does_not_exclude_ride_for_rider",
+    "test_handles_user_id_none",
+    "test_handles_rating_for_ride_not_present_in_rides",
+    "test_only_exact_completed_status_is_included"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 130,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_unrated_completed_rides_for_rider",
+    "test_returns_all_completed_rides_when_no_ratings_exist",
+    "test_returns_empty_set_when_all_completed_rides_are_rated",
+    "test_excludes_rides_with_non_completed_status",
+    "test_ignores_ratings_from_other_users",
+    "test_ignores_ratings_for_other_rides",
+    "test_uses_default_user_type_rider",
+    "test_returns_empty_set_when_ratings_cover_all_matching_rides",
+    "test_returns_set_of_ride_ids",
+    "test_handles_multiple_ratings_from_same_user",
+    "test_rating_from_driver_does_not_exclude_ride_for_rider",
+    "test_does_not_modify_rides_or_ratings",
+    "test_handles_user_id_none",
+    "test_handles_rating_for_ride_not_present_in_rides",
+    "test_only_exact_completed_status_is_included"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 130,
+   "desc": "'completed' -> 'XXcompletedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_unrated_completed_rides_for_rider",
+    "test_returns_all_completed_rides_when_no_ratings_exist",
+    "test_ignores_ratings_from_other_users",
+    "test_ignores_ratings_for_other_rides",
+    "test_uses_default_user_type_rider",
+    "test_handles_multiple_ratings_from_same_user",
+    "test_rating_from_driver_does_not_exclude_ride_for_rider",
+    "test_handles_user_id_none",
+    "test_handles_rating_for_ride_not_present_in_rides",
+    "test_only_exact_completed_status_is_included"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "LCR",
+   "line": 133,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_uses_driver_id_for_any_non_rider_user_type",
+    "test_handles_empty_ratings_for_driver"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "ROR",
+   "line": 133,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_uses_driver_id_for_any_non_rider_user_type",
+    "test_rating_from_rider_does_not_exclude_ride_for_driver",
+    "test_handles_empty_ratings_for_driver"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "ROR",
+   "line": 133,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m032",
+   "op": "ROR",
+   "line": 133,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_uses_driver_id_for_any_non_rider_user_type",
+    "test_rating_from_rider_does_not_exclude_ride_for_driver",
+    "test_handles_empty_ratings_for_driver"
+   ]
+  },
+  {
+   "id": "m033",
+   "op": "ROR",
+   "line": 133,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_uses_driver_id_for_any_non_rider_user_type",
+    "test_handles_empty_ratings_for_driver"
+   ]
+  },
+  {
+   "id": "m034",
+   "op": "ROR",
+   "line": 133,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_uses_driver_id_for_any_non_rider_user_type",
+    "test_rating_from_rider_does_not_exclude_ride_for_driver",
+    "test_handles_empty_ratings_for_driver"
+   ]
+  },
+  {
+   "id": "m035",
+   "op": "CRP",
+   "line": 133,
+   "desc": "'driver_id' -> 'XXdriver_idXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_uses_driver_id_for_any_non_rider_user_type",
+    "test_rating_from_rider_does_not_exclude_ride_for_driver",
+    "test_handles_empty_ratings_for_driver"
+   ]
+  },
+  {
+   "id": "m036",
+   "op": "ROR",
+   "line": 133,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_uses_driver_id_for_any_non_rider_user_type",
+    "test_rating_from_rider_does_not_exclude_ride_for_driver",
+    "test_handles_empty_ratings_for_driver"
+   ]
+  },
+  {
+   "id": "m037",
+   "op": "ROR",
+   "line": 133,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_uses_driver_id_for_any_non_rider_user_type",
+    "test_handles_empty_ratings_for_driver"
+   ]
+  },
+  {
+   "id": "m038",
+   "op": "ROR",
+   "line": 133,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_uses_driver_id_for_any_non_rider_user_type",
+    "test_rating_from_rider_does_not_exclude_ride_for_driver",
+    "test_handles_empty_ratings_for_driver"
+   ]
+  },
+  {
+   "id": "m039",
+   "op": "ROR",
+   "line": 133,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_uses_driver_id_for_any_non_rider_user_type",
+    "test_handles_empty_ratings_for_driver"
+   ]
+  },
+  {
+   "id": "m040",
+   "op": "ROR",
+   "line": 133,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_uses_driver_id_for_any_non_rider_user_type",
+    "test_rating_from_rider_does_not_exclude_ride_for_driver",
+    "test_handles_empty_ratings_for_driver"
+   ]
+  },
+  {
+   "id": "m041",
+   "op": "CRP",
+   "line": 133,
+   "desc": "'status' -> 'XXstatusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_uses_driver_id_for_any_non_rider_user_type",
+    "test_rating_from_rider_does_not_exclude_ride_for_driver",
+    "test_handles_empty_ratings_for_driver"
+   ]
+  },
+  {
+   "id": "m042",
+   "op": "CRP",
+   "line": 133,
+   "desc": "'completed' -> 'XXcompletedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_uses_driver_id_for_any_non_rider_user_type",
+    "test_rating_from_rider_does_not_exclude_ride_for_driver",
+    "test_handles_empty_ratings_for_driver"
+   ]
+  },
+  {
+   "id": "m043",
+   "op": "RVR",
+   "line": 134,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_unrated_completed_rides_for_rider",
+    "test_returns_all_completed_rides_when_no_ratings_exist",
+    "test_returns_empty_set_when_all_completed_rides_are_rated",
+    "test_excludes_rides_with_non_completed_status",
+    "test_ignores_ratings_from_other_users",
+    "test_ignores_ratings_for_other_rides",
+    "test_uses_default_user_type_rider",
+    "test_uses_driver_id_for_any_non_rider_user_type",
+    "test_returns_empty_set_when_user_has_no_completed_rides",
+    "test_returns_empty_set_when_rides_are_empty",
+    "test_returns_empty_set_when_ratings_cover_all_matching_rides",
+    "test_returns_set_of_ride_ids",
+    "test_handles_multiple_ratings_from_same_user",
+    "test_rating_from_rider_does_not_exclude_ride_for_driver",
+    "test_rating_from_driver_does_not_exclude_ride_for_rider",
+    "test_handles_empty_ratings_for_driver",
+    "test_handles_user_id_none",
+    "test_handles_rating_for_ride_not_present_in_rides",
+    "test_only_exact_completed_status_is_included"
+   ]
+  },
+  {
+   "id": "m044",
+   "op": "AOR",
+   "line": 134,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_returns_unrated_completed_rides_for_rider",
+    "test_returns_all_completed_rides_when_no_ratings_exist",
+    "test_returns_empty_set_when_all_completed_rides_are_rated",
+    "test_excludes_rides_with_non_completed_status",
+    "test_ignores_ratings_from_other_users",
+    "test_ignores_ratings_for_other_rides",
+    "test_uses_default_user_type_rider",
+    "test_uses_driver_id_for_any_non_rider_user_type",
+    "test_returns_empty_set_when_user_has_no_completed_rides",
+    "test_returns_empty_set_when_rides_are_empty",
+    "test_returns_empty_set_when_ratings_cover_all_matching_rides",
+    "test_returns_set_of_ride_ids",
+    "test_handles_multiple_ratings_from_same_user",
+    "test_rating_from_rider_does_not_exclude_ride_for_driver",
+    "test_rating_from_driver_does_not_exclude_ride_for_rider",
+    "test_does_not_modify_rides_or_ratings",
+    "test_handles_empty_ratings_for_driver",
+    "test_handles_user_id_none",
+    "test_handles_rating_for_ride_not_present_in_rides",
+    "test_only_exact_completed_status_is_included"
+   ]
+  }
+ ],
+ "mutants_generated": 45
+}

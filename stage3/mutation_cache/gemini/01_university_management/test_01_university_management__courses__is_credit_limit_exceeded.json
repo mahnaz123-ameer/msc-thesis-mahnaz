@@ -1,0 +1,163 @@
+{
+ "key": "5fbde6ff2afda9851893f85c0ccea98261ad8c55",
+ "module": "gemini/01_university_management/test_01_university_management__courses__is_credit_limit_exceeded.py",
+ "target": "01_university_management__courses__is_credit_limit_exceeded",
+ "target_file": "research_projects/01_university_management/courses.py",
+ "function": "is_credit_limit_exceeded",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_default_limit_below_limit": "passed",
+  "test_default_limit_at_boundary": "passed",
+  "test_default_limit_exceeded": "passed",
+  "test_custom_limit_below_limit": "passed",
+  "test_custom_limit_at_boundary": "passed",
+  "test_custom_limit_exceeded": "passed",
+  "test_zero_credits": "passed",
+  "test_floating_point_credits": "passed",
+  "test_negative_credits": "passed",
+  "test_large_credit_values": "passed",
+  "test_string_total_credits_raises_type_error": "passed",
+  "test_string_max_credits_raises_type_error": "passed",
+  "test_none_total_credits_raises_type_error": "passed",
+  "test_none_max_credits_raises_type_error": "passed",
+  "test_missing_required_argument_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 98,
+   "desc": "24 -> 25",
+   "status": "ok",
+   "killed_by": [
+    "test_default_limit_exceeded",
+    "test_floating_point_credits"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "CRP",
+   "line": 98,
+   "desc": "24 -> 23",
+   "status": "ok",
+   "killed_by": [
+    "test_default_limit_at_boundary",
+    "test_floating_point_credits"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 100,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_default_limit_below_limit",
+    "test_default_limit_at_boundary",
+    "test_default_limit_exceeded",
+    "test_custom_limit_below_limit",
+    "test_custom_limit_at_boundary",
+    "test_custom_limit_exceeded",
+    "test_zero_credits",
+    "test_floating_point_credits",
+    "test_negative_credits",
+    "test_large_credit_values",
+    "test_string_total_credits_raises_type_error",
+    "test_string_max_credits_raises_type_error",
+    "test_none_total_credits_raises_type_error",
+    "test_none_max_credits_raises_type_error"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 100,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_default_limit_below_limit",
+    "test_default_limit_exceeded",
+    "test_custom_limit_below_limit",
+    "test_custom_limit_exceeded",
+    "test_zero_credits",
+    "test_floating_point_credits",
+    "test_negative_credits",
+    "test_large_credit_values"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 100,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_default_limit_below_limit",
+    "test_default_limit_at_boundary",
+    "test_default_limit_exceeded",
+    "test_custom_limit_below_limit",
+    "test_custom_limit_at_boundary",
+    "test_custom_limit_exceeded",
+    "test_zero_credits",
+    "test_floating_point_credits",
+    "test_negative_credits",
+    "test_large_credit_values"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 100,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_default_limit_at_boundary",
+    "test_custom_limit_at_boundary",
+    "test_zero_credits",
+    "test_floating_point_credits"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 100,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_default_limit_at_boundary",
+    "test_default_limit_exceeded",
+    "test_custom_limit_at_boundary",
+    "test_custom_limit_exceeded",
+    "test_zero_credits",
+    "test_floating_point_credits",
+    "test_negative_credits",
+    "test_large_credit_values",
+    "test_string_total_credits_raises_type_error",
+    "test_string_max_credits_raises_type_error",
+    "test_none_total_credits_raises_type_error",
+    "test_none_max_credits_raises_type_error"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 100,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_default_limit_below_limit",
+    "test_custom_limit_below_limit",
+    "test_zero_credits",
+    "test_floating_point_credits",
+    "test_negative_credits",
+    "test_large_credit_values",
+    "test_string_total_credits_raises_type_error",
+    "test_string_max_credits_raises_type_error",
+    "test_none_total_credits_raises_type_error",
+    "test_none_max_credits_raises_type_error"
+   ]
+  }
+ ],
+ "mutants_generated": 8
+}

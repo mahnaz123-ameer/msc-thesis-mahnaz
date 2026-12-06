@@ -1,0 +1,228 @@
+{
+ "key": "dcdd30d2787f2b07e88adc515b436d19994a6cd0",
+ "module": "chatgpt/04_ecommerce_system/test_04_ecommerce_system__promotions__apply_referral_bonus.py",
+ "target": "04_ecommerce_system__promotions__apply_referral_bonus",
+ "target_file": "research_projects/04_ecommerce_system/promotions.py",
+ "function": "apply_referral_bonus",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_apply_referral_bonus_01_normal_example": "passed",
+  "test_apply_referral_bonus_02_empty_referrals": "passed",
+  "test_apply_referral_bonus_03_none_input_referrals": "passed",
+  "test_apply_referral_bonus_04_unmatched_key_referrals": "passed",
+  "test_apply_referral_bonus_05_empty_string_referrer_id": "passed",
+  "test_apply_referral_bonus_06_missing_value_referrer_id": "passed",
+  "test_apply_referral_bonus_07_none_input_referrer_id": "passed",
+  "test_apply_referral_bonus_08_alternate_value_referrer_id": "passed",
+  "test_apply_referral_bonus_09_empty_string_new_user_id": "passed",
+  "test_apply_referral_bonus_10_missing_value_new_user_id": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 101,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_referral_bonus_02_empty_referrals",
+    "test_apply_referral_bonus_04_unmatched_key_referrals",
+    "test_apply_referral_bonus_05_empty_string_referrer_id",
+    "test_apply_referral_bonus_06_missing_value_referrer_id",
+    "test_apply_referral_bonus_07_none_input_referrer_id",
+    "test_apply_referral_bonus_08_alternate_value_referrer_id"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 101,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_referral_bonus_02_empty_referrals",
+    "test_apply_referral_bonus_04_unmatched_key_referrals",
+    "test_apply_referral_bonus_05_empty_string_referrer_id",
+    "test_apply_referral_bonus_06_missing_value_referrer_id",
+    "test_apply_referral_bonus_07_none_input_referrer_id",
+    "test_apply_referral_bonus_08_alternate_value_referrer_id"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "CRP",
+   "line": 102,
+   "desc": "'bonus' -> 'XXbonusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_referral_bonus_02_empty_referrals",
+    "test_apply_referral_bonus_04_unmatched_key_referrals",
+    "test_apply_referral_bonus_05_empty_string_referrer_id",
+    "test_apply_referral_bonus_06_missing_value_referrer_id",
+    "test_apply_referral_bonus_07_none_input_referrer_id",
+    "test_apply_referral_bonus_08_alternate_value_referrer_id"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 102,
+   "desc": "'referred_users' -> 'XXreferred_usersXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_referral_bonus_02_empty_referrals",
+    "test_apply_referral_bonus_04_unmatched_key_referrals",
+    "test_apply_referral_bonus_05_empty_string_referrer_id",
+    "test_apply_referral_bonus_06_missing_value_referrer_id",
+    "test_apply_referral_bonus_07_none_input_referrer_id",
+    "test_apply_referral_bonus_08_alternate_value_referrer_id"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 102,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m005",
+   "op": "CRP",
+   "line": 102,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "COI",
+   "line": 103,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 103,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 103,
+   "desc": "'referred_users' -> 'XXreferred_usersXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_referral_bonus_01_normal_example",
+    "test_apply_referral_bonus_02_empty_referrals",
+    "test_apply_referral_bonus_04_unmatched_key_referrals",
+    "test_apply_referral_bonus_05_empty_string_referrer_id",
+    "test_apply_referral_bonus_06_missing_value_referrer_id",
+    "test_apply_referral_bonus_07_none_input_referrer_id",
+    "test_apply_referral_bonus_08_alternate_value_referrer_id",
+    "test_apply_referral_bonus_09_empty_string_new_user_id",
+    "test_apply_referral_bonus_10_missing_value_new_user_id"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "RVR",
+   "line": 104,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 104,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 104,
+   "desc": "'Already referred' -> 'XXAlready referredXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m012",
+   "op": "ASR",
+   "line": 105,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "CRP",
+   "line": 105,
+   "desc": "'bonus' -> 'XXbonusXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_referral_bonus_01_normal_example",
+    "test_apply_referral_bonus_02_empty_referrals",
+    "test_apply_referral_bonus_04_unmatched_key_referrals",
+    "test_apply_referral_bonus_05_empty_string_referrer_id",
+    "test_apply_referral_bonus_06_missing_value_referrer_id",
+    "test_apply_referral_bonus_07_none_input_referrer_id",
+    "test_apply_referral_bonus_08_alternate_value_referrer_id",
+    "test_apply_referral_bonus_09_empty_string_new_user_id",
+    "test_apply_referral_bonus_10_missing_value_new_user_id"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 106,
+   "desc": "'referred_users' -> 'XXreferred_usersXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_referral_bonus_01_normal_example",
+    "test_apply_referral_bonus_02_empty_referrals",
+    "test_apply_referral_bonus_04_unmatched_key_referrals",
+    "test_apply_referral_bonus_05_empty_string_referrer_id",
+    "test_apply_referral_bonus_06_missing_value_referrer_id",
+    "test_apply_referral_bonus_07_none_input_referrer_id",
+    "test_apply_referral_bonus_08_alternate_value_referrer_id",
+    "test_apply_referral_bonus_09_empty_string_new_user_id",
+    "test_apply_referral_bonus_10_missing_value_new_user_id"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "RVR",
+   "line": 107,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_apply_referral_bonus_01_normal_example",
+    "test_apply_referral_bonus_02_empty_referrals",
+    "test_apply_referral_bonus_04_unmatched_key_referrals",
+    "test_apply_referral_bonus_05_empty_string_referrer_id",
+    "test_apply_referral_bonus_06_missing_value_referrer_id",
+    "test_apply_referral_bonus_07_none_input_referrer_id",
+    "test_apply_referral_bonus_08_alternate_value_referrer_id",
+    "test_apply_referral_bonus_09_empty_string_new_user_id",
+    "test_apply_referral_bonus_10_missing_value_new_user_id"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 107,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": []
+  }
+ ],
+ "mutants_generated": 17
+}

@@ -1,0 +1,261 @@
+{
+ "key": "e91b33bc353802e1ab909b587283d40d65e25345",
+ "module": "claude/01_university_management/test_01_university_management__grades__is_eligible_for_scholarship.py",
+ "target": "01_university_management__grades__is_eligible_for_scholarship",
+ "target_file": "research_projects/01_university_management/grades.py",
+ "function": "is_eligible_for_scholarship",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_eligible_high_cgpa_and_attendance": "passed",
+  "test_eligible_at_both_boundaries": "passed",
+  "test_cgpa_just_below_threshold": "passed",
+  "test_attendance_just_below_threshold": "passed",
+  "test_both_below_threshold": "passed",
+  "test_perfect_scores": "passed",
+  "test_zero_values": "passed",
+  "test_boundary_combinations[0]": "passed",
+  "test_boundary_combinations[1]": "passed",
+  "test_boundary_combinations[2]": "passed",
+  "test_boundary_combinations[3]": "passed",
+  "test_none_cgpa_raises": "passed",
+  "test_string_cgpa_raises": "passed",
+  "test_none_attendance_with_eligible_cgpa_raises": "passed",
+  "test_invalid_attendance_short_circuits_when_cgpa_low": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 154,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_eligible_high_cgpa_and_attendance",
+    "test_eligible_at_both_boundaries",
+    "test_cgpa_just_below_threshold",
+    "test_attendance_just_below_threshold",
+    "test_both_below_threshold",
+    "test_perfect_scores",
+    "test_zero_values",
+    "test_boundary_combinations[0]",
+    "test_boundary_combinations[1]",
+    "test_boundary_combinations[2]",
+    "test_boundary_combinations[3]",
+    "test_none_cgpa_raises",
+    "test_string_cgpa_raises",
+    "test_none_attendance_with_eligible_cgpa_raises",
+    "test_invalid_attendance_short_circuits_when_cgpa_low"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 154,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_cgpa_just_below_threshold",
+    "test_attendance_just_below_threshold",
+    "test_boundary_combinations[1]",
+    "test_boundary_combinations[2]",
+    "test_none_attendance_with_eligible_cgpa_raises",
+    "test_invalid_attendance_short_circuits_when_cgpa_low"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 154,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_eligible_high_cgpa_and_attendance",
+    "test_eligible_at_both_boundaries",
+    "test_cgpa_just_below_threshold",
+    "test_perfect_scores",
+    "test_boundary_combinations[0]",
+    "test_boundary_combinations[2]",
+    "test_boundary_combinations[3]",
+    "test_none_attendance_with_eligible_cgpa_raises",
+    "test_invalid_attendance_short_circuits_when_cgpa_low"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 154,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_eligible_high_cgpa_and_attendance",
+    "test_cgpa_just_below_threshold",
+    "test_perfect_scores",
+    "test_boundary_combinations[2]",
+    "test_boundary_combinations[3]",
+    "test_none_attendance_with_eligible_cgpa_raises",
+    "test_invalid_attendance_short_circuits_when_cgpa_low"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 154,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_eligible_at_both_boundaries",
+    "test_boundary_combinations[0]"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 154,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_eligible_high_cgpa_and_attendance",
+    "test_perfect_scores",
+    "test_boundary_combinations[3]",
+    "test_none_cgpa_raises",
+    "test_string_cgpa_raises",
+    "test_none_attendance_with_eligible_cgpa_raises"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 154,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_eligible_at_both_boundaries",
+    "test_cgpa_just_below_threshold",
+    "test_boundary_combinations[0]",
+    "test_boundary_combinations[2]",
+    "test_none_cgpa_raises",
+    "test_string_cgpa_raises",
+    "test_invalid_attendance_short_circuits_when_cgpa_low"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 154,
+   "desc": "3.75 -> 4.75",
+   "status": "ok",
+   "killed_by": [
+    "test_eligible_high_cgpa_and_attendance",
+    "test_eligible_at_both_boundaries",
+    "test_perfect_scores",
+    "test_boundary_combinations[0]",
+    "test_boundary_combinations[3]",
+    "test_none_attendance_with_eligible_cgpa_raises"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 154,
+   "desc": "3.75 -> 2.75",
+   "status": "ok",
+   "killed_by": [
+    "test_cgpa_just_below_threshold",
+    "test_boundary_combinations[2]"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 154,
+   "desc": "GtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_eligible_high_cgpa_and_attendance",
+    "test_eligible_at_both_boundaries",
+    "test_attendance_just_below_threshold",
+    "test_perfect_scores",
+    "test_boundary_combinations[0]",
+    "test_boundary_combinations[1]",
+    "test_boundary_combinations[3]"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 154,
+   "desc": "GtE -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_eligible_high_cgpa_and_attendance",
+    "test_attendance_just_below_threshold",
+    "test_perfect_scores",
+    "test_boundary_combinations[1]",
+    "test_boundary_combinations[3]"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 154,
+   "desc": "GtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_eligible_at_both_boundaries",
+    "test_boundary_combinations[0]"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 154,
+   "desc": "GtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_eligible_high_cgpa_and_attendance",
+    "test_perfect_scores",
+    "test_boundary_combinations[3]",
+    "test_none_attendance_with_eligible_cgpa_raises"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 154,
+   "desc": "GtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_eligible_at_both_boundaries",
+    "test_attendance_just_below_threshold",
+    "test_boundary_combinations[0]",
+    "test_boundary_combinations[1]",
+    "test_none_attendance_with_eligible_cgpa_raises"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 154,
+   "desc": "90 -> 91",
+   "status": "ok",
+   "killed_by": [
+    "test_eligible_at_both_boundaries",
+    "test_boundary_combinations[0]",
+    "test_boundary_combinations[3]"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 154,
+   "desc": "90 -> 89",
+   "status": "ok",
+   "killed_by": [
+    "test_attendance_just_below_threshold",
+    "test_boundary_combinations[1]"
+   ]
+  }
+ ],
+ "mutants_generated": 16
+}

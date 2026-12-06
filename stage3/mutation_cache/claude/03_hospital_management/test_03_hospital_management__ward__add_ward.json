@@ -1,0 +1,387 @@
+{
+ "key": "92e5c0b6cf3a8ebf528523948d882b277a3876e4",
+ "module": "claude/03_hospital_management/test_03_hospital_management__ward__add_ward.py",
+ "target": "03_hospital_management__ward__add_ward",
+ "target_file": "research_projects/03_hospital_management/ward.py",
+ "function": "add_ward",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_add_ward_success": "passed",
+  "test_add_multiple_wards": "passed",
+  "test_patients_lists_independent": "passed",
+  "test_duplicate_ward_rejected": "passed",
+  "test_duplicate_checked_before_beds": "passed",
+  "test_one_bed_is_valid": "passed",
+  "test_non_positive_beds_rejected[0]": "passed",
+  "test_non_positive_beds_rejected[1]": "passed",
+  "test_non_positive_beds_rejected[2]": "passed",
+  "test_float_beds_accepted": "passed",
+  "test_large_bed_count": "passed",
+  "test_beds_none_raises": "passed",
+  "test_beds_string_raises": "passed",
+  "test_none_wards_raises": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 9,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_add_ward_success",
+    "test_add_multiple_wards",
+    "test_patients_lists_independent",
+    "test_duplicate_ward_rejected",
+    "test_duplicate_checked_before_beds",
+    "test_one_bed_is_valid",
+    "test_non_positive_beds_rejected[0]",
+    "test_non_positive_beds_rejected[1]",
+    "test_non_positive_beds_rejected[2]",
+    "test_float_beds_accepted",
+    "test_large_bed_count",
+    "test_beds_none_raises",
+    "test_beds_string_raises"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 9,
+   "desc": "In -> NotIn",
+   "status": "ok",
+   "killed_by": [
+    "test_add_ward_success",
+    "test_add_multiple_wards",
+    "test_patients_lists_independent",
+    "test_duplicate_ward_rejected",
+    "test_duplicate_checked_before_beds",
+    "test_one_bed_is_valid",
+    "test_non_positive_beds_rejected[0]",
+    "test_non_positive_beds_rejected[1]",
+    "test_non_positive_beds_rejected[2]",
+    "test_float_beds_accepted",
+    "test_large_bed_count",
+    "test_beds_none_raises",
+    "test_beds_string_raises"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 10,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_duplicate_ward_rejected",
+    "test_duplicate_checked_before_beds"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 10,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_duplicate_ward_rejected",
+    "test_duplicate_checked_before_beds"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 10,
+   "desc": "'Ward already exists' -> 'XXWard already existsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_duplicate_ward_rejected",
+    "test_duplicate_checked_before_beds"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 11,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_add_ward_success",
+    "test_add_multiple_wards",
+    "test_patients_lists_independent",
+    "test_duplicate_ward_rejected",
+    "test_one_bed_is_valid",
+    "test_non_positive_beds_rejected[0]",
+    "test_non_positive_beds_rejected[1]",
+    "test_non_positive_beds_rejected[2]",
+    "test_float_beds_accepted",
+    "test_large_bed_count"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 11,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_non_positive_beds_rejected[0]"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 11,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_add_ward_success",
+    "test_add_multiple_wards",
+    "test_patients_lists_independent",
+    "test_duplicate_ward_rejected",
+    "test_one_bed_is_valid",
+    "test_non_positive_beds_rejected[0]",
+    "test_non_positive_beds_rejected[1]",
+    "test_non_positive_beds_rejected[2]",
+    "test_float_beds_accepted",
+    "test_large_bed_count"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 11,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_add_ward_success",
+    "test_add_multiple_wards",
+    "test_patients_lists_independent",
+    "test_duplicate_ward_rejected",
+    "test_one_bed_is_valid",
+    "test_non_positive_beds_rejected[1]",
+    "test_non_positive_beds_rejected[2]",
+    "test_float_beds_accepted",
+    "test_large_bed_count"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 11,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_non_positive_beds_rejected[1]",
+    "test_non_positive_beds_rejected[2]",
+    "test_beds_none_raises",
+    "test_beds_string_raises"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 11,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_add_ward_success",
+    "test_add_multiple_wards",
+    "test_patients_lists_independent",
+    "test_duplicate_ward_rejected",
+    "test_one_bed_is_valid",
+    "test_non_positive_beds_rejected[0]",
+    "test_float_beds_accepted",
+    "test_large_bed_count",
+    "test_beds_none_raises",
+    "test_beds_string_raises"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "CRP",
+   "line": 11,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_one_bed_is_valid"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "CRP",
+   "line": 11,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_non_positive_beds_rejected[0]"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "RVR",
+   "line": 12,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_non_positive_beds_rejected[0]",
+    "test_non_positive_beds_rejected[1]",
+    "test_non_positive_beds_rejected[2]"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 12,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_non_positive_beds_rejected[0]",
+    "test_non_positive_beds_rejected[1]",
+    "test_non_positive_beds_rejected[2]"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 12,
+   "desc": "'Total beds must be positive' -> 'XXTotal beds must be positiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_non_positive_beds_rejected[0]",
+    "test_non_positive_beds_rejected[1]",
+    "test_non_positive_beds_rejected[2]"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 14,
+   "desc": "'name' -> 'XXnameXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_add_ward_success",
+    "test_duplicate_ward_rejected"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "CRP",
+   "line": 14,
+   "desc": "'type' -> 'XXtypeXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_add_ward_success"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 15,
+   "desc": "'total_beds' -> 'XXtotal_bedsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_add_ward_success",
+    "test_float_beds_accepted",
+    "test_large_bed_count"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 15,
+   "desc": "'occupied_beds' -> 'XXoccupied_bedsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_add_ward_success"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 16,
+   "desc": "'patients' -> 'XXpatientsXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_add_ward_success",
+    "test_patients_lists_independent"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 16,
+   "desc": "'active' -> 'XXactiveXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_add_ward_success"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 15,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_add_ward_success"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 15,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_add_ward_success"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 16,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_add_ward_success"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "RVR",
+   "line": 18,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_add_ward_success",
+    "test_one_bed_is_valid",
+    "test_float_beds_accepted"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 18,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_add_ward_success",
+    "test_one_bed_is_valid",
+    "test_float_beds_accepted"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 18,
+   "desc": "'Ward added' -> 'XXWard addedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_add_ward_success"
+   ]
+  }
+ ],
+ "mutants_generated": 28
+}

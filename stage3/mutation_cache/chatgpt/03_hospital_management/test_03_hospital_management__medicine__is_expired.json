@@ -1,0 +1,125 @@
+{
+ "key": "070610e46557eba38f10ab723e1f2389ba495a9d",
+ "module": "chatgpt/03_hospital_management/test_03_hospital_management__medicine__is_expired.py",
+ "target": "03_hospital_management__medicine__is_expired",
+ "target_file": "research_projects/03_hospital_management/medicine.py",
+ "function": "is_expired",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_is_expired_case_1": "passed",
+  "test_is_expired_case_2": "passed",
+  "test_is_expired_case_3": "passed",
+  "test_is_expired_case_4": "passed",
+  "test_is_expired_case_5": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 64,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_is_expired_case_2",
+    "test_is_expired_case_3",
+    "test_is_expired_case_4"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 64,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_is_expired_case_2",
+    "test_is_expired_case_3",
+    "test_is_expired_case_4"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 65,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_is_expired_case_2",
+    "test_is_expired_case_3",
+    "test_is_expired_case_4"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 65,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m004",
+   "op": "RVR",
+   "line": 66,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_is_expired_case_1",
+    "test_is_expired_case_5"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 66,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 66,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 66,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m008",
+   "op": "ROR",
+   "line": 66,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 66,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "CRP",
+   "line": 66,
+   "desc": "'expiry_date' -> 'XXexpiry_dateXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_is_expired_case_1",
+    "test_is_expired_case_5"
+   ]
+  }
+ ],
+ "mutants_generated": 11
+}

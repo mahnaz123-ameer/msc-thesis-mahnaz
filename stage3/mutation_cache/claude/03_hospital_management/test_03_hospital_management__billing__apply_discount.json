@@ -1,0 +1,444 @@
+{
+ "key": "f221b8828965d229ff167a0a4693f57f613e53f7",
+ "module": "claude/03_hospital_management/test_03_hospital_management__billing__apply_discount.py",
+ "target": "03_hospital_management__billing__apply_discount",
+ "target_file": "research_projects/03_hospital_management/billing.py",
+ "function": "apply_discount",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_ten_percent_discount": "passed",
+  "test_zero_discount_returns_bill": "passed",
+  "test_full_discount_returns_zero": "passed",
+  "test_fractional_discount_rounded_to_two_places": "passed",
+  "test_float_bill": "passed",
+  "test_reason_does_not_affect_result": "passed",
+  "test_zero_bill": "passed",
+  "test_negative_bill_returns_none": "passed",
+  "test_negative_discount_returns_none": "passed",
+  "test_discount_over_100_returns_none": "passed",
+  "test_result_is_rounded": "passed",
+  "test_string_bill_raises_type_error": "passed",
+  "test_none_discount_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "CRP",
+   "line": 77,
+   "desc": "'' -> 'XXXX'",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m001",
+   "op": "COI",
+   "line": 79,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_ten_percent_discount",
+    "test_zero_discount_returns_bill",
+    "test_full_discount_returns_zero",
+    "test_fractional_discount_rounded_to_two_places",
+    "test_float_bill",
+    "test_zero_bill",
+    "test_negative_bill_returns_none",
+    "test_negative_discount_returns_none",
+    "test_discount_over_100_returns_none",
+    "test_result_is_rounded"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "LCR",
+   "line": 79,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_bill_returns_none",
+    "test_negative_discount_returns_none",
+    "test_discount_over_100_returns_none"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 79,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_bill"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 79,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_ten_percent_discount",
+    "test_zero_discount_returns_bill",
+    "test_full_discount_returns_zero",
+    "test_fractional_discount_rounded_to_two_places",
+    "test_float_bill",
+    "test_negative_bill_returns_none",
+    "test_result_is_rounded",
+    "test_none_discount_raises_type_error"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 79,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_ten_percent_discount",
+    "test_zero_discount_returns_bill",
+    "test_full_discount_returns_zero",
+    "test_fractional_discount_rounded_to_two_places",
+    "test_float_bill",
+    "test_zero_bill",
+    "test_negative_bill_returns_none",
+    "test_result_is_rounded",
+    "test_none_discount_raises_type_error"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 79,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_bill",
+    "test_negative_bill_returns_none"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "ROR",
+   "line": 79,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_ten_percent_discount",
+    "test_zero_discount_returns_bill",
+    "test_full_discount_returns_zero",
+    "test_fractional_discount_rounded_to_two_places",
+    "test_float_bill",
+    "test_result_is_rounded",
+    "test_string_bill_raises_type_error",
+    "test_none_discount_raises_type_error"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 79,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_bill"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 79,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 79,
+   "desc": "Lt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_discount_returns_bill"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 79,
+   "desc": "Lt -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_ten_percent_discount",
+    "test_full_discount_returns_zero",
+    "test_fractional_discount_rounded_to_two_places",
+    "test_float_bill",
+    "test_zero_bill",
+    "test_negative_discount_returns_none",
+    "test_result_is_rounded"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 79,
+   "desc": "Lt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_ten_percent_discount",
+    "test_zero_discount_returns_bill",
+    "test_full_discount_returns_zero",
+    "test_fractional_discount_rounded_to_two_places",
+    "test_float_bill",
+    "test_zero_bill",
+    "test_negative_discount_returns_none",
+    "test_result_is_rounded"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 79,
+   "desc": "Lt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_discount_returns_bill",
+    "test_negative_discount_returns_none"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 79,
+   "desc": "Lt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_ten_percent_discount",
+    "test_full_discount_returns_zero",
+    "test_fractional_discount_rounded_to_two_places",
+    "test_float_bill",
+    "test_zero_bill",
+    "test_result_is_rounded",
+    "test_none_discount_raises_type_error"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 79,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_zero_discount_returns_bill"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "CRP",
+   "line": 79,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_negative_discount_returns_none"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "ROR",
+   "line": 79,
+   "desc": "Gt -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_ten_percent_discount",
+    "test_zero_discount_returns_bill",
+    "test_fractional_discount_rounded_to_two_places",
+    "test_float_bill",
+    "test_zero_bill",
+    "test_discount_over_100_returns_none",
+    "test_result_is_rounded"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "ROR",
+   "line": 79,
+   "desc": "Gt -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_ten_percent_discount",
+    "test_zero_discount_returns_bill",
+    "test_full_discount_returns_zero",
+    "test_fractional_discount_rounded_to_two_places",
+    "test_float_bill",
+    "test_zero_bill",
+    "test_discount_over_100_returns_none",
+    "test_result_is_rounded"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "ROR",
+   "line": 79,
+   "desc": "Gt -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_full_discount_returns_zero"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "ROR",
+   "line": 79,
+   "desc": "Gt -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_full_discount_returns_zero",
+    "test_discount_over_100_returns_none"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "ROR",
+   "line": 79,
+   "desc": "Gt -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_ten_percent_discount",
+    "test_zero_discount_returns_bill",
+    "test_fractional_discount_rounded_to_two_places",
+    "test_float_bill",
+    "test_zero_bill",
+    "test_result_is_rounded"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 79,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_discount_over_100_returns_none"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 79,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_full_discount_returns_zero"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "AOR",
+   "line": 81,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_ten_percent_discount",
+    "test_zero_discount_returns_bill",
+    "test_fractional_discount_rounded_to_two_places",
+    "test_float_bill",
+    "test_result_is_rounded"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "AOR",
+   "line": 81,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_ten_percent_discount",
+    "test_full_discount_returns_zero",
+    "test_fractional_discount_rounded_to_two_places",
+    "test_float_bill",
+    "test_result_is_rounded"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 81,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_ten_percent_discount",
+    "test_full_discount_returns_zero",
+    "test_fractional_discount_rounded_to_two_places",
+    "test_float_bill",
+    "test_result_is_rounded"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 81,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_ten_percent_discount",
+    "test_full_discount_returns_zero",
+    "test_fractional_discount_rounded_to_two_places",
+    "test_float_bill",
+    "test_result_is_rounded"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "RVR",
+   "line": 82,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_ten_percent_discount",
+    "test_zero_discount_returns_bill",
+    "test_full_discount_returns_zero",
+    "test_fractional_discount_rounded_to_two_places",
+    "test_float_bill",
+    "test_zero_bill",
+    "test_result_is_rounded"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "AOR",
+   "line": 82,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_ten_percent_discount",
+    "test_full_discount_returns_zero",
+    "test_fractional_discount_rounded_to_two_places",
+    "test_float_bill",
+    "test_result_is_rounded"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "CRP",
+   "line": 82,
+   "desc": "2 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_result_is_rounded"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "CRP",
+   "line": 82,
+   "desc": "2 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_fractional_discount_rounded_to_two_places",
+    "test_float_bill",
+    "test_result_is_rounded"
+   ]
+  }
+ ],
+ "mutants_generated": 32
+}

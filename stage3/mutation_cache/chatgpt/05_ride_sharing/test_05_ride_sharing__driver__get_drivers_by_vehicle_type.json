@@ -1,0 +1,142 @@
+{
+ "key": "072fe9dea0d868394a4ebf5c2567e853460d6f70",
+ "module": "chatgpt/05_ride_sharing/test_05_ride_sharing__driver__get_drivers_by_vehicle_type.py",
+ "target": "05_ride_sharing__driver__get_drivers_by_vehicle_type",
+ "target_file": "research_projects/05_ride_sharing/driver.py",
+ "function": "get_drivers_by_vehicle_type",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_get_drivers_by_vehicle_type_01_normal_example": "passed",
+  "test_get_drivers_by_vehicle_type_02_empty_drivers": "passed",
+  "test_get_drivers_by_vehicle_type_03_none_input_drivers": "passed",
+  "test_get_drivers_by_vehicle_type_04_unmatched_key_drivers": "passed",
+  "test_get_drivers_by_vehicle_type_05_empty_string_vehicle_type": "passed",
+  "test_get_drivers_by_vehicle_type_06_missing_value_vehicle_type": "passed",
+  "test_get_drivers_by_vehicle_type_07_none_input_vehicle_type": "passed",
+  "test_get_drivers_by_vehicle_type_08_alternate_value_vehicle_type": "passed",
+  "test_get_drivers_by_vehicle_type_09_combined_boundary_inputs": "passed",
+  "test_get_drivers_by_vehicle_type_10_combined_boundary_inputs": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "RVR",
+   "line": 117,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_get_drivers_by_vehicle_type_01_normal_example",
+    "test_get_drivers_by_vehicle_type_02_empty_drivers",
+    "test_get_drivers_by_vehicle_type_03_none_input_drivers",
+    "test_get_drivers_by_vehicle_type_04_unmatched_key_drivers",
+    "test_get_drivers_by_vehicle_type_05_empty_string_vehicle_type",
+    "test_get_drivers_by_vehicle_type_06_missing_value_vehicle_type",
+    "test_get_drivers_by_vehicle_type_07_none_input_vehicle_type",
+    "test_get_drivers_by_vehicle_type_08_alternate_value_vehicle_type",
+    "test_get_drivers_by_vehicle_type_09_combined_boundary_inputs",
+    "test_get_drivers_by_vehicle_type_10_combined_boundary_inputs"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 118,
+   "desc": "And -> Or",
+   "status": "ok",
+   "killed_by": [
+    "test_get_drivers_by_vehicle_type_05_empty_string_vehicle_type",
+    "test_get_drivers_by_vehicle_type_06_missing_value_vehicle_type",
+    "test_get_drivers_by_vehicle_type_07_none_input_vehicle_type",
+    "test_get_drivers_by_vehicle_type_08_alternate_value_vehicle_type"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 118,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_get_drivers_by_vehicle_type_01_normal_example",
+    "test_get_drivers_by_vehicle_type_07_none_input_vehicle_type",
+    "test_get_drivers_by_vehicle_type_08_alternate_value_vehicle_type"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 118,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_get_drivers_by_vehicle_type_07_none_input_vehicle_type",
+    "test_get_drivers_by_vehicle_type_08_alternate_value_vehicle_type"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 118,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_get_drivers_by_vehicle_type_01_normal_example",
+    "test_get_drivers_by_vehicle_type_05_empty_string_vehicle_type",
+    "test_get_drivers_by_vehicle_type_06_missing_value_vehicle_type",
+    "test_get_drivers_by_vehicle_type_07_none_input_vehicle_type"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 118,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_get_drivers_by_vehicle_type_05_empty_string_vehicle_type",
+    "test_get_drivers_by_vehicle_type_06_missing_value_vehicle_type",
+    "test_get_drivers_by_vehicle_type_07_none_input_vehicle_type"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 118,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_get_drivers_by_vehicle_type_01_normal_example",
+    "test_get_drivers_by_vehicle_type_05_empty_string_vehicle_type",
+    "test_get_drivers_by_vehicle_type_06_missing_value_vehicle_type",
+    "test_get_drivers_by_vehicle_type_07_none_input_vehicle_type",
+    "test_get_drivers_by_vehicle_type_08_alternate_value_vehicle_type"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 118,
+   "desc": "'vehicle_type' -> 'XXvehicle_typeXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_get_drivers_by_vehicle_type_01_normal_example",
+    "test_get_drivers_by_vehicle_type_05_empty_string_vehicle_type",
+    "test_get_drivers_by_vehicle_type_06_missing_value_vehicle_type",
+    "test_get_drivers_by_vehicle_type_07_none_input_vehicle_type",
+    "test_get_drivers_by_vehicle_type_08_alternate_value_vehicle_type"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 118,
+   "desc": "'online' -> 'XXonlineXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_get_drivers_by_vehicle_type_01_normal_example"
+   ]
+  }
+ ],
+ "mutants_generated": 9
+}

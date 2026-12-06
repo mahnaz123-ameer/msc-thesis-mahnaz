@@ -1,0 +1,501 @@
+{
+ "key": "100077763cd182137358729f786c95799f0ad6b2",
+ "module": "chatgpt/02_banking_system/test_02_banking_system__interest__calculate_effective_annual_rate.py",
+ "target": "02_banking_system__interest__calculate_effective_annual_rate",
+ "target_file": "research_projects/02_banking_system/interest.py",
+ "function": "calculate_effective_annual_rate",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_calculate_effective_annual_rate_01_normal_example": "passed",
+  "test_calculate_effective_annual_rate_02_zero_nominal_rate": "passed",
+  "test_calculate_effective_annual_rate_03_one_nominal_rate": "passed",
+  "test_calculate_effective_annual_rate_04_nominal_rate": "passed",
+  "test_calculate_effective_annual_rate_05_nominal_rate": "passed",
+  "test_calculate_effective_annual_rate_06_negative_nominal_rate": "passed",
+  "test_calculate_effective_annual_rate_07_lower_boundary_nominal_rate": "passed",
+  "test_calculate_effective_annual_rate_08_upper_boundary_nominal_rate": "passed",
+  "test_calculate_effective_annual_rate_09_zero_compounds_per_year": "passed",
+  "test_calculate_effective_annual_rate_10_one_compounds_per_year": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 61,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_effective_annual_rate_01_normal_example",
+    "test_calculate_effective_annual_rate_02_zero_nominal_rate",
+    "test_calculate_effective_annual_rate_03_one_nominal_rate",
+    "test_calculate_effective_annual_rate_04_nominal_rate",
+    "test_calculate_effective_annual_rate_05_nominal_rate",
+    "test_calculate_effective_annual_rate_06_negative_nominal_rate",
+    "test_calculate_effective_annual_rate_07_lower_boundary_nominal_rate",
+    "test_calculate_effective_annual_rate_08_upper_boundary_nominal_rate",
+    "test_calculate_effective_annual_rate_09_zero_compounds_per_year",
+    "test_calculate_effective_annual_rate_10_one_compounds_per_year"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "LCR",
+   "line": 61,
+   "desc": "Or -> And",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_effective_annual_rate_02_zero_nominal_rate",
+    "test_calculate_effective_annual_rate_06_negative_nominal_rate",
+    "test_calculate_effective_annual_rate_09_zero_compounds_per_year"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "ROR",
+   "line": 61,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_effective_annual_rate_02_zero_nominal_rate"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "ROR",
+   "line": 61,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_effective_annual_rate_01_normal_example",
+    "test_calculate_effective_annual_rate_02_zero_nominal_rate",
+    "test_calculate_effective_annual_rate_03_one_nominal_rate",
+    "test_calculate_effective_annual_rate_04_nominal_rate",
+    "test_calculate_effective_annual_rate_05_nominal_rate",
+    "test_calculate_effective_annual_rate_06_negative_nominal_rate",
+    "test_calculate_effective_annual_rate_07_lower_boundary_nominal_rate",
+    "test_calculate_effective_annual_rate_08_upper_boundary_nominal_rate",
+    "test_calculate_effective_annual_rate_10_one_compounds_per_year"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "ROR",
+   "line": 61,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_effective_annual_rate_01_normal_example",
+    "test_calculate_effective_annual_rate_03_one_nominal_rate",
+    "test_calculate_effective_annual_rate_04_nominal_rate",
+    "test_calculate_effective_annual_rate_05_nominal_rate",
+    "test_calculate_effective_annual_rate_06_negative_nominal_rate",
+    "test_calculate_effective_annual_rate_07_lower_boundary_nominal_rate",
+    "test_calculate_effective_annual_rate_08_upper_boundary_nominal_rate",
+    "test_calculate_effective_annual_rate_10_one_compounds_per_year"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "ROR",
+   "line": 61,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_effective_annual_rate_06_negative_nominal_rate"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 61,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_effective_annual_rate_01_normal_example",
+    "test_calculate_effective_annual_rate_02_zero_nominal_rate",
+    "test_calculate_effective_annual_rate_03_one_nominal_rate",
+    "test_calculate_effective_annual_rate_04_nominal_rate",
+    "test_calculate_effective_annual_rate_05_nominal_rate",
+    "test_calculate_effective_annual_rate_07_lower_boundary_nominal_rate",
+    "test_calculate_effective_annual_rate_08_upper_boundary_nominal_rate",
+    "test_calculate_effective_annual_rate_10_one_compounds_per_year"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "CRP",
+   "line": 61,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_effective_annual_rate_03_one_nominal_rate"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 61,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_effective_annual_rate_02_zero_nominal_rate"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "ROR",
+   "line": 61,
+   "desc": "LtE -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_effective_annual_rate_09_zero_compounds_per_year"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 61,
+   "desc": "LtE -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_effective_annual_rate_01_normal_example",
+    "test_calculate_effective_annual_rate_03_one_nominal_rate",
+    "test_calculate_effective_annual_rate_04_nominal_rate",
+    "test_calculate_effective_annual_rate_05_nominal_rate",
+    "test_calculate_effective_annual_rate_07_lower_boundary_nominal_rate",
+    "test_calculate_effective_annual_rate_08_upper_boundary_nominal_rate",
+    "test_calculate_effective_annual_rate_09_zero_compounds_per_year",
+    "test_calculate_effective_annual_rate_10_one_compounds_per_year"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 61,
+   "desc": "LtE -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_effective_annual_rate_01_normal_example",
+    "test_calculate_effective_annual_rate_03_one_nominal_rate",
+    "test_calculate_effective_annual_rate_04_nominal_rate",
+    "test_calculate_effective_annual_rate_05_nominal_rate",
+    "test_calculate_effective_annual_rate_07_lower_boundary_nominal_rate",
+    "test_calculate_effective_annual_rate_08_upper_boundary_nominal_rate",
+    "test_calculate_effective_annual_rate_10_one_compounds_per_year"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 61,
+   "desc": "LtE -> Eq",
+   "status": "ok",
+   "killed_by": []
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 61,
+   "desc": "LtE -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_effective_annual_rate_01_normal_example",
+    "test_calculate_effective_annual_rate_03_one_nominal_rate",
+    "test_calculate_effective_annual_rate_04_nominal_rate",
+    "test_calculate_effective_annual_rate_05_nominal_rate",
+    "test_calculate_effective_annual_rate_07_lower_boundary_nominal_rate",
+    "test_calculate_effective_annual_rate_08_upper_boundary_nominal_rate",
+    "test_calculate_effective_annual_rate_09_zero_compounds_per_year",
+    "test_calculate_effective_annual_rate_10_one_compounds_per_year"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "CRP",
+   "line": 61,
+   "desc": "0 -> 1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_effective_annual_rate_10_one_compounds_per_year"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 61,
+   "desc": "0 -> -1",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_effective_annual_rate_09_zero_compounds_per_year"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "AOR",
+   "line": 63,
+   "desc": "Mult -> Div",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_effective_annual_rate_01_normal_example",
+    "test_calculate_effective_annual_rate_03_one_nominal_rate",
+    "test_calculate_effective_annual_rate_04_nominal_rate",
+    "test_calculate_effective_annual_rate_05_nominal_rate",
+    "test_calculate_effective_annual_rate_07_lower_boundary_nominal_rate",
+    "test_calculate_effective_annual_rate_08_upper_boundary_nominal_rate",
+    "test_calculate_effective_annual_rate_10_one_compounds_per_year"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "AOR",
+   "line": 63,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_effective_annual_rate_01_normal_example",
+    "test_calculate_effective_annual_rate_03_one_nominal_rate",
+    "test_calculate_effective_annual_rate_04_nominal_rate",
+    "test_calculate_effective_annual_rate_05_nominal_rate",
+    "test_calculate_effective_annual_rate_07_lower_boundary_nominal_rate",
+    "test_calculate_effective_annual_rate_08_upper_boundary_nominal_rate",
+    "test_calculate_effective_annual_rate_10_one_compounds_per_year"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "AOR",
+   "line": 63,
+   "desc": "Pow -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_effective_annual_rate_01_normal_example",
+    "test_calculate_effective_annual_rate_03_one_nominal_rate",
+    "test_calculate_effective_annual_rate_04_nominal_rate",
+    "test_calculate_effective_annual_rate_05_nominal_rate",
+    "test_calculate_effective_annual_rate_07_lower_boundary_nominal_rate",
+    "test_calculate_effective_annual_rate_08_upper_boundary_nominal_rate"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "AOR",
+   "line": 63,
+   "desc": "Add -> Sub",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_effective_annual_rate_01_normal_example",
+    "test_calculate_effective_annual_rate_03_one_nominal_rate",
+    "test_calculate_effective_annual_rate_04_nominal_rate",
+    "test_calculate_effective_annual_rate_05_nominal_rate",
+    "test_calculate_effective_annual_rate_07_lower_boundary_nominal_rate",
+    "test_calculate_effective_annual_rate_08_upper_boundary_nominal_rate",
+    "test_calculate_effective_annual_rate_10_one_compounds_per_year"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "CRP",
+   "line": 63,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_effective_annual_rate_01_normal_example",
+    "test_calculate_effective_annual_rate_03_one_nominal_rate",
+    "test_calculate_effective_annual_rate_04_nominal_rate",
+    "test_calculate_effective_annual_rate_05_nominal_rate",
+    "test_calculate_effective_annual_rate_07_lower_boundary_nominal_rate",
+    "test_calculate_effective_annual_rate_08_upper_boundary_nominal_rate",
+    "test_calculate_effective_annual_rate_10_one_compounds_per_year"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 63,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_effective_annual_rate_01_normal_example",
+    "test_calculate_effective_annual_rate_03_one_nominal_rate",
+    "test_calculate_effective_annual_rate_04_nominal_rate",
+    "test_calculate_effective_annual_rate_05_nominal_rate",
+    "test_calculate_effective_annual_rate_07_lower_boundary_nominal_rate",
+    "test_calculate_effective_annual_rate_08_upper_boundary_nominal_rate",
+    "test_calculate_effective_annual_rate_10_one_compounds_per_year"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "AOR",
+   "line": 63,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_effective_annual_rate_01_normal_example",
+    "test_calculate_effective_annual_rate_03_one_nominal_rate",
+    "test_calculate_effective_annual_rate_04_nominal_rate",
+    "test_calculate_effective_annual_rate_05_nominal_rate",
+    "test_calculate_effective_annual_rate_07_lower_boundary_nominal_rate",
+    "test_calculate_effective_annual_rate_08_upper_boundary_nominal_rate"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "AOR",
+   "line": 63,
+   "desc": "Div -> Mult",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_effective_annual_rate_01_normal_example",
+    "test_calculate_effective_annual_rate_03_one_nominal_rate",
+    "test_calculate_effective_annual_rate_04_nominal_rate",
+    "test_calculate_effective_annual_rate_05_nominal_rate",
+    "test_calculate_effective_annual_rate_07_lower_boundary_nominal_rate",
+    "test_calculate_effective_annual_rate_08_upper_boundary_nominal_rate",
+    "test_calculate_effective_annual_rate_10_one_compounds_per_year"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "CRP",
+   "line": 63,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_effective_annual_rate_01_normal_example",
+    "test_calculate_effective_annual_rate_03_one_nominal_rate",
+    "test_calculate_effective_annual_rate_04_nominal_rate",
+    "test_calculate_effective_annual_rate_05_nominal_rate",
+    "test_calculate_effective_annual_rate_07_lower_boundary_nominal_rate",
+    "test_calculate_effective_annual_rate_08_upper_boundary_nominal_rate",
+    "test_calculate_effective_annual_rate_10_one_compounds_per_year"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 63,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_effective_annual_rate_01_normal_example",
+    "test_calculate_effective_annual_rate_03_one_nominal_rate",
+    "test_calculate_effective_annual_rate_04_nominal_rate",
+    "test_calculate_effective_annual_rate_05_nominal_rate",
+    "test_calculate_effective_annual_rate_07_lower_boundary_nominal_rate",
+    "test_calculate_effective_annual_rate_08_upper_boundary_nominal_rate",
+    "test_calculate_effective_annual_rate_10_one_compounds_per_year"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 63,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_effective_annual_rate_01_normal_example",
+    "test_calculate_effective_annual_rate_03_one_nominal_rate",
+    "test_calculate_effective_annual_rate_04_nominal_rate",
+    "test_calculate_effective_annual_rate_05_nominal_rate",
+    "test_calculate_effective_annual_rate_07_lower_boundary_nominal_rate",
+    "test_calculate_effective_annual_rate_08_upper_boundary_nominal_rate",
+    "test_calculate_effective_annual_rate_10_one_compounds_per_year"
+   ]
+  },
+  {
+   "id": "m027",
+   "op": "CRP",
+   "line": 63,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_effective_annual_rate_01_normal_example",
+    "test_calculate_effective_annual_rate_03_one_nominal_rate",
+    "test_calculate_effective_annual_rate_04_nominal_rate",
+    "test_calculate_effective_annual_rate_05_nominal_rate",
+    "test_calculate_effective_annual_rate_07_lower_boundary_nominal_rate",
+    "test_calculate_effective_annual_rate_08_upper_boundary_nominal_rate",
+    "test_calculate_effective_annual_rate_10_one_compounds_per_year"
+   ]
+  },
+  {
+   "id": "m028",
+   "op": "CRP",
+   "line": 63,
+   "desc": "100 -> 101",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_effective_annual_rate_01_normal_example",
+    "test_calculate_effective_annual_rate_03_one_nominal_rate",
+    "test_calculate_effective_annual_rate_04_nominal_rate",
+    "test_calculate_effective_annual_rate_05_nominal_rate",
+    "test_calculate_effective_annual_rate_07_lower_boundary_nominal_rate",
+    "test_calculate_effective_annual_rate_08_upper_boundary_nominal_rate",
+    "test_calculate_effective_annual_rate_10_one_compounds_per_year"
+   ]
+  },
+  {
+   "id": "m029",
+   "op": "CRP",
+   "line": 63,
+   "desc": "100 -> 99",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_effective_annual_rate_01_normal_example",
+    "test_calculate_effective_annual_rate_03_one_nominal_rate",
+    "test_calculate_effective_annual_rate_04_nominal_rate",
+    "test_calculate_effective_annual_rate_05_nominal_rate",
+    "test_calculate_effective_annual_rate_07_lower_boundary_nominal_rate",
+    "test_calculate_effective_annual_rate_08_upper_boundary_nominal_rate",
+    "test_calculate_effective_annual_rate_10_one_compounds_per_year"
+   ]
+  },
+  {
+   "id": "m030",
+   "op": "RVR",
+   "line": 64,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_effective_annual_rate_01_normal_example",
+    "test_calculate_effective_annual_rate_03_one_nominal_rate",
+    "test_calculate_effective_annual_rate_04_nominal_rate",
+    "test_calculate_effective_annual_rate_05_nominal_rate",
+    "test_calculate_effective_annual_rate_07_lower_boundary_nominal_rate",
+    "test_calculate_effective_annual_rate_08_upper_boundary_nominal_rate",
+    "test_calculate_effective_annual_rate_10_one_compounds_per_year"
+   ]
+  },
+  {
+   "id": "m031",
+   "op": "CRP",
+   "line": 64,
+   "desc": "4 -> 5",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_effective_annual_rate_01_normal_example",
+    "test_calculate_effective_annual_rate_03_one_nominal_rate",
+    "test_calculate_effective_annual_rate_04_nominal_rate",
+    "test_calculate_effective_annual_rate_05_nominal_rate",
+    "test_calculate_effective_annual_rate_07_lower_boundary_nominal_rate",
+    "test_calculate_effective_annual_rate_08_upper_boundary_nominal_rate"
+   ]
+  },
+  {
+   "id": "m032",
+   "op": "CRP",
+   "line": 64,
+   "desc": "4 -> 3",
+   "status": "ok",
+   "killed_by": [
+    "test_calculate_effective_annual_rate_04_nominal_rate",
+    "test_calculate_effective_annual_rate_05_nominal_rate",
+    "test_calculate_effective_annual_rate_07_lower_boundary_nominal_rate",
+    "test_calculate_effective_annual_rate_08_upper_boundary_nominal_rate"
+   ]
+  }
+ ],
+ "mutants_generated": 33
+}

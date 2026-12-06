@@ -1,0 +1,378 @@
+{
+ "key": "b9bd6bac39fa68371d5a64f3dcb69a540ae68e8a",
+ "module": "claude/01_university_management/test_01_university_management__library__return_book.py",
+ "target": "01_university_management__library__return_book",
+ "target_file": "research_projects/01_university_management/library.py",
+ "function": "return_book",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_return_success": "passed",
+  "test_book_not_found": "passed",
+  "test_no_borrow_record_for_student": "passed",
+  "test_student_has_not_borrowed_this_book": "passed",
+  "test_student_with_empty_list": "passed",
+  "test_return_twice_fails_second_time": "passed",
+  "test_return_all_books": "passed",
+  "test_duplicate_borrow_records_only_one_removed": "passed",
+  "test_book_check_before_student_check": "passed",
+  "test_empty_borrowed_dict": "passed",
+  "test_other_students_unaffected": "passed",
+  "test_record_missing_book_id_key_raises_keyerror": "passed",
+  "test_none_catalog_raises_type_error": "passed",
+  "test_none_borrowed_raises_type_error": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 57,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_return_success",
+    "test_book_not_found",
+    "test_no_borrow_record_for_student",
+    "test_student_has_not_borrowed_this_book",
+    "test_student_with_empty_list",
+    "test_return_twice_fails_second_time",
+    "test_return_all_books",
+    "test_duplicate_borrow_records_only_one_removed",
+    "test_book_check_before_student_check",
+    "test_empty_borrowed_dict",
+    "test_record_missing_book_id_key_raises_keyerror",
+    "test_none_borrowed_raises_type_error"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "ROR",
+   "line": 57,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_return_success",
+    "test_book_not_found",
+    "test_no_borrow_record_for_student",
+    "test_student_has_not_borrowed_this_book",
+    "test_student_with_empty_list",
+    "test_return_twice_fails_second_time",
+    "test_return_all_books",
+    "test_duplicate_borrow_records_only_one_removed",
+    "test_book_check_before_student_check",
+    "test_empty_borrowed_dict",
+    "test_record_missing_book_id_key_raises_keyerror",
+    "test_none_borrowed_raises_type_error"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 58,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_book_not_found",
+    "test_book_check_before_student_check"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 58,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_book_not_found",
+    "test_book_check_before_student_check"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 58,
+   "desc": "'Book not found' -> 'XXBook not foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_book_not_found",
+    "test_book_check_before_student_check"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "COI",
+   "line": 59,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_return_success",
+    "test_no_borrow_record_for_student",
+    "test_student_has_not_borrowed_this_book",
+    "test_student_with_empty_list",
+    "test_return_twice_fails_second_time",
+    "test_return_all_books",
+    "test_duplicate_borrow_records_only_one_removed",
+    "test_empty_borrowed_dict",
+    "test_record_missing_book_id_key_raises_keyerror"
+   ]
+  },
+  {
+   "id": "m006",
+   "op": "ROR",
+   "line": 59,
+   "desc": "NotIn -> In",
+   "status": "ok",
+   "killed_by": [
+    "test_return_success",
+    "test_no_borrow_record_for_student",
+    "test_student_has_not_borrowed_this_book",
+    "test_student_with_empty_list",
+    "test_return_twice_fails_second_time",
+    "test_return_all_books",
+    "test_duplicate_borrow_records_only_one_removed",
+    "test_empty_borrowed_dict",
+    "test_record_missing_book_id_key_raises_keyerror"
+   ]
+  },
+  {
+   "id": "m007",
+   "op": "RVR",
+   "line": 60,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_no_borrow_record_for_student",
+    "test_empty_borrowed_dict"
+   ]
+  },
+  {
+   "id": "m008",
+   "op": "CRP",
+   "line": 60,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_no_borrow_record_for_student",
+    "test_empty_borrowed_dict"
+   ]
+  },
+  {
+   "id": "m009",
+   "op": "CRP",
+   "line": 60,
+   "desc": "'No borrow record found' -> 'XXNo borrow record foundXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_no_borrow_record_for_student",
+    "test_empty_borrowed_dict"
+   ]
+  },
+  {
+   "id": "m010",
+   "op": "ROR",
+   "line": 61,
+   "desc": "Eq -> Lt",
+   "status": "ok",
+   "killed_by": [
+    "test_return_success",
+    "test_student_has_not_borrowed_this_book",
+    "test_return_twice_fails_second_time",
+    "test_return_all_books",
+    "test_duplicate_borrow_records_only_one_removed"
+   ]
+  },
+  {
+   "id": "m011",
+   "op": "ROR",
+   "line": 61,
+   "desc": "Eq -> LtE",
+   "status": "ok",
+   "killed_by": [
+    "test_student_has_not_borrowed_this_book"
+   ]
+  },
+  {
+   "id": "m012",
+   "op": "ROR",
+   "line": 61,
+   "desc": "Eq -> Gt",
+   "status": "ok",
+   "killed_by": [
+    "test_return_success",
+    "test_return_all_books",
+    "test_duplicate_borrow_records_only_one_removed"
+   ]
+  },
+  {
+   "id": "m013",
+   "op": "ROR",
+   "line": 61,
+   "desc": "Eq -> GtE",
+   "status": "ok",
+   "killed_by": [
+    "test_return_twice_fails_second_time"
+   ]
+  },
+  {
+   "id": "m014",
+   "op": "ROR",
+   "line": 61,
+   "desc": "Eq -> NotEq",
+   "status": "ok",
+   "killed_by": [
+    "test_return_success",
+    "test_student_has_not_borrowed_this_book",
+    "test_duplicate_borrow_records_only_one_removed"
+   ]
+  },
+  {
+   "id": "m015",
+   "op": "CRP",
+   "line": 61,
+   "desc": "'book_id' -> 'XXbook_idXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_return_success",
+    "test_student_has_not_borrowed_this_book",
+    "test_return_twice_fails_second_time",
+    "test_return_all_books",
+    "test_duplicate_borrow_records_only_one_removed",
+    "test_other_students_unaffected"
+   ]
+  },
+  {
+   "id": "m016",
+   "op": "UOD",
+   "line": 62,
+   "desc": "remove Not",
+   "status": "ok",
+   "killed_by": [
+    "test_return_success",
+    "test_student_has_not_borrowed_this_book",
+    "test_student_with_empty_list",
+    "test_return_twice_fails_second_time",
+    "test_return_all_books",
+    "test_duplicate_borrow_records_only_one_removed"
+   ]
+  },
+  {
+   "id": "m017",
+   "op": "RVR",
+   "line": 63,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_student_has_not_borrowed_this_book",
+    "test_student_with_empty_list",
+    "test_return_twice_fails_second_time"
+   ]
+  },
+  {
+   "id": "m018",
+   "op": "CRP",
+   "line": 63,
+   "desc": "False -> True",
+   "status": "ok",
+   "killed_by": [
+    "test_student_has_not_borrowed_this_book",
+    "test_student_with_empty_list",
+    "test_return_twice_fails_second_time"
+   ]
+  },
+  {
+   "id": "m019",
+   "op": "CRP",
+   "line": 63,
+   "desc": "'Student has not borrowed this book' -> 'XXStudent has not borrowed this bookXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_student_has_not_borrowed_this_book",
+    "test_student_with_empty_list",
+    "test_return_twice_fails_second_time"
+   ]
+  },
+  {
+   "id": "m020",
+   "op": "ASR",
+   "line": 64,
+   "desc": "Sub -> Add",
+   "status": "ok",
+   "killed_by": [
+    "test_return_success",
+    "test_return_twice_fails_second_time",
+    "test_duplicate_borrow_records_only_one_removed"
+   ]
+  },
+  {
+   "id": "m021",
+   "op": "CRP",
+   "line": 64,
+   "desc": "'borrowed' -> 'XXborrowedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_return_success",
+    "test_return_twice_fails_second_time",
+    "test_return_all_books",
+    "test_duplicate_borrow_records_only_one_removed",
+    "test_other_students_unaffected"
+   ]
+  },
+  {
+   "id": "m022",
+   "op": "CRP",
+   "line": 64,
+   "desc": "1 -> 2",
+   "status": "ok",
+   "killed_by": [
+    "test_return_success",
+    "test_return_twice_fails_second_time",
+    "test_duplicate_borrow_records_only_one_removed"
+   ]
+  },
+  {
+   "id": "m023",
+   "op": "CRP",
+   "line": 64,
+   "desc": "1 -> 0",
+   "status": "ok",
+   "killed_by": [
+    "test_return_success",
+    "test_return_twice_fails_second_time",
+    "test_duplicate_borrow_records_only_one_removed"
+   ]
+  },
+  {
+   "id": "m024",
+   "op": "RVR",
+   "line": 66,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_return_success",
+    "test_duplicate_borrow_records_only_one_removed"
+   ]
+  },
+  {
+   "id": "m025",
+   "op": "CRP",
+   "line": 66,
+   "desc": "True -> False",
+   "status": "ok",
+   "killed_by": [
+    "test_return_success",
+    "test_duplicate_borrow_records_only_one_removed"
+   ]
+  },
+  {
+   "id": "m026",
+   "op": "CRP",
+   "line": 66,
+   "desc": "'Book returned' -> 'XXBook returnedXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_return_success"
+   ]
+  }
+ ],
+ "mutants_generated": 27
+}

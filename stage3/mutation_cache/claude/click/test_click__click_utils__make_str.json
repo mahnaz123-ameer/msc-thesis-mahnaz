@@ -1,0 +1,112 @@
+{
+ "key": "f3a3188f77c8d33da16a525272100452f718d483",
+ "module": "claude/click/test_click__click_utils__make_str.py",
+ "target": "click__click.utils__make_str",
+ "target_file": "research_projects/click/src/click/utils.py",
+ "function": "make_str",
+ "baseline_status": "ok",
+ "baseline": {
+  "test_str_unchanged": "passed",
+  "test_empty_str": "passed",
+  "test_ascii_bytes": "passed",
+  "test_empty_bytes": "passed",
+  "test_utf8_bytes": "passed",
+  "test_invalid_bytes_do_not_raise": "passed",
+  "test_int": "passed",
+  "test_float": "passed",
+  "test_none": "passed",
+  "test_list": "passed",
+  "test_bytearray_uses_str": "passed",
+  "test_custom_object_str": "passed",
+  "test_object_str_raising_propagates": "passed",
+  "test_unicode_str": "passed"
+ },
+ "baseline_collect_errors": [],
+ "mutants": [
+  {
+   "id": "m000",
+   "op": "COI",
+   "line": 50,
+   "desc": "negate If condition",
+   "status": "ok",
+   "killed_by": [
+    "test_str_unchanged",
+    "test_empty_str",
+    "test_ascii_bytes",
+    "test_empty_bytes",
+    "test_utf8_bytes",
+    "test_int",
+    "test_float",
+    "test_none",
+    "test_list",
+    "test_bytearray_uses_str",
+    "test_custom_object_str",
+    "test_object_str_raising_propagates",
+    "test_unicode_str"
+   ]
+  },
+  {
+   "id": "m001",
+   "op": "RVR",
+   "line": 52,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_ascii_bytes",
+    "test_empty_bytes",
+    "test_utf8_bytes",
+    "test_invalid_bytes_do_not_raise"
+   ]
+  },
+  {
+   "id": "m002",
+   "op": "RVR",
+   "line": 54,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_bytes_do_not_raise"
+   ]
+  },
+  {
+   "id": "m003",
+   "op": "CRP",
+   "line": 54,
+   "desc": "'utf-8' -> 'XXutf-8XX'",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_bytes_do_not_raise"
+   ]
+  },
+  {
+   "id": "m004",
+   "op": "CRP",
+   "line": 54,
+   "desc": "'replace' -> 'XXreplaceXX'",
+   "status": "ok",
+   "killed_by": [
+    "test_invalid_bytes_do_not_raise"
+   ]
+  },
+  {
+   "id": "m005",
+   "op": "RVR",
+   "line": 55,
+   "desc": "return None",
+   "status": "ok",
+   "killed_by": [
+    "test_str_unchanged",
+    "test_empty_str",
+    "test_int",
+    "test_float",
+    "test_none",
+    "test_list",
+    "test_bytearray_uses_str",
+    "test_custom_object_str",
+    "test_object_str_raising_propagates",
+    "test_unicode_str"
+   ]
+  }
+ ],
+ "mutants_generated": 6
+}
