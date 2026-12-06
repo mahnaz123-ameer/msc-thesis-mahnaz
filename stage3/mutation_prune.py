@@ -687,7 +687,10 @@ def main():
     for m, mx in sorted(matrices.items()):
         valid = [mu for mu in mx.get("mutants", []) if mu["status"] in VALID]
         passing = {t for t, o in mx.get("baseline", {}).items() if o == "passed"}
-        s2 = stage2_kept[m] & passing
+        # pytest ids "func[k]" of a parametrize Stage 2 could not expand belong to its
+        # single Stage 2 test "func" (opaque: never grouped, never removed)
+        s2 = {t for t in passing
+              if t in stage2_kept[m] or (t.endswith("]") and t.rsplit("[", 1)[0] in stage2_kept[m])}
         s3 = s2 - {t.split("::", 1)[1] for t in remove.get(m, {}) if t not in not_cut}
         k_all, k2, k3 = suite_kills(mx, passing), suite_kills(mx, s2), suite_kills(mx, s3)
         modules.append({

@@ -5,9 +5,9 @@ Mutants: first-order AST mutants of the function under test, at most 200 per fun
 | Tool | Tests | L3 groups | All needed | Partly prunable | Collapse to one | Inconclusive | Removed S2 | Removed S3 | Kept | Total reduction | Mutation score before → after |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
 | chatgpt | 8,524 | 1,245 | 58 | 385 | 677 | 125 | 21 | 2,820 | 5,683 | 33.33% | 49.09% → 49.09% |
-| claude | 14,014 | 1,132 | 335 | 323 | 451 | 23 | 70 | 2,022 | 11,922 | 14.93% | 93.18% → 93.11% |
-| gemini | 6,704 | 622 | 227 | 153 | 223 | 19 | 5 | 736 | 5,963 | 11.05% | 92.76% → 92.73% |
-| ALL | 29,242 | 2,999 | 620 | 861 | 1,351 | 167 | 96 | 5,578 | 23,568 | 19.4% | 74.81% → 74.78% |
+| claude | 14,014 | 1,132 | 335 | 323 | 451 | 23 | 70 | 2,022 | 11,922 | 14.93% | 93.18% → 93.18% |
+| gemini | 6,704 | 622 | 227 | 153 | 223 | 19 | 5 | 736 | 5,963 | 11.05% | 92.76% → 92.76% |
+| ALL | 29,242 | 2,999 | 620 | 861 | 1,351 | 167 | 96 | 5,578 | 23,568 | 19.4% | 74.81% → 74.81% |
 
 ## Verdicts
 
@@ -59,7 +59,7 @@ Not run (--no-verify or --no-write).
 | claude | 01_university_management | 184 | 262 | 16.14% | 98.0% → 98.0% |
 | claude | 02_banking_system | 174 | 157 | 11.82% | 96.72% → 96.72% |
 | claude | 03_hospital_management | 137 | 164 | 11.94% | 96.2% → 96.2% |
-| claude | 04_ecommerce_system | 139 | 158 | 11.66% | 95.59% → 95.13% |
+| claude | 04_ecommerce_system | 139 | 158 | 11.66% | 95.59% → 95.59% |
 | claude | 05_ride_sharing | 123 | 133 | 11.71% | 97.11% → 97.11% |
 | claude | arrow | 15 | 27 | 19.57% | 93.88% → 93.88% |
 | claude | attrs | 27 | 42 | 4.32% | 86.03% → 86.03% |
@@ -70,11 +70,11 @@ Not run (--no-verify or --no-write).
 | claude | httpx | 25 | 149 | 33.86% | 74.82% → 74.82% |
 | claude | pydantic | 30 | 104 | 9.39% | 88.89% → 88.89% |
 | claude | requests | 42 | 119 | 23.02% | 93.57% → 93.57% |
-| claude | rich | 64 | 146 | 18.27% | 81.27% → 81.14% |
+| claude | rich | 64 | 146 | 18.27% | 81.27% → 81.27% |
 | gemini | 01_university_management | 110 | 93 | 9.36% | 94.59% → 94.59% |
 | gemini | 02_banking_system | 99 | 62 | 8.82% | 94.08% → 94.08% |
 | gemini | 03_hospital_management | 70 | 60 | 7.99% | 95.39% → 95.39% |
-| gemini | 04_ecommerce_system | 146 | 152 | 9.35% | 95.84% → 95.66% |
+| gemini | 04_ecommerce_system | 146 | 152 | 9.35% | 95.84% → 95.84% |
 | gemini | 05_ride_sharing | 64 | 68 | 13.28% | 94.75% → 94.75% |
 | gemini | arrow | 7 | 11 | 17.46% | 91.75% → 91.75% |
 | gemini | attrs | 8 | 16 | 7.05% | 93.55% → 93.55% |
