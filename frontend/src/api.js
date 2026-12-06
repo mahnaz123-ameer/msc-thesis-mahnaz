@@ -39,3 +39,9 @@ export const stage3Overview = ()       => API.get('/stage3/overview', { timeout:
 export const stage3Groups   = (params) => API.get('/stage3/groups', { params, timeout: 60000 })
 export const stage3Run      = ()       => API.post('/stage3/run')
 export const stage3Status   = ()       => API.get('/stage3/status')
+
+// Stage 4 — coverage gaps of the pruned suite
+export const stage4Overview  = ()       => API.get('/stage4/overview', { timeout: 60000 })
+export const stage4Functions = (params) => API.get('/stage4/functions', { params, timeout: 60000 })
+export const stage4Run       = ()       => API.post('/stage4/run')
+export const stage4Status    = ()       => API.get('/stage4/status')

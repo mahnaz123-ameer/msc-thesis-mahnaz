@@ -9,6 +9,7 @@ import FunctionRunner from './pages/FunctionRunner.jsx'
 import Stage1        from './pages/Stage1.jsx'
 import Stage2        from './pages/Stage2.jsx'
 import Stage3        from './pages/Stage3.jsx'
+import Stage4        from './pages/Stage4.jsx'
 
 const NAV = [
   { to: '/',          label: 'Dashboard' },
@@ -17,6 +18,7 @@ const NAV = [
   { to: '/stage1',    label: 'Stage 1 · Test Generation' },
   { to: '/stage2',    label: 'Stage 2 · AST Pruning' },
   { to: '/stage3',    label: 'Stage 3 · Mutation Validation' },
+  { to: '/stage4',    label: 'Stage 4 · Coverage Gaps' },
 ]
 
 // Dark / light switch (remembered in this browser)
@@ -114,6 +116,7 @@ function Layout({ stats, connected }) {
           <Route path="/stage1"    element={<Stage1 />} />
           <Route path="/stage2"    element={<Stage2 />} />
           <Route path="/stage3"    element={<Stage3 />} />
+          <Route path="/stage4"    element={<Stage4 />} />
         </Routes>
       </main>
     </div>

@@ -47,6 +47,13 @@ Open your browser at **http://localhost:5173**
 | Run Functions | /runner | Run any function with real inputs |
 | AST Analyzer | /ast | View AST trees and detect duplicate tests |
 | Mutation Tester | /mutation | Validate test quality with mutation testing |
+| Stage 4 · Coverage Gaps | /stage4 | Lines and branches of the functions under test that the pruned suite never runs |
+
+Stage 4 from the command line (needs pytest-cov in the library venv: `backend/.venv-libs/bin/pip install pytest-cov`):
+```bash
+backend/.venv-libs/bin/python stage4/coverage_gaps.py            # ~2 min first run, cached afterwards
+backend/.venv-libs/bin/python stage4/coverage_gaps.py --from-cache
+```
 
 ---
 
