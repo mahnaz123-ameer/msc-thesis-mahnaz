@@ -73,7 +73,8 @@ def groups(verdict: Optional[str] = None, tool: Optional[str] = None, project: O
         for m in g["members"][:12]:
             func = m["id"].split("::", 1)[1].split("[", 1)[0]
             case = m["id"].rsplit("[", 1)[1].rstrip("]") if m["id"].endswith("]") else None
-            members.append({**m, "func": func, "case": int(case) if case is not None else None,
+            reason = (m.get("reason") or "").replace(g["module"] + "::", "") or None
+            members.append({**m, "reason": reason, "func": func, "case": int(case) if case is not None else None,
                             "code": _module_sources(g["module"]).get(func, "")})
         out.append({**{k: v for k, v in g.items() if k != "members"}, "members": members})
     return {"total": len(gs), "offset": offset, "limit": limit, "groups": out}

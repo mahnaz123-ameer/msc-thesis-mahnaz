@@ -81,7 +81,7 @@ function Group({ g }) {
         {g.members.map(m => {
           const pruned = m.decision === 'prune'
           return (
-            <div key={m.id} className={`rounded-lg border p-2 ${pruned ? 'border-red-800/60 bg-red-900/10' : 'border-border bg-surface'}`}>
+            <div key={m.id} className={`min-w-0 rounded-lg border p-2 ${pruned ? 'border-red-800/60 bg-red-900/10' : 'border-border bg-surface'}`}>
               <div className="flex items-center gap-2 mb-1">
                 <span className={pruned ? 'badge-red' : 'badge-green'}>{pruned ? 'prune' : 'keep'}</span>
                 <span className="font-mono text-xs text-slate-300 truncate">
@@ -89,7 +89,7 @@ function Group({ g }) {
                 </span>
                 <span className="ml-auto text-[11px] text-slate-500">kills {m.kills.length}</span>
               </div>
-              <div className="text-[11px] text-slate-400 mb-1">{m.reason}</div>
+              <div className="text-[11px] text-slate-400 mb-1 break-all">{m.reason}</div>
               {m.kills.length > 0 && (
                 <div className="text-[11px] font-mono text-slate-500 mb-1 break-all">{m.kills.join(' ')}</div>
               )}
